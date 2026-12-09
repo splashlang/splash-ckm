@@ -1,0 +1,19 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Att registrera en individs kroppsvikt - både den faktiska och den uppskattade.",
+    "use": "Används för att registrera den faktiska kroppsvikten, även när individen saknar en kroppsdel av medfödda orsaker eller till följd av kirurgiskt avlägsnande. En redogörelse av kroppens fysiska ofullständighet kan vid behov registreras i fältet \"Möjliga felkällor\". \r\n\r\nAnvänds för att registrera en typisk vägning, exempelvis när individen väger sig själv hemma, vägs av vårdpersonal på en klinik eller ett sjukhus eller vägs av en instruktör på ett gym. \r\n\r\nAnvänds även för att registrera en uppskattning av kroppsvikten i en klinisk situation där det inte är möjligt att mäta exakt kroppsvikt, exempelvis vid vägning av ett icke samarbetsvilligt barn eller vid uppskattning av ett ofött fosters vikt (där subjektet för mätningen är fostret och registreringen sker i moderns patientjournal). Detta modelleras inte explicit i arketypen eftersom openEHRs referensmodell tillåter uppskattning av datatypen kvantitet (Magnitude_status sätts till värdet \"~\"). Exempelvis kan det i applikationens användargränssnitt finnas en kryssruta intill vikt-fältet som vårdpersonalen kan markera för att indikera att den registrerade vikten är en uppskattning och inte en faktisk vikt. \r\n\r\nAnvänds för att registrera viktförändring, dvs. antingen viktnedgång eller viktuppgång. Detta kan modelleras genom att begränsa \"Ospecificerad händelse\" till ett intervall med tillhörande matematisk funktion av uppgång eller förlust.",
+    "misuse": "Ska inte användas för att registrera den justerade kroppsvikten, exempelvis en uppskattning av kroppsvikten för en individ som saknar en eller flera lemmar. En justerad kroppsvikt kan baseras på uppmätt kroppsvikt, andra kroppsmått eller användning av en algoritm. Använd istället andra OBSERVATION-arkeyper, exempelvis OBSERVATION.body_weight-adjusted. \r\n\r\nSka inte användas för att registrera vikten av en kroppsdel eller ett objekt. ",
+    "keywords": [
+        "vikt",
+        "uppgång",
+        "viktuppgång",
+        "ökning",
+        "viktökning",
+        "minskning",
+        "viktminskning",
+        "viktnedgång",
+        "massa",
+        "uppskattning",
+        "faktisk"
+    ]
+}

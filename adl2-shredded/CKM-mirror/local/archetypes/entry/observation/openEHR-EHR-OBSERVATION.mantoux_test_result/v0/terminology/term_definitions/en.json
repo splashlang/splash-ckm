@@ -1,0 +1,72 @@
+{
+    "id1": {
+        "text": "Mantoux test result",
+        "description": "The test result, including findings and interpretation, following administration of the Mantoux Tuberculin Skin Test (TST).",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any point-in-time event",
+        "description": "Default, unspecified point-in-time event which may be more explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Interpretation",
+        "description": "Clinical interpretation of the induration response.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Rationale for interpretation",
+        "description": "Rationale used to interpret the reaction.",
+        "comment": "The criterion or classification as positive or negative takes into account two parameters: size of induration; and a mixture of patient's background risk of infection, including age, occupation and health conditions. For example: a patient with a HIV-positive status would have a different criteria for recording a positive Mantoux test than the general population.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Comment",
+        "description": "Additional narrative about the Mantoux test result, not captured in other fields.",
+        "comment": "For example, 'suspicious of infection', 'suggestive of infection', 'consistent with past infection', '90% of patients have infection', and 'virtually all have infection'.\r\nhttp://rcpamanual.edu.au/index.php?option=com_content&view=article&id=80&Itemid=80",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Positive",
+        "description": "The reaction is positive, based on the specified patient criterion.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Negative",
+        "description": "The reaction is negative, based on the specified patient criterion.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Diameter",
+        "description": "The measured diameter of the induration reaction.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Clinical description",
+        "description": "Narrative description about the Mantoux reaction findings.",
+        "comment": "For example: noting the formation of vesicles, bullae, lymphangitis, ulceration and necrosis at the test site.",
+        "adl14_code": "at0012"
+    },
+    "id16": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Multimedia representation",
+        "description": "Digital image, video or diagram representing the test result.",
+        "comment": "Multiple formats are allowed but they should represent equivalent clinical content.",
+        "adl14_code": "at0016"
+    },
+    "at9000": {
+        "text": "Length",
+        "description": "Length",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Interpretation (synthesised)",
+        "description": "Clinical interpretation of the induration response. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

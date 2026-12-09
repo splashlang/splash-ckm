@@ -1,0 +1,143 @@
+{
+    "id1": {
+        "text": "Revised cardiac risk index",
+        "description": "The Revised Cardiac Risk Index (RCRI) is a preoperative prediction tool to estimate the perioperative risk of major cardiac complications during non-cardiac surgery.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Elevated serum creatinine",
+        "description": "Preoperative serum Creatinine ≥2 mg/dl or ≥177 μmol/L.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Preoperative serum creatinine  <2 mg/dl or <177 μmol/L.",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Preoperative serum creatinine ≥2 mg/dl or ≥177 μmol/L.",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Ischemic heart disease",
+        "description": "History of probable or definite myocardial infarction (MI; ECG changes and/or enzyme changes); history of positive exercise test; current chest pain considered due to myocardial ischemia; use of nitrate therapy; ECG with pathological Q waves.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Absent",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Present",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Congestive heart failure",
+        "description": "History of congestive heart failure; pulmonary edema; paroxysmal nocturnal dyspnea; physical examination showing bilateral rales or S3 gallop; chest radiograph showing pulmonary vascular redistribution; has responded symptomatically (or on physical examination) to digitalis, diuretics, or afterload reducing agents.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Absent",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Present",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Cerebrovascular disease",
+        "description": "History of stroke, cerebrovascular accident (CVA) with minor or no residual or transient ischemic attacks (TIA).",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Absent",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Present",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Diabetes mellitus on insulin",
+        "description": "Diabetes mellitus treated with insulin.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Absent",
+        "description": "",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Present",
+        "description": "",
+        "adl14_code": "at0018"
+    },
+    "id23": {
+        "text": "High risk surgery",
+        "description": "Surgical procedures that carry a significant risk of complications or adverse events e.g. intraperitoneal, intrathoracic, or suprainguinal vascular procedures.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Absent",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Present",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "id27": {
+        "text": "Total score",
+        "description": "The total sum of each component variable for the Revised cardiac risk index.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Estimated risk",
+        "description": "Estimated risk of major cardiac complications (myocardial infarction, pulmonary edema, ventricular fibrillation or primary cardiac arrest, and complete heart block) after non-cardiac surgery: \r\n0 points = Very low risk; \r\n1 point = Low risk; \r\n2 points = Moderate risk; \r\n≥3 points = High risk.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Very low risk",
+        "description": "According to Lee et al. equivalent to 0.4%.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Low risk",
+        "description": "According to Lee et al. equivalent to 0.9%.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Moderate risk",
+        "description": "According to Lee et al. equivalent to 6.6%.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "High risk",
+        "description": "According to Lee et al. ≥11%.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0032"
+    },
+    "ac9000": {
+        "text": "Estimated risk (synthesised)",
+        "description": "Estimated risk of major cardiac complications (myocardial infarction, pulmonary edema, ventricular fibrillation or primary cardiac arrest, and complete heart block) after non-cardiac surgery: \r\n0 points = Very low risk; \r\n1 point = Low risk; \r\n2 points = Moderate risk; \r\n≥3 points = High risk. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

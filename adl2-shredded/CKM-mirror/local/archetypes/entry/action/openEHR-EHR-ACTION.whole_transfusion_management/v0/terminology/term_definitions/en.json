@@ -1,0 +1,249 @@
+{
+    "id1": {
+        "text": "Whole transfusion management",
+        "description": "Procedure to transfer blood or its components from a donor to a recipient to replenish depleted blood elements.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Blood product name",
+        "description": "The blood product transfused.",
+        "comment": "Examples: red cells, platelets, plasma...",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Number of units",
+        "description": "Number of units of product transfused.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Unit volume",
+        "description": "The amount of blood product contained in each unit.",
+        "comment": "In case it is necessary to record different unit volumes for the same product, use the CLUSTER openEHR-EHR-CLUSTER.transfusion_unit.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Product location",
+        "description": "The physical location of the product after delivery and prior to administration.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Description",
+        "description": "Narrative description about the transfusion.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Total volume administered",
+        "description": "The cumulative total volume of the blood product that has been administered.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Comment",
+        "description": "Additional narrative about the activity or pathway step not captured in other fields, including details of any variance between the intended action and the action actually performed.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Additional details",
+        "description": "Further structured details of the action, possibly specific to a pathway step.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Adverse reaction",
+        "description": "Additional information regarding a specific adverse reaction event caused by exposure to a specific substance.",
+        "comment": "It is strongly recommended to use the CLUSTER \"Adverse reaction event\".",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Scheduled date/time",
+        "description": "The date and/or time on which the transfusion is intended to be performed.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Transfusion identifier",
+        "description": "Unique identifier for the transfusion, normally defined by the transfusion request.",
+        "comment": "This identifier allows linking the corresponding request with its transfusion process.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Requestor order identifier",
+        "description": "The local ID assigned to the order by the healthcare provider or organisation requesting the service.",
+        "comment": "This is equivalent to Placer Order Number in HL7 v2 specifications.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Device details",
+        "description": "Use to record details about durable or persisting medical device used during the transfusion.",
+        "comment": "It is strongly recommended to use the CLUSTER \"Medical Device\".",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Transfusion planned",
+        "description": "Transfusion has been planned.",
+        "adl14_code": "at0018"
+    },
+    "at18": {
+        "text": "Transfusion planned",
+        "description": "Transfusion has been planned.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Blood products ordered",
+        "description": "The blood products have been ordered.",
+        "adl14_code": "at0019"
+    },
+    "at19": {
+        "text": "Blood products ordered",
+        "description": "The blood products have been ordered.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Blood products delivered",
+        "description": "The blood products have been delivered to the physical place where the transfusion will take place.",
+        "adl14_code": "at0020"
+    },
+    "at20": {
+        "text": "Blood products delivered",
+        "description": "The blood products have been delivered to the physical place where the transfusion will take place.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Transfusion scheduled",
+        "description": "Transfusion has been scheduled to be performed.",
+        "adl14_code": "at0021"
+    },
+    "at21": {
+        "text": "Transfusion scheduled",
+        "description": "Transfusion has been scheduled to be performed.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Transfusion postponed",
+        "description": "Transfusion has been postponed.",
+        "adl14_code": "at0022"
+    },
+    "at22": {
+        "text": "Transfusion postponed",
+        "description": "Transfusion has been postponed.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Transfusion cancelled",
+        "description": "The transfusion has been cancelled as no longer appropriate or required.",
+        "adl14_code": "at0023"
+    },
+    "at23": {
+        "text": "Transfusion cancelled",
+        "description": "The transfusion has been cancelled as no longer appropriate or required.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Transfusion started",
+        "description": "Administration of the first unit of blood product has commenced.",
+        "adl14_code": "at0024"
+    },
+    "at24": {
+        "text": "Transfusion started",
+        "description": "Administration of the first unit of blood product has commenced.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Transfusion suspended",
+        "description": "The transfusion has been suspended and may restart.",
+        "adl14_code": "at0025"
+    },
+    "at25": {
+        "text": "Transfusion suspended",
+        "description": "The transfusion has been suspended and may restart.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Transfusion abandoned",
+        "description": "An ongoing blood transfusion is discontinued before its completion.",
+        "adl14_code": "at0026"
+    },
+    "at26": {
+        "text": "Transfusion abandoned",
+        "description": "An ongoing blood transfusion is discontinued before its completion.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Transfusion completed",
+        "description": "All blood products have been administered.",
+        "adl14_code": "at0027"
+    },
+    "at27": {
+        "text": "Transfusion completed",
+        "description": "All blood products have been administered.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Requestor",
+        "description": "Details about the healthcare provider or organisation requesting the service.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Receiver",
+        "description": "Details about the healthcare provider or organisation receiving the request for service.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Receiver order identifier",
+        "description": "The ID assigned to the order by the healthcare provider or organisation receiving the request for service. This is also referred to as Filler Order Identifier.",
+        "comment": "This is equivalent to Filler Order Number in HL7 v2 specifications.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Transfusion restarted",
+        "description": "Administration of one unit of blood product has commenced again.",
+        "adl14_code": "at0032"
+    },
+    "at32": {
+        "text": "Transfusion restarted",
+        "description": "Administration of one unit of blood product has commenced again.",
+        "adl14_code": "at0032"
+    },
+    "at9000": {
+        "text": "planned",
+        "description": "planned",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "scheduled",
+        "description": "scheduled",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "postponed",
+        "description": "postponed",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "cancelled",
+        "description": "cancelled",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "active",
+        "description": "active",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "suspended",
+        "description": "suspended",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "aborted",
+        "description": "aborted",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "complete",
+        "description": "complete",
+        "adl14_code": "at9007"
+    }
+}

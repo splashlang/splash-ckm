@@ -1,0 +1,406 @@
+	EVALUATION[id1] matches {
+		data matches {
+			ITEM_TREE[id2] matches {
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[id3] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9003] 
+						}
+					}
+					ELEMENT[id77] occurrences matches {0..1} matches {
+						value matches {
+							DV_BOOLEAN[id9004] 
+						}
+					}
+					ELEMENT[id96] occurrences matches {0..1} matches {
+						value matches {
+							DV_CODED_TEXT[id9005] matches {
+								defining_code matches {[ac9000]}
+							}
+							DV_TEXT[id9006] 
+						}
+					}
+					ELEMENT[id4] occurrences matches {0..1} matches {
+						value matches {
+							DV_DATE_TIME[id9007] 
+						}
+					}
+					ELEMENT[id122] occurrences matches {0..1} matches {
+						value matches {
+							DV_DURATION[id9008] 
+						}
+					}
+					CLUSTER[id5] matches {
+						items cardinality matches {1..*; unordered} matches {
+							ELEMENT[id6] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9009] 
+								}
+							}
+							ELEMENT[id100] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9010] 
+									DV_CODED_TEXT[id9011] matches {
+										defining_code matches {[ac9001]}
+									}
+								}
+							}
+							allow_archetype CLUSTER[id8] matches {
+								include
+									archetype_id/value matches {/openEHR-EHR-CLUSTER\.person(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.organisation(-[a-zA-Z0-9_]+)*\.v1\..*/}
+							}
+							ELEMENT[id9] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9012] 
+								}
+							}
+							ELEMENT[id10] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE_TIME[id9013] 
+								}
+							}
+							ELEMENT[id11] occurrences matches {0..1} matches {
+								value matches {
+									DV_DURATION[id9014] matches {
+										value matches {PW/|P0W..P50W|}
+									}
+								}
+							}
+							ELEMENT[id12] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE_TIME[id9015] 
+								}
+							}
+							ELEMENT[id13] occurrences matches {0..1} matches {
+								value matches {
+									DV_DURATION[id9016] matches {
+										value matches {PW/|P0W..P50W|}
+									}
+								}
+							}
+							ELEMENT[id14] occurrences matches {0..1} matches {
+								value matches {
+									DV_COUNT[id9017] 
+								}
+							}
+							ELEMENT[id15] matches {
+								value matches {
+									DV_TEXT[id9018] 
+								}
+							}
+							ELEMENT[id16] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9019] 
+								}
+							}
+							allow_archetype CLUSTER[id17] matches {
+								include
+									archetype_id/value matches {/.*/}
+							}
+							ELEMENT[id57] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE_TIME[id9020] 
+								}
+							}
+							ELEMENT[id64] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE_TIME[id9021] 
+								}
+							}
+						}
+					}
+					ELEMENT[id18] occurrences matches {0..1} matches {
+						value matches {
+							DV_COUNT[id9022] 
+						}
+					}
+					CLUSTER[id19] matches {
+						items cardinality matches {1..*; unordered} matches {
+							ELEMENT[id20] occurrences matches {0..1} matches {
+								value matches {
+									DV_DURATION[id9023] matches {
+										value matches {PW/|P0W..P50W|}
+									}
+								}
+							}
+							ELEMENT[id21] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9024] 
+								}
+							}
+							allow_archetype CLUSTER[id22] matches {
+								include
+									archetype_id/value matches {/openEHR-EHR-CLUSTER\.inpatient_episode_details(-[a-zA-Z0-9_]+)*\.v0\..*/}
+							}
+							ELEMENT[id23] matches {
+								value matches {
+									DV_TEXT[id9025] 
+								}
+							}
+							ELEMENT[id25] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9026] 
+								}
+							}
+							allow_archetype CLUSTER[id27] occurrences matches {0..1} matches {
+								include
+									archetype_id/value matches {/.*/}
+							}
+							ELEMENT[id28] occurrences matches {0..1} matches {
+								value matches {
+									DV_DURATION[id9027] matches {
+										value matches {PW/|P0W..P50W|}
+									}
+								}
+							}
+							ELEMENT[id24] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE_TIME[id9028] 
+								}
+							}
+							ELEMENT[id31] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE_TIME[id9029] 
+								}
+							}
+						}
+					}
+					ELEMENT[id29] occurrences matches {0..1} matches {
+						value matches {
+							DV_COUNT[id9030] 
+						}
+					}
+					ELEMENT[id30] occurrences matches {0..1} matches {
+						value matches {
+							DV_DATE_TIME[id9031] 
+						}
+					}
+					CLUSTER[id59] occurrences matches {0..1} matches {
+						items cardinality matches {1..*; unordered} matches {
+							ELEMENT[id34] occurrences matches {0..1} matches {
+								value matches {
+									DV_DURATION[id9032] matches {
+										value matches {PW/|>=P0W|}
+									}
+								}
+							}
+							ELEMENT[id32] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE_TIME[id9033] 
+								}
+							}
+							allow_archetype CLUSTER[id60] matches {
+								include
+									archetype_id/value matches {/openEHR-EHR-CLUSTER\.inpatient_episode_details(-[a-zA-Z0-9_]+)*\.v0\..*/}
+							}
+							ELEMENT[id33] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE_TIME[id9034] 
+								}
+							}
+							ELEMENT[id61] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE_TIME[id9035] 
+								}
+							}
+						}
+					}
+					CLUSTER[id104] occurrences matches {0..1} matches {
+						items cardinality matches {1..*; unordered} matches {
+							ELEMENT[id105] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9036] 
+								}
+							}
+							ELEMENT[id106] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9037] 
+									DV_CODED_TEXT[id9038] matches {
+										defining_code matches {[ac9002]}
+									}
+								}
+							}
+							ELEMENT[id109] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9039] 
+								}
+							}
+							allow_archetype CLUSTER[id110] matches {
+								include
+									archetype_id/value matches {/openEHR-EHR-CLUSTER\.person(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.organisation(-[a-zA-Z0-9_]+)*\.v1\..*/}
+							}
+							ELEMENT[id111] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9040] 
+								}
+							}
+							ELEMENT[id112] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE_TIME[id9041] 
+								}
+							}
+							ELEMENT[id113] occurrences matches {0..1} matches {
+								value matches {
+									DV_DURATION[id9042] matches {
+										value matches {PW/|P0W..P50W|}
+									}
+								}
+							}
+							CLUSTER[id35] matches {
+								items cardinality matches {1..*; unordered} matches {
+									ELEMENT[id36] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9043] 
+										}
+									}
+									ELEMENT[id58] occurrences matches {0..1} matches {
+										value matches {
+											DV_DATE_TIME[id9044] 
+										}
+									}
+									ELEMENT[id37] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9045] 
+										}
+									}
+									ELEMENT[id38] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9046] 
+										}
+									}
+									ELEMENT[id39] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9047] 
+										}
+									}
+									allow_archetype CLUSTER[id40] occurrences matches {0..1} matches {
+										include
+											archetype_id/value matches {/.*/}
+									}
+									ELEMENT[id41] occurrences matches {0..1} matches {
+										value matches {
+											DV_DATE_TIME[id9048] 
+										}
+									}
+									ELEMENT[id62] occurrences matches {0..1} matches {
+										value matches {
+											DV_DATE_TIME[id9049] 
+										}
+									}
+								}
+							}
+							ELEMENT[id114] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE_TIME[id9050] 
+								}
+							}
+							ELEMENT[id115] occurrences matches {0..1} matches {
+								value matches {
+									DV_DURATION[id9051] matches {
+										value matches {PW/|P0W..P50W|}
+									}
+								}
+							}
+							ELEMENT[id116] occurrences matches {0..1} matches {
+								value matches {
+									DV_COUNT[id9052] 
+								}
+							}
+							ELEMENT[id117] matches {
+								value matches {
+									DV_TEXT[id9053] 
+								}
+							}
+							ELEMENT[id118] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9054] 
+								}
+							}
+							allow_archetype CLUSTER[id119] matches {
+								include
+									archetype_id/value matches {/.*/}
+							}
+							ELEMENT[id120] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE_TIME[id9055] 
+								}
+							}
+							ELEMENT[id121] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE_TIME[id9056] 
+								}
+							}
+						}
+					}
+					ELEMENT[id42] occurrences matches {0..1} matches {
+						value matches {
+							DV_COUNT[id9057] 
+						}
+					}
+					CLUSTER[id43] matches {
+						items cardinality matches {1..*; unordered} matches {
+							ELEMENT[id44] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9058] 
+								}
+							}
+							allow_archetype CLUSTER[id45] occurrences matches {0..1} matches {
+								include
+									archetype_id/value matches {/openEHR-EHR-CLUSTER\.inpatient_episode_details(-[a-zA-Z0-9_]+)*\.v0\..*/}
+							}
+							ELEMENT[id46] matches {
+								value matches {
+									DV_TEXT[id9059] 
+								}
+							}
+							ELEMENT[id47] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9060] 
+								}
+							}
+							allow_archetype CLUSTER[id48] occurrences matches {0..1} matches {
+								include
+									archetype_id/value matches {/.*/}
+							}
+							ELEMENT[id49] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE_TIME[id9061] 
+								}
+							}
+							ELEMENT[id63] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE_TIME[id9062] 
+								}
+							}
+						}
+					}
+					ELEMENT[id50] occurrences matches {0..1} matches {
+						value matches {
+							DV_COUNT[id9063] 
+						}
+					}
+					ELEMENT[id51] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9064] 
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id52] matches {
+				items cardinality matches {0..*; unordered} matches {
+					allow_archetype CLUSTER[id53] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+					ELEMENT[id54] occurrences matches {0..1} matches {
+						value matches {
+							DV_DATE_TIME[id9065] 
+						}
+					}
+				}
+			}
+		}
+	}
+

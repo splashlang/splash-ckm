@@ -1,0 +1,23 @@
+{
+    "language": "[ISO_639-1::ca]",
+    "purpose": "Registrar la filiació, parentiu o connexió d'un pacient amb un o més grups de persones, normalment autoidentificats.",
+    "use": "S'utilitza per registrar la filiació, parentiu o connexió d'un pacient amb un o més grups de persones, normalment autoidentificats.\r\n\r\nL'etnicitat és un concepte que s'utilitza sovint de manera inconsistent, de manera que les dades existents o heretades poden ser bastant variades en el contingut, incloent però no limitat a:\r\n- Un historial compartit (escrit o oral);\r\n- Una tradició cultural, inclosos els costums familiars, socials i religiosos;\r\n- Un origen geogràfic comú;\r\n- Un idioma comú; o\r\n- Un grup minoritari o diferenciat dins del context de la comunitat local.\r\n\r\nEn el disseny d'aquest arquetip, l'estructura s'ha mantingut deliberadament simple, per donar suport a qualsevol i tots els requisits per representar l'ètnia. A mesura que s'identifica i s'acorda la comprensió al voltant de l'ètnia i els conjunts de valors adequats, aquest arquetip pot créixer per donar suport a l'evolució de la claredat dels requisits. L'element de dades 'Ètnia' permet múltiples ocurrències de manera que més d'una identitat ètnica i cultural es registri per al pacient d'un conjunt de valors únics, i també perquè es pugui registrar més d'una representació d'''Ètnia', per exemple registrant explícitament l'estatus de persona de referència.\r\n\r\nL'element de dades d'ascendència també s'ha inclòs per donar suport a l'avaluació del risc per a la salut relacionat amb la història familiar i la malaltia heretada, com ara variacions genètiques que augmenten el risc de la malaltia de Crohn en els jueus asquenazites.\r\n\r\nLa quantitat de solapament entre 'etnicitat' i 'ascendència' pot variar enormement entre pacients, però la separació de cadascun en diferents elements de dades permetrà un ús adequat dins del context clínic per al suport a la decisió i la provisió d'assistència sanitària.\r\n\r\nAquest arquetip ha estat dissenyat per ser enregistrat com una sola instància dins d'un registre de salut, persistit, actualitzat i revisat en el temps com una nova versió.\r\n\r\nL'etnicitat és sovint considerada com un component d'un registre demogràfic per a un pacient, però ha estat representada dins d'aquest arquetip clínic per a situacions en què ha de ser representada en una recopilació de dades clíniques o es requereix per donar suport culturalment sensible i adequada assistència sanitària, per exemple en les comunitats de les Primeres Nacions.\r\n\r\nEl concepte de categorització per raça o color de la pell és controvertit. En alguns llocs, el terme \"raça\" pot considerar-se acceptable i intercanviable amb \"ètnia\", però és il·legal en uns altres. Contribuint a la confusió, molts conjunts de valors per a l'ètnia també contenen valors que descriuen característiques físiques com el color de la pell o l'origen geogràfic. El concepte de 'Raça' de vegades es pot utilitzar com un substitut poc precís per identificar factors de risc relacionats amb els determinants socials de la salut (DSS), però es recomana encaridament que els arquetips que representen conceptes DSS s'utilitzin per a una captura de dades més precisa.",
+    "misuse": "No s'ha d'utilitzar per representar el \"País de naixement\" d'un pacient. Utilitzar l'element de dades de 'País de naixement' dins de l'arquetip EVALUATION.birth_details per a aquesta finalitat.\r\n\r\nNo s'ha d'utilitzar per registrar una afiliació religiosa. Utilitzar l'arquetip CLUSTER.religion per a aquest propòsit.\r\n\r\nNo s'ha d'utilitzar per registrar el gènere autoidentificat. Utilitzar l'element de dades de la «Identitat del gènere» dins de l'arquetip EVALUATION.gender per a aquesta finalitat.\r\n\r\nNo s'ha d'utilitzar per registrar els requisits de llengua amb finalitats de traducció. Utilitzar el CLUSTER.language per a aquesta finalitat.\r\n\r\nNo s'ha d'utilitzar per representar o reemplaçar registres formals d'origen ètnic o amb la finalitat de mantenir un registre o índex demogràfic oficial. Utilitzar un Índex Mestre de Pacients formal per a aquest propòsit, o arquetips basats en el model d'informació demogràfica openEHR.",
+    "keywords": [
+        "ètnia",
+        "cultura",
+        "llengua",
+        "raça",
+        "tribu",
+        "filiació",
+        "creença",
+        "parentiu",
+        "identitat",
+        "clan",
+        "grup",
+        "nacionalitat",
+        "ciutadania",
+        "nació",
+        "política"
+    ]
+}

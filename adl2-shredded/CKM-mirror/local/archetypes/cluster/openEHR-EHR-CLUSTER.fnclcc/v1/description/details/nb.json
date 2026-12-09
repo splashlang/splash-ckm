@@ -1,0 +1,8 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere histologisk grad av bløtvevssarkom ved bruk av FNCLCC sitt graderingssystem.",
+    "use": "Brukes for å registrere histologisk grad av bløtvevssarkom ved bruk av FNCLCC sitt graderingssystem.\r\n\r\nArketypen er utviklet for å brukes i en ENTRY-arketype som vil gi den kliniske eller patologiske konteksten for registreringen. For eksempel: I SLOTet \"Spesifikke detaljer\" i arketypen Problem/diagnose (EVALUATION.problem_diagnosis), i en relevant patologirelatert CLUSTER-arketype som igjen nøstes i arketypen Laboratorieresultat (OBSERVATION.laboratory_test_result). Dette gir også mulighet for å registrere kroppssted.",
+    "keywords": [
+        "sarkom, bløtvev, kreft, neoplasi, malignitet, onkologi, tumordifferensiering, tumornekrose, mitotosetall, grad, FNCLCC"
+    ]
+}

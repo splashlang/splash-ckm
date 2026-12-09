@@ -1,0 +1,15 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere en utregning av tverrsnittsarealet til en identifisert del av kroppen.",
+    "use": "Brukes for å registrere utregning av tverrsnittsarealet til et definert område på kroppen. Ved behov kan den inkludere en angivelse av den relative plasseringen av målepunktet. For eksempel for å registrere et estimat av arealet av området på overarmsmuskelen ved midtpunktet mellom akromion (fremspring på skulderbladet) og olecranon (albuespiss).\r\n\r\nTverrsnittsarealet kan registreres og følges over tid, for eksempel å følge utvikling av et barns vekst, eller for å gi innblikk i formen og proporsjonene av et individs kropp i en klinisk, antropometrisk eller ergonomisk vurdering.\r\n\r\nDe vanligste parametrene som blir målt mellom to definerte punkter er lagt til DV_CODED_TEXT-datatype i elementet \"Navn på kroppsdel\". Når behovet for flere målinger blir identifisert kan disse etter hvert bli lagt til listen.",
+    "misuse": "Skal ikke brukes for å registrere måling eller beregning av en persons kroppsoverflate. Bruk OBSERVATION.body_surface_area (Kroppsoverflate) for dette formålet.\r\n\r\nBrukes ikke til å registrere allment utbredte kliniske målinger, som har sine egne spesifikke arketyper. Dette inkluderer, men er ikke begrenset til:\r\n\r\n- bruk OBSERVATION.head_circumference (Hodeomkrets) for å måle hodeomkrets.\r\n- bruk OBSERVATION.hip_circumference (Hofteomkrets) for å måle hofteomkrets.\r\n- bruk OBSERVATION.waist_circumference (Midjeomkrets) for å måle midjeomkrets.\r\n- bruk OBSERVATION.chest_circumference for å måle brystomkrets.\r\n\r\nSkal ikke brukes til å registrere lengde, høyde eller bredde mellom to identifiserte punkter på kroppen. Bruk OBSERVATION.body_segment_length (Kroppsmåling - lengde) for dette formålet.\r\n\r\nSkal ikke brukes for å registrere omkretsen av en kroppsdel eller del av en kroppsdel. Bruk OBSERVATION.body_segment_circumference (Kroppsmåling - omkrets) for dette formålet.\r\n\r\nSkal ikke brukes til å registrere dimensjonene på et indre organ eller en lesjon/skade.",
+    "keywords": [
+        "antropometri",
+        "måling",
+        "lengde",
+        "høyde",
+        "bredde",
+        "areal",
+        "tverrsnitt"
+    ]
+}

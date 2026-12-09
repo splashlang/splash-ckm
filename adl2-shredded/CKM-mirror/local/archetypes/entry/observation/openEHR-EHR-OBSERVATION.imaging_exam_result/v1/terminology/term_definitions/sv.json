@@ -1,0 +1,372 @@
+{
+    "id1": {
+        "text": "Bilddiagnostiskt resultat",
+        "description": "Resultatet av en bilddiagnostisk undersökning som utförs på en individ med hjälp av radiologiska tekniker.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Ospecificerad händelse",
+        "description": "Ospecificerad standardhändelse vid en tidpunkt eller inom ett tidsintervall som explicit kan definieras i en template eller genereras automatiskt av vissa IT-system.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Undersökningsnamn",
+        "description": "Namnet på den bilddiagnostiska undersökning som har utförts.",
+        "comment": "Exempelvis ”CT buk”, ”Dopplerultraljud av njurartär” eller ”Slätröntgen av torax”. Kodning med en terminologi rekommenderas starkt, helst en term som anger både modalitet och anatomisk plats, där så är möjligt. Exempel på möjliga terminologier är LOINC Imaging Document Codes, RadLex Playbook eller Snomed CT. Motsvarar DiagnosticReport.code i FHIR.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Strukturerad avsedd kroppslokalisation",
+        "description": "Strukturerad detalj om kroppslokalisationen eller regionen som den bilddiagnostiska undersökningen avser.",
+        "comment": "Om kroppslokalisation anges i texten eller koden för ”Undersökningsnamn\" kan detta fält vara överflödigt.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Bilddiagnostiska fynd",
+        "description": "Beskrivning eller översikt över alla kliniska fynd.",
+        "adl14_code": "at0008"
+    },
+    "id15": {
+        "text": "Klinisk sammanfattning",
+        "description": "Beskrivning av relevant klinisk anamnes som ger ett sammanhang för undersökningen och tolkningen av resultaten.",
+        "comment": "Alternativt kan detta datafält inkludera en RM-länk till klinisk information som antingen tillhandahålls i den ursprungliga beställningen av undersökningen eller finns någon annanstans i patientjournalen.",
+        "adl14_code": "at0014"
+    },
+    "id21": {
+        "text": "Bilddiagnostisk diagnos",
+        "description": "Enstaka ord, fras eller kort beskrivning som representerar det troliga tillståndet eller diagnosen.",
+        "comment": "Detta datafält har flera förekomster för att möjliggöra mer än en diagnos. Kodning med en terminologi som Snomed CT är att föredra, där så är möjligt. Detta datafält bör betraktas som ömsesidigt uteslutande i förhållande till ”Bilddiagnostisk differentialdiagnos”, dvs. endast antingen ”Bilddiagnostisk diagnos” eller ”Bilddiagnostisk differentialdiagnos” får förekomma i varje förekomst av arketypen ”Imaging examination result”. Motsvarar DiagnosticReport.conclusionCode i FHIR.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Slutsats",
+        "description": "Kortfattad och kliniskt relevant bedömning av alla bilddiagnostiska fynd, inklusive en jämförelse med tidigare undersökningar där så är lämpligt.\r\n",
+        "comment": "Kallas även \"Bedömning\". Motsvarar DiagnosticReport.conclusion i FHIR.",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "Kommentar",
+        "description": "Ytterligare beskrivning av undersökningen som inte fångats i andra fält.",
+        "comment": "Till exempel: en anteckning om att filmen har lämnats till patienten. Motsvarar DiagnosticReport.note i FHIR.",
+        "adl14_code": "at0023"
+    },
+    "id27": {
+        "text": "Bilddiagnostisk tjänst",
+        "description": "Detaljer om den tjänst, organisation eller person som utför den bilddiagnostiska undersökningen.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Detaljer om beställd undersökning",
+        "description": "Detaljer om en enskild bilddiagnostisk undersökning som har beställts.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Beställarens beställningsidentifierare",
+        "description": "Unik identifierare för beställningen av en bilddiagnostisk undersökning som har tilldelats av beställarens system, vanligtvis ett kliniskt systemet.",
+        "comment": "Motsvarar HL7 Placer Order Identifier.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Namn på beställd undersökning",
+        "description": "Namn på den beställda bilddiagnostiska undersökningen.",
+        "comment": "Detta kan vara användbart i situationer där den beställda undersökningen skiljer sig från den utförda undersökningen.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Beställare",
+        "description": "Detaljer om den vårdpersonal eller organisation som har beställt undersökningen.",
+        "comment": "Motsvarar DICOM Referring Physician's Name (0008,0090).",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Mottagarens beställningsidenitifierare",
+        "description": "Unik identifierare för beställningen av en bilddiagnostisk undersökning som har tilldelats av mottagarens system, vanligtvis ett radiologiskt informationssystem.",
+        "comment": "Motsvarar HL7 Filler Order Identifier eller DICOM Accession number attributet (0008,0050).",
+        "adl14_code": "at0031"
+    },
+    "id42": {
+        "text": "Strukturerad teknik eller åtgärd",
+        "description": "Ytterligare strukturerade detaljer om tekniska och kliniska aspekter av att ta bilden eller bilderna.",
+        "adl14_code": "at0041"
+    },
+    "id45": {
+        "text": "Strukturerade bilddiagnostiska fynd",
+        "description": "Strukturerade detaljer om fynd vid en bilddiagnostisk undersökning som avser en specifik struktur eller region.",
+        "adl14_code": "at0044"
+    },
+    "id46": {
+        "text": "Utlåtande representation",
+        "description": "Digital representation av undersökningsresultatet.",
+        "comment": "Flera format är tillåtna, men de ska representera likvärdigt kliniskt innehåll. Till exempel en PDF-version av utlåtandet. Motsvarar DiagnosticReport.presentedForm i FHIR.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Ytterligare information",
+        "description": "Ytterligare information som krävs för att utvidga modellen med lokalt definierat innehåll eller för anpassning till andra referensmodeller.\r\n",
+        "comment": "Exempelvis lokala informationskrav eller ytterligare metadata för anpassning till FHIR.",
+        "adl14_code": "at0046"
+    },
+    "id49": {
+        "text": "Möjliga felkällor",
+        "description": "Beskrivning av faktorer och felkällor, som inte har registrerats någon annanstans, som kan påverka undersökningsfynden eller resultaten. ",
+        "adl14_code": "at0048"
+    },
+    "id50": {
+        "text": "Teknik sammanfattning",
+        "description": "Beskrivning av den radiologiska åtgärden som har använts vid undersökningen.",
+        "comment": "Använd detta datafält för att beskriva en sammanfattning av tekniken, inklusive tekniska begränsningar eller avvikelser från normala tekniska åtgärder. Exempelvis \"5 mm axiala bilder från lungbaserna genom pubissymfysen togs efter administrering av intravenös och oral kontrast. Koronala och sagittala omformaterade bilder konstruerades från källdata.",
+        "adl14_code": "at0049"
+    },
+    "id56": {
+        "text": "Avsedd kroppslokalisation",
+        "description": "Beskrivning av kroppslokalisationen eller regionen som den bilddiagnostiska undersökningen avser.\r\n",
+        "comment": "Om kroppsstället anges i texten eller koden för ”Undersökningsnamn\" kan detta fält vara överflödigt. Kodning av ”Avsedd kroppslokalisation” med en terminologi, exempelvis Snomed CT, är önskvärd. Motsvarar ImagingStudy.series.bodySite i FHIR.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "Fynd vid jämförelse",
+        "description": "Beskrivning om jämförelsen av den aktuella undersökningen med tidigare liknande undersökningar.",
+        "comment": "Använd även detta datafält för att ange om inga jämförande bilder eller utlåtanden finns tillgängliga. Detaljer om de bilder som använts för jämförelse kan registreras med hjälp av CLUSTER för ”Detaljer om den jämförande undersökningen”.",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "Beskrivning av bildkvalitet",
+        "description": "Beskrivning av kvaliteten på bilderna vid undersökningen.",
+        "comment": "Exempelvis eventuella begränsningar och deras inverkan på bedömningen, rekommendation om att undersökningen bör upprepas, eller om en alternativ bedömningsmetod kan vara lämpligare.",
+        "adl14_code": "at0057"
+    },
+    "id59": {
+        "text": "Bilddiagnostisk differentialdiagnos",
+        "description": "Enstaka ord, fras eller kort beskrivning som representerar ett möjligt tillstånd eller en diagnos.",
+        "comment": "Detta datafält har flera förekomster för att möjliggöra mer än en differentialdiagnos. Kodning med en terminologi som Snomed CT är att föredra, där så är möjligt. Detta datafält bör betraktas som ömsesidigt uteslutande i förhållande till ”Bilddiagnostisk diagnos”, dvs. endast antingen ”Bilddiagnostisk diagnos” eller ”Bilddiagnostisk differentialdiagnos” får förekomma i varje förekomst av arketypen ”Imaging examination result”.",
+        "adl14_code": "at0058"
+    },
+    "id60": {
+        "text": "Rekommendation",
+        "description": "Förslag på ytterligare bildtagning, undersökningar eller remittering samt motivering till detta.",
+        "comment": "Detta fält har 0..* förekomster för att möjliggöra mer än en rekommendation. Formella beställningar på ytterligare bilddiagnostisk undersökning eller bedömning bör registreras med hjälp av en INSTRUCTION-arketype, t.ex. INSTRUCTION.service_request.",
+        "adl14_code": "at0059"
+    },
+    "id62": {
+        "text": "Klinisk indikation",
+        "description": "Beskrivning av orsaken till att undersökningen ursprungligen beställdes.",
+        "comment": "Även känd som ”klinisk fråga” eller ”klinisk frågeställning”.",
+        "adl14_code": "at0061"
+    },
+    "id63": {
+        "text": "Åtgärd sammanfattning",
+        "description": "Beskrivning av den kliniska åtgärden eller andra kliniska överväganden som har tillämpats vid undersökningen.",
+        "comment": "Använd detta datafält för att beskriva en sammanfattning av den kliniska åtgärden, patientpositionering, interventioner som Valsalva-manöver och administrering av kontrastmedel, radioaktiva läkemedel eller behandlingar som har tillämpats vid undersökningen. Till exempel: ”80 ml Isovue-370 administrerades intravenöst med hjälp av en bolusspårningsteknik centrerad på huvudlungartären”. Datafältet kan också användas för att registrera en översikt över eventuella problem, komplikationer eller biverkningar som har uppstått.",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "Bildkvalitet",
+        "description": "Bedömning av kvaliteten på bilderna vid undersökningen.",
+        "comment": "Kodning av bildkvaliteten med ett urval rekommenderas. Exempelvis ”utmärkt, bra, rimlig, dålig och icke-diagnostisk”; eller ”adekvat, suboptimal och otillräcklig”.",
+        "adl14_code": "at0063"
+    },
+    "id66": {
+        "text": "Seriedetaljer",
+        "description": "Detaljer om bildserier som ingår i detta utlåtande.",
+        "adl14_code": "at0065"
+    },
+    "id68": {
+        "text": "Detaljer om den jämförande bildserien",
+        "description": "Detaljer om bildserier från en tidigare undersökning som jämförs med bildserier från den aktuella undersökningen.",
+        "adl14_code": "at0067"
+    },
+    "id70": {
+        "text": "Utrustning",
+        "description": "Detaljer om den bilddiagnostiska utrustningen som har använts vid undersökningen.",
+        "adl14_code": "at0069"
+    },
+    "id71": {
+        "text": "Undersökningsdatum",
+        "description": "Datum och tid då undersökningen började.",
+        "comment": "Motsvarar ImagingStudy.started i FHIR.",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Tidpunkt för status undersökningsresultat",
+        "description": "Datum och tid för utfärdandet av status för undersökningsresultatet.",
+        "adl14_code": "at0071"
+    },
+    "id73": {
+        "text": "Status undersökningsresultat",
+        "description": "Status för resultatet av den bilddiagnostiska undersökningen som helhet.",
+        "comment": "Värdena har anpassats till FHIR Diagnostic report status, med undantag för ”Entered in error” som endast är relevant för ett meddelandeorienterat paradigm. Andra lokala koder/termer kan användas via texten ”choice”. I de flesta användningsfall är endast en status tillämplig vid varje tillfälle, men detta datafält tillåter flera förekomster för de användningsfall där det finns en mängd olika typer av status som behöver specificeras, vanligtvis inom en template. Motsvarar DiagnosticReport.status i FHIR.",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "Registrerad",
+        "description": "Undersökningen är registrerad i radiologiinformationssystemet, men resultatet finns för närvarande inte.",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "Partiell",
+        "description": "Detta är ett partiellt undersökningsresultat, dvs. initialt, interim eller preliminärt. Resultatdata kan vara ofullständiga eller obekräftade.",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "Preliminär",
+        "description": "Verifierade tidiga resultat är tillgängliga, men inte alla resultat är slutgiltiga. Detta är en underkategori av status \"Partiell\".",
+        "adl14_code": "at0075"
+    },
+    "at76": {
+        "text": "Slutgiltig",
+        "description": "Undersökningsresultatet är fullständigt och verifierat av ansvarig person alternativt autoverifierat maskinellt.",
+        "adl14_code": "at0076"
+    },
+    "at77": {
+        "text": "Reviderad",
+        "description": "Det slutgiltiga undersökningsresultatet har reviderats. Denna status har underkategorierna \"Rättad\" och \"Utökad\".",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "Rättad",
+        "description": "Det slutgiltiga undersökningsresultatet har rättats. Detta är en underkategori av \"Reviderad\".",
+        "adl14_code": "at0078"
+    },
+    "at79": {
+        "text": "Utökat",
+        "description": "Det slutgiltiga undersökningsresultatet har ändrats genom att nytt innehåll har inkluderats. Det befintliga innehållet är oförändrat. Detta är en underkategori av \"Reviderad\".",
+        "adl14_code": "at0079"
+    },
+    "at80": {
+        "text": "Avbruten",
+        "description": "Resultatet är inte tillgängligt eftersom undersökningen har antingen inte påbörjats eller slutförts.",
+        "adl14_code": "at0080"
+    },
+    "id84": {
+        "text": "Distributionslista",
+        "description": "Detaljer om ytterligare kliniker eller organisationer som behöver en kopia av undersökningsresultatet.\r\n",
+        "comment": "Personerna eller organisationerna på distributionslistan får endast utlåtandet för information, och det är huvudmottagaren av utlåtandet som förväntas agera på den.",
+        "adl14_code": "at0083"
+    },
+    "id88": {
+        "text": "Teknik",
+        "description": "Namn på den radiologiska åtgärden som har använts vid undersökningen.",
+        "comment": "Kodning av ”Teknik” med en terminologi är tillåten. Flera förekomster möjliggör identifiering av en eller flera tekniker.",
+        "adl14_code": "at0087"
+    },
+    "id89": {
+        "text": "Åtgärd",
+        "description": "Namn på den kliniska åtgärden eller hantering som har använts vid undersökningen.",
+        "adl14_code": "at0088"
+    },
+    "at90": {
+        "text": "Okänd",
+        "description": "Resultatets status är inte känd.",
+        "adl14_code": "at0090"
+    },
+    "id92": {
+        "text": "Modalitet",
+        "description": "Den typ av bilddiagnostisk utrustning, process eller metod som ursprungligen samlade in eller producerade de data som användes för att skapa bilderna i undersökningen.",
+        "comment": "Exempel: ”röntgen”, ”CT skanning”, ”ultraljud”, ”MR”, ”MRT”, ”bendensitometri”, ”tomografi”, ”mammografi”, ”nukleärmedicin”, ”PET”, ’angiografi’ och ”fluoroskopi”. Detta datafält kan vara överflödigt om modaliteten är tydligt representerad i ”Undersökningsnamn”. Alternativt kan det också vara möjligt att automatiskt populera ”Modalitet” från ett kodat ”Undersökningsnamn”. Kodning av ”Modalitet” med ett urval rekommenderas, t.ex. DICOM CID 29 Acquisition Modality-urvalet. Motsvarar ImagingStudy.modality i FHIR och Modality (0008, 0060) i DICOM.",
+        "adl14_code": "at0091"
+    },
+    "id93": {
+        "text": "Idenitifierare för undersökningen",
+        "description": "Unik identifierare för den bilddiagnostiska undersökningen som har tilldelats av det radiologiska informationssystemet.",
+        "comment": "Motsvarar Study Instance UID (0020,000D) i DICOM och ImagingStudy.identifier i FHIR.",
+        "adl14_code": "at0092"
+    },
+    "id94": {
+        "text": "Detaljer om den jämförande undersökningen",
+        "description": "Detaljer om bilder från en tidigare undersökning som har använts för att jämföra med bilderna från den aktuella undersökningen.",
+        "adl14_code": "at0093"
+    },
+    "id95": {
+        "text": "Undersökningsnamn",
+        "description": "Namnet på den jämförande undersökning som har utförts.",
+        "adl14_code": "at0094"
+    },
+    "id96": {
+        "text": "Idenitifierare för undersökningen",
+        "description": "Unik identifierare för den jämförande undersökningen.",
+        "adl14_code": "at0095"
+    },
+    "id97": {
+        "text": "Undersökningsdatum",
+        "description": "Datum och tid då den jämförande undersökningen började.",
+        "adl14_code": "at0096"
+    },
+    "id98": {
+        "text": "Lagringsplats",
+        "description": "Digital plats för det jämförande bilddiagnostiska innehållet och metadata.",
+        "comment": "Denna plats identifierar den nätverkstjänst som tillhandahåller åtkomst (för lagring, visning, frågor eller hämtning) för undersökningen. Motsvarar ImagingStudy.endpoint i FHIR.",
+        "adl14_code": "at0097"
+    },
+    "id99": {
+        "text": "Lagringsplats",
+        "description": "Digital plats för lagring av det bilddiagnostiska innehållet och metadata.",
+        "comment": "Denna plats identifierar den nätverkstjänst som tillhandahåller åtkomst (för lagring, visning, frågor eller hämtning) för undersökningen. Motsvarar ImagingStudy.endpoint i FHIR.",
+        "adl14_code": "at0098"
+    },
+    "id100": {
+        "text": "Undersökningsstatus",
+        "description": "Den aktuella statusen för den bilddiagnostiska undersökningen.",
+        "comment": "Motsvarar ImagingStudy.status i FHIR.",
+        "adl14_code": "at0099"
+    },
+    "at100": {
+        "text": "Registrerad",
+        "description": "Undersökningen är registrerad i radiologiinformationssystemet, men resultatet finns för närvarande inte.",
+        "adl14_code": "at0100"
+    },
+    "at101": {
+        "text": "Tillgänglig",
+        "description": "Minst en instans har associerats med denna bilddiagnostiska undersökning.",
+        "adl14_code": "at0101"
+    },
+    "at102": {
+        "text": "Avbruten",
+        "description": "Den bilddiagnostiska undersökningen är inte tillgänglig eftersom undersökningen inte har startats eller inte slutförts.",
+        "adl14_code": "at0102"
+    },
+    "at103": {
+        "text": "Okänd",
+        "description": "Statusen är inte känd i radiologiinformationssystemet.",
+        "adl14_code": "at0103"
+    },
+    "id105": {
+        "text": "Idenitifierare för utlåtandet",
+        "description": "Unik identifierare för det bilddiagnostiska utlåtandet som har tilldelats av det radiologiska informationssystemet.",
+        "comment": "Eftersom en instans av denna arketyp används per undersökning kan denna identifierare användas för att koppla samman mer än en bilddiagnostisk undersökning inom ett utlåtande. Motsvarar DiagnosticReport.identifier i FHIR.",
+        "adl14_code": "at0104"
+    },
+    "id106": {
+        "text": "Beskrivning av undersökning",
+        "description": "Beskrivning eller klassificering av den bilddiagnostisk undersökningen som har tilldelats av det radiologiska informationssystemet.",
+        "comment": "Motsvarar ImagingStudy.description i FHIR och Study description (0008, 1030) i DICOM. Möjliga DICOM-exempel: MR BREAS, UNIT; NEURO^HEAD; eller MR BREASTUNI UE.",
+        "adl14_code": "at0105"
+    },
+    "id107": {
+        "text": "Bilddetaljer",
+        "description": "Länk till fullständig information om alla bilder som har tagits vid undersökningen.",
+        "comment": "Vanligtvis används de DICOM-aktiverade modaliteterna för att referera till bilder, men detta fält ger en alternativ metod för att komma åt bilderna. Motsvarar FHIR:s DiagnosticReport.imagingStudy.",
+        "adl14_code": "at0106"
+    },
+    "id108": {
+        "text": "Stabiliserande anordning",
+        "description": "Identifiering av en stabiliseringsanordning som används.",
+        "comment": "Exempelvis tandställning, gips, extern fixering.",
+        "adl14_code": "at0107"
+    },
+    "id109": {
+        "text": "Position",
+        "description": "Individens position under den bilddiagnostisk undersökningen.",
+        "comment": "Exempelvis stående eller liggande.",
+        "adl14_code": "at0108"
+    },
+    "ac9000": {
+        "text": "Status undersökningsresultat (synthesised)",
+        "description": "Status för resultatet av den bilddiagnostiska undersökningen som helhet. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Undersökningsstatus (synthesised)",
+        "description": "Den aktuella statusen för den bilddiagnostiska undersökningen. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

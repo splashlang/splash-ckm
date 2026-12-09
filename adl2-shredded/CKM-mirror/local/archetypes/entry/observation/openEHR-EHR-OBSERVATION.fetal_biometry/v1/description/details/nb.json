@@ -1,0 +1,22 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere målinger av av et embryo eller foster gjort ved ultralyd og doppler.",
+    "use": "Bruk for å registrere målinger av av et embryo eller foster gjort ved ultralyd og doppler.\r\n\r\nDenne arketypen ble utviklet som en komponent i en bildediagnostisk undersøkelse, og må bli lagt til i et templat sammen med OBSERVATION.imaging_exam_result (Bildediagnostisk svar) og gruppen av CLUSTER-arketyper som omhandler Bildediagnostiske undersøkelser.",
+    "misuse": "Skal ikke brukes til å registrere direkte målinger av et barn. Bruk OBSERVATION.height (Høyde/Lengde), OBSERVATION.head_circumference (Hodeomkrets), OBSERVATION.body_segment_length (Kroppsmåling - lengde) and OBSERVATION.body_weight (Kroppsvekt) for slike målinger.\r\n\r\nSkal ikke brukes til å registrere informasjon om gestasjonssekk. Bruk arketypen CLUSTER.imaging_exam-gestational_sac (Bildediagnostisk undersøkelse - gestasjonssekk) for dette formålet.",
+    "keywords": [
+        "foster",
+        "embryo",
+        "femur",
+        "lårben",
+        "humerus",
+        "overarm",
+        "isse",
+        "sete",
+        "hode",
+        "abdomen",
+        "ultralyd",
+        "svangerskap",
+        "antenatal",
+        "obstetrisk"
+    ]
+}

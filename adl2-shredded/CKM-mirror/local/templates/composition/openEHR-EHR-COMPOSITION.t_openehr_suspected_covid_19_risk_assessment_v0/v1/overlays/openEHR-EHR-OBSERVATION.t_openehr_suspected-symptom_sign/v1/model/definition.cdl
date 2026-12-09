@@ -1,0 +1,19 @@
+	OBSERVATION[id1.1] matches {
+		/data[id2]/events[id3]/data[id4]/items[id35]/value matches {
+			DV_CODED_TEXT[id9002.1] matches {
+				defining_code matches {[at0.9008]}
+			}
+		}
+		/data[id2]/events[id3]/data[id4]/items matches {
+			ELEMENT[id29] occurrences matches {0} 
+			ELEMENT[id30] occurrences matches {0} 
+			ELEMENT[id37] occurrences matches {0} 
+			CLUSTER[id23.1] 
+		}
+		/data[id2]/events[id3]/data[id4]/items[id23]/items[id5]/value matches {
+			DV_CODED_TEXT[id9012.1] matches {
+				defining_code matches {[ac0.9014]}
+			}
+		}
+	}
+

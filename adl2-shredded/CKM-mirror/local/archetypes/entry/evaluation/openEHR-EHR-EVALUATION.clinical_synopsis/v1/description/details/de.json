@@ -1,0 +1,18 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur manuellen Verarbeitung und Aufzeichnung einer Zusammenfassung über einen Patienten aus der Sicht eines Gesundheitsdienstleisters.",
+    "use": "Zur Aufzeichnung einer beschreibenden, zusammenfassenden Sicht auf den Gesundheitszustand des Patienten. Diese unstrukturierte Zusammenfassung kann identifizierte Gesundheitsprobleme, die erbrachte Gesundheitsversorgung, die damit verbundene Interpretation, das Verständnis des Patienten und die Kommunikation über einige der weicheren, subjektiveren Aspekte der Erfahrung und des Weges des Patienten umfassen. In den meisten Fällen bezieht sich diese Zusammenfassung auf ein bestimmtes gesundheitliches Ereignis, wie z. B. eine bestimmte Konsultation oder eine Krankenhauseinweisung, kann aber auch dazu dienen, die gesundheitliche Erfahrung des Patienten über verschiedene Zeiträume zusammenzufassen. \r\nIn der Praxis ist die klinische Synopse eine Meta-Beobachtung, die den bestehenden strukturierten klinischen Datensatz ergänzt und den Ausdruck von subtilen, subjektiven oder interpretativen Informationen über den Patienten ermöglicht, die andernfalls durch strukturierte Daten allein nicht offensichtlich wären, dies soll eine balancierte, kontextspezifische elektronische Patientenakte unterstützen.\r\nSo kann eine klinische Synopse beispielsweise eine knappe Zusammenfassung der Krankenhausaufnahme des Patienten als Bestandteil eines umfassenden und strukturierten Entlassungsberichts darstellen.",
+    "misuse": "Nicht für die Erfassung spezifischer und strukturierter Gesundheitsinformationen zu verwenden. Beispielsweise sollten detaillierte Informationen über Probleme, Diagnosen und Testergebnisse durch die entsprechend relevanten Archetypen EVALUATION.problem, EVALUATION.problem-diagnosis und OBSERVATION-Archetypen für Labpr- oder radiologische Ergebnisse aufgenommen werden. Die Clinical Synopsis darf manche kritische bzw. ausgewählte numerische Ergebnisse aus diesen strukturierten Details überbringen, wenn diese als wichtig für die Vollständigkeit der Synopsis beurteilt werden; sie ist jedoch NICHT die primäre Stelle zur Aufnahme solcher Informationen.\r\nDer Begriff \"Klinische Synopsis\" kann sich manchmal auf komplexe und umfangreiche Dokumente beziehen, z. B. eine Epikrise (Discharge Summary) oder ein Bericht (Report). In openEHR sollten diese Dokumente als Aggregationen eingeschränkter Archetypen dargestellt werden (sprich openEHR \"templates\"), d. h. eine Epikrise- oder Bericht-Vorlage, die aus mehreren einzelnen Archetypen besteht, wovon der Clinical Synopsis-Archetyp einer sein könnte.\r\n",
+    "keywords": [
+        "Zusammenfassung",
+        "Schlussfolgerung",
+        "Kurzdarstellung",
+        "Abriss",
+        "Abstract",
+        "Beurteilung",
+        "Synopsis",
+        "Epikrise",
+        "Anmerkung",
+        "Bemerkung"
+    ]
+}

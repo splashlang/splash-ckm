@@ -1,0 +1,28 @@
+{
+    "language": "[ISO_639-1::es]",
+    "purpose": "Registrar el resultado, incluidas las conclusiones y la interpretación del laboratorio, de una investigación realizada con muestras recogidas de un individuo o relacionadas con él.",
+    "use": "Se utiliza para registrar el resultado, incluidos los hallazgos y la interpretación del laboratorio, de una investigación realizada en muestras recolectadas de un individuo o relacionadas con ese individuo. Esto normalmente se hace en un laboratorio, pero se puede hacer en otros entornos, como en el lugar de atención.\r\n\r\nEste arquetipo pretende cubrir el resultado de una única investigación ordenada en la que las muestras se recogen como un único procedimiento y puede incluir múltiples resultados de analitos u otros componentes. Ejemplos de esto podrían incluir un \"conteo sanguíneo completo\", que arrojaría un resultado de analito separado para el recuento de cada tipo de célula sanguínea, o una \"biopsia renal no neoplásica\", que arrojaría resultados mediante microscopía, inmunohistoquímica y microscopía electrónica.\r\n\r\nEste arquetipo ha sido diseñado para ser un borrador que generalmente se irá ampliando con arquetipos CLUSTER para permitir el registro apropiado de patrones de resultados de pruebas de laboratorio específicos. Esto incluye, entre otros, pruebas de bioquímica, hematología, inmunología y servicios de transfusión, etc., y patrones específicos para los requisitos únicos de microbiología y anatomía patológica. Si las pruebas o investigaciones solicitadas no están englobadas en ningún grupo, cada resultado de la prueba normalmente se representaría utilizando instancias separadas de este arquetipo. Sin embargo, existe una variación considerable en la práctica real de informes/mensajería y este arquetipo/arquetipos relacionados están diseñados para manejar dicha variación.\r\n\r\nEste arquetipo admite múltiples enfoques para el registro de muestras, lo que refleja la práctica actual que varía enormemente. El resultado de una prueba de laboratorio tiene un alto grado de alineación con un recurso de Informe de diagnóstico HL7 FHIR.\r\n\r\nSe prevé que una o más instancias de este arquetipo, o familia de arquetipos, se enviarán de vuelta al médico solicitante dentro de un documento de informe de laboratorio que comprenda el arquetipo COMPOSITION.report_result, o similar, y otros arquetipos ENTRY relevantes.\r\n\r\nEl registro de factores de confusión puede ser inconsistente, dependiendo a menudo del laboratorio analizador y de la información clínica enviada por el solicitante. En la sección Estado del arquetipo hay un elemento de datos simple de 'Factores de confusión', que es opcional y puede repetirse como una forma de registrar una variedad de factores simples que deben hacerse explícitos, ya que pueden influir en la interpretación de los resultados. Si los factores de confusión son más complejos, puede ser apropiado crear un arquetipo de tipo CLUSTER local/compartido, que pueda anidarse en el SLOT 'Detalles de los factores de confusión'.\r\nNota 1: Las condiciones previas conocidas o requeridas, como \"ayuno\" o \"Día 1 del ciclo menstrual\", deben informarse en el elemento de datos \"Condiciones de muestreo\" en el arquetipo CLUSTER.specimen, anidado dentro de este arquetipo OBSERVATION.\r\nNota 2: Los problemas conocidos con la recolección o manipulación de muestras, como \"muestra hemolizada\" o \"uso prolongado de torniquete\", deben informarse en \"Calidad de la muestra\" en el arquetipo CLUSTER.specimen, anidado dentro de este arquetipo OBSERVATION.\r\n\r\nCuando el laboratorio realiza \"pruebas de reflejos\", estas pueden manejarse según la guía US/FHIR (consulte https://www.hl7.org/fhir/2015may/uslabreport-guide.html) u otra política local. Por ejemplo, uno de los siguientes...\r\n1. Registre los resultados de la prueba reflejo adicional 'Resultados de la prueba' dentro del mismo 'openEHR-EHR-OBSERVATION.laboratory_test_result'\r\n2. Registre los resultados de la prueba reflejo, tales como 'Resultados de la prueba', dentro de un nuevo 'openEHR-EHR-OBSERVATION.laboratory_test_result' pero consulte la solicitud de prueba de laboratorio original a través de 'Detalles de la solicitud de prueba'.\r\n3. Registre los resultados de la prueba reflejo, tales como como 'Resultados de la prueba' dentro de un nuevo 'openEHR-EHR-OBSERVATION.laboratory_test_result' pero haga referencia a una nueva solicitud de prueba de laboratorio, así como a la solicitud de prueba de laboratorio original a través de 'Detalles de la solicitud de prueba'.",
+    "misuse": "No debe utilizarse para registrar una autopsia o un informe forense, aunque las pruebas de algunas muestras que se toman en tales situaciones pueden representarse utilizando este arquetipo. En estos casos, se necesitarán arquetipos adicionales o especializados para representar los datos.\r\n\r\nEste arquetipo es adecuado para la representación de resultados generales de pruebas de laboratorio, pero no pretende abarcar informes sinópticos completos. En estos casos, se necesitarán arquetipos especializados adicionales para representar los datos.",
+    "keywords": [
+        "laboratorio",
+        "patología",
+        "bioquímica",
+        "hematología",
+        "microbiología",
+        "inmunología",
+        "anatómico",
+        "químico",
+        "clínico",
+        "inmunopatología",
+        "citología",
+        "histopatología",
+        "prueba",
+        "biopsia",
+        "muestra",
+        "forense",
+        "genético",
+        "medicina de laboratorio",
+        "resultados",
+        "análisis"
+    ]
+}

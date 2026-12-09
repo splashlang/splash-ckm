@@ -1,0 +1,14 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registere resultater fra det helserelaterte livkvalitetsspørreskjemaet EPIC-CP (HRQoL) for pasienter med prostatakreft.",
+    "use": "Brukes for å registere resultater fra det helserelaterte livkvalitetsspørreskjemaet (HRQoL) EPIC-CP for pasienter med prostatakreft.\r\n\r\nEPIC-CP livskvalitetsspørreskjemaet er basert på de 26 spørsmålene i Extended Prostate Cancer Index Composite (EPIC-26) og komprimert til et spørreskjema med 16 spørsmål, og er spesifikt designed til å brukes i rutinemessig klinisk behandling hos pasienter som har prostatakreft.\r\n\r\nSelv om denne arketypen normalt vil bli brukt i COMPOSITION.self_reported_data (Selvrapporterte data), kan det avhengig av situasjonen begrunnes å bruke en annen COMPOSITION.\r\n\r\nSelv om alle arketyper fra openEHR er gratis tilgjengelig under en åpen lisens, er det spesifikke innholdet i denne Expanded Prostate Cancer Index Composite for Clinical Practice (EPIC-CP) opphavsrettbeskyttet. Enhver bruk av denne arketypen i en implementasjon må være i henhold til kravene som er satt av eierne av opphavsretten. Spørsmål om lisenser for kommersiell bruk kan rettes til University of Michigan som beskrevet nedenfor. Copyright statement: © 2000 The Regents of the University of Michigan, Regents of the University of California, Emory University and Cedars-Sinai. All rights reserved. Copyright information: MImeasures@umich.edu.\r\n\r\nDet finnes ingen validert norsk oversettelse. Den validerte oversettelsen av EPIC-26 (Short form) er brukt som mal, i tillegg til EG Checkware Norge sin versjon.",
+    "keywords": [
+        "prostatakreft",
+        "livskvalitet",
+        "spørreskjema",
+        "QoL",
+        "HRQoL",
+        "PROM",
+        "selvrapportert"
+    ]
+}

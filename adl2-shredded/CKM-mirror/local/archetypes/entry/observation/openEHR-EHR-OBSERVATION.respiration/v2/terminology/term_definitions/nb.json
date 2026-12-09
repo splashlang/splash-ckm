@@ -1,0 +1,169 @@
+{
+    "id1": {
+        "text": "Åndedrett",
+        "description": "De observerte karakteristika ved spontant åndedrett til et individ.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i et templat eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Frekvens",
+        "description": "Åndedrettsfrekvensen målt som åndedrag per minutt.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Regelmessighet",
+        "description": "Regelmessigheten av spontant åndedrett.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Regelmessig",
+        "description": "Regelmessig åndedrett.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Uregelmessig",
+        "description": "Uregelmessig åndedrett.",
+        "adl14_code": "at0007"
+    },
+    "id10": {
+        "text": "Klinisk fortolkning",
+        "description": "Et enkelt ord eller en frase som uttrykker den kliniske betydningen av funnene ved åndedrettet.",
+        "comment": "Det anbefales å kode funnene med terminologi dersom det er mulig. For eksempel: Normalt åndedrett, Åndenød, Kussmauls respirasjon, Cheyne-Stokes respirasjon eller apneiske episoder. Flere utsagn er tillatt.",
+        "adl14_code": "at0009"
+    },
+    "id17": {
+        "text": "Dybde",
+        "description": "Dybden av spontant åndedrett.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Normal",
+        "description": "Normal åndedrettsdybde.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Overfladisk",
+        "description": "Overfladisk åndedrett.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Dyp",
+        "description": "Dype åndedrett.",
+        "adl14_code": "at0019"
+    },
+    "id25": {
+        "text": "Beskrivelse",
+        "description": "Beskrivelse i fritekst om det spontane åndedrettet til et individ.",
+        "comment": "For eksempel:tegn på åndenød, bruk av støttemuskulatur, uregelmessig apné, karakteristika som stridor, sukking, grynting, stønning eller gisping. \r\n\r\nDersom det gjøres en fullstendig undersøkelse av åndedrettsorganene, kan det være mer passende at noen av disse funnene blir registrert som egne undersøkelsesfunn.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Varierende",
+        "description": "Varierende åndedrettsdybde.",
+        "adl14_code": "at0025"
+    },
+    "id38": {
+        "text": "Fysisk anstrengelse",
+        "description": "Detaljer om fysisk anstrengelse ved registreringen.",
+        "comment": "Individets fysisk anstrengelse umiddelbart før, eller under observasjonen.",
+        "adl14_code": "at0037"
+    },
+    "id56": {
+        "text": "Innåndet oksygen",
+        "description": "Detaljer om mengden oksygen som gis pasienten ved tidspunktet man har gjort observasjonen.",
+        "comment": "Hvis ikke annet oppgitt antas verdier på 21% oksygenkonsentrasjon, Fi02 på 0,21 og oksygentilførsel på 0,0 l/min.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "Konfunderende faktorer",
+        "description": "Beskrivelse av eventuelle faktorer som kan påvirke den kliniske fortolkningen.",
+        "comment": "For eksempel angst, smerte, mating av spedbarn eller trakeostomi.",
+        "adl14_code": "at0056"
+    },
+    "id59": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at0058"
+    },
+    "id63": {
+        "text": "Spontant åndedrett",
+        "description": "Observasjon av spontant åndedrett.",
+        "comment": "Dette dataelementet kan være nyttig i ekstreme situasjoner hvor en formell måling av åndedrett ikke er mulig. For eksempel: en person er bevisstløs og fjernt fra observatøren, som f.eks. innesperret i en bil eller har falt ned en skrent. Tilstedeværelse av åndedrett kan være underforstått hvis frekvens > 0 åndedrag / min.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Tilstede",
+        "description": "Spontant åndedrett kan observeres.",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Ikke observert",
+        "description": "Spontant åndedrett kan ikke observeres.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Stilling",
+        "description": "Individets stilling ved tidspunktet for målingen.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Stående/Oppreist",
+        "description": "Stående, gående eller løpende.",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "Sittende",
+        "description": "Sittende, for eksempel på en stol eller på en seng.",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "Tilbakelent",
+        "description": "Sittende tilbakelent ca 45º og med beina hevet til samme høyde som hoften ved tidspunkt for målingen.",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Ryggleie",
+        "description": "Liggende på ryggen.",
+        "adl14_code": "at0069"
+    },
+    "id71": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekstbeskrivelse om åndedrettet som ikke er registrert i andre felt.",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "Mageleie",
+        "description": "Liggende på magen.",
+        "adl14_code": "at0071"
+    },
+    "ac9000": {
+        "text": "Spontant åndedrett (synthesised)",
+        "description": "Observasjon av spontant åndedrett. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Frequency (en)",
+        "description": "* Frequency (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Regelmessighet (synthesised)",
+        "description": "Regelmessigheten av spontant åndedrett. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Dybde (synthesised)",
+        "description": "Dybden av spontant åndedrett. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Stilling (synthesised)",
+        "description": "Individets stilling ved tidspunktet for målingen. (synthesised)",
+        "adl14_code": "ac9004"
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "language": "[ISO_639-1::pt-br]",
+    "purpose": "Possibilita que o conteúdo clínico de um arquétipo CLUSTER existente seja representado como um dado independente em um registro de saúde.",
+    "use": "Permite que o conteúdo de um arquétipo CLUSTER existente e geralmente representado dentro do contéudo de outros arquétipos seja representado como dado independente em um registro de saúde quando clinicamente apropriado.\r\n\r\nEste arquétipo deve ser utilizado apenas como um arquétipo container para flexibilizar o uso de um arquétipo CLUSTER existente. Ele não se destina a ser usado para representar qualquer conteúdo que não venha via seu SLOT irrestrito.\r\n\r\nPor exemplo, o arquétipo CLUSTER.nyha_heart_failure é geralmente usado para fornecer uma avaliação padronizada sobre insuficiência cardíaca com o arquétipo EVALUATION.problem_diagnosis, mas inserindo-o dentro de EVALUATION possiblita-se que ele seja registrado como dados fora do contexto de um Diagnóstico, se clinicamente apropriado. Da mesma forma, CLUSTER.tos é geralmente registrado por otorrinolaringologistas no contexto de um exame usando CLUSTER.exam_tympanic_membrane, mas inserindo-o neste arquétipo, possibilita-se que ele seja registrado fora do contexto dos achados clinicos, se clinicamente apropriado.",
+    "misuse": "Não deve ser usado para representar conteúdo clínico específico definido dentro deste arquétipo.",
+    "keywords": [
+        "genérico",
+        "conteiner",
+        "slot"
+    ]
+}

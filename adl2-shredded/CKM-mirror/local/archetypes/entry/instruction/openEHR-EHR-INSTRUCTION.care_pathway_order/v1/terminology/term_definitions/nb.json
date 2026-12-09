@@ -1,0 +1,77 @@
+{
+    "id1": {
+        "text": "Ordinering av klinisk forløp",
+        "description": "Ordinering av et standardisert klinisk forløp for en spesifikk tilstand eller behandling.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Ordinering",
+        "description": "Detaljer om ordineringen.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Forløpsnavn",
+        "description": "Navnet på det kliniske forløpet.",
+        "comment": "For eksempel: \"Brystkreftforløp\" eller \"STEMI-forløp\". Koding av forløpsnavnet med en terminologi er å foretrekke, der det er mulig.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Startdato/-tid",
+        "description": "Dato/tid da det ordinerte kliniske forløpet er planlagt å starte.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse om ordineringen av det kliniske forløpet, inkludert eventuelle relevante detaljer om hvordan forløpet er tiltenkt gjennomført.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere strukturerte detaljer om ordineringen av det kliniske forløpet.",
+        "adl14_code": "at0006"
+    },
+    "id11": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0010"
+    },
+    "id14": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om ordineringen av det kliniske forløpet som ikke er registrert i andre felt.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Klinisk indikasjon",
+        "description": "Den kliniske begrunnelsen for at det kliniske forløpet ordineres.",
+        "comment": "For eksempel: \"Kreft\". Koding av den kliniske indikasjonen med en terminologi er å foretrekke, der det er mulig.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Sluttdato/-tid",
+        "description": "Dato/tid da det ordinerte kliniske forløpet er planlagt å avsluttes.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Planlagt revurdering",
+        "description": "Dato da ordineringen av det kliniske forløpet er planlagt å revurderes.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Referanse til kunnskapsbase",
+        "description": "Strukturerte detaljer om en kunnskapsbase som er brukt i ordineringen av det kliniske forløpet.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Ordineringsidentifikator",
+        "description": "Unik identifikator for denne spesifikke ordineringen av klinisk forløp for individet.",
+        "comment": "Dette elementet identifiserer denne spesifikke ordineringen av klinisk forløp, ikke forløpsmalen eller protokollen som sådan. Den kan brukes til å gruppere alle relaterte ACTION- og INSTRUCTION-komposisjoner som tilhører samme individs kliniske forløp. Identifikatoren kan utstedes eksternt, for eksempel av et nasjonalt forløpsregister eller en henvisende organisasjon. Flere forekomster gjør det mulig å registrere mer enn én identifikator samtidig, ved behov.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Identifikator for overordnet ordinering",
+        "description": "Unik identifikator for den overordnede ordineringen, der et overordnet klinisk forløp inneholder distinkte forhåndsdefinerte faser.",
+        "comment": "For eksempel kan et forløp for en onkologisk protokoll være overordnet et forløp for neoadjuvant behandling.",
+        "adl14_code": "at0019"
+    }
+}

@@ -1,0 +1,7 @@
+	SECTION[id1.1] matches {
+		items matches {
+			use_archetype ACTION[id0.9045, openEHR-EHR-ACTION.care_plan.v0] occurrences matches {0..1} 
+			use_archetype INSTRUCTION[id0.9046, openEHR-EHR-INSTRUCTION.service_request.v1] occurrences matches {0..1} 
+		}
+	}
+

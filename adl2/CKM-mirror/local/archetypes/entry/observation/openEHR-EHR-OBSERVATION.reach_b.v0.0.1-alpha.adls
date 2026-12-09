@@ -1,0 +1,239 @@
+archetype (adl_version=2.3.0; rm_release=1.1.0; generated; uid=f47d79bc-e33c-41f0-9c3d-88d5e641d60a; build_uid=7b1a61e8-a015-4c83-ac8d-0b0f67a52478)
+	openEHR-EHR-OBSERVATION.reach_b.v0.0.1-alpha
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"in_development">
+	original_author = <
+		["name"] = <"Maryam Razavi">
+		["organisation"] = <"Cambio CDS">
+		["email"] = <"maryam.razavi@cambio.se">
+		["date"] = <"2020-12-15">
+	>
+	original_namespace = <"org.openehr">
+	original_publisher = <"openEHR Foundation">
+	custodian_namespace = <"org.openehr">
+	custodian_organisation = <"openEHR Foundation">
+	copyright = <"© Cambio CDS, openEHR Foundation">
+	licence = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+	references = <
+		["1"] = <"1. Yang HI, Yuen MF, Chan HL, Han KH, Chen PJ, Kim DY, Ahn SH, Chen CJ, Wong VW, Seto WK; REACH-B Working Group. Risk estimation for hepatocellular carcinoma in chronic hepatitis B (REACH-B): development and validation of a predictive score. Lancet Oncol. 2011 Jun;12(6):568-74. doi: 10.1016/S1470-2045(11)70077-8. Epub 2011 Apr 14. PMID: 21497551.">
+	>
+	conversion_details = <
+		["date"] = <"2026-12-08">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+		["source_adl_version"] = <"1.4">
+	>
+	other_details = <
+		["current_contact"] = <"maryam.razavi@cambio.se">
+		["MD5-CAM-1.0.1"] = <"949E232088D2F83CC417F71212782AF1">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"To record the results for each component parameter and their total sum for the REACH-B score.">
+			use = <"Use to record the results for each component parameter and their total sum for the REACH-B score.">
+			keywords = <"HCC", "hepatitis", "HBeAg", "ALT", "carcinoma", "hepatocellular">
+		>
+	>
+
+definition
+	OBSERVATION[at0000] matches {
+		data matches {
+			HISTORY[at0001] matches {
+				events cardinality matches {1..*; unordered} matches {
+					EVENT[at0002] occurrences matches {0..1} matches {
+						data matches {
+							ITEM_TREE[at0003] matches {
+								items cardinality matches {0..*; unordered} matches {
+									ELEMENT[at0004] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[at9000] matches {
+												[value, symbol] matches {
+													[{0}, {[at0005]}],
+													[{2}, {[at0006]}]
+												}
+											}
+										}
+									}
+									ELEMENT[at0007] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[at9001] matches {
+												[value, symbol] matches {
+													[{0}, {[at0008]}],
+													[{1}, {[at0009]}],
+													[{2}, {[at0010]}],
+													[{3}, {[at0011]}],
+													[{4}, {[at0012]}],
+													[{5}, {[at0013]}],
+													[{6}, {[at0014]}]
+												}
+											}
+										}
+									}
+									ELEMENT[at0015] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[at9002] matches {
+												[value, symbol] matches {
+													[{0}, {[at0016]}],
+													[{1}, {[at0017]}],
+													[{2}, {[at0018]}]
+												}
+											}
+										}
+									}
+									ELEMENT[at0019] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[at9003] matches {
+												[value, symbol] matches {
+													[{0}, {[at0020]}],
+													[{2}, {[at0021]}]
+												}
+											}
+										}
+									}
+									ELEMENT[at0022] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[at9004] matches {
+												[value, symbol] matches {
+													[{0}, {[at0023]}],
+													[{0}, {[at0024]}],
+													[{3}, {[at0025]}],
+													[{4}, {[at0027]}],
+													[{5}, {[at0026]}]
+												}
+											}
+										}
+									}
+									ELEMENT[at0028] occurrences matches {0..1} matches {
+										value matches {
+											DV_COUNT[at9005] matches {
+												magnitude matches {|0..17|}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000"] = <
+				text = <"REACH-B score">
+				description = <"An assessment score used to estimate risk of hepatocellular carcinoma (HCC) in patients with chronic hepatitis B.">
+			>
+			["at0002"] = <
+				text = <"Any event">
+				description = <"*">
+			>
+			["at0004"] = <
+				text = <"Sex">
+				description = <"*">
+			>
+			["at0005"] = <
+				text = <"Female">
+				description = <"*">
+			>
+			["at0006"] = <
+				text = <"Male">
+				description = <"*">
+			>
+			["at0007"] = <
+				text = <"Age (years)">
+				description = <"*">
+			>
+			["at0008"] = <
+				text = <"30–34">
+				description = <"*">
+			>
+			["at0009"] = <
+				text = <"35–39">
+				description = <"*">
+			>
+			["at0010"] = <
+				text = <"40–44">
+				description = <"*">
+			>
+			["at0011"] = <
+				text = <"45–49">
+				description = <"*">
+			>
+			["at0012"] = <
+				text = <"50–54">
+				description = <"*">
+			>
+			["at0013"] = <
+				text = <"55–59">
+				description = <"*">
+			>
+			["at0014"] = <
+				text = <"60–65">
+				description = <"*">
+			>
+			["at0015"] = <
+				text = <"ALT (U/L)">
+				description = <"Alanine aminotransferase (ALT) ">
+			>
+			["at0016"] = <
+				text = <"<15">
+				description = <"*">
+			>
+			["at0017"] = <
+				text = <"15-44">
+				description = <"*">
+			>
+			["at0018"] = <
+				text = <"≥45">
+				description = <"*">
+			>
+			["at0019"] = <
+				text = <"HBeAg">
+				description = <"hepatitis B e-antigen">
+			>
+			["at0020"] = <
+				text = <"Negative">
+				description = <"*">
+			>
+			["at0021"] = <
+				text = <"Positive">
+				description = <"*">
+			>
+			["at0022"] = <
+				text = <"Hepatitis B virus DNA level (copies/mL)">
+				description = <"*">
+			>
+			["at0023"] = <
+				text = <"<300 (undetectable)">
+				description = <"*">
+			>
+			["at0024"] = <
+				text = <"300–9,999">
+				description = <"*">
+			>
+			["at0025"] = <
+				text = <"10,000–99,999">
+				description = <"*">
+			>
+			["at0026"] = <
+				text = <"100,000–999,999">
+				description = <"*">
+			>
+			["at0027"] = <
+				text = <"≥10⁶">
+				description = <"*">
+			>
+			["at0028"] = <
+				text = <"Total score">
+				description = <"*">
+			>
+		>
+	>
+

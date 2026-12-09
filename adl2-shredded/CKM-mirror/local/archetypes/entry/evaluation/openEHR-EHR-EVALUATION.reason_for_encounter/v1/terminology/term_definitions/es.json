@@ -1,0 +1,19 @@
+{
+    "id1": {
+        "text": "Motivo de consulta",
+        "description": "Motivo del paciente por el cual se inició un encuentro clínico o contacto.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Tipo de contacto",
+        "description": "Identificación del tipo o categoría administrativa por la cuál el paciente busca asistencia médica.",
+        "comment": "Es deseable la codificación del 'Tipo de contacto' mediante una terminología. Algunos ejemplos incluyen: control previo al empleo, visita prenatal de rutina, control de salud femenino, evaluación preoperatoria, o control médico anual.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Problema presentado",
+        "description": "Problema o síntoma reportado por el paciente, que da inicio a la consulta médica",
+        "comment": "Es desable la codificación del 'Problema presentado' mediante una terminología. Motivos clínicos o sociales para buscar atención médica pueden incluir estos problemas, síntomas o signos físicos: deseo de dejar de fumar, violencia doméstica, dolor abdominal, problemas al respirar, alteración del estado de conciencia. En una plantilla, 'Problema principal' puede usarse como sinónimo al 'Problema presentado'.",
+        "adl14_code": "at0004"
+    }
+}

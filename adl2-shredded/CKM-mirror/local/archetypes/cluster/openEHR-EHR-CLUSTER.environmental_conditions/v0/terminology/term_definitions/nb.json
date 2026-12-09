@@ -1,0 +1,59 @@
+{
+    "id1": {
+        "text": "Omgivelsesbetingelser",
+        "description": "For ressursregistrering av omgivelsebetingelsene som pasienten utsettes for.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Omgivende temperatur",
+        "description": "Temperaturen til omgivelsene der pasienten er.",
+        "comment": "Hvis denne arketype brukes innen \"stae mode\" (tilstand) i temperatur arketypen, er default verdien 21 grader celcius eller 68.9 grader Fahrenheit.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Relativ fuktighet.",
+        "description": "Fuktigheten i de omgivelser der pasienten er.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Vind hastighet.",
+        "description": "Mål for vind hastighet.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Vind chill temperatur",
+        "description": "Den temperatur som føles på eksponert hud, som er en funksjon av lufttemperaturen og vindhastighet.",
+        "adl14_code": "at0005"
+    },
+    "id11": {
+        "text": "Wet bulb globe temperature",
+        "description": "En sammensatt temperatur som anvendes til at anslå virkningen av temperatur, fuktighet og solstråling på mennesker.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "*Atmospheric pressure (en)",
+        "description": "*",
+        "comment": "*For example: the pressure when exercising at altitude; or pressure within a hyperbaric chamber. (en)",
+        "adl14_code": "at0011"
+    },
+    "at9000": {
+        "text": "* Temperature (en)",
+        "description": "* Temperature (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* Qualified real (en)",
+        "description": "* Qualified real (en)",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "* Velocity (en)",
+        "description": "* Velocity (en)",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "* Pressure (en)",
+        "description": "* Pressure (en)",
+        "adl14_code": "at9003"
+    }
+}

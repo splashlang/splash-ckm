@@ -1,0 +1,149 @@
+{
+    "id1": {
+        "text": "*Medication details (en)",
+        "description": "*Details about a medication or component of a medication, including strength, form, and details of any specific constituents.(en)",
+        "adl14_code": "at0000"
+    },
+    "at1": {
+        "text": "*Combination pack(en)",
+        "description": "*The component consists of a number of separate products which are pre-packaged by the manufacturer.(en)",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "*Expiry(en)",
+        "description": "*The expiry date and/or time of the medication or medication component, as given by the manufacturer or individual preparing the mixture.(en)",
+        "comment": "*Any other form of expiry date, such as time from production or depending on storage environment, can be inserted using a specific CLUSTER archetype in the Substance Details slot or added as part of the Description.\r\n For example: '2017-05-23'.(en)",
+        "adl14_code": "at0003"
+    },
+    "id72": {
+        "text": "*Form(en)",
+        "description": "*The formulation or presentation of the medication or medication component.(en)",
+        "comment": "*For example: 'tablet', 'capsule', 'cream', 'infusion fluid' or 'inhalation powder'. Coding of the form with a terminology is preferred, where possible. Medicines catalogues may differentiate between administrable form 'solution for injection' and product form 'powder for solution for injection'. The recorded form will depend on the exact context of use but administrable form is likely to be used in most instances.(en)",
+        "adl14_code": "at0071"
+    },
+    "at80": {
+        "text": "Terapêutico",
+        "description": "Este elemento químico tem um efeito conhecido e considerado como positivo.",
+        "adl14_code": "at0080"
+    },
+    "at83": {
+        "text": "Coadjuvante",
+        "description": "Este elemento químico é ativo mas apoia o efeito terapêutico de outro ingrediente.",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Diluente",
+        "description": "Diluente inerte.",
+        "adl14_code": "at0084"
+    },
+    "id116": {
+        "text": "*Strength (concentration)(en)",
+        "description": "*The strength of the medication or medication component, as a concentration.(en)",
+        "comment": "*This element is used for liquid or semisolid medications, or medications intended to be diluted in a liquid before administration. For example: '10 mg/ml', '20 mg/g', '5 %', '10,000 SQ-U/ml'. If the 'Strength (presentation)' cluster is used, this element becomes redundant. (en)",
+        "adl14_code": "at0115"
+    },
+    "id128": {
+        "text": "*Role(en)",
+        "description": "*The role of the constituent within the mixture or infusion.(en)",
+        "adl14_code": "at0127"
+    },
+    "id133": {
+        "text": "*Name(en)",
+        "description": "*The name of the medication or medication component.(en)",
+        "comment": "*For example: 'Zinacef 750 mg powder' or 'cefuroxim'. This item should be coded if possible, using for example, RxNorm, DM+D, Australian Medicines Terminology or FEST. Usage of this element will vary according to context of use. This element may be omitted where the name of the medication is recorded in the parent INSTRUCTION or ACTION archetype, and this archetype is only used to record that the form must be or was 'liquid'.(en)",
+        "adl14_code": "at0132"
+    },
+    "id134": {
+        "text": "*Description(en)",
+        "description": "*Narrative description of the medication or medication component where it is not possible to describe this fully using structured elements.(en)",
+        "adl14_code": "at0133"
+    },
+    "id139": {
+        "text": "*Constituent details(en)",
+        "description": "*Details of the constituent.(en)",
+        "adl14_code": "at0138"
+    },
+    "id140": {
+        "text": "*Amount(en)",
+        "description": "*The amount of medication or medication component. (en)",
+        "comment": "*For example: '1 ml', '1.5 mg', '1000 ml'.  (en)",
+        "adl14_code": "at0139"
+    },
+    "id142": {
+        "text": "*Structured details(en)",
+        "description": "*Additional details about the medication or medication component.(en)",
+        "comment": "*For example: detailed information about the drug class or intended routes, or additional expiry information.(en)",
+        "adl14_code": "at0141"
+    },
+    "id143": {
+        "text": "*Category(en)",
+        "description": "*The category of the medication or medication component, with regard to manufacturing or preparation, and the number of ingredients.(en)",
+        "comment": "*For example: 'Paracetamol/codeine' is a Multi-ingredient product, while 'Morphine 60 mg + Haloperidol 2 mg + Midazolam 5 mg' is an Ad-hoc mixture, whose composition is fully specified within the order.(en)",
+        "adl14_code": "at0142"
+    },
+    "at143": {
+        "text": "*Ad-hoc mixture(en)",
+        "description": "*The component is composed of a mixture of ingredients specified within the order.(en)",
+        "adl14_code": "at0143"
+    },
+    "at144": {
+        "text": "*Multi-ingredient product(en)",
+        "description": "*The medication or medication component consists of a number of active ingredients which are pre-combined into a single form such as a tablet, cream or powder by the manufacturer, for example Paracetamol/codeine.(en)",
+        "adl14_code": "at0144"
+    },
+    "at145": {
+        "text": "*Single-substance product(en)",
+        "description": "*The component is a manufactured product containing a single ingredient.(en)",
+        "adl14_code": "at0145"
+    },
+    "at146": {
+        "text": "*Ingredient(en)",
+        "description": "*The medication or medication component is an individual ingredient of the medication. This term is used when the archetype is nested within a parent instance of itself, to describe the individual ingredients of a medication.(en)",
+        "adl14_code": "at0146"
+    },
+    "id149": {
+        "text": "*Alternate amount(en)",
+        "description": "*An equivalent representation of the amount of the medication or medication component. (en)",
+        "comment": "*For example: for a medication with a strength of '5 mg/ml' and where the Amount is '1 ml', and the value recorded in this data element would be '5 mg'. (en)",
+        "adl14_code": "at0148"
+    },
+    "id151": {
+        "text": "*Batch ID(en)",
+        "description": "*The identifier assigned to the batch of medications by the manufacturer during production.(en)",
+        "adl14_code": "at0150"
+    },
+    "id152": {
+        "text": "*Manufacturer(en)",
+        "description": "*The manufacturer of the component.(en)",
+        "comment": "*For example: 'Abbott'.(en)",
+        "adl14_code": "at0151"
+    },
+    "id153": {
+        "text": "*Strength (presentation)(en)",
+        "description": "*The strength of the medication or medication component, expressed as a ratio.(en)",
+        "comment": "*In some cases, as for liquid or semisolid medications, the denominator of the strength ratio is a physical quantity, for example 2 mg/5 ml. In some of these cases the denominator also reflects the actual volume of the component: 5 ml in the previous example. In this case the 'Strength (concentration)' would be 0.4 mg/ml. In other cases, where the strength involves a denominator which is not a physical quantity, for example 4 mg/tablet, the denominator is expressed as a unitary value '1' with a unit of '1', and 'tablet' is carried in the 'Unit of presentation' element. This arrangement was chosen to align with the approach adopted by the ISO IDMP standard for medication catalogues. If the 'Strength (concentration)' element is used, this cluster becomes redundant. (en)",
+        "adl14_code": "at0152"
+    },
+    "id154": {
+        "text": "*Strength numerator(en)",
+        "description": "*The numerator of the strength fraction. (en)",
+        "comment": "*For example: For a presentation strength of '300 µg/0.3 ml', the strength numerator is '300 µg'. For a presentation strength of '100 mg/tablet', the strength numerator value is '100 mg'. (en)",
+        "adl14_code": "at0153"
+    },
+    "id158": {
+        "text": "*Strength denominator(en)",
+        "description": "*The denominator of the strength fraction. (en)",
+        "comment": "*For example: For a presentation strength of '300 µg/0.3 ml', the strength denominator value is '0.3 ml'. For a presentation strength of '100 mg/tablet', the strength denominator value is '1 tablet'. (en)",
+        "adl14_code": "at0157"
+    },
+    "ac9000": {
+        "text": "*Category(en) (synthesised)",
+        "description": "*The category of the medication or medication component, with regard to manufacturing or preparation, and the number of ingredients.(en) (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "*Role(en) (synthesised)",
+        "description": "*The role of the constituent within the mixture or infusion.(en) (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

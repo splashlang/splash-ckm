@@ -1,0 +1,59 @@
+	CLUSTER[id1] matches {
+		items cardinality matches {1..*; unordered} matches {
+			ELEMENT[id2] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9004] 
+				}
+			}
+			ELEMENT[id28] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9005] matches {
+						defining_code matches {[ac9000]}
+					}
+				}
+			}
+			ELEMENT[id4] occurrences matches {0..1} matches {
+				value matches {
+					DV_COUNT[id9006] 
+				}
+			}
+			ELEMENT[id5] occurrences matches {0..1} matches {
+				value matches {
+					DV_DURATION[id9007] matches {
+						value matches {PW/|P0W..P52W|}
+					}
+				}
+			}
+			ELEMENT[id19] occurrences matches {0..1} matches {
+				value matches {
+					DV_DURATION[id9008] matches {
+						value matches {PW/|P0W..P52W|}
+					}
+				}
+			}
+			ELEMENT[id24] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9009] matches {
+						defining_code matches {[ac9001]}
+					}
+				}
+			}
+			ELEMENT[id6] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9010] matches {
+						defining_code matches {[ac9002]}
+					}
+					DV_TEXT[id9011] 
+				}
+			}
+			ELEMENT[id20] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9012] matches {
+						defining_code matches {[ac9003]}
+					}
+					DV_TEXT[id9013] 
+				}
+			}
+		}
+	}
+

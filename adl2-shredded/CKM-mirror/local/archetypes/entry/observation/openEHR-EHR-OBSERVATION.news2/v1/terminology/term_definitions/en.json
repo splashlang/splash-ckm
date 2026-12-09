@@ -1,0 +1,277 @@
+{
+    "id1": {
+        "text": "National Early Warning Score 2 (NEWS2)",
+        "description": "A simple assessment score used to identify clinical deterioration in a patient.",
+        "comment": "This represents the second version of the National Early Warning Score (NEWS), issued by the UK Royal College of Physicians in 2017.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any point in time event",
+        "description": "Default, unspecified point in time event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Systolic blood pressure",
+        "description": "Category for the systolic blood pressure measurement.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Pulse",
+        "description": "Category for the pulse measurement.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Respiration rate",
+        "description": "Category for the respiratory rate measurement.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Temperature",
+        "description": "Range category for the body temperature measurement.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Consciousness",
+        "description": "Category for the observed conscious state, using the ACVPU scale.",
+        "adl14_code": "at0008"
+    },
+    "at10": {
+        "text": "≤40",
+        "description": "The pulse measurement is less than/equal to 40 beats/min.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "111-130",
+        "description": "The pulse measurement is between 111 and 130 beats/min.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "41-50",
+        "description": "The pulse measurement is between 41 and 50 beats/min.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "51-90",
+        "description": "The pulse measurement is between 51 and 90 beats/min.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "111-219",
+        "description": "The systolic blood pressure measurement is between 111 and 219 mmHg.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "101-110",
+        "description": "The systolic blood pressure measurement is between 101 and 110 mmHg.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "91-100",
+        "description": "The systolic blood pressure measurement is between 91 and 100 mmHg.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "≤90",
+        "description": "The systolic blood pressure measurement is less than/equal to 90 mmHg.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "12-20",
+        "description": "The respiratory rate measurement is between 12 and 20 breaths/min.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "9-11",
+        "description": "The respiratory rate measurement is between 9 and 11 breaths/min.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "21-24",
+        "description": "The respiratory rate measurement is between 21 and 24 breaths/min.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "≤8",
+        "description": "The respiratory rate measurement is less than/equal to 8 breaths/min.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "36.1-38.0",
+        "description": "The body temperature measurement is between 36.1 and 38.0 degrees Celsius.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "35.1-36.0",
+        "description": "The body temperature measurement is between 35.1 and 36.0 degrees Celsius.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Alert",
+        "description": "The patient is alert or awake; scored as 0 points.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "C, V, P or U",
+        "description": "The patient is newly confused, responds only to voice or pain, or is unresponsive; scored as 3 points.",
+        "adl14_code": "at0025"
+    },
+    "id29": {
+        "text": "Total score",
+        "description": "The sum of points assigned for each of the component variables.",
+        "comment": "The total score may be generated at run-time.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "SpO₂ Scale 1",
+        "description": "Category for the oxygen saturation measurement.",
+        "comment": "'SpO₂ Scale 1' and 'SpO₂ Scale 2' are variations of the same physiological variable to be used in different clinical scenarios. Scale 1 will be used for most patients, with the exception of patients with an oxygen saturation target range of 88–92%, such as patients with hypercapnic respiratory failure.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "≥96",
+        "description": "The oxygen saturation level is greater than/equal to 96%.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "94-95",
+        "description": "The oxygen saturation level is between 94% and 95%.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "92-93",
+        "description": "The oxygen saturation level is between 92% and 93%.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "≤91",
+        "description": "The oxygen saturation level is less than/equal to 91%.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Air or oxygen?",
+        "description": "Is the patient receiving supplemental oxygen?",
+        "adl14_code": "at0034"
+    },
+    "at36": {
+        "text": "Air",
+        "description": "The patient is breathing room air; not receiving supplemental oxygen.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Oxygen",
+        "description": "The patient is receiving supplemental oxygen.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "≥39.1",
+        "description": "The body temperature is greater than/equal to 39.1 degrees Celcius.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "≤35.0",
+        "description": "The body temperature is less than/equal to 35 degrees Celcius.",
+        "adl14_code": "at0039"
+    },
+    "id47": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "SpO₂ Scale 2",
+        "description": "Category for the oxygen saturation measurement in patients with a target oxygen saturation range of 88–92%.",
+        "comment": "'SpO₂ Scale 1' and 'SpO₂ Scale 2' are variations of the same physiological variable to be used in different clinical scenarios. Scale 2 will be used only in patients with an oxygen saturation target range of 88–92%, such as patients with hypercapnic respiratory failure. Otherwise use Scale 1.",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "88-92 or ≥93 on air",
+        "description": "The oxygen saturation level is between 88% and 92% or greater than/equal to 93% on air.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "86-87",
+        "description": "The oxygen saturation level is between 86% and 87%.",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "84-85",
+        "description": "The oxygen saturation level is between 84% and 85%.",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "≥97 on oxygen",
+        "description": "The oxygen saturation level is greater than/equal to 97% on supplemental oxygen.",
+        "adl14_code": "at0051"
+    },
+    "id57": {
+        "text": "Clinical risk category",
+        "description": "Overall category representing the urgency and scale of the clinical response required in response to the physiological variables.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Low",
+        "description": "Ward-based response.",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Low-medium",
+        "description": "Urgent ward-based response.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Medium",
+        "description": "Key threshold for urgent response.",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "High",
+        "description": "Urgent or emergency response.",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "≤83",
+        "description": "The oxygen saturation level is less/equal to 83%.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "93-94 on oxygen",
+        "description": "The oxygen saturation level is between 93% and 94% on supplemental oxygen.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "95-96 on oxygen",
+        "description": "The oxygen saturation level is between 95% and 96% on supplemental oxygen.",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "≥25",
+        "description": "The respiratory rate measurement is greater than/equal to 25 breaths/min.",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "≥131",
+        "description": "The pulse measurement is greater than/equal to 131 beats/min.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "38.1-39.0",
+        "description": "The body temperature measurement is between 38.1 and 39.0 degrees Celsius.",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "≥220",
+        "description": "The systolic blood pressure measurement is greater than/equal to 220 mmHg.",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "91-110",
+        "description": "The pulse measurement is between 91 and 110 beats/min.",
+        "adl14_code": "at0068"
+    },
+    "ac9000": {
+        "text": "Clinical risk category (synthesised)",
+        "description": "Overall category representing the urgency and scale of the clinical response required in response to the physiological variables. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

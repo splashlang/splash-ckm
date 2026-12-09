@@ -1,0 +1,338 @@
+{
+    "id1": {
+        "text": "Tabak rookgedrag samenvatting",
+        "description": "Samenvatting van de aanhoudende informatie over het tabak rookgedrag van een individu.",
+        "adl14_code": "at0000"
+    },
+    "at3": {
+        "text": "Huidige roker",
+        "description": "Individu is een huidige roker van tabak.",
+        "adl14_code": "at0003"
+    },
+    "at5": {
+        "text": "Ex-roker",
+        "description": "Individu heeft in het verleden tabak gerookt maar is geen huidige roker.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Nooit gerookt",
+        "description": "Individu heeft nooit enig type tabak gerookt.",
+        "adl14_code": "at0006"
+    },
+    "id14": {
+        "text": "Episode startdatum",
+        "description": "Datum waarop de episode begon.",
+        "comment": "Kan een gedeltelijke datum zijn, bijvoorbeeld een jaartal.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Stopdatum",
+        "description": "De datum waarop het individu dit type tabak voor het laatst gerookt heeft.",
+        "comment": "Kan een gedeeltelijke datum zijn, zoals een jaartal. Definities voor 'Stopdatum' lopen enorm uiteen en kunnen gedefinieerd worden in het 'Stopdatum definitie' data element in de Protocol sectie van dit archetype. Deze datum zal gelijk zijn aan de 'Episode einddatum' voor de meest recente episode. Deze datum kan gebruikt worden in beslissingsondersteuning om te bepalen of het individu risico loopt op terugval, bijvoorbeeld in de eerste 12 maanden na stoppen.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Regelmatig roken gestart",
+        "description": "De datum of gedeeltelijke datum waarop het individu begon met frequent of regelmatig, maar doorgaans niet dagelijks, tabak van enig type te roken.",
+        "comment": "Kan een gedeeltelijke datum zijn, zoals een jaartal. Bijvoorbeeld, deze datum kan het moment vertegenwoordigen waarop het individu iedere vrijdag of op feestjes begon te roken.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Algemene stopdatum",
+        "description": "De datum waarop het individu het laatst gestopt is met het gebruik van tabak van welk type dan ook.",
+        "comment": "Kan een gedeeltelijke datum zijn, zoals een jaartal. Deze datum kan gebruikt worden in beslissingsondersteuning om te bepalen of het individu risico loopt op terugval, bijvoorbeeld in de eerste 12 maanden na stoppen.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Packyears",
+        "description": "Geschatte cumulatieve hoeveelheid tabak gerookt voor dit type tabak.",
+        "comment": "Meestal gebruikt in de beoordeling van sigaretgebruik. Het is berekend door het aantal pakjes sigaretten gerookt per dag te vermenigvuldigen met het aantal jaren dat het individu gerookt heeft. Een 'pack' is 365 pakjes sigaretten. Details over hoe packyears berekend kunnen worden voor overige typen tabak kunnen gevonden worden op http://smokingpackyears.com. De definitie van een 'pack' kan vastgelegd worden in de Protocol sectie van dit archetype met het 'Pack definitie' data element.",
+        "adl14_code": "at0017"
+    },
+    "id20": {
+        "text": "Algemene opmerkingen",
+        "description": "Aanvullende opmerkingen over het roken van tabak die niet vastgelegd zijn in overige velden.",
+        "comment": "Bijvoorbeeld: gestopt met roken or minder gaan roken bij aanvang zwangerschap.",
+        "adl14_code": "at0019"
+    },
+    "id23": {
+        "text": "Laatst bijgewerkt",
+        "description": "De datum waarop deze Tabak rookgedrag samenvatting het laatst is bijgewerkt.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Typische gebruik (eenheden)",
+        "description": "Geschatte aantal genuttigde eenheden van dit type tabak.",
+        "comment": "Bijvoorbeeld: het aantal sigaretten of volle pijpen per dag of per week. Dit data element is redundant als er een waarde is vastgelegd in \"Typische gebruik (massa)\".",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Aantal stoppogingen",
+        "description": "Totaal aantal keren dat het individu heeft gepoogd om te stoppen met het roken van dit type tabak in deze episode.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Episode details",
+        "description": "Aanvullende gestructureerde details over deze episode van tabak roken.",
+        "adl14_code": "at0026"
+    },
+    "id30": {
+        "text": "Per type",
+        "description": "Details over het rookgedrag voor een bepaalde vorm van gerookte tabak.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Patroon",
+        "description": "Het typische patroon van het roken van dit type tabak.",
+        "adl14_code": "at0030"
+    },
+    "id44": {
+        "text": "Algemene beschrijving",
+        "description": "Verhalende samenvatting van een individu's algemene tabak rook patroon en geschiedenis.",
+        "comment": "Gebruik dit data element om een verhalende beschrijving van het tabakrookgedrag van dit individu vast te leggen of om ongestructureerde tabak rook informatie uit bestaande of legacy klinische systemen vast te leggen in een archetyped formaat.",
+        "adl14_code": "at0043"
+    },
+    "id53": {
+        "text": "Status",
+        "description": "Uitspraak over het huidige rookgedrag voor een bepaald type tabak.",
+        "adl14_code": "at0052"
+    },
+    "id54": {
+        "text": "Beschrijving",
+        "description": "Omschrijving over het rookgedrag van dit type tabak.",
+        "adl14_code": "at0053"
+    },
+    "at54": {
+        "text": "Sigaretten",
+        "description": "Ook bekend als machinaal vervaardigde sigaretten. Verwerkte tabak is verpakt in een cylinder van papier of een stof waarin geen tabak zit.",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Hand-gerolde sigaretten",
+        "description": "Ook bekend als \"shag\" of \"sjekkie\". Losse tabak wordt opgerold in een sigaretpapier (vloei).",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Sigaar",
+        "description": "Rol van tabak gerold in een tabaksblad of in een stof die tabak bevat.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Pijp",
+        "description": "Losse tabak geplaatst in een pijpkom.",
+        "adl14_code": "at0057"
+    },
+    "at59": {
+        "text": "Ex-roker",
+        "description": "Individu heeft in het verleden dit type tabak gerookt, maar is geen huidige roker van dit type tabak.",
+        "adl14_code": "at0059"
+    },
+    "at61": {
+        "text": "Huidige roker",
+        "description": "individu is een huidige roker van dit type tabak.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Waterpijp",
+        "description": "Tabak, vaak voorzien van een smaakstof, is verbrand en dan gekoeld door een bak water, en vervolgens geconsumeerd door een slang met een mondstuk.",
+        "adl14_code": "at0062"
+    },
+    "id65": {
+        "text": "Per episode",
+        "description": "Details over een discrete periode van rookactiviteit voor dit type tabak.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Typische gebruik (massa)",
+        "description": "Geschatte gewicht van de losse tabaksbladen die gerookt zijn.",
+        "comment": "Dit data element zal doorgaans gebruikt worden voor pijpen en hand-gerolde sigaretten en is redundant als er een waarde is vastgelegd in \"Typische gebruik (eenheden)\".",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Cigarillo's",
+        "description": "Ook bekend als 'spriet'. Korte en dunne sigaar.",
+        "adl14_code": "at0066"
+    },
+    "id70": {
+        "text": "Opmerking",
+        "description": "Aanvullende opmerkingen over het roken van dit type tabak, niet vastgelegd in overige velden.",
+        "adl14_code": "at0069"
+    },
+    "id72": {
+        "text": "Stopdatum definitie",
+        "description": "De toegepaste definitie van 'Stopdatum' data elementen gebruikt in dit archetype.",
+        "adl14_code": "at0071"
+    },
+    "id73": {
+        "text": "Pack definitie",
+        "description": "De definitie van de omvang van een 'pack' gebruikt als onderdeel van het algoritme voor het berekenen van 'packyears' data elementen gebruikt in dit archetype.",
+        "comment": "Definitie kan gespecificeerd worden per type tabak. Bijvoorbeeld, het aantal eenheden in een pakje voor sigaretten kan anders zijn dan voor sigaren; het gewicht van losse tabak in een pakje shag of pijp.",
+        "adl14_code": "at0072"
+    },
+    "id74": {
+        "text": "Uitbreiding",
+        "description": "Aanvullende informatie benodigd bij het vastleggen van lokale inhoud of om aan te sluiten bij andere referentiemodellen of formalismen.",
+        "comment": "Bijvoorbeeld: lokale eisen met betrekking tot de informatie of aanvullende metadata om aan te sluiten bij FHIR of CIMI equivalenten.",
+        "adl14_code": "at0073"
+    },
+    "id75": {
+        "text": "Totaal aantal packyears",
+        "description": "Schatting van de totale hoeveelheid gerookte tabak van alle typen.",
+        "comment": "De definitie van een 'pack' kan vastgelegd worden in het protocol van dit archetype met het 'Pack definitie' data element.",
+        "adl14_code": "at0074"
+    },
+    "id76": {
+        "text": "Huidige roker definitie",
+        "description": "De toegepaste definitie voor de 'Huidige roker' waarde in elk van de 'Status' data elementen gebruikt in dit archetype.",
+        "comment": "Definitie kan gespecificeerd worden per type tabak. Huidige roker definities lopen uiteen. Bijvoorbeeld: USA CDC hanteert 'roken gedurende de afgelopen maand' en het ministerie van gezondheid in Nieuw Zeeland gedurende 28 dagen.",
+        "adl14_code": "at0075"
+    },
+    "id77": {
+        "text": "Ex-roker definitie",
+        "description": "De toegepaste definitie van 'Ex-roker' voor elk van de 'Status' data elementen gebruikt in dit archetype.",
+        "comment": "Definitie kan gespecificeerd worden per type tabak. Ex-roker definities lopen uiteen. Bijvoorbeeld: het ministerie van gezondheid in Nieuw Zeeland hanteert 'niet gerookt in de afgelopen 28 dagen'.",
+        "adl14_code": "at0076"
+    },
+    "id78": {
+        "text": "Type details",
+        "description": "Aanvullende gestructureerde details over het type gerookte tabak.",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "Bidi's",
+        "description": "Ook bekend als Beedi's. Dunne, met de hand gerolde sigaretten gevuld met tabak en gerold in een blad. Vaak met een kleurrijk touwtje aan een of beide uiteinden. Ze kunnen voorzien zijn van een smaakstof, of niet.",
+        "adl14_code": "at0078"
+    },
+    "id80": {
+        "text": "Nooit gerookt definitie",
+        "description": "De toegepaste definitie van 'Nooit gerookt' in elk van de 'Status' data elementen gebruikt in dit archetype.",
+        "comment": "Definitie kan gespecificeerd worden per type tabak. Bijvoorbeeld: hoeft niet nul te zijn, maar minder dan een bepaalde hoeveelheid (in aantal of gewicht) gerookt gedurende een bepaalde tijdsinterval.",
+        "adl14_code": "at0079"
+    },
+    "id81": {
+        "text": "Dagelijks roken gestart",
+        "description": "De datum of gedeeltelijke datum waarop het individu begon dagelijks enige vorm van tabak te roken.",
+        "comment": "Kan een gedeeltelijke datum zijn, zoals een jaartal.",
+        "adl14_code": "at0080"
+    },
+    "id82": {
+        "text": "Episode label",
+        "description": "Identificatie van een episode van rookactiviteit - als een getal in een reeks of als een genoemde gebeurtenis.",
+        "comment": "Bijvoorbeeld: '2' als de tweede episode in een reeks van episodes; of 'zwangerschap van tweeling' indien de rookactiviteit beschreven wordt tijdens een gezondheidsgebeurtenis zoals een bepaalde zwangerschap.",
+        "adl14_code": "at0081"
+    },
+    "id83": {
+        "text": "Episode einddatum",
+        "description": "Datum waarop deze episode eindigde.",
+        "comment": "Kan een gedeeltelijke datum zijn, bijvoorbeeld een jaartal. Dit data veld zal leeg zijn als de episode nog voortduurt.",
+        "adl14_code": "at0082"
+    },
+    "at83": {
+        "text": "Dagelijks",
+        "description": "Dit type tabak wordt tenminste eenmaaldaags gerookt.",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Niet-dagelijks",
+        "description": "Dit type tabak wordt niet dagelijks gerookt.",
+        "adl14_code": "at0084"
+    },
+    "id86": {
+        "text": "Stoppoging definitie",
+        "description": "De toegepaste definitie van een Stoppoging voor het vaststellen van de waarde van het 'Aantal stoppogingen' data element gebruikt in dit archetype.",
+        "comment": "Bijvoorbeeld: 'gestopt met roken voor een dag of langer met de intentie om te stoppen'.",
+        "adl14_code": "at0085"
+    },
+    "id87": {
+        "text": "Algemene details",
+        "description": "Aanvullende gestructureerde details over het algemene tabak rookgedrag.",
+        "adl14_code": "at0086"
+    },
+    "id88": {
+        "text": "Episode opmerkingen",
+        "description": "Aanvullende omschrijving over tabak roken gedurende de periode, niet vastgelegd in overige velden.",
+        "adl14_code": "at0087"
+    },
+    "at88": {
+        "text": "Kretek's",
+        "description": "Sigaretten die een mengsel van tabak, kruidnagel en andere toevoegingen bevatten.",
+        "adl14_code": "at0088"
+    },
+    "id90": {
+        "text": "Algemene status",
+        "description": "Uitspraak over het huidige rookgedrag voor alle typen tabak.",
+        "adl14_code": "at0089"
+    },
+    "at91": {
+        "text": "Nooit gerookt",
+        "description": "Individu heeft dit type tabak nooit gerookt.",
+        "adl14_code": "at0091"
+    },
+    "id94": {
+        "text": "Totaal aantal jaren gerookt",
+        "description": "Het cumulatieve aantal jaren dat het individu tabak gerookt heeft.",
+        "comment": "Dit data element laat de hoeveelheid tabak buiten beschouwing. Dit element kan gebruikt worden om de 'Smoking index' te berekenen.",
+        "adl14_code": "at0093"
+    },
+    "id95": {
+        "text": "Smoking index",
+        "description": "Een indicatie van de totale hoeveelheid blootstelling aan het roken van tabak.",
+        "comment": "Deze waarde is vergelijkbaar met Packyears, maar gebasseerd op het aantal sigaretten, bidi's, etc. gerookt per dag in plaats van het aantal pakjes.",
+        "adl14_code": "at0094"
+    },
+    "id96": {
+        "text": "Type",
+        "description": "The type tabak gerookt door het individu.",
+        "adl14_code": "at0095"
+    },
+    "id97": {
+        "text": "*Status (en)",
+        "description": "",
+        "adl14_code": "at0096"
+    },
+    "at97": {
+        "text": "*Smoker (en)",
+        "description": "*The individual smoked during this episode. (en)",
+        "adl14_code": "at0097"
+    },
+    "at98": {
+        "text": "*Non-smoker (en)",
+        "description": "*The individual did not smoke during this episode. (en)",
+        "adl14_code": "at0098"
+    },
+    "ac9000": {
+        "text": "Algemene status (synthesised)",
+        "description": "Uitspraak over het huidige rookgedrag voor alle typen tabak. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Type (synthesised)",
+        "description": "The type tabak gerookt door het individu. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Status (synthesised)",
+        "description": "Uitspraak over het huidige rookgedrag voor een bepaald type tabak. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "*Status (en) (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Patroon (synthesised)",
+        "description": "Het typische patroon van het roken van dit type tabak. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "at9005": {
+        "text": "* Flow rate, mass (en)",
+        "description": "* Flow rate, mass (en)",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "* Mass (en)",
+        "description": "* Mass (en)",
+        "adl14_code": "at9006"
+    }
+}

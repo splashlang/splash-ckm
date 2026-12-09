@@ -1,0 +1,192 @@
+{
+    "id1": {
+        "text": "Imaging examination",
+        "description": "Clinical activity about performing an imaging examination.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Examination planned",
+        "description": "Imaging examination is planned.",
+        "adl14_code": "at0002"
+    },
+    "at2": {
+        "text": "Examination planned",
+        "description": "Imaging examination is planned.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Examination requested",
+        "description": "Imaging examination has been requested.",
+        "adl14_code": "at0003"
+    },
+    "at3": {
+        "text": "Examination requested",
+        "description": "Imaging examination has been requested.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Appointment scheduled",
+        "description": "Imaging examination appointment has been made.",
+        "adl14_code": "at0004"
+    },
+    "at4": {
+        "text": "Appointment scheduled",
+        "description": "Imaging examination appointment has been made.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Appointment rescheduled",
+        "description": "Appointment for imaging examination has been rescheduled.",
+        "adl14_code": "at0005"
+    },
+    "at5": {
+        "text": "Appointment rescheduled",
+        "description": "Appointment for imaging examination has been rescheduled.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Examination complete",
+        "description": "The imaging examination has been performed and all associated activities completed.",
+        "adl14_code": "at0007"
+    },
+    "at7": {
+        "text": "Examination complete",
+        "description": "The imaging examination has been performed and all associated activities completed.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Examination performed",
+        "description": "The examation was performed but related activities not completed.",
+        "adl14_code": "at0008"
+    },
+    "at8": {
+        "text": "Examination performed",
+        "description": "The examation was performed but related activities not completed.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Examination postponed",
+        "description": "The examination has been postponed.",
+        "adl14_code": "at0009"
+    },
+    "at9": {
+        "text": "Examination postponed",
+        "description": "The examination has been postponed.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Examination suspended",
+        "description": "The examination has been suspended.",
+        "adl14_code": "at0010"
+    },
+    "at10": {
+        "text": "Examination suspended",
+        "description": "The examination has been suspended.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Examination cancelled",
+        "description": "The planned examination has been cancelled prior to commencement.",
+        "adl14_code": "at0011"
+    },
+    "at11": {
+        "text": "Examination cancelled",
+        "description": "The planned examination has been cancelled prior to commencement.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Examination aborted",
+        "description": "The examination has been aborted.",
+        "adl14_code": "at0012"
+    },
+    "at12": {
+        "text": "Examination aborted",
+        "description": "The examination has been aborted.",
+        "adl14_code": "at0012"
+    },
+    "id15": {
+        "text": "Failed attempt",
+        "description": "The examation was commenced but not completed successfully.",
+        "adl14_code": "at0014"
+    },
+    "at14": {
+        "text": "Failed attempt",
+        "description": "The examation was commenced but not completed successfully.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Start date/time",
+        "description": "The start date and/or time for the procedure. This will indicate the scheduled date/time when recorded against the 'Appointment scheduled' care pathway step or the actual Start date/time in the 'Examination performed' step.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Examination name",
+        "description": "The name of the examination (to be) performed. Coding of the specific procedure with a terminology is preferred, where possible.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Description",
+        "description": "Narrative description about the activity or care pathway step for the identified examination, for example description about the performance and findings from the the examination, the failed attempt or the cancellation of the examination.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Reason",
+        "description": "Reason that the activity or care pathway step for the identified examination was carried out, for example, the reason for the cancellation or suspension of the examination.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Comment",
+        "description": "Additional narrative about the activity or care pathway step not captured in other fields.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Examination detail",
+        "description": "Structured information about the examination. Use to capture detailed, structured information about method & technique etc.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Anatomical location",
+        "description": "Structured information about the specific anatomical location of the examination.",
+        "adl14_code": "at0022"
+    },
+    "at9000": {
+        "text": "planned",
+        "description": "planned",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "postponed",
+        "description": "postponed",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "cancelled",
+        "description": "cancelled",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "scheduled",
+        "description": "scheduled",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "active",
+        "description": "active",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "suspended",
+        "description": "suspended",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "aborted",
+        "description": "aborted",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "complete",
+        "description": "complete",
+        "adl14_code": "at9007"
+    }
+}

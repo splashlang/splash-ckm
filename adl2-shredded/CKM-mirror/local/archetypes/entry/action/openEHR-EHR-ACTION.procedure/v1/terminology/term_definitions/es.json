@@ -1,0 +1,327 @@
+{
+    "id1": {
+        "text": "Procedimiento",
+        "description": "Actividad clínica llevada a cabo con fines de cribado, investigación, diagnóstico, curativos, terapéuticos, de evaluación o paliativos.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Nombre del procedimiento",
+        "description": "Identificación del procedimiento por su nombre.",
+        "comment": "*Coding of the 'Procedure name' with a terminology is recommended, if available. (en)",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Detalles del procedimiento",
+        "description": "Información estructurada sobre el procedimiento.",
+        "comment": "Se utiliza para recopilar información detallada y estructurada sobre la localización anatómica, el método y la técnica, el equipo utilizado, los dispositivos implantados, los resultados, los hallazgos, etc.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Procedimiento planificado",
+        "description": "Se planifica el procedimiento a llevar a cabo.",
+        "adl14_code": "at0004"
+    },
+    "at4": {
+        "text": "Procedimiento planificado",
+        "description": "Se planifica el procedimiento a llevar a cabo.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Comentarios",
+        "description": "*Additional narrative about the procedure or care pathway step not captured in other fields. (en)",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Complicación",
+        "description": "Detalles sobre cualquier complicación derivada del procedimiento.",
+        "comment": "*Use this data element to record simple terms or precoordinated complications. For example: Hematuria after a kidney biopsy, tissue irritation after insertion of intravenous catheter. If the requirements for recording complication are more complex then use of a specific CLUSTER archetype within the 'Procedure detail' SLOT in this archetype is advised and this data element becomes redundant. (en)",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Solicitud de procedimiento enviada",
+        "description": "Solicitud de procedimiento enviada.",
+        "adl14_code": "at0007"
+    },
+    "at7": {
+        "text": "Solicitud de procedimiento enviada",
+        "description": "Solicitud de procedimiento enviada.",
+        "adl14_code": "at0007"
+    },
+    "id15": {
+        "text": "Motivo",
+        "description": "Motivo por el que se llevó a cabo la actividad o etapa asistencial para el procedimiento identificado.",
+        "comment": "Por ejemplo: motivo de la cancelación o suspensión del procedimiento.",
+        "adl14_code": "at0014"
+    },
+    "id35": {
+        "text": "X - Procedimiento planificado",
+        "description": "Este apartado ha quedado obsoleto, ya que se asociaba incorrectamente con el estado \"inicial\". Utilice el nuevo apartado \"Procedimiento planificado\" (at0004), asociado correctamente con el estado \"planificado\".",
+        "comment": "(Obsoleto: Se planifica el procedimiento a llevar a cabo.)",
+        "adl14_code": "at0034"
+    },
+    "at34": {
+        "text": "X - Procedimiento planificado",
+        "description": "Este apartado ha quedado obsoleto, ya que se asociaba incorrectamente con el estado \"inicial\". Utilice el nuevo apartado \"Procedimiento planificado\" (at0004), asociado correctamente con el estado \"planificado\".",
+        "comment": "(Obsoleto: Se planifica el procedimiento a llevar a cabo.)",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "X - Solicitud de procedimiento enviada",
+        "description": "Este apartado ha quedado obsoleto, ya que se asociaba incorrectamente con el estado \"inicial\". Utilice el nuevo apartado \"Solicitud de procedimiento enviada\" (at0004), asociado correctamente con el estado \"planificado\".",
+        "comment": "(Obsoleto: Solicitud de procedimiento enviada.)",
+        "adl14_code": "at0035"
+    },
+    "at35": {
+        "text": "X - Solicitud de procedimiento enviada",
+        "description": "Este apartado ha quedado obsoleto, ya que se asociaba incorrectamente con el estado \"inicial\". Utilice el nuevo apartado \"Solicitud de procedimiento enviada\" (at0004), asociado correctamente con el estado \"planificado\".",
+        "comment": "(Obsoleto: Solicitud de procedimiento enviada.)",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Procedimiento programado",
+        "description": "Se ha programado el procedimiento.",
+        "adl14_code": "at0036"
+    },
+    "at36": {
+        "text": "Procedimiento programado",
+        "description": "Se ha programado el procedimiento.",
+        "adl14_code": "at0036"
+    },
+    "id39": {
+        "text": "Procedimiento pospuesto",
+        "description": "El procedimiento se ha pospuesto.",
+        "adl14_code": "at0038"
+    },
+    "at38": {
+        "text": "Procedimiento pospuesto",
+        "description": "El procedimiento se ha pospuesto.",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Procedimiento cancelado",
+        "description": "El procedimiento previsto se ha cancelado antes de comenzar.",
+        "adl14_code": "at0039"
+    },
+    "at39": {
+        "text": "Procedimiento cancelado",
+        "description": "El procedimiento previsto se ha cancelado antes de comenzar.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Procedimiento suspendido",
+        "description": "Se ha suspendido el procedimiento.",
+        "adl14_code": "at0040"
+    },
+    "at40": {
+        "text": "Procedimiento suspendido",
+        "description": "Se ha suspendido el procedimiento.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Procedimiento interrumpido",
+        "description": "Se ha interrumpido el procedimiento.",
+        "adl14_code": "at0041"
+    },
+    "at41": {
+        "text": "Procedimiento interrumpido",
+        "description": "Se ha interrumpido el procedimiento.",
+        "adl14_code": "at0041"
+    },
+    "id44": {
+        "text": "Procedimiento completado",
+        "description": "Se ha realizado el procedimiento y se han completado todas las actividades clínicas asociadas.",
+        "adl14_code": "at0043"
+    },
+    "at43": {
+        "text": "Procedimiento completado",
+        "description": "Se ha realizado el procedimiento y se han completado todas las actividades clínicas asociadas.",
+        "adl14_code": "at0043"
+    },
+    "id48": {
+        "text": "Procedimiento realizado",
+        "description": "El procedimiento, o subprocedimiento en un procedimiento multicomponente, se ha realizado.",
+        "adl14_code": "at0047"
+    },
+    "at47": {
+        "text": "Procedimiento realizado",
+        "description": "El procedimiento, o subprocedimiento en un procedimiento multicomponente, se ha realizado.",
+        "adl14_code": "at0047"
+    },
+    "id49": {
+        "text": "Resultado",
+        "description": "Resultado del procedimiento realizado.",
+        "comment": "*Coding of the 'Outcome' with a terminology is recommended, if available. (en)",
+        "adl14_code": "at0048"
+    },
+    "id50": {
+        "text": "Descripción",
+        "description": "Descripción narrativa sobre el procedimiento, según corresponda a la fase del proceso.",
+        "comment": "Por ejemplo: descripción de la realización y los resultados del procedimiento, el intento interrumpido o la cancelación del procedimiento.",
+        "adl14_code": "at0049"
+    },
+    "id55": {
+        "text": "Identificador de orden del solicitante",
+        "description": "El ID local asignado a la orden por el proveedor sanitario o la organización que solicita el servicio.",
+        "comment": "Equivalente al Placer Order Number en las especificaciones HL7 v2.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Solicitante",
+        "description": "Datos del profesional sanitario u organización que solicita el servicio.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "Identificador de orden del receptor",
+        "description": "El identificador asignado a la orden por el proveedor sanitario o la organización que recibe la solicitud de servicio. También se denomina Identificador de Orden de Cumplimentación.",
+        "comment": "Equivalente al Placer Order Number en las especificaciones HL7 v2.",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "Receptor",
+        "description": "Datos sobre el proveedor u organización sanitaria que recibe la solicitud de servicio.",
+        "adl14_code": "at0057"
+    },
+    "id59": {
+        "text": "Urgencia",
+        "description": "Urgencia del procedimiento.",
+        "comment": "*Coding of the 'Urgency' with a terminology is recommended, if available. (en)",
+        "adl14_code": "at0058"
+    },
+    "id61": {
+        "text": "*End datetime (en)",
+        "description": "*The date or datetime when the entire procedure, or the last component of a multicomponent procedure, was finished. (en)",
+        "comment": "Sólo para su uso en asociación con la etapa \"Procedimiento realizado\", y en situaciones en las que el procedimiento se repite en varias ocasiones antes de completarse, o hay varios componentes en todo el procedimiento. Puede ser el mismo que el atributo de tiempo RM de la etapa \"Procedimiento completado\".",
+        "adl14_code": "at0060"
+    },
+    "id62": {
+        "text": "Duración",
+        "description": "Cantidad total de tiempo empleado en completar el procedimiento, que puede incluir el tiempo empleado durante la fase activa del procedimiento más el tiempo durante el cual el procedimiento estuvo suspendido.",
+        "comment": "Sólo para su uso en asociación con la etapa \"Procedimiento completado\".",
+        "adl14_code": "at0061"
+    },
+    "id63": {
+        "text": "Multimedia",
+        "description": "Representación multimedia del procedimiento realizado.",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "Zona corporal",
+        "description": "Identificación de la zona del cuerpo para el procedimiento.",
+        "comment": "Las ocurrencias de este elemento de datos son ilimitadas para permitir escenarios clínicos como la extirpación de múltiples lesiones cutáneas en diferentes lugares, pero donde todos los demás atributos son idénticos. Utilice este elemento de datos para registrar términos sencillos o localizaciones anatómicas precoordinadas. Si los requisitos para registrar la localización anatómica se determinan en tiempo de ejecución por la aplicación o requieren un modelado más complejo, como localizaciones relativas, utilice CLUSTER.anatomical_location o CLUSTER.relative_location en el SLOT \"Detalles del procedimiento\" de este arquetipo. Si la localización anatómica se incluye en el \"Nombre del procedimiento\" mediante códigos precoordinados, este elemento de datos será redundante.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "Ampliación",
+        "description": "*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)",
+        "comment": "*For example: local information requirements; or additional metadata to align with FHIR. (en)",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Método",
+        "description": "Identificación del método o técnica específicos para el procedimiento.",
+        "comment": "Utilice este elemento de datos para registrar términos sencillos o una descripción narrativa. Si los requisitos para registrar el método requieren una modelización más compleja, ésta puede representarse mediante arquetipos adicionales dentro del SLOT \"Detalle del procedimiento\", de este arquetipo. Si el método se incluye en el \"Nombre del procedimiento\" mediante códigos precoordinados, este elemento de datos será redundante.",
+        "adl14_code": "at0065"
+    },
+    "id67": {
+        "text": "*Scheduled datetime (en)",
+        "description": "*The date or datetime on which the procedure is intended to be performed. (en)",
+        "comment": "Sólo para su uso en asociación con la etapa \"Procedimiento programado\".",
+        "adl14_code": "at0066"
+    },
+    "id68": {
+        "text": "Tipo de procedimiento",
+        "description": "Tipo de procedimiento.",
+        "comment": "Este elemento de datos puede utilizarse para dar soporte a la organización dentro de la interfaz de usuario.",
+        "adl14_code": "at0067"
+    },
+    "id69": {
+        "text": "Procedimiento iniciado",
+        "description": "El procedimiento, o subprocedimiento en un procedimiento multicomponente, se ha iniciado.",
+        "adl14_code": "at0068"
+    },
+    "at68": {
+        "text": "Procedimiento iniciado",
+        "description": "El procedimiento, o subprocedimiento en un procedimiento multicomponente, se ha iniciado.",
+        "adl14_code": "at0068"
+    },
+    "id70": {
+        "text": "Dificultades del procedimiento",
+        "description": "Dificultades o problemas encontrados durante la realización del procedimiento.",
+        "comment": "Ejemplos: El paciente estaba agitado, vaciado insuficiente del estómago antes de la gastroscopia, un tumor en las vías biliares impedía el paso del endoscopio.",
+        "adl14_code": "at0069"
+    },
+    "id71": {
+        "text": "Indicación",
+        "description": "El motivo, clínico o relacionado con el proceso, del procedimiento.",
+        "comment": "*For example: 'Failed bowel preparation' or 'Bowel cancer screening'. Coding of the 'Indication' with a terminology is recommended, if available.  This data element allows multiple occurrences to enable the user to record multiple responses, if required. (en)",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Impacto",
+        "description": "Evaluación global del impacto o relevancia de un procedimiento o su resultado para un paciente concreto.",
+        "comment": "El mismo procedimiento, con la misma gravedad o resultado, puede tener un impacto diferente en cada paciente. Este factor de relevancia implica ajustar el impacto general de ese procedimiento o de su resultado, según las características del paciente.\r\nPor ejemplo: Dos pacientes se han sometido al mismo procedimiento con el mismo resultado. Reparación mediante osteosíntesis de quinto dedo de mano no dominante. \r\n\r\nUno es una jardinero o un peon de obra; el otro, un pianista.\r\nEl impacto de ese procedimiento en el pianista es MAYOR (baja laboral mas larga, necesidad de rehabilitación funcional completa para ajustar a altos requerimientos de motricidad fina en actividad laboral ).\r\nEste elemento está destinado a permitir múltiples tipos de impacto, incluidos pero no limitado a: tratamiento clínico, funcionamiento en el hogar o vida laboral.",
+        "adl14_code": "at0071"
+    },
+    "id73": {
+        "text": "*Intent (en)",
+        "description": "*The intended outcome of the procedure. (en)",
+        "comment": "*For example: An operation with curative intent may be planned, while during the operation it is discovered that curative treatment is not possible and the operation is carried out with a palliative intent instead. Coding of the 'Intent' with a terminology is recommended, if available. This data element allows multiple occurrences to enable the user to record multiple responses, if required. (en)",
+        "adl14_code": "at0072"
+    },
+    "id74": {
+        "text": "*Start datetime (en)",
+        "description": "*The date or datetime when the entire procedure, or the first component of a multicomponent procedure, was first started. (en)",
+        "comment": "*For example: the knife to skin time. Only for use in association with the 'Procedure performed', 'Procedure suspended', 'Procedure aborted' or 'Procedure completed' pathway steps. This may be the same as the RM 'time' attribute for the 'Procedure commenced' pathway step. (en)",
+        "adl14_code": "at0073"
+    },
+    "id75": {
+        "text": "*Pathway step duration (en)",
+        "description": "*The duration of time between the start of the most recent pathway step for this procedure and the start of the current pathway step. (en)",
+        "adl14_code": "at0074"
+    },
+    "at9000": {
+        "text": "planificado",
+        "description": "planificado",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "inicial",
+        "description": "inicial",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "postpuesto",
+        "description": "postpuesto",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "cancelado",
+        "description": "cancelado",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "coordinado",
+        "description": "coordinado",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "activo",
+        "description": "activo",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "suspendido",
+        "description": "suspendido",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "abortado",
+        "description": "abortado",
+        "adl14_code": "at9007"
+    },
+    "at9008": {
+        "text": "completo",
+        "description": "completo",
+        "adl14_code": "at9008"
+    }
+}

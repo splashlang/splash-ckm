@@ -1,0 +1,377 @@
+{
+    "id1": {
+        "text": "Forsøkssammendrag ved assistert befruktning",
+        "description": "Sammendrag og persistent informasjon om et enkelt behandlingsforsøk ved assistert befruktning.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Forsøksnummer",
+        "description": "Rekkefølgenummer av forsøk i en behandlingsrekke.",
+        "comment": "Eksempelvis '2' for andre behandlingsforsøk.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Forsøksidentifikator",
+        "description": "Virksomhetens interne identifikator for behandlingsforsøket.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Startdato",
+        "description": "Startdato for behandlingsforsøk.",
+        "comment": "For eksempel dato, eller dato og tid da ovarialstimulering eller monitorering ble startet med sikte på behandling.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Beskrivelse",
+        "description": "Fritekstlig beskrivelse om behandlingsforsøket.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Behandlingsformål",
+        "description": "Formål med oppstart av behandlingsforsøket.",
+        "comment": "For eksempel \"Behandling av infertilitet\", \"Fertilitetsbevarende behandling\", \"Donasjon av kjønnsceller\", \"Forebygge overføring av smittsom sykdom\", \"Forebygging av overføring av genetisk sykdom\". Dette dataelementet er satt til å kunne gjentas, for å tillate at flere enn ett behandlingsformål kan registreres.",
+        "adl14_code": "at0006"
+    },
+    "id13": {
+        "text": "Behandlingsaktiviteter",
+        "description": "Aktivitet eller behandling utført under forsøket.",
+        "comment": "Dataelementet har flere forekomster for å kunne registrere flere behandlingsaktiviteter.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Intrauterin inseminasjon",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Konvensjonell in vitro inseminasjon",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Intracytoplasmatisk spermie mikroinjeksjon (ICSI)",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Frosset-tint embryotransfer",
+        "description": "",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Kirurgisk uthenting av sæd",
+        "description": "",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Preimplantasjonstest (PGT)",
+        "description": "",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Egguttak",
+        "description": "",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Embryotransfer",
+        "description": "",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Mottatt donasjon",
+        "description": "Type celler eller vev donert til individet som ledd i behandlingsforsøk.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Ingen",
+        "description": "",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Sædceller",
+        "description": "Donerte sædceller ble brukt i behandlingsforsøket.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Eggdonasjon",
+        "description": "Donerte oocytter ble brukt i behandlingsforsøket.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Embryodonasjon",
+        "description": "Donerte embryo ble brukt i behandlingsforsøket.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Hormonprotokoll",
+        "description": "Identifisering av hormonprotokoll brukt under behandlingsforsøket.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Naturlig syklus",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Modifisert naturlig syklus",
+        "description": "",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Hormonsubstitusjon",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Mild stimulering",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Langvarig GnRH agonist, standard stimuleringsprotokoll",
+        "description": "",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Flare-up GnRH agonist, standard stimuleringsprotokoll",
+        "description": "",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "GnRH antagonist, standard stimuleringsprotokoll",
+        "description": "",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Utfall av forsøk",
+        "description": "Utfall av behandlingsforsøk.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Embryotransfer gjennomført",
+        "description": "",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Kansellert før egguttak",
+        "description": "",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Kansellert etter egguttak",
+        "description": "",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Alle embryo frosset",
+        "description": "",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "Alle oocytter frosset",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Oocytter donert",
+        "description": "",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Ingen embryo er egnet for embryotransfer",
+        "description": "",
+        "adl14_code": "at0041"
+    },
+    "id43": {
+        "text": "Antall oocytter ved egguttak",
+        "description": "",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "Antall modne (M2) oocytter ved egguttak",
+        "description": "Antall oocytter ved egguttak i metafase 2 av den meiotiske celledelingen.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Antall oocytter til befruktning",
+        "description": "Antall oocytter som ble forsøkt befruktet ved vanlig in vitro inseminasjon (IVF) eller ved intracytoplasmatisk spermie mikroinjeksjon (ICSI).",
+        "adl14_code": "at0044"
+    },
+    "id46": {
+        "text": "Antall embryotransfer",
+        "description": "Antall embryo tilbakeført.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Kvalitet av tilbakeført embryo",
+        "description": "Fritekstlig beskrivelse av kvalitet av embryo som ble tilbakeført under behandlingsforsøket.",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "Antall nedfrossede embryo",
+        "description": "Antall kryokonserverte embryo.",
+        "adl14_code": "at0047"
+    },
+    "id49": {
+        "text": "Antall nedfrossede oocytter",
+        "description": "Antall kryokonserverte oocytter.",
+        "adl14_code": "at0048"
+    },
+    "id50": {
+        "text": "Antall tinte embryo",
+        "description": "Antall embryo som ble tint.",
+        "adl14_code": "at0049"
+    },
+    "id51": {
+        "text": "Opptining overlevelse",
+        "description": "Antall embryo som overlevde opptiningen.",
+        "adl14_code": "at0050"
+    },
+    "id52": {
+        "text": "Antall embryo biopsiert",
+        "description": "Antall embryo som har gjennomgått biopsi ved preimplantasjonstest (PGT).",
+        "adl14_code": "at0051"
+    },
+    "id53": {
+        "text": "Biopsi overlevelse",
+        "description": "Antall embryo som overlevde biopsi ved preimplantasjonstest (PGT).",
+        "adl14_code": "at0052"
+    },
+    "id54": {
+        "text": "Antall levende fostre",
+        "description": "Antall fostre med hjerteaktivitet ved åtte ukers ultralydundersøkelse.",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "Utfall av svangerskapstest",
+        "description": "Utfall av svangerskapstest med humant koriongonadotropin (hCG).",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Positiv",
+        "description": "Positiv svangerskapstest etter forsøket.",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Negativ",
+        "description": "Negativ svangerskapstest etter forsøket.",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "Komplikasjoner",
+        "description": "Detaljer om en eller flere komplikasjoner som følge av behandling eller aktiviteter under assistert befruktning.",
+        "adl14_code": "at0057"
+    },
+    "id59": {
+        "text": "Tilstand",
+        "description": "Navn for behandlingskomplikasjon.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Mild overstimuleringssyndrom",
+        "description": "",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Moderat overstimuleringssyndrom",
+        "description": "",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Alvorlig overstimuleringssyndrom",
+        "description": "",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Infeksjon",
+        "description": "",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Blødning",
+        "description": "",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Trombose",
+        "description": "",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Beskrivelse",
+        "description": "Fritekstlig beskrivelse om komplikasjonen.",
+        "adl14_code": "at0065"
+    },
+    "id67": {
+        "text": "Dato for oppstart",
+        "description": "Dato for komplikasjonenes oppstart.",
+        "adl14_code": "at0066"
+    },
+    "id68": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om behandlingsforsøket, som ikke dekkes av andre elementer.",
+        "adl14_code": "at0067"
+    },
+    "id70": {
+        "text": "Sist oppdatert",
+        "description": "Dato når behandlingssammendraget sist ble oppdatert.",
+        "adl14_code": "at0069"
+    },
+    "id71": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som er nødvendig for å sammenstille med andre referansemodeller/formalismer.",
+        "comment": "F.eks. lokale informasjonskrav eller ekstra metadata for å samsvare med FHIR.",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Antall 2PN zygoter",
+        "description": "Antall zygoter med to synlige forkjerner.",
+        "adl14_code": "at0071"
+    },
+    "id73": {
+        "text": "Kumulativ gonadotropindose",
+        "description": "Total dose gonadotropin gitt for ovarialstimulering under behandlingsforsøket.",
+        "adl14_code": "at0072"
+    },
+    "id74": {
+        "text": "Varighet for gonadotropinstimulering",
+        "description": "Antall dager for gonadotropinstimulering under behandlingsforsøket.",
+        "adl14_code": "at0073"
+    },
+    "id75": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere detaljer om den assisterte reproduksjonsbehandlingen.",
+        "adl14_code": "at0074"
+    },
+    "ac9000": {
+        "text": "Behandlingsaktiviteter (synthesised)",
+        "description": "Aktivitet eller behandling utført under forsøket. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Mottatt donasjon (synthesised)",
+        "description": "Type celler eller vev donert til individet som ledd i behandlingsforsøk. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Hormonprotokoll (synthesised)",
+        "description": "Identifisering av hormonprotokoll brukt under behandlingsforsøket. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Utfall av forsøk (synthesised)",
+        "description": "Utfall av behandlingsforsøk. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Utfall av svangerskapstest (synthesised)",
+        "description": "Utfall av svangerskapstest med humant koriongonadotropin (hCG). (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "Tilstand (synthesised)",
+        "description": "Navn for behandlingskomplikasjon. (synthesised)",
+        "adl14_code": "ac9005"
+    }
+}

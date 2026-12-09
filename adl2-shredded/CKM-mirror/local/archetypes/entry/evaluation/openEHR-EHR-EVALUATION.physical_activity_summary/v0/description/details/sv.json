@@ -1,0 +1,12 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Att registrera en sammanfattning av en individs typiska fysiska aktivitet.",
+    "use": "Används för att registrera en sammanfattning av typiska eller vanliga, fysiska aktiviteter hos barn eller vuxna.\r\n\r\nObservera: Det finns viss uppenbar överlapp mellan dataelementet \"Fysisk aktivitetsnivå (PAL)\" i denna arketyp och dataelementet \"Fysisk aktivitetskategori\" i OBSERVATION.physical_activity archetype - de använder båda samma värdeuppsättning. Använd den här arketypen när du registrerar den typiska aktiviteten som summativt uttalande, men om avsikt är att registrera kategorin vid en viss tidpunkt eller under en viss tidsperiod, använd sedan motsvarande datapunkt i OBSERVATION.physical_activity.",
+    "misuse": "Ska inte användas för att registrera aktuell fysisk aktivitet vid en viss tidpunkt eller under en viss tidsperiod - använd då istället OBSERVATION.physical_activity.",
+    "keywords": [
+        "aktivitet",
+        "träning",
+        "fysisk",
+        "kondition"
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record one or more intraocular pressure measurements as part of a single assessment.",
+    "use": "Use to record one or more intraocular pressure measurements as part of a single assessment, including contextual factors. \r\n\r\nMeasurements are recorded as separate events for each eye. Where test conditions differ, each measurement under a distinct set of conditions is recorded as an additional event. Where measurements are performed at different times within the same assessment, each time-point is also recorded as a separate event.\r\n\r\nFor an IOP assessment, at least one of the following should be recorded: 'Pressure' or 'Palpation finding' or 'Inspection finding' or 'Examination not done'.\r\n\r\nWhere the 'Corrected pressure' element is populated, the uncorrected 'Pressure' element should also be populated.\r\n\r\nWhere a tonometry device is used, it is encouraged to populate the 'Device Name' element in the 'Tonometer details' SLOT. This is especially important for tonometry devices where the device name is considered clinically meaningful beyond the information included in the 'Tonometry Type' element. Examples include the ORA® or Corvis ST® devices. \r\n\r\nWhere the intraocular pressure is measured by the patient themselves, the RM: provider attribute should be set to PARTY_SELF. \r\n\r\nThe CLUSTER.exclusion_exam archetype can be nested within the 'Test not done' SLOT to optionally record that the intraocular pressure was not performed.",
+    "keywords": [
+        "IOP",
+        "tonometry",
+        "glaucoma",
+        "eye",
+        "pressure",
+        "tension",
+        "ocular",
+        "GAT",
+        "intraocular",
+        "hypertension",
+        "hypotony",
+        "applanation",
+        "NCT"
+    ]
+}

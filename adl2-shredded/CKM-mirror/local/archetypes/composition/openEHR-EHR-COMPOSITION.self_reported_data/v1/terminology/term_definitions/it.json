@@ -1,0 +1,29 @@
+{
+    "id1": {
+        "text": "Dati auto-riportati",
+        "description": "Contenitore generico per informazioni fornite da un individuo.",
+        "adl14_code": "at0000"
+    },
+    "id5": {
+        "text": "Estensione",
+        "description": "Informazioni aggiuntive richieste per registrare contenuti locali o per allinearsi ad altri modelli/formalismi di riferimento.",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR.(en)",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Dispositivo",
+        "description": "Per registrare il dispositivo utilizzato per riportare i dati.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Fonte di informazione",
+        "description": "Riguarda uno o più tipi di fonte delle informazioni contenute nel referto.",
+        "comment": "*This data element may be used when the Information source is different to the author or composer. For example: 'parent'; or 'carer'.(en)",
+        "adl14_code": "at0006"
+    },
+    "at9000": {
+        "text": "* event (en)",
+        "description": "* event (en)",
+        "adl14_code": "at9000"
+    }
+}

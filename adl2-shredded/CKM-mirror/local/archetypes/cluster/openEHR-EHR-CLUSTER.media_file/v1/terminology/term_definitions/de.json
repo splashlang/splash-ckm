@@ -1,0 +1,55 @@
+{
+    "id1": {
+        "text": "Mediendatei",
+        "description": "Eine Mediendatei mit zugehörigen Metadaten, die im Rahmen des Gesundheitsprozesses erworben oder verwendet wird.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Inhalt",
+        "description": "Digitale Repräsentation der Mediendatei.",
+        "comment": "*If the file is stored locally, the actual content will be captured and stored using the Multimedia data type. For example: RTF or PDF for a document; JPG for an image; MP4 for a video; or WAV for an audio file. Full list of available media types: https://specifications.openehr.org/releases/TERM/latest/SupportTerminology.html#_media_types.  If the file is stored at a location outside of the health record, the detailed path to the file is captured using the URI attribute in the Multimedia data type. The Multimedia data type has many RM attributes such as the size of file and URI to an external source - see https://specifications.openehr.org/releases/RM/latest/data_types.html#_dv_multimedia_class. (en)",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Inhalt",
+        "description": "Beschreibender Name oder Titel für die Mediendatei.",
+        "comment": "Eine Beschreibung des Inhalts der Mediendatei. Verwenden Sie, falls verfügbar, eine vereinbarte standardisierte Namenskonvention. Zum Beispiel: „Verbrennung der rechten Hand Nr. 1“ oder „Videosprechstunde Kardiologie am 2. Mai“.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Erstellt",
+        "description": "Datum/Uhrzeit, Teildatum oder Zeitraum, in dem die Mediendatei generiert oder verfasst wurde.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Beschreibung",
+        "description": "Kurze Beschreibung der Mediendatei.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Information zu der Mediendatei, die nicht in anderen Feldern erfasst wurde.",
+        "adl14_code": "at0007"
+    },
+    "id11": {
+        "text": "Identifikator",
+        "description": "Eindeutige ID für die Mediendatei.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Quellgerät",
+        "description": "Informationen zu dem Gerät, mit dem die Mediendatei generiert oder erzeugt wurde.",
+        "comment": "Zum Beispiel: Die Kamera, mit der ein Bild aufgenommen wurde.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Urheber",
+        "description": "Informationen zu der Person oder Organisation, die die Mediendatei generiert oder verfasst hat.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Zusätzliche Informationen",
+        "description": "Zusätzliche strukturierte Details zur Mediendatei.",
+        "adl14_code": "at0013"
+    }
+}

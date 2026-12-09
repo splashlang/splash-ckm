@@ -1,0 +1,119 @@
+{
+    "id1": {
+        "text": "*Medical device details(en)",
+        "description": "*Specific details that relate to asset management for any medical device that is designed for more than a single use.(en)",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "*Organisation identifier(en)",
+        "description": "*Organisation identifier for device.(en)",
+        "comment": "*May be a text string or an IEEE EUI-64 identifier.(en)",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "*Manufacturer model name(en)",
+        "description": "*HL7 CDA compatible representation of device manufacture details.(en)",
+        "comment": "*May be a simple string or contain simple markup e.g. for Continua PHMR reports:\r\n\"Pulse Master 2000||584216|69854|2.1|1.1|1.0|\"\r\nrepesenting Model, Unspecified, SerialNumber, PartNumber, HardwareRevision, SoftwareRevision, ProtocolRevision, and ProdSpecGMDN.(en)",
+        "adl14_code": "at0002"
+    },
+    "id8": {
+        "text": "رقم الجزء",
+        "description": "رقم الجزء الخاص بالجهيزة",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "مراجعة الأجزاء الصلبة",
+        "description": "رقم مراجعة الأجزاء الصلبة",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "رقم البروتوكول",
+        "description": "رقم مراجعة البروتوكول",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "تكرار أخذ العينة",
+        "description": "حدود تكرار أخذ العينة للجهيزة",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "المدى",
+        "description": "حدود مدى الجهيزة",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "الدقة",
+        "description": "حدود دقة الجهيزة",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "المَيْز",
+        "description": "حدود المَيْز لدى الجهيزة",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "الحالة التنظيمية",
+        "description": "ما إذا كانت الجهيزة منظمة أو غير ذلك",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "تاريخ آخر مرة للاستخدام",
+        "description": "التاريخ الذي تم فيه آخر مرة من الاستخدام",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "تاريخ آخر مرة للتعيير",
+        "description": "التاريخ الذي تم فيه آخر مرة من التعيير",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "تم الاستخدام بواسطة...",
+        "description": "تفاصيل الوكيل الذي قام بإجراء الاستخدام",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "المعادلات",
+        "description": "تفاصيل حول المعادلات الرياضية أو الخُوارزميات التي تم استخدامها بواسطة الجهيزة من أجل توليد النتائج أو المُخْرَجات",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "اسم المعادلة الرياضية",
+        "description": "عنصر البيانات الذي يتم حسابه أو اشتقاقه",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "المعادلة الرياضية",
+        "description": "المعادلة الريضاية التي يتم استخدامها لحساب أو اشتقاق المجال المحسوب",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "تاريخ آخر مرة للتنظيف/التعقيم",
+        "description": "التاريخ الذي تم فيه آخر مرة للتنظيف أو التعقيم",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "*Owner(en)",
+        "description": "*Organisation responsible for the medical device.(en)",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "*Location(en)",
+        "description": "*Physical location where device is kept.(en)",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "*Network address(en)",
+        "description": "*Network address to contact the device.(en)",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "*Contact(en)",
+        "description": "*Details for human/organisation support for the medical device.(en)",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local context or to align with other reference models/formalisms.(en)",
+        "adl14_code": "at0027"
+    }
+}

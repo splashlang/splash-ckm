@@ -1,0 +1,70 @@
+{
+    "id1": {
+        "text": "Altura/Longitud",
+        "description": "Altura, o longitud del cuerpo, medida desde la coronilla hasta la planta de los pies.",
+        "comment": "La altura es medida cuando el paciente se encuentra en posición de pie y la longitud en posición reclinada.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Cualquier evento",
+        "description": "Evento predeterminado y no especificado de un momento dado específico o intervalo que se puede definir explícitamente en una plantilla o en tiempo de ejecución.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Altura/Longitud",
+        "description": "La longitud del cuerpo desde la coronilla hasta la planta de los pies.",
+        "adl14_code": "at0004"
+    },
+    "id12": {
+        "text": "Dispositivo",
+        "description": "Descripción del dispositivo utilizado para medir la altura o la longitud del cuerpo.",
+        "adl14_code": "at0011"
+    },
+    "id15": {
+        "text": "Posición",
+        "description": "Posición del paciente cuando se toma la medida.",
+        "adl14_code": "at0014"
+    },
+    "at16": {
+        "text": "De pie",
+        "description": "La altura es medida de pie con los pies en el suelo y distribuyendo los pies equitativamente, los talones juntos, y los dos glúteos, conjuntamente con los talones, en contacto con una superficie vertical en la parte de detrás.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Comentario",
+        "description": "Información adicional sobre la medida, no recogida en otros campos.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Factores de confusión",
+        "description": "Información adicional sobre cualquier problema o factor que pueda afectar en la medición.",
+        "comment": "Por ejemplo: registro de una amputación.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Tumbado",
+        "description": "La longitud es medida en una posición totalmente tumbada, posición reclinada con la pelvis plana, las piernas estiradas y los pies flexionados.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Nacimiento",
+        "description": "Generalmente, la primera medición de la longitud, registrada poco después del nacimiento. Este evento únicamente se hará servir una vez por registro médico.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Extensión",
+        "description": "Información adicional necesaria para recoger el contenido local o alinearse con otros modelos/formalismos de referencia.",
+        "comment": "Por ejemplo: requisitos locales de información o metadatos adicionales para alinearse con equivalentes de FHIR o CIMI.",
+        "adl14_code": "at0022"
+    },
+    "at9000": {
+        "text": "Longitud",
+        "description": "Longitud",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Posición (synthesised)",
+        "description": "Posición del paciente cuando se toma la medida. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

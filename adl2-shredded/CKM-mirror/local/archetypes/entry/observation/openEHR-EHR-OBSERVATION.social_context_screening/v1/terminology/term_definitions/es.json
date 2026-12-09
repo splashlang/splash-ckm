@@ -1,0 +1,107 @@
+{
+    "id1": {
+        "text": "Cuestionario de cribado del contexto social",
+        "description": "Serie de preguntas y respuestas asociadas que se utilizan para investigar el entorno social y la situación social que pueden afectar la salud y el bienestar del individuo, especialmente para identificar posibles problemas o riesgos.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Cualquier evento",
+        "description": "Evento predeterminado, de punto en el tiempo o intervalo no especificado, que puede definirse explícitamente en una plantilla o en tiempo de ejecución.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Contexto",
+        "description": "Identificación de una circunstancia, problema o preocupación social específica relevante para el cuestionario o agrupación de las mismas, por su nombre.",
+        "comment": "Este elemento ofrece la opción de texto libre y codificado. Se prevé que la lista de valores codificados aumente a medida que se identifiquen los requisitos. Se prefiere codificar el «Contexto» con una terminología, siempre que sea posible; por ejemplo, términos relevantes dentro de la jerarquía de búsqueda de contexto social en SNOMED CT (SCTID: 108329005). También se puede usar como texto libre, por ejemplo, «Aislamiento social», «Discriminación» o «Estrés de minorías».",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "¿Presencia?",
+        "description": "¿Ha tenido experiencia con el 'Contexto' especificado?",
+        "comment": "En una plantilla, el elemento de datos normalmente se renombraría según la pregunta específica formulada. El conjunto de valores propuesto puede adaptarse para uso local mediante los tipos de datos DV_TEXT o DV_BOOLEAN para cada caso de uso específico.",
+        "adl14_code": "at0005"
+    },
+    "id22": {
+        "text": "Extensión",
+        "description": "Se requiere información adicional para ampliar el modelo con contenido local o para alinearlo con otros modelos de referencia o formalismos.",
+        "comment": "Por ejemplo: requisitos de información local; o metadatos adicionales para alinearse con FHIR.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Contexto social específico",
+        "description": "Detalles sobre un contexto o tema social específico, o una agrupación de ellos, relevantes para el propósito del cribado.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Si",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Comentario",
+        "description": "Narrativa adicional sobre el contexto social específico, no captada en otros campos.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Detalles adicionales",
+        "description": "Detalles adicionales o preguntas sobre el contexto social específico.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Desconocido",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "id35": {
+        "text": "Propósito del cribado",
+        "description": "El contexto o motivo del cribado.",
+        "comment": "Este elemento de datos proporciona contexto para la recopilación de datos de los grupos de preguntas y respuestas cuando se consulten posteriormente. No se espera que este elemento de datos se exponga al individuo, sino que solo se almacene en los datos. Por ejemplo: la evaluación previa al ingreso o el nombre del cuestionario actual.",
+        "adl14_code": "at0034"
+    },
+    "id45": {
+        "text": "Detalles adicionales",
+        "description": "Narrativa adicional sobre el contexto social del cribado, no captada en otros campos.",
+        "adl14_code": "at0044"
+    },
+    "at48": {
+        "text": "Sin hogar",
+        "description": "El individuo no tiene un lugar estable donde vivir.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Necesidad de intérprete",
+        "description": "La persona necesita ayuda con la traducción del idioma.",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "Dudoso",
+        "description": "",
+        "adl14_code": "at0050"
+    },
+    "id52": {
+        "text": "Tiempo",
+        "description": "Indicación de tiempo relacionado con el 'Contexto' especificado.",
+        "comment": "El elemento de datos \"Tiempo\" se ha modelado deliberadamente de forma flexible para facilitar su uso en cuestionarios para capturar información temporal relacionada con el contexto social. La semántica específica y prevista puede aclararse con más detalle en una plantilla. Por ejemplo: la fecha y/o hora de inicio o fin; la edad de la persona al inicio; o el tiempo transcurrido desde que el contexto social tuvo un impacto. Una fecha parcial es válida, utilizando el tipo de dato DV_DATE_TIME, para registrar solo un año.",
+        "adl14_code": "at0051"
+    },
+    "id53": {
+        "text": "Comentario general",
+        "description": "Narrativa adicional sobre el cribado para cualquier contexto social, no captada en otros campos.",
+        "adl14_code": "at0052"
+    },
+    "ac9000": {
+        "text": "Contexto (synthesised)",
+        "description": "Identificación de una circunstancia, problema o preocupación social específica relevante para el cuestionario o agrupación de las mismas, por su nombre. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "¿Presencia? (synthesised)",
+        "description": "¿Ha tenido experiencia con el 'Contexto' especificado? (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

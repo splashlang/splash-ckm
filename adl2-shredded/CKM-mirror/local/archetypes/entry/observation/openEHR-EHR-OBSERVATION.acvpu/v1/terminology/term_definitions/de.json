@@ -1,0 +1,54 @@
+{
+    "id1": {
+        "text": "ACVPU-Skala",
+        "description": "Einfache Skala, die als Teil einer Bewertung verwendet wird, um den Grad des Bewusstseins einer Person zu messen und aufzuzeichnen.",
+        "comment": "ACVPU ist ein Akronym für \"Alert\", \"Confusion\", \"Voice\", \"Pain\", \"Unresponsive\".",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Jedes Ereignis zu einem beliebigen Zeitpunkt",
+        "description": "Standardmäßiges, nicht spezifiziertes Ereignis zu einem bestimmten Zeitpunkt, das in einem Template oder zur Laufzeit explizit definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "ACVPU",
+        "description": "Die Bewertung des Bewusstseinsniveaus des Patienten.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Alert",
+        "description": "Vollständig wach. Spontanes Öffnen der Augen, reagiert auf die Stimme und hat eine motorische Funktion.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Stimme",
+        "description": "Jede verbale, motorische oder Augenreaktion auf einen Stimmreiz.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Schmerzen",
+        "description": "Jede verbale, motorische oder Augenreaktion auf einen Schmerzreiz.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Nicht ansprechbar",
+        "description": "Keine Reaktion auf Stimme oder Schmerzreiz.",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen, die zur Erfassung lokaler Inhalte oder zur Anpassung an andere Referenzmodelle/Formalismen erforderlich sind.",
+        "comment": "z.B. Lokale Informationsanforderungen oder zusätzliche Metadaten zur Anpassung an FHIR- oder CIMI-Äquivalente.",
+        "adl14_code": "at0011"
+    },
+    "at15": {
+        "text": "Verwirrtheit",
+        "description": "Ein neuer Krankheitsbeginn oder eine sich verschlimmernde Verwirrtheit, ein Delirium oder eine andere veränderte Mentalität.",
+        "adl14_code": "at0015"
+    },
+    "ac9000": {
+        "text": "ACVPU (synthesised)",
+        "description": "Die Bewertung des Bewusstseinsniveaus des Patienten. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

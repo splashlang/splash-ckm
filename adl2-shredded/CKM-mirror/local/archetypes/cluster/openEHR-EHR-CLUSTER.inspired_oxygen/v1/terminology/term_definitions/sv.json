@@ -1,0 +1,48 @@
+{
+    "id1": {
+        "text": "Inandad syrgas",
+        "description": "Mängden syre som ges eller ordineras till patienten, angivet som andel, procent, eller indirekt som syrgasflöde.",
+        "adl14_code": "at0000"
+    },
+    "id52": {
+        "text": "Syrgasflöde",
+        "description": "Syrgasflöde (flödeshastighet) som ges till en individ.",
+        "comment": "Exempelvis \"5 l/min\"",
+        "adl14_code": "at0051"
+    },
+    "id53": {
+        "text": "FiO₂",
+        "description": "Andel syre i inandningsluften.",
+        "comment": "Exempelvis \"0.28\"",
+        "adl14_code": "at0052"
+    },
+    "id54": {
+        "text": "Procent O₂",
+        "description": "Procentandel syre i inandningsluften.",
+        "comment": "Exempelvis \"24%\"",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "Administrationssätt för syrgas",
+        "description": "Metoden för att ge (administrera) syrgasen.",
+        "comment": "Avsett för att registrera enkla beskrivningar, exempelvis \"näsgrimma\". Om mer detaljerad beskrivning krävs så kan fältet \"Detaljer om administrationssätt\" (ett \"archetype SLOT\") användas .\r\n",
+        "adl14_code": "at0054"
+    },
+    "id58": {
+        "text": "På luft",
+        "description": "Patienten andas vanlig luft, motsvarande 21% O₂ eller 0.21 FiO₂ eller syrgasflöde 0 liter per minut",
+        "comment": "Om \"på Luft\" är valt (sant) så ska varken syrgasflöde, procent O₂ eller FiO₂ anges. Omvänt gäller att \"på Luft\" ej ska anges om syrgasflöde, procent O₂ eller FiO₂ anges.",
+        "adl14_code": "at0057"
+    },
+    "id59": {
+        "text": "Detaljer om administrationssätt",
+        "description": "Ytterligare detaljer om administrationssätt för syrgas.",
+        "comment": "Exempelvis detaljer om befuktning eller assisterad ventilation.",
+        "adl14_code": "at0058"
+    },
+    "at9000": {
+        "text": "* Flow rate, volume (en)",
+        "description": "* Flow rate, volume (en)",
+        "adl14_code": "at9000"
+    }
+}

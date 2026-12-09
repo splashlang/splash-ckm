@@ -1,0 +1,21 @@
+{
+    "language": "[ISO_639-1::fr]",
+    "purpose": "Enregistrer des détails sur un domicile unique ou un autre lieu de résidence d'une personne au cours d'une période donnée.",
+    "use": "Sert à enregistrer les détails d'une seule maison ou d'un autre lieu de résidence d'un individu au cours d'une période donnée.\r\n\r\nLe champ d'application de cet archétype englobe tous les lieux de résidence occupés par un individu. Par exemple : toutes les maisons louées au fil du temps ; l'alternance entre deux maisons au cours d'une période donnée ; l'itinérance, comme les éleveurs nomades qui se déplacent entre les pâturages saisonniers ; les voyageurs itinérants ; ou les sans-abri.\r\n\r\nUne personne peut avoir besoin de plus d'un dossier de logement actif à la fois. Chaque nouveau cadre résidentiel ou adresse doit être enregistré dans une instance distincte de cet archétype. Par exemple, si un individu déménage d'une maison à une autre maison ou à un autre appartement, ou s'il déménage le même mobil-home d'une adresse à une autre.\r\n\r\nPlusieurs instances de cet archétype saisies au fil du temps permettront d'agréger un historique des situations de logement passées et présentes.\r\n\r\nUne situation de logement active ou actuelle peut être déduite d'une \"date de début\" mais pas d'une \"date de fin\". \r\n\r\nSi la situation de logement change de manière significative, par exemple en cas de changement d'adresse ou de mode d'occupation, il convient de l'enregistrer dans une instance distincte de cet archétype.\r\n\r\nCet archétype a été spécifiquement conçu pour être utilisé dans le SLOT \"dossier de logement\" de l'archétype EVALUATION.housing_summary, mais il peut également être utilisé dans tout autre archétype ENTRY ou CLUSTER, lorsque cela s'avère cliniquement approprié.\r\n\r\nIl peut y avoir un chevauchement apparent ou réel entre les éléments de données de cet archétype et les détails du logement/de l'adresse qui peuvent être stockés en tant que détails démographiques dans les systèmes cliniques ou administratifs. Ces éléments de données ont été conçus spécifiquement à des fins cliniques.",
+    "misuse": "Ne doit pas être utilisé pour enregistrer des informations sur le bâtiment physique où vit une personne. Utiliser CLUSTER.dwelling à cette fin.\r\n\r\nNe pas utiliser pour enregistrer des informations sur les conditions de vie d'une personne. Utiliser CLUSTER.household à cette fin.\r\n\r\nNe doit pas être utilisé pour enregistrer les personnes avec lesquelles un individu vit. Utiliser EVALUATION.social_network à cette fin.\r\n\r\nNe pas utiliser pour enregistrer des changements temporaires ou des épisodes dans un seul dossier de logement, tels que des vacances.\r\n\r\nNe pas utiliser pour des descriptions détaillées des risques pour la santé ou de l'exposition à des substances dangereuses dans le logement ou le cadre résidentiel. Utilisez les archétypes EVALUATION.health_risk ou EVALUATION.exposure à cette fin.\r\n\r\nNe pas utiliser pour enregistrer des informations sur la situation de logement d'un individu à un moment précis (par exemple, le 16 juin 2014) ou pendant un intervalle de temps relatif (par exemple, \"au cours des 30 derniers jours\"). Utilisez un archétype d'OBSERVATION approprié à cette fin.",
+    "keywords": [
+        "logement",
+        "soins résidentiels",
+        "maison",
+        "appartement",
+        "sans-abri",
+        "louer",
+        "propriétaire",
+        "partagé",
+        "temporaire",
+        "institution",
+        "condo",
+        "condominium",
+        "hospice"
+    ]
+}

@@ -1,0 +1,168 @@
+{
+    "id1": {
+        "text": "Falls risk assessment screening tool (PHFRAT - part 1)",
+        "description": "Validated Part 1 of the Peninsula Health Falls Risk Assessment Tool (PHFRAT) to screen an individual at risk for falling.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "History",
+        "description": "*",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Recent falls",
+        "description": "Frequency/timing of most recent fall.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "None in last 12 months",
+        "description": "*",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "One or more between 3 and 12 months ago",
+        "description": "*",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "One or more in last 3 months",
+        "description": "*",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "One or more in last 3 months whilst inpatient/resident",
+        "description": "*",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Medications",
+        "description": "Assessment of medications.",
+        "comment": "List of medication classes: Sedatives, Anti-depressants, Anti-Parkinson's, Diuretics, Anti-hypertensives, Hypnotics.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Not taking any of these",
+        "description": "*",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Taking one",
+        "description": "*",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Taking two",
+        "description": "*",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Taking more than two",
+        "description": "*",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Psychological",
+        "description": "Assessment of psychological conditions.",
+        "comment": "List of conditions: Anxiety, depression, difficulties in cooperation, insight or judgement.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Does not appear to have any of these",
+        "description": "*",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Appears mildly affected by one or more",
+        "description": "*",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Appears moderately affected by one or more",
+        "description": "*",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Appears severely affected by one or more",
+        "description": "*",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Cognitive status",
+        "description": "Subjective assessment of cognitive status or Abbreviated Mental Test Score (AMTS).",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Intact or AMTS score 9-10",
+        "description": "*",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Mildly impaired or AMTS score 7-8",
+        "description": "*",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Moderately impaired or AMTS score 5-6",
+        "description": "*",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Severely impaired or AMTS score 4 or less",
+        "description": "*",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Total score",
+        "description": "The sum of the ordinal scores recorded for each of the four component responses.",
+        "comment": "The assessment of risk of the patient to fall is inferred from the total score: Low risk: 5-11, medium risk: 12-15, High risk: 16-20.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Interpretation",
+        "description": "Assessment of falls status risk, based on the Total score and additional boolean questions.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Low risk",
+        "description": "Low risk.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Medium risk",
+        "description": "Medium risk.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "High risk",
+        "description": "High risk.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Recent (or anticipated) changes affecting safe mobility",
+        "description": "Recent change in functional status and / or medications affecting safe mobility (or anticipated).",
+        "comment": "Record as true if recent or anticipated changes are assessed as present. If selected this will place the individual automatically into a high risk status.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Dizziness/postural hypotension",
+        "description": "Presence of dizziness/postural hypotension.",
+        "comment": "Record as true if dizziness or postural hypotension  is assessed as present. If selected this will place the individual automatically into a high risk status.",
+        "adl14_code": "at0031"
+    },
+    "id34": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0033"
+    },
+    "ac9000": {
+        "text": "Interpretation (synthesised)",
+        "description": "Assessment of falls status risk, based on the Total score and additional boolean questions. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

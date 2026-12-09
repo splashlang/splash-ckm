@@ -1,0 +1,126 @@
+{
+    "id1": {
+        "text": "*Timing - non-daily(en)",
+        "description": "*Structured information about the intended timing pattern for a therapeutic activity occurring over days, weeks, months or years.(en)",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Data específica",
+        "description": "A atividade deve ocorrer em uma data específica.",
+        "comment": "por exemplo: \"em 12 de janeiro de 2017\".",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Intervalo de repetição",
+        "description": "O intervalo de tempo entre repetições de atividades.",
+        "comment": "por exemplo: \"Cada 3 semanas\"",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "*Specific day of week(en)",
+        "description": "*The activity should take place on a specific day of the week.(en)",
+        "comment": "*For example: 'On Monday, Wednesday and Friday'.(en)",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Dia do mês específico",
+        "description": "A atividade deverá ser realizada em um dia específico do mês.",
+        "comment": "Por exemplo: \"no 3º dia, 13º dia e 23º de cada mês\".",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Nome do evento",
+        "description": "O nome do evento que desencadeia a atividade para tomar o lugar.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Evento específico",
+        "description": "A atividade deve ocorrer em relação a um determinado evento de chamada.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "*Monday(en)",
+        "description": "*The activity should take place on Monday.(en)",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "*Tuesday(en)",
+        "description": "*The activity should take place on Tuesday.(en)",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Início do intervalo",
+        "description": "O período de tempo antes ou depois o evento nomeado, quando a atividade deve ocorrer. Durações negativas podem ser utilizadas para indicar que a atividade deve ser realizada antes do evento conhecido.",
+        "comment": "por exemplo: \"3 dias depois do início da menstruação = início da menstruação + 3 dias\", \"2 semanas antes da admissão = admissão - 2 semanas\".",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Ciclo dentro/fora",
+        "description": "Um ciclo de atividades em que é exigido um padrão on-off.",
+        "comment": "Por exemplo: \"tomar 3 comprimidos diariamente por 1 semana, pular uma semana, então tomar 3 comprimidos diariamente por 1 semana, repetir por 4 ciclos\".",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Dentro",
+        "description": "O período de tempo em que a atividade deve ser realizada.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Fora",
+        "description": "O período de tempo em que a atividade não deve ocorrer.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Repetições",
+        "description": "O número de repetições do ciclo on/off.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "*Days per time period (en)",
+        "description": "*The number of days per time period on which the activity takes place. (en)",
+        "comment": "*For example: '3 days per week', '2-4 days per month'. Specific details about the timing within each 24 hour period is specified within the CLUSTER.timing_daily archetype. (en)",
+        "adl14_code": "at0014"
+    },
+    "at16": {
+        "text": "*Wednesday(en)",
+        "description": "*The activity should take place on Wednesday.(en)",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "*Thursday(en)",
+        "description": "*The activity should take place on Thursday.(en)",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "*Friday(en)",
+        "description": "*The activity should take place on Friday.(en)",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "*Saturday(en)",
+        "description": "*The activity should take place on Saturday.(en)",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "*Sunday(en)",
+        "description": "*The activity should take place on Sunday.(en)",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "*Timing description(en)",
+        "description": "*Text description of the timing repetition. This element is intended to allow implementers to use the structures for different timings without necessarily specifying the timings in a structured way.(en)",
+        "comment": "*For example: \"Use for one week, then stop for two weeks, then repeat\".(en)",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "*Activities per time period (en)",
+        "description": "*The number of activities per time period. (en)",
+        "comment": "*For example: '3 activities per week', '2-4 times per month'. (en)",
+        "adl14_code": "at0022"
+    },
+    "ac9000": {
+        "text": "*Specific day of week(en) (synthesised)",
+        "description": "*The activity should take place on a specific day of the week.(en) (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

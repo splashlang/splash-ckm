@@ -1,0 +1,121 @@
+{
+    "id1": {
+        "text": "Auscultation of bowel sounds",
+        "description": "Findings observed during the auscultation of bowel sounds.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Body site",
+        "description": "Identification of the area of the body under examination.",
+        "comment": "For example: right lower quadrant or left lower chest. If the body site has been fully identified in the parent archetype in which this archetype is nested, this data element becomes redundant.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Clinical description",
+        "description": "Narrative description of the auscultation findings.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Presence",
+        "description": "The presence or absence of any bowel sounds heard on auscultation.",
+        "adl14_code": "at0004"
+    },
+    "id13": {
+        "text": "Clinical interpretation",
+        "description": "Single word, phrase or brief description that represents the clinical meaning and significance of the auscultation  findings at the body site.",
+        "comment": "For example: 'No abnormality detected' or 'Decreased intestinal motility'. Coding of the 'Clinical interpretation' with a terminology is preferred, where possible.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Examination not done",
+        "description": "Details to explicitly record that this examination was not performed.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Comment",
+        "description": "Additional narrative about the auscultation findings at the body site, not captured in other fields.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Structured body site",
+        "description": "A structured description of the area of the body under examination.",
+        "comment": "If the body site has been fully identified in the parent archetype in which this archetype is nested or in the 'Body site' data element, this SLOT becomes redundant.",
+        "adl14_code": "at0015"
+    },
+    "id18": {
+        "text": "Intensity",
+        "description": "The relative volume or loudness of all bowel sounds compared to what is expected.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Increased",
+        "description": "The bowel sound is louder than expected over the area of abdomen being auscultated.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Normal",
+        "description": "The bowel sound is heard at the expected intensity over the area of abdomen being auscultated.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Decreased",
+        "description": "The bowel sound is less intense than expected over the area of abdomen being auscultated.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Absent",
+        "description": "The bowel sound is not heard over the area of abdomen being auscultated.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Present",
+        "description": "",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Absent",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Type",
+        "description": "The type or character of bowel sounds heard on auscultation.",
+        "comment": "For example: Tinkling.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Frequency",
+        "description": "The assessment of the relative frequency of bowel sounds heard on auscultation.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Hypoactive",
+        "description": "The bowel sounds heard are less frequent than expected.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Normal",
+        "description": "The bowel sounds heard are as expected.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Hyperactive",
+        "description": "The bowel sounds heard are more frequent than expected.",
+        "adl14_code": "at0029"
+    },
+    "ac9000": {
+        "text": "Presence (synthesised)",
+        "description": "The presence or absence of any bowel sounds heard on auscultation. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Intensity (synthesised)",
+        "description": "The relative volume or loudness of all bowel sounds compared to what is expected. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Frequency (synthesised)",
+        "description": "The assessment of the relative frequency of bowel sounds heard on auscultation. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "language": "[ISO_639-1::es-ar]",
+    "purpose": "Para el registro de la medición de la distancia mas larga alrededor de la cabeza.",
+    "use": "Utilizado para registrar la medición de la distancia mas larga alrededor de la cabeza.\r\n\r\nEste arquetipo puede ser utilizado para el registro aproximado de la medida del perímetro cefálico en un escenario clínico donde no es posible obtener una medición exacta - por ejemplo, la medición efectuada en un niño que no colabora. Esto no ha sido modelado explícitamente en el arquetipo dado que el modelo de referencia openEHR permite el atributo de Aproximación para cualquier tipo de dato cuantitativo. En una implementación, por ejemplo, una interface con el usuario podrá permitir que un clínico seleccione una opción adyacente al campo Perímetro cefálico para indicar que el mismo es una aproximación, y no el valor real. En caso de ser necesario, el dato de una posible solución de continuidad en la cabeza puede ser registrado en el elemento 'Factores de confusión' del protocolo.",
+    "misuse": "No debe ser utilizado para el registro de perímetros de otras partes del cuerpo. En este caso se debe utilizar OBSERVATION.body_segment, excepto en casos donde existan arquetipos mas específicos, tales como OBSERVATION.waist_circumference.",
+    "keywords": [
+        "antropometria",
+        "medición",
+        "estimación",
+        "circunferencia",
+        "perímetro",
+        "cefálico",
+        "HC"
+    ]
+}

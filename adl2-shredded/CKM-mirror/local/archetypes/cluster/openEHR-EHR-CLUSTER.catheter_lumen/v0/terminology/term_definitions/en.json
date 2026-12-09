@@ -1,0 +1,99 @@
+{
+    "id1": {
+        "text": "Catheter lumen",
+        "description": "Details about a lumen of a catheter or tubular medical device.",
+        "adl14_code": "at0000"
+    },
+    "id13": {
+        "text": "Label",
+        "description": "A label or identifier for this lumen.",
+        "comment": "For example: 'main', 'distal', 'proximal', 'vent', or 'suction'.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Internal diameter",
+        "description": "The internal diameter of this lumen.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Length",
+        "description": "The length or depth of this lumen.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Purpose",
+        "description": "The primary function or purpose of this lumen.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Airway",
+        "description": "The lumen is used for airway management.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Medication delivery",
+        "description": "The lumen is used for delivery of medications.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Fluid administration",
+        "description": "The lumen is used for administration of fluids.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Monitoring/pressure",
+        "description": "The lumen is used for monitoring or pressure measurement.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Drainage",
+        "description": "The lumen is used for drainage of fluids.",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Connector",
+        "description": "Details about the connector for this lumen.",
+        "comment": "More than one connector may be relevant when a single lumen has both a primary hub and one or more additional access points, such as an extension connector, sampling port, or needleless access connector.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Type",
+        "description": "The type of connector used for this lumen.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Push-fit",
+        "description": "A push-fit connector.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Luer-lock",
+        "description": "A Luer-lock connector.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Slip-fit",
+        "description": "A slip-fit connector.",
+        "adl14_code": "at0026"
+    },
+    "id29": {
+        "text": "Size",
+        "description": "The size of the connector for this lumen.",
+        "adl14_code": "at0028"
+    },
+    "at9000": {
+        "text": "Length",
+        "description": "Length",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Purpose (synthesised)",
+        "description": "The primary function or purpose of this lumen. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Type (synthesised)",
+        "description": "The type of connector used for this lumen. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

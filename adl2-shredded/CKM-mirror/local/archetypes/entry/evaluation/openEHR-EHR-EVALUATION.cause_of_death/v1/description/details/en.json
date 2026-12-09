@@ -1,0 +1,21 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record details about specific diseases, conditions or injuries that caused or contributed to the death of an individual.",
+    "use": "Use to record details about specific diseases, conditions or injuries that caused or contributed to the death of an individual.\r\n\r\nExamples of use cases include, but are not limited to:\r\n- a death certificate or notification, nested within the COMPOSITION.certificate archetype;\r\n- a post mortem report, nested within the COMPOSITION.report-post_mortem archetype, as one of a number of components of a post mortem report; or\r\n- disease registries and epidemiological surveillance, nested within the COMPOSITION.report-case_investigation archetype, as one of a number of components of a case investigation, such as a maternal mortality investigation.\r\n\r\nExample 1:\r\n- Cerebral haemorrhage (as 'Direct cause', A) \r\n-- 'due to' Metastasis of the brain (as 'Antecedent cause B');\r\n-- 'due to' Breast cancer (as the earliest 'Antecedent cause C'). As Breast cancer is the earliest recorded antecedent cause, this condition may also be known as the 'Underlying cause'.\r\n\r\nExample 2: \r\n- Pulmonary embolus (as 'Direct cause', A) \r\n-- 'due to' Fractured femur (as 'Antecedent cause B')\r\n-- 'due to' Accidental fall (as 'Antecedent/Underlying cause C').",
+    "misuse": "Not to be used to record details about diseases, conditions or injuries that have not contributed to the death of an individual. Use the EVALUATION.problem_diagnosis or ACTION.procedure archetypes for this purpose.",
+    "keywords": [
+        "certificate",
+        "cause",
+        "reason",
+        "death",
+        "condition",
+        "antecedent",
+        "post mortem",
+        "surveillance",
+        "notification",
+        "injury",
+        "disease",
+        "summary",
+        "autopsy"
+    ]
+}

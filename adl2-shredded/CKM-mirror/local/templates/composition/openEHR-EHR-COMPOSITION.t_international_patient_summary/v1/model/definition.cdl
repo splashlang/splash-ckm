@@ -1,0 +1,19 @@
+	COMPOSITION[id1.1] matches {
+		content matches {
+			use_archetype SECTION[id0.9000, openEHR-EHR-SECTION.t_international-adhoc.v1] occurrences matches {1} 
+			use_archetype SECTION[id0.9001, openEHR-EHR-SECTION.t_international-adhoc_2.v1] occurrences matches {1} 
+			use_archetype SECTION[id0.9002, openEHR-EHR-SECTION.t_international-adhoc_3.v1] occurrences matches {1} 
+			use_archetype SECTION[id0.9003, openEHR-EHR-SECTION.t_international-adhoc_4.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9004, openEHR-EHR-SECTION.t_international-adhoc_5.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9005, openEHR-EHR-SECTION.t_international-adhoc_6.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9006, openEHR-EHR-SECTION.t_international-adhoc_7.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9007, openEHR-EHR-SECTION.t_international-adhoc_8.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9008, openEHR-EHR-SECTION.t_international-adhoc_9.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9009, openEHR-EHR-SECTION.t_international-adhoc_10.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9010, openEHR-EHR-SECTION.t_international-adhoc_11.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9011, openEHR-EHR-SECTION.t_international-adhoc_12.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9012, openEHR-EHR-SECTION.t_international-adhoc_13.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9013, openEHR-EHR-SECTION.t_international-adhoc_14.v1] occurrences matches {0..1} 
+		}
+	}
+

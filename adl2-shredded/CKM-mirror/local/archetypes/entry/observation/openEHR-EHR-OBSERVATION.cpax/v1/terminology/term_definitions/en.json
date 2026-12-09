@@ -1,0 +1,373 @@
+{
+    "id1": {
+        "text": "Chelsea Critical Care Physical Assessment (CPAx) tool",
+        "description": "A scoring system to measure physical morbidity in critical care.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Respiratory function",
+        "description": "",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Complete ventilator dependence. Mandatory breaths only. May be fully sedated/ paralysed",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Ventilator dependence. Mandatory breaths with some spontaneous effort",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Spontaneously breathing with continuous invasive or non-invasive ventilatory support",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Spontaneously breathing with intermittent invasive or non-invasive ventilatory supportor continuous high flow oxygen (>15 L)",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Receiving standardoxygen therapy (<15L)",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Self-ventilating with no oxygen therapy",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "id13": {
+        "text": "Cough",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Grip strength (predicted mean for age and gender on the strongest hand)",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Moving within the bed (e.g. rolling)",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Supine to sitting on the edge of the bed",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Dynamic sitting (i.e. when sitting on the edge of the bed/unsupported sitting)",
+        "description": "",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Standing balance",
+        "description": "",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Sit to stand (starting position: ≤90º hip flexion)",
+        "description": "",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Transferring from bed to chair",
+        "description": "",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Stepping",
+        "description": "",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Absent cough, may be fully sedated or paralysed",
+        "description": "",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Cough stimulated on deep suctioning only",
+        "description": "",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Weak ineffective voluntary cough, unable to clear independently (e.g. requires deep suction)",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Weak, partially effective voluntary cough, sometimes able to clear secretions (e.g. requires Yankauer suctioning)",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Effective cough, clearing secretions with airways clearance techniques",
+        "description": "",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Consistent effective voluntary cough, clearing secretions independently",
+        "description": "",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Unable, maybe fully sedated/ paralysed",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Initiates movement. Requires assistance of two or more people (maximal)",
+        "description": "",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Initiates movement. Requires assistance of at least one person (moderate)",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Initiates movement. Requires assistance of one person (minimal)",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Independent in ≥3 seconds",
+        "description": "",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Independent in <3 seconds",
+        "description": "",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Unable/unstable",
+        "description": "",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Initiates movement. Requires assistance of two or more people (maximal)",
+        "description": "",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Initiates movement. Requires assistance of at least one person (moderate)",
+        "description": "",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Initiates movement. Requires assistance of one person (minimal)",
+        "description": "",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Independent in ≥3 seconds",
+        "description": "",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Independent in <3 seconds",
+        "description": "",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "Unable/unstable",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Requires assistance of two or more people (maximal)",
+        "description": "",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Requires assistance of at least one person (moderate)",
+        "description": "",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Requires assistance of one person (minimal)",
+        "description": "",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "Independent with some dynamic sitting balance (i.e. able to alter trunk position within base of support)",
+        "description": "",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "Independent with full dynamic sitting balance (i.e. able to reach out of base of support)",
+        "description": "",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "Unable/unstable/bedbound",
+        "description": "",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "Tilt table or similar",
+        "description": "",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Standing hoist or similar",
+        "description": "",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Dependent on frame, crutches or similar",
+        "description": "",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Independent without aids",
+        "description": "",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "Independent without aids and full dynamic standing balance (i.e. able to reach out of base of support)",
+        "description": "",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "Unable/unstable",
+        "description": "",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "Sit to stand with maximal assistance (standing hoist or similar)",
+        "description": "",
+        "adl14_code": "at0052"
+    },
+    "at53": {
+        "text": "Sit to stand with moderate assistance (e.g. one or two people)",
+        "description": "",
+        "adl14_code": "at0053"
+    },
+    "at54": {
+        "text": "Sit to stand with minimal assistance (e.g. one person)",
+        "description": "",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Sit to stand independently pushing through arms of the chair",
+        "description": "",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Sit to stand independently without upper limb involvement",
+        "description": "",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Unable/unstable",
+        "description": "",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Full hoist",
+        "description": "",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Standing hoist or similar",
+        "description": "",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Pivot transfer (no stepping) with mobility aid or physical assistance",
+        "description": "",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Stand and step transfer with mobility aid or physical assistance",
+        "description": "",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Independent transfer without equipment",
+        "description": "",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Unable/unstable",
+        "description": "",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Using a standing hoist or similar",
+        "description": "",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Using mobility aids and assistance of at least one person (moderate)",
+        "description": "",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Using mobility aid and assistance of one person (minimal)",
+        "description": "",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "Using mobility aid or assistance of one person (minimal)",
+        "description": "",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "Independent without aid",
+        "description": "",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Unable to assess",
+        "description": "",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "<20%",
+        "description": "",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "<40%",
+        "description": "",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "<60%",
+        "description": "",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "<80%",
+        "description": "",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "≥80%",
+        "description": "",
+        "adl14_code": "at0074"
+    },
+    "id77": {
+        "text": "Total score",
+        "description": "The total sum of each component variable for the Chelsea Critical Care Physical Tool.",
+        "adl14_code": "at0076"
+    },
+    "id79": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0078"
+    }
+}

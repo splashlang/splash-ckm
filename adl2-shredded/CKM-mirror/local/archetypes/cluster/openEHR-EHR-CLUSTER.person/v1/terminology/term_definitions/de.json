@@ -1,0 +1,68 @@
+{
+    "id1": {
+        "text": "Person",
+        "description": "Ein identifizierter Mensch.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Name",
+        "description": "Der unstrukturierte Name der Person.",
+        "comment": "Der Inhalt dieses Datenelements kann aus einer oder mehreren Komponenten vom CLUSTER.structured_name abgeleitet werden, die zusammen als ein Textstring kombiniert werden. Zum Beispiel: „John Markham“, „Professor Sir John Markham“, „John Markham Jnr MP“.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Name strukturiert",
+        "description": "Alternative Darstellung des vollständigen Namens der Person durch Trennung in diskrete, strukturierte Komponenten.",
+        "comment": "Es können beliebige oder alle strukturierte Elemente des Namens als Textzeichenfolge kombiniert und im Datenelement „Name“ präsentieren werden.\r\n",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Identifikator",
+        "description": "Mit der Person verbundener Identifikator.",
+        "comment": "Kardinalität für dieses Datenelement wird auf 0..* gesetzt, damit mehr als einer Identifikator dargestellt werden kann. Beachten Sie, dass der DV_IDENTIFIER-Datentyp mehrere Unterkomponenten zum Aufzeichnen des ID-Werts, -Typs, -Ausstellers und -Zuweisers enthält. Zum Beispiel - Sozialversicherungsnummer, Führerschein oder Passnummer.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Rolle",
+        "description": "Die Beziehung oder die Rolle der Person zur Person in der elektronischen Gesundheitsakte.\r\n",
+        "comment": "Zum Beispiel - der Inhaber einer Patientenverfügung, Kontaktperson in einer Organisation, Verwandter in einem Eintrag zur Familienananese, Probenabnehmer oder Zeuge eines Sturzes oder Unfalls. Wenn die anhand dieses Archetyps beschriebene Person der/die Patient/in der Gesundheitsakte ist, dann ist dieses Datenelement redundant.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Adresse",
+        "description": "Angaben zu einer Adresse der Person.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Elektronische Kommunikation",
+        "description": "Angaben zu einer oder mehreren Arten der elektronischen Kommunikation für die Person.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Organisation",
+        "description": "Angaben über den organisatorischen Kontext für die Person.",
+        "comment": "Zum Beispiel: Identifizierung des Unternehmens oder der Gemeinschaftsorganisation, die mit der „Rolle“ der Person assoziiert ist.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Zusätzliche Angaben",
+        "description": "Weitere Angaben zur Person.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Foto",
+        "description": "Foto der Person.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Beschreibung zu der Person, die in anderen Bereichen nicht erfasst wird.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Bezeichnung",
+        "description": "Bezeichnung der Person.",
+        "comment": "Zum Beispiel: „Nachbar im Haus mit der roten Tür“.",
+        "adl14_code": "at0011"
+    }
+}

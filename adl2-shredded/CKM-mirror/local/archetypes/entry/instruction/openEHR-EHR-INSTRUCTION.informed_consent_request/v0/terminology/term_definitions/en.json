@@ -1,0 +1,89 @@
+{
+    "id1": {
+        "text": "Informed consent request",
+        "description": "Request or instruction to gain and record informed consent from a subject (or the subject's agent) for a proposed procedure, trial or other healthcare-related activity (including treatments and investigations), based upon a clear appreciation and understanding of the facts, implications, and possible future consequences by the subject (or the subject's agent).",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Current Activity",
+        "description": "Current Activity.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Proposed procedure/trial/activity",
+        "description": "Identification of the index proposed procedure/trial/activity (including correct side/correct site, where appropriate).",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Consent description",
+        "description": "Narrative description of the informed consent required before performing the proposed procedure, clinical trial or healthcare-related activity.",
+        "adl14_code": "at0005"
+    },
+    "id9": {
+        "text": "Details",
+        "description": "Detailed information on the proposed procedure, clinical trial or healthcare-related activity, or indiviual component activities of the  index procedure/trial/activity.",
+        "comment": "For example: intent/purpose; anaesthetic details; disclosure of material risks; and proposed benefits discussed.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Start date",
+        "description": "Proposed start date, and optional time, for the proposed index procedure, clinical trial or healthcare-related activity.",
+        "adl14_code": "at0009"
+    },
+    "id14": {
+        "text": "Responsible provider",
+        "description": "Healthcare provider who has oversight and responsibility for the procedure, clinical trial or healthcare-related activity.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Proposed requester",
+        "description": "Healthcare provider who is proposed to request consent from the subject.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Date consent required",
+        "description": "Date, and optional time,  by which the consent is required.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Description",
+        "description": "Narrative description of the proposed procedure, clinical trial or healthcare-related activity.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Intent",
+        "description": "Description of the intent of the proposed procedure, clinical trial or healthcare-related activity.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Proposed consent document",
+        "description": "Identification of the consent form or document proposed for use.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Patient information",
+        "description": "Details about Patient Information proposed to be made available to the subject or subject's agent.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Name",
+        "description": "Identification of the information to be made available.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Description",
+        "description": "Narrative description of the patient information to be made available.",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "Multimedia representation",
+        "description": "Digital representation of the Patient Information to be made available.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0024"
+    }
+}

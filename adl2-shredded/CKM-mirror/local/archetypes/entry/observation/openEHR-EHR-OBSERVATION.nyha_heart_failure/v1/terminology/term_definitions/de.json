@@ -1,0 +1,94 @@
+{
+    "id1": {
+        "text": "New York Heart Association functional classification",
+        "description": "Eine von der New York Heart Association definierte, einfache Methode zur Klassifizierung des Ausmaßes einer Herzinsuffizienz.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beliebiges Ereignis",
+        "description": "Standardwert, ein undefinierter/s Zeitpunkt oder Intervallereignis, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Funktionale Kapazität",
+        "description": "Beurteilung von Herzinsuffizienz basierend darauf, wie sich ein Patient mit einer Herzerkrankung während einer körperlichen Aktivität fühlt.",
+        "comment": "Klasse III und die Subtypen der Klasse III, IIIa und IIIb, sollen sich gegenseitig ausschließen. Sie sind jedoch zur Vollständigkeit in diesem internen Codesatz enthalten. Innerhalb eines Templates sollte entweder die Klasse III alleine oder beide Subtypen - IIIa und IIIb - auf inaktiv gesetzt werden.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Klasse I",
+        "description": "Keine Einschränkung der körperlichen Aktivität. Gewöhnliche körperliche Aktivität verursacht keine übermäßige Ermüdung, Herzrasen, oder Dyspnoe (Atemnot).",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Klasse II",
+        "description": "Leichte Einschränkung der körperlichen Aktivität. Entspannt im Ruhezustand. Gewöhnliche körperliche Aktivität führt zu Ermüdung, Herzrasen, oder Dyspnoe (Atemnot).\r\n",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Klasse III",
+        "description": "Erhebliche Einschränkung der körperlichen Aktivität. Entspannt im Ruhezustand. Eine geringere als die normale Aktivität verursacht Ermüdung, Herzrasen, oder Dyspnoe.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Klasse IIIa",
+        "description": "Gemäß Klasse III; keine Dyspnoe im Ruhezustand.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Klasse IIIb",
+        "description": "Gemäß Klasse III; kürzliche Dyspnoe im Ruhezustand.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Klasse IV",
+        "description": "Unfähigkeit, jeglicher körperlicher Aktivität ohne Beschwerden auszuführen. Symptome einer Herzinsuffizienz im Ruhezustand. Bei jeglicher körperlicher Aktivität nehmen die Beschwerden zu.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Objektive Bewertung",
+        "description": "Bewertung der Herzinsuffizienz basierend auf Beweisen einer Herz-Kreislauf-Erkrankung und Symptomen.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Klasse A",
+        "description": "Kein objektiver Nachweis einer Herz-Kreislauf-Erkrankung. Keine Symptome und keine Einschränkung der normalen körperlichen Aktivität.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Klasse B",
+        "description": "Objektiver Nachweis einer minimalen Herz-Kreislauf-Erkrankung. Milde Symptome und leichte Einschränkung bei normaler Aktivität. Entspannt im Ruhezustand.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Klasse C",
+        "description": "Objektiver Nachweis einer mittelschweren Herz-Kreislauf-Erkrankung. Erhebliche Einschränkung der Aktivität aufgrund von Symptomen, auch bei weniger als gewöhnlichen Aktivitäten. Entspannt lediglich im Ruhezustand.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Klasse D",
+        "description": "Objektiver Nachweis einer schweren Herz-Kreislauf-Erkrankung. Schwerwiegende Einschränkungen. Symptome treten bereits im Ruhezustand auf.",
+        "adl14_code": "at0015"
+    },
+    "id18": {
+        "text": "Störfaktoren",
+        "description": "Beschreibung von Problemen oder Faktoren, die sich auf die Bewertung auswirken können.",
+        "adl14_code": "at0017"
+    },
+    "id20": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder zur Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Informationen zu örtlichen Krankenhausabteilungen oder zusätzliche Metadaten zur Anpassung an FHIR- oder CIMI-Modelle.\r\n",
+        "adl14_code": "at0019"
+    },
+    "ac9000": {
+        "text": "Funktionale Kapazität (synthesised)",
+        "description": "Beurteilung von Herzinsuffizienz basierend darauf, wie sich ein Patient mit einer Herzerkrankung während einer körperlichen Aktivität fühlt. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Objektive Bewertung (synthesised)",
+        "description": "Bewertung der Herzinsuffizienz basierend auf Beweisen einer Herz-Kreislauf-Erkrankung und Symptomen. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

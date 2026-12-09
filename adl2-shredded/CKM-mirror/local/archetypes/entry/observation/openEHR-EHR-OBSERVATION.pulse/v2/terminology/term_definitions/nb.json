@@ -1,0 +1,285 @@
+{
+    "id1": {
+        "text": "Puls/Hjertefrekvens",
+        "description": "Måling av puls/hjertefrekvens, eller eksplisitt puls eller hjertefrekvens, og beskrivelse av tilhørende egenskaper.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i en template eller i en applikasjon.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Frekvens",
+        "description": "Puls- eller hjertefrekvens, målt i støt/slag per minutt.",
+        "comment": "Det er spesifisert begrensninger i navn for å gjøre det lettere å eksplisitt merke dette elementet som Pulsfrekvens eller Hjertefrekvens ved behov.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Rytme",
+        "description": "Observert regularitet av puls- eller hjerteslag.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Regelmessig",
+        "description": "Rytmen er regelmessig.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Regelmessig uregelmessig",
+        "description": "Rytmen er uregelmessig på en regelmessig måte.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Uregelemessig uregelmessig",
+        "description": "Mønsteret er uregelmessig på en kaotisk og ikkeforutsigbar måte. For eksempel, atrieflimmer.",
+        "adl14_code": "at0008"
+    },
+    "id14": {
+        "text": "Stilling",
+        "description": "Individets stilling ved tidspunktet for målingen.",
+        "adl14_code": "at0013"
+    },
+    "at1000": {
+        "text": "Liggende",
+        "description": "Liggende flatt ved tidspunkt for målingen.",
+        "adl14_code": "at1000"
+    },
+    "at1001": {
+        "text": "Sittende",
+        "description": "Sittende (for eksempel på en stol eller på en seng med føttene på gulvet) ved tidspunktet for målingen.",
+        "adl14_code": "at1001"
+    },
+    "at1002": {
+        "text": "Tilbakelent",
+        "description": "Sittende tilbakelent ca 45º og med beina hevet til hoftehøyde ved tidspunkt for målingen.",
+        "adl14_code": "at1002"
+    },
+    "at1003": {
+        "text": "Stående",
+        "description": "Stående, gående eller løpende ved tidspunktet for målingen.",
+        "adl14_code": "at1003"
+    },
+    "id1005": {
+        "text": "Tilstedeværelse",
+        "description": "Tilstedeværelse av puls eller hjerteslag.",
+        "comment": "Det er spesifisert begrensninger i navn for å gjøre det lettere å eksplisitt merke dette elementet som tilstedeværelse av Puls eller Hjertefrekvens ved behov.",
+        "adl14_code": "at1005"
+    },
+    "id1013": {
+        "text": "Måleapparat",
+        "description": "Detaljer om måleapparatet brukt for å observere pulsen eller hjerteslagene.",
+        "adl14_code": "at1013"
+    },
+    "id1017": {
+        "text": "Fysisk anstrengelse",
+        "description": "Detaljer om fysisk aktivitet på tidspunkt for målingen.",
+        "adl14_code": "at1017"
+    },
+    "id1018": {
+        "text": "Konfunderende faktorer",
+        "description": "Tekstlig beskrivelse av eventuelle andre faktorer som kan påvirke tolkningen av funnene.",
+        "comment": "Eksempel: pacemaker, nervøsitet, smerte, feber, gråt og annen uro, sedativa eller andre medikamenter.",
+        "adl14_code": "at1018"
+    },
+    "id1019": {
+        "text": "Målemetode",
+        "description": "Metode brukt for å observere pulsen eller hjerteslagene.",
+        "comment": "For eksempel palpasjon, auskultasjon eller elektronisk monitorering.",
+        "adl14_code": "at1019"
+    },
+    "id1022": {
+        "text": "Klinisk beskrivelse",
+        "description": "Tekstlig beskrivelse av puls- eller hjerteslag.",
+        "adl14_code": "at1022"
+    },
+    "id1023": {
+        "text": "Klinisk tolkning",
+        "description": "Kort beskrivelse av den kliniske betydningen av funnene.",
+        "comment": "Koding med en terminologi er en fordel, hvis mulig. Eksempel: Bradykardi, ekstrasystoler, sinusrytme. Flere registreringer er tillatt.",
+        "adl14_code": "at1023"
+    },
+    "at1024": {
+        "text": "Tilstede",
+        "description": "Puls eller hjerteslag finnes.",
+        "adl14_code": "at1024"
+    },
+    "at1025": {
+        "text": "Fraværende",
+        "description": "Puls eller hjerteslag kan ikke finnes.",
+        "adl14_code": "at1025"
+    },
+    "at1028": {
+        "text": "Uregelmessig",
+        "description": "Rytmen er uregelmessig.",
+        "adl14_code": "at1028"
+    },
+    "id1030": {
+        "text": "Karakter",
+        "description": "Tekstlig beskrivelse av pulsens eller hjerteslag karakter.",
+        "comment": "Koding med en terminologi er en fordel der det er mulig. Flere svar skal kunne registreres. Eksempler: Tydelig, svak, overfladisk.",
+        "adl14_code": "at1030"
+    },
+    "at1032": {
+        "text": "Palpasjon",
+        "description": "Funnene observeres ved at observatøren med fingertuppene kjenner på pulsen eller hjerteslagene til individet.",
+        "adl14_code": "at1032"
+    },
+    "at1033": {
+        "text": "Auskultasjon",
+        "description": "Funnene er observert ved hjelp av et hjelpemiddel som f.eks. et stetoskop.",
+        "adl14_code": "at1033"
+    },
+    "at1034": {
+        "text": "Automatisk, non-invasivt",
+        "description": "Funnene er observert non-invasivt ved hjelp av en maskin, som f.eks. et pulsoksimeter eller et skop.",
+        "adl14_code": "at1034"
+    },
+    "id1036": {
+        "text": "Maksimum",
+        "description": "Maksimumsfrekvens observert i løpet av et intervall med anstrengelse.",
+        "adl14_code": "at1036"
+    },
+    "id1037": {
+        "text": "Målested",
+        "description": "Anatomisk sted hvor pulsen eller hjerteslagene ble observert.",
+        "adl14_code": "at1037"
+    },
+    "at1038": {
+        "text": "Radialisarterien, venstre",
+        "description": "Den venstre radialisarterien.",
+        "adl14_code": "at1038"
+    },
+    "at1039": {
+        "text": "Radialisarterien, høyre",
+        "description": "Den høyre radialisarterien.",
+        "adl14_code": "at1039"
+    },
+    "at1040": {
+        "text": "Hjertet",
+        "description": "Hjerteregionen.",
+        "adl14_code": "at1040"
+    },
+    "at1041": {
+        "text": "Carotisarterien, venstre",
+        "description": "Den venstre carotisarterien.",
+        "adl14_code": "at1041"
+    },
+    "at1042": {
+        "text": "Carotisarterien, høyre",
+        "description": "Den høyre carotisarterien.",
+        "adl14_code": "at1042"
+    },
+    "at1043": {
+        "text": "Femoralisarterien, venstre",
+        "description": "Den venstre femoralisarterien.",
+        "adl14_code": "at1043"
+    },
+    "at1044": {
+        "text": "Femoralisarterien, høyre",
+        "description": "Den høyre femoralisarterien.",
+        "adl14_code": "at1044"
+    },
+    "at1047": {
+        "text": "Finger",
+        "description": "En uspesifisert finger.",
+        "adl14_code": "at1047"
+    },
+    "at1048": {
+        "text": "Brachialisarterien, venstre",
+        "description": "Den venstre brachialisarterien.",
+        "adl14_code": "at1048"
+    },
+    "at1049": {
+        "text": "Brachialisarterien, høyre",
+        "description": "Den høyre brachialisarterien.",
+        "adl14_code": "at1049"
+    },
+    "at1050": {
+        "text": "Automatisk, invasivt",
+        "description": "Funnene er observert invasivt ved hjelp av en maskin, som f.eks. et arteriekateter.",
+        "adl14_code": "at1050"
+    },
+    "at1051": {
+        "text": "Øreflipp",
+        "description": "Øreflippen.",
+        "adl14_code": "at1051"
+    },
+    "at1054": {
+        "text": "Tå",
+        "description": "En uspesifisert tå.",
+        "adl14_code": "at1054"
+    },
+    "id1055": {
+        "text": "Type uregelmessighet",
+        "description": "Mer spesifikt mønster for en uregelmessig puls eller hjerteslag.",
+        "comment": "Dette dataelementet er kun relevant dersom \"Uregelmessig\" er valgt fra dataelementet \"Regelmessighet.",
+        "adl14_code": "at1055"
+    },
+    "id1056": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at1056"
+    },
+    "at1057": {
+        "text": "Klinisk tolkning",
+        "description": "Generisk elementnavn for å tillate øvrige eller alle utsagn om puls og hjerteslag.",
+        "adl14_code": "at1057"
+    },
+    "at1058": {
+        "text": "Rytme",
+        "description": "Spesifik konklusjon om pulsrytme eller hjerteslag, hentet fra en kombinasjon av hjertefrekvens, mønster og andre karakteristika som observeres.",
+        "adl14_code": "at1058"
+    },
+    "id1059": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om målingen som ikke er dekket av andre felt.",
+        "adl14_code": "at1059"
+    },
+    "ac9000": {
+        "text": "Tilstedeværelse (synthesised)",
+        "description": "Tilstedeværelse av puls eller hjerteslag. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Frequency (en)",
+        "description": "* Frequency (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Rytme (synthesised)",
+        "description": "Observert regularitet av puls- eller hjerteslag. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Type uregelmessighet (synthesised)",
+        "description": "Mer spesifikt mønster for en uregelmessig puls eller hjerteslag. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Klinisk tolkning (synthesised)",
+        "description": "Kort beskrivelse av den kliniske betydningen av funnene. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "Stilling (synthesised)",
+        "description": "Individets stilling ved tidspunktet for målingen. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "at9006": {
+        "text": "* maximum (en)",
+        "description": "* maximum (en)",
+        "adl14_code": "at9006"
+    },
+    "ac9007": {
+        "text": "Målemetode (synthesised)",
+        "description": "Metode brukt for å observere pulsen eller hjerteslagene. (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "Målested (synthesised)",
+        "description": "Anatomisk sted hvor pulsen eller hjerteslagene ble observert. (synthesised)",
+        "adl14_code": "ac9008"
+    }
+}

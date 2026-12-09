@@ -1,0 +1,53 @@
+{
+    "id1": {
+        "text": "Cormack/Lehane-klassifikasjon",
+        "description": "Cormack/Lehane-systemet klassifiserer innsynsforhold til larynx ved direkte laryngoskopi, basert på hvilke strukturer som kan ses.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Gradering",
+        "description": "Gradering av anatomisk synlighet i larynx.",
+        "adl14_code": "at0001"
+    },
+    "at2": {
+        "text": "Grad 1: Hele larynx synlig",
+        "description": "Hele larynx synlig.",
+        "adl14_code": "at0002"
+    },
+    "at3": {
+        "text": "Grad 2: Epiglottis og aryregionen synlig",
+        "description": "Epiglottis og aryregionen synlig.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Grad 3: Bare epiglottis synlig",
+        "description": "Bare epiglottis synlig.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Grad 4: Epiglottis ikke synlig",
+        "description": "Epiglottis ikke synlig.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Kommentar",
+        "description": "Fritekstkommentar til graderingen.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Uspesifisert tidspunkthendelse",
+        "description": "Uspesifisert tidspunkt som kan defineres mer eksplisitt i en templat eller i en applikasjon.",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at0011"
+    },
+    "ac9000": {
+        "text": "Gradering (synthesised)",
+        "description": "Gradering av anatomisk synlighet i larynx. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "id1": {
+        "text": "Modifizierte Rankin-Skala (mRS)",
+        "description": "Ein Beurteilungsinstrument zur Messung des Grads der Behinderung und des Umfangs der erforderlichen Unterstützung nach einem Schlaganfall oder einem anderen neurologischen Ereignis.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Ereignis zu einem beliebigen Zeitpunkt",
+        "description": "Standardmäßiges, nicht spezifiziertes Ereignis zu einem bestimmten Zeitpunkt, das explizit in einem Template oder zur Laufzeit definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen, die erforderlich sind, um das Modell um lokale Inhalte zu erweitern oder es an andere Referenzmodelle oder Formalismen anzupassen.",
+        "comment": "Zum Beispiel: lokale Informationsanforderungen; oder zusätzliche Metadaten zur Angleichung an FHIR.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Modifizierte Rankin-Skala",
+        "description": "Grad der Behinderung und Umfang der erforderlichen Hilfe nach einem Schlaganfall oder einem anderen neurologischen Ereignis.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Keine Symptome",
+        "description": "Überhaupt keine Symptome.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Keine nennenswerte Behinderung",
+        "description": "Trotz Symptomen in der Lage, alle üblichen Aufgaben und Tätigkeiten auszuführen.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Leichte Behinderung",
+        "description": "Unfähig, alle bisherigen Tätigkeiten auszuführen, aber in der Lage, sich ohne Hilfe um die eigenen Angelegenheiten zu kümmern.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Mäßige Behinderung",
+        "description": "Benötigt etwas Hilfe, kann aber ohne Hilfe gehen.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Mittelschwere Behinderung",
+        "description": "Unfähig, ohne Hilfe zu gehen und nicht in der Lage, sich ohne Hilfe um die eigenen körperlichen Bedürfnisse zu kümmern.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Schwere Behinderung",
+        "description": "Bettlägerig, inkontinent und ständige Pflege und Aufmerksamkeit erfordernd.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Tod",
+        "description": "Tod.",
+        "adl14_code": "at0014"
+    }
+}

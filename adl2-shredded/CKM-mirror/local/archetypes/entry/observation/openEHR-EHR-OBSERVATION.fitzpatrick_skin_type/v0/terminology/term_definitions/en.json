@@ -1,0 +1,53 @@
+{
+    "id1": {
+        "text": "Fitzpatrick skin type",
+        "description": "Numerical schema for classifying skin colour type based on reaction to ultraviolet radiation exposure.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Skin type",
+        "description": "The Fitzpatrick Skin type.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "I",
+        "description": "Always burn, never tan.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "II",
+        "description": "Usually burn, tan less than average (with difficulty).",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "III",
+        "description": "Sometimes mild burn, tan about average.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "IV",
+        "description": "Rarely burn, tan more than average (with ease).",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "V",
+        "description": "Brown skin, rarely burns, tans profusely.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "VI",
+        "description": "Black skin, never burns.",
+        "adl14_code": "at0010"
+    },
+    "id13": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0012"
+    }
+}

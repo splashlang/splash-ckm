@@ -1,0 +1,56 @@
+{
+    "id1": {
+        "text": "Ergebnisse der körperlichen Untersuchung",
+        "description": "Während der körperlichen Untersuchung eines Körpersystems oder einer anatomischen Struktur beobachtete Befunde.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Untersuchtes System oder untersuchte Struktur",
+        "description": "Identifizierung des untersuchten Körpersystems oder der anatomischen Struktur.",
+        "comment": "Wenn möglich wird die Kodierung des untersuchten Systems oder der untersuchten Struktur mit einer Terminologie bevorzugt.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Klinische Beschreibung",
+        "description": "Beschreibung der bei der körperlichen Untersuchung beobachteten Gesamtbefunde.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Untersuchungsergebnisse",
+        "description": "Strukturierte Angaben zu den Ergebnissen der körperlichen Untersuchung.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Multimediale Darstellung",
+        "description": "Digitales Bild, Video oder Diagramm, das die Ergebnisse der körperlichen Untersuchung darstellt.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Klinische Interpretation",
+        "description": "Ein einzelnes Wort, eine Phrase oder eine kurze Beschreibung, die die klinische Bedeutung und Wichtigkeit der Untersuchungsergebnisse darstellt.",
+        "comment": "Zum Beispiel: „Ohne Befund“ oder „Mäßige Entzündung vorhanden“. Wenn möglich, wird die Codierung der „Klinischen Interpretation“ mit einer Terminologie bevorzugt.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Beschreibung der Ergebnisse der körperlichen Untersuchung, die in anderen Bereichen nicht erfasst werden konnten.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Nicht durchgeführte Untersuchung",
+        "description": "Eine Aussage die ausdrücklich erfasst, dass die Untersuchung nicht durchgeführt wurde.",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "Strukturierte Körperstelle",
+        "description": "Eine strukturierte Beschreibung des zu untersuchenden Körperbereichs.",
+        "comment": "Wenn die Körperstelle im Datenelement \"Untersuchtes System oder untersuchte Struktur\" oder im Datenelement \"Körperstelle\" vollständig identifiziert wurde, wird die Verwendung dieses SLOT überflüssig.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Körperstelle",
+        "description": "Identifizierung des untersuchten Körperbereichs.",
+        "comment": "Zum Beispiel die Untersuchung einer bestimmten Hautpartie. Wenn die Körperstelle im Datenelement „Untersuchtes System oder Struktur“ vollständig identifiziert wurde, wird dieses Datenelement überflüssig.",
+        "adl14_code": "at0012"
+    }
+}

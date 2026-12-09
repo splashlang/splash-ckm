@@ -1,0 +1,23 @@
+	EVALUATION[id1.1] matches {
+		/data[id2]/items[id3]/value matches {
+			DV_CODED_TEXT[id9003.1] matches {
+				defining_code matches {[at0.9015]}
+			}
+		}
+		/data[id2]/items[id17.1]/items[id14]/value[id9004]/value matches {"Contact with confirmed COVID-19 case", "Contact exposure based on location", "Contact with suspected case/ pneumonia case", "Contact with severe, unexplained respiratory disease", "Contact with birds in China", "Contact with confirmed human case of Avian flu in China", "Needs admission for respiratory disease", "Household members are ill", "Household members with travel exposure", "Healthcare worker"}
+		/data[id2]/items[id17.1]/items matches {
+			ELEMENT[id15] occurrences matches {0} 
+			ELEMENT[id30] occurrences matches {0} 
+			ELEMENT[id29] occurrences matches {0} 
+			ELEMENT[id13] occurrences matches {0} 
+			ELEMENT[id31] occurrences matches {0} 
+		}
+		/data[id2]/items[id4]/value[id9011]/value matches {"Low risk", "High risk"}
+		/data[id2]/items matches {
+			ELEMENT[id21] occurrences matches {0} 
+			ELEMENT[id24] occurrences matches {0} 
+			ELEMENT[id5] occurrences matches {0} 
+			ELEMENT[id16] occurrences matches {0} 
+		}
+	}
+

@@ -1,0 +1,63 @@
+{
+    "id1": {
+        "text": "Informasjonsressurs",
+        "description": "Informasjons-, instruksjons- eller opplæringsmateriale formidlet til et enkelt individ, eller deres omsorgsperson, som en del av helsetjenesten.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Innhold",
+        "description": "Digital representasjon av informasjonsressursen.",
+        "comment": "Innholdet som er formidlet kan innhentes og lagres ved bruk av Multimediadatatypen, for eksempel: RTF eller PDF for et dokument, JPG for et bilde, MP4 for video eller WAV for lyd. Om innholdet befinner seg på en ekstern lokalisasjon kan man referere ved bruk av URI datatypen.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Navn på ressursen",
+        "description": "Navn eller tittel på informasjonsressursen.",
+        "comment": "For eksempel: Navnet på en brosjyre eller tittelen på en bok.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse om informasjonsressursen.",
+        "comment": "For eksempel: Beskrivelse av innhold, sted innhold er publisert, forlegger.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om informasjonsressursen som ikke er registrert i andre felt.",
+        "adl14_code": "at0007"
+    },
+    "id11": {
+        "text": "Identifikator",
+        "description": "Identifikator for informasjonsressursen.",
+        "comment": "For eksempel: PMID (PubMed Identifier) eller DOI (Digital Object Identifier).",
+        "adl14_code": "at0010"
+    },
+    "id13": {
+        "text": "Forfatter",
+        "description": "Detaljer om individet eller organisasjonen som laget eller forfattet informasjonsressursen.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere detaljer om informasjonsressursen.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Publisert",
+        "description": "Dato eller periode informasjonsressursen ble publisert eller lansert.",
+        "comment": "Deldatoer er tillatt.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Versjon",
+        "description": "Versjon eller utgave av informasjonsressursen.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Type informasjonsressurs",
+        "description": "Type informasjonsressurs som er formidlet.",
+        "comment": "For eksempel: En bok, brosjyre, et hefte med pasientinformasjon, nettside, mobilapplikasjon, video eller podkast.",
+        "adl14_code": "at0016"
+    }
+}

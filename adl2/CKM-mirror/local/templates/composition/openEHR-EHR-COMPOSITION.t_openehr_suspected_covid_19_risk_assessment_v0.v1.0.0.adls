@@ -1,0 +1,702 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=52fa2b9c-ed55-4821-a300-1150fb382c05; build_uid=820ff293-1e51-478b-9694-a8fb43480cfe)
+	openEHR-EHR-COMPOSITION.t_openehr_suspected_covid_19_risk_assessment_v0.v1.0.0
+
+specialize
+	openEHR-EHR-COMPOSITION.encounter.v1.0.12
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"release_candidate">
+	original_author = <
+		["name"] = <"Ian McNicoll">
+		["organisation"] = <"freshEHR Clinical Informatics Ltd.">
+		["email"] = <"ian@freshehr.com">
+		["date"] = <"2020-02-27">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template aa5aa917-d440-4ce5-92ef-80611c81bfd3 (openEHR suspected COVID-19 risk assessment.v0)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"openEHR Foundation">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"org.openehr">
+		["sem_ver"] = <"0.1.5.0">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"To record the information required to evaluate the potential risk of Covid-19 infection, as part of professional screening or self-assessment. 
+
+This is based on 
+- The current NHS-111 UK self-assessment app at https://111.nhs.uk/covid-19
+- A similar risk assessment app developed for pre-hospital admission by DIPS.no
+- Public Health England COVID-19: investigation and initial clinical management of possible cases https://www.gov.uk/government/publications/wuhan-novel-coronavirus-initial-investigation-of-possible-cases
+
+The exact risk factors are subject to continual update as the disease progresses.
+
+Note that a critical part of the information, exposure locations, has been left open, so as to allow the list to be updated very regularly and in alignment with local or national policy.
+
+We have decided to leave in 'older' questions such as 'Exposure to birds in China' until such time that we get clear professional guidance that these are no longer necessary or useful.">
+			use = <"To record the information required to evaluate the potential risk of Covid-19 infection, as part of professional screening or self-assessment. 
+
+This is based on 
+- The current NHS-111 UK self-assessment app at https://111.nhs.uk/covid-19 
+- A similar risk assessment app developed for pre-hospital admission by DIPS.no
+- Public Health England COVID-19: investigation and initial clinical management of possible cases https://www.gov.uk/government/publications/wuhan-novel-coronavirus-initial-investigation-of-possible-cases
+The exact risk factors are subject to continual update as the disease progresses.
+
+Note that a critical part of the information, exposure locations, has been left open, so as to allow the list to be updated very regularly and in alignment with local or national policy.">
+			misuse = <"This assessment is not intended to act directly as part of any public health reporting documentation - further work is being undertaken to support this use-case.
+Please also be aware that this assessment dataset is likely to be a superset of the questions and criteria required in any single country or setting. 
+
+You should check the exact requirements for your country and clinical setting and adapt appropriately. For similar reasons we have not embedded any particular guidance or rules on how high / low risk should be estimated - you should follow local guidance.">
+			keywords = <"covid-19, risk, screening, triage, coronavirus", ...>
+		>
+	>
+
+definition
+	COMPOSITION[at0000.1] matches {
+		content matches {
+			use_archetype OBSERVATION[at0.9000, openEHR-EHR-OBSERVATION.t_openehr_suspected-story.v1] 
+			use_archetype OBSERVATION[at0.9001, openEHR-EHR-OBSERVATION.t_openehr_suspected-symptom_sign.v1] 
+			use_archetype OBSERVATION[at0.9002, openEHR-EHR-OBSERVATION.t_openehr_suspected-body_temperature.v1] 
+			use_archetype EVALUATION[at0.9003, openEHR-EHR-EVALUATION.t_openehr_suspected-occupation_summary.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9004, openEHR-EHR-EVALUATION.t_openehr_suspected-living_arrangement.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9005, openEHR-EHR-EVALUATION.t_openehr_suspected-health_risk.v1] 
+			use_archetype EVALUATION[at0.9006, openEHR-EHR-EVALUATION.t_openehr_suspected-problem_diagnosis.v1] 
+			use_archetype INSTRUCTION[at0.9007, openEHR-EHR-INSTRUCTION.t_openehr_suspected-service_request.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"openEHR suspected COVID-19 risk assessment.v0">
+				description = <"Interaction, contact or care event between a subject of care and healthcare provider(s).">
+			>
+			["at0.9000"] = <
+				text = <"Story/History">
+				description = <"Story/History">
+			>
+			["at0.9001"] = <
+				text = <"Symptom/sign screening questionnaire">
+				description = <"Symptom/sign screening questionnaire">
+			>
+			["at0.9002"] = <
+				text = <"Body temperature">
+				description = <"Body temperature">
+			>
+			["at0.9003"] = <
+				text = <"Health related occupation">
+				description = <"Health related occupation">
+			>
+			["at0.9004"] = <
+				text = <"Household">
+				description = <"Household">
+			>
+			["at0.9005"] = <
+				text = <"Health risk assessment">
+				description = <"Health risk assessment">
+			>
+			["at0.9006"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Problem/Diagnosis">
+			>
+			["at0.9007"] = <
+				text = <"Service request">
+				description = <"Service request">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_openehr_suspected-story.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.story.v1.3.3
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events matches {
+			EVENT[at0002] occurrences matches {0..1} matches {
+				data matches {
+					ITEM_TREE[at0003] matches {
+						items matches {
+							ELEMENT[at0004] occurrences matches {0..1} 
+						}
+					}
+				}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Story/History">
+				description = <"The subjective clinical history of the subject of care as recorded directly by the subject, or reported to a clinician by the subject or a carer.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_openehr_suspected-symptom_sign.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0034]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[at0.9008]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0028] occurrences matches {0} 
+			ELEMENT[at0029] occurrences matches {0} 
+			ELEMENT[at0036] occurrences matches {0} 
+			CLUSTER[at0022.1] 
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items[at0022]/items[at0004]/value matches {
+			DV_CODED_TEXT[at9012.1] matches {
+				defining_code matches {[ac0.9014]}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Symptom/sign screening questionnaire">
+				description = <"Series of questions and associated answers used to screen for symptoms or signs.">
+			>
+			["at0022.1"] = <
+				text = <"Specific symptom/sign #1">
+				description = <"Details about a specific symptom or sign or grouping of symptoms or signs relatevant for the screening purpose.">
+			>
+			["at0.9008"] = <
+				text = <"Suspected disease caused by severe acute respiratory coronavirus 2 (situation)">
+				description = <"Suspected disease caused by severe acute respiratory coronavirus 2 (situation)">
+			>
+			["at0.9009"] = <
+				text = <"Influenza-like symptoms">
+				description = <"Influenza-like symptoms">
+			>
+			["at0.9010"] = <
+				text = <"Cough">
+				description = <"Cough">
+			>
+			["at0.9011"] = <
+				text = <"Fever">
+				description = <"Fever">
+			>
+			["at0.9012"] = <
+				text = <"Difficulty breathing">
+				description = <"Difficulty breathing">
+			>
+			["at0.9013"] = <
+				text = <"Pain in throat">
+				description = <"Pain in throat">
+			>
+			["ac0.9014"] = <
+				text = <"Symptom/sign name (values)">
+				description = <"Symptom/sign name (values)">
+			>
+		>
+	>
+	term_bindings = <
+		["snomed"] = <
+			["at0.9008"] = <http://snomed.info/id/840544004>
+		>
+		["SNOMED_-CT"] = <
+			["at0.9009"] = <http://snomed_-ct.org/id/315642008>
+			["at0.9010"] = <http://snomed_-ct.org/id/49727002>
+			["at0.9011"] = <http://snomed_-ct.org/id/386661006>
+			["at0.9012"] = <http://snomed_-ct.org/id/267036007>
+			["at0.9013"] = <http://snomed_-ct.org/id/162397003>
+		>
+	>
+	value_sets = <
+		["ac0.9014"] = <
+			id = <"ac0.9014">
+			members = <"at0.9009", "at0.9010", "at0.9011", "at0.9012", "at0.9013">
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_openehr_suspected-body_temperature.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.body_temperature.v2.1.11
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0002]/events matches {
+			EVENT[at0003] occurrences matches {0..1} matches {
+				data matches {
+					ITEM_TREE[at0001] matches {
+						items matches {
+							ELEMENT[at0063] occurrences matches {0} 
+						}
+					}
+				}
+				state matches {
+					ITEM_TREE[at0029] matches {
+						items matches {
+							ELEMENT[at0030] occurrences matches {0} 
+							ELEMENT[at0041] occurrences matches {0} 
+							ELEMENT[at0065] occurrences matches {0} 
+						}
+					}
+				}
+			}
+		}
+		/protocol[at0020]/items matches {
+			ELEMENT[at0021] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Body temperature">
+				description = <"A measurement of the body temperature, which is a surrogate for the core body temperature of the individual.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_openehr_suspected-occupation_record.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.occupation_record.v1.2.0
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0016] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0013] occurrences matches {0} 
+			ELEMENT[at0019] occurrences matches {0} 
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0014] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Occupation record">
+				description = <"A single job or role carried out by an individual during a specified period of time.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_openehr_suspected-occupation_summary.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.occupation_summary.v1.0.3
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			use_archetype CLUSTER[at0003.1, openEHR-EHR-CLUSTER.t_openehr_suspected-occupation_record.v1] 
+			ELEMENT[at0006] occurrences matches {0} 
+		}
+		/protocol[at0007]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Health related occupation">
+				description = <"Summary or persistent information about an individual's current and past jobs and/or roles.">
+			>
+			["at0003.1"] = <
+				text = <"Occupation record">
+				description = <"Occupation record">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_openehr_suspected-dwelling.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.dwelling.v0.0.1-alpha
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0036] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0010] occurrences matches {0} 
+			ELEMENT[at0011] occurrences matches {0} 
+			ELEMENT[at0012] occurrences matches {0} 
+			ELEMENT[at0013] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0035] occurrences matches {0} 
+			ELEMENT[at0014] occurrences matches {0} 
+			ELEMENT[at0029] occurrences matches {0} 
+			ELEMENT[at0015] occurrences matches {0} 
+			ELEMENT[at0016] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0037] occurrences matches {0} 
+			ELEMENT[at0038] occurrences matches {0} 
+			ELEMENT[at0017] occurrences matches {0} 
+			ELEMENT[at0040] occurrences matches {0} 
+			ELEMENT[at0018] occurrences matches {0} 
+			ELEMENT[at0039] occurrences matches {0} 
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0022] occurrences matches {0} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0033] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0043] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Dwelling">
+				description = <"An overview about the properties of a single structure, or a discrete space within a structure, and associated spaces in which an individual lives.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_openehr_suspected-living_arrangement.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.living_arrangement.v0.0.1-alpha
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			use_archetype CLUSTER[at0008.1, openEHR-EHR-CLUSTER.t_openehr_suspected-dwelling.v1] 
+			ELEMENT[at0010] occurrences matches {0} 
+		}
+		/protocol[at0002]/items matches {
+			ELEMENT[at0012] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Household">
+				description = <"The circumstances about an individual living alone or with others.">
+			>
+			["at0008.1"] = <
+				text = <"Dwelling">
+				description = <"Dwelling">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_openehr_suspected-health_risk.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.health_risk.v1.2.2
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0002]/value matches {
+			DV_CODED_TEXT[at9003.1] matches {
+				defining_code matches {[at0.9015]}
+			}
+		}
+		/data[at0001]/items[at0016.1]/items[at0013]/value[at9004]/value matches {"Contact with confirmed COVID-19 case", "Contact exposure based on location", "Contact with suspected case/ pneumonia case", "Contact with severe, unexplained respiratory disease", "Contact with birds in China", "Contact with confirmed human case of Avian flu in China", "Needs admission for respiratory disease", "Household members are ill", "Household members with travel exposure", "Healthcare worker"}
+		/data[at0001]/items[at0016.1]/items matches {
+			ELEMENT[at0014] occurrences matches {0} 
+			ELEMENT[at0029] occurrences matches {0} 
+			ELEMENT[at0028] occurrences matches {0} 
+			ELEMENT[at0012] occurrences matches {0} 
+			ELEMENT[at0030] occurrences matches {0} 
+		}
+		/data[at0001]/items[at0003]/value[at9011]/value matches {"Low risk", "High risk"}
+		/data[at0001]/items matches {
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0015] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Health risk assessment">
+				description = <"Assessment of the potential and likelihood of future adverse health effects as determined by identified risk factors.">
+			>
+			["at0016.1"] = <
+				text = <"Specific risk factors">
+				description = <"Details about each possible risk factor.">
+			>
+			["at0.9015"] = <
+				text = <"Exposure to severe acute respiratory syndrome coronavirus 2 (event)">
+				description = <"Exposure to severe acute respiratory syndrome coronavirus 2 (event)">
+			>
+		>
+	>
+	term_bindings = <
+		["snomed"] = <
+			["at0.9015"] = <http://snomed.info/id/840546002>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_openehr_suspected-problem_qualifier.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.problem_qualifier.v2.1.1
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0060] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0083] occurrences matches {0} 
+			ELEMENT[at0089] occurrences matches {0} 
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0071] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0063] occurrences matches {0} 
+			ELEMENT[at0073] occurrences matches {0} 
+		}
+		/items[at0004]/value[at9012]/defining_code matches {[ac9000.1]}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Status">
+				description = <"Contextual or temporal qualifier for a specified problem or diagnosis.">
+			>
+			["ac9000.1"] = <
+				text = <"Diagnostic status (synthesised)">
+				description = <"Stage or phase of diagnostic process. (synthesised)">
+			>
+		>
+	>
+	value_sets = <
+		["ac9000.1"] = <
+			id = <"ac9000.1">
+			members = <"at0017", ...>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_openehr_suspected-problem_diagnosis.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0002]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[ac0.9019]}
+			}
+		}
+		/data[at0001]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0012] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0072] occurrences matches {0} 
+			ELEMENT[at0030] occurrences matches {0} 
+			use_archetype CLUSTER[at0046.1, openEHR-EHR-CLUSTER.t_openehr_suspected-problem_qualifier.v1] 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0069] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Details about a single identified health condition, injury, disability or any other issue which impacts on the physical, mental and/or social well-being of an individual.">
+			>
+			["at0.9016"] = <
+				text = <"Suspected disease caused by severe acute respiratory coronavirus 2 (situation)">
+				description = <"Suspected disease caused by severe acute respiratory coronavirus 2 (situation)">
+			>
+			["at0.9017"] = <
+				text = <"Exposure to severe acute respiratory syndrome coronavirus 2 (event)">
+				description = <"Exposure to severe acute respiratory syndrome coronavirus 2 (event)">
+			>
+			["at0.9018"] = <
+				text = <"Disease caused by severe acute respiratory syndrome coronavirus 2 (disorder)">
+				description = <"Disease caused by severe acute respiratory syndrome coronavirus 2 (disorder)">
+			>
+			["ac0.9019"] = <
+				text = <"Problem/Diagnosis name (values)">
+				description = <"Problem/Diagnosis name (values)">
+			>
+			["at0046.1"] = <
+				text = <"Status">
+				description = <"Status">
+			>
+		>
+	>
+	term_bindings = <
+		["snomed"] = <
+			["at0.9016"] = <http://snomed.info/id/840544004>
+			["at0.9017"] = <http://snomed.info/id/840546002>
+			["at0.9018"] = <http://snomed.info/id/840539006>
+		>
+	>
+	value_sets = <
+		["ac0.9019"] = <
+			id = <"ac0.9019">
+			members = <"at0.9016", "at0.9017", "at0.9018">
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-INSTRUCTION.t_openehr_suspected-service_request.v1.0.0
+
+specialize
+	openEHR-EHR-INSTRUCTION.service_request.v1.1.3-alpha
+
+definition
+	INSTRUCTION[at0000.1] matches {
+		/activities[at0001]/description[at0009]/items[at0121]/value matches {
+			DV_CODED_TEXT[at9001.1] matches {
+				defining_code matches {[ac0.9022]}
+			}
+		}
+		/activities[at0001]/description[at0009]/items matches {
+			ELEMENT[at0148] occurrences matches {0} 
+			ELEMENT[at0135] occurrences matches {0} 
+			ELEMENT[at0152] occurrences matches {0} 
+			ELEMENT[at0064] occurrences matches {0} 
+			ELEMENT[at0065] occurrences matches {0} 
+			ELEMENT[at0068] occurrences matches {0} 
+			ELEMENT[at0040] occurrences matches {0} 
+			ELEMENT[at0076] occurrences matches {0} 
+			ELEMENT[at0078] occurrences matches {0} 
+			ELEMENT[at0150] occurrences matches {0} 
+		}
+		/activities[at0001]/description[at0009]/items[at0062]/value matches {
+			DV_CODED_TEXT[at9006.1] matches {
+				defining_code matches {[ac0.9026]}
+			}
+		}
+		/protocol[at0008]/items matches {
+			ELEMENT[at0010] occurrences matches {0} 
+			ELEMENT[at0011] occurrences matches {0} 
+			ELEMENT[at0127] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Service request">
+				description = <"Request for a health-related service or activity to be delivered by a clinician, organisation or agency.">
+			>
+			["at0.9020"] = <
+				text = <"Isolation of infection contact">
+				description = <"Isolation of infection contact">
+			>
+			["at0.9021"] = <
+				text = <"Contact tracing">
+				description = <"Contact tracing">
+			>
+			["ac0.9022"] = <
+				text = <"Service name (values)">
+				description = <"Service name (values)">
+			>
+			["at0.9023"] = <
+				text = <"Suspected disease caused by severe acute respiratory coronavirus 2 (situation)">
+				description = <"Suspected disease caused by severe acute respiratory coronavirus 2 (situation)">
+			>
+			["at0.9024"] = <
+				text = <"Exposure to severe acute respiratory syndrome coronavirus 2 (event)">
+				description = <"Exposure to severe acute respiratory syndrome coronavirus 2 (event)">
+			>
+			["at0.9025"] = <
+				text = <"Disease caused by severe acute respiratory syndrome coronavirus 2 (disorder)">
+				description = <"Disease caused by severe acute respiratory syndrome coronavirus 2 (disorder)">
+			>
+			["ac0.9026"] = <
+				text = <"Reason for request (values)">
+				description = <"Reason for request (values)">
+			>
+		>
+	>
+	term_bindings = <
+		["snomed"] = <
+			["at0.9020"] = <http://snomed.info/id/170499009>
+			["at0.9021"] = <http://snomed.info/id/225368008>
+			["at0.9023"] = <http://snomed.info/id/840544004>
+			["at0.9024"] = <http://snomed.info/id/840546002>
+			["at0.9025"] = <http://snomed.info/id/840539006>
+		>
+	>
+	value_sets = <
+		["ac0.9022"] = <
+			id = <"ac0.9022">
+			members = <"at0.9020", "at0.9021">
+		>
+		["ac0.9026"] = <
+			id = <"ac0.9026">
+			members = <"at0.9023", "at0.9024", "at0.9025">
+		>
+	>
+

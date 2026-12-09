@@ -1,0 +1,9 @@
+	SECTION[id1.1] matches {
+		items matches {
+			use_archetype SECTION[id0.9029, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_18.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9030, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_19.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9031, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_20.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9032, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_21.v1] occurrences matches {0..1} 
+		}
+	}
+

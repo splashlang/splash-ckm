@@ -1,0 +1,30 @@
+	INSTRUCTION[id1.1] matches {
+		/activities[id2]/description[id10]/items[id122]/value matches {
+			DV_CODED_TEXT[id9001.1] matches {
+				defining_code matches {[ac0.9022]}
+			}
+		}
+		/activities[id2]/description[id10]/items matches {
+			ELEMENT[id149] occurrences matches {0} 
+			ELEMENT[id136] occurrences matches {0} 
+			ELEMENT[id153] occurrences matches {0} 
+			ELEMENT[id65] occurrences matches {0} 
+			ELEMENT[id66] occurrences matches {0} 
+			ELEMENT[id69] occurrences matches {0} 
+			ELEMENT[id41] occurrences matches {0} 
+			ELEMENT[id77] occurrences matches {0} 
+			ELEMENT[id79] occurrences matches {0} 
+			ELEMENT[id151] occurrences matches {0} 
+		}
+		/activities[id2]/description[id10]/items[id63]/value matches {
+			DV_CODED_TEXT[id9006.1] matches {
+				defining_code matches {[ac0.9026]}
+			}
+		}
+		/protocol[id9]/items matches {
+			ELEMENT[id11] occurrences matches {0} 
+			ELEMENT[id12] occurrences matches {0} 
+			ELEMENT[id128] occurrences matches {0} 
+		}
+	}
+

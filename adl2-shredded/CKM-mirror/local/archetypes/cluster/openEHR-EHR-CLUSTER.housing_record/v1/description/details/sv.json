@@ -1,0 +1,21 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Att registrera detaljer om ett enskilt hem eller annan bostadsmiljö för en individ under en viss tidsperiod.",
+    "use": "Används för att registrera detaljer om ett enskilt hem eller annan bostadsmiljö för en individ under en viss tidsperiod.\r\n\r\nOmfattningen av den här arketypen inkluderar alla bostadsinställningar som används av en individ. Till exempel: alla hyrda bostäder över tiden; växla mellan två hem under en viss tidsperiod; förgänglighet, såsom nomadiska herdar som flyttar mellan säsongsbetesmarker; resande resenärer; eller hemlösa.\r\n\r\nEn individ kan kräva mer än en aktiv bostadsregistrering åt gången. Varje ny bostadsinställning eller adress ska registreras i en separat instans av denna arketyp. Till exempel om en person flyttar från ett hus till ett annat hus eller lägenhet, eller flyttar samma husbil från en adress till en annan.\r\n\r\nFlera instanser av den här arketypen som fångats över tiden kommer att resultera i en sammanställning av en historia av tidigare och nuvarande bostadsituationer.\r\n\r\nEn aktiv eller aktuell bostadssituation kan antydas från ett \"Datum inleddes\" men inget \"Datum upphört\".\r\n\r\nOm bostadssituationen förändras avsevärt, till exempel adressändring eller typ av tjänstgöring, bör detta också registreras som en separat instans av denna arketyp.\r\n\r\nDen här arketypen har utformats speciellt för att användas i 'Bostadsregistrering' SLOT inom EVALUATION.housing_summary arketyp, men kan också användas inom alla andra ENTRY- eller CLUSTER-arketyper, där det är kliniskt lämpligt.\r\n\r\nDet kan finnas någon uppenbar eller verklig överlappning mellan dataelementen i denna arketyp och bostads- / adressuppgifter som kan lagras som demografiska detaljer i kliniska eller administrativa system. Dessa dataelement har utformats specifikt för att stödja kliniska ändamål.",
+    "misuse": "Inte utformad för att registrera information om en fysisk byggnad där en individ bor. Använd CLUSTER.dwelling för detta ändamål.\r\n\r\nInte utformad för att registrera information om en persons levnadsarrangemang. Använd CLUSTER.household för detta ändamål.\r\n\r\nInte utformad för att registrera vem en individ bor med. Använd EVALUATION.social_network för detta ändamål.\r\n\r\nInte utformad för att registrera tillfälliga ändringar eller avsnitt inom en enda bostadsregistrering, som att vara på semester.\r\n\r\nFår inte användas för detaljerade beskrivningar av hälsorisker eller exponering för farliga ämnen i hemmet eller bostaden. Använd arketyperna EVALUATION.health_risk eller EVALUATION.exposure för detta ändamål.\r\n\r\nInte utformad för att registrera information om en persons bostadssituation vid en viss tidpunkt (till exempel den 16 juni 2014) eller under ett relativt tidsintervall (till exempel 'under de senaste 30 dagarna'. Använd en lämplig OBSERVATION-arketyp för detta ändamål.",
+    "keywords": [
+        "hus",
+        "boende",
+        "bostadsvård",
+        "Hem",
+        "lägenhet",
+        "hemlös",
+        "hyra",
+        "ägare",
+        "delad",
+        "tillfälliga",
+        "institution",
+        "bostadsrätt",
+        "härbärge"
+    ]
+}

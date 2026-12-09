@@ -1,0 +1,29 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Dokumentation des Ergebnisses - einschließlich der Befunde und der Interpretation des Labors - einer Untersuchung, die an Proben durchgeführt wurde, die von einer Einzelperson stammen oder mit dieser Person zusammenhängen.",
+    "use": "Zur Dokumentation des Ergebnisses - einschließlich der Befunde und der Interpretation des Labors - einer Untersuchung, die an Proben durchgeführt wurde, die von einer Einzelperson stammen oder mit dieser Person zusammenhängen. Dies geschieht in der Regel in einem Labor, kann aber auch in anderen Bereichen, wie z.B. am Point of Care, durchgeführt werden. \r\n\r\nDieser Archetyp soll das Ergebnis einer erforderlichen Einzeluntersuchung abdecken, bei der die Probe(n) über ein Einzelverfahren gesammelt werden, und kann mehrere Ergebnisse zu Analyten oder andere Komponenten enthalten. Beispiele hierfür könnte das „Vollblutbild“ sein, das ein separates Analyseergebnis für die Zählung jedes Blutzelltyps liefert, oder „Nierenbiopsie nicht neoplastisch“, das Ergebnisse aus der Mikroskopie, Immunhistochemie und Elektronenmikroskopie liefern würde.\r\n\r\nDieser Archetyp wurde als Framework konzipiert, das in der Regel um CLUSTER-Archetypen erweitert wird, um eine angemessene Aufzeichnung spezifischer Labor-Testergebnismuster zu ermöglichen. Einschließlich aber nicht beschränkt auf: Tests für Biochemie, Hämatologie, Immunologie und Blutspendendienste etc. sowie spezifische Muster für die besonderen Anforderungen an Mikrobiologie und anatomische Pathologie. Wenn die in Auftrag gegebenen Tests oder Untersuchungen nicht gewöhnlich in einer benannten Gruppe oder einem benannten Panel zusammengehören, wird jedes Testergebnis in der Regel durch separate Instanzen dieses Archetyps dargestellt. Es gibt jedoch erhebliche Unterschiede in der tatsächlichen Berichts-/Messaging-Praxis, und dieser Archetyp/diese verwandten Archetypen sind so konzipiert, dass sie mit diesen Abweichungen umgehen können. \r\n\r\nDieser Archetyp unterstützt mehrere Ansätze zur Erfassung von Proben und spiegelt die aktuelle, sehr unterschiedliche Praxis wieder. Ein Laborergebnis hat einen hohen Grad an Übereinstimmung mit einer HL7 FHIR Diagnoseberichtsquelle. \r\n\r\nEs wird erwartet, dass ein oder mehrere Exemplare dieses Archetyps oder dieser Archetypfamilie an einen anfragenden Arzt innerhalb eines Labordokuments zurückgeschickt werden, das COMPOSITION.report_result Archetyp, oder ähnliche und andere relevante ENTRY Archetypen.\r\n\r\nDie Erfassung von Störfaktoren kann inkonsistent sein, weil es oft vom Quelllabor und von den klinischen Informationen, die angefordert worden, abhängt. Im State-Abschnitt des Archetyps gibt es ein einfaches Datenelement \"Confounding factors\", das optional ist und als eine Möglichkeit wiederholt werden kann, eine Vielzahl von einfachen Faktoren zu erfassen, die explizit gemacht werden müssen, da sie die Interpretation der Ergebnisse beeinflussen können. Wenn die Störfaktoren komplexer sind, kann es sinnvoll sein, einen lokalen/gemeinsamen CLUSTER-Archetyp zu erstellen, der im SLOT \"Confounding factors details\" ergänzt werden kann. \r\nHinweis 1: Bekannte oder erforderliche Voraussetzungen, wie z.B. \"Fasten\" oder \"Tag 1 des Menstruationszyklus\", sollten im Datenelement \"Probenbedingungen\" im Archetyp CLUSTER.Probe, verschachtelt innerhalb des OBSERVATION Archetypes, angegeben werden.\r\nHinweis 2: Bekannte Probleme bei der Probenentnahme oder Behandlung, wie z.B. \"Probe hämolysiert\" oder \"verlängerter Gebrauch von Tourniquet\", sollten unter \"Probenqualität\" im Archetyp CLUSTER.Probe, verschachtelt innerhalb des OBSERVATION Archetypes, angegeben werden.\r\n\r\nWerden vom Labor \"Reflextests\" durchgeführt, können diese gemäß den US/FHIR-Richtlinien (siehe https://www.hl7.org/fhir/2015may/uslabreportguide.html) oder anderen lokalen Richtlinien durchgeführt werden. Zum Beispiel eine der folgenden Punkte.... \r\n1. Protokollierung der Reflextestergebnisse zusätzliche \"Testergebnisse\" innerhalb derselben \"openEHR-EHROBSERVATION.Laborergebnis\". \r\n2. Protokollierung der Reflextestergebnisse zusätzliche \"Testergebnisse\" innerhalb derselben \"openEHR-EHROBSERVATION.Laborergebnis\", verweisen Sie aber über \"Testerforderungsdetails\" auf den ursprünglichen Labortestantrag. \r\n3. Protokollierung der Reflextestergebnisse zusätzliche \"Testergebnisse\" innerhalb derselben \"openEHR-EHROBSERVATION.Laborergebnis\" festhalten, aber über \"Testerforderungsdetails\" auf einen neuen Labortestantrag sowie den ursprünglichen Labortestantrag verweisen.\r\n\r\n\r\n\r\n\r\n\r\n",
+    "misuse": "Nicht zur Dokumentation eines Autopsieberichts oder eines forensischen Berichts verwenden. Einzelne Proben, die bei einer Autopsie oder einem forensischen Bericht entnommen werden, können jedoch mit diesem Archetyp dargestellt werden. Für diese sind zusätzliche spezialisierte Archetypen erforderlich, um die Daten zu dokumentieren.\r\n\r\nDieser Archetyp eignet sich zur Darstellung allgemeiner Labortestergebnisse, jedoch nicht für vollständige synoptische Berichte. Für diese sind zusätzliche spezialisierte Archetypen erforderlich, um die Daten zu dokumentieren.",
+    "keywords": [
+        "Labor",
+        "Pathologie",
+        "Biochemie",
+        "Hämatologie",
+        "Mikrobiologie",
+        "Immunologie",
+        "Laboratorium",
+        "anatomisch",
+        "chemisch",
+        "klinisch",
+        "Immunpathologie",
+        "Zytologie",
+        "Histopathologie",
+        "Untersuchung",
+        "Biopsie",
+        "Probe",
+        "forensisch",
+        "genetisch bedingt",
+        "Labormedizin",
+        "Ergebnisse",
+        "Analyse"
+    ]
+}

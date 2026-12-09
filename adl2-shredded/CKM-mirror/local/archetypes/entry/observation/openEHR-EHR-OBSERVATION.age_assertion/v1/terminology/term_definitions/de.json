@@ -1,0 +1,35 @@
+{
+    "id1": {
+        "text": "Altersangabe",
+        "description": "Eine Aussage über das Alter einer Person zu einem bestimmten Zeitpunkt.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Ereigniszeitpunkt",
+        "description": "Standardwert, ein undefinierter Zeitpunkt des Ereignisses, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Chronologisches Alter",
+        "description": "Das Alter einer Person zum Zeitpunkt des Ereignisses, berechnet anhand des Geburtsdatums.",
+        "comment": "In den meisten Anwendungsfällen wird der Datentyp DV_DURATION zur Erfassung des chronologischen Alters verwendet. Der Datentyp DV_INTERVAL_DURATION wird für die Aufzeichnung eines strukturierten Altersintervalls in Fällen verwendet, in denen Unsicherheit über das genaue Alter der Person besteht. Der Datentyp DV_QUANTITY wird für die Erfassung eines dezimalen Alters in Jahren oder mittleren julianischen Jahren (365,25 Tage) verwendet. Der Datentyp DV_TEXT wird für die Aufzeichnung einer textuellen Darstellung des Alters der Person oder einer Alterskategorie verwendet, die häufig in Fragebögen zu finden ist. Zum Beispiel: \"P3M2W\", \"0,2884615384615385 a_j\", \"3 Monate 2 Wochen\" oder \"31-40 Jahre\" oder \"Teenager\".",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Korrigiertes Alter",
+        "description": "Das Alter eines Frühgeborenen, das anhand des voraussichtlichen Geburtstermins und nicht des tatsächlichen Geburtsdatums berechnet wird.",
+        "comment": "Auch bekannt als 'Korrigiertes Alter'. In den meisten Anwendungsfällen wird der Datentyp DV_DURATION zur Erfassung des korrigierten Alters verwendet. Der Datentyp DV_QUANTITY wird für die Aufzeichnung eines dezimalen Alters in Jahren oder mittleren julianischen Jahren (365,25 Tage) verwendet, und der Datentyp DV_TEXT wird für die Aufzeichnung einer textuellen Darstellung des Alters der Person verwendet. Zum Beispiel: \"P3M2W\", \"0,2884615384615385 a_j\" oder \"3 Monate 2 Wochen\".",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Kommentar",
+        "description": "Beschreibung des Alters einer Person, das nicht in anderen Datenelementen dargestellt wird.",
+        "adl14_code": "at0006"
+    },
+    "id10": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen.",
+        "adl14_code": "at0009"
+    }
+}

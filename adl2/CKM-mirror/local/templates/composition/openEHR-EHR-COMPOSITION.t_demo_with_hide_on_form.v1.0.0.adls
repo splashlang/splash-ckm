@@ -1,0 +1,71 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=52fa2b9c-ed55-4821-a300-1150fb382c05; build_uid=820ff293-1e51-478b-9694-a8fb43480cfe)
+	openEHR-EHR-COMPOSITION.t_demo_with_hide_on_form.v1.0.0
+
+specialize
+	openEHR-EHR-COMPOSITION.encounter.v1.0.12
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"Initial">
+	original_author = <
+		["name"] = <"????">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template c521b47e-7ec3-4bc7-b58c-8a869912d720 (Demo with hide-on-form)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["MetaDataSet:Sample Set"] = <"Template metadata sample set">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"To show how hide on form works within templates to not display unwanted structural items.">
+			use = <"See purpose">
+		>
+	>
+
+definition
+	COMPOSITION[at0000.1] matches {
+		content matches {
+			use_archetype SECTION[at0.9000, openEHR-EHR-SECTION.t_demo_with_hide_on-soap.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Demo with hide-on-form">
+				description = <"Interaction, contact or care event between a subject of care and healthcare provider(s).">
+			>
+			["at0.9000"] = <
+				text = <"SOAP">
+				description = <"SOAP">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_demo_with_hide_on-soap.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.soap.v0.0.1-alpha
+
+definition
+	SECTION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"SOAP">
+				description = <"Acronym for a group of headings used to aid recording of consistent, problem-oriented notes in a patient's health record.">
+			>
+		>
+	>
+

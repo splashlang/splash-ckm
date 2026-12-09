@@ -1,0 +1,17 @@
+{
+    "id1": {
+        "text": "Document Entry Metadata",
+        "description": "Metadata associated with the documents within the XDM message (XDSDocumentEntry) as defined in the NEHTA CDA Packaging Specification.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Document Creation Time",
+        "description": "Date and/or Time the document was created in the system of origin.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Encounter ID",
+        "description": "Unique ID for this event from the CIS (note, source of info is the SEHR).",
+        "adl14_code": "at0003"
+    }
+}

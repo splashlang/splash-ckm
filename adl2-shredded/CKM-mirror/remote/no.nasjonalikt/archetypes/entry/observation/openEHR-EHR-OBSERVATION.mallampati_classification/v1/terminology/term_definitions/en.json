@@ -1,0 +1,48 @@
+{
+    "id1": {
+        "text": "Modified Mallampati classification",
+        "description": "A classification that relates to the degree of visibility in the oral cavity and pharynx to assess the difficulty of oral intubation by direct laryngoscopy.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any point in time event",
+        "description": "Unspecified point in time event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Mallampati classification",
+        "description": "Mallampati classification.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Comment",
+        "description": "Narrative comment about the Mallampati Classification.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Class 1",
+        "description": "The entire tonsillar pillars, uvula, hard and soft palates are visualised.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Class 2",
+        "description": "Partial uvula and soft palate are visualised.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Class 3",
+        "description": "Only the soft palate is visualised.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Class 4",
+        "description": "No visualisation of any structures beyond the tongue, only the hard palate is visible.",
+        "adl14_code": "at0009"
+    },
+    "id12": {
+        "text": "Extension",
+        "description": "Additional information required to capture local context or to align with other reference models/formalisms.",
+        "comment": "For example: Local hospital departmental infomation or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0011"
+    }
+}

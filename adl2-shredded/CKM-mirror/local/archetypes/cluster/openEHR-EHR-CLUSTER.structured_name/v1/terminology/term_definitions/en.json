@@ -1,0 +1,31 @@
+{
+    "id1": {
+        "text": "Structured name of a person",
+        "description": "Discrete components of an individual's name.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Title",
+        "description": "One or more honorific form(s) of address commencing a name.",
+        "comment": "Occurrences for this data element are set to 0..* to allow for more than one Title to be recorded. Coding with an external terminology is preferred, where possible. For example: 'Doctor'; 'Ms'; 'Mx'; or 'Professor Dr'.",
+        "adl14_code": "at0001"
+    },
+    "id6": {
+        "text": "Family name",
+        "description": "One or more name(s) that an individual has in common with a family group.",
+        "comment": "Also known as 'Last name' or 'Surname'. Occurrences for this data element are set to 0..* to allow for more than one Family name to be recorded. Complex names such as 'El Haddad' or 'van der Heyden' can be recorded using this naming pattern, as identified in ISO 22220 (Annex F), but for the intended use case for this archetype it is most likely that the full family name will be recorded as a string.",
+        "adl14_code": "at0005"
+    },
+    "id3": {
+        "text": "Given name",
+        "description": "One or more unique name(s) used to identify an individual within a family group.",
+        "comment": "Occurrences for this data element are set to 0..* to allow for more than one Given name to be recorded. In addition, this data element may be cloned and renamed within a template to allow discrete recording of different types of Given name - for example 'First name', 'Middle name', 'Preferred name' or 'Nickname', as required for a specific use case.",
+        "adl14_code": "at0002"
+    },
+    "id7": {
+        "text": "Suffix",
+        "description": "One or more term(s) placed after all other name components, usually to differentiate an individual from a family member with identical Given and Family name components.",
+        "comment": "Occurrences for this data element are set to 0..* to allow for more than one Suffix to be recorded. Coding with an external terminology is preferred, where possible. For example: 'Junior (Jr)'; 'Senior (Sr)'; 'Second (II)'.",
+        "adl14_code": "at0006"
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "id1": {
+        "text": "Source information",
+        "description": "Information sourced from a third party that is utilised as part of a remote assessment or report.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Source information",
+        "description": "Identification of the original, or source of, information being assessed.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Path",
+        "description": "Identification of the path to the archetype or data node for  the original information.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Quality",
+        "description": "Assessment regarding 'fitness for use' of the original information.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Adequate for Use",
+        "description": "The original information is deemed to be 'fit for use'.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Not Adequate for Use",
+        "description": "The original information is not deemed to be 'fit for use'.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Comment",
+        "description": "Narrative about the source information not captured in other data fields.",
+        "adl14_code": "at0007"
+    },
+    "id10": {
+        "text": "Extension",
+        "description": "Additional information required to capture local context or to align with other reference models/formalisms.",
+        "comment": "For example: Local hospital departmental infomation or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0009"
+    },
+    "ac9000": {
+        "text": "Quality (synthesised)",
+        "description": "Assessment regarding 'fitness for use' of the original information. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

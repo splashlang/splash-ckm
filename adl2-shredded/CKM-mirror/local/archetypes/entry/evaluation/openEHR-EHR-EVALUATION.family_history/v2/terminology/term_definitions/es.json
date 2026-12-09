@@ -1,0 +1,234 @@
+{
+    "id1": {
+        "text": "Resumen de antecedentes familiares",
+        "description": "Información resumida sobre los problemas de salud significativos encontrados en los miembros de la familia.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Resumen",
+        "description": "Resumen con vision general sobre problemas, diagnósticos, marcadores psicosociales, ambientales y genéticos que se han identificado en los miembros de la familia.",
+        "comment": "Este campo se puede utilizar para registrar un resumen o la conclusión de todos los hallazgos, para información de antecedentes familiares no estructurada registrada en registros clínicos o para importar datos textuales de sistemas clínicos existentes o heredados.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Por miembro de familia",
+        "description": "Detalles sobre un miembro específico de la familia",
+        "comment": "Los elementos de datos de este cluster se relacionarán con la persona identificada por su nombre o alias. Repita el uso del cluster para otros miembros de la familia.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Nombre del miembro de familia",
+        "description": "Nombre del miembro de la familia.",
+        "comment": "Por ejemplo: «Tía Susan» o «Susan Smith». Sin embargo, por motivos de privacidad, podría no ser apropiado grabar, compartir ni mostrar públicamente, por lo que en este caso se debe usar el alias.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Fecha de nacimiento",
+        "description": "Fecha de nacimiento completa o parcial del miembro de la familia.",
+        "adl14_code": "at0005"
+    },
+    "id9": {
+        "text": "Historia clínica",
+        "description": "Detalle sobre problemas o diagnósticos del familiar.",
+        "comment": "Si se requieren más detalles, sugiera utilizar EVALUATION.problem_diagnosis o el arquetipo ACTION.procedure y especificar el 'Sujeto de atención' como el miembro de la familia, en lugar del sujeto del registro de salud.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Nombre del problema/diagnóstico",
+        "description": "Identificación del problema o diagnóstico significativo en el miembro familiar identificado.",
+        "comment": "Siempre que sea posible, es preferible codificar el nombre del problema o diagnóstico con una terminología. Este elemento de datos puede vincularse a un registro detallado de un problema o diagnóstico mediante el arquetipo EVALUATION.problem_diagnosis, con el sujeto de atención asignado al familiar, no al paciente.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Edad en el momento del diagnóstico clínico",
+        "description": "Edad estimada o real del miembro de la familia cuando se reconoció clínicamente el problema/diagnóstico.",
+        "comment": "Para problemas de salud con ocurrencias múltiples, esto describe la primera ocurrencia conocida.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Edad en el momento de la muerte",
+        "description": "Edad exacta o estimada del miembro de la familia en el momento de la muerte.",
+        "comment": "La edad de fallecimiento puede ser útil si el problema o diagnóstico que causó el fallecimiento se considera un factor de riesgo para el sujeto del historial médico. Por ejemplo: la muerte de la madre por cáncer de mama a una edad temprana aumenta significativamente el riesgo de cáncer de mama en una hija.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Descripción clínica",
+        "description": "Descripción narrativa o comentarios sobre aspectos clínicos del problema/diagnóstico del familiar.",
+        "adl14_code": "at0012"
+    },
+    "id15": {
+        "text": "Relación con la muerte",
+        "description": "Relación del problema/diagnóstico con la muerte de este familiar.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Parentesco",
+        "description": "La relación del familiar con el sujeto que recibe la atención.",
+        "comment": "Por ejemplo: madre, padrastro, abuela materna o tío paterno. Se prefiere codificar el parentesco con una terminología, siempre que sea posible, incluyendo la especificación de los apellidos materno y paterno según sea necesario.",
+        "adl14_code": "at0016"
+    },
+    "id21": {
+        "text": "Alias",
+        "description": "Un nombre o etiqueta alternativa para identificar de forma única a un miembro de la familia, sin utilizar un nombre personal que pueda identificar públicamente al individuo.",
+        "comment": "Para ayudar a distinguir a una persona de varios miembros de la familia con parentescos idénticos. Por ejemplo, la etiqueta para distinguir a una hermana específica de tres hermanas conocidas podría ser «hermana mayor», «hermana pelirroja» o «hermana n.º 1».",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Descripción biomarcadores",
+        "description": "Descripción de los marcadores biológicos de riesgo identificados en este miembro de la familia.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Fallecido",
+        "description": "¿Ha fallecido el miembro de la familia?",
+        "comment": "Registrar como 'Verdadero' si el miembro de la familia ha fallecido.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Biomarcadores",
+        "description": "Información detallada sobre indicadores mensurables de un estado o condición biológica del miembro de la familia.",
+        "comment": "Por ejemplo: información detallada sobre mutaciones del gen BRCA en familiares.\r\nNota: Se necesitarán más datos en el futuro para registrar información detallada sobre marcadores genéticos.",
+        "adl14_code": "at0024"
+    },
+    "id27": {
+        "text": "Última actualización",
+        "description": "La fecha en que se actualizó por última vez este resumen de historia familiar.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Detalles de los biomarcadores",
+        "description": "Detalles estructurados sobre marcadores biológicos.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Por problema",
+        "description": "Detalles sobre la presencia de un problema o diagnóstico específico en miembros de la familia.",
+        "comment": "Si el problema tiene una predisposición genética dentro de las familias, solo los familiares genéticos deben considerarse en estos datos. Si el problema tiene efectos psicosociales o ambientales, también pueden incluirse familiares no genéticos.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Nombre del problema/diagnóstico",
+        "description": "Identificación del problema o diagnóstico significativo en la familia en general.",
+        "comment": "Éste es el problema para el que se recopilarán datos agregados que impliquen a los miembros de la familia. Se prefiere, siempre que sea posible, la codificación del problema de índice con una terminología.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Descripcion",
+        "description": "Descripción narrativa sobre la ocurrencia del problema o diagnóstico en miembros de la familia.",
+        "adl14_code": "at0030"
+    },
+    "id46": {
+        "text": "Extensión",
+        "description": "Información adicional, que se pueda necesitar, para capturar contenido local o para alinearse con otros modelos/formalismos de referencia.",
+        "comment": "Por ejemplo: requisitos locales de información o metadatos adicionales para alinearse con los equivalentes de FHIR o CIMI.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Comentario",
+        "description": "Información adicional sobre el miembro de la familia no capturada en otros campos.",
+        "adl14_code": "at0046"
+    },
+    "id49": {
+        "text": "Detalles de los miembros de familia",
+        "description": "Detalles estructurados sobre el familiar identificado.",
+        "comment": "Puede incluir detalles estructurados que identifiquen al miembro de la familia de manera más específica u otros detalles relevantes a la historia familiar del miembro de la familia.",
+        "adl14_code": "at0048"
+    },
+    "id54": {
+        "text": "Multimedia",
+        "description": "Representación multimedia de la historia familiar.",
+        "comment": "Por ejemplo: un árbol genealógico.",
+        "adl14_code": "at0053"
+    },
+    "id59": {
+        "text": "Fecha de la muerte",
+        "description": "Fecha total o parcial de fallecimiento del familiar.",
+        "comment": "La fecha de fallecimiento puede ser útil en algunas situaciones en las que el mes de fallecimiento puede facilitar la toma de decisiones o identificar grupos de enfermedades. Por ejemplo: alérgenos ambientales que desencadenan exacerbaciones respiratorias; o eventos como la Navidad.",
+        "adl14_code": "at0058"
+    },
+    "id60": {
+        "text": "Detalles del problema",
+        "description": "Detalles estructurados sobre el problema identificado o diagnóstico.",
+        "comment": "Por ejemplo: prevalencia del problema/diagnóstico en la familia.",
+        "adl14_code": "at0059"
+    },
+    "id61": {
+        "text": "Sexo biológico",
+        "description": "El sexo biológico del miembro de la familia",
+        "comment": "Se prefiere codificar el sexo con una terminología, siempre que sea posible.",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Causa directa o estrechamente relacionada",
+        "description": "El problema o diagnóstico fue una causa directa o estrechamente relacionada con la causa directa de la muerte.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "No relacionada",
+        "description": "El problema o diagnóstico no estuvo relacionado con la causa de la muerte.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Indeterminada",
+        "description": "Es imposible determinar si el problema o diagnóstico estuvo estrechamente relacionado con la causa directa de la muerte",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "Grado de parentesco",
+        "description": "El grado de parentesco entre el sujeto que recibe la atención y el familiar.",
+        "comment": "Si el elemento de datos 'Parentesco' utiliza términos precoordinados que incluyen el grado de relación, entonces este elemento de datos es redundante.",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Pariente de primer grado",
+        "description": "50 % de participación genética con el sujeto; por ejemplo, padre, madre, hermano o hijo.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Pariente de segundo grado",
+        "description": "25 % de participación genética con el sujeto; por ejemplo, abuelos, tías, tíos, sobrinos, nietos y medio hermanos.",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "Pariente de tercer grado",
+        "description": "12,5 % de participación genética con el sujeto; por ejemplo, bisabuelos, tías abuelas, tíos abuelos, primos hermanos, hijos de sobrinos y sobrinas, y bisnietos.",
+        "adl14_code": "at0067"
+    },
+    "id69": {
+        "text": "Linia familiar",
+        "description": "Identificación de la línea familiar materna o paterna en el parentesco.",
+        "comment": "Si el elemento de datos 'Parentesco' utiliza términos precoordinados que incluyen la línea familiar, entonces este elemento de datos es redundante",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Línea materna",
+        "description": "Emparentado a través de la madre del sujeto",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "Línea paterna",
+        "description": "Emparentado a través del padre del sujeto",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Impacto",
+        "description": "Evaluación global del impacto o relevancia, para el sujeto de la história clínica, de un problema de salud presente en miembros de la familia.",
+        "comment": "El mismo problema o diagnóstico  en miembros de la familia, aún con la misma gravedad, puede tener un impacto diferente en cada cada sujeto de la historia clínica. Este factor de relevancia implica ajustar el impacto general de ese problema de salud según las características del sujeto de la historia clínica.\r\nPor ejemplo:",
+        "adl14_code": "at0071"
+    },
+    "ac9000": {
+        "text": "Grado de parentesco (synthesised)",
+        "description": "El grado de parentesco entre el sujeto que recibe la atención y el familiar. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Linia familiar (synthesised)",
+        "description": "Identificación de la línea familiar materna o paterna en el parentesco. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Relación con la muerte (synthesised)",
+        "description": "Relación del problema/diagnóstico con la muerte de este familiar. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

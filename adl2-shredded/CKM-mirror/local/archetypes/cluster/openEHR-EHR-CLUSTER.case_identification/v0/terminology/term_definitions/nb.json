@@ -1,0 +1,42 @@
+{
+    "id1": {
+        "text": "Case identifikasjon",
+        "description": "For registrering av case identifikasjons detaljer for offentlige helseformål.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Case identifikator",
+        "description": "Case Identifikatoren.i",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Case påbegynt",
+        "description": "Dato for når casen startet,",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Status",
+        "description": "Statusen av casen. En status for gjennomført betyr at pasienten er blitt assosiert med den gitte saksnummer. En status som abortert, betyr at pasienten var assosiert med feil case nummer (saksnummer).",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Ferdig",
+        "description": "Casen er blitt assosiert med en given identifikator.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Abortert",
+        "description": "Personen er blitt assosiert med case identifikatoren ved en feil.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Case identifisert",
+        "description": "Tekst eller kodet beskrivelse av den identifiserte case .",
+        "adl14_code": "at0006"
+    },
+    "ac9000": {
+        "text": "Status (synthesised)",
+        "description": "Statusen av casen. En status for gjennomført betyr at pasienten er blitt assosiert med den gitte saksnummer. En status som abortert, betyr at pasienten var assosiert med feil case nummer (saksnummer). (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

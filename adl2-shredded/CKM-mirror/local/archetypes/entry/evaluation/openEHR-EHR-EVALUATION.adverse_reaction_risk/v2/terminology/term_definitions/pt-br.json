@@ -1,0 +1,179 @@
+{
+    "id1": {
+        "text": "Risco de Reação Adversa",
+        "description": "*Clinical assessment of the propensity for an individual to experience a harmful or undesirable physiological response if exposed, or re-exposed, to a substance. (en)",
+        "comment": "As substâncias incluem , mas não estão limitadas a: uma substância terapêutica administrada corretamente a uma dosagem apropriada para o indivíduo; alimento; material derivado de plantas ou animais ; ou veneno de picadas de insetos",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "*Substance(en)",
+        "description": "*Identification of a substance, or substance class, that is considered to put the individual at risk of an adverse reaction event.(en)",
+        "comment": "*Both an individual substance and a substance class are valid entries in 'Substance'. A substance may be a compound of simpler substances, for example a medicinal product. It is strongly recommended that the 'Substance' is coded with a terminology capable of triggering decision support, where possible. For example: Snomed CT, DM+D, RxNorm, NDFRT, ATC, New Zealand Universal List of Medicines and Australian Medicines Terminology. Free text entry should only be used if there is no appropriate terminology available. (en)",
+        "source": "*openEHR,FHIR,DAM(en)",
+        "adl14_code": "at0002"
+    },
+    "id7": {
+        "text": "Comentários",
+        "description": "Narrativa adicional sobre a propensão para a reação adversa, não capturada em outros campos.",
+        "comment": "Por exemplo: incluir motivo para sinalizar uma criticidade de alto risco; e instruções relacionadas com a exposição futura ou a administração da substância, tais como a administração dentro de uma unidade de terapia intensiva ou sob cobertura de corticosteróide",
+        "adl14_code": "at0006"
+    },
+    "id48": {
+        "text": "Apoio às informações clínicas do registro",
+        "description": "Link para mais informações sobre a apresentação e as conclusões que existe em outro lugar no registro de saúde, incluindo relatórios de teste de alergia.",
+        "comment": "*For example, presenting symptoms, examination findings, diagnosis etc. (en)",
+        "adl14_code": "at0047"
+    },
+    "id59": {
+        "text": "Mecanismo da Reação",
+        "description": "Identificação do mecanismo fisiológico subjacente para a reação adversa",
+        "comment": "Respostas imune-mediada tem sido tradicionalmente consideradas como um indicador para a escalada de risco significativo no futuro. Conhecimentos atuais sugerem que algumas reações que previamente se pensava serem imunes são na verdade não imunes e ainda carregam o risco de ameaça à vida.\r\n\r\nTestes imunológicos podem fornecer elementos de prova para o mecanismo e a substância causal, mas os testes não são 100% sensíveis ou específicos para uma sensibilidade.\r\n\r\nÉ reconhecido que a maioria dos clínicos não serão capazes de distinguir o mecanismo de qualquer reação específica. No entanto, este elemento de dados está incluído porque muitos sistemas legados tem capturado esse atributo",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Imune - mediada",
+        "description": "Reação imune-mediada, incluindo hipersensibilidade e reações alérgicas.",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Não imune-mediada",
+        "description": "Reação Não Imuno-mediada, que inclui pseudo alergias, intolerâncias, efeitos colaterais, toxicidade de drogas (por exemplo, a gentamicina).",
+        "adl14_code": "at0060"
+    },
+    "id63": {
+        "text": "Ultima atualização",
+        "description": "Data quando a propensão ou o evento de reação foi atualizado.",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "*Verification status (en)",
+        "description": "Declaração sobre a certeza da propensão ou potenciais riscos futuros, da substância identificada para causar uma reação.",
+        "comment": "*Decision support would typically raise alerts for 'Unconfirmed' and 'Confirmed', and ignore a 'Refuted' reaction. Clinical systems may choose not to display Adverse reaction entries with a 'Refuted' status in the Adverse Reaction List. However, 'Refuted' may be useful for reconciliation of the adverse reaction list or when communicating between systems. Some implementations may choose to make this field mandatory. The free text data type will allow for local variation by enabling other value sets to be applied to this data element in a template - in this situation it is recommended that values should be coded using a terminology. (en)",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "*Unconfirmed (en)",
+        "description": "*The propensity for a reaction to the identified 'Substance' has not been objectively verified. (en)",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Confirmada",
+        "description": "*The propensity for a reaction to the identified 'Substance' has been objectively verified. This may include clinical evidence by testing, re-challenge or observation. (en)",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Refutada",
+        "description": "*A propensity for a reaction to the identified 'Substance' has been disputed or disproven with a sufficient level of clinical certainty to justify invalidating the assertion. This may include clinical evidence by testing, re-challenge or observation. (en)",
+        "adl14_code": "at0066"
+    },
+    "id102": {
+        "text": "Criticidade",
+        "description": "Uma indicação do potencial de danos nos órgãos críticos do sistema ou conseqüência de ameaça à vida",
+        "comment": "*This can be regarded as a predictive judgement of a 'worst case scenario'. In most contexts 'Low' would be regarded as the default value. (en)",
+        "adl14_code": "at0101"
+    },
+    "at102": {
+        "text": "Baixo",
+        "description": "Exposição a substâncias passíveis de danos nos órgãos críticos do sistema ou conseqüência de ameaça à vida. Futura exposição à substância identificada deve ser considerada uma contra-indicação relativa em circunstâncias clínicas normais.",
+        "adl14_code": "at0102"
+    },
+    "at103": {
+        "text": "Alto",
+        "description": "Exposição à substância pode resultar em danos ao sistema, órgão crítico ou conseqüência de ameaça à vida. Futura exposição à substância identificada deve ser considerada uma contra-indicação absoluta em circunstâncias clínicas normais.",
+        "adl14_code": "at0103"
+    },
+    "id118": {
+        "text": "Início da última reação",
+        "description": "A data e/ou hora do início da última ocorrência de um evento de reação conhecida.",
+        "comment": "*For example: the actual date and/or time of onset; the interval of time during which the onset occurred; the age of the individual at the time of the onset; or the duration of time since the onset occurred. A partial date is valid, using the DV_DATE_TIME data type, to record only a year. (en)",
+        "adl14_code": "at0117"
+    },
+    "id121": {
+        "text": "Categoria",
+        "description": "Categoria da substância identificada",
+        "comment": "Este elemento de dados foi incluído porque atualmente está sendo capturado em alguns sistemas clínicos. Esses dados podem ser derivados da substância onde são utilizados sistemas de codificação e é efetivamente redundante nessa situação.",
+        "adl14_code": "at0120"
+    },
+    "at121": {
+        "text": "Alimentos",
+        "description": "Qualquer substância consumida para fornecer suporte nutricional para o organismo, tais como o amendoim ou ovo.",
+        "adl14_code": "at0121"
+    },
+    "at122": {
+        "text": "Medicação",
+        "description": "Qualquer substância administrada para alcançar um efeito fisiológico.",
+        "adl14_code": "at0122"
+    },
+    "at123": {
+        "text": "Outros",
+        "description": "Qualquer outra substância encontrada incluindo veneno, látex e outras substâncias ambientais.",
+        "adl14_code": "at0123"
+    },
+    "at124": {
+        "text": "Indeterminado",
+        "description": "Não é possível avaliar com informações disponíveis.",
+        "adl14_code": "at0124"
+    },
+    "at126": {
+        "text": "Indeterminada",
+        "description": "O mecanismo fisiológico não pôde ser determinado.",
+        "adl14_code": "at0126"
+    },
+    "id129": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms.(en)",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR equivalents. (en)",
+        "adl14_code": "at0128"
+    },
+    "id130": {
+        "text": "*Reaction event summary (en)",
+        "description": "*Summary details about each adverse reaction event linked to exposure to the identified 'Substance'. (en)",
+        "adl14_code": "at0129"
+    },
+    "id131": {
+        "text": "*Active/inactive status (en)",
+        "description": "*Status about whether the adverse reaction risk statement is active or inactive. (en)",
+        "adl14_code": "at0130"
+    },
+    "at131": {
+        "text": "*Active (en)",
+        "description": "*The subject is currently experiencing, or is at risk of, a reaction to the identified substance. (en)",
+        "adl14_code": "at0131"
+    },
+    "at132": {
+        "text": "*Inactive (en)",
+        "description": "*The subject is no longer at risk of a reaction to the identified substance. (en)",
+        "adl14_code": "at0132"
+    },
+    "id134": {
+        "text": "*Onset of first reaction (en)",
+        "description": "*The onset of the first known occurrence of a reaction event. (en)",
+        "comment": "*For example: the actual date and/or time of onset; the interval of time during which the onset occurred; the age of the individual at the time of the onset; or the duration of time since the onset occurred. A partial date is valid, using the DV_DATE_TIME data type, to record only a year. (en)",
+        "adl14_code": "at0133"
+    },
+    "ac9000": {
+        "text": "*Active/inactive status (en) (synthesised)",
+        "description": "*Status about whether the adverse reaction risk statement is active or inactive. (en) (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "*Verification status (en) (synthesised)",
+        "description": "Declaração sobre a certeza da propensão ou potenciais riscos futuros, da substância identificada para causar uma reação. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Criticidade (synthesised)",
+        "description": "Uma indicação do potencial de danos nos órgãos críticos do sistema ou conseqüência de ameaça à vida (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Categoria (synthesised)",
+        "description": "Categoria da substância identificada (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Mecanismo da Reação (synthesised)",
+        "description": "Identificação do mecanismo fisiológico subjacente para a reação adversa (synthesised)",
+        "adl14_code": "ac9004"
+    }
+}

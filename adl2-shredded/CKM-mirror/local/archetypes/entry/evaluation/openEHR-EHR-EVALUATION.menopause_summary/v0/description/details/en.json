@@ -1,0 +1,14 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record summary information about an individual in relation to menopause.",
+    "use": "Use to record summary information about an individual in relation to menopause, from before the menopausal transition to after menopause.\r\n\r\nThis archetype is intended to be recorded once in the health record and updated as the individual's situation changes. It applies to any individual assigned female at birth, and to any other individual who has, or has had, ovarian tissue, including some individuals with intersex variations.\r\n\r\nWhere ovarian function has not been established, for example, before puberty or in bilateral ovarian agenesis, 'Menopausal status' can be recorded as 'Not applicable'. 'Not applicable' may be used to avoid unnecessary menopause-related questioning or prompts, particularly where repeated questioning may be distressing or traumatic.\r\n\r\nIf ovarian function is identified after 'Postmenopausal' has been recorded, for example, when medically induced menopause proves temporary or ovarian function resumes intermittently in primary ovarian insufficiency, 'Menopausal status' should be revised, and related records, such as those using the EVALUATION.pregnancy_precautions archetype, reviewed.\r\n\r\nThis archetype complements the EVALUATION.menstruation_summary archetype, which records menstrual history, including first and final menstruation. 'Menopausal status' cannot be inferred from menstrual history alone.",
+    "misuse": "Not to be used to record menstrual history, including first or final menstruation. Use the EVALUATION.menstruation_summary archetype for this purpose.\r\n\r\nNot to be used to record diagnoses related to menopause or its cause, or symptoms related to menopause. Use the EVALUATION.problem_diagnosis or CLUSTER.symptom_sign archetypes for these purposes.\r\n\r\nNot to be used to record procedures, such as bilateral oophorectomy. Use the ACTION.procedure archetype for this purpose.\r\n\r\nNot to be used to record ovarian function tests or ovarian reserve. Use the OBSERVATION.laboratory_test_result archetype for this purpose.",
+    "keywords": [
+        "menopause",
+        "perimenopause",
+        "postmenopause",
+        "premenopause",
+        "climacteric",
+        "oophorectomy"
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "language": "[ISO_639-1::pt-br]",
+    "purpose": "Para registar o comprimento do corpo de um indivíduo, medindo da coroa da cabeça a sola do pé.\r\nA medida pode ser tanto real como aproximada, quer seja com a posição do indivíduo de pé ou em decúbito dorsal.",
+    "use": "Usada para gravar a altura real ou comprimento do corpo de um indivíduo a qualquer momento.\r\nA indicação da imperfeição física do corpo pode ser gravado no elemento 'protocolo fatores de confusão', se necessário.\r\nEste é o arquétipo de uso habitual para a medição típica de altura ou comprimento do corpo, independente da situação clínica. \r\nTambém pode ser usado para a gravação de uma altura aproximada ou de medição do comprimento do corpo em um cenário clínico no qual não é possível medir uma altura ou comprimento exato - por exemplo, a medição de uma criança que não coopera. Isso não é modelada explicitamente no arquétipo como o modelo de referência openEHR permite que o atributo de aproximação para qualquer tipo de dados quantitativos. Na execução, por exemplo, uma interface de usuário do aplicativo pode permitir que os clínicos para selecionar uma caixa de seleção devidamente setados junto ao campo de dados de altura para indicar que a altura registrada é uma aproximação, ao invés de reais. \r\nEm geral, as medidas de comprimento são recomendados para crianças menores de dois anos de idade e indivíduos que não podem ficar, as medições de altura para todos os outros. \r\nIdealmente, a altura é medida em pé sobre dois pés com peso distribuído uniformemente, os calcanhares unidos e as duas nádegas e calcanhares em contato com uma placa vertical para trás; comprimento do corpo é medido em uma posição totalmente estendida, supino com a pelve plana, pernas estendidas e os pés flexionados. \r\nUse para registar um crescimento e perda de altura. Isso pode ser modelado por restringir a 'qualquer evento' a um intervalo em um modelo associado com a função matemática de aumentar ou diminuir, conforme o caso.",
+    "misuse": "*Not to be used to record an adjusted height, a calculation of the full height of a person who for example are missing parts or all of the lower limbs, or has contractures. A calculated height may be based on measurements of other body parts, and an algorithm. Use specific archetypes for this purpose.\r\n\r\nNot to be used to record growth velocity.\r\n\r\nNot to be used to record the length of an object or specific body part. (en)",
+    "keywords": [
+        "encolhimento",
+        "crescimento",
+        "diminuição",
+        "diminuição da altura",
+        "altura",
+        "comprimento"
+    ]
+}

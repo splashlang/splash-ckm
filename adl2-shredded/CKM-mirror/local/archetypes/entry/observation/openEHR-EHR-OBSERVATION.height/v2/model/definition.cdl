@@ -1,0 +1,73 @@
+	OBSERVATION[id1] matches {
+		data matches {
+			HISTORY[id2] matches {
+				events cardinality matches {1..*; unordered} matches {
+					EVENT[id3] matches {
+						data matches {
+							ITEM_TREE[id4] matches {
+								items cardinality matches {1..*; unordered} matches {
+									ELEMENT[id5] occurrences matches {1} matches {
+										value matches {
+											DV_QUANTITY[id9002] matches {
+												property matches {[at9000]}
+												[magnitude, units] matches {
+													[{|0.0..1000.0|}, {"cm"}],
+													[{|0.0..250.0|}, {"[in_i]"}]
+												}
+											}
+										}
+									}
+									ELEMENT[id19] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9003] 
+										}
+									}
+								}
+							}
+						}
+						state matches {
+							ITEM_TREE[id14] matches {
+								items cardinality matches {0..*; unordered} matches {
+									ELEMENT[id15] occurrences matches {0..1} matches {
+										value matches {
+											DV_CODED_TEXT[id9004] matches {
+												defining_code matches {[ac9001; at16]}
+											}
+										}
+									}
+									ELEMENT[id20] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9005] 
+										}
+									}
+								}
+							}
+						}
+					}
+					POINT_EVENT[id22] occurrences matches {0..1} matches {
+						data matches {
+							use_node ITEM_TREE[id9006] /data[id2]/events[id3]/data[id4]
+						}
+						state matches {
+							use_node ITEM_TREE[id9007] /data[id2]/events[id3]/state[id14]
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id8] matches {
+				items matches {
+					allow_archetype CLUSTER[id12] occurrences matches {0..1} matches {
+						include
+							archetype_id/value matches {/openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*/}
+					}
+					allow_archetype CLUSTER[id23] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+

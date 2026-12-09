@@ -1,0 +1,28 @@
+{
+    "id1.1": {
+        "text": "Disease Activity Score-28 with CRP (DAS28‐CRP)",
+        "description": "Assessment tool used as a measure of disease activity in rheumatoid arthritis (RA), using CRP result.",
+        "comment": "28 joints are examined in this assessment.",
+        "adl14_code": "at0000.1"
+    },
+    "id0.1": {
+        "text": "CRP result",
+        "description": "C-reactive protein test result.",
+        "adl14_code": "at0.1"
+    },
+    "id9.1": {
+        "text": "DAS28-CRP score",
+        "description": "Total DAS 28-CRP score.",
+        "adl14_code": "at0008.1"
+    },
+    "id16.1": {
+        "text": "DAS28-CRP(3) score",
+        "description": "DAS 28-CRP score using only 3 variables, when the Global health parameter is not available.",
+        "adl14_code": "at0015.1"
+    },
+    "at0.9000": {
+        "text": "Concentration",
+        "description": "Concentration",
+        "adl14_code": "at0.9000"
+    }
+}

@@ -1,0 +1,72 @@
+{
+    "id1": {
+        "text": "Probenverarbeitung",
+        "description": "Einzelheiten zur Verarbeitung oder Vorbereitung einer Probe.",
+        "adl14_code": "at0000"
+    },
+    "id72": {
+        "text": "Sequenz",
+        "description": "Die Sequenznummer innerhalb einer mehrstufigen Sequenz.",
+        "comment": "Zum Beispiel: 2 oder Schritt 2 von 3.\r\nLiegt nur ein Verarbeitungsschritt-Ereignis vor oder handelt es sich bei dieser Instanz um die Übersicht aller Verarbeitungsschritte, ist dieses Datenelement redundant.",
+        "adl14_code": "at0071"
+    },
+    "id75": {
+        "text": "Methode",
+        "description": "Die zur Verarbeitung der Probe verwendete Technik oder Methode.",
+        "comment": "Zum Beispiel: Fixieren, Einbetten, Schneiden, Färben, Scannen, Zentrifugieren, Einfrieren. Wenn möglich, wird die Kodierung der Methode mit einer Terminologie bevorzugt.",
+        "adl14_code": "at0074"
+    },
+    "id87": {
+        "text": "Prozessaktivität",
+        "description": "Details einer einzelnen Aktivität, die während eines mehrstufigen Prozesses ausgeführt wird.",
+        "adl14_code": "at0086"
+    },
+    "id89": {
+        "text": "Gerätebeschreibung",
+        "description": "Angaben zum Gerät, das bei der Verarbeitungsaktivität verwendet wird.",
+        "adl14_code": "at0088"
+    },
+    "id90": {
+        "text": "Beschreibung",
+        "description": "Eine narrative Beschreibung der Verarbeitungsaktivität.",
+        "comment": "Zum Beispiel: „Zentrifugiertes EDTA-Plasma, das Plasma wurde von Hand mit einer Einkanalpipette von den Zellen getrennt und das Plasma innerhalb von 2 Stunden eingefroren.“",
+        "adl14_code": "at0089"
+    },
+    "id92": {
+        "text": "Zusatzstoff",
+        "description": "Identifizierung eines bei der Verarbeitung verwendeten Stoffes.",
+        "comment": "Zum Beispiel: Formalin zur Fixierung, Embryo-Kulturmedium oder Pufferlösung. Dieses Datenelement kommt mehrfach vor, sodass mehr als ein Zusatzstoff erfasst werden kann.",
+        "adl14_code": "at0091"
+    },
+    "id93": {
+        "text": "Details zur Prozessaktivität",
+        "description": "Details zu einer einzelnen Aktivität innerhalb eines mehrstufigen Prozesses.",
+        "adl14_code": "at0092"
+    },
+    "id94": {
+        "text": "Zusätzliche Details",
+        "description": "Zusätzliche Details zur Bearbeitung einer Probe.",
+        "adl14_code": "at0093"
+    },
+    "id95": {
+        "text": "Prozessname",
+        "description": "Der Name der Verarbeitungsaktivität.",
+        "comment": "Zum Beispiel: Vorbereitung für die mikroskopische Untersuchung, Vorbereitung der Spermien für die IVF-Behandlung, Fixierung, Dehydrierung, Paraffininfiltration, Zentrifugation.",
+        "adl14_code": "at0094"
+    },
+    "id96": {
+        "text": "Kommentar",
+        "description": "Zusätzlicher Bericht über die Verarbeitung einer Probe, die in anderen Bereichen nicht erfasst wurde.",
+        "adl14_code": "at0095"
+    },
+    "id97": {
+        "text": "Startdatum/-uhrzeit",
+        "description": "Datum und Uhrzeit des Beginns der Prozessaktivität.",
+        "adl14_code": "at0096"
+    },
+    "id98": {
+        "text": "Enddatum/Uhrzeit",
+        "description": "Datum und Uhrzeit des Endes der Prozessaktivität.",
+        "adl14_code": "at0097"
+    }
+}

@@ -1,0 +1,21 @@
+	CLUSTER[id1.1] matches {
+		items matches {
+			ELEMENT[id4.1] 
+			ELEMENT[id22.1] 
+			after [id19]
+			ELEMENT[id18] 
+			ELEMENT[id0.11] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id0.9002] matches {
+						defining_code matches {[ac0.9001]}
+					}
+				}
+			}
+		}
+		/items[id19.1]/value matches {
+			DV_CODED_TEXT[id9004.1] matches {
+				defining_code matches {[ac0.9000]}
+			}
+		}
+	}
+

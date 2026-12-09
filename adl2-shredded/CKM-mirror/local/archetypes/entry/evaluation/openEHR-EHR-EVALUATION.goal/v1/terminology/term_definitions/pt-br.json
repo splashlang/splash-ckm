@@ -1,0 +1,163 @@
+{
+    "id1": {
+        "text": "Objetivo",
+        "description": "Um resultado desejado de saúde ou bem-estar, para o sujeito do cuidado.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Nome do objetivo",
+        "description": "O nome do resultado de saúde desejado.",
+        "comment": "Por exemplo: reduzir a pressão sanguínea; diminuir 10 kg do peso corporal; ou controlar a diabete.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Data proposta do objetivo",
+        "description": "A data desejada ou proposta para alcançar a meta.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Data da finalização do objetivo",
+        "description": "A data real que o objetivo foi alcançado ou abandonado.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Alvo",
+        "description": "Detalhes obre o alvo pretendido.",
+        "comment": "Alvos múltiplos são permitidos. Em algumas situações, será exigido apenas um alvo. Em alguns cenários clínicos a meta pode exigir uma abordagem multifacetada, com uma série de metas que contribuem para um resultado objetivo bem sucedido. Além disso, alguns objetivos podem exigir alvos incrementais para serem ajustados sequencialmente durante um período de tempo.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Trajetória do alvo",
+        "description": "O arquétipo e trajetória da nó para os dados do alvo.",
+        "comment": "Por exemplo: o elemento de dados \"Peso\" no arquétipo OBSERVATION.body_weight.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Alvo",
+        "description": "O alvo pretendido.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Data proposta do alvo",
+        "description": "A data desejada ou prevista para atingir o alvo.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Data final do alvo",
+        "description": "A data real que o objetivo foi alcançado ou abandonado.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Indicação clínica",
+        "description": "Nome do problema ou diagnóstico na qual espera-se ter impacto na resolução do objetivo.",
+        "comment": "Por exemplo: Hipertensão arterial; obesidade; ou Diabetes Tipo 2.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Nome do alvo",
+        "description": "Identificação do alvo pretendido.",
+        "comment": "Por exemplo: pressão arterial sistólica abaixo 140 mmHg; perda de 10 kg de peso corporal; ou HBA1c dentro da normalidade.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Descrição do objetivo",
+        "description": "A descrição do objetivo, incluindo os alvos a serem alcançados, se for importante.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Resultado do objetivo",
+        "description": "Uma palavra, frase ou descrição resumida que representa o resultado efetivo atingido pelo objetivo.",
+        "comment": "Codificação com uma terminologia é preferível, quando possível. Por exemplo: peso corporal planejado atingido; pobre controle da diabete; ou conclusão bem sucedida.",
+        "adl14_code": "at0013"
+    },
+    "at15": {
+        "text": "Alcançado",
+        "description": "O objetivo proposto foi realizado.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Parcialmente alcançado",
+        "description": "O objetivo proposto foi parcialmente realizado.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Não alcançado",
+        "description": "O objetivo proposto não foi realizado ou foi abandonado.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Resultado do alvo",
+        "description": "Uma palavra, frase ou descrição resumida que representa o resultado efetivamente atingido pelo alvo.",
+        "comment": "Codificação com uma terminologia é preferível, quando possível. Este elemento de dados poderia representar o sucesso ou o fracasso, ou algum estado entre quando o objetivo é concluído ou abandonado/removido do registro. Por exemplo: pobre controle de açúcar no sangue, ou conclusão bem sucedida.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Alcanãdo",
+        "description": "O alvo foi atingido.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Parcialmente alcançado",
+        "description": "O alvo foi parcialmente alcançado.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Não alcançado",
+        "description": "O alvo não foi atingido ou foi abandonado.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Comentários do objetivo",
+        "description": "Narrativa adicional sobre o objetivo não foram registrados em outros campos.",
+        "comment": "Por exemplo: a razão porque o objetivo não foi alcançado, ou a descrição pela qual o objetivo foi parcialmente alcançado.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Comentários do alvo",
+        "description": "Narrativa adicional sobre o alvo que não foram registrados em outros campos.",
+        "comment": "Por exemplo: o motivo pelo qual o alvo não foi alcançado, ou a razão pela qual o alvo foi parcialmente alcançado.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Descrição do alvo",
+        "description": "Descrição sobre o alvo pretendido.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Data do início do objetivo",
+        "description": "A data prevista ou proposta para início dos trabalhos para o objetivo.",
+        "comment": "Nota: esta data não pode ser a data da gravação do objetivo.",
+        "adl14_code": "at0025"
+    },
+    "id28": {
+        "text": "Extensão",
+        "description": "Informações adicionais necessárias para capturar o conteúdo local ou para alinhar com outros modelos de referência/formalismos.",
+        "comment": "Por exemplo: os requisitos de informação local ou metadados adicionais para alinhar com o FHIR ou CIMI equivalentes.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Prontidão para a mudança",
+        "description": "Detalhes sobre a prontidão para mudar o comportamento para alcançar o objetivo desejado.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Última atualização",
+        "description": "A data em que o objetivo foi atualizado pela última vez.",
+        "adl14_code": "at0029"
+    },
+    "ac9000": {
+        "text": "Resultado do objetivo (synthesised)",
+        "description": "Uma palavra, frase ou descrição resumida que representa o resultado efetivo atingido pelo objetivo. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* self (en)",
+        "description": "* self (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Resultado do alvo (synthesised)",
+        "description": "Uma palavra, frase ou descrição resumida que representa o resultado efetivamente atingido pelo alvo. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

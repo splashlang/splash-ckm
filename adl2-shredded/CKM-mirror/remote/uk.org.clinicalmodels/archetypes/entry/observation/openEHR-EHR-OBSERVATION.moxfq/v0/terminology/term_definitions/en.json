@@ -1,0 +1,544 @@
+{
+    "id1": {
+        "text": "MOXFQ",
+        "description": "Manchester Oxford Foot Questionnaire (MOXFQ).",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Point in time",
+        "description": "A specific date and/or time which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id7": {
+        "text": "Extension",
+        "description": "Additional information required to capture local context or to align with other reference models/formalisms.",
+        "comment": "e.g. Local hospital departmental infomation or additional metadata to align with HL7 or CDISC equivalents.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Confounding factors",
+        "description": "Record any issues or factors that may impact on the score or interpretation.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "1 Pain in foot or ankle",
+        "description": "Patient-reported extent of pain in foot or ankle during past 4 weeks.",
+        "comment": "Questionnaire wording: \r\n\r\nI have pain in my foot/ankle.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "None of the time",
+        "description": "The patient has not experienced any pain in foot or ankle during past 4 weeks.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Rarely",
+        "description": "The patient has rarely experienced pain in foot or ankle during past 4 weeks.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Some of the time",
+        "description": "The patient has experienced pain in foot or ankle some of the time during past 4 weeks.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Most of the time",
+        "description": "The patient has experienced pain in foot or ankle most of the time during past 4 weeks.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "All of the time",
+        "description": "The patient has experienced pain in foot or ankle all of the time during past 4 weeks.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "2 Avoid walking long distances",
+        "description": "Patient-reported extent of avoiding walking long distances because of pain in foot or ankle.",
+        "comment": "Questionnaire wording: \r\n\r\nI avoid walking long distances because of pain in my foot/ankle.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "All of the time",
+        "description": "The patient has avoided all of the time walking long distances during past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Most of the time",
+        "description": "The patient has avoided most of the time walking long distances during past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Some of the time",
+        "description": "The patient has avoided some of the time walking long distances during past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Rarely",
+        "description": "The patient has avoided rarely walking long distances during past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "None of the time",
+        "description": "The patient has not avoided walking long distances during past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "3 Change way of walking",
+        "description": "Patient-reported extent to which they have changed the way they walk due to pain in foot or ankle.",
+        "comment": "Questionnaire wording:\r\nI change the way I walk due to pain in my foot/ankle.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "All of the time",
+        "description": "The patient has changed the way they walk all of the time during past 4 weeks due to pain in foot or ankle.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Most of the time",
+        "description": "The patient has changed the way they walk most of the time during past 4 weeks due to pain in foot or ankle.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Some of the time",
+        "description": "The patient has changed the way they walk some of the time during past 4 weeks due to pain in foot or ankle.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Rarely",
+        "description": "The patient has changed the way they walk rarely during past 4 weeks due to pain in foot or ankle.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "None of the time",
+        "description": "The patient has not changed the way they walk during past 4 weeks due to pain in foot or ankle.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "4 Walk slowly",
+        "description": "Patient-reported extent to which they have walked slowly because of pain in foot or ankle during past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nI walk slowly because of pain in my foot/ankle.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "All of the time",
+        "description": "The patient has walked slowly all of the time during past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Most of the time",
+        "description": "The patient has walked slowly most of the time during past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Some of the time",
+        "description": "The patient has walked slowly some of the time during past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Rarely",
+        "description": "The patient has walked slowly rarely during past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "None of the time",
+        "description": "The patient has not walked slowly during past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "5 Stop and rest",
+        "description": "Patient-reported extent to which they have had to stop and rest foot or ankle because of pain in past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nI have to stop and rest my foot/ankle because of pain.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "All of the time",
+        "description": "The patient has had to stop and rest foot or ankle because of pain all of the time during past 4 weeks.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Most of the time",
+        "description": "The patient has had to stop and rest foot or ankle because of pain most of the time during past 4 weeks.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Some of the time",
+        "description": "The patient has had to stop and rest foot or ankle because of pain some of the time during past 4 weeks.",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Rarely",
+        "description": "The patient has had to stop and rest foot or ankle because of pain rarely during past 4 weeks.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "None of the time",
+        "description": "The patient has not had to stop and rest foot or ankle because of pain during past 4 weeks.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "6 Avoid hard or rough surfaces",
+        "description": "Patient-reported extent to which they have avoided hard or rough surfaces because of pain in foot or ankle in past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nI have to stop and rest my foot/ankle because of pain.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "All of the time",
+        "description": "The patient has avoided hard or rough surfaces all of the time in past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Most of the time",
+        "description": "The patient has avoided hard or rough surfaces most of the time in past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Some of the time",
+        "description": "The patient has avoided hard or rough surfaces some of the time in past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Rarely",
+        "description": "The patient has avoided hard or rough surfaces rarely in past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "None of the time",
+        "description": "The patient has not avoided hard or rough surfaces in past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "7 Avoid standing for long time",
+        "description": "Patient-reported extent to which they have avoided standing for a long time because of pain in foot or ankle during past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nI avoid standing for a long time because of pain in my foot/ankle.",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "All of the time",
+        "description": "The patient has avoided standing for a long time all of the time in past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "Most of the time",
+        "description": "The patient has avoided standing for a long time most of the time in past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Some of the time",
+        "description": "The patient has avoided standing for a long time some of the time in past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Rarely",
+        "description": "The patient has avoided standing for a long time rarely in past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "None of the time",
+        "description": "The patient has not avoided standing for a long time in past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0049"
+    },
+    "id51": {
+        "text": "8 Use bus or car instead of walking",
+        "description": "Patient-reported extent to which they have caught a bus or used the car instead of walking because of pain in foot or ankle during past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nI catch the bus or use the car instead of walking, because of pain in my foot/ankle.",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "All of the time",
+        "description": "The patient has caught a bus or used the car instead of walking all of the time in past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "Most of the time",
+        "description": "The patient has caught a bus or used the car instead of walking most of the time in past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0052"
+    },
+    "at53": {
+        "text": "Some of the time",
+        "description": "The patient has caught a bus or used the car instead of walking some of the time in past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0053"
+    },
+    "at54": {
+        "text": "Rarely",
+        "description": "The patient has caught a bus or used the car instead of walking rarely in past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "None of the time",
+        "description": "The patient has not caught a bus or used the car instead of walking in past 4 weeks because of pain in foot or ankle.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "9 Feel self-conscious",
+        "description": "Patient-reported extent to which they have felt self-conscious about foot or ankle during past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nI feel self-conscious about my foot/ankle.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "All of the time",
+        "description": "The patient has felt self-conscious about foot or ankle all of the time in past 4 weeks.",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Most of the time",
+        "description": "The patient has felt self-conscious about foot or ankle most of the time in past 4 weeks.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Some of the time",
+        "description": "The patient has felt self-conscious about foot or ankle some of the time in past 4 weeks.",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Rarely",
+        "description": "The patient has felt self-conscious about foot or ankle rarely in past 4 weeks.",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "None of the time",
+        "description": "The patient has not felt self-conscious about foot or ankle in past 4 weeks.",
+        "adl14_code": "at0061"
+    },
+    "id63": {
+        "text": "10 Feel self-conscious about shoes",
+        "description": "Patient-report extent to which they have felt self-conscious about shoes they have to wear during past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nI feel self-conscious about the shoes I have to wear.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "All of the time",
+        "description": "The patient has felt self-conscious about the shoes they have to wear all of the time in past 4 weeks.",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Most of the time",
+        "description": "The patient has felt self-conscious about the shoes they have to wear most of the time in past 4 weeks.",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Some of the time",
+        "description": "The patient has felt self-conscious about the shoes they have to wear some of the time in past 4 weeks.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Rarely",
+        "description": "The patient has felt self-conscious about the shoes they have to wear rarely in past 4 weeks.",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "None of the time",
+        "description": "The patient has not felt self-conscious about the shoes they have to wear in past 4 weeks.",
+        "adl14_code": "at0067"
+    },
+    "id69": {
+        "text": "11 Pain is more painful in the evening",
+        "description": "Patient-reported extent to which pain in foot or ankle has been more painful in the evening during past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nThe pain in my foot/ankle is more painful in the evening.",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "All of the time",
+        "description": "The patient reports that the pain in foot or ankle has been more painful in the evening all of the time in last 4 weeks.",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "Most of the time",
+        "description": "The patient reports that the pain in foot or ankle has been more painful in the evening most of the time in last 4 weeks.",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "Some of the time",
+        "description": "The patient reports that the pain in foot or ankle has been more painful in the evening some of the time in last 4 weeks.",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "Rarely",
+        "description": "The patient reports that the pain in foot or ankle has been more painful in the evening rarely in last 4 weeks.",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "None of the time",
+        "description": "The patient reports that the pain in foot or ankle has not been more painful in the evening in last 4 weeks.",
+        "adl14_code": "at0073"
+    },
+    "id75": {
+        "text": "12 Shooting pains",
+        "description": "Patient-reported extent of shooting pains in foot or ankle during past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nI get shooting pains in my foot/ankle.",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "All of the time",
+        "description": "The patient has experienced shooting pains in foot or ankle all of the time in past 4 weeks.",
+        "adl14_code": "at0075"
+    },
+    "at76": {
+        "text": "Most of the time",
+        "description": "The patient has experienced shooting pains in foot or ankle most of the time in past 4 weeks.",
+        "adl14_code": "at0076"
+    },
+    "at77": {
+        "text": "Some of the time",
+        "description": "The patient has experienced shooting pains in foot or ankle some of the time in past 4 weeks.",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "Rarely",
+        "description": "The patient has experienced shooting pains in foot or ankle rarely in past 4 weeks.",
+        "adl14_code": "at0078"
+    },
+    "at79": {
+        "text": "None of the time",
+        "description": "The patient has not experienced shooting pains in foot or ankle in past 4 weeks.",
+        "adl14_code": "at0079"
+    },
+    "id81": {
+        "text": "13 Pain prevents activities",
+        "description": "Patient-reported extent to which pain in foot or ankle has prevented them from carrying out work or everyday activities during past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nThe pain in my foot/ankle prevents me from carrying out my work/everyday activities.",
+        "adl14_code": "at0080"
+    },
+    "at81": {
+        "text": "All of the time",
+        "description": "The patient reports that the pain in foot or ankle has prevented them from carrying out work or everyday activities all of the time in past 4 weeks.",
+        "adl14_code": "at0081"
+    },
+    "at82": {
+        "text": "Most of the time",
+        "description": "The patient reports that the pain in foot or ankle has prevented them from carrying out work or everyday activities most of the time in past 4 weeks.",
+        "adl14_code": "at0082"
+    },
+    "at83": {
+        "text": "Some of the time",
+        "description": "The patient reports that the pain in foot or ankle has prevented them from carrying out work or everyday activities some of the time in past 4 weeks.",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Rarely",
+        "description": "The patient reports that the pain in foot or ankle has prevented them from carrying out work or everyday activities rarely in past 4 weeks.",
+        "adl14_code": "at0084"
+    },
+    "at85": {
+        "text": "None of the time",
+        "description": "The patient reports that the pain in foot or ankle has not prevented them from carrying out work or everyday activities in past 4 weeks.",
+        "adl14_code": "at0085"
+    },
+    "id87": {
+        "text": "14 Unable to do all social or recreational activities",
+        "description": "Patient-reported extent to which they have been unable to do all their social or recreational activities due to pain in foot or ankle during past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nI am unable to do all my social or recreational activities because of pain in my foot/ankle.",
+        "adl14_code": "at0086"
+    },
+    "at87": {
+        "text": "All of the time",
+        "description": "The patient has been unable to do all their social or recreational activities due to pain in foot or ankle all of the time in past 4 weeks.",
+        "adl14_code": "at0087"
+    },
+    "at88": {
+        "text": "Most of the time",
+        "description": "The patient has been unable to do all their social or recreational activities due to pain in foot or ankle most of the time in past 4 weeks.",
+        "adl14_code": "at0088"
+    },
+    "at89": {
+        "text": "Some of the time",
+        "description": "The patient has been unable to do all their social or recreational activities due to pain in foot or ankle some of the time in past 4 weeks.",
+        "adl14_code": "at0089"
+    },
+    "at90": {
+        "text": "Rarely",
+        "description": "The patient has been unable to do all their social or recreational activities due to pain in foot or ankle rarely in past 4 weeks.",
+        "adl14_code": "at0090"
+    },
+    "at91": {
+        "text": "None of the time",
+        "description": "The patient has been able to do all their social or recreational activities due to pain in foot or ankle in past 4 weeks.",
+        "adl14_code": "at0091"
+    },
+    "id93": {
+        "text": "15 Pain severity",
+        "description": "Patient-reported estimation of usual pain severity in foot or ankle during past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nDuring the past 4 weeks how would you describe the pain you usually have in your foot/ankle?",
+        "adl14_code": "at0092"
+    },
+    "at93": {
+        "text": "Severe",
+        "description": "Patient reports usual pain during past 4 weeks to have been severe.",
+        "adl14_code": "at0093"
+    },
+    "at94": {
+        "text": "Moderate",
+        "description": "Patient reports usual pain during past 4 weeks to have been moderate.",
+        "adl14_code": "at0094"
+    },
+    "at95": {
+        "text": "Mild",
+        "description": "Patient reports usual pain during past 4 weeks to have been mild.",
+        "adl14_code": "at0095"
+    },
+    "at96": {
+        "text": "Very mild",
+        "description": "Patient reports usual pain during past 4 weeks to have been very mild.",
+        "adl14_code": "at0096"
+    },
+    "at97": {
+        "text": "None",
+        "description": "Patient reports no pain during past 4 weeks.",
+        "adl14_code": "at0097"
+    },
+    "id99": {
+        "text": "16 Pain at night",
+        "description": "Patient-reported extent of being troubled by pain from foot or ankle at night during past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nDuring the past 4 weeks have you been troubled by pain from your foot/ankle in bed at night?",
+        "adl14_code": "at0098"
+    },
+    "at99": {
+        "text": "Every night",
+        "description": "Patient has been troubled by pain from foot or ankle every night in past 4 weeks.",
+        "adl14_code": "at0099"
+    },
+    "at100": {
+        "text": "Most nights",
+        "description": "Patient has been troubled by pain from foot or ankle most nights in past 4 weeks.",
+        "adl14_code": "at0100"
+    },
+    "at101": {
+        "text": "Some nights",
+        "description": "Patient has been troubled by pain from foot or ankle some nights in past 4 weeks.",
+        "adl14_code": "at0101"
+    },
+    "at102": {
+        "text": "Only 1 or 2 nights",
+        "description": "Patient has been troubled by pain from foot or ankle only 1 or 2 nights in past 4 weeks.",
+        "adl14_code": "at0102"
+    },
+    "at103": {
+        "text": "No nights",
+        "description": "Patient has not been troubled by pain from foot or ankle at night in past 4 weeks.",
+        "adl14_code": "at0103"
+    },
+    "id105": {
+        "text": "Total score",
+        "description": "Total score from Questions 1 to 16, weighted according to these rules: sum of Questions 1,11,12,15 and 16 multiplied by 5 PLUS sum of Questions 2-8 multiplied by 3.57 PLUS sum of Questions 9, 10, 13 and 14 multiplied by 6.25 rounded to nearest integer.",
+        "adl14_code": "at0104"
+    },
+    "id106": {
+        "text": "Average score",
+        "description": "Average score from Questions 1-16, weighted according to these rules: sum of Questions 1,11,12,15 and 16 multiplied by 5 PLUS sum of Questions 2-8 multiplied by 3.57 PLUS sum of Questions 9, 10, 13 and 14 multiplied by 6.25, rounded to nearest integer.",
+        "adl14_code": "at0105"
+    },
+    "id107": {
+        "text": "Pain score",
+        "description": "Total pain score calculated from Questions 1, 11,12,15 and 16 multiplied by 5 rounded to nearest integer.",
+        "adl14_code": "at0106"
+    },
+    "id108": {
+        "text": "Walking and standing score",
+        "description": "Total score from questions 2-8 multiplied by 3.57 and rounded to nearest integer.",
+        "adl14_code": "at0107"
+    },
+    "id109": {
+        "text": "Social interaction score",
+        "description": "Total score from questions 9, 10, 13 and 14 multiplied by 6.25 and rounded to nearest integer.",
+        "adl14_code": "at0108"
+    }
+}

@@ -1,0 +1,145 @@
+{
+    "id1": {
+        "text": "Endereço",
+        "description": "Detalhes sobre a localização de uma pessoa, edifício físico ou ponto de referência.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Linha de endereço",
+        "description": "Uma linha de endereço não estruturada que representa todos os detalhes relevantes do nível da rua ou da caixa postal que dariam suporte à identificação de um local.",
+        "comment": "Ocorrências para este elemento de dados é definido como 0..* para permitir que um ou mais elementos de dados de \"Linha de endereço\" em texto livre representem a enorme variedade de maneiras pelas quais detalhes \"no nível da rua\" podem precisar ser registrados dentro do contexto de uma \"Cidade\" especificada. Várias linhas de endereço podem ser representadas em um modelo, renomeado como \"Linha de endereço 1\", \"Linha de endereço 2\", etc. Por exemplo: \"7A/52 Davis Street\" ou \"Apartamento 7A\" como Linha de endereço 1 com \"52 Davis Street\" como Linha de endereço 2; um local de caixa de correio na beira da estrada, como \"RMB 725, Princes Highway\"; ou usando um ponto de referência descritivo, como \"Esquina das Ruas Smith e Brown\" ou \"Segunda casa ao norte do armazém geral com a porta vermelha\".",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Cidade",
+        "description": "O nome da localidade de nível mais baixo que contém o endereço.",
+        "comment": "Por exemplo: subúrbio, cidade, assentamento, vila ou comunidade. Sempre que possível, é preferível codificar com uma terminologia externa. Por exemplo: \"Fitzroy\"; \"Manchester\"; \"Kingston\" ou \"Bergen\".",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Distrito/Condado",
+        "description": "O nome de um distrito do governo local ou área geográfica que contém o endereço.",
+        "comment": "Sempre que possível, é preferível codificar com uma terminologia externa. Por exemplo: os conselhos governamentais locais de \"Surf Coast\" e \"Yarra\" em Victoria, Austrália; e as paróquias de \"Saint Andrew\" e \"Kingston\" na Jamaica.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Estado/Território/Província",
+        "description": "O nome de um grande distrito governamental ou área geográfica que contém o endereço.",
+        "comment": "Sempre que possível, é preferível codificar com uma terminologia externa. Por exemplo: \"Nova Gales do Sul\" e \"Queensland\" na Austrália; \"Colúmbia Britânica\" e \"Nova Escócia\" no Canadá; e os condados de \"Cornwall\", \"Middlesex\" e \"Surrey\" na Jamaica.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "CEP",
+        "description": "O código para uma área de entrega postal contendo o endereço, conforme definido pelo serviço de entrega postal relevante.",
+        "comment": "Também conhecido como código postal ou código postal.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "País",
+        "description": "O nome do país que contém o endereço.",
+        "comment": "Por exemplo: Austrália; Canadá; Jamaica; ou Noruega. Recomenda-se a codificação com uma terminologia externa, como o código de país EN ISO 3166–1 Alfa 2.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Latitude",
+        "description": "Coordenada horizontal (y) de uma geolocalização para o endereço.",
+        "comment": "A latitude é representada por valores positivos ao norte do equador e valores negativos ao sul. Por exemplo, a latitude da Torre Eiffel é 48,858093.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Longitude",
+        "description": "Coordenada horizontal (x) de uma geolocalização para o endereço",
+        "comment": "A longitude é representada por valores negativos a oeste do Meridiano de Greenwich e valores positivos a leste do Meridiano de Greenwich. Por exemplo, a longitude da Torre Eiffel é 2,294694.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Altitude",
+        "description": "A coordenada vertical de uma geolocalização que representa a altura ou profundidade do endereço.",
+        "comment": "Por exemplo, a altitude do topo da Torre Eiffel é de +324m.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Tipo",
+        "description": "Tipo do endereço",
+        "comment": "Por exemplo: Físico ou Postal",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Físico",
+        "description": "Um local físico que pode ser visitado",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "portal",
+        "description": "Endereço usado como destino para envio de cartas ou encomendas.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Ambos",
+        "description": "Endereço de um local físico, também usado como destino de correspondência.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Uso",
+        "description": "O propósito ou uso principal do endereço.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Negócios/Corporativo",
+        "description": "Endereço da localização física de uma empresa ou escritório.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Residencial",
+        "description": "Endereço onde uma pessoa vive regularmente.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Acomodação temporária",
+        "description": "Endereço onde uma pessoa está morando temporariamente.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Comentários",
+        "description": "Narrativa adicional sobre o endereço não capturada em outros campos.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "URL do mapa",
+        "description": "Link para um local em um mapa on-line.",
+        "comment": "Por exemplo: uma localização em um mapa do Google ou iOS.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Endereço estruturado",
+        "description": "Detalhes estruturados ou extensões do endereço.",
+        "comment": "Por exemplo: para representar um endereço estruturado e detalhado, ou ser usado como conceitos padronizados que podem ser concatenados para construir consistentemente uma única 'Linha de endereço'.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Código de geolocalização",
+        "description": "Identificador exclusivo que representa uma localização geográfica precisa.",
+        "comment": "Também conhecido como geocódigo. Por exemplo: coordenadas GPS concatenando longitude, latitude +/-altitude; Código de Localização Aberto ou Plus Code; Universal Transverse Mercator (UTM); e geohash.",
+        "adl14_code": "at0021"
+    },
+    "at9000": {
+        "text": "* Angle, plane (en)",
+        "description": "* Angle, plane (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Tipo (synthesised)",
+        "description": "Tipo do endereço (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Uso (synthesised)",
+        "description": "O propósito ou uso principal do endereço. (synthesised)",
+        "adl14_code": "ac9003"
+    }
+}

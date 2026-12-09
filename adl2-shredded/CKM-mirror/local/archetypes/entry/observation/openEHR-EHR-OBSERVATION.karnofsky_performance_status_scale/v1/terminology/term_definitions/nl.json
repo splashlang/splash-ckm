@@ -1,0 +1,78 @@
+{
+    "id1": {
+        "text": "Karnofsky Performance Status (KPS) score",
+        "description": "Een meetinstrument gebruikt om functionele mogelijkheden van een individu te kwantificeren.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Willekeurig moment in de tijd",
+        "description": "Standaard, ongespecificeerd moment in de tijd dat expliciet gedefinieerd kan worden in een template of tijdens het vastleggen van de data.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Karnofsky Performance Status",
+        "description": "",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Overleden",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Moribund",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Ernstig ziek; opname in ziekenhuis is noodzakelijk; actieve ondersteuning vereist",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Geheel bedlegerig; heeft totale verzorging nodig; opname in ziekenhuis geïndiceerd; fatale afloop dreigt nog niet",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Grotendeels bedlegerig; heeft zorg en hulp nodig",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Heeft veel hulp en frequente medische zorg nodig",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Heeft af en toe hulp nodig, maar is in staat grotendeels voor zichzelf te zorgen",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "In staat voor zichzelf te zorgen; onmogelijk om normale activiteiten te verrichten of om te werken",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Met inspanning tot normale activiteit in staat",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "In staat tot normale activiteit; minimale verschijnselen van de ziekte",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Geen klachten, geen ziekteverschijnselen",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "id18": {
+        "text": "Uitbreiding",
+        "description": "Extra informatie benodigd voor het uitbreiden van het model met lokale informatie of voor het in lijn brengen met andere referentiemodellen of formalismen. \r\n",
+        "comment": "Bijvoorbeeld: lokale informatie eisen of extra metadata om in lijn te brengen met FHIR.",
+        "adl14_code": "at0017"
+    }
+}

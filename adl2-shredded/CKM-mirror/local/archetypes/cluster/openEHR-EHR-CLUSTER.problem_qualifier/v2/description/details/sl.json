@@ -1,0 +1,11 @@
+{
+    "language": "[ISO_639-1::sl]",
+    "purpose": "Za zapisovanje različnih statusov, ki se ponavadi uporablja za aplikacijskimi in kliničnimi sporočili, ki so odvisna od definirane vsebine\r\n\r\n",
+    "use": "Za dodeljevanje pravic EVALUATION.problem_diagnosis.v1 archetype, dodaja informacije za povezovanje. ",
+    "misuse": "It should not be assumed that these qualifiers are safely interoperable unless further definition and alignment is agreed between all sharing parties. A problem which has been defined as 'Inactive' during a hospital admission cannot be assumed to be regarded as 'Inactive' in a primary care setting , where a much longer term perspective is being taken. Similarly terms such as Initial, Interim and Final, whilst helpful to the human observer are unlikely to be precisely enough defined to be safely computable e.g. for decision support. ",
+    "keywords": [
+        "problem",
+        "aktiven",
+        "ni aktiven"
+    ]
+}

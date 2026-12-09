@@ -1,0 +1,70 @@
+{
+    "id1": {
+        "text": "Height/Length",
+        "description": "Height, or body length, is measured from crown of head to sole of foot.",
+        "comment": "Height is measured with the individual in a standing position and body length in a recumbent position.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Height/Length",
+        "description": "The length of the body from crown of head to sole of foot.",
+        "adl14_code": "at0004"
+    },
+    "id12": {
+        "text": "Device",
+        "description": "Description of the device used to measure height or body length.",
+        "adl14_code": "at0011"
+    },
+    "id15": {
+        "text": "Position",
+        "description": "Position of individual when measured.",
+        "adl14_code": "at0014"
+    },
+    "at16": {
+        "text": "Standing",
+        "description": "Height is measured standing on both feet with weight distributed evenly, heels together and both buttocks and heels in contact with a vertical back board.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Comment",
+        "description": "Additional narrative about the measurement, not captured in other fields.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Confounding factors",
+        "description": "Narrative description of any issues or factors that may impact on the measurement.",
+        "comment": "For example: noting of amputation.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Lying",
+        "description": "Length is measured in a fully extended, recumbent position with the pelvis flat, legs extended and feet flexed.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Birth",
+        "description": "Usually the first length measurement, recorded soon after birth. This event will only be used once per health record\r\n.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0022"
+    },
+    "at9000": {
+        "text": "Length",
+        "description": "Length",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Position (synthesised)",
+        "description": "Position of individual when measured. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

@@ -1,0 +1,334 @@
+{
+    "id1": {
+        "text": "Problem/diagnoskvalificering",
+        "description": "Kontextuell eller temporal kvalificering för ett specifikt problem eller diagnos.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Episodicitet",
+        "description": "Kategori av episod för det identifierade problemet/diagnosen.",
+        "comment": "Till exempel: \"Nytt\" gör det möjligt för kliniker att skilja en ny, akut episod av mediaotit som kan ha uppstått strax efter en tidigare diagnos, att skilja den från en olöst eller \"Pågående\" diagnos av kronisk mediaotit. Behandling av återkommande, nya och akuta episoder av ett tillstånd kan skilja sig avsevärt från samma tillstånd som inte svarar på behandlingen. I många situationer kommer läkaren inte att kunna fastställa något, och obestämd kan vara lämpligt.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Aktiv/Inaktiv?",
+        "description": "Kategori som stöder uppdelning av problem och diagnoser i aktiva eller inaktiva problemlistor.",
+        "comment": "De aktiva/inaktiva och aktuella/tidigare dataelementen har liknande klinisk påverkan men representerar en något annorlunda semantik. Båda används aktivt i olika kliniska miljöer, men vanligtvis inte tillsammans. Om en nuvarande/tidigare kvalificering registreras är det sannolikt att detta dataelement är överflödigt. Ett undantag där ett tillstånd kan vara aktuellt men inaktivt är astma som inte orsakar akuta symtom.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Diagnosstatus",
+        "description": "Stadium eller fas av diagnosprocessen.",
+        "comment": "Status bestäms vanligtvis av en kombination av tidpunkten för diagnos plus nivå av klinisk säkerhet som härrör från diagnostiska tester och tillgängliga kliniska bevis. Detta dataelement och 'Diagnostisk säkerhet' i EVALUATION.problem_diagnosis är två viktiga delar i diagnosprocessen, och giltiga kombinationer måste presenteras av programvara som exponerar båda dataelementen, så det är inte möjligt för användare att välja motstridiga kombinationer.\r\nPreliminära eller fungerande diagnoser är avsedda att representera det mest troliga valet av alla alternativ för differentialdiagnoser.",
+        "adl14_code": "at0004"
+    },
+    "at16": {
+        "text": "Preliminära",
+        "description": "Den initiala diagnosen, som vanligtvis är förknippad med låg klinisk säkerhet. Det kan förändras när testresultat eller råd blir tillgängliga.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Arbetssätt",
+        "description": "Interimistisk diagnos baserad på en rimlig klinisk säkerhetsnivå men i väntan på ytterligare testresultat eller klinisk rådgivning. Det kan fortfarande ändras när testresultat eller råd blir tillgängliga.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Fastställd",
+        "description": "En slutlig motiverad diagnos, baserad på en hög nivå av klinisk säkerhet, som kan inkludera kliniska bevis från testresultaten. Det förväntas inte förändras.",
+        "adl14_code": "at0018"
+    },
+    "at26": {
+        "text": "Aktiv",
+        "description": "Problemet eller diagnosen är för närvarande aktiv och kliniskt relevant.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Inaktiv",
+        "description": "Problemet eller diagnosen har inte helt gått tillbaka men är inaktiv eller känns mindre relevant för det nuvarande kliniska sammanhanget.",
+        "adl14_code": "at0027"
+    },
+    "at34": {
+        "text": "Ny",
+        "description": "En ny förekomst av antingen ett nytt eller befintligt problem eller en diagnos. En flagga för \"Första förekomst\" kan spelas in separat för att skilja den första från andra händelser.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Pågående",
+        "description": "Problemet eller diagnosen fortsätter utan att nya, akuta episoder inträffar.",
+        "adl14_code": "at0035"
+    },
+    "id61": {
+        "text": "Nuvarande/förflutna?",
+        "description": "Kategori som stöder uppdelning av problem och diagnoser i aktuella eller tidigare problemlistor.",
+        "comment": "De aktuella/tidigare och aktiva/inaktiva dataelementen har liknande klinisk påverkan men representerar något annorlunda semantik. Båda används aktivt i olika kliniska miljöer, men vanligtvis inte tillsammans. Om en aktiv/inaktiv kvalificering registreras är det sannolikt att detta dataelement är överflödigt. Ett undantag där ett tillstånd kan vara aktuellt men inaktivt är astma som inte orsakar akuta symtom.",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Tidigare",
+        "description": "Ett problem som uppstod tidigare.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Nuvarande",
+        "description": "Ett problem som uppstår för närvarande.",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "Diagnostisk kategori",
+        "description": "Kategori av problemet eller diagnosen inom en specifik episod av vård och/eller lokal vårdkontext.",
+        "comment": "Detta dataelement innehåller en värdeuppsättning som vanligtvis används i diagnostisk kategorisering. I episodiska vårdkontexter (vanligtvis sekundärvård) är det vanligt att kategorisera / organisera diagnoser efter deras förhållande till den huvudsakliga diagnosen som behandlas under den episoden av vården. Dessa kategorier kan också användas för klinisk kodning, rapportering och fakturering. I vissa länder kan den diagnostiska kategorin kallas DRG.\r\n Dessutom tillåter valet av fritext användning av andra lokala värdesatser, efter behov.",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Huvuddiagnos",
+        "description": "Diagnosen fastställdes vara den främsta orsaken till en episod av inlagd patientvård, en episod av vård eller en närvaro på vårdinrättningen.",
+        "adl14_code": "at0064"
+    },
+    "at66": {
+        "text": "Bidiagnos",
+        "description": "Ett problem eller en diagnos som inträffar samtidigt som det primära problemet eller diagnosen. Kan också vara känt som komorbida tillstånd.",
+        "adl14_code": "at0066"
+    },
+    "at70": {
+        "text": "Obestämd",
+        "description": "Det är inte möjligt att avgöra om denna förekomst av problemet eller diagnosen är ny eller pågående.",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Förekomst",
+        "description": "Kategori av förekomsten för detta problem eller diagnos.",
+        "comment": "Detta dataelement kan vara en ytterligare kvalificering till \"Ny\"-värdet i \"Episodicitets\" -uppsättningen, det vill säga att astma kan ha återkommande nya episoder som har upplösningsperioder däremellan. Det kan dock vara viktigt att identifiera den första episoden av astma från alla andra episoder.",
+        "adl14_code": "at0071"
+    },
+    "id74": {
+        "text": "Diagnos vid inskrvning?",
+        "description": "Var problemet eller diagnosen närvarande vid inskrivning?",
+        "comment": "*Record as True or 'Yes' if the problem or diagnosis was present on admission. This data element is a requirement from DRG reporting in some countries. (en)",
+        "adl14_code": "at0073"
+    },
+    "at76": {
+        "text": "Komplikation",
+        "description": "En ogynnsam utveckling av ett problem eller en diagnos.",
+        "adl14_code": "at0076"
+    },
+    "id78": {
+        "text": "Förloppetikett",
+        "description": "Kategori som återspeglar hastigheten på uppkomst och/eller varaktighet och ihållande av problemet eller diagnosen.",
+        "comment": "Definitioner av hur akut kontra kronisk skiljer sig åt för varje diagnos.",
+        "adl14_code": "at0077"
+    },
+    "id84": {
+        "text": "Resolutionsfas",
+        "description": "Läkningsfas för akut problem eller diagnos.",
+        "comment": "Till exempel: följa upplösningen av en mellanörsinfektion.",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Gått tillbaka",
+        "description": "Problem eller diagnos har slutfört de normala faserna för återställning eller läkning och kan anses gått tillbaka.",
+        "adl14_code": "at0084"
+    },
+    "at85": {
+        "text": "Resolution",
+        "description": "Problem eller diagnos går tillfredsställande genom de normala stadierna av återställning eller läkning mot resolution.",
+        "adl14_code": "at0085"
+    },
+    "at86": {
+        "text": "Ej resolution",
+        "description": "Problem eller diagnos går inte tillfredsställande genom de normala stadierna av återställning eller läkning mot resolution.",
+        "adl14_code": "at0086"
+    },
+    "at87": {
+        "text": "Obestämd",
+        "description": "Det är inte möjligt att bestämma problemets eller diagnosens lösning eller läkning.",
+        "adl14_code": "at0087"
+    },
+    "at88": {
+        "text": "Motbevisat",
+        "description": "Den tidigare registrerade diagnosen har omprövats kliniskt eller motbevisats med hög klinisk säkerhet. Denna status används för att korrigera ett fel i journalen.",
+        "adl14_code": "at0088"
+    },
+    "id90": {
+        "text": "Remission",
+        "description": "Status för remission av en obotlig diagnos.",
+        "comment": "Till exempel: status för cancer eller hematologisk diagnos.",
+        "adl14_code": "at0089"
+    },
+    "at90": {
+        "text": "I remission",
+        "description": "Inga pågående tecken eller symtom på sjukdomen har identifierats.",
+        "adl14_code": "at0090"
+    },
+    "at92": {
+        "text": "Inte i remission",
+        "description": "Ingen minskning av tecken eller symtom på sjukdomen har identifierats.",
+        "adl14_code": "at0092"
+    },
+    "at93": {
+        "text": "Obestämd",
+        "description": "Det är inte möjligt att avgöra om det har skett en minskning av tecken eller symtom på sjukdomen.",
+        "adl14_code": "at0093"
+    },
+    "at95": {
+        "text": "Första förekomsten",
+        "description": "Detta är den första förekomsten av detta problem eller diagnos.",
+        "adl14_code": "at0095"
+    },
+    "at96": {
+        "text": "Upprepning",
+        "description": "Ny förekomst av samma problem eller diagnos efter att ett tidigare avsnitt löstes.",
+        "adl14_code": "at0096"
+    },
+    "at97": {
+        "text": "Återfall",
+        "description": "Problem eller diagnos har försämrats efter en period av tillfällig förbättring.",
+        "adl14_code": "at0097"
+    },
+    "id99": {
+        "text": "Level of control",
+        "description": "*Category of the level of control of the problem or diagnosis by the current management. (en)",
+        "adl14_code": "at0098"
+    },
+    "at99": {
+        "text": "Controlled",
+        "description": "*The problem or diagnosis is controlled by current management. (en)",
+        "adl14_code": "at0099"
+    },
+    "at100": {
+        "text": "Indeterminate",
+        "description": "*It is not possible to determine if the problem or diagnosis is controlled by current management. (en)",
+        "adl14_code": "at0100"
+    },
+    "at101": {
+        "text": "Not controlled",
+        "description": "*The problem or diagnosis is not controlled by current management. (en)",
+        "adl14_code": "at0101"
+    },
+    "id103": {
+        "text": "Progression",
+        "description": "*Category of the progression through the course of a chronic problem or diagnosis. (en)",
+        "adl14_code": "at0102"
+    },
+    "at103": {
+        "text": "Improving",
+        "description": "*The problem or diagnosis is improving. (en)",
+        "adl14_code": "at0103"
+    },
+    "at104": {
+        "text": "Stable",
+        "description": "*The problem or diagnosis is unchanged. (en)",
+        "adl14_code": "at0104"
+    },
+    "at105": {
+        "text": "Worsening",
+        "description": "*The problem or diagnosis is worsening. (en)",
+        "adl14_code": "at0105"
+    },
+    "at106": {
+        "text": "Indeterminate",
+        "description": "*It is not possible to determine the progression of the problem or diagnosis. (en)",
+        "adl14_code": "at0106"
+    },
+    "id108": {
+        "text": "*Reason for an ongoing episode (en)",
+        "description": "*Reason for a problem or diagnosis not resolving as expected. (en)",
+        "comment": "*For example: incomplete or failed treatment. (en)",
+        "adl14_code": "at0107"
+    },
+    "at108": {
+        "text": "*Yes (en)",
+        "description": "",
+        "adl14_code": "at0108"
+    },
+    "at109": {
+        "text": "*No (en)",
+        "description": "",
+        "adl14_code": "at0109"
+    },
+    "id111": {
+        "text": "*Comment (en)",
+        "description": "*Additional narrative about the Problem/Diagnosis qualifier values, not captured in other fields. (en)",
+        "adl14_code": "at0110"
+    },
+    "at81": {
+        "text": "*Acute (en)",
+        "description": "*A problem or diagnosis with a rapid onset, a short course, or both. (en)",
+        "adl14_code": "at0081"
+    },
+    "at94": {
+        "text": "*Acute-on-chronic (en)",
+        "description": "*A problem or diagnosis with an acute exacerbation of a chronic condition. (en)",
+        "adl14_code": "at0094"
+    },
+    "at79": {
+        "text": "*Chronic (en)",
+        "description": "*A problem or diagnosis with persistent or long-lasting effects, or that evolves over time. (en)",
+        "adl14_code": "at0079"
+    },
+    "id112": {
+        "text": "*Disorder category (en)",
+        "description": "*A high‑level grouping of the problem or diagnosis. (en)",
+        "comment": "*For example: 'Cancer', 'Mental health and/or addiction', 'Infectious disease', 'Rare disease'. \r\nCoding with a terminology is preferred, where possible. (en)",
+        "adl14_code": "at0111"
+    },
+    "ac9000": {
+        "text": "Diagnosstatus (synthesised)",
+        "description": "Stadium eller fas av diagnosprocessen. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Nuvarande/förflutna? (synthesised)",
+        "description": "Kategori som stöder uppdelning av problem och diagnoser i aktuella eller tidigare problemlistor. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Aktiv/Inaktiv? (synthesised)",
+        "description": "Kategori som stöder uppdelning av problem och diagnoser i aktiva eller inaktiva problemlistor. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Level of control (synthesised)",
+        "description": "*Category of the level of control of the problem or diagnosis by the current management. (en) (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Progression (synthesised)",
+        "description": "*Category of the progression through the course of a chronic problem or diagnosis. (en) (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "Resolutionsfas (synthesised)",
+        "description": "Läkningsfas för akut problem eller diagnos. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "Remission (synthesised)",
+        "description": "Status för remission av en obotlig diagnos. (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "ac9007": {
+        "text": "Episodicitet (synthesised)",
+        "description": "Kategori av episod för det identifierade problemet/diagnosen. (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "Förekomst (synthesised)",
+        "description": "Kategori av förekomsten för detta problem eller diagnos. (synthesised)",
+        "adl14_code": "ac9008"
+    },
+    "ac9009": {
+        "text": "Förloppetikett (synthesised)",
+        "description": "Kategori som återspeglar hastigheten på uppkomst och/eller varaktighet och ihållande av problemet eller diagnosen. (synthesised)",
+        "adl14_code": "ac9009"
+    },
+    "ac9010": {
+        "text": "Diagnostisk kategori (synthesised)",
+        "description": "Kategori av problemet eller diagnosen inom en specifik episod av vård och/eller lokal vårdkontext. (synthesised)",
+        "adl14_code": "ac9010"
+    },
+    "ac9011": {
+        "text": "Diagnos vid inskrvning? (synthesised)",
+        "description": "Var problemet eller diagnosen närvarande vid inskrivning? (synthesised)",
+        "adl14_code": "ac9011"
+    }
+}

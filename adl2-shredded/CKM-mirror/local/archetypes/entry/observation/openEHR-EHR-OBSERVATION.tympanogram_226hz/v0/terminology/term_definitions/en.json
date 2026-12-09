@@ -1,0 +1,373 @@
+{
+    "id1": {
+        "text": "Tympanogram test result - 226Hz",
+        "description": "Record of measurements of movement at the tympanic membrane in response to a 226Hz probe tone and changes in air pressure in the ear canal, and their clinical interpretation as an indication of middle ear function.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Tympanogram type",
+        "description": "Description of the the shape of the tympanogram curve, based on the Jerger categories.",
+        "comment": "If Type B or C subtypes are to be used in an implementation, these should be substituted for the global 'Type B' or 'Type C' classification here. \r\nBoth 'Type B' and 'Type B - low compliance'/'Type B - high compliance' should not be used in the same implementation. Similarly, both 'Type C' and Types C1-3 should not be used in the same implementation. ",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Type A",
+        "description": "Curve with a distinctive sharp peak, around atmospheric pressure; normal static compliance; normal ear canal volume.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Type B",
+        "description": "Flat or rounded curve with no measurable peak pressure, reduced static compliance; ear canal volume within normal range.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Type C",
+        "description": "Curve similar to Type A , but with the sharp peak at a negative pressure.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Type As",
+        "description": "A Type A curve but with reduced static compliance.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Test ear",
+        "description": "Identification of the ear being tested.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Left ear",
+        "description": "The probe tone was presented to the left ear.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Right ear",
+        "description": "The probe tone was presented to the right ear.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Result details",
+        "description": "The tympanogram test result measurements and interpretations, recorded per ear.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Peak pressure",
+        "description": "Peak pressure (also called tympanometric peak pressure or middle ear pressure or MEP) is the ear canal pressure at which the peak of the tympanogram occurs.",
+        "comment": "Also known as Middle Ear Pressure (MEP). It is plotted on the horizontal axis on a tympanogram.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Static compliance (conductance)",
+        "description": "Static compliance (SC) is the greatest amount of acoustic energy absorbed by the middle ear system (the vertical peak of the tympanogram curve).",
+        "comment": "Also known as 'Static Admittance'. It is plotted on the verical axis of a tympanogram.",
+        "adl14_code": "at0014"
+    },
+    "id19": {
+        "text": "Ear canal volume",
+        "description": "An estimate of the volume of air between the probe tip and the tympanic membrane if the tympanic membrane is intact, or the volume of the ear canal and the middle ear space if the tympanic membrane is perforated. (Fowler & Shanks, 2002, p. 180).",
+        "adl14_code": "at0018"
+    },
+    "id21": {
+        "text": "Test result image",
+        "description": "Digital representation of the entire result.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Comment",
+        "description": "Additional narrative about the test results and intepretation not captured in other fields.",
+        "adl14_code": "at0021"
+    },
+    "id28": {
+        "text": "Measurement details",
+        "description": "Measurements of the tympanogram to infer middle ear function.",
+        "comment": "Static compliance has been represented in the archetype twice, each with different units. Static compliance will only be recorded in data using the unit that is captured by the tympanometer in use - either volume units OR conductance units, but not both.\r\n ",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Pressure vs compliance measurement",
+        "description": "The Pressure/Compliance measurement pair, captured from a tympanometer and used to define a continuous tympanogram curve.",
+        "comment": "Each measurement pair will comprise one pressure measurment with one corresponding compliance measurement. Compliance has been represented in the archetype twice, each with different units. Compliance will only be recorded in data using the unit that is captured by the tympanometer in use - either volume units OR conductance units, but not both.\r\n Multiple instances of this measurement pair will form the basis for the graphical display of the tympanogram. ",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Tympanometric width",
+        "description": "The pressure interval corresponding to a 50% reduction in the peak static admittance.",
+        "comment": "This value is typically derived from the Tympanogram curve. In some immittance machines, for example the Grason Stadler GSI 39, this data element is known as 'gradient'.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Tympanometric gradient",
+        "description": "The steepness of the slope of the tympanogram near the peak.",
+        "comment": "This value is typically derived from the Tympanogram curve.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "No test result",
+        "description": "No test result is available for the test ear.",
+        "comment": "Record as True if the clinician was unable to record a result for the test ear.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Reason for no test result",
+        "description": "Reason why no result is available for the test ear.",
+        "comment": "Coding with a terminology is preferred, where possible. For example, patient was not co-operative; patient was not capable; ran out of time; no seal; presence of  tympanic membrane perforation, impacted wax or discharge.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Clinical interpretation",
+        "description": "Clinical interpretation of all measurements for the test ear.",
+        "comment": "Coding with a terminology is preferred, where possible.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Type Ad",
+        "description": "A Type A curve but with increased static compliance.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Indeterminate",
+        "description": "It is not possible to determine the type of tympanogram Type.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Overall interpretation",
+        "description": "Overall clinical interpretation of the measurements and related findings using an tympanometer.",
+        "comment": "Coding with a terminology is preferred, where possible. This data element is effectively an tympanometric diagnosis.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Baseline",
+        "description": "Measurement collection recorded as the basis for comparison with following measurement collections that may include other variables of time or patient state.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Post-Valsalva",
+        "description": "Measurements are recorded after the patient has performed a valsalva manoeuvre.",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Post-Toynbee",
+        "description": "Measurements are recorded after the patient has performed a toynbee manoeuvre.",
+        "adl14_code": "at0039"
+    },
+    "id42": {
+        "text": "Pre-test calibration cavity size",
+        "description": "A cavity with a known volume used to check the calibration of the tympanometer.",
+        "comment": "ANSI S3.39 requires that three calibration cavities (0.5, 2.0, and 5.0 cm3) be checked with each device.",
+        "adl14_code": "at0041"
+    },
+    "id44": {
+        "text": "Direction of pressure change",
+        "description": "The dirction of change of pressure administered via the ear canal.",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "Descending",
+        "description": "The pressure changes from positive to negative.",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "Ascending",
+        "description": "The pressure changes from negative to positive.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Rate of pressure change",
+        "description": "The rate of change of pressure used in tympanometry.",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "Admittance measurement",
+        "description": "Method of acoustic admittance measurement used in the test.",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Peak compensated static",
+        "description": "The peak pressure value of the tympanogram used to compensate for ear canal volume in measurement of static acoustic admittance.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Ambient compensated static",
+        "description": "Admittance was measured using the Ambient compensated static acoustic admittance.",
+        "adl14_code": "at0049"
+    },
+    "id51": {
+        "text": "Pressure range",
+        "description": "The range of air pressure used to determine the tympanogram.",
+        "adl14_code": "at0050"
+    },
+    "id52": {
+        "text": "Start pressure",
+        "description": "The pressure value in daPa at which the pressure sweep for tympanometry begins. It is a positive pressure if the direction of pressure change is descending and a negative pressure if the direction of pressure change is ascending.",
+        "adl14_code": "at0051"
+    },
+    "id53": {
+        "text": "Stop pressure",
+        "description": "The pressure value in daPa at which the pressure sweep for tympanometry ends. It is a negative pressure if the direction of pressure change is descending and a positive pressure if the direction of pressure change is ascending.",
+        "adl14_code": "at0052"
+    },
+    "id54": {
+        "text": "Tympanometer",
+        "description": "Details of tympanometer used to conduct the test.",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "Comment",
+        "description": "Additional narrative about the protocol for the tympanogram not captured in other fields.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Pressure",
+        "description": "The pressure measured in the ear canal.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "Compliance (conductance)",
+        "description": "The amount of acoustic energy absorbed by the middle ear system at a specified pressure, measured in mmHo.",
+        "comment": "If the tympanometer records compliance in mmho, use this data element. If the tympanometer records compliance in cc3 or ml, use the 'Compliance (Volume) data element.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Type B with high ECV",
+        "description": "Rounded curve with measurable peak pressure; reduced static compliance; ear canal volume above the normal range.",
+        "adl14_code": "at0057"
+    },
+    "id59": {
+        "text": "Tympanogram type C subtype",
+        "description": "Subclassification of the tympanograms with negative peak pressure.",
+        "comment": "If the subtypes are to be used in an implementation, these should be substituted for the global Type C category in the 'Tympanogram Type' data element. Both Type C and Types C1-3 should not be used in the same implementation.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Type C1",
+        "description": "A slight negative peak pressure, for example in range -100 to -199 daPa.",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Type C2",
+        "description": "A significant negative peak pressure, for example -200 daPa or greater.",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Type C3",
+        "description": "A negative peak pressure and low-normal static compliance.",
+        "adl14_code": "at0061"
+    },
+    "id70": {
+        "text": "Compliance (volume)",
+        "description": "The amount of acoustic energy absorbed by the middle ear system at a specified pressure, measured in cc3 or ml.",
+        "comment": "If the tympanometer records compliance in cc3 or ml, use this data element. If the tympanometer records compliance in mmho, use the 'Compliance (Conductance) data element.",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "Type D",
+        "description": "A curve with a double peak; normal or reduced static compliance; normal ear canal volume.",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Tympanogram type B subtype",
+        "description": "Subclassification of the tympanograms with a flat curve.",
+        "comment": "If the subtypes are to be used in an implementation, these should be substituted for the global Type B category in the 'Tympanogram Type' data element. Both 'Type B' and 'Type B - low/high compliance' should not be used in the same implementation. 'Type B - low complicance' is equivalent to the unqualified 'Type B' in the 'Tympanogram Type' data element.",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "Type B - high volume",
+        "description": "Rounded curve with no measurable peak pressure; static compliance on lower limits of normal range; ear canal volume within normal range.",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "Type B - low volume",
+        "description": "Rounded curve with no measurable peak pressure, reduced static compliance; ear canal volume within normal range. Equivalent to the unqualified Type B classification.",
+        "adl14_code": "at0073"
+    },
+    "id75": {
+        "text": "Static compliance (volume)",
+        "description": "Static compliance (SC) is the greatest amount of acoustic energy absorbed by the middle ear system (the vertical peak of the tympanogram curve).",
+        "adl14_code": "at0074"
+    },
+    "ac9000": {
+        "text": "Test ear (synthesised)",
+        "description": "Identification of the ear being tested. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "Pressure",
+        "description": "Pressure",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "Volume",
+        "description": "Volume",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "Electric conductance",
+        "description": "Electric conductance",
+        "adl14_code": "at9003"
+    },
+    "ac9004": {
+        "text": "Tympanogram type (synthesised)",
+        "description": "Description of the the shape of the tympanogram curve, based on the Jerger categories. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "Tympanogram type B subtype (synthesised)",
+        "description": "Subclassification of the tympanograms with a flat curve. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "Tympanogram type C subtype (synthesised)",
+        "description": "Subclassification of the tympanograms with negative peak pressure. (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "at9007": {
+        "text": "Term binding for openEHR::425, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::425, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9007"
+    },
+    "at9008": {
+        "text": "Term binding for openEHR::426, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::426, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9008"
+    },
+    "at9009": {
+        "text": "Term binding for openEHR::427, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::427, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9009"
+    },
+    "at9010": {
+        "text": "Term binding for openEHR::428, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::428, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9010"
+    },
+    "at9011": {
+        "text": "Term binding for openEHR::429, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::429, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9011"
+    },
+    "ac9012": {
+        "text": "Test result image (synthesised)",
+        "description": "Digital representation of the entire result. (synthesised)",
+        "adl14_code": "ac9012"
+    },
+    "ac9013": {
+        "text": "Direction of pressure change (synthesised)",
+        "description": "The dirction of change of pressure administered via the ear canal. (synthesised)",
+        "adl14_code": "ac9013"
+    },
+    "at9014": {
+        "text": "Rate of change, pressure",
+        "description": "Rate of change, pressure",
+        "adl14_code": "at9014"
+    },
+    "ac9015": {
+        "text": "Admittance measurement (synthesised)",
+        "description": "Method of acoustic admittance measurement used in the test. (synthesised)",
+        "adl14_code": "ac9015"
+    }
+}

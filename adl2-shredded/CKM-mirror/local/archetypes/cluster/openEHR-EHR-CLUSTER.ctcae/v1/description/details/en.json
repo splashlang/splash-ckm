@@ -1,0 +1,14 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To provide a framework for recording a CTCAE classification.",
+    "use": "Use to provide a framework for recording a CTCAE classification, using terms from appropriate MedDRA terminology hierarchies.\r\n\r\nThis archetype is intended to be nested in the 'Specific details' SLOT within either the EVALUATION.problem_diagnosis or CLUSTER.symptom_sign archetypes, or other clinically relevant archetypes.",
+    "misuse": "Not to be used for recording details about adverse events outside of the CTCAE classification.",
+    "keywords": [
+        "ctcae",
+        "sign",
+        "symptom",
+        "disease",
+        "adverse",
+        "event"
+    ]
+}

@@ -1,0 +1,147 @@
+{
+    "id1": {
+        "text": "Bewertung des Gesundheitsrisikos",
+        "description": "Bewertung der möglichen und wahrscheinlichen gesundheitsschädigenden Wirkungen anhand der identifizierten Risikofaktoren.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Gesundheitsrisiko",
+        "description": "Identifizierung der potenziellen zukünftigen Krankheit, des Zustands oder des Gesundheitsproblems, für die das Risiko bewertet wird.",
+        "comment": "Wenn möglich, wird die Kodierung des Gesundheitsrisikos mit einer Terminologie bevorzugt. Freier Text sollte nur verwendet werden, wenn keine geeignete Terminologie vorhanden ist. Zum Beispiel: Risiko für Herz-Kreislauf-Erkrankungen, mit Risikofaktoren von Bluthochdruck und Hypercholesterinämie.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Risikobewertung",
+        "description": "Bewertung des Gesundheitsrisikos.",
+        "comment": "Die Risikoeinschätzung kann vielfältig variieren. Der Choice-Datentyp ermöglicht die Darstellung der Bewertung mit Freitext oder mit Wertebereich (z.B. niedrig, mittel oder hoch). Der Proportions-Datentyp ermöglicht die Darstellung eines Prozentsatzes, eines Verhältnisses oder eines Bruches. Der Quantity-Datentyp ermöglicht die Darstellung einer Dezimalzahl.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Begründung",
+        "description": "Begründung für die Risikobewertung.",
+        "comment": "Angaben, die zu diesem Datenelement hinzugefügt werden können. Diese können z.B. Informationen über die Bevölkerungsuntergruppen usw. enthalten, anhand derer die Risikobewertung erfolgt.",
+        "adl14_code": "at0004"
+    },
+    "id12": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen oder CIMI-Modelle.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Link zum Nachweis",
+        "description": "Identifizierung des Pfades zum Archetyp oder Datenknoten zum Nachweis des Risikos.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Risikofaktor",
+        "description": "Identifizierung des Risikofaktors über einen Namen.",
+        "comment": "Zum Beispiel: Hypertonie und Hypercholesterinämie, die als Teil der Gesamtbewertung für Herz-Kreislauf-Erkrankungen verwendet werden können; oder ein genetischer Marker. Die Kodierung des \"Risikofaktors\" sollte, wenn möglich, mit Hilfe einer Terminologie erfolgen.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Beschreibung",
+        "description": "Beschreibung des Risikofaktors.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Informationen über die Risikobewertung, welche in anderen Bereichen nicht erfasst wurden.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Risikofaktoren",
+        "description": "Angaben zu jedem möglichen Risikofaktor.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Vorhandensein",
+        "description": "Vorhandensein des Risikofaktors.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Vorhanden",
+        "description": "Der Risikofaktor wurde bei der Person identifiziert.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Nicht vorhanden",
+        "description": "Der Risikofaktor wurde bei der Person nicht festgestellt.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Art der Bewertung",
+        "description": "Zur Darstellung der relativen oder absoluten Risikobewertung.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Relatives Risiko",
+        "description": "Verhältnis der Wahrscheinlichkeit des Auftretens eines Gesundheitsereignisses oder -zustands im Vergleich zu einer Population mit ähnlichen Merkmalen, z. B. gleichem Alter und Geschlecht.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Absolutes Risiko",
+        "description": "Verhältnis der Wahrscheinlichkeit des Auftretens eines Gesundheitsereignisses oder -zustands im Vergleich zur Gesamtbevölkerung.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Zeitraum",
+        "description": "Der Zeitraum, in dem das vorhergesagte Gesundheitsrisiko relevant ist.",
+        "comment": "Das heißt: das Risiko, in den nächsten <X> Jahren das identifizierte „Gesundheitsrisiko“ zu erfahren.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Letzte Aktualisierung",
+        "description": "Das Datum an dem die Bewertung des Gesundheitsrisikos zuletzt aktualisiert wurde.",
+        "comment": "Dieses Datenelement kann als redundant angesehen werden, wenn die Daten unter Verwendung von COMPOSITIONs innerhalb eines geschlossenen klinischen Systems aufgezeichnet und gespeichert werden. Wenn diese Informationen jedoch aus dem ursprünglichen COMPOSITION-Kontext extrahiert werden, um beispielsweise in ein anderes Dokument oder eine andere Nachricht aufzunehmen, dann wird der zeitliche Kontext effektiv entfernt. Dieses Datenelement \"Letzte Aktualisierung\" wurde explizit hinzugefügt, damit die kritischen Zeitdaten unter allen Umständen neben den klinischen Daten aufbewahrt werden können. Es wird angenommen, dass das klinische System das Datum aus der COMPOSITION kopieren kann, um doppelte Dateneingabe durch den Kliniker zu vermeiden.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Bewertungsmethode",
+        "description": "Identifikation des Algorithmus oder der Leitlinie, welche für die Risikobewertung verwendet wurde.",
+        "comment": "Zum Beispiel: Framingham Herz-Kreislauf-Risiko-Kalkulator.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Unbestimmt",
+        "description": "Es ist nicht möglich festzustellen, ob der Risikofaktor vorhanden oder nicht vorhanden ist.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Details",
+        "description": "Strukturierte Informationen zu anderen Aspekten der Risikofaktorenbewertung.",
+        "comment": "Zum Beispiel: Prävalenz des Risikofaktors bei Familienmitgliedern.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Verringert",
+        "description": "Der Risikofaktor wurde als vorhanden identifiziert, anschließend jedoch durch Behandlung oder Untersuchung vermindert.",
+        "comment": "Als \"Wahr\" darstellen, wenn der Risikofaktor behandelt oder untersucht wurde und das Risiko dadurch als vermindert angesehen werden kann. Zum Beispiel: Bei einem Säugling, der Gentamicin auf der Neugeborenen-Intensivstation erhält, besteht das Risiko eines dauerhaften Hörverlustes. Wenn die diagnostischen Untersuchungen im ersten Lebensjahr keine Anzeichen eines Hörverlustes zeigt, wird das Risiko eines späteren Hörverlustes als sehr gering, aber immer noch möglich angesehen. Das Datenelement ermöglicht es den Klinikern mitzuteilen, dass das Risiko vermindert ist, aber in Zukunft immer noch als möglich betrachtet werden sollte. In der Praxis kann der Risikofaktor in der Risikobewertung für den Fall, dass er sich zu einem späteren Zeitpunkt auf den Gesundheitszustand des Einzelnen auswirken könnte, beibehalten werden. Dennoch weist er darauf hin, dass sein Beitrag zur Risikobewertung möglicherweise nicht so hoch ist, wenn er nicht zuvor behandelt oder untersucht worden wäre.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Identifizierungszeitpunkt",
+        "description": "Der Zeitpunkt an dem der Risikofaktor identifiziert wurde.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Informationen zum Risikofaktor, welche in anderen Bereichen nicht erfasst wurden.",
+        "adl14_code": "at0030"
+    },
+    "ac9000": {
+        "text": "Vorhandensein (synthesised)",
+        "description": "Vorhandensein des Risikofaktors. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Qualified real (en)",
+        "description": "* Qualified real (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Art der Bewertung (synthesised)",
+        "description": "Zur Darstellung der relativen oder absoluten Risikobewertung. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

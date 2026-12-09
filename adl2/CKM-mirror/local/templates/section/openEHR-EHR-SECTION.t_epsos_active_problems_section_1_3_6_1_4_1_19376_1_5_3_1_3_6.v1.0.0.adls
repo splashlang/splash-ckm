@@ -1,0 +1,105 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=a82233b9-7f2d-4dd5-8db4-37f6963cfd8c; build_uid=36964f0d-0251-4791-be69-ae1ccd23be77)
+	openEHR-EHR-SECTION.t_epsos_active_problems_section_1_3_6_1_4_1_19376_1_5_3_1_3_6.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"Initial">
+	original_author = <
+		["name"] = <"????">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template 1373352c-f55c-4178-88e4-bf90930963ee (epSOS Active Problems Section 1.3.6.1.4.1.19376.1.5.3.1.3.6)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["MetaDataSet:Sample Set"] = <"Template metadata sample set">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"Repesents openEHR equivalent of epSOS CDA History of Past Illness Section.">
+			use = <"See purpose">
+		>
+	>
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9000, openEHR-EHR-EVALUATION.t_epsos_active-problem_diagnosis.v1] 
+		}
+	}
+
+rm_overlay
+	rm_visibility = <
+		["/items[at0.9000]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/items[at0.9000]/protocol[at0032]"] = <
+			visibility = <"hide">
+		>
+	>
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"epSOS Active Problems Section 1.3.6.1.4.1.19376.1.5.3.1.3.6">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9000"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Problem/Diagnosis">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_epsos_active-problem_diagnosis.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0002.1] 
+			ELEMENT[at0009.1] 
+			ELEMENT[at0012] occurrences matches {0} 
+			ELEMENT[at0003.1] 
+			ELEMENT[at0030.1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Details about a single identified health condition, injury, disability or any other issue which impacts on the physical, mental and/or social well-being of an individual.">
+			>
+			["at0002.1"] = <
+				text = <"Problem Description">
+				description = <"Identification of the problem or diagnosis, by name.">
+			>
+			["at0009.1"] = <
+				text = <"Comments">
+				description = <"Narrative description about the problem or diagnosis.">
+			>
+			["at0003.1"] = <
+				text = <"Problem Onset Date">
+				description = <"Estimated or actual date/time the diagnosis or problem was recognised by a healthcare professional.">
+			>
+			["at0030.1"] = <
+				text = <"Problem End Date">
+				description = <"Estimated or actual date/time of resolution or remission for this problem or diagnosis, as determined by a healthcare professional.">
+			>
+		>
+	>
+

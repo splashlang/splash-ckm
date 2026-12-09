@@ -1,0 +1,134 @@
+{
+    "id1": {
+        "text": "Escala Objetiva del Dolor de Hannallah",
+        "description": "Escala numérica para el monitoreo del dolor en el postoperatorio de niños.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "*Any event(en)",
+        "description": "*Specified point in time which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "*Systolic blood pressure(en)",
+        "description": "*Changes in systolic blood pressure.(en)",
+        "comment": "*Use the average of the 3 previous measurements to determine the value for this parameter.(en)",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "*Increase < 20% of preoperative blood pressure(en)",
+        "description": "*Increase of preoperative blood pressure below 20%.(en)",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "*Increase 20-30% of preoperative blood pressure(en)",
+        "description": "*Increase of preoperative blood pressure between 20 and 30%.(en)",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "*Increase > 30% of preoperative blood pressure(en)",
+        "description": "*Increase of preoperative blood pressure above 30%.(en)",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Llanto",
+        "description": "Presencia e intensidad del llanto.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Sin llanto",
+        "description": "Paciente sin llanto.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Llora pero responde a los cuidados (afectuosos) apropiados a la edad",
+        "description": "Paciente llora pero responde a los cuidados (afectuosos) apropiados a la edad.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "*Does not respond to nurturing(en)",
+        "description": "*Patient does not respond to nurturing.(en)",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Movimientos",
+        "description": "Movimientos del paciente.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Sin movimientos, relajado/a",
+        "description": "Paciente sin movimientos, relajado/a.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "*Restless, moving about in bed constantly(en)",
+        "description": "*Patient is restless, moving about in bed constantly.(en)",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Agresivo (movimientos desenfrenados) o en estado de rigidez",
+        "description": "Paciente agresivo (movimientos desenfrenados) o en estado de rigidez",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Agitado",
+        "description": "Presencia e intensidad del estado de agitación.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Dormido o en calma",
+        "description": "Paciente dormido o en calma.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Puede ser calmado para disminuir la agitación (leve)",
+        "description": "Paciente puede ser calmado para disminuir la agitación (leve).",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "No puede ser calmado (histérico/a)",
+        "description": "Paciente no puede ser calmado (histérico/a).",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "*Complaints of pain(en)",
+        "description": "*Presence and degree of pain.(en)",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Dormido, o no expresa dolor",
+        "description": "Paciente dormido, o no expresa dolor.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "No localiza dolor",
+        "description": "Paciente no localiza dolor.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Localiza dolor",
+        "description": "Paciente localiza dolor.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "*Total score(en)",
+        "description": "*Total score.(en)",
+        "adl14_code": "at0024"
+    },
+    "id27": {
+        "text": "Factores de confusión",
+        "description": "Factores que pueden interferir con la interpretación de un parametro de la medición.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Comentario",
+        "description": "Cualquier inforamción no capturada en las variables estructuradas pero de importancia para la adecuada interpretación del puntaje.",
+        "adl14_code": "at0027"
+    },
+    "id30": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms.(en)",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)",
+        "adl14_code": "at0029"
+    }
+}

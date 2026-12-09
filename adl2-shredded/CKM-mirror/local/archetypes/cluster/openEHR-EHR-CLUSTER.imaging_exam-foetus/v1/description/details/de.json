@@ -1,0 +1,15 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Aufzeichnung der Befunde der radiologischen Untersuchung eines einzelnen Fötus oder Embryos und deren Interpretation.",
+    "use": "Wird verwendet, um die Ergebnisse der radiologischen Untersuchung eines einzelnen Fötus oder Embryos und deren Interpretation aufzuzeichnen.\r\n\r\nVerwenden Sie für jeden Fötus oder Embryo eine separate Instanz dieses Archetyps.\r\n\r\nDer beabsichtigte Anwendungsbereich dieses CLUSTER.imaging_exam-Archetyps besteht darin, letztendlich alle detaillierten Befunde der radiologischen Untersuchung des Fötus oder Embryos mit einer beliebigen Modalität aufzuzeichnen. Es wird erwartet, dass weitere Datenelemente hinzugefügt werden, wenn Anforderungen ermittelt und bestätigt werden.\r\n\r\nDieser Archetyp ist für die Verschachtelung im SLOT „Zusätzliche Details“ im CLUSTER.imaging_exam-uterine_body, im SLOT „Strukturierte Bildgebungsbefunde“ im OBSERVATION.imaging_exam_result oder in anderen relevanten CLUSTER.imaging_exam-Archetypen vorgesehen, kann aber, sofern klinisch angebracht, auch in anderen ENTRY- oder CLUSTER-Archetypen verwendet werden. Wenn dieser Archetyp um weitere Ebenen strukturierter Ergebnisse erweitert werden muss, können zusätzliche Instanzen des CLUSTER.imaging_exam oder seiner Spezialisierungen im SLOT „Zusätzliche Details“ verschachtelt werden.",
+    "misuse": "Darf nicht zur Aufzeichnung von Befunden aus bildgebenden Untersuchungen anderer Körperstrukturen oder -regionen als eines einzelnen Fötus oder Embryos verwendet werden. Verwenden Sie hierfür andere Archetypen aus der CLUSTER.imaging_exam-Familie.\r\n\r\nNicht zur Erinnerung an das geschätzte Schwangerschaftsalter des Fötus verwenden. Verwenden Sie hierfür OBSERVATION.gestation.\r\n\r\nNicht zur Aufzeichnung von Details im Zusammenhang mit den Gesamtbefunden, dem Kontext oder technischen Details im Zusammenhang mit dem Testergebnis einer vollständigen bildgebenden Untersuchung zu verwenden. Verwenden Sie hierfür OBERSERVATION.imaging_exam_result. Beispielsweise Anmerkungen zur Studienqualität, zu Differenzialdiagnosen und zum Gesamteindruck.",
+    "keywords": [
+        "Embryo",
+        "Fötus",
+        "Bildgebung",
+        "Diagnose",
+        "Radiologie",
+        "Bild",
+        "Ultraschall"
+    ]
+}

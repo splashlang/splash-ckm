@@ -1,0 +1,168 @@
+{
+    "id1": {
+        "text": "Lyhyt kaatumisvaaran arviointi (FRAT)",
+        "description": "Lyhyt kaatumisvaaran arviointi (FRAT)",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "*History (en)",
+        "description": "*",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "*Any event (en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time. (en)",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Kaatumishistoria",
+        "description": "*Frequency/timing of most recent fall. (en)",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Ei yhtään kaatumista",
+        "description": "*",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Yksi tai useampi kaatuminen viimeisen 12 kuukauden aikana",
+        "description": "*",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Yksi kaatuminen viimeisen 3 kuukauden aikana",
+        "description": "*",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Useampia kaatumisia viimeisen 3 kuukauden aikana",
+        "description": "*",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Lääkitys",
+        "description": "*Assessment of medications.  (en)",
+        "comment": "*List of medication classes: Sedatives, Anti-depressants, Anti-Parkinson's, Diuretics, Anti-hypertensives, Hypnotics. (en)",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Ei mitään mainittujen lääkeryhmän lääkkeitä",
+        "description": "*",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Yksi lääke",
+        "description": "*",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Kaksi lääkettä",
+        "description": "*",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Useampi kuin kaksi lääkettä",
+        "description": "*",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Henkinen tila",
+        "description": "*Assessment of psychological conditions.  (en)",
+        "comment": "*List of conditions: Anxiety, depression, difficulties in cooperation, insight or judgement. (en)",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Ei mitään mainituista",
+        "description": "*",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Vähäisesti yksi tai useampia oireita",
+        "description": "*",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Kohtalaisesti yksi tai useampia oireita",
+        "description": "*",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Vaikea-asteista ongelmaa yhdellä tai useammalla osa-alueella",
+        "description": "*",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Kognitio/muisti",
+        "description": "*Subjective assessment of cognitive status or Abbreviated Mental Test Score (AMTS).  (en)",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Ei vaikeuksia tai MMSE pisteet 24-30",
+        "description": "*",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Vähäisiä muisti-vaikeuksia tai MMSE pisteet 18-23",
+        "description": "*",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Kohtalaisesti muisti-vaikeuksia tai MMSE pisteet 12-17",
+        "description": "*",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Etenevä muistisairaus tai MMSE pisteet 0-11",
+        "description": "*",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Kokonaispisteet",
+        "description": "Neljästä vastausta varten kirjattujen tietojen yhteispistemäärä.",
+        "comment": "Potilaan kaatumisriski arvioidaan kokonaispistemäärästä: lievästi kohonnut kaatumisvaara: 5-11, kohonnut kaatumisvaara: 12-15, erittäin korkea kaatumisvaara: 16-20.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Tulkinta",
+        "description": "*Assessment of falls status risk, based on the Total score and additional boolean questions. (en)",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Lievästi kohonnut kaatumisvaara",
+        "description": "Lievästi kohonnut kaatumisvaara",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Kohonnut kaatumisvaara",
+        "description": "Kohonnut kaatumisvaara",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Erittäin korkea kaatumisvaara",
+        "description": "Erittäin korkea kaatumisvaara",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "*Recent (or anticipated) changes affecting safe mobility (en)",
+        "description": "*Recent change in functional status and / or medications affecting safe mobility (or anticipated).          (en)",
+        "comment": "*Record as true if recent or anticipated changes are assessed as present. If selected this will place the individual automatically into a high risk status. (en)",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "*Dizziness/postural hypotension (en)",
+        "description": "*Presence of dizziness/postural hypotension (en)",
+        "comment": "*Record as true if dizziness or postural hypotension  is assessed as present. If selected this will place the individual automatically into a high risk status. (en)",
+        "adl14_code": "at0031"
+    },
+    "id34": {
+        "text": "*Extension (en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms. (en)",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents. (en)",
+        "adl14_code": "at0033"
+    },
+    "ac9000": {
+        "text": "Tulkinta (synthesised)",
+        "description": "*Assessment of falls status risk, based on the Total score and additional boolean questions. (en) (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

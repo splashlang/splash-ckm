@@ -1,0 +1,135 @@
+{
+    "id1": {
+        "text": "Legemiddelsammendrag",
+        "description": "Sammendrag eller varig (persistent) informasjon om all bruk av ett spesifisert legemiddel, gruppe eller klasse av legemidler, spesielt der bruksmønsteret eller kumulativ mengde må overvåkes.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Navn på legemiddel",
+        "description": "Navn på legemiddel eller gruppe av legemidler.",
+        "comment": "Navn på legemiddel kan representeres som en generisk substans, handelsnavn, gruppe eller klasse av legemidler. Det anbefales å kode \"Navn på legemiddel\" med en terminologi om mulig, slik at det kan brukes for eksempel i beslutningsstøtte. Fritekst bør bare benyttes der det ikke finnes en passende terminologi.\r\nFor eksempel: '\"Adriamycin\"; \"doxorubicin\" eller \"anthracycliner\"; \"Fosamax\", \"alendronsyre\" eller \"bifosonater\".",
+        "adl14_code": "at0002"
+    },
+    "id7": {
+        "text": "Sist oppdatert",
+        "description": "Datoen da legemiddelsammendraget sist ble oppdatert.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Klinisk beskrivelse",
+        "description": "Fritekstbeskrivelse om den overordnede bruken av legemiddelet.",
+        "comment": "For eksempel: \"Brukt i perioden mellom 1996 og 2001 mot osteoporose, avsluttet etter fem år for å redusere risikoen for bivirkninger.\"",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Periode",
+        "description": "Detaljer om bruken av legemiddelet i en spesifisert tidsperiode.",
+        "comment": "Triggere for å lukke en episode og starte en ny kan være en endring av dosering, eller en betydelig endring i bruksmønster.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Startdato for bruk",
+        "description": "Datoen da legemiddelet først ble administrert.",
+        "comment": "Kan være en deldato, for eksempel kun årstall.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Sluttdato for bruk",
+        "description": "Datoen da legemiddelet sist ble administrert.",
+        "comment": "Kan være en deldato, for eksempel kun årstall.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Periodens startdato",
+        "description": "Datoen da legemiddelet først ble administrert i denne perioden.",
+        "comment": "Kan være en deldato, for eksempel kun årstall.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Periodens sluttdato",
+        "description": "Datoen da legemiddelet sist ble administrert i denne perioden.",
+        "comment": "Kan være en deldato, for eksempel kun årstall.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Periodens årsak til seponering",
+        "description": "Årsak til at bruken av legemiddelet ble avsluttet i denne perioden.",
+        "comment": "Koding med en terminologi foretrekkes, der det er mulig. For eksempel: Dårlig kontrollert diabetes, overfølsomhetsreaksjoner eller høye kostnader.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse om bruken av legemiddelet i denne perioden.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Kumulativ mengde",
+        "description": "Samlet mengde av legemiddelet brukt over individets livstid.",
+        "comment": "For eksempel: monitorering av kumulativ mengde av doxorubicin.\r\nKan regnes ut manuelt eller utledes via ulike kilder, som for eksempel kurvesystemet eller andre deler av den elektroniske pasientjournalen.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Mengde i perioden",
+        "description": "Kumulativ mengde brukt av legemiddelet i denne perioden.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Indikasjon for perioden",
+        "description": "Klinisk indikasjon for bruk av legemiddelet i denne perioden, særlig der dette er mer spesifikt eller skiller seg fra informasjonen i dataelementet 'Klinisk indikasjon'. Kan også brukes der det ikke er noen klinisk indikasjon som gjelder for alle episoder.",
+        "comment": "Dette dataelementet og dataelementet \"Klinisk indikasjon\" på arketypens toppnivå, kan potensielt komme i konflikt med hverandre. I disse tilfellene vil dette dataelementet ha forrang over \"Klinisk indikasjon\". Koding med en terminologi er foretrekkes, der det er mulig. For eksempel: kreftbehandling eller revmatoid artritt ved osteoporose.\r\n",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Terapeutisk hensikt",
+        "description": "Den terapeutiske hensikten for bruken av legemiddelet i denne perioden.",
+        "comment": "Koding med en terminologi foretrekkes, der det er mulig. For eksempel: smertelindring, palliativ eller kurativ, kur eller livslang behandling med antibiotika.",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Behandlingsrespons",
+        "description": "Individets respons til behandling med dette legemiddelet i løpet av denne perioden.",
+        "comment": "Koding med en terminologi foretrekkes, der det er mulig. For eksempel: Urinveisinfeksjonen er behandlet.",
+        "adl14_code": "at0022"
+    },
+    "id28": {
+        "text": "Kumulativ varighet",
+        "description": "Samlet varighet av alle periodene.",
+        "comment": "Kan regnes ut manuelt eller utledes via ulike kilder, som for eksempel kurvesystemet eller andre deler av den elektroniske pasientjournalen.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Klinisk indikasjon",
+        "description": "Overordnet klinisk indikasjon for bruk av legemiddelet.",
+        "comment": "Koding med en terminologi foretrekkes, der det er mulig. For eksempel: \"Osteoporose\".",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere detaljer om legemiddelbruken i denne perioden.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Årsak til seponering",
+        "description": "Årsak til at bruken av legemiddelet ble avsluttet.",
+        "comment": "Koding med en terminologi foretrekkes, der det er mulig. For eksempel: Dårlig kontrollert diabetes, overfølsomhetsreaksjoner eller høye kostnader.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Periodens varighet",
+        "description": "Varigheten for bruk av legemiddelet i denne perioden.",
+        "comment": "Om \"Periodens startdato\" og \"Periodens sluttdato\" er brukt i systemer, kan dette dataelementet kalkuleres eller alternativt være overflødig i dette scenariet.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Administreringsvei",
+        "description": "Administreringsveien for det ordinerte legemiddelet i denne perioden.",
+        "comment": "For eksempel \"oral bruk\", \"intravenøst\", \"på huden\" eller \"enteralt\". Koding med en terminologi foretrekkes, der det er mulig.",
+        "adl14_code": "at0032"
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Att registrera en klinisk kontextspecifik eller tidsspecifik kvalificering för ett specifikt problem eller diagnos.",
+    "use": "Används för att registrera en relevant kontextspecifik eller tidsspecifik kvalificering som ger ytterligare detaljer som är relevanta vid registreringstidpunkten eller inom det kliniska sammanhang där ett problem eller en diagnos registreras. Kvalificeringen kanske inte är lämplig vid en annan tidpunkt eller i ett annat kliniskt sammanhang.\r\n\r\nDenna arketyp är utformad för att inkluderas i Status SLOT i EVALUATION.problem_diagnosis arketyp. Syftet är att EVALUATION.problem_diagnosis-arketypen ska innehålla all information som gäller i alla sammanhang, i motsats till den här arketypen som endast beskriver information som beror på användningssammanhanget.\r\n\r\nVIKTIGA ANMÄRKNINGAR FÖR GENOMFÖRANDE:\r\n- Det är inte avsett eller underförstått att någon eller alla av dessa kvalificeringar ska användas inom samma sammanhang eller tidsperiod. Till skillnad från den vanliga utformningen av arketyper har denna arketyp avsiktligt utformats för att samla ett antal vanliga kvalificeringar på ett ställe i ett försök att försöka göra en enkel standardisering inom ett mycket rörigt område av klinisk praxis. Det erkänns att dataelementen i denna arketyp omfattar många olika, och ibland till och med konkurrerande, begrepp. Detta har huvudsakligen gjorts för att förhindra behovet av flera arketyper av kvalificerare, var och en innehåller endast ett eller två dataelement.\r\n- Vissa av dessa dataelement är potentiellt direkt motstridiga om de används samtidigt inom samma sammanhang, till exempel vore det inte meningsfullt att ha ett \"inaktivt\" problem tillsammans med en episod som är \"pågående\". Därför bör dessa statuskvalificeringar användas med yttersta försiktighet, eftersom de tillämpas på olika sätt i praktiken och interoperabilitet inte kan garanteras om inte riktlinjerna för användning definieras tydligt inom den kliniska gemenskap där arketyperna 'Problem/Diagnos' och 'Problem/Diagnos kvalificering' kan delas.\r\n\r\nFull DRG-kodning kräver DRG-relaterade dataelement från denna arketyp i kombination med dataelement från andra arketyper.",
+    "misuse": "Inte utformad för att representera en differentialdiagnos - använd arketypen EVALUATION.differential_diagnosis för detta ändamål.\r\n\r\nInte utformad för att representera diagnostisk säkerhet - använd dataelementet 'Diagnostisk säkerhet' inom EVALUATION.problem_diagnosis-arketypen.",
+    "keywords": [
+        "problem",
+        "aktiva",
+        "inaktiv",
+        "status",
+        "episod",
+        "diagnos"
+    ]
+}

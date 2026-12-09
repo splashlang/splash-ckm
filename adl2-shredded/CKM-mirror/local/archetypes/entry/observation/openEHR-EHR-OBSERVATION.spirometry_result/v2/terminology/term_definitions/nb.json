@@ -1,0 +1,438 @@
+{
+    "id1": {
+        "text": "Spirometriresultat",
+        "description": "Lungefunksjonstest ved bruk av et spirometer eller en PEF-måler.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i et templat eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id9": {
+        "text": "Forventet resultat",
+        "description": "Forventet luftstrømshastighet.",
+        "adl14_code": "at0008"
+    },
+    "id14": {
+        "text": "Forsert ekspiratorisk tid (FET)",
+        "description": "Tiden det tar å fullføre en forsert ekspirasjon.",
+        "adl14_code": "at0013"
+    },
+    "id19": {
+        "text": "Forventet resultat",
+        "description": "Forventet ratio.",
+        "adl14_code": "at0018"
+    },
+    "id31": {
+        "text": "Måleapparat",
+        "description": "Detaljer om måleapparatet brukt til å utføre måling av lungefunksjon.",
+        "adl14_code": "at0030"
+    },
+    "id45": {
+        "text": "Målt/forventet ratio",
+        "description": "Ratio mellom målt og forventet testresultat.",
+        "adl14_code": "at0044"
+    },
+    "id53": {
+        "text": "Volum",
+        "description": "Undersøkelsesresultat representert som et målt volum eller kalkulert kapasitet.",
+        "comment": "Hvert testresultat er dokumentert ved bruk av separate instanser av dette CLUSTERet",
+        "adl14_code": "at0052"
+    },
+    "id54": {
+        "text": "Resultat",
+        "description": "Målt volum.",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "Forventet resultat",
+        "description": "Forventet volum.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Ratio",
+        "description": "Kalkulert undersøkelsesresultat uttrykt som ratio.",
+        "comment": "Hver ratio er dokumentert ved bruk av separate instanser av dette CLUSTERet",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "Resultat",
+        "description": "Kalkulert ratio.",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "Luftstrømshastighet",
+        "description": "Testresultat representert som en målt luftstrømshastighet.",
+        "comment": "Hvert testresultat er dokumentert ved bruk av separate instanser av dette CLUSTERet",
+        "adl14_code": "at0057"
+    },
+    "id59": {
+        "text": "Resultat",
+        "description": "Målt luftstrømshastighet.",
+        "adl14_code": "at0058"
+    },
+    "at64": {
+        "text": "SVC",
+        "description": "Slow vitalkapasitet (SVC) er det maksimale volumet med luft som kan utåndes ved sakte ekspirasjon etter en maksimal inspirasjon. SVC er tilsvarende IRV + TV + ERV.",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "FVC",
+        "description": "Forsert vitalkapasitet (FVC) er det maksimale volumet med luft som kan utåndes ved forsert ekspirasjon etter en maksimal inspirasjon.",
+        "adl14_code": "at0065"
+    },
+    "at67": {
+        "text": "FEV1",
+        "description": "Forsert ekspiratorisk volum etter 1 sekund (FEV1) er volumet av luft som har blitt utåndet i løpet av det første sekundet av en forsert ekspirasjon, under utførelse av FVC.",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "FEV3",
+        "description": "Forsert ekspiratorisk volum etter 3 sekunder (FEV3) er volumet av luft som har blitt utåndet i løpet av de første tre sekundene av en forsert ekspirasjon, under utførelse av FVC.",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "FEV6",
+        "description": "Forsert ekspiratorisk volum etter 6 sekunder (FEV6) er volumet av luft som har blitt utåndet i løpet av de første seks sekundene av en forsert ekspirasjon, under utførelse av FVC.",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "FEV0.75",
+        "description": "Forsert ekspiratorisk volum etter 0,75 sekunder (FEV0.75) er volumet av luft som har blitt utåndet i løpet av det første tre kvarte sekundet av en forsert ekspirasjon, under utførelse av FVC.",
+        "adl14_code": "at0070"
+    },
+    "at72": {
+        "text": "FEF25-75%",
+        "description": "Forsert ekspiratorisk luftstrømshastighet 25-75 % (FEF25-75%) er gjennomsnittlig forsert ekspiratorisk luftstrømshastighet målt under 25-75 % av volumet av forsert vitalkapasitet (FVC).",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "FEF25-50%",
+        "description": "Forsert ekspiratorisk luftstrømshastighet 25-50 % (FEF25-50%) er gjennomsnittlig forsert ekspiratorisk luftstrømshastighet målt under 25-50 % av volumet av forsert vitalkapasitet (FVC).",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "FIF25-75%",
+        "description": "Forsert inspiratorisk luftstrømshastighet 25-75 % (FIF25-75%) er gjennomsnittlig forsert inspiratorisk luftstrømshastighet målt under 25-75 % av volumet av forsert inspiratorisk vitalkapasitet (FIVC).",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "FIF25-50%",
+        "description": "Forsert inspiratorisk luftstrømshastighet 25-50 % (FIF25-50%) er gjennomsnittlig forsert inspiratorisk luftstrømshastighet målt under 25-50 % av volumet av forsert inspiratorisk vitalkapasitet (FIVC).",
+        "adl14_code": "at0075"
+    },
+    "at76": {
+        "text": "IC",
+        "description": "Inspiratorisk kapasitet (IC) er det maksimale volumet luft som kan innåndes etter ekspirasjon av normalt tidalvolum. IC er tilsvarende TV + IRV.",
+        "adl14_code": "at0076"
+    },
+    "at77": {
+        "text": "ERV",
+        "description": "Ekspiratorisk reservevolum (ERV) er det maksimale volumet luft som forsert kan utåndes etter ekspirasjon av normalt tidalvolum.",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "IRV",
+        "description": "Inspiratorisk reservevolum (IRV) er det maksimale volumet luft som forsert kan innåndes etter inspirasjon av normalt tidalvolum.",
+        "adl14_code": "at0078"
+    },
+    "at80": {
+        "text": "FEV1/SVC ratio",
+        "description": "Ratioen mellom FEV1 og SVC.",
+        "adl14_code": "at0080"
+    },
+    "at81": {
+        "text": "FEV1/FVC ratio",
+        "description": "Ratioen mellom FEV1 og FVC. Også kjent som FEV1%FVC eller FEV1%F.",
+        "adl14_code": "at0081"
+    },
+    "at82": {
+        "text": "TV",
+        "description": "Tidalvolum (TV) er det normale volumet av luft som kan innåndes og utåndes under en åndedrettssyklus, uten ytterligere anstrengelse. Også kjent som Vᴛ.",
+        "adl14_code": "at0082"
+    },
+    "id99": {
+        "text": "Konfunderende faktorer",
+        "description": "Forhold eller omstendigheter som kan ha betydning for undersøkelsene.",
+        "comment": "For eksempel: kjent KOLS.",
+        "adl14_code": "at0098"
+    },
+    "id102": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om undersøkelsesresultatet og tolkningen som ikke er fanget i andre felt.",
+        "adl14_code": "at0101"
+    },
+    "id116": {
+        "text": "Stilling",
+        "description": "Individets posisjon ved tidspunktet for målingen.",
+        "adl14_code": "at0115"
+    },
+    "at116": {
+        "text": "Stående",
+        "description": "Stående ved tidspunktet for målingen.",
+        "adl14_code": "at0116"
+    },
+    "at117": {
+        "text": "Sittende",
+        "description": "Sittende (for eksempel på en stol eller på en seng) på tidspunkt for målingen.",
+        "adl14_code": "at0117"
+    },
+    "at118": {
+        "text": "Tilbakelent",
+        "description": "Sittende tilbakelent på tidspunkt for målingen.",
+        "adl14_code": "at0118"
+    },
+    "at119": {
+        "text": "Liggende",
+        "description": "Liggende flatt på tidspunkt for målingen.",
+        "adl14_code": "at0119"
+    },
+    "id123": {
+        "text": "Målt/forventet ratio",
+        "description": "Ratio mellom målt og forventet testresultat.",
+        "adl14_code": "at0122"
+    },
+    "id131": {
+        "text": "Klinisk tolkning",
+        "description": "Overordnet klinisk tolkning av målinger og kalkulerte ratioer.",
+        "adl14_code": "at0130"
+    },
+    "id132": {
+        "text": "Multimediarepresentasjon",
+        "description": "Bilde eller annet medium brukt for å understøtte undersøkelsesresultatet.",
+        "comment": "For eksempel: Strømningsvolumsløyfe; eller volumtid tegning.",
+        "adl14_code": "at0131"
+    },
+    "id133": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som er nødvendig for å registrere lokalt innhold/kontekst, eller for å sammenstille med andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0132"
+    },
+    "at145": {
+        "text": "FEV0.5",
+        "description": "Forsert ekspiratorisk volum etter 0,5 sekunder (FEV0.5) er volumet av luft som har blitt utåndet i løpet av det første halve sekundet av en forsert ekspirasjon, under utførelse av FVC.",
+        "adl14_code": "at0145"
+    },
+    "at146": {
+        "text": "FEV2",
+        "description": "Forsert ekspiratorisk volum etter 2 sekunder (FEV2) er volumet av luft som har blitt utåndet i løpet av de første to sekundene av en forsert ekspirasjon, under utførelse av FVC.",
+        "adl14_code": "at0146"
+    },
+    "at152": {
+        "text": "PEF",
+        "description": "Maksimal ekspiratorisk luftstrømshastighet (PEF) er den høyeste ekspiratoriske luftstrømshastigheten oppnådd under en forsert vitalkapasitet-manøver (FVC). Også kjent som forsert maksimal ekspiratorisk strømning (FEFmax).",
+        "adl14_code": "at0152"
+    },
+    "id157": {
+        "text": "Trykk",
+        "description": "Testresultat representert som et målt trykk.",
+        "comment": "Hvert testresultat er dokumentert ved bruk av separate instanser av dette CLUSTERet",
+        "adl14_code": "at0156"
+    },
+    "id166": {
+        "text": "Resultat",
+        "description": "Målt trykk.",
+        "adl14_code": "at0165"
+    },
+    "id167": {
+        "text": "Forventet resultat",
+        "description": "Forventet trykk.",
+        "adl14_code": "at0166"
+    },
+    "id168": {
+        "text": "Målt/forventet ratio",
+        "description": "Ratio mellom målt og forventet testresultat.",
+        "adl14_code": "at0167"
+    },
+    "at170": {
+        "text": "MEP",
+        "description": "Maksimalt ekspiratorisk trykk (MEP) er det maksimale ekspiratoriske trykket under en forsert vitalkapasitet-manøver (FVC).",
+        "adl14_code": "at0170"
+    },
+    "at171": {
+        "text": "FIV1",
+        "description": "Forsert inspiratorisk volum etter 1 sekund (FIV1) er volumet av luft som har blitt innåndet i løpet av det første sekundet av en forsert inspirasjon, under utførelse av FIVC.",
+        "adl14_code": "at0171"
+    },
+    "at172": {
+        "text": "FIVC",
+        "description": "Forsert inspiratorisk vitalkapasitet (FIVC) er det maksimale volumet med luft som kan innåndes ved forsert inspirasjon etter en maksimal ekspirasjon.",
+        "adl14_code": "at0172"
+    },
+    "at174": {
+        "text": "IVC",
+        "description": "Inspiratorisk vitalkapasitet (IVC) er det maksimale volumet med luft som kan innåndes ved sakte inspirasjon etter en maksimal ekspirasjon. IVC er tilsvarende ERV + TV + IRV.",
+        "adl14_code": "at0174"
+    },
+    "at176": {
+        "text": "MVV",
+        "description": "Maksimal voluntær ventilasjon (MVV) er det maksimale volumet luft som individet kan puste under en tidsperiode spesifisert av en intervallhendelse.",
+        "adl14_code": "at0176"
+    },
+    "at177": {
+        "text": "FEF25%",
+        "description": "Forsert ekspiratorisk luftstrømshastighet 25 % (FEF25%) er den maksimale momentane ekspiratoriske luftstrømshastigheten når 25% av volumet av forsert vitalkapasitet (FVC) er ekshalert. Også kjent som maksimal ekspiratorisk luftstrømshastighet 75 % (MEF75%).",
+        "adl14_code": "at0177"
+    },
+    "at178": {
+        "text": "FEF50%",
+        "description": "Forsert ekspiratorisk luftstrømshastighet 50 % (FEF50%) er den maksimale momentane ekspiratoriske luftstrømshastigheten når 50 % av volumet av forsert vitalkapasitet (FVC) er ekshalert. Også kjent som maksimal ekspiratorisk luftstrømshastighet 50 % (MEF50%).",
+        "adl14_code": "at0178"
+    },
+    "at179": {
+        "text": "FEF75%",
+        "description": "Forsert ekspiratorisk luftstrømshastighet 75 % (FEF75%) er den maksimale momentane ekspiratoriske luftstrømshastigheten når 75 % av volumet av forsert vitalkapasitet (FVC) er ekshalert. Også kjent som maksimal ekspiratorisk luftstrømshastighet 25 % (MEF25%).",
+        "adl14_code": "at0179"
+    },
+    "at181": {
+        "text": "MIP",
+        "description": "Maksimalt inspiratorisk trykk (MIP) er det maksimale inspiratoriske trykket under en forsert inspiratorisk vitalkapasitet-manøver (FIVC).",
+        "adl14_code": "at0181"
+    },
+    "at182": {
+        "text": "SNIP",
+        "description": "Sniff nasal inspiratory pressure (SNIP) er det maksimale inspiratoriske trykket i et okkludert nesebor under et maksimalt nasalt innpust utført fra avslappet endeekspiratorisk fase, gjennom det åpne neseboret.",
+        "adl14_code": "at0182"
+    },
+    "id186": {
+        "text": "Kilden til forventede resultater",
+        "description": "Kilden for de forventede resultatene.",
+        "comment": "For eksempel: GLI 2012.",
+        "adl14_code": "at0185"
+    },
+    "at186": {
+        "text": "FIF25%",
+        "description": "Forsert inspiratorisk luftstrømshastighet 25 % (FIF25%) er den maksimale momentane inspiratoriske luftstrømshastigheten når 25% av volumet av forsert inspiratorisk vitalkapasitet (FIVC) er inhalert. Også kjent som maksimal inspiratorisk luftstrømshastighet 75 % (MIF75%).",
+        "adl14_code": "at0186"
+    },
+    "at187": {
+        "text": "FIF50%",
+        "description": "Forsert inspiratorisk luftstrømshastighet 50 % (FIF50%) er den maksimale momentane inspiratoriske luftstrømshastigheten når 50 % av volumet av forsert inspiratorisk vitalkapasitet (FIVC) er inhalert. Også kjent som maksimal inspiratorisk luftstrømshastighet 50 % (MIF50%).",
+        "adl14_code": "at0187"
+    },
+    "at188": {
+        "text": "FIF75%",
+        "description": "Forsert inspiratorisk luftstrømshastighet 75 % (FIF75%) er den maksimale momentane inspiratoriske luftstrømshastigheten når 75 % av volumet av forsert inspiratorisk vitalkapasitet (FIVC) er inhalert. Også kjent som maksimal inspiratorisk luftstrømshastighet 25 % (MIF25%).",
+        "adl14_code": "at0188"
+    },
+    "at189": {
+        "text": "FEV1/FEV6 ratio",
+        "description": "Ratioen mellom FEV1 og FEV6.",
+        "adl14_code": "at0189"
+    },
+    "at190": {
+        "text": "FEV1/IVC ratio",
+        "description": "Ratioen mellom FEV1 og IVC.",
+        "adl14_code": "at0190"
+    },
+    "id192": {
+        "text": "Fysisk anstrengelse",
+        "description": "Detaljer om fysisk aktivitet på tidspunkt for spirometriundersøkelsen.",
+        "adl14_code": "at0191"
+    },
+    "id193": {
+        "text": "Provokasjon/reversibilitet",
+        "description": "Utsagn om spirometriundersøkelsen var utført som en reversibilitetstest eller en bronkial provokasjonstest.",
+        "comment": "En reversibilitetstest er vanligvis utført med bruk av en inhalert bronkodilator, som for eksempel salbumatol, og er også kjent som en post bronkodilatortest. En bronkial provokasjonstest er vanligvis utført med bruk av en inhalert bronkokonstriktor som for eksempel metakolin, hard fysisk aktivitet eller innånding av kald/tørr luft.",
+        "adl14_code": "at0192"
+    },
+    "at193": {
+        "text": "Ingen",
+        "description": "Spirometriundersøkelsen var hverken utført som en reversibilitetstest eller en bronkial provokasjonstest.",
+        "adl14_code": "at0193"
+    },
+    "at194": {
+        "text": "Bronkial provokasjonstest",
+        "description": "Spirometriundersøkelsen var utført som en bronkial provokasjonstest.",
+        "adl14_code": "at0194"
+    },
+    "at195": {
+        "text": "Reversibilitetstest",
+        "description": "Spirometriundersøkelsen var utført som en reversibilitetstest.",
+        "adl14_code": "at0195"
+    },
+    "id197": {
+        "text": "Målingstype",
+        "description": "Type spirometrimåling.",
+        "comment": "Dette er særlig relevant for PEFR- og PIFR-målinger.",
+        "adl14_code": "at0196"
+    },
+    "at197": {
+        "text": "Mekanisk",
+        "description": "Måling utført utelukkende ved bruk av mekanisk instrument.",
+        "adl14_code": "at0197"
+    },
+    "at198": {
+        "text": "Elektronisk",
+        "description": "Måling utført utelukkende ved bruk av elektronisk instrument.",
+        "adl14_code": "at0198"
+    },
+    "id200": {
+        "text": "Metode",
+        "description": "Metode brukt for å utføre testen.",
+        "comment": "For eksempel: måling utført gjennom munnen ved hjelp av et munnstykke og neseklype, eller gjennom nesen ved hjelp av en maske og med munnen lukket. Målinger utført med forskjellige metoder må registreres ved hjelp av separate instanser av arketypen.",
+        "adl14_code": "at0199"
+    },
+    "at205": {
+        "text": "PIF",
+        "description": "Maksimal inspiratorisk luftstrømshastighet (PIF) er den høyeste inspiratoriske luftstrømshastigheten oppnådd under en forsert inspiratorisk vitalkapasitet-manøver (FIVC).",
+        "adl14_code": "at0205"
+    },
+    "id210": {
+        "text": "Omgivelsesforhold",
+        "description": "Detaljer om luftforhold i omgivelsene under spirometriundersøkelsen.",
+        "adl14_code": "at0209"
+    },
+    "at9000": {
+        "text": "* Volume (en)",
+        "description": "* Volume (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Volum (synthesised)",
+        "description": "Undersøkelsesresultat representert som et målt volum eller kalkulert kapasitet. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "at9002": {
+        "text": "* Flow rate, volume (en)",
+        "description": "* Flow rate, volume (en)",
+        "adl14_code": "at9002"
+    },
+    "ac9003": {
+        "text": "Luftstrømshastighet (synthesised)",
+        "description": "Testresultat representert som en målt luftstrømshastighet. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "at9004": {
+        "text": "* Pressure (en)",
+        "description": "* Pressure (en)",
+        "adl14_code": "at9004"
+    },
+    "ac9005": {
+        "text": "Trykk (synthesised)",
+        "description": "Testresultat representert som et målt trykk. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "Ratio (synthesised)",
+        "description": "Kalkulert undersøkelsesresultat uttrykt som ratio. (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "ac9007": {
+        "text": "Stilling (synthesised)",
+        "description": "Individets posisjon ved tidspunktet for målingen. (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "Målingstype (synthesised)",
+        "description": "Type spirometrimåling. (synthesised)",
+        "adl14_code": "ac9008"
+    },
+    "ac9009": {
+        "text": "Provokasjon/reversibilitet (synthesised)",
+        "description": "Utsagn om spirometriundersøkelsen var utført som en reversibilitetstest eller en bronkial provokasjonstest. (synthesised)",
+        "adl14_code": "ac9009"
+    }
+}

@@ -1,0 +1,327 @@
+{
+    "id1": {
+        "text": "Åtgärd",
+        "description": "En klinisk aktivitet utförd för screening-, undersökande, diagnostiska, botande, terapeutiska, utvärderande eller palliativa ändamål.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Benämning på åtgärd",
+        "description": "Åtgärdens benämning.",
+        "comment": "Om möjligt, koda \"benämning på åtgärd\" med en terminologi.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Åtgärdsdetaljer",
+        "description": "Strukturerad information om åtgärden.",
+        "comment": "Används för att fånga detaljerad, strukturerad information om anatomisk plats, metod och teknik, utrustning som används, implanterat såsom enheter eller utrustning, resultat, fynd m.m.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Åtgärd planerad",
+        "description": "Den åtgärd som ska genomföras är planerad.",
+        "adl14_code": "at0004"
+    },
+    "at4": {
+        "text": "Åtgärd planerad",
+        "description": "Den åtgärd som ska genomföras är planerad.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Kommentar",
+        "description": "Kommentarer om åtgärden eller processteget som inte beskrivs i övriga datafält.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Komplikation",
+        "description": "Detaljer om eventuella komplikationer som uppstår från åtgärden.",
+        "comment": "Använd detta datafält för att registrera enkla eller prekoordinerade termer för komplikationer.\r\n\r\nExempelvis hematuri efter njurbiopsi eller vävnadsirritation efter insättning av en intravenös kateter. Om komplikationen behöver dokumenteras mer detaljerat rekommenderas användning av en specifik CLUSTER-arketyp i SLOT \"Åtgärdsdetaljer\". I sådana fall behöver detta datafält inte användas.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Förfrågan om åtgärd skickad",
+        "description": "Förfrågan om åtgärd är skickad.\r\n",
+        "adl14_code": "at0007"
+    },
+    "at7": {
+        "text": "Förfrågan om åtgärd skickad",
+        "description": "Förfrågan om åtgärd är skickad.\r\n",
+        "adl14_code": "at0007"
+    },
+    "id15": {
+        "text": "Anledning",
+        "description": "Anledning till att nytt processteg för åtgärden dokumenterats.",
+        "comment": "Exempelvis anledningen till att åtgärden är i processteget pausad eller avbruten.",
+        "adl14_code": "at0014"
+    },
+    "id35": {
+        "text": "X - Åtgärd planerad",
+        "description": "Detta steg har upphört att gälla eftersom det felaktigt var associerat med status \"initial\". Använd det nya steget \"Åtgärd planerad\" (at0004) som är korrekt associerat med status \"planerad\" . \r\n",
+        "comment": "(Var: Den åtgärd som ska utföras är planerad.)",
+        "adl14_code": "at0034"
+    },
+    "at34": {
+        "text": "X - Åtgärd planerad",
+        "description": "Detta steg har upphört att gälla eftersom det felaktigt var associerat med status \"initial\". Använd det nya steget \"Åtgärd planerad\" (at0004) som är korrekt associerat med status \"planerad\" . \r\n",
+        "comment": "(Var: Den åtgärd som ska utföras är planerad.)",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "X - Förfrågan om åtgärd skickad",
+        "description": "Detta steg har upphört att gälla eftersom det felaktigt var associerat med status \"initial\". Använd det nya steget \"Åtgärdsförfrågan skickad\" (at0007) som är korrekt associerat med status \"planerad\".",
+        "comment": "(Var: Åtgärdsförfrågan skickad.)",
+        "adl14_code": "at0035"
+    },
+    "at35": {
+        "text": "X - Förfrågan om åtgärd skickad",
+        "description": "Detta steg har upphört att gälla eftersom det felaktigt var associerat med status \"initial\". Använd det nya steget \"Åtgärdsförfrågan skickad\" (at0007) som är korrekt associerat med status \"planerad\".",
+        "comment": "(Var: Åtgärdsförfrågan skickad.)",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Åtgärd bokad",
+        "description": "Åtgärden är bokad.",
+        "adl14_code": "at0036"
+    },
+    "at36": {
+        "text": "Åtgärd bokad",
+        "description": "Åtgärden är bokad.",
+        "adl14_code": "at0036"
+    },
+    "id39": {
+        "text": "Åtgärd uppskjuten",
+        "description": "Åtgärden är uppskjuten.\r\n",
+        "adl14_code": "at0038"
+    },
+    "at38": {
+        "text": "Åtgärd uppskjuten",
+        "description": "Åtgärden är uppskjuten.\r\n",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Åtgärd inställd",
+        "description": "Den planerade åtgärden är inställd.",
+        "adl14_code": "at0039"
+    },
+    "at39": {
+        "text": "Åtgärd inställd",
+        "description": "Den planerade åtgärden är inställd.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Åtgärd pausad",
+        "description": "Åtgärden är pausad.",
+        "adl14_code": "at0040"
+    },
+    "at40": {
+        "text": "Åtgärd pausad",
+        "description": "Åtgärden är pausad.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Åtgärd avbruten",
+        "description": "Åtgärden är avbruten.\r\n",
+        "adl14_code": "at0041"
+    },
+    "at41": {
+        "text": "Åtgärd avbruten",
+        "description": "Åtgärden är avbruten.\r\n",
+        "adl14_code": "at0041"
+    },
+    "id44": {
+        "text": "Åtgärd slutförd",
+        "description": "Åtgärden och alla tillhörande kliniska aktiviteter är slutförda.",
+        "adl14_code": "at0043"
+    },
+    "at43": {
+        "text": "Åtgärd slutförd",
+        "description": "Åtgärden och alla tillhörande kliniska aktiviteter är slutförda.",
+        "adl14_code": "at0043"
+    },
+    "id48": {
+        "text": "Åtgärd utförd",
+        "description": "Åtgärden är utförd.",
+        "adl14_code": "at0047"
+    },
+    "at47": {
+        "text": "Åtgärd utförd",
+        "description": "Åtgärden är utförd.",
+        "adl14_code": "at0047"
+    },
+    "id49": {
+        "text": "Resultat",
+        "description": "Resultat av genomförd åtgärd.",
+        "comment": "Om möjligt, koda \"resultat\" med en terminologi.",
+        "adl14_code": "at0048"
+    },
+    "id50": {
+        "text": "Beskrivning",
+        "description": "Beskrivning av åtgärden, anpassad till det aktuella processteget.",
+        "comment": "Exempelvis, en beskrivning av åtgärdens utförande och dess fynd, den avbrutna åtgärden eller den inställda åtgärden.",
+        "adl14_code": "at0049"
+    },
+    "id55": {
+        "text": "Beställnings-ID hos avsändare",
+        "description": "Beställnings-ID definierat av den aktör som är avsändare av förfrågan av tjänst.",
+        "comment": "Detta motsvarar Place Order Number i specifikationerna för HL7 v2.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Beställare",
+        "description": "Detaljer om den aktör som efterfrågar tjänsten.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "Betällnings-ID hos mottagare",
+        "description": "Beställnings-ID definierat av den aktör som tar emot förfrågan av tjänsten.",
+        "comment": "Detta motsvarar Filler Order Number i specifikationerna för HL7 v2.",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "Mottagare",
+        "description": "Detaljer om den aktör som tar emot förfrågan av tjänsten.",
+        "adl14_code": "at0057"
+    },
+    "id59": {
+        "text": "Brådskandegrad",
+        "description": "Åtgärdens brådskandegrad.",
+        "comment": "Om möjligt, koda \"brådskandegrad\" med en terminologi.",
+        "adl14_code": "at0058"
+    },
+    "id61": {
+        "text": "Sluttidpunkt",
+        "description": "Det datum eller den tidpunkt, då hela åtgärden avslutades eller det sista delmomentet i en åtgärd som består av flera delmoment.",
+        "comment": "Kan endast användas i samband med steget \"Åtgärd utförd\" och i situationer där åtgärden upprepas vid flera tillfällen innan den avslutas eller om det finns flera delåtgärder i hela åtgärden. Detta kan vara detsamma som referensmodellens attribut för steget \"Åtgärd slutförd\".",
+        "adl14_code": "at0060"
+    },
+    "id62": {
+        "text": "Total varaktighet",
+        "description": "Den totala tid som krävs för att utföra åtgärden, vilket kan inkludera tid som tillbringats under den aktiva fasen av åtgärden plus den tid under vilken åtgärden pausades.",
+        "comment": "Kan endast användas i samband med steget \"Åtgärd slutförd\".",
+        "adl14_code": "at0061"
+    },
+    "id63": {
+        "text": "Multimedia",
+        "description": "Multimedierepresentation av utförd åtgärd.",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "Kroppslokalisation",
+        "description": "Identifiering av anatomisk plats för åtgärden.",
+        "comment": "Förekomsten av detta datafält är obegränsat för att möjliggöra kliniska scenarier som att ta bort flera hudförändringar på olika lokalisationer, men där alla andra attribut är identiska. Använd detta datafält för att dokumentera enkla termer eller prekoordinerade kroppslokalisationer. Om kraven på dokumentation av den lokalisationen bestäms vid körning av applikationen eller kräver mer komplex modellering, till exempel relativa lokalisationer (exempelvis 3 cm ovanför vänster knä), använd CLUSTER.anatomical_location eller CLUSTER.relative_location i SLOT \"Åtgärdsdetaljer\" i denna arketyp. Om kroppslokalisationen ingår i \"Benämning på åtgärd\" genom prekoordinerade koder blir detta datafält överflödigt.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "Tilläggsinformation",
+        "description": "Plats för tilläggsinformation som krävs för lokala anpassningar eller anpassning till andra referensmodeller eller formella krav.",
+        "comment": "Exempelvis lokala informationskrav eller metadata för anpassning till FHIR.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Metod",
+        "description": "Identifiering av specifik metod eller teknik för åtgärden.",
+        "comment": "Använd detta datafält för att dokumentera metoden. Om kraven för dokumentation av metoden kräver mer komplex modellering kan detta representeras av ytterligare arketyper i SLOT \"Åtgärdsdetalj\" i denna arketyp. Om metoden ingår i \"Benämning på åtgärd\" genom prekoordinerade koder blir detta datafält överflödigt.",
+        "adl14_code": "at0065"
+    },
+    "id67": {
+        "text": "Planerad tidpunkt",
+        "description": "Det datum eller den tidpunkt som åtgärden är planerad att utföras.",
+        "comment": "Ska endast användas i samband med steget \"Åtgärd bokad\".",
+        "adl14_code": "at0066"
+    },
+    "id68": {
+        "text": "Åtgärdstyp",
+        "description": "Typ av åtgärd.",
+        "comment": "Detta datafält kan användas för att tydliggöra användargränssnittets struktur.",
+        "adl14_code": "at0067"
+    },
+    "id69": {
+        "text": "Åtgärd påbörjad",
+        "description": "Åtgärden är påbörjad.",
+        "adl14_code": "at0068"
+    },
+    "at68": {
+        "text": "Åtgärd påbörjad",
+        "description": "Åtgärden är påbörjad.",
+        "adl14_code": "at0068"
+    },
+    "id70": {
+        "text": "Svårigheter med åtgärd",
+        "description": "Svårigheter eller problem som uppstår under genomförandet av åtgärden.",
+        "comment": "Exempelvis patienten var upprörd, otillräcklig tömning av magsäcken före gastroskopi, en tumör i gallgångarna gjorde det omöjligt att passera igenom med gastroskop.",
+        "adl14_code": "at0069"
+    },
+    "id71": {
+        "text": "Indikation",
+        "description": "Den kliniska eller processrelaterade orsaken till åtgärden.",
+        "comment": "Exempelvis \"Misslyckad tarmförberedelse\" eller \"Screening för kolorektalcancer\". Om möjligt, koda \"indikation\" till en terminologi. Detta datafält kan vid behov registreras flera gånger för att möjliggöra dokumentation av flera indikationer.",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Påverkan",
+        "description": "Bedömning av vilken påverkan en åtgärd eller dess resultat har på den enskilda patienten.",
+        "comment": "Samma åtgärd, med samma svårighetsgrad eller resultat, kan ha olika påverkan för olika patienter. Denna relevansfaktor innebär att den samlade påverkan av åtgärden eller resultatet bedöms utifrån patientens individuella förutsättningar.\r\n\r\nExempelvis kan två patienter ha genomgått samma åtgärd med samma resultat: osteosyntes av lillfingret på den icke-dominanta handen. Den ena patienten arbetar som trädgårdsarbetare eller byggnadsarbetare, den andra är pianist. Påverkan av åtgärden är större för pianisten, exempelvis genom längre sjukskrivning och behov av full funktionell rehabilitering för att kunna återgå till arbetet som har höga krav på finmotorik.\r\n\r\nDetta datafält är avsett att möjliggöra registrering av olika typer av påverkan, inklusive men inte begränsat till påverkan på behandling, funktion i hemmet eller arbetsliv.",
+        "adl14_code": "at0071"
+    },
+    "id73": {
+        "text": "Avsikt",
+        "description": "Det avsedda resultatet av åtgärden.",
+        "comment": "Exempelvis en operation med kurativ avsikt kan planeras, men under operationen visar det sig att kurativ behandling inte är möjlig och att ingreppet istället genomförs med palliativ avsikt. Om möjligt, koda \"avsikt\" med en terminologi. Detta datafält kan vid behov registreras flera gånger för att möjliggöra dokumentation av flera indikationer.",
+        "adl14_code": "at0072"
+    },
+    "id74": {
+        "text": "Starttidpunkt",
+        "description": "Det datum eller den tidpunkt, då hela åtgärden påbörjades eller den första delen av en åtgärd som består av flera delmoment.",
+        "comment": "Exempelvis tidpunkten för första incisionen (\"knife-to-skin time\"). Används endast tillsammans med processtegen \"Åtgärd utförd\", \"Åtgärd pausad\", \"Åtgärd avbruten\" eller \"Åtgärd slutförd\". Detta värde kan vara detsamma som referensmodellens attribut \"time\" för processteget \"Åtgärd påbörjad\".",
+        "adl14_code": "at0073"
+    },
+    "id75": {
+        "text": "Duration för processteg",
+        "description": "Tidsperioden mellan starten av det senast registrerade processteget för denna åtgärd och starten av det aktuella processteget.",
+        "adl14_code": "at0074"
+    },
+    "at9000": {
+        "text": "* planned (en)",
+        "description": "* planned (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* initial (en)",
+        "description": "* initial (en)",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "* postponed (en)",
+        "description": "* postponed (en)",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "* cancelled (en)",
+        "description": "* cancelled (en)",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "* scheduled (en)",
+        "description": "* scheduled (en)",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "* active (en)",
+        "description": "* active (en)",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "* suspended (en)",
+        "description": "* suspended (en)",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "* aborted (en)",
+        "description": "* aborted (en)",
+        "adl14_code": "at9007"
+    },
+    "at9008": {
+        "text": "* complete (en)",
+        "description": "* complete (en)",
+        "adl14_code": "at9008"
+    }
+}

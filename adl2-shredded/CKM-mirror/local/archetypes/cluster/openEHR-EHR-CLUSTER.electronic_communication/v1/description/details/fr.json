@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::fr]",
+    "purpose": "Pour enregistrer les détails relatifs à un type spécifique de communication électronique, tel qu'il est connu ou entendu dans le cadre de la documentation clinique.",
+    "use": "À utiliser pour enregistrer les détails relatifs à un type spécifique de communication électronique concernant une personne ou une organisation, tels qu’ils sont connus ou entendu dans le cadre de la documentation clinique. Cette pratique est généralement ponctuelle ou intervient lorsqu’il n’est pas approprié ou possible d’utiliser un registre ou un index officiel.",
+    "misuse": "À ne pas utiliser pour enregister la représentation ou la gestion de communications complexes, telles que les numéros de téléphone préférés ou les dates d’utilisation valides. Utilisez un index principal des patients (Master Patient Index) ou un index des prestataires de soins (Health Provider Index) formel, ou encore des archétypes basés sur le modèle d’informations démographiques openEHR à cette fin.\r\n\r\nÀ ne pas utiliser pour enregister une gestion formelle de l’identification, ni à des fins de tenue d’un registre ou d’un index démographique officiel. Utilisez un index principal des patients ou un index des prestataires de soins de santé officiel, ou encore des archétypes basés sur le modèle d’informations démographiques openEHR à cette fin.",
+    "keywords": [
+        "téléphone, portable, e-mail, courriel, fax, pager, chat, réseaux sociaux, asynchrone, communication, médias sociaux"
+    ]
+}

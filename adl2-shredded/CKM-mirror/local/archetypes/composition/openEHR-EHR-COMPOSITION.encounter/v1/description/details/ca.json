@@ -1,0 +1,12 @@
+{
+    "language": "[ISO_639-1::ca]",
+    "purpose": "Registrar les dades en l’àmbit del document d'una única interacció, contacte o esdeveniment d’atenció entre un pacient i un o més professionals d'atenció sanitària. Pot ser una interacció presencial o remota.",
+    "use": "Utilitzar com a contenidor genèric en l’àmbit del document per a registrar dades d'una única interacció, contacte o esdeveniment d’atenció entre un pacient i un o més professionals d'atenció sanitària. El contacte pot ser presencial, per telèfon o un altre mitjà electrònic. La modalitat es pot recollir, si fos necessari, mitjançant l'atribut COMPOSITION/mode del model de referència.\r\n\r\nEl component principal de Sections/Content s'ha deixat deliberadament sense restriccions. Això permetrà que es completi amb qualsevol arquetip de tipus SECTION o ENTRY adequats per a la finalitat clínica dins d'una plantilla.\r\n\r\nTot i que COMPOSITION.Encounter no té restriccions per al contingut clínic, especificar aquest element proporciona un valor significatiu en permetre la consulta explícita de tots els Encounters dins d'un registre de pacients.\r\n\r\nEl component Context conté un SLOT opcional de «Extensió» que es pot utilitzar en el disseny de plantilles per a:\r\n- afegir informació contextual opcional, com ara informació de l'episodi; o\r\n- permetre l'harmonització o alineació amb altres formalismes model com FHIR o CIMI, com la representació explícita dels participants que solen ser gestionats pel Model de Referència openEHR en un arquetip openEHR.\r\n\r\nExemples típics són una visita clínica, una observació d'infermeria o una consulta de telemedicina.",
+    "misuse": "No utilitzar per a registrar dades sobre un episodi complet d’atenció.\r\n\r\nNo utilitzar per a contenir informació persistent i resumida del pacient, com ara una llista de problemes o un resum de medicació.\r\n\r\nNo utilitzar per a registrar l'informe d'un servei de diagnòstic, com ara imatges o proves de laboratori.\r\n\r\nNo utilitzar per a representar el recurs FHIR del mateix nom - hi ha un abast i una intenció que no coincideixen.",
+    "keywords": [
+        "encontre",
+        "contacte",
+        "visita",
+        "esdeveniment d’atenció"
+    ]
+}

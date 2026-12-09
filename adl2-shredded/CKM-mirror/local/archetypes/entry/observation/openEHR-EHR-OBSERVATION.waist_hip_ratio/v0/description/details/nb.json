@@ -1,0 +1,11 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "Brukes for å registrerer forholdet mellom omkrets av midje og hofte.\r\n\r\nForholdstallet brukes til å vurdere en persons generelle helsestilstand, og om en person er i risikosonen for å utvikle alvorlige helseplager.",
+    "use": "Brukes for å registrere forholdet mellom omkrets av midje og hofte. Forholdstallet brukes til å vurdere en persons generelle helsestilstand, og om en person er i risikosonen for å utvikle alvorlige helseplager.\r\n\r\nBrukes for å registrere midje/hofte-indeks enten manuelt (for eksempel direkte utregnet og registrert av en kliniker), eller automatisk (for eksempel automatisk kalkulert og registrert ved bruk av en software applikasjon, basert på separate omkretsmålinger av midje og hofte).\r\n\r\nFormel: Midje/hofte-indeks kalkuleres vanligvis ved å dele midjemål på hoftemål (M ÷ H).",
+    "misuse": "Må ikke brukes for å registrere faktiske midje- eller hoftemålinger. Bruk arketypene OBSERVATION.waist_circumference og OBSERVATION.hip_circumference for disse formålene.",
+    "keywords": [
+        "midje",
+        "hofte",
+        "omkrets"
+    ]
+}

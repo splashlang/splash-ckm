@@ -1,0 +1,17 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record the details about a bioreagent or laboratory consumable used as part of a diagnostic or therapeutic procedure in healthcare.",
+    "use": "Use to record the details about a bioreagent or laboratory consumable used as part of a diagnostic or therapeutic procedure in healthcare.\r\n\r\nThis archetype has been designed for broad reuse within other archetypes that need to identify the use of a specific bioreagent. For example, to nest within the 'Procedure detail' SLOT in the ACTION.procedure archetype in assisted reproduction treatment procedures such as: \r\n- oocyte denudation; \r\n- assisted oocyte activation; \r\n- cryopreservation and thawing of cells or embryos; and\r\n- fertilisation by intracytoplasmic sperm injection (ICSI).",
+    "misuse": "Not to be used to record data about medicinal products that exert a direct pharmacological, metabolic or immunologic effect. For example: a medicine that requires a prescription should be recorded using the  INSTRUCTION.medication_order archetype, focused on the active ingredients, dosage etc.\r\n\r\nNot to be used to record data about medical devices, instruments or equipment used during diagnostic or therapeutic procedures - use the appropriate archetype for this purpose.",
+    "keywords": [
+        "chemical",
+        "biochemical",
+        "reagent",
+        "biosubstance",
+        "substance",
+        "laboratory",
+        "product",
+        "material",
+        "medium"
+    ]
+}

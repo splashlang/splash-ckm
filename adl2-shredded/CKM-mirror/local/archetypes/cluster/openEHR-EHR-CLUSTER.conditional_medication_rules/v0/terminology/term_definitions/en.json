@@ -1,0 +1,42 @@
+{
+    "id1": {
+        "text": "Conditional medication instructions",
+        "description": "Details of conditions on which determine the dose amount or administration rate.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Condition",
+        "description": "The value which is required for the associated dose amount or admistration to be applied.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Dose amount",
+        "description": "The dose amount to be administered if the condition applies.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Condition rule",
+        "description": "Details of the condition and associated dose amount or administration rate.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Dose administration rate",
+        "description": "The dose administration rate to be used if the condition applies.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Dosage formula",
+        "description": "The dosage formula used to calculate the dose amount or administration rate.",
+        "adl14_code": "at0007"
+    },
+    "at9000": {
+        "text": "Qualified real",
+        "description": "Qualified real",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "Flow rate, volume",
+        "description": "Flow rate, volume",
+        "adl14_code": "at9001"
+    }
+}

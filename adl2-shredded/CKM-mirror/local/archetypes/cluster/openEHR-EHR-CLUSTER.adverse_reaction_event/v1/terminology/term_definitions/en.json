@@ -1,0 +1,151 @@
+{
+    "id1": {
+        "text": "Adverse reaction event",
+        "description": "Information about a specific adverse reaction event caused by exposure to a specific substance.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Specific substance",
+        "description": "The substance considered to be responsible for the specific adverse reaction event.",
+        "comment": "For example: 'Amoxycillin'. Only an individual substance is a valid entry in 'Specific substance'. A substance may be a compound of simpler substances, for example a medicinal product. If the 'Substance' recorded in the archetype in which this archetype is nested is an individual substance and not a substance class, then it may be duplicated in this data element, or this element may be redundant. It is strongly recommended that 'Specific substance' be coded with a terminology, for example: RxNorm, SNOMED CT, DM+D, NDFRT, ICD-9, ICD-10, UNI, ATC or CPT.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Certainty",
+        "description": "The degree of clinical certainty that the 'Manifestation' in this reaction event was caused by exposure to the identified 'Specific substance'.",
+        "comment": "The free text data type will allow for local variation by enabling other value sets to be applied to this data element in a template - in this situation it is recommended that values should be coded using a terminology.",
+        "adl14_code": "at0002"
+    },
+    "at5": {
+        "text": "Confirmed",
+        "description": "It has been objectively verified that the 'Manifestation' in this reaction event was caused by exposure to the identified 'Substance'. This may include clinical evidence by testing, re-challenge or observation.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Manifestation",
+        "description": "Clinical symptoms and/or signs that are observed or associated with the adverse reaction.",
+        "comment": "Manifestation can be expressed as a single word, phrase or brief description. For example: nausea, rash. 'No reaction' may be appropriate where a previous reaction has been noted but the reaction did not re-occur after further exposure. It is preferable that 'Manifestation' should be coded with a terminology, where possible. The values entered here may be used to display on an application screen as part of a list of adverse reactions.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Reaction description",
+        "description": "Narrative description about the adverse reaction as a whole, including details of the manifestation if required.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Onset of reaction",
+        "description": "The date and/or time of the onset of the reaction.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Duration of reaction",
+        "description": "The total amount of time that the manifestation of the adverse reaction persisted.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Severity of reaction",
+        "description": "Clinical assessment of the severity of the reaction event as a whole, potentially considering multiple different manifestations.",
+        "comment": "It is acknowledged that this assessment is very subjective. There may be some some specific practice domains where objective scales have been applied. Objective scales can be included in this model using the 'Reaction details' Cluster.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Mild",
+        "description": "Causes mild physiological effects.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Moderate",
+        "description": "Causes moderate physiological effects.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Severe",
+        "description": "Causes severe physiological effects.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Reaction details",
+        "description": "Additional details about the adverse reaction.",
+        "comment": "May include structured detail about symptoms; the anatomical location of the manifestation; grading, classification or formal severity assessments such as Common Terminology Criteria for Adverse Events; or a media representation.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Initial exposure",
+        "description": "The date and/or time of the first exposure to the Substance for this Reaction Event.",
+        "comment": "Exposure can be more complicated by more than one exposure events leading to a reaction. Further details about the nature of the exposure can be provided by use of additional archetypes in the 'Exposure details' SLOT or as text in the 'Exposure description'.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Duration of exposure",
+        "description": "The total amount of time the individual was exposed to the identified 'Specific substance'.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Route of exposure",
+        "description": "The route by which the subject was exposed to the identified 'Specific substance'.",
+        "comment": "Coding of the Route of Exposure with a terminology should be used wherever possible.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Exposure description",
+        "description": "Narrative description about the exposure to the identified 'Specific substance'.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Exposure details",
+        "description": "Additional details about exposure to the 'Specific substance'.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Clinical management description",
+        "description": "Narrative description about the clinical management provided.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Clinical management details",
+        "description": "Additional structured details about clinical management for this reaction event.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Reporting details",
+        "description": "Additional structured details required for reporting to regulatory bodies.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Information source",
+        "description": "Details about the provenance of the information.",
+        "comment": "This SLOT is intended to provide details about the source of information for this particular 'Reaction event'.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Comment",
+        "description": "Additional narrative about the adverse reaction event not captured in other fields.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Supporting clinical record information",
+        "description": "Link to further information about the presentation and findings that exist elsewhere in the health record, including allergy test reports.",
+        "comment": "For example, presenting symptoms, examination findings, diagnosis etc.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Unconfirmed",
+        "description": "It has not been objectively verified that the 'Manifestation' in this reaction event was caused by exposure to the identified 'Substance'.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Refuted",
+        "description": "It has been disputed or disproven that the 'Manifestation' in this reaction event was caused by exposure to the identified 'Substance', with a sufficient level of clinical certainty to justify invalidating the assertion. This may include clinical evidence by testing, re-challenge or observation.",
+        "adl14_code": "at0027"
+    },
+    "ac9000": {
+        "text": "Certainty (synthesised)",
+        "description": "The degree of clinical certainty that the 'Manifestation' in this reaction event was caused by exposure to the identified 'Specific substance'. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Severity of reaction (synthesised)",
+        "description": "Clinical assessment of the severity of the reaction event as a whole, potentially considering multiple different manifestations. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

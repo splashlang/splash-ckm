@@ -1,0 +1,249 @@
+{
+    "id1": {
+        "text": "Gestión de la transfusión completa",
+        "description": "Procedimiento para transferir sangre o sus componentes de un donante a un receptor para reponer los elementos sanguíneos necesarios.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Nombre del producto sanguíneo",
+        "description": "Producto sanguíneo transfundido.",
+        "comment": "Ejemplos: glóbulos rojos, plaquetas, plasma...",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Número de unidades",
+        "description": "Cantidad de unidades de producto transfundidas.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Volumen de la unidad",
+        "description": "Cantidad de producto sanguíneo contenido en cada unidad.",
+        "comment": "En caso de necesitar registrar diferentes volumentes de una unidad para el mismo producto, utilizar el CLUSTER openEHR-EHR-CLUSTER.transfusion_unit.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Ubicación del producto",
+        "description": "La ubicación física del producto después de la entrega y antes de la administración.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Descripción",
+        "description": "Descripción narrativa sobre la transfusión.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Volumen total administrado",
+        "description": "El volumen total acumulado del producto sanguíneo administrado.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Comentario",
+        "description": "Comentarios adicionales sobre la actividad o estado de la acción no capturados en otros campos, incluyendo detalles de cualquier varianza entre la acción prevista y la acción realmente realizada.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Detalles adicionales",
+        "description": "Más detalles estructurados de la acción, posiblemente específicos de un estado de esa acción.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Reacción adversa",
+        "description": "Información adicional sobre un evento de reacción adversa específico causado por la exposición a una sustancia específica.",
+        "comment": "Se recomienda la utilización del CLUSTER \"Adverse reaction event\".",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Fecha/hora agendada",
+        "description": "La fecha y/o hora en la que se pretende realizar la transfusión.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Identificador de la transfusión",
+        "description": "Identificador único de la transfusión, normalmente definido por la solicitud de transfusión.",
+        "comment": "Este identificador permite enlazar la solicitud correspondiente con su proceso de transfusión.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Identificador de orden del solicitante",
+        "description": "El ID local asignado a la orden por el proveedor sanitario o la organización que solicita el servicio.",
+        "comment": "Equivalente al Placer Order Number en las especificaciones HL7 v2.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Detalles del dispositivo médico",
+        "description": "Utilizado para registrar detalles sobre dispositivos mèdicos usados durante la transfusión.",
+        "comment": "Se recomienda la utilización del CLUSTER \"Medical Device\".",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Transfusión planeada",
+        "description": "La transfusión está planeada.",
+        "adl14_code": "at0018"
+    },
+    "at18": {
+        "text": "Transfusión planeada",
+        "description": "La transfusión está planeada.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Productos sanguíneos solicitados",
+        "description": "Los productos sanguíneos están solicitados.",
+        "adl14_code": "at0019"
+    },
+    "at19": {
+        "text": "Productos sanguíneos solicitados",
+        "description": "Los productos sanguíneos están solicitados.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Productos sanguíneos entregados",
+        "description": "Los productos sanguíneos se han entregado en el lugar físico donde se realizará la transfusión.",
+        "adl14_code": "at0020"
+    },
+    "at20": {
+        "text": "Productos sanguíneos entregados",
+        "description": "Los productos sanguíneos se han entregado en el lugar físico donde se realizará la transfusión.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Transfusión agendada",
+        "description": "Transfusión agendada para ser llevada a cabo.",
+        "adl14_code": "at0021"
+    },
+    "at21": {
+        "text": "Transfusión agendada",
+        "description": "Transfusión agendada para ser llevada a cabo.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Transfusión pospuesta",
+        "description": "La transfusión ha sido pospuesta.",
+        "adl14_code": "at0022"
+    },
+    "at22": {
+        "text": "Transfusión pospuesta",
+        "description": "La transfusión ha sido pospuesta.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Transfusión cancelada",
+        "description": "La transfusión ha sido cancelada por no ser ya apropiada o necesaria.",
+        "adl14_code": "at0023"
+    },
+    "at23": {
+        "text": "Transfusión cancelada",
+        "description": "La transfusión ha sido cancelada por no ser ya apropiada o necesaria.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Transfusión empezada",
+        "description": "Ha comenzado la administración de la primera unidad de producto sanguíneo.",
+        "adl14_code": "at0024"
+    },
+    "at24": {
+        "text": "Transfusión empezada",
+        "description": "Ha comenzado la administración de la primera unidad de producto sanguíneo.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Transfusión suspendida",
+        "description": "La transfusión se ha interrumpido y se puede reiniciar.",
+        "adl14_code": "at0025"
+    },
+    "at25": {
+        "text": "Transfusión suspendida",
+        "description": "La transfusión se ha interrumpido y se puede reiniciar.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Transfusión parada",
+        "description": "La transfusión de sangre en curso se interrumpe antes de su finalización.",
+        "adl14_code": "at0026"
+    },
+    "at26": {
+        "text": "Transfusión parada",
+        "description": "La transfusión de sangre en curso se interrumpe antes de su finalización.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Transfusión completada",
+        "description": "Se han administrado todos los productos sanguíneos.",
+        "adl14_code": "at0027"
+    },
+    "at27": {
+        "text": "Transfusión completada",
+        "description": "Se han administrado todos los productos sanguíneos.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Extensión",
+        "description": "Información adicional requerida para capturar contenido local o para alinearse con otros modelos de referencia/formalismos.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Solicitante",
+        "description": "Datos del profesional sanitario u organización que solicita el servicio.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Receptor",
+        "description": "Datos sobre el proveedor u organización sanitaria que recibe la solicitud de servicio.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Identificador de orden del receptor",
+        "description": "El identificador asignado a la orden por el proveedor sanitario o la organización que recibe la solicitud de servicio. También se denomina Identificador de Orden de Cumplimentación.",
+        "comment": "Equivalente al Filler Order Number en las especificaciones HL7 v2.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Transfusión reiniciada",
+        "description": "Ha comenzado la administración de una unidad de producto sanguíneo.",
+        "adl14_code": "at0032"
+    },
+    "at32": {
+        "text": "Transfusión reiniciada",
+        "description": "Ha comenzado la administración de una unidad de producto sanguíneo.",
+        "adl14_code": "at0032"
+    },
+    "at9000": {
+        "text": "planificado",
+        "description": "planificado",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "coordinado",
+        "description": "coordinado",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "postpuesto",
+        "description": "postpuesto",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "cancelado",
+        "description": "cancelado",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "activo",
+        "description": "activo",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "suspendido",
+        "description": "suspendido",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "abortado",
+        "description": "abortado",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "completo",
+        "description": "completo",
+        "adl14_code": "at9007"
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere detaljene om en delesjonsvariant i humant DNA, funnet i en genomisk sekvens.",
+    "use": "Brukes for å registrere detaljene om en delesjonsvariant i humant DNA, funnet i en genomisk sekvens.\r\n\r\nDenne arketypen har blitt laget for å brukes i SLOT'et \"'Strukturert variantbeskrivelse'\" i arketypen CLUSTER.genomic_variant_result. Den kan også brukes i andre ENTRY- eller CLUSTER-arketyper der det er klinisk hensiktsmessig.\r\n\r\nI eksemplene i denne arketypen er det brukt små bokstaver på nukleotidene for å markere endringen/-e i DNA-sekvensen.\r\nAlle definisjoner og eksempler i denne arketypen følger HGVS-nomenklaturen.",
+    "misuse": "Skal ikke brukes til å registrere informasjon om varianter av ikke-humant DNA, eller noen form for RNA eller protein.",
+    "keywords": [
+        "delesjon",
+        "genetikk",
+        "genom",
+        "variant",
+        "allel",
+        "DNA",
+        "kromosom",
+        "mutasjon",
+        "nukleotid",
+        "sekvensering"
+    ]
+}

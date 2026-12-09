@@ -1,0 +1,152 @@
+{
+    "id1": {
+        "text": "Ongelma/Diagnoosi",
+        "description": "Yksityiskohdat yksittäisestä tunnistetusta terveystilasta, vammasta, vammasta tai muusta aiheesta, joka vaikuttaa yksilön fyysiseen, henkiseen ja / tai sosiaaliseen hyvinvointiin.",
+        "comment": "*Clear delineation between the scope of a problem versus a diagnosis is not easy to achieve in practice. For the purposes of clinical documentation with this archetype, problem and diagnosis are regarded as a continuum, with increasing levels of detail and supportive evidence usually providing weight towards the label of 'diagnosis'.(en)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Ongelman/Diagnoosin nimi",
+        "description": "Ongelman tai diagnoosin tunnistaminen nimellä.",
+        "comment": "*Coding of the name of the problem or diagnosis with a terminology is preferred, where possible.(en)",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Toteamispäivämäärä",
+        "description": "Arvioitu tai tarkka ajankohta ongelman tai diagnoosin toteamiselle terv.huollon ammattilaisen tekemänä",
+        "comment": "*Partial dates are acceptable. If the subject of care is under the age of one year, then the complete date or a minimum of the month and year is necessary to enable accurate age calculations - for example, if used to drive decision support. Data captured/imported as \"Age at time of clinical recognition\" should be converted to a date using the subject's date of birth.(en)",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Vakavuus",
+        "description": "Arvioitu vakavuus oireen tai diagnoosin kohdalla",
+        "comment": "*If severity is included in the Problem/diagnosis name via precoordinated codes, this data element becomes redundant. Note: more specific grading of severity can be recorded using the Specific details SLOT.(en)",
+        "adl14_code": "at0005"
+    },
+    "id10": {
+        "text": "Kliininen kuvaus",
+        "description": "Ongelman tai diagnoosin vapaamuotoinen selitys",
+        "comment": "*Use to provide background and context, including evolution, episodes or exacerbations, progress and any other relevant details, about the problem or diagnosis.(en)",
+        "adl14_code": "at0009"
+    },
+    "id13": {
+        "text": "Kehonosa",
+        "description": "Yksinkertaisen vartalokohdan tunnistaminen ongelman tai diagnoosin sijaintia varten.",
+        "comment": "*Coding of the name of the anatomical location with a terminology is preferred, where possible.\r\nUse this data element to record precoordinated anatomical locations. If the requirements for recording the anatomical location are determined at run-time by the application or require more complex modelling such as relative locations then use the CLUSTER.anatomical_location or CLUSTER.relative_location within the 'Structured anatomical location' SLOT in this archetype. Occurrences for this data element are unbounded to allow for clinical scenarios such as describing a rash in multiple locations but where all of the other attributes are identical. If the anatomical location is included in the Problem/diagnosis name via precoordinated codes, this data element becomes redundant.(en)",
+        "adl14_code": "at0012"
+    },
+    "id31": {
+        "text": "Toteamise pvm",
+        "description": "ongelman tai diagnoosin arvioitu tai todellinen ratkaisemis- tai loppumispäivämäärä / -aika, jonka on määrittänyt terveydenhuollon ammattilainen.",
+        "comment": "*Partial dates are acceptable. If the subject of care is under the age of one year, then the complete date or a minimum of the month and year is necessary to enable accurate age calculations - for example, if used to drive decision support. Data captured/imported as \"Age at time of resolution\" should be converted to a date using the subject's date of birth.(en)",
+        "adl14_code": "at0030"
+    },
+    "id40": {
+        "text": "Anatominen alue",
+        "description": "Ongelman tai diagnoosin anatominen alue",
+        "comment": "*Use this SLOT to insert the CLUSTER.anatomical_location or CLUSTER.relative_location archetypes if the requirements for recording the anatomical location are determined at run-time by the application or require more complex modelling such as relative locations.\r\n\r\nIf the anatomical location is included in the Problem/diagnosis name via precoordinated codes, use of this SLOT becomes redundant.(en)",
+        "adl14_code": "at0039"
+    },
+    "id44": {
+        "text": "Tarkennettu tieto",
+        "description": "Tiedot, joita tarvitaan lisäksi tämän ongelman tai diagnoosin yksilöivinä ominaisuuksina tallentamiseksi.",
+        "comment": "*May include structured detail about the grading or staging of the diagnosis; diagnostic criteria, classification criteria or formal severity assessments such as Common Terminology Criteria for Adverse Events.(en)",
+        "adl14_code": "at0043"
+    },
+    "id47": {
+        "text": "Status",
+        "description": "Jäsennellyt yksityiskohdat diagnosointiprosessin sijainti-, alue-, jakso- tai työnkulkukohtaisista näkökohdista.",
+        "comment": "*Use status or context qualifiers with care, as they are variably used in practice and interoperability cannot be assured unless usage is clearly defined with the community of use. For example: active status - active, inactive, resolved, in remission; evolution status - initial, interim/working, final; temporal status - current, past; episodicity status - first, new, ongoing; admission status - admission, discharge; or priority status - primary, secondary.(en)",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Vähäinen",
+        "description": "Ongelma tai diagnoosi ei häiritse normaalia toimintaa tai voi aiheuttaa terveysvaurioita, jos sitä ei hoideta.",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Kohtalainen",
+        "description": "Ongelma tai diagnoosi häiritsee normaalia toimintaa tai vahingoittaa terveyttä, jos sitä jätetään hoitamatta.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Vakava",
+        "description": "Ongelma tai diagnoosi estää normaalia toimintaa tai vahingoittaa vakavasti terveyttä, jos sitä jätetään hoitamatta.",
+        "adl14_code": "at0049"
+    },
+    "id70": {
+        "text": "Kommentti",
+        "description": "Lisätietoa ongelmasta tai diagnoosista, jota ei voi asettaa edeltäville tietokentille.",
+        "adl14_code": "at0069"
+    },
+    "id71": {
+        "text": "Viimeksi päivitetty",
+        "description": "Ongelman tai diagnoosin viimeisin päivityspäivämäärä",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Laajennus",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)",
+        "adl14_code": "at0071"
+    },
+    "id73": {
+        "text": "Ongelman kulku",
+        "description": "Kuvaus ongelman tai diagnoosin etenemisestä alusta.",
+        "adl14_code": "at0072"
+    },
+    "id74": {
+        "text": "Diagnoosin varmuus",
+        "description": "Diagnoosin tunnistamisen luotettavuus",
+        "comment": "*If an alternative valueset is required, these values can be added to the DV_TEXT data type in a template.(en)",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "Epäilty",
+        "description": "Diagnoosi on tunnistettu alhaisella varmuustasolla.",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "Mahdollinen",
+        "description": "Diagnoosi on tunnistettu erittäin varmuudella.",
+        "adl14_code": "at0075"
+    },
+    "at76": {
+        "text": "Varmistettu",
+        "description": "Diagnoosi on vahvistettu tunnustettujen kriteerien perusteella.",
+        "adl14_code": "at0076"
+    },
+    "id78": {
+        "text": "Alkamis pvm",
+        "description": "Arvioitu tai todellinen päivämäärä / aika, jolloin ongelman / diagnoosin merkkejä tai oireita havaittiin ensimmäisen kerran.",
+        "comment": "*Data captured/imported as \"Age at onset\" should be converted to a date using the subject's date of birth.(en)",
+        "adl14_code": "at0077"
+    },
+    "id79": {
+        "text": "*Cause (en)",
+        "description": "*A cause, set of causes, or manner of causation of the problem or diagnosis.(en)",
+        "comment": "*Also known as 'aetiology' or 'etiology'. Coding with an external terminology is preferred, where possible.(en)",
+        "adl14_code": "at0078"
+    },
+    "id80": {
+        "text": "*Variant (en)",
+        "description": "*Specific variant or subtype of the Diagnosis, if relevant. (en)",
+        "comment": "*For example: 'acute motor axonal neuropathy' as a variant of Guillain-Barre Syndrome. Coding of the name of the variant with a terminology is preferred, where possible.  (en)",
+        "adl14_code": "at0079"
+    },
+    "id81": {
+        "text": "*DV_TEXT (en)",
+        "description": "",
+        "adl14_code": "at0080"
+    },
+    "ac9000": {
+        "text": "Vakavuus (synthesised)",
+        "description": "Arvioitu vakavuus oireen tai diagnoosin kohdalla (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Diagnoosin varmuus (synthesised)",
+        "description": "Diagnoosin tunnistamisen luotettavuus (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

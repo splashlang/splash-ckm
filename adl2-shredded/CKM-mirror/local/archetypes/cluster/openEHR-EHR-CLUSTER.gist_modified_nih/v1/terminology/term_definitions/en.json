@@ -1,0 +1,100 @@
+{
+    "id1": {
+        "text": "Modified NIH Criteria for GIST risk assessment",
+        "description": "An assessment tool used to stratify patients according to their risk of recurrence of Gastrointestinal stromal tumour (GIST) following surgery based on the Modified National Institutes of Health (NIH) Criteria.",
+        "comment": "Also known as Joensuu criteria.",
+        "adl14_code": "at0000"
+    },
+    "id5": {
+        "text": "Risk category",
+        "description": "Risk of recurrence based on the component parameters, according to the modified NIH criteria.",
+        "adl14_code": "at0004"
+    },
+    "at21": {
+        "text": "Very low risk",
+        "description": "",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Low risk",
+        "description": "",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Intermediate risk",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "High risk",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Diameter",
+        "description": "Largest diameter of tumour.",
+        "comment": "In clinical practice the primary registration of the tumour diameter would be recorded using a relevant pathology-related archetype. In this case, the ‘Diameter’ result in this archetype should be copied from the primary recording.",
+        "adl14_code": "at0025"
+    },
+    "id28": {
+        "text": "Location",
+        "description": "Location of tumour.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Tumour rupture",
+        "description": "Presence of tumour rupture.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Gastric",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Not gastric",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Present",
+        "description": "",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Not present",
+        "description": "",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Mitotic count",
+        "description": "Mitotic count of tumour.",
+        "comment": "In clinical practice the primary registration of the mitotic count would be recorded using a relevant pathology-related archetype. In this case, the ‘Mitotic count’ result in this archetype should be copied from the primary recording.",
+        "adl14_code": "at0033"
+    },
+    "at9000": {
+        "text": "Length",
+        "description": "Length",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "Mitotic count",
+        "description": "Mitotic count",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Location (synthesised)",
+        "description": "Location of tumour. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Tumour rupture (synthesised)",
+        "description": "Presence of tumour rupture. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Risk category (synthesised)",
+        "description": "Risk of recurrence based on the component parameters, according to the modified NIH criteria. (synthesised)",
+        "adl14_code": "ac9004"
+    }
+}

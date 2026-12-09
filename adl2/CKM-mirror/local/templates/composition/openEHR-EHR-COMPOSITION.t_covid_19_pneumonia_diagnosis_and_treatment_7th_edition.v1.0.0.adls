@@ -1,0 +1,3649 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=52fa2b9c-ed55-4821-a300-1150fb382c05; build_uid=820ff293-1e51-478b-9694-a8fb43480cfe)
+	openEHR-EHR-COMPOSITION.t_covid_19_pneumonia_diagnosis_and_treatment_7th_edition.v1.0.0
+
+specialize
+	openEHR-EHR-COMPOSITION.encounter.v1.0.12
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"Initial">
+	original_author = <
+		["name"] = <"Xudong Lu">
+		["organisation"] = <"Zhejiang University">
+		["email"] = <"lvxd@zju.edu.cn">
+		["date"] = <"2020-04-07">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template abfc7f16-ad25-433c-b90a-eb15d89e60a8 (COVID-19 Pneumonia Diagnosis and Treatment (7th edition))">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["MetaDataSet:Sample Set"] = <"Template metadata sample set">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"The template is developed to promote interoperability among systems for the diagnosis and treatment of COVID-19. The data points included in the template were abstracted from the 7th version of Diagnosis and Treatment Guideline of COVID-19 released by the National Health Commission of the People's Republic of China (Printed and distributed on March 3, 2020),  the translated English version can be found in https://www.chinalawtranslate.com/en/coronavirus-treatment-plan-7/.">
+			use = <"To exchange data required for decision support of diagnosis and treatment of COVID-19, such as for being used in the production rules in CDSS.">
+			misuse = <"There may be some differences in the guidelines issued by authorities from other countries. Therefore, the specific requirements and clinical environment of the country or region should be examined.">
+			keywords = <"openEHR", "COVID-19", "Diagnosis", "Treatment", "CDS">
+		>
+	>
+
+definition
+	COMPOSITION[at0000.1] matches {
+		content matches {
+			use_archetype SECTION[at0.9000, openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9001, openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_2.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9002, openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_3.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9003, openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_4.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9004, openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_5.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"COVID-19 Pneumonia Diagnosis and Treatment (7th edition)">
+				description = <"Interaction, contact or care event between a subject of care and healthcare provider(s).">
+			>
+			["at0.9000"] = <
+				text = <"Clinical background">
+				description = <"Clinical background">
+			>
+			["at0.9001"] = <
+				text = <"Assessment">
+				description = <"Assessment">
+			>
+			["at0.9002"] = <
+				text = <"Treatment">
+				description = <"Treatment">
+			>
+			["at0.9003"] = <
+				text = <"Discharge">
+				description = <"Discharge">
+			>
+			["at0.9004"] = <
+				text = <"Conclusion">
+				description = <"Conclusion">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-symptom_sign.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0034]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[at0.9010]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0028.1] 
+			ELEMENT[at0029] occurrences matches {0} 
+			ELEMENT[at0036] occurrences matches {0} 
+			ELEMENT[at0028] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items[at0022.1]/items[at0004]/value matches {
+			DV_CODED_TEXT[at9012.1] matches {
+				defining_code matches {[ac0.9020]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items[at0022.1]/items matches {
+			ELEMENT[at0035] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Symptom/sign screening questionnaire">
+				description = <"Series of questions and associated answers used to screen for symptoms or signs.">
+			>
+			["at0028.1"] = <
+				text = <"Symptomatic/Asymptomatic?">
+				description = <"Is there a history of any symptoms or signs relevant for the screening purpose?">
+			>
+			["at0022.1"] = <
+				text = <"Typical symptom/sign">
+				description = <"Details about a specific symptom or sign or grouping of symptoms or signs relatevant for the screening purpose.">
+			>
+			["at0.9010"] = <
+				text = <"Suspected disease caused by SARS-CoV-2">
+				description = <"Suspected disease caused by SARS-CoV-2">
+			>
+			["at0.9011"] = <
+				text = <"Fever">
+				description = <"Fever">
+			>
+			["at0.9012"] = <
+				text = <"Fatigue">
+				description = <"Fatigue">
+			>
+			["at0.9013"] = <
+				text = <"Dry cough">
+				description = <"Dry cough">
+			>
+			["at0.9014"] = <
+				text = <"Nasal congestion">
+				description = <"Nasal congestion">
+			>
+			["at0.9015"] = <
+				text = <"Nasal discharge">
+				description = <"Nasal discharge">
+			>
+			["at0.9016"] = <
+				text = <"Sore throat">
+				description = <"Sore throat">
+			>
+			["at0.9017"] = <
+				text = <"Muscle pain">
+				description = <"Muscle pain">
+			>
+			["at0.9018"] = <
+				text = <"Shortness of breath">
+				description = <"Shortness of breath">
+			>
+			["at0.9019"] = <
+				text = <"Diarrhea">
+				description = <"Diarrhea">
+			>
+			["ac0.9020"] = <
+				text = <"Symptom/sign name (values)">
+				description = <"Symptom/sign name (values)">
+			>
+		>
+	>
+	term_bindings = <
+		["snomed"] = <
+			["at0.9011"] = <http://snomed.info/id/386661006>
+			["at0.9012"] = <http://snomed.info/id/84229001>
+			["at0.9013"] = <http://snomed.info/id/11833005>
+			["at0.9014"] = <http://snomed.info/id/68235000>
+			["at0.9015"] = <http://snomed.info/id/64531003>
+			["at0.9016"] = <http://snomed.info/id/162397003>
+			["at0.9017"] = <http://snomed.info/id/68962001>
+			["at0.9018"] = <http://snomed.info/id/267036007>
+			["at0.9019"] = <http://snomed.info/id/62315008>
+		>
+		["S"] = <
+			["at0.9010"] = <http://s.org/id/840544004>
+		>
+	>
+	value_sets = <
+		["ac0.9020"] = <
+			id = <"ac0.9020">
+			members = <"at0.9011", "at0.9012", "at0.9013", "at0.9014", "at0.9015", "at0.9016", "at0.9017", "at0.9018", "at0.9019">
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-management_screening.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.management_screening.v2.0.4
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0034] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items[at0022]/items[at0004]/value matches {
+			DV_CODED_TEXT[at9007.1] matches {
+				defining_code matches {[ac0.9023]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items[at0022]/items matches {
+			ELEMENT[at0005.1] 
+			ELEMENT[at0035] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Management/treatment screening questionnaire">
+				description = <"Series of questions and associated answers used to screen for clinical management including, but not limited to treatments, therapies and hospitalisation.">
+			>
+			["at0005.1"] = <
+				text = <"Carried out?">
+				description = <"Is there a history of the specific management or treatment activity?">
+			>
+			["at0.9021"] = <
+				text = <"Mechanical ventilation">
+				description = <"Mechanical ventilation">
+			>
+			["at0.9022"] = <
+				text = <"Admission to intensive care unit">
+				description = <"Admission to intensive care unit">
+			>
+			["ac0.9023"] = <
+				text = <"Management name (values)">
+				description = <"Management name (values)">
+			>
+		>
+	>
+	term_bindings = <
+		["snomed"] = <
+			["at0.9021"] = <http://snomed.info/id/40617009>
+			["at0.9022"] = <http://snomed.info/id/305351004>
+		>
+	>
+	value_sets = <
+		["ac0.9023"] = <
+			id = <"ac0.9023">
+			members = <"at0.9021", "at0.9022">
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-body_temperature.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.body_temperature.v2.1.11
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0002]/events matches {
+			EVENT[at0003.1] 
+			EVENT[at0003] occurrences matches {0} 
+		}
+		/protocol[at0020]/items matches {
+			ELEMENT[at0021] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Body temperature">
+				description = <"A measurement of the body temperature, which is a surrogate for the core body temperature of the individual.">
+			>
+			["at0003.1"] = <
+				text = <"Any point in time event">
+				description = <"Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-respiration.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.respiration.v2.0.12
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events matches {
+			EVENT[at0002.1] 
+			EVENT[at0002] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Respiration">
+				description = <"The characteristics of spontaneous breathing by an individual.">
+			>
+			["at0002.1"] = <
+				text = <"Any point in time event">
+				description = <"Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-pulse_oximetry.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.pulse_oximetry.v1.1.6
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0044] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+			ELEMENT[at0046] occurrences matches {0} 
+			ELEMENT[at0058] occurrences matches {0} 
+			ELEMENT[at0036] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0014]/items matches {
+			ELEMENT[at0016] occurrences matches {0} 
+		}
+		/protocol[at0007]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0061] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Pulse oximetry">
+				description = <"Blood oxygen and related measurements, measured by pulse oximetry or pulse CO-oximetry.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_6.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype OBSERVATION[at0.9024, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-body_temperature.v1] 
+			use_archetype OBSERVATION[at0.9025, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-respiration.v1] 
+			use_archetype OBSERVATION[at0.9026, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-pulse_oximetry.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Vital signs">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9024"] = <
+				text = <"Body temperature">
+				description = <"Body temperature">
+			>
+			["at0.9025"] = <
+				text = <"Respiration">
+				description = <"Respiration">
+			>
+			["at0.9026"] = <
+				text = <"Pulse oximetry">
+				description = <"Pulse oximetry">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen.v1.1.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0088] occurrences matches {0} 
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0087] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0067] occurrences matches {0} 
+			ELEMENT[at0070] occurrences matches {0} 
+			ELEMENT[at0080] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0042] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+		}
+		/items[at0029]/value[at9002]/value matches {"Nasopharyngeal secretions", "Sputum", "Lower respiratory tract secretions"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Specimen">
+				description = <"A physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.laboratory_test_analyte.v1.2.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0027] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+		}
+		/items[at0024]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[at0.9045]}
+			}
+		}
+		/items[at0001]/value matches {
+			DV_CODED_TEXT[at0.9050] matches {
+				defining_code matches {[ac0.9049]}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"The result of a laboratory test for a single analyte value.">
+			>
+			["at0.9045"] = <
+				text = <"SARS coronavirus 2 RNA">
+				description = <"SARS coronavirus 2 RNA">
+			>
+			["at0.9046"] = <
+				text = <"Positive">
+				description = <"Positive">
+			>
+			["at0.9047"] = <
+				text = <"Presumptive positive">
+				description = <"Presumptive positive">
+			>
+			["at0.9048"] = <
+				text = <"Negative">
+				description = <"Negative">
+			>
+			["ac0.9049"] = <
+				text = <"Analyte result (values)">
+				description = <"Analyte result (values)">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9045"] = <http://loinc.org/94500-6>
+		>
+		["snomed"] = <
+			["at0.9046"] = <http://snomed.info/id/10828004>
+			["at0.9047"] = <http://snomed.info/id/720735008>
+			["at0.9048"] = <http://snomed.info/id/260385009>
+		>
+	>
+	value_sets = <
+		["ac0.9049"] = <
+			id = <"ac0.9049">
+			members = <"at0.9046", "at0.9047", "at0.9048">
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0005]/value matches {
+			DV_CODED_TEXT[at9001.1] matches {
+				defining_code matches {[at0.9043]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			use_archetype CLUSTER[at0065.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen.v1] 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0075] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0100] occurrences matches {0} 
+			use_archetype CLUSTER[at0097.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test.v1] 
+			ELEMENT[at0057] occurrences matches {0} 
+			ELEMENT[at0098] occurrences matches {0} 
+			ELEMENT[at0101] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0112]/items matches {
+			ELEMENT[at0113] occurrences matches {0} 
+		}
+		/protocol[at0004]/items matches {
+			ELEMENT[at0068] occurrences matches {0} 
+			CLUSTER[at0094] occurrences matches {0} 
+			ELEMENT[at0111] occurrences matches {0} 
+		}
+		/protocol[at0004]/items[at0121]/value matches {
+			DV_TEXT[at0.9044] matches {
+				value matches {"RT-PCR", "Next Generation Sequencing"}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"SARS coronavirus 2 RNA">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0.9043"] = <
+				text = <"SARS coronavirus 2 RNA">
+				description = <"SARS coronavirus 2 RNA">
+			>
+			["at0065.1"] = <
+				text = <"Specimen">
+				description = <"Specimen">
+			>
+			["at0097.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"Laboratory analyte result">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9043"] = <http://loinc.org/94500-6>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_2.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen.v1.1.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0088] occurrences matches {0} 
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0087] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0067] occurrences matches {0} 
+			ELEMENT[at0070] occurrences matches {0} 
+			ELEMENT[at0080] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0042] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+		}
+		/items[at0029]/value[at9002]/value matches {"Serum or plasma"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Specimen">
+				description = <"A physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_2.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.laboratory_test_analyte.v1.2.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0027] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+		}
+		/items[at0024]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[ac0.9054]}
+			}
+		}
+		/items[at0001]/value matches {
+			DV_QUANTITY[at0.9055] matches {
+				units matches {"mg/dl", "g/L"}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"The result of a laboratory test for a single analyte value.">
+			>
+			["at0.9052"] = <
+				text = <"SARS coronavirus 2 Ab.IgG">
+				description = <"SARS coronavirus 2 Ab.IgG">
+			>
+			["at0.9053"] = <
+				text = <"SARS coronavirus 2 Ab.IgM">
+				description = <"SARS coronavirus 2 Ab.IgM">
+			>
+			["ac0.9054"] = <
+				text = <"Analyte name (values)">
+				description = <"Analyte name (values)">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9052"] = <http://loinc.org/94505-5>
+			["at0.9053"] = <http://loinc.org/94506-3>
+		>
+	>
+	value_sets = <
+		["ac0.9054"] = <
+			id = <"ac0.9054">
+			members = <"at0.9052", "at0.9053">
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_2.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0005]/value matches {
+			DV_CODED_TEXT[at9001.1] matches {
+				defining_code matches {[at0.9051]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			use_archetype CLUSTER[at0065.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_2.v1] 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0075] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0100] occurrences matches {0} 
+			use_archetype CLUSTER[at0097.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_2.v1] 
+			ELEMENT[at0057] occurrences matches {0} 
+			ELEMENT[at0098] occurrences matches {0} 
+			ELEMENT[at0101] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0112]/items matches {
+			ELEMENT[at0113] occurrences matches {0} 
+		}
+		/protocol[at0004]/items matches {
+			ELEMENT[at0068] occurrences matches {0} 
+			CLUSTER[at0094] occurrences matches {0} 
+			ELEMENT[at0111] occurrences matches {0} 
+			ELEMENT[at0121] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Serology">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0.9051"] = <
+				text = <"SARS coronavirus 2 Ab.IgG & IgM panel">
+				description = <"SARS coronavirus 2 Ab.IgG & IgM panel">
+			>
+			["at0065.1"] = <
+				text = <"Specimen">
+				description = <"Specimen">
+			>
+			["at0097.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"Laboratory analyte result">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9051"] = <http://loinc.org/94503-0>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_3.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen.v1.1.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0088] occurrences matches {0} 
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0087] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0067] occurrences matches {0} 
+			ELEMENT[at0070] occurrences matches {0} 
+			ELEMENT[at0080] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0042] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+		}
+		/items[at0029]/value[at9002]/value matches {"Blood"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Specimen">
+				description = <"A physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_3.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.laboratory_test_analyte.v1.2.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0027] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+		}
+		/items[at0024]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[ac0.9070]}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"The result of a laboratory test for a single analyte value.">
+			>
+			["at0.9057"] = <
+				text = <"Leukocytes">
+				description = <"Leukocytes">
+			>
+			["at0.9058"] = <
+				text = <"Erythrocytes">
+				description = <"Erythrocytes">
+			>
+			["at0.9059"] = <
+				text = <"Hemoglobin">
+				description = <"Hemoglobin">
+			>
+			["at0.9060"] = <
+				text = <"Hematocrit">
+				description = <"Hematocrit">
+			>
+			["at0.9061"] = <
+				text = <"Erythrocyte mean corpuscular volume">
+				description = <"Erythrocyte mean corpuscular volume">
+			>
+			["at0.9062"] = <
+				text = <"Erythrocyte mean corpuscular hemoglobin">
+				description = <"Erythrocyte mean corpuscular hemoglobin">
+			>
+			["at0.9063"] = <
+				text = <"Erythrocyte mean corpuscular hemoglobin concentration">
+				description = <"Erythrocyte mean corpuscular hemoglobin concentration">
+			>
+			["at0.9064"] = <
+				text = <"Platelets">
+				description = <"Platelets">
+			>
+			["at0.9065"] = <
+				text = <"Lymphocytes">
+				description = <"Lymphocytes">
+			>
+			["at0.9066"] = <
+				text = <"Neutrophils">
+				description = <"Neutrophils">
+			>
+			["at0.9067"] = <
+				text = <"Monocytes">
+				description = <"Monocytes">
+			>
+			["at0.9068"] = <
+				text = <"Eosinophils">
+				description = <"Eosinophils">
+			>
+			["at0.9069"] = <
+				text = <"Basophils">
+				description = <"Basophils">
+			>
+			["ac0.9070"] = <
+				text = <"Analyte name (values)">
+				description = <"Analyte name (values)">
+			>
+		>
+	>
+	term_bindings = <
+		["snomed"] = <
+			["at0.9057"] = <http://snomed.info/id/6690-2>
+			["at0.9058"] = <http://snomed.info/id/789-8>
+			["at0.9059"] = <http://snomed.info/id/718-7>
+			["at0.9060"] = <http://snomed.info/id/4544-3>
+			["at0.9061"] = <http://snomed.info/id/787-2>
+			["at0.9062"] = <http://snomed.info/id/785-6>
+			["at0.9063"] = <http://snomed.info/id/786-4>
+			["at0.9064"] = <http://snomed.info/id/777-3>
+			["at0.9065"] = <http://snomed.info/id/731-0>
+			["at0.9066"] = <http://snomed.info/id/751-8>
+			["at0.9067"] = <http://snomed.info/id/742-7>
+			["at0.9068"] = <http://snomed.info/id/711-2>
+			["at0.9069"] = <http://snomed.info/id/704-7>
+		>
+	>
+	value_sets = <
+		["ac0.9070"] = <
+			id = <"ac0.9070">
+			members = <"at0.9057", "at0.9058", "at0.9059", "at0.9060", "at0.9061", "at0.9062", "at0.9063", "at0.9064", "at0.9065", "at0.9066", "at0.9067", "at0.9068", "at0.9069">
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_3.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0005]/value matches {
+			DV_CODED_TEXT[at9001.1] matches {
+				defining_code matches {[at0.9056]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			use_archetype CLUSTER[at0065.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_3.v1] 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0075] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0100] occurrences matches {0} 
+			use_archetype CLUSTER[at0097.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_3.v1] 
+			ELEMENT[at0057] occurrences matches {0} 
+			ELEMENT[at0098] occurrences matches {0} 
+			ELEMENT[at0101] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0112]/items matches {
+			ELEMENT[at0113] occurrences matches {0} 
+		}
+		/protocol[at0004]/items matches {
+			ELEMENT[at0068] occurrences matches {0} 
+			CLUSTER[at0094] occurrences matches {0} 
+			ELEMENT[at0111] occurrences matches {0} 
+			ELEMENT[at0121] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Complete blood count & differential">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0.9056"] = <
+				text = <"CBC W Auto Differential panel">
+				description = <"CBC W Auto Differential panel">
+			>
+			["at0065.1"] = <
+				text = <"Specimen">
+				description = <"Specimen">
+			>
+			["at0097.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"Laboratory analyte result">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9056"] = <http://loinc.org/57021-8>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_4.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen.v1.1.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0029] occurrences matches {0} 
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0088] occurrences matches {0} 
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0087] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0067] occurrences matches {0} 
+			ELEMENT[at0070] occurrences matches {0} 
+			ELEMENT[at0080] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0042] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Specimen">
+				description = <"A physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_4.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.laboratory_test_analyte.v1.2.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0027] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+		}
+		/items[at0024]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[ac0.9077]}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"The result of a laboratory test for a single analyte value.">
+			>
+			["at0.9072"] = <
+				text = <"pH">
+				description = <"pH">
+			>
+			["at0.9073"] = <
+				text = <"pCO2">
+				description = <"pCO2">
+			>
+			["at0.9074"] = <
+				text = <"pO2">
+				description = <"pO2">
+			>
+			["at0.9075"] = <
+				text = <"HCO3">
+				description = <"HCO3">
+			>
+			["at0.9076"] = <
+				text = <"Base excess">
+				description = <"Base excess">
+			>
+			["ac0.9077"] = <
+				text = <"Analyte name (values)">
+				description = <"Analyte name (values)">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9072"] = <http://loinc.org/2744-1>
+			["at0.9073"] = <http://loinc.org/2019-8>
+			["at0.9074"] = <http://loinc.org/2703-7>
+			["at0.9075"] = <http://loinc.org/1960-4>
+			["at0.9076"] = <http://loinc.org/1925-7>
+		>
+	>
+	value_sets = <
+		["ac0.9077"] = <
+			id = <"ac0.9077">
+			members = <"at0.9072", "at0.9073", "at0.9074", "at0.9075", "at0.9076">
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-inspired_oxygen.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.inspired_oxygen.v1.0.2
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0051] occurrences matches {0} 
+			ELEMENT[at0053] occurrences matches {0} 
+			ELEMENT[at0057] occurrences matches {0} 
+			ELEMENT[at0054] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Inspired oxygen">
+				description = <"The amount of oxygen being delivered, or to be delivered, to the patient given as a fraction, percentage or indirectly as a flow rate.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_4.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0005]/value matches {
+			DV_CODED_TEXT[at9001.1] matches {
+				defining_code matches {[at0.9071]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			use_archetype CLUSTER[at0065.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_4.v1] 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0075] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0100] occurrences matches {0} 
+			use_archetype CLUSTER[at0097.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_4.v1] 
+			ELEMENT[at0057] occurrences matches {0} 
+			ELEMENT[at0098] occurrences matches {0} 
+			ELEMENT[at0101] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0112]/items matches {
+			ELEMENT[at0113] occurrences matches {0} 
+			use_archetype CLUSTER[at0114.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-inspired_oxygen.v1] 
+		}
+		/protocol[at0004]/items matches {
+			ELEMENT[at0068] occurrences matches {0} 
+			CLUSTER[at0094] occurrences matches {0} 
+			ELEMENT[at0111] occurrences matches {0} 
+			ELEMENT[at0121] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Arterial blood gases">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0.9071"] = <
+				text = <"Gas panel - Arterial blood">
+				description = <"Gas panel - Arterial blood">
+			>
+			["at0065.1"] = <
+				text = <"Specimen">
+				description = <"Specimen">
+			>
+			["at0097.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"Laboratory analyte result">
+			>
+			["at0114.1"] = <
+				text = <"Inspired oxygen">
+				description = <"Inspired oxygen">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9071"] = <http://loinc.org/24336-0>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_5.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen.v1.1.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0088] occurrences matches {0} 
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0087] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0067] occurrences matches {0} 
+			ELEMENT[at0070] occurrences matches {0} 
+			ELEMENT[at0080] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0042] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+		}
+		/items[at0029]/value[at9002]/value matches {"Serum/plasma"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Specimen">
+				description = <"A physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_5.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.laboratory_test_analyte.v1.2.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0027] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+		}
+		/items[at0024]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[at0.9079]}
+			}
+		}
+		/items[at0001]/value matches {
+			DV_QUANTITY[at0.9080] matches {
+				units matches {"mg/L"}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"The result of a laboratory test for a single analyte value.">
+			>
+			["at0.9079"] = <
+				text = <"C reactive protein">
+				description = <"C reactive protein">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9079"] = <http://loinc.org/1988-5>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_5.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0005]/value matches {
+			DV_CODED_TEXT[at9001.1] matches {
+				defining_code matches {[at0.9078]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			use_archetype CLUSTER[at0065.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_5.v1] 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0075] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0100] occurrences matches {0} 
+			use_archetype CLUSTER[at0097.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_5.v1] 
+			ELEMENT[at0057] occurrences matches {0} 
+			ELEMENT[at0098] occurrences matches {0} 
+			ELEMENT[at0101] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0112]/items matches {
+			ELEMENT[at0113] occurrences matches {0} 
+		}
+		/protocol[at0004]/items matches {
+			ELEMENT[at0068] occurrences matches {0} 
+			CLUSTER[at0094] occurrences matches {0} 
+			ELEMENT[at0111] occurrences matches {0} 
+			ELEMENT[at0121] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"C reactive protein">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0.9078"] = <
+				text = <"C reactive protein">
+				description = <"C reactive protein">
+			>
+			["at0065.1"] = <
+				text = <"Specimen">
+				description = <"Specimen">
+			>
+			["at0097.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"Laboratory analyte result">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9078"] = <http://loinc.org/1988-5>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_6.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen.v1.1.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0088] occurrences matches {0} 
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0087] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0067] occurrences matches {0} 
+			ELEMENT[at0070] occurrences matches {0} 
+			ELEMENT[at0080] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0042] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+		}
+		/items[at0029]/value[at9002]/value matches {"Serum/plasma"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Specimen">
+				description = <"A physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_6.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.laboratory_test_analyte.v1.2.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0027] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+		}
+		/items[at0024]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[at0.9082]}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"The result of a laboratory test for a single analyte value.">
+			>
+			["at0.9082"] = <
+				text = <"Interleukin 6">
+				description = <"Interleukin 6">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9082"] = <http://loinc.org/26881-3>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_6.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0005]/value matches {
+			DV_CODED_TEXT[at9001.1] matches {
+				defining_code matches {[at0.9081]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			use_archetype CLUSTER[at0065.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_6.v1] 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0075] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0100] occurrences matches {0} 
+			use_archetype CLUSTER[at0097.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_6.v1] 
+			ELEMENT[at0057] occurrences matches {0} 
+			ELEMENT[at0098] occurrences matches {0} 
+			ELEMENT[at0101] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0112]/items matches {
+			ELEMENT[at0113] occurrences matches {0} 
+		}
+		/protocol[at0004]/items matches {
+			ELEMENT[at0068] occurrences matches {0} 
+			CLUSTER[at0094] occurrences matches {0} 
+			ELEMENT[at0111] occurrences matches {0} 
+			ELEMENT[at0121] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Interleukin 6">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0.9081"] = <
+				text = <"Interleukin 6">
+				description = <"Interleukin 6">
+			>
+			["at0065.1"] = <
+				text = <"Specimen">
+				description = <"Specimen">
+			>
+			["at0097.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"Laboratory analyte result">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9081"] = <http://loinc.org/26881-3>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_7.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen.v1.1.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0088] occurrences matches {0} 
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0087] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0067] occurrences matches {0} 
+			ELEMENT[at0070] occurrences matches {0} 
+			ELEMENT[at0080] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0042] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+		}
+		/items[at0029]/value[at9002]/value matches {"Serum/plasma"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Specimen">
+				description = <"A physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_7.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.laboratory_test_analyte.v1.2.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0027] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+		}
+		/items[at0024]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[ac0.9091]}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"The result of a laboratory test for a single analyte value.">
+			>
+			["at0.9084"] = <
+				text = <"Protein [Mass/volume] in Serum or Plasma">
+				description = <"Protein [Mass/volume] in Serum or Plasma">
+			>
+			["at0.9085"] = <
+				text = <"Albumin [Mass/volume] in Serum or Plasma">
+				description = <"Albumin [Mass/volume] in Serum or Plasma">
+			>
+			["at0.9086"] = <
+				text = <"Bilirubin.total [Mass/volume] in Serum or Plasma">
+				description = <"Bilirubin.total [Mass/volume] in Serum or Plasma">
+			>
+			["at0.9087"] = <
+				text = <"Bilirubin.direct [Mass/volume] in Serum or Plasma">
+				description = <"Bilirubin.direct [Mass/volume] in Serum or Plasma">
+			>
+			["at0.9088"] = <
+				text = <"Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma">
+				description = <"Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma">
+			>
+			["at0.9089"] = <
+				text = <"Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma">
+				description = <"Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma">
+			>
+			["at0.9090"] = <
+				text = <"Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma">
+				description = <"Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma">
+			>
+			["ac0.9091"] = <
+				text = <"Analyte name (values)">
+				description = <"Analyte name (values)">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9084"] = <http://loinc.org/2885-2>
+			["at0.9085"] = <http://loinc.org/1751-7>
+			["at0.9086"] = <http://loinc.org/1975-2>
+			["at0.9087"] = <http://loinc.org/1968-7>
+			["at0.9088"] = <http://loinc.org/6768-6>
+			["at0.9089"] = <http://loinc.org/1920-8>
+			["at0.9090"] = <http://loinc.org/1742-6>
+		>
+	>
+	value_sets = <
+		["ac0.9091"] = <
+			id = <"ac0.9091">
+			members = <"at0.9084", "at0.9085", "at0.9086", "at0.9087", "at0.9088", "at0.9089", "at0.9090">
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_7.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0005]/value matches {
+			DV_CODED_TEXT[at9001.1] matches {
+				defining_code matches {[at0.9083]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			use_archetype CLUSTER[at0065.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_7.v1] 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0075] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0100] occurrences matches {0} 
+			use_archetype CLUSTER[at0097.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_7.v1] 
+			ELEMENT[at0057] occurrences matches {0} 
+			ELEMENT[at0098] occurrences matches {0} 
+			ELEMENT[at0101] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0112]/items matches {
+			ELEMENT[at0113] occurrences matches {0} 
+		}
+		/protocol[at0004]/items matches {
+			ELEMENT[at0068] occurrences matches {0} 
+			CLUSTER[at0094] occurrences matches {0} 
+			ELEMENT[at0111] occurrences matches {0} 
+			ELEMENT[at0121] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Liver function panel">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0.9083"] = <
+				text = <"Liver function panel">
+				description = <"Liver function panel">
+			>
+			["at0065.1"] = <
+				text = <"Specimen">
+				description = <"Specimen">
+			>
+			["at0097.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"Laboratory analyte result">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9083"] = <http://loinc.org/24325-3>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_8.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen.v1.1.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0088] occurrences matches {0} 
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0087] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0067] occurrences matches {0} 
+			ELEMENT[at0070] occurrences matches {0} 
+			ELEMENT[at0080] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0042] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+		}
+		/items[at0029]/value[at9002]/value matches {"Serum/plasma"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Specimen">
+				description = <"A physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_8.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.laboratory_test_analyte.v1.2.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0027] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+		}
+		/items[at0024]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[at0.9093]}
+			}
+		}
+		/items[at0001]/value matches {
+			DV_QUANTITY[at0.9094] matches {
+				units matches {"[iU]/L"}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"The result of a laboratory test for a single analyte value.">
+			>
+			["at0.9093"] = <
+				text = <"Creatine kinase">
+				description = <"Creatine kinase">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9093"] = <http://loinc.org/2157-6>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_8.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0005]/value matches {
+			DV_CODED_TEXT[at9001.1] matches {
+				defining_code matches {[at0.9092]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			use_archetype CLUSTER[at0065.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_8.v1] 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0075] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0100] occurrences matches {0} 
+			use_archetype CLUSTER[at0097.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_8.v1] 
+			ELEMENT[at0057] occurrences matches {0} 
+			ELEMENT[at0098] occurrences matches {0} 
+			ELEMENT[at0101] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0112]/items matches {
+			ELEMENT[at0113] occurrences matches {0} 
+		}
+		/protocol[at0004]/items matches {
+			ELEMENT[at0068] occurrences matches {0} 
+			CLUSTER[at0094] occurrences matches {0} 
+			ELEMENT[at0111] occurrences matches {0} 
+			ELEMENT[at0121] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Creatine kinase">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0.9092"] = <
+				text = <"Creatine kinase">
+				description = <"Creatine kinase">
+			>
+			["at0065.1"] = <
+				text = <"Specimen">
+				description = <"Specimen">
+			>
+			["at0097.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"Laboratory analyte result">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9092"] = <http://loinc.org/2157-6>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_9.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen.v1.1.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0088] occurrences matches {0} 
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0087] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0067] occurrences matches {0} 
+			ELEMENT[at0070] occurrences matches {0} 
+			ELEMENT[at0080] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0042] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+		}
+		/items[at0029]/value[at9002]/value matches {"Serum/plasma"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Specimen">
+				description = <"A physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_9.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.laboratory_test_analyte.v1.2.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0027] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+		}
+		/items[at0024]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[at0.9096]}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"The result of a laboratory test for a single analyte value.">
+			>
+			["at0.9096"] = <
+				text = <"Troponin T.cardiac [Mass/volume] in Serum or Plasma">
+				description = <"Troponin T.cardiac [Mass/volume] in Serum or Plasma">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9096"] = <http://loinc.org/6598-7>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_9.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0005]/value matches {
+			DV_CODED_TEXT[at9001.1] matches {
+				defining_code matches {[at0.9095]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			use_archetype CLUSTER[at0065.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_9.v1] 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0075] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0100] occurrences matches {0} 
+			use_archetype CLUSTER[at0097.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_9.v1] 
+			ELEMENT[at0057] occurrences matches {0} 
+			ELEMENT[at0098] occurrences matches {0} 
+			ELEMENT[at0101] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0112]/items matches {
+			ELEMENT[at0113] occurrences matches {0} 
+		}
+		/protocol[at0004]/items matches {
+			ELEMENT[at0068] occurrences matches {0} 
+			CLUSTER[at0094] occurrences matches {0} 
+			ELEMENT[at0111] occurrences matches {0} 
+			ELEMENT[at0121] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Troponins">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0.9095"] = <
+				text = <"Troponin T.cardiac [Mass/volume] in Serum or Plasma">
+				description = <"Troponin T.cardiac [Mass/volume] in Serum or Plasma">
+			>
+			["at0065.1"] = <
+				text = <"Specimen">
+				description = <"Specimen">
+			>
+			["at0097.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"Laboratory analyte result">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9095"] = <http://loinc.org/6598-7>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_10.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen.v1.1.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0088] occurrences matches {0} 
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0087] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0067] occurrences matches {0} 
+			ELEMENT[at0070] occurrences matches {0} 
+			ELEMENT[at0080] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0042] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+		}
+		/items[at0029]/value[at9002]/value matches {"Serum/plasma"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Specimen">
+				description = <"A physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_10.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.laboratory_test_analyte.v1.2.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0027] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+		}
+		/items[at0024]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[at0.9098]}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"The result of a laboratory test for a single analyte value.">
+			>
+			["at0.9098"] = <
+				text = <"Myoglobin [Mass/volume] in Serum or Plasma">
+				description = <"Myoglobin [Mass/volume] in Serum or Plasma">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9098"] = <http://loinc.org/2639-3>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_10.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0005]/value matches {
+			DV_CODED_TEXT[at9001.1] matches {
+				defining_code matches {[at0.9097]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			use_archetype CLUSTER[at0065.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_10.v1] 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0075] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0100] occurrences matches {0} 
+			use_archetype CLUSTER[at0097.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_10.v1] 
+			ELEMENT[at0057] occurrences matches {0} 
+			ELEMENT[at0098] occurrences matches {0} 
+			ELEMENT[at0101] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0112]/items matches {
+			ELEMENT[at0113] occurrences matches {0} 
+		}
+		/protocol[at0004]/items matches {
+			ELEMENT[at0068] occurrences matches {0} 
+			CLUSTER[at0094] occurrences matches {0} 
+			ELEMENT[at0111] occurrences matches {0} 
+			ELEMENT[at0121] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Myoglobin">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0.9097"] = <
+				text = <"Myoglobin [Mass/volume] in Serum or Plasma">
+				description = <"Myoglobin [Mass/volume] in Serum or Plasma">
+			>
+			["at0065.1"] = <
+				text = <"Specimen">
+				description = <"Specimen">
+			>
+			["at0097.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"Laboratory analyte result">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9097"] = <http://loinc.org/2639-3>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_11.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen.v1.1.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0088] occurrences matches {0} 
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0087] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0067] occurrences matches {0} 
+			ELEMENT[at0070] occurrences matches {0} 
+			ELEMENT[at0080] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0042] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+		}
+		/items[at0029]/value[at9002]/value matches {"Serum/plasma"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Specimen">
+				description = <"A physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_11.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.laboratory_test_analyte.v1.2.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0027] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+		}
+		/items[at0024]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[at0.9100]}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"The result of a laboratory test for a single analyte value.">
+			>
+			["at0.9100"] = <
+				text = <"Erythrocyte sedemination rate">
+				description = <"Erythrocyte sedemination rate">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9100"] = <http://loinc.org/30341-2>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_11.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0005]/value matches {
+			DV_CODED_TEXT[at9001.1] matches {
+				defining_code matches {[at0.9099]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			use_archetype CLUSTER[at0065.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_11.v1] 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0075] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0100] occurrences matches {0} 
+			use_archetype CLUSTER[at0097.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_11.v1] 
+			ELEMENT[at0057] occurrences matches {0} 
+			ELEMENT[at0098] occurrences matches {0} 
+			ELEMENT[at0101] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0112]/items matches {
+			ELEMENT[at0113] occurrences matches {0} 
+		}
+		/protocol[at0004]/items matches {
+			ELEMENT[at0068] occurrences matches {0} 
+			CLUSTER[at0094] occurrences matches {0} 
+			ELEMENT[at0111] occurrences matches {0} 
+			ELEMENT[at0121] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"ESR">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0.9099"] = <
+				text = <"Erythrocyte sedemination rate">
+				description = <"Erythrocyte sedemination rate">
+			>
+			["at0065.1"] = <
+				text = <"Specimen">
+				description = <"Specimen">
+			>
+			["at0097.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"Laboratory analyte result">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9099"] = <http://loinc.org/30341-2>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_12.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen.v1.1.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0088] occurrences matches {0} 
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0087] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0067] occurrences matches {0} 
+			ELEMENT[at0070] occurrences matches {0} 
+			ELEMENT[at0080] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0042] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+		}
+		/items[at0029]/value[at9002]/value matches {"Serum/plasma"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Specimen">
+				description = <"A physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_12.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.laboratory_test_analyte.v1.2.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0027] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+		}
+		/items[at0024]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[at0.9102]}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"The result of a laboratory test for a single analyte value.">
+			>
+			["at0.9102"] = <
+				text = <"Fibrin D-dimer">
+				description = <"Fibrin D-dimer">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9102"] = <http://loinc.org/48067-3>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_12.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0005]/value matches {
+			DV_CODED_TEXT[at9001.1] matches {
+				defining_code matches {[at0.9101]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			use_archetype CLUSTER[at0065.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_12.v1] 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0075] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0100] occurrences matches {0} 
+			use_archetype CLUSTER[at0097.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_12.v1] 
+			ELEMENT[at0057] occurrences matches {0} 
+			ELEMENT[at0098] occurrences matches {0} 
+			ELEMENT[at0101] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0112]/items matches {
+			ELEMENT[at0113] occurrences matches {0} 
+		}
+		/protocol[at0004]/items matches {
+			ELEMENT[at0068] occurrences matches {0} 
+			CLUSTER[at0094] occurrences matches {0} 
+			ELEMENT[at0111] occurrences matches {0} 
+			ELEMENT[at0121] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Fibrin D-dimer">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0.9101"] = <
+				text = <"Fibrin D-dimer">
+				description = <"Fibrin D-dimer">
+			>
+			["at0065.1"] = <
+				text = <"Specimen">
+				description = <"Specimen">
+			>
+			["at0097.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"Laboratory analyte result">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9101"] = <http://loinc.org/48067-3>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_13.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen.v1.1.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0088] occurrences matches {0} 
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0087] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0067] occurrences matches {0} 
+			ELEMENT[at0070] occurrences matches {0} 
+			ELEMENT[at0080] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0042] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+		}
+		/items[at0029]/value[at9002]/value matches {"Serum/plasma"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Specimen">
+				description = <"A physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_13.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.laboratory_test_analyte.v1.2.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0027] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+		}
+		/items[at0024]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[at0.9104]}
+			}
+		}
+		/items[at0001]/value matches {
+			DV_QUANTITY[at0.9105] matches {
+				units matches {"[iU]/L", "mmol/L"}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"The result of a laboratory test for a single analyte value.">
+			>
+			["at0.9104"] = <
+				text = <"Lactate [Moles/volume] in Serum or Plasma">
+				description = <"Lactate [Moles/volume] in Serum or Plasma">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9104"] = <http://loinc.org/2524-7>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_13.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0005]/value matches {
+			DV_CODED_TEXT[at9001.1] matches {
+				defining_code matches {[at0.9103]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			use_archetype CLUSTER[at0065.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_13.v1] 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0075] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0100] occurrences matches {0} 
+			use_archetype CLUSTER[at0097.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_13.v1] 
+			ELEMENT[at0057] occurrences matches {0} 
+			ELEMENT[at0098] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0112]/items matches {
+			ELEMENT[at0113] occurrences matches {0} 
+		}
+		/protocol[at0004]/items matches {
+			ELEMENT[at0068] occurrences matches {0} 
+			CLUSTER[at0094] occurrences matches {0} 
+			ELEMENT[at0111] occurrences matches {0} 
+			ELEMENT[at0121] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Lactate">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0.9103"] = <
+				text = <"Lactate [Moles/volume] in Serum or Plasma">
+				description = <"Lactate [Moles/volume] in Serum or Plasma">
+			>
+			["at0065.1"] = <
+				text = <"Specimen">
+				description = <"Specimen">
+			>
+			["at0097.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"Laboratory analyte result">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9103"] = <http://loinc.org/2524-7>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_14.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen.v1.1.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0088] occurrences matches {0} 
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0087] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0067] occurrences matches {0} 
+			ELEMENT[at0070] occurrences matches {0} 
+			ELEMENT[at0080] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0042] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+		}
+		/items[at0029]/value[at9002]/value matches {"Serum/plasma"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Specimen">
+				description = <"A physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_14.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.laboratory_test_analyte.v1.2.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0027] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+		}
+		/items[at0024]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[at0.9107]}
+			}
+		}
+		/items[at0001]/value matches {
+			DV_QUANTITY[at0.9108] matches {
+				units matches {"[iU]/L"}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"The result of a laboratory test for a single analyte value.">
+			>
+			["at0.9107"] = <
+				text = <"Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma">
+				description = <"Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9107"] = <http://loinc.org/2532-0>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_14.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0005]/value matches {
+			DV_CODED_TEXT[at9001.1] matches {
+				defining_code matches {[at0.9106]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			use_archetype CLUSTER[at0065.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_14.v1] 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0075] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0100] occurrences matches {0} 
+			use_archetype CLUSTER[at0097.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_14.v1] 
+			ELEMENT[at0057] occurrences matches {0} 
+			ELEMENT[at0098] occurrences matches {0} 
+			ELEMENT[at0101] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0112]/items matches {
+			ELEMENT[at0113] occurrences matches {0} 
+		}
+		/protocol[at0004]/items matches {
+			ELEMENT[at0068] occurrences matches {0} 
+			CLUSTER[at0094] occurrences matches {0} 
+			ELEMENT[at0111] occurrences matches {0} 
+			ELEMENT[at0121] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Lactate dehydrogenase">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0.9106"] = <
+				text = <"Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma">
+				description = <"Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma">
+			>
+			["at0065.1"] = <
+				text = <"Specimen">
+				description = <"Specimen">
+			>
+			["at0097.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"Laboratory analyte result">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9106"] = <http://loinc.org/2532-0>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_15.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen.v1.1.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0088] occurrences matches {0} 
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0087] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0067] occurrences matches {0} 
+			ELEMENT[at0070] occurrences matches {0} 
+			ELEMENT[at0080] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0042] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+		}
+		/items[at0029]/value[at9002]/value matches {"Serum/plasma"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Specimen">
+				description = <"A physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_15.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.laboratory_test_analyte.v1.2.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0027] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+		}
+		/items[at0024]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[at0.9110]}
+			}
+		}
+		/items[at0001]/value matches {
+			DV_QUANTITY[at0.9111] matches {
+				units matches {"[iU]/L"}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"The result of a laboratory test for a single analyte value.">
+			>
+			["at0.9110"] = <
+				text = <"Procalcitonin">
+				description = <"Procalcitonin">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9110"] = <http://loinc.org/31682-5>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_15.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0005]/value matches {
+			DV_CODED_TEXT[at9001.1] matches {
+				defining_code matches {[at0.9109]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			use_archetype CLUSTER[at0065.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_15.v1] 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0075] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0100] occurrences matches {0} 
+			use_archetype CLUSTER[at0097.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_15.v1] 
+			ELEMENT[at0057] occurrences matches {0} 
+			ELEMENT[at0098] occurrences matches {0} 
+			ELEMENT[at0101] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0112]/items matches {
+			ELEMENT[at0113] occurrences matches {0} 
+		}
+		/protocol[at0004]/items matches {
+			ELEMENT[at0068] occurrences matches {0} 
+			CLUSTER[at0094] occurrences matches {0} 
+			ELEMENT[at0111] occurrences matches {0} 
+			ELEMENT[at0121] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Procalcitonin">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0.9109"] = <
+				text = <"Procalcitonin">
+				description = <"Procalcitonin">
+			>
+			["at0065.1"] = <
+				text = <"Specimen">
+				description = <"Specimen">
+			>
+			["at0097.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"Laboratory analyte result">
+			>
+		>
+	>
+	term_bindings = <
+		["loinc"] = <
+			["at0.9109"] = <http://loinc.org/31682-5>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_7.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype OBSERVATION[at0.9027, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9028, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_2.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9029, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_3.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9030, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_4.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9031, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_5.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9032, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_6.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9033, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_7.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9034, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_8.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9035, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_9.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9036, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_10.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9037, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_11.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9038, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_12.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9039, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_13.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9040, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_14.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9041, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_15.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9042, openEHR-EHR-OBSERVATION.pf_ratio.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Laboratory tests">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9027"] = <
+				text = <"SARS coronavirus 2 RNA">
+				description = <"SARS coronavirus 2 RNA">
+			>
+			["at0.9028"] = <
+				text = <"Serology">
+				description = <"Serology">
+			>
+			["at0.9029"] = <
+				text = <"Complete blood count & differential">
+				description = <"Complete blood count & differential">
+			>
+			["at0.9030"] = <
+				text = <"Arterial blood gases">
+				description = <"Arterial blood gases">
+			>
+			["at0.9031"] = <
+				text = <"C reactive protein">
+				description = <"C reactive protein">
+			>
+			["at0.9032"] = <
+				text = <"Interleukin 6">
+				description = <"Interleukin 6">
+			>
+			["at0.9033"] = <
+				text = <"Liver function panel">
+				description = <"Liver function panel">
+			>
+			["at0.9034"] = <
+				text = <"Creatine kinase">
+				description = <"Creatine kinase">
+			>
+			["at0.9035"] = <
+				text = <"Troponins">
+				description = <"Troponins">
+			>
+			["at0.9036"] = <
+				text = <"Myoglobin">
+				description = <"Myoglobin">
+			>
+			["at0.9037"] = <
+				text = <"ESR">
+				description = <"ESR">
+			>
+			["at0.9038"] = <
+				text = <"Fibrin D-dimer">
+				description = <"Fibrin D-dimer">
+			>
+			["at0.9039"] = <
+				text = <"Lactate">
+				description = <"Lactate">
+			>
+			["at0.9040"] = <
+				text = <"Lactate dehydrogenase">
+				description = <"Lactate dehydrogenase">
+			>
+			["at0.9041"] = <
+				text = <"Procalcitonin">
+				description = <"Procalcitonin">
+			>
+			["at0.9042"] = <
+				text = <"PaO2/FiO2 ratio">
+				description = <"PaO2/FiO2 ratio">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002.1]/data[at0003]/items[at0004]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[at0.9114]}
+			}
+		}
+		/data[at0001]/events[at0002.1]/data[at0003]/items matches {
+			ELEMENT[at0055] occurrences matches {0} 
+			ELEMENT[at0014] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0056] occurrences matches {0} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0058] occurrences matches {0} 
+			ELEMENT[at0020] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[at9017] matches {
+						value matches {"No obvious signs of pneumonia", "Presenting with pneumonia"}
+					}
+				}
+			}
+			ELEMENT[at0059] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002.1]/state[at0047]/items matches {
+			ELEMENT[at0048] occurrences matches {0} 
+		}
+		/protocol[at0025]/items matches {
+			ELEMENT[at0049] occurrences matches {0} 
+			CLUSTER[at0027] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Chest x-ray">
+				description = <"The result of an imaging examination performed on an individual, using radiological techniques.">
+			>
+			["at0002.1"] = <
+				text = <"Baseline">
+				description = <"Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.">
+			>
+			["at0.9114"] = <
+				text = <"Plain chest x-ray">
+				description = <"Plain chest x-ray">
+			>
+		>
+	>
+	term_bindings = <
+		["snomed"] = <
+			["at0.9114"] = <http://snomed.info/id/399208008>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002.1]/data[at0003]/items[at0004]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[at0.9115]}
+			}
+		}
+		/data[at0001]/events[at0002.1]/data[at0003]/items matches {
+			ELEMENT[at0055] occurrences matches {0} 
+			ELEMENT[at0014] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0056] occurrences matches {0} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0058] occurrences matches {0} 
+			ELEMENT[at0059] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002.1]/data[at0003]/items[at0020]/value[at9017]/value matches {"No obvious signs of pneumonia", "Presenting with pneumonia"}
+		/data[at0001]/events[at0002.1]/state[at0047]/items matches {
+			ELEMENT[at0048] occurrences matches {0} 
+		}
+		/protocol[at0025]/items matches {
+			ELEMENT[at0049] occurrences matches {0} 
+			CLUSTER[at0027] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"CT Chest">
+				description = <"The result of an imaging examination performed on an individual, using radiological techniques.">
+			>
+			["at0002.1"] = <
+				text = <"Baseline">
+				description = <"Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.">
+			>
+			["at0.9115"] = <
+				text = <"Computed tomography of chest">
+				description = <"Computed tomography of chest">
+			>
+		>
+	>
+	term_bindings = <
+		["snomed"] = <
+			["at0.9115"] = <http://snomed.info/id/169069000>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_8.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype OBSERVATION[at0.9112, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9113, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Imaging tests">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9112"] = <
+				text = <"Chest x-ray">
+				description = <"Chest x-ray">
+			>
+			["at0.9113"] = <
+				text = <"CT Chest">
+				description = <"CT Chest">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype OBSERVATION[at0.9005, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-symptom_sign.v1] 
+			use_archetype OBSERVATION[at0.9006, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-management_screening.v1] 
+			use_archetype SECTION[at0.9007, openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_6.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9008, openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_7.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9009, openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_8.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Clinical background">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9005"] = <
+				text = <"Symptom/sign screening questionnaire">
+				description = <"Symptom/sign screening questionnaire">
+			>
+			["at0.9006"] = <
+				text = <"Management/treatment screening questionnaire">
+				description = <"Management/treatment screening questionnaire">
+			>
+			["at0.9007"] = <
+				text = <"Vital signs">
+				description = <"Vital signs">
+			>
+			["at0.9008"] = <
+				text = <"Laboratory tests">
+				description = <"Laboratory tests">
+			>
+			["at0.9009"] = <
+				text = <"Imaging tests">
+				description = <"Imaging tests">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.health_risk.v1.2.2
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0002]/value matches {
+			DV_CODED_TEXT[at9003.1] matches {
+				defining_code matches {[at0.9119]}
+			}
+		}
+		/data[at0001]/items matches {
+			CLUSTER[at0016.1] 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0015] occurrences matches {0} 
+			CLUSTER[at0016] occurrences matches {0} 
+		}
+		/protocol[at0010]/items matches {
+			ELEMENT[at0025] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"COVID-19 clinical assessment">
+				description = <"Assessment of the potential and likelihood of future adverse health effects as determined by identified risk factors.">
+			>
+			["at0016.1"] = <
+				text = <"Clinical manifestation">
+				description = <"Details about each possible risk factor.">
+			>
+			["at0.9119"] = <
+				text = <"Disease caused by severe acute respiratory syndrome coronavirus 2">
+				description = <"Disease caused by severe acute respiratory syndrome coronavirus 2">
+			>
+		>
+	>
+	term_bindings = <
+		["snomed"] = <
+			["at0.9119"] = <http://snomed.info/id/840539006>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_2.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.health_risk.v1.2.2
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0002]/value[at9003]/value matches {"Risk of severe or critical disease"}
+		/data[at0001]/items[at0016.1]/items[at0013]/value[at9004]/value matches {"Progressive decrease in lympocytes.", "Progressive increase in inflammatory biomarkers, including IL-6 and CRP.", "Progressive increase in lactic acid.", "Rapid progression of lung lesions."}
+		/data[at0001]/items[at0016.1]/items matches {
+			ELEMENT[at0014] occurrences matches {0} 
+			ELEMENT[at0029] occurrences matches {0} 
+			ELEMENT[at0028] occurrences matches {0} 
+			ELEMENT[at0012] occurrences matches {0} 
+			ELEMENT[at0030] occurrences matches {0} 
+		}
+		/data[at0001]/items matches {
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0015] occurrences matches {0} 
+		}
+		/protocol[at0010]/items matches {
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Risk of severe and critical disease">
+				description = <"Assessment of the potential and likelihood of future adverse health effects as determined by identified risk factors.">
+			>
+			["at0016.1"] = <
+				text = <"Adult risk factors">
+				description = <"Details about each possible risk factor.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_covid_19_pneumonia-differential.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.differential_diagnoses.v1.0.0
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0003]/items matches {
+			ELEMENT[at0005] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Differential diagnoses">
+				description = <"One or more possible conditions, problems or diagnoses that may be responsible for a clinical presentation, examination findings and/or test results.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_2.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9116, openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9117, openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_2.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9118, openEHR-EHR-EVALUATION.t_covid_19_pneumonia-differential.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Assessment">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9116"] = <
+				text = <"COVID-19 clinical assessment">
+				description = <"COVID-19 clinical assessment">
+			>
+			["at0.9117"] = <
+				text = <"Risk of severe and critical disease">
+				description = <"Risk of severe and critical disease">
+			>
+			["at0.9118"] = <
+				text = <"Differential diagnoses">
+				description = <"Differential diagnoses">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-INSTRUCTION.t_covid_19_pneumonia-medication_order.v1.0.0
+
+specialize
+	openEHR-EHR-INSTRUCTION.medication_order.v3.2.1
+
+definition
+	INSTRUCTION[at0000.1] matches {
+		/activities[at0001]/description[at0002]/items[at0070]/value matches {
+			DV_CODED_TEXT[at9001.1] matches {
+				defining_code matches {[ac0.9130]}
+			}
+		}
+		/activities[at0001]/description[at0002]/items matches {
+			ELEMENT[at0092] occurrences matches {0} 
+			ELEMENT[at0094] occurrences matches {0} 
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0047] occurrences matches {0} 
+			ELEMENT[at0173] occurrences matches {0} 
+			ELEMENT[at0174] occurrences matches {0} 
+			CLUSTER[at0062] occurrences matches {0} 
+			ELEMENT[at0044] occurrences matches {0} 
+			ELEMENT[at0105] occurrences matches {0} 
+			ELEMENT[at0107] occurrences matches {0} 
+			ELEMENT[at0148] occurrences matches {0} 
+			CLUSTER[at0113] occurrences matches {0} 
+			CLUSTER[at0129] occurrences matches {0} 
+			ELEMENT[at0167] occurrences matches {0} 
+		}
+		/protocol[at0005]/items matches {
+			ELEMENT[at0004] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Medication  recommendation">
+				description = <"An order for a medication, vaccine, nutritional product or other therapeutic item for an identified individual.">
+			>
+			["at0.9121"] = <
+				text = <"Interferon alfa">
+				description = <"Interferon alfa">
+			>
+			["at0.9122"] = <
+				text = <"Lopinavir">
+				description = <"Lopinavir">
+			>
+			["at0.9123"] = <
+				text = <"Ritonavir">
+				description = <"Ritonavir">
+			>
+			["at0.9124"] = <
+				text = <"Ribavirin">
+				description = <"Ribavirin">
+			>
+			["at0.9125"] = <
+				text = <"Methylprednisolone">
+				description = <"Methylprednisolone">
+			>
+			["at0.9126"] = <
+				text = <"Chloroquine phosphate">
+				description = <"Chloroquine phosphate">
+			>
+			["at0.9127"] = <
+				text = <"Glucocorticoid">
+				description = <"Glucocorticoid">
+			>
+			["at0.9128"] = <
+				text = <"Tocilizumab">
+				description = <"Tocilizumab">
+			>
+			["at0.9129"] = <
+				text = <"Gamma globulin">
+				description = <"Gamma globulin">
+			>
+			["ac0.9130"] = <
+				text = <"Medication item (values)">
+				description = <"Medication item (values)">
+			>
+		>
+	>
+	term_bindings = <
+		["snomed"] = <
+			["at0.9121"] = <http://snomed.info/id/45754009>
+			["at0.9122"] = <http://snomed.info/id/387067003>
+			["at0.9123"] = <http://snomed.info/id/386896009>
+			["at0.9124"] = <http://snomed.info/id/387188005>
+			["at0.9125"] = <http://snomed.info/id/116593003>
+			["at0.9126"] = <http://snomed.info/id/53136009>
+			["at0.9127"] = <http://snomed.info/id/419933005>
+			["at0.9128"] = <http://snomed.info/id/444648007>
+			["at0.9129"] = <http://snomed.info/id/116648000>
+		>
+	>
+	value_sets = <
+		["ac0.9130"] = <
+			id = <"ac0.9130">
+			members = <"at0.9121", "at0.9122", "at0.9123", "at0.9124", "at0.9125", "at0.9126", "at0.9127", "at0.9128", "at0.9129">
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_3.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype INSTRUCTION[at0.9120, openEHR-EHR-INSTRUCTION.t_covid_19_pneumonia-medication_order.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Treatment">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9120"] = <
+				text = <"Medication  recommendation">
+				description = <"Medication  recommendation">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_3.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.health_risk.v1.2.2
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0002]/value matches {
+			DV_CODED_TEXT[at9003.1] matches {
+				defining_code matches {[at0.9132]}
+			}
+		}
+		/data[at0001]/items matches {
+			CLUSTER[at0016.1] 
+			ELEMENT[at0003.1] 
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0015] occurrences matches {0} 
+			CLUSTER[at0016] occurrences matches {0} 
+		}
+		/protocol[at0010]/items matches {
+			ELEMENT[at0025] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Discharge criteria">
+				description = <"Assessment of the potential and likelihood of future adverse health effects as determined by identified risk factors.">
+			>
+			["at0016.1"] = <
+				text = <"Clinical factors">
+				description = <"Details about each possible risk factor.">
+			>
+			["at0003.1"] = <
+				text = <"Discharge  assessment">
+				description = <"Evaluation of the health risk.">
+			>
+			["at0.9132"] = <
+				text = <"Medically fit for discharge">
+				description = <"Medically fit for discharge">
+			>
+		>
+	>
+	term_bindings = <
+		["snomed"] = <
+			["at0.9132"] = <http://snomed.info/id/428483004>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_4.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9131, openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_3.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Discharge">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9131"] = <
+				text = <"Discharge criteria">
+				description = <"Discharge criteria">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_covid_19_pneumonia-problem_diagnosis.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0002]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[ac0.9141]}
+			}
+		}
+		/data[at0001]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0012] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0072] occurrences matches {0} 
+			ELEMENT[at0030] occurrences matches {0} 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0069] occurrences matches {0} 
+		}
+		/data[at0001]/items[at0005]/value[at9010]/value matches {"Mild", "Moderate", "Severe", "Critical"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"COVID-19 diagnosis">
+				description = <"Details about a single identified health condition, injury, disability or any other issue which impacts on the physical, mental and/or social well-being of an individual.">
+			>
+			["at0.9135"] = <
+				text = <"Pneumonia caused by SARS-CoV-2">
+				description = <"Pneumonia caused by SARS-CoV-2">
+			>
+			["at0.9136"] = <
+				text = <"Acute respiratory distress syndrome caused by SARS-CoV-2">
+				description = <"Acute respiratory distress syndrome caused by SARS-CoV-2">
+			>
+			["at0.9137"] = <
+				text = <"Lower respiratory infection caused by SARS-CoV-2">
+				description = <"Lower respiratory infection caused by SARS-CoV-2">
+			>
+			["at0.9138"] = <
+				text = <"Acute bronchitis caused by SARS-CoV-2">
+				description = <"Acute bronchitis caused by SARS-CoV-2">
+			>
+			["at0.9139"] = <
+				text = <"Lymphocytopenia associated with severe acute respiratory syndrome coronavirus 2">
+				description = <"Lymphocytopenia associated with severe acute respiratory syndrome coronavirus 2">
+			>
+			["at0.9140"] = <
+				text = <"Thrombocytopenia associated with severe acute respiratory syndrome coronavirus 2">
+				description = <"Thrombocytopenia associated with severe acute respiratory syndrome coronavirus 2">
+			>
+			["ac0.9141"] = <
+				text = <"Problem/Diagnosis name (values)">
+				description = <"Problem/Diagnosis name (values)">
+			>
+		>
+	>
+	term_bindings = <
+		["snomed"] = <
+			["at0.9135"] = <http://snomed.info/id/882784691000119100>
+			["at0.9136"] = <http://snomed.info/id/674814021000119106>
+			["at0.9137"] = <http://snomed.info/id/880529761000119102>
+			["at0.9138"] = <http://snomed.info/id/138389411000119105>
+			["at0.9139"] = <http://snomed.info/id/866151004>
+			["at0.9140"] = <http://snomed.info/id/866152006>
+		>
+	>
+	value_sets = <
+		["ac0.9141"] = <
+			id = <"ac0.9141">
+			members = <"at0.9135", "at0.9136", "at0.9137", "at0.9138", "at0.9139", "at0.9140">
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_covid_19_pneumonia-problem_diagnosis_2.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0012] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0072] occurrences matches {0} 
+			ELEMENT[at0030] occurrences matches {0} 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0069] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Other diagnosis">
+				description = <"Details about a single identified health condition, injury, disability or any other issue which impacts on the physical, mental and/or social well-being of an individual.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_5.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9133, openEHR-EHR-EVALUATION.t_covid_19_pneumonia-problem_diagnosis.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9134, openEHR-EHR-EVALUATION.t_covid_19_pneumonia-problem_diagnosis_2.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Conclusion">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9133"] = <
+				text = <"COVID-19 diagnosis">
+				description = <"COVID-19 diagnosis">
+			>
+			["at0.9134"] = <
+				text = <"Other diagnosis">
+				description = <"Other diagnosis">
+			>
+		>
+	>
+

@@ -1,0 +1,18 @@
+{
+    "language": "[ISO_639-1::es-ar]",
+    "purpose": "Registro de detalles acerca de la medición de fluidos perdidos o excretados por cualquier vía.",
+    "use": "Utilizado para el registro de detalles acerca de la medición de fluidos perdidos o excretados por cualquier vía.\r\n\r\nEste arquetipo será utilizado para el registro de detalles acerca de:\r\n- la medición de cada egreso individual de fluido, como por ejemplo el volumen de cada vómito; o\r\n- el egreso total de fluido de una fuente original en un período especificado de tiempo, como por ejemplo el egreso total de orina en las ocho horas de un turno de enfermería.\r\n\r\nCada medición de fluido debe ser registrada utilizando una instancia separada de este arquetipo.\r\n\r\nLos detalles registrados utilizando este arquetipo pueden proveer información para el cálculo de balances de fluidos.\r\n\r\nUna gráfica de balance de fluidos típicamente requerirá una combinación de múltiples instancias del arquetipo OBSERVATION.fluid_input para capturar los diversos ingresos y egresos, sumando a un instancia única de OBSERVATION.fluid_balance para el registro del estado general de los fluidos.",
+    "misuse": "No debe utilizarse para el registro de ingreso de fluidos. Para dicho propósito debe utilizarse OBSERVATION.fluid_input .\r\n\r\nNo debe utilizarse para registrar el balance de fluidos calculado o de las pérdidas insensibles de fluido. Utilizar OBSERVATION.fluid_balance para dicho propósito.",
+    "keywords": [
+        "fluido",
+        "balance",
+        "egreso",
+        "orina",
+        "vómito",
+        "drenaje",
+        "drenado",
+        "aspirado",
+        "exudado",
+        "pérdida"
+    ]
+}

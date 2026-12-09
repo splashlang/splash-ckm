@@ -1,0 +1,149 @@
+{
+    "id1": {
+        "text": "Apgar评分",
+        "description": "旨在用于评估新生儿出生后紧接着的临床状态及其对复苏措施的反应情况的工具。",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "1分钟",
+        "description": "出生1分钟之后的Apgar评分",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "心率",
+        "description": "关于新生儿心率的记录。",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "无",
+        "description": "没有看到、感到或听到心脏跳动。",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "<100次/分钟",
+        "description": "心率低于100次/分钟。",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "≥100次/分钟",
+        "description": "心率大于等于（不低于）100次/分钟。",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "呼吸力",
+        "description": "对新生儿呼吸力的观察",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "无",
+        "description": "没有力量呼吸",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "微弱或不规则",
+        "description": "呼吸（胸部运动）有一定的力量",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "正常",
+        "description": "呼吸正常或哭声响亮",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "肌张力",
+        "description": "对新生儿肌张力的观察",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "软弱或松弛无力",
+        "description": "肌肉松弛无力，无自发运动。",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "张力降低",
+        "description": "四肢有一定的屈曲。",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "张力正常",
+        "description": "正常，运动有力，四肢能活动。",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "反射应激性",
+        "description": "对新生儿反射应激性的观察",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "无反应",
+        "description": "对刺激无反应。",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "反应降低",
+        "description": "当刺激时皱起眉头或微弱哭泣。",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "反应正常",
+        "description": "当刺激时皱起眉头、打喷嚏、咳嗽或移开（推开）。",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "肤色",
+        "description": "对新生儿皮肤颜色的观察",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "全身青紫",
+        "description": "身体或四肢青紫或苍白。",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "身体粉红、四肢青紫",
+        "description": "身体粉红、四肢青紫。",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "全身粉红",
+        "description": "身体和四肢均粉红，无青紫（发绀）或苍白。",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "总分",
+        "description": "Apgar 评分的每个分量参数的总和。",
+        "comment": "如果要计算总分，则必须要记录所有 5 个分量取值。",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "2分钟",
+        "description": "出生2分钟之后的Apgar评分",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "3分钟",
+        "description": "出生3分钟之后的Apgar评分",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "5分钟",
+        "description": "出生5分钟之后的Apgar评分",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "10分钟",
+        "description": "出生10分钟之后的Apgar评分",
+        "adl14_code": "at0031"
+    },
+    "id38": {
+        "text": "任何事件",
+        "description": "所需要的任何额外时候的Apgar评分。",
+        "adl14_code": "at0037"
+    },
+    "id41": {
+        "text": "扩展",
+        "description": "利用本地内容扩展模型或者是与其他参考模型或形式化体系进行对齐时所需的其他信息。",
+        "comment": "例如：本地信息需求/要求，或者是旨在与 FHIR 进行对齐的其他元数据。",
+        "adl14_code": "at0040"
+    }
+}

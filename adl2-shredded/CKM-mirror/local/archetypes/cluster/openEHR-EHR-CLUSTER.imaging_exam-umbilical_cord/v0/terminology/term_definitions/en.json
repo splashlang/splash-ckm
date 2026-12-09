@@ -1,0 +1,28 @@
+{
+    "id1.1": {
+        "text": "Imaging examination of an umbilical cord",
+        "description": "Findings on radiological examination of an umbilical cord.",
+        "adl14_code": "at0000.1"
+    },
+    "id2.1": {
+        "text": "Body structure",
+        "description": "Identification of the body structure or region examined.",
+        "comment": "If the body structure has been fully identified in this 'Body structure' element, then the 'Body site' data element and 'Structured body site' SLOT becomes redundant.",
+        "adl14_code": "at0001.1"
+    },
+    "at0.1": {
+        "text": "Umbilical cord",
+        "description": "",
+        "adl14_code": "at0.1"
+    },
+    "id0.2": {
+        "text": "Number of arteries",
+        "description": "Number of arteries identified in the umbilical cord.",
+        "adl14_code": "at0.2"
+    },
+    "id0.3": {
+        "text": "Number of veins",
+        "description": "Number of veins identified in the umbilical cord.",
+        "adl14_code": "at0.3"
+    }
+}

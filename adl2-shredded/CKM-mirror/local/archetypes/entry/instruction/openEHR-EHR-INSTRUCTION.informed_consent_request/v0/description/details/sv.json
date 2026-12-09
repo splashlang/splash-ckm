@@ -1,0 +1,11 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Att registrera en formell begäran om att få inhämta samt registrera informerat samtycke för en patient (eller dennes ombud) för en föreslagen åtgärd, prövning eller annan vårdrelaterad aktivitet.",
+    "use": "Används för att registrera en formell begäran om att få inhämta samt registrera informerat samtycke för en patient (eller dennes ombud) för en föreslagen åtgärd, prövning eller annan vårdrelaterad aktivitet. Vid del av vårdplan kan detta behöva registreras som en formell förhållningsorder. Om den förslagna åtgärden, prövningen eller annan aktivitet ska utföras i en annan fysisk miljö bör begäran registreras i förväg. \r\n\r\nDenna arketyp har utformats som ett adekvat ramverk för att begära informerat samtycke. För att uppnå de specifika kraven för mer komplexa kliniska scenarier kan extra information tilläggas under \"Details\" SLOT. Exempelvis kan arketypen CLUSTER.consent_details användas för att inkludera ytterligare samtycksuppgifter. Även andra arketyper kan utvecklas och medtas i samma SLOT för att inkludera fler detaljer om den aktuella åtgärden, prövningen eller aktiviteten.",
+    "keywords": [
+        "samtycke",
+        "informerat",
+        "prövning",
+        "åtgärd"
+    ]
+}

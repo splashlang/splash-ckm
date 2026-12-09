@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record findings from pharmacogenetic testing of a single gene, used to predict how an individual may respond to specific medications.",
+    "use": "Use to record findings from pharmacogenetic testing of a single gene, used to predict how an individual may respond to specific medications.\r\n\r\nThis archetype has been designed so that one or more instances of this archetype may be nested within the 'Analyte result detail' SLOT in the CLUSTER.laboratory_test_analyte archetype, carried inside the 'Test result' SLOT in the OBSERVATION.laboratory_test_result archetype, to be consistent with the existing approach to laboratory modelling.",
+    "misuse": "Not to be used to record information about specific genomic variants. Use one or more of the Genomics variant family of archetypes for this purpose.\r\n\r\nNot to be used to record therapeutic recommendations that are the conclusions or interpretations based on each Pharmacogenetic test result.",
+    "keywords": [
+        "pharmacogenetics, laboratory, enzyme, medication, pgx, CPIC, genomics, pharmacogenomics, genotype"
+    ]
+}

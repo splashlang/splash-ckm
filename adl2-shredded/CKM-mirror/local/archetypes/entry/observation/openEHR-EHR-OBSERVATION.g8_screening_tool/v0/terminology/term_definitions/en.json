@@ -1,0 +1,198 @@
+{
+    "id1": {
+        "text": "G-8 screening tool",
+        "description": "An assessment tool designed to identify elderly cancer patients who would benefit from comprehensive geriatric assessment (CGA).",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Has food intake declined over the past 3\r\nmonths due to loss of appetite, digestive problems, chewing, or swallowing difficulties?",
+        "description": "",
+        "adl14_code": "at0004"
+    },
+    "id9": {
+        "text": "Weight loss during the last 3\r\nmonths?",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "weight loss >3\r\nkg",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "does not know",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "weight loss between 1 and 3\r\nkg",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "no weight loss",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Mobility?",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "bed or chair bound",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "able to get out of bed/chair but does not go out",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "goes out",
+        "description": "",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Neuropsychological problems?",
+        "description": "",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "severe dementia or depression",
+        "description": "",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "mild dementia",
+        "description": "",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "no psychological problems",
+        "description": "",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Body mass index (BMI)?",
+        "description": "",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "BMI <19 kg/m²",
+        "description": "",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "BMI 19 to <21 kg/m²",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "BMI 21 to <23 kg/m²",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "BMI ≥23 kg/m²",
+        "description": "",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Takes more than three prescription drugs per day?",
+        "description": "",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "yes",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "no",
+        "description": "",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "In comparison with other people of the same age, how does the patient consider his/her health status?",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "id32": {
+        "text": "Age",
+        "description": "The individuals age at time of screening.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": ">85",
+        "description": "",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "80-85",
+        "description": "",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "<80",
+        "description": "",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Total score",
+        "description": "The total sum of each component parameter for the G8 screening tool.",
+        "adl14_code": "at0035"
+    },
+    "at38": {
+        "text": "severe decrease in food intake",
+        "description": "",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "moderate decrease in food intake",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "no decrease in food intake",
+        "description": "",
+        "adl14_code": "at0040"
+    },
+    "at45": {
+        "text": "not as good",
+        "description": "",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "does not know",
+        "description": "",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "as good",
+        "description": "",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "better",
+        "description": "",
+        "adl14_code": "at0048"
+    },
+    "id52": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0051"
+    },
+    "at9000": {
+        "text": "Qualified real",
+        "description": "Qualified real",
+        "adl14_code": "at9000"
+    }
+}

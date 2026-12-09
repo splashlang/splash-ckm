@@ -1,0 +1,14 @@
+	CLUSTER[id1.1] matches {
+		items matches {
+			ELEMENT[id165] occurrences matches {0} 
+			use_archetype CLUSTER[id38.1, openEHR-EHR-CLUSTER.timing_daily.v1] occurrences matches {0..1} 
+			ELEMENT[id135] occurrences matches {0} 
+			ELEMENT[id103] occurrences matches {0} 
+			ELEMENT[id177] occurrences matches {0} 
+			allow_archetype CLUSTER[id38] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.timing_daily(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+	}
+

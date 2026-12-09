@@ -1,0 +1,157 @@
+{
+    "id1": {
+        "text": "Relativ anatomisk lokalisation",
+        "description": "En identifierad fysisk plats på eller i människokroppen, i förhållande till andra kroppsdelar och ytmarkeringar.\r\n\r\n",
+        "adl14_code": "at0000"
+    },
+    "id7": {
+        "text": "Riktning",
+        "description": "Detalj om den relativa riktningen från kroppsstället till landmärket.\r\n\r\n",
+        "comment": "Vanliga aspekter ingår som värdeuppsättningar som kan utökas över tid och beskrivning av fritext är också ett alternativ. Man antar att kroppen beskrivs när den är i den anatomiska positionen. En maximal registrering av 6 riktningar är tillåten. Med denna uppsättning värden finns det 8 ömsesidiga parvisa undantag - till exempel kan ett kroppsställe inte vara både \"medialt till\" och \"lateralt till\" ett identifierat riktmärke. Andra parvisa ömsesidiga uteslutningar är \"ovan\" och \"nedan\", \"främre\" och \"bakre\", \"proximal\" och \"distal\", \"ytlig\" och \"djup\", \"kranial\" och \"kaudal\", \"rostral och kaudal\" och \"inuti\" och \"utanför\".\r\nKombinationer som valts inom vart och ett av de 8 paren är i princip giltiga, även om det i praktiken är osannolikt att det finns ett behov av registrering av mer än två riktningar samtidigt för att beskriva riktningen för en kroppsplats.\r\n",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Medial",
+        "description": "Mot mitten, från landmärket",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Lateral",
+        "description": "Mot sidan, från landmärket",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Ovan",
+        "description": "Ovanför landmärket",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Nedan",
+        "description": "Under landmärket",
+        "adl14_code": "at0010"
+    },
+    "at12": {
+        "text": "Främre",
+        "description": "Mot den främre, eller ventrala aspekten, från landmärket.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Bakre",
+        "description": "Mot baksidan, eller dorsalt, från landmärket",
+        "adl14_code": "at0013"
+    },
+    "id21": {
+        "text": "Relativ plats",
+        "description": "Detaljerad identifiering av en enda fysisk plats, antingen på eller i människokroppen, baserad på dess förhållande till andra makroskopiska anatomiska landmärken.\r\n\r\n",
+        "comment": "Fler än en relativ plats kan krävas för att tillhandahålla en korrekt korsreferens.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Namn på landmärke",
+        "description": "Identifierat kroppsställe som används som referenspunkt för det faktiska kroppsstället.",
+        "comment": "\"Namn på landmärke\" kan identifiera en anatomisk struktur (såsom navelsträngen), en anatomisk linje (såsom den mellersta klavikulära linjen) eller en väldefinierad anatomisk punkt (som MacBurneys punkt) . Detta dataelement bör kodas till en terminologi som stöder beslutsstöd när så är möjligt. En lämplig terminologi för detta kan inkludera enskilda begrepp eller en lista med förkoordinerade termer. Fritext bör endast användas när det inte finns någon lämplig terminologi. Det rekommenderas starkt att \" Namn på landmärke\" registreras så specifikt som det är anatomiskt möjligt. Registrera till exempel övre ögonlock snarare än ögonlock med övre som kvalificering, eller femte revbenet snarare än revben med femte som numerisk kvalificering.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Avstånd från landmärket",
+        "description": "Avstånd till kroppsstället från det identifierade landmärket.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Beskrivning",
+        "description": "Berättande beskrivning för att ytterligare förfina och stödja relativa platsstrukturerade data.",
+        "comment": "Till exempel: en tatuering täcker den nedre halvan av detta område.",
+        "adl14_code": "at0023"
+    },
+    "id55": {
+        "text": "Digital representation",
+        "description": "Bild eller annat media som används för att stödja identifiering av platsen på kroppen.",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Proximal",
+        "description": "Närmare kroppen, relativt landmärket.",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Distal",
+        "description": "Längre bort från kroppen, i förhållande till landmärket.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Ytlig",
+        "description": "Närmare den yttre ytan, relativt landmärket.",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Djup",
+        "description": "Längre bort från den yttre ytan, relativt landmärket.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Inuti",
+        "description": "Inåt från den yttre öppningen i en kroppshålighet, till exempel yttre hörselgång, fistel eller sår, relativt landmärket",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Utom",
+        "description": "Utåt från den inre öppningen av ett kroppshålrum, till exempel analfistel eller näshålighet, relativt landmärket.",
+        "adl14_code": "at0060"
+    },
+    "id63": {
+        "text": "Lateralitet",
+        "description": "Den sida av kroppen där det identifierade landmärket är lokaliserat.\r\n\r\n",
+        "comment": "Om det identifierade landmärket inte har lateralitet saknar detta dataelement värde. Om \"Namn på landmärke\" använder förkoordinerade termer som innehåller lateralitet är detta dataelement överflödigt.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Oral",
+        "description": "Mot munnen, relativt landmärket. Används vanligtvis för att beskriva platser i matsmältningssystemet",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Anal",
+        "description": "Mot anus, i förhållande till landmärket. Används vanligtvis för att beskriva platser i matsmältningssystemet.",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Kaudal",
+        "description": "Mot svansen i förhållande till landmärket",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Kranial",
+        "description": "Mot huvudet, relativt landmärket.",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "Rostral",
+        "description": "Mot huvudets framsida, relativt landmärket.",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "Vänster",
+        "description": "Vänster sida av kroppen",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Höger",
+        "description": "Höger sida av kroppen",
+        "adl14_code": "at0069"
+    },
+    "ac9000": {
+        "text": "Lateralitet (synthesised)",
+        "description": "Den sida av kroppen där det identifierade landmärket är lokaliserat.\r\n\r\n (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Riktning (synthesised)",
+        "description": "Detalj om den relativa riktningen från kroppsstället till landmärket.\r\n\r\n (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

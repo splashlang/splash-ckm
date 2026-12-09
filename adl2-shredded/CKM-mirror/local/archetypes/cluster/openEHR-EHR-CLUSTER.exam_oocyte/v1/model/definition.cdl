@@ -1,0 +1,117 @@
+	CLUSTER[id1] matches {
+		items cardinality matches {1..*; unordered} matches {
+			ELEMENT[id29] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9012] matches {
+						defining_code matches {[ac9000]}
+					}
+					DV_TEXT[id9013] 
+				}
+			}
+			ELEMENT[id36] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9014] matches {
+						defining_code matches {[ac9001]}
+					}
+					DV_TEXT[id9015] 
+				}
+			}
+			ELEMENT[id40] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9016] matches {
+						defining_code matches {[ac9002]}
+					}
+					DV_TEXT[id9017] 
+					DV_QUANTITY[id9018] matches {
+						property matches {[at9003]}
+						magnitude matches {|>=0.0|}
+						units matches {"um"}
+					}
+				}
+			}
+			ELEMENT[id41] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9019] matches {
+						defining_code matches {[ac9004]}
+					}
+					DV_TEXT[id9020] 
+				}
+			}
+			ELEMENT[id42] matches {
+				value matches {
+					DV_CODED_TEXT[id9021] matches {
+						defining_code matches {[ac9005]}
+					}
+					DV_TEXT[id9022] 
+				}
+			}
+			ELEMENT[id43] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9023] matches {
+						defining_code matches {[ac9006]}
+					}
+					DV_TEXT[id9024] 
+					DV_QUANTITY[id9025] matches {
+						property matches {[at9003]}
+						magnitude matches {|>=0.0|}
+						units matches {"um"}
+					}
+				}
+			}
+			ELEMENT[id44] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9026] matches {
+						defining_code matches {[ac9007]}
+					}
+					DV_TEXT[id9027] 
+					DV_QUANTITY[id9028] matches {
+						property matches {[at9003]}
+						units matches {"um"}
+					}
+				}
+			}
+			ELEMENT[id79] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9029] matches {
+						defining_code matches {[ac9008]}
+					}
+					DV_TEXT[id9030] 
+				}
+			}
+			ELEMENT[id45] matches {
+				value matches {
+					DV_TEXT[id9031] 
+					DV_CODED_TEXT[id9032] matches {
+						defining_code matches {[ac9009]}
+					}
+				}
+			}
+			ELEMENT[id46] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9033] 
+					DV_CODED_TEXT[id9034] matches {
+						defining_code matches {[ac9010]}
+					}
+				}
+			}
+			ELEMENT[id84] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9035] 
+					DV_CODED_TEXT[id9036] matches {
+						defining_code matches {[ac9011]}
+					}
+				}
+			}
+			ELEMENT[id47] matches {
+				value matches {
+					DV_TEXT[id9037] 
+				}
+			}
+			ELEMENT[id78] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9038] 
+				}
+			}
+		}
+	}
+

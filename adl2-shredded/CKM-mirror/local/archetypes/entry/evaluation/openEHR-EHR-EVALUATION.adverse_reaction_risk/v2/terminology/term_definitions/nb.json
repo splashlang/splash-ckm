@@ -1,0 +1,178 @@
+{
+    "id1": {
+        "text": "Risiko for overfølsomhetsreaksjon",
+        "description": "Klinisk vurdering av tendensen for et individ til å oppleve en skadelig eller uønsket fysiologisk reaksjon ved eksponering eller re-eksponering for en substans.",
+        "comment": "Substanser omfatter men er ikke begrenset til: terapeutiske substanser korrekt administrert ved en passende dose for individet, mat, materiale fra planter eller dyr, eller gift fra insektstikk.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Substans",
+        "description": "Den spesifikke substansen eller substansklassen som setter individet i faresonen for en reaksjonshendelse.",
+        "comment": "Feltet tillater en registrering av enten en spesifikk substans eller en substansklasse. En substans kan være en blanding av enkeltsubstanser, for eksempel et legemiddelprodukt. Det er sterkt anbefalt at \"Substans\" kodes med en terminologi som kan utløse beslutningsstøtte, der det er mulig. For eksempel: FEST, ATC eller SNOMED CT. Fritekst bør bare brukes hvis en hensiktsmessig terminologi ikke er tilgjengelig.",
+        "adl14_code": "at0002"
+    },
+    "id7": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekstbeskrivelse om risikoen for overfølsomhetsreaksjon, som ikke fanges opp i andre felter.",
+        "comment": "For eksempel: Grunnlag for at \"Alvorlighetsgrad\" er satt til \"Høy\", instruksjoner relatert til fremtidige eksponeringer for eller administrasjon av substansen, som administrasjon ved en intensivenhet eller under kortikosteroidbehandling.",
+        "adl14_code": "at0006"
+    },
+    "id48": {
+        "text": "Understøttende klinisk informasjon",
+        "description": "Lenke til ytterligere informasjon om symptomer, tegn og funn som finnes andre steder i journalen, inklusiv allergitestrapporter.",
+        "comment": "For eksempel symptomer, undersøkelsesfunn eller diagnoser.",
+        "adl14_code": "at0047"
+    },
+    "id59": {
+        "text": "Reaksjonsmekanisme",
+        "description": "Identifisering av overfølsomhetsreaksjonens underliggende fysiologiske mekanisme.",
+        "comment": "Immunmediert respons har tradisjonelt blitt ansett som en indikator for eskalering av signifikant fremtidig risiko. Moderne kunnskap tyder på at noen reaksjoner tidligere antatt å være immune faktisk er ikke-immune og likevel innebærer livstruende risiko. I tillegg kan mange antatt ikke-immunologiske reaksjoner faktisk være immunologiske, siden det finnes mangler i vårt diagnostiske apparat som gjør at vi ikke klarer å identifisere mekanismen.\r\n\r\nImmunologiske tester kan gi evidens for identifisering av mekanisme og årsakssubstans, men ingen tester er 100% sensitive eller spesifikke.\r\n\r\nDet erkjennes at klinikere ofte ikke kan identifisere mekanismen for en gitt reaksjon. Dette dataelementet er likevel inkludert fordi det blir brukt i mange eldre systemer.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Immunmediert",
+        "description": "Immunmediert reaksjon, inklusive allergiske reaksjoner og hypersensitiviteter.",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Ikke-immunmediert",
+        "description": "En ikke-immunmediert reaksjon, som kan omfatte pseudoallergiske reaksjoner, bivirkninger, intoleranser eller legemiddeltoksisitet (f.eks gentamicin).",
+        "adl14_code": "at0060"
+    },
+    "id63": {
+        "text": "Sist oppdatert",
+        "description": "Dato da informasjonen sist ble oppdatert.",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "Verifikasjonsstatus",
+        "description": "Påstand om hvor sikkert det er at individet har en tendens eller framtidig risiko på få en overfølsomhetsreaksjon på den angitte substansen.",
+        "comment": "Beslutningsstøttesystemer vil typisk reagere på statusene \"Ubekreftet\" og \"Bekreftet\", og ignorere \"Avkreftet\". Kliniske systemer kan velge å ikke vise overfølsomhetsreaksjoner som har status \"Avkreftet\" i listen over overfølsomhetsreaksjoner. Imidlertid kan \"Avkreftet\" være nyttig for samstemming av listen over overfølsomhetsreaksjoner, eller ved kommunikasjon mellom systemer. Noen implementasjoner kan velge å gjøre dette elementet obligatorisk. Fritekst-datatypen tillater lokal variasjon ved å gjøre det mulig å legge til andre verdisett i et templat. I disse tilfellene er det anbefalt at verdiene kodes med en terminologi.",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Ubekreftet",
+        "description": "Tendensen til reaksjon på den angitte substansen har ikke blitt objektivt verifisert.",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Bekreftet",
+        "description": "Tendensen til reaksjon på den angitte substansen har blitt objektivt verifisert. Dette kan omfatte klinisk evidens fra testing, provokasjonstesting eller observasjon.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Avkreftet",
+        "description": "Tendensen til å reagere på den angitte substansen har blitt avkreftet med tilstrekkelig nivå av klinisk sikkerhet til at utsagnet kan invalideres. Dette kan omfatte klinisk evidens fra testing, provokasjonstesting eller observasjon.",
+        "adl14_code": "at0066"
+    },
+    "id102": {
+        "text": "Alvorlighetsgrad",
+        "description": "En indikasjon på potensialet for kritisk organskade eller livstruende konsekvenser.",
+        "comment": "Dette kan ses på som en vurdering av et \"worst case scenario\". I de fleste kontekster vil \"Lav\" være en standardverdi.",
+        "adl14_code": "at0101"
+    },
+    "at102": {
+        "text": "Lav",
+        "description": "Eksponering for substansen vil sannsynligvis ikke resultere i kritisk organskade eller livstruende konsekvenser. Fremtidig eksponering for den angitte substansen bør regnes som en relativ kontraindikasjon under ordinære kliniske omstendigheter.",
+        "adl14_code": "at0102"
+    },
+    "at103": {
+        "text": "Høy",
+        "description": "Eksponering for substansen kan resultere i kritisk organskade eller livstruende konsekvenser. Fremtidig eksponering for den angitte substansen bør regnes som en absolutt kontraindikasjon under ordinære kliniske omstendigheter.",
+        "adl14_code": "at0103"
+    },
+    "id118": {
+        "text": "Debut av siste reaksjon",
+        "description": "Dato og/eller tid da den siste kjente reaksjonshendelsen startet.",
+        "comment": "For eksempel: Den faktiske datoen og/eller tidspunktet for debuten, tidsintervallet debuten inntraff innenfor, individets alder da debuten inntraff, eller tid siden debuten inntraff. Det kan registreres deldatoer ved å bruke datatypen DV_DATE_TIME, for å registrere kun et årstall.",
+        "adl14_code": "at0117"
+    },
+    "id121": {
+        "text": "Kategori",
+        "description": "Kategorien til den angitte substansen.",
+        "comment": "Dette dataelementet er inkludert fordi det brukes i enkelte kliniske systemer. Dataene kan avledes fra substansen dersom man bruker hierarkiske kodesystemer, og er i slike tilfeller overflødig.",
+        "adl14_code": "at0120"
+    },
+    "at121": {
+        "text": "Mat",
+        "description": "Enhver substans som spises eller drikkes som næring for kroppen, som f.eks. peanøtter eller egg.",
+        "adl14_code": "at0121"
+    },
+    "at122": {
+        "text": "Legemiddel",
+        "description": "Enhver substans som administreres for å oppnå en fysiologisk effekt.",
+        "adl14_code": "at0122"
+    },
+    "at123": {
+        "text": "Annet",
+        "description": "Enhver annen substans, inklusive animalsk gift, latex og andre substanser i omgivelsene.",
+        "adl14_code": "at0123"
+    },
+    "at124": {
+        "text": "Ubestemt",
+        "description": "Umulig å vurdere med tilgjengelig informasjon.",
+        "adl14_code": "at0124"
+    },
+    "at126": {
+        "text": "Uviss",
+        "description": "Den fysiologiske mekanismen kunne ikke fastslås.",
+        "adl14_code": "at0126"
+    },
+    "id129": {
+        "text": "Utvidelse",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0128"
+    },
+    "id130": {
+        "text": "Sammendrag av reaksjonshendelse",
+        "description": "Detaljert sammendrag om hver enkelt reaksjonshendelse, koblet til eksponering for den angitte substansen.",
+        "adl14_code": "at0129"
+    },
+    "id131": {
+        "text": "Aktiv/inaktiv status",
+        "description": "Status for hvorvidt risikoen for overfølsomhetsreaksjon er aktiv eller inaktiv.",
+        "adl14_code": "at0130"
+    },
+    "at131": {
+        "text": "Aktiv",
+        "description": "Individet har ved registreringstidspunktet en risiko for å få en reaksjon på den angitte substansen.",
+        "adl14_code": "at0131"
+    },
+    "at132": {
+        "text": "Inaktiv",
+        "description": "Individet har ved registreringstidspunktet ikke lenger en risiko for å få en reaksjon på den angitte substansen.",
+        "adl14_code": "at0132"
+    },
+    "id134": {
+        "text": "Debut av første reaksjon",
+        "description": "Dato og/eller tid da den første kjente reaksjonshendelsen startet.",
+        "comment": "For eksempel: Den faktiske datoen og/eller tidspunktet for debuten, tidsintervallet debuten inntraff innenfor, individets alder da debuten inntraff, eller tid siden debuten inntraff. Det kan registreres deldatoer ved å bruke datatypen DV_DATE_TIME, for å registrere kun et årstall.",
+        "adl14_code": "at0133"
+    },
+    "ac9000": {
+        "text": "Aktiv/inaktiv status (synthesised)",
+        "description": "Status for hvorvidt risikoen for overfølsomhetsreaksjon er aktiv eller inaktiv. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Verifikasjonsstatus (synthesised)",
+        "description": "Påstand om hvor sikkert det er at individet har en tendens eller framtidig risiko på få en overfølsomhetsreaksjon på den angitte substansen. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Alvorlighetsgrad (synthesised)",
+        "description": "En indikasjon på potensialet for kritisk organskade eller livstruende konsekvenser. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Kategori (synthesised)",
+        "description": "Kategorien til den angitte substansen. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Reaksjonsmekanisme (synthesised)",
+        "description": "Identifisering av overfølsomhetsreaksjonens underliggende fysiologiske mekanisme. (synthesised)",
+        "adl14_code": "ac9004"
+    }
+}

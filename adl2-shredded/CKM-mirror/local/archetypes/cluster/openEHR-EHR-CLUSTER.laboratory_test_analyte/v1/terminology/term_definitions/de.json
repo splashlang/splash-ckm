@@ -1,0 +1,142 @@
+{
+    "id1": {
+        "text": "Laboranalyt-Ergebnis",
+        "description": "Ergebnis einer Laboranalyse für einen bestimmten Analytwert.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Analyt-Ergebnis",
+        "description": "(Mess-)Wert des Analyt-Ergebnisses.",
+        "comment": "Z.B. \"7,3 mmol/l\", \"Erhöht\". Der \"Any\"-Datentyp wird dann durch eine Spezialisierung, eine Vorlage oder zur Laufzeit der Anwendung auf einen passenden Datentyp eingeschränkt werden müssen, um das aktuelle Analyt-Ergebnis wiederzugeben. Der \"Quantity\"-Datentyp hat Referenzmodell-Attribute, wie Kennungen für normal/abnormal, Referenzbereiche und Näherungen - für weitere Details s. https://specifications.openehr.org/releases/RM/latest/data_types.html#_dv_quantity_class .",
+        "hl7v2_mapping": "OBX.2, OBX.5, OBX.6, OBX.7, OBX.8",
+        "fhir_mapping": "Observation.value[x]",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Kommentar",
+        "description": "Kommentar zum Analyt-Ergebnis, soweit noch nicht in anderen Feldern erfasst.",
+        "hl7v2_mapping": "NTE.3",
+        "fhir_mapping": "Observation.note",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Referenzbereichs-Hinweise",
+        "description": "Zusätzliche Hinweise zur Anwendbarkeit des Referenzbereichs für dieses Resultat oder (codierter) Text, ob das Ergebnis im Referenzbereich ist oder nicht.",
+        "comment": "z.B.: 'im Referenzbereich, bezogen auf Alter und Geschlecht'.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Ergebnis-Status",
+        "description": "Status des Analyt-Ergebniswertes.",
+        "comment": "Die Werte wurden speziell so ausgewählt, dass sie mit denen im HL7 FHIR-Diagnosebericht übereinstimmen, der ursprünglich aus der HL7v2-Praxis abgeleitet wurde. Andere lokale Codes / Begriffe können über die Textauswahl verwendet werden.\r\n\r\nDieses Element ermöglicht mehrere Vorkommen, um Anwendungsfälle zu unterstützen, wo mehr als eine Art von Status implementiert werden muss.",
+        "hl7v2_mapping": "OBX.11",
+        "fhir_mapping": "Observation.status",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Zeitpunkt Ergebnis-Status",
+        "description": "Datum und/oder Zeitpunkt an dem der Status für das Analyseergebnis gesetzt wurde.",
+        "hl7v2_mapping": "OBX.19",
+        "fhir_mapping": "Observation.issued",
+        "adl14_code": "at0006"
+    },
+    "id15": {
+        "text": "Analyseergebnis-Detail",
+        "description": "Weitere Details zu einem einzelnen Ergebnis.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Registriert",
+        "description": "Der Test ist im Laborinformationssystem registriert, aber noch kein Ergebnis verfügbar.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Unvollständig",
+        "description": "Das Testergebnis ist ein Anfangs- oder Interimswert: Daten im Testergebnis können unvollständig oder nicht verifiziert/validiert sein.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Vorläufig",
+        "description": "Erste, verifizierte Resultate sind vorhanden, der Test ist aber noch nicht abgeschlossen (Sub-Kategorie von 'Unvollständig').",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Endbefund",
+        "description": "Das Analyseergebnis ist vollständig und durch eine autorisierte Person verifiziert.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Korrigiert",
+        "description": "Das Ergebnis wurde nach dem endgültigen Abschluss geändert und ist vollständig und wird von einer autorisierten Person überprüft. Dies ist eine Sub-Kategorie von \"Geändert\".",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Geändert",
+        "description": "Das Ergebnis wurde nach dem endgültigen Abschluss geändert und ist vollständig und von einer autorisierten Person überprüft. Die Ergebnisdaten wurden geändert.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Ergänzt",
+        "description": "Nach Abschluss wurde der Bericht durch das Hinzufügen neuer Inhalte abgeändert. Die vorhandene Inhalte sind unverändert. Dies ist eine Sub-Kategorie von \"Geändert\".",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Endbefund, widerrufen",
+        "description": "Das Testergebnis wurde nach Endbefundung zurückgezogen.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Storniert",
+        "description": "Das Testergebnis ist nicht verfügbar, weil der Test nicht gestartet oder nicht abgeschlossen wurde (manchmal auch als \"abgebrochen\" bezeichnet).",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Bezeichnung des Analyts",
+        "description": "Der Name des untersuchten Analyts.",
+        "comment": "Der Wert dieses Elements wird normalerweise, meist durch eine Spezialisierung, in einem Template oder zur Laufzeit der Anwendung geliefert, um den aktuellen Analyt wiederzugeben. Zum Beispiel: 'Natrium im Serum', 'Hämoglobin'. \r\nDie Codierung mit einer externen Terminologie, wie LOINC, NPU, SNOMED-CT oder lokalen Labor-Terminologien wird dringend empfohlen.\r\n",
+        "hl7v2_mapping": "OBX.3",
+        "fhir_mapping": "Observation.code",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Zeitpunkt der Validierung",
+        "description": "Datum und Uhrzeit der Validierung des Analyt-Ergebnisses im Labor durch medizinisches Fachpersonal.",
+        "comment": "In vielen Gerichtsbarkeiten wird angenommen, dass der \"Ergebnis-Status\" die medizinische Validierung einschliesst, in anderen wird diese anhand dieses Datenelements separat erfasst und befundet.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Probe",
+        "description": "Kennung der Probe, die für das Analyseergebnis verwendet wurde.",
+        "comment": "In manchen Situationen wird ein einzelner Laborergebnis-Archetyp mehrere Probe- und Laboranalyt-Ergebnis-Archetypen enthalten. In diesen Fällen wird dieses \"Probe\"-Datenelement benötigt, um die Ergebnisse mit den richtigen Proben zu verknüpfen.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Analyseergebnis-Reihenfolge",
+        "description": "Die beabsichtigte Position dieses Analyseergebnisses in der Reihenfolge aller Analyseergebnisse.",
+        "comment": "z.B. '1', '2', '3'. Werden mehrere Analysenergebnisse berichtet, gibt die Analyseergebnis-Reihenfolge explizit die Reihenfolge der Analyseergebnisse an.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Testmethode",
+        "description": "Die Beschreibung der Methode, mit der der Test nur für diesen Analyten durchgeführt wurde.",
+        "comment": "Wenn die Testmethode für ein gesamtes Panel gilt, kann die Testmethode mithilfe des Datenelements \"Testmethode\" im Ergebnis OBSERVATION.laboratory_test_result erfasst werden.",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "Zeitpunkt der Analyse",
+        "description": "Datum und Uhrzeit der Durchführung des Analyt-Ergebnisses im Labor durch medizinisches Fachpersonal.",
+        "comment": "Stellt den tatsächlichen Analysezeitpunkt dar, unabhängig davon, wann das Ergebnis erfasst oder gemeldet wird.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Akkreditiert",
+        "description": "Gibt an, ob die für diesen Analyten verwendete Analysemethode akkreditiert ist.",
+        "comment": "Unterstützt die Qualitätssicherung und die Einhaltung gesetzlicher Vorschriften, indem angegeben wird, ob die Laboranalyse nach einer akkreditierten Methode durchgeführt wurde.",
+        "adl14_code": "at0032"
+    },
+    "ac9000": {
+        "text": "Ergebnis-Status (synthesised)",
+        "description": "Status des Analyt-Ergebniswertes. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

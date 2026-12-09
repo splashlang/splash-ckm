@@ -1,0 +1,135 @@
+{
+    "id1": {
+        "text": "Sumário de medicamentos",
+        "description": "*Summary or persistent information about the use of a single medication or group of medications, especially where the pattern of use or cumulative dosage needs to be monitored. (en)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Nome do medicamento",
+        "description": "*Name of medication or group of medications. (en)",
+        "comment": "*The medication name can be represented as a generic substance, trade name or a group or class of medications. Coding of 'Medication name' with a terminology capable of triggering decision support is strongly recommended where possible. Free text entry should only be used if there is no appropriate terminology available. For example: 'Adriamycin'; 'doxorubicin' or 'anthracyclines'; 'Fosamax', 'alendronate' or 'bisphosphanates'. (en)",
+        "adl14_code": "at0002"
+    },
+    "id7": {
+        "text": "Última atualização",
+        "description": "A última data em que esse sumário de medicamente foi atualizado.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Descrição clínica",
+        "description": "*Changing the description to: Narrative description about the overall use of the medication. (en)",
+        "comment": "*For example: \"Used between 1996 and 2001 against osteoporosis. Ceased after five years of use to minimise risk of adverse effects.\" (en)",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Episódio",
+        "description": "*Details about use of the medication during a specified period of time. (en)",
+        "comment": "*Triggers for closing one episode and commencing a new one can include: \r\n- a change in dose; \r\n- or a significant change in the pattern of use (en)",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Início de uso",
+        "description": "*The date when the medication was first administered. (en)",
+        "comment": "*Can be a partial date, for example, only a year. (en)",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "*Cessation of use (en)",
+        "description": "*The date when the medication was last administered. (en)",
+        "comment": "*Can be a partial date, for example, only a year. (en)",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Início do episódio",
+        "description": "*The date of the first administration of the medication for this episode. (en)",
+        "comment": "*Can be a partial date, for example, only a year. (en)",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Término do episódio",
+        "description": "*The date of the last administration of the medication for this episode. (en)",
+        "comment": "*Can be a partial date, for example, only a year. (en)",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "*Episode reason for cessation (en)",
+        "description": "Razão pela qual esse medicamento foi interrompido.",
+        "comment": "*Coding with an external terminology is preferred, where possible. For example: sub-optimal control of diabetes; adverse reaction; or high cost. (en)",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "*Description (en)",
+        "description": "Descrição do uso durante o episódio de uso identificado.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Dose cumulativa",
+        "description": "Quantidade total já consumida.",
+        "comment": "*For example: monitoring of the cumulative dose of doxorubicin.\r\nMay be manually calculated or derived via the EHR from multiple sources.\r\n\r\n (en)",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "*Episode amount (en)",
+        "description": "*Cumulative dose of the medication used in this episode. (en)",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "*Episode indication (en)",
+        "description": "*The clinical indication for the administration or consumption of the medication during this episode. (en)",
+        "comment": "*This element and the root level 'Clinical indication' element can potentially be in conflict with each other. In those situations, this element takes precedence over 'Clinical indication' for this episode.\r\nCoding with an external terminology is preferred, where possible. \r\nFor example: 'Cancer therapy' or 'rheumatoid arthritis for osteoporosis'. (en)",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Extensão",
+        "description": "Informação adicional requerida para entender o contexto local ou alinhar com outros modelos de referência/formalismos.",
+        "comment": "Por exemplo: requisitos de informação local ou metadados adicionais para alinhar com equivalentes do FHIR ou CIMI.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "*Therapeutic intent (en)",
+        "description": "*The therapeutic intent for use of the medication during this episode. (en)",
+        "comment": "*Coding with an external terminology, where possible. For example: pain relief; palliative or curative; short term course or life-long antibiotics. (en)",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "*Therapeutic response (en)",
+        "description": "*The individual's response to the treatment by this medication during this episode. (en)",
+        "comment": "*Coding with an external terminology is preferred, where possible. For example: UTI resolved (en)",
+        "adl14_code": "at0022"
+    },
+    "id28": {
+        "text": "*Cumulative duration (en)",
+        "description": "*The sum of the duration of all episodes. (en)",
+        "comment": "*May be manually calculated or derived via the EHR from multiple sources. (en)",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "*Clinical indication (en)",
+        "description": "*The overall clinical indication for the administration or consumption of the medication. (en)",
+        "comment": "*Coding with an external terminology is preferred, where possible. For example: 'Osteoporosis'. (en)",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "*Additional details (en)",
+        "description": "*Additional details about medication use during this episode. (en)",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "*Reason for cessation (en)",
+        "description": "*The reason why all use of the medication was stopped. (en)",
+        "comment": "*Coding with an external terminology is preferred, where possible. For example: sub-optimal control of diabetes; adverse reaction; or high cost. (en)",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "*Episode duration (en)",
+        "description": "*The duration of the use of the medication in this episode.  (en)",
+        "comment": "*If 'Episode onset' and 'Episode cessation' are used in systems, this data element may be calculated, or alternatively, be considered redundant in this scenario. (en)",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "*Route (en)",
+        "description": "*The route by which the ordered item was, administed during this episode. (en)",
+        "comment": "*For example: 'oral', 'intravenous', or 'topical'. Coding of the route with a terminology is preferred, where possible. (en)",
+        "adl14_code": "at0032"
+    }
+}

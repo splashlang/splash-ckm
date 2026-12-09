@@ -1,0 +1,92 @@
+{
+    "id1": {
+        "text": "Timed 25-Foot Walk",
+        "description": "The Timed 25-Foot Walk is a quantitative test of lower extremity mobility and motor function. It is the first component of the Multiple Sclerosis Functional Composite (MSFC), a series of three tests to document the course of Multiple Sclerosis.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Trial 1",
+        "description": "First of two trials of the Timed 25-Foot Walk.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Time",
+        "description": "Time required to successfully complete the 25-foot walking distance.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Trial Not Completed?",
+        "description": "Could the distance not be completed or was the trial terminated prematurely?",
+        "comment": "Record as True if the trial was not able to be completed as per the standard methodology. Please specify reasons for this separately. A successful trial needs not to be specifically marked.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Reasons For Non-completion",
+        "description": "Record the reasons, if the distance could not be completed or the test was terminated prematurely.",
+        "comment": "Example reasons for non-completion include (but are not limited to), if the patient's disease has progressed or physical limitations prohibit him from completing the trial, indicate \"Unable to complete trial due to physical limitations\". In addition, record any specifics that can be observed (i.e., \"Patient is in a wheelchair now and unable to walk\"). If the patient did not complete a trial for any other reason, specify this as well (e.g., \"Patient fell and was too fatigued to complete another trial\", or \"Patient refused to complete trial\").",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Trial 2",
+        "description": "Second of two trials of the Timed 25-Foot Walk.",
+        "adl14_code": "at0007"
+    },
+    "id11": {
+        "text": "Confounding Factors",
+        "description": "Record any circumstances that you believe may have affected the patient's performance.",
+        "comment": "Example confounding factors include (but are not limited to): \"The patient had a cold\", \"The patient reports not feeling well\", or \"The patient tripped but did not fall\".",
+        "adl14_code": "at0010"
+    },
+    "id13": {
+        "text": "Unilateral Assistive Device",
+        "description": "Record which unilateral assistive devices were used.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Ankle-foot orthosis",
+        "description": "Ankle-Foot Orthosis (AFO).",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Cane",
+        "description": "Walking stick or cane.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Crutch",
+        "description": "Underarm crutch.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Walker/rollator",
+        "description": "Walker or rollator device.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "More Than Two Attempts?",
+        "description": "Were there more than two attempts to get two successful trials?",
+        "comment": "A flag indicating that it took more than two attempts to get two successful trials. Record as True only if a situation arises that necessitates the repetition of a trial (and indicate the reason therefore separately).",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Reasons For More Than Two Attempts",
+        "description": "Reasons for more than two attempts to get two successful trials.",
+        "comment": "Example reasons for more than two attempts include (but are not limited to): \"The patient fell during the walk\", \"Examiner forgot to start/stop/reset stopwatch\", \"The patient stopped to talk to someone while walking\", or \"Another person/thing interfered with walk\".",
+        "adl14_code": "at0018"
+    },
+    "id21": {
+        "text": "Bilateral Assistive Device",
+        "description": "Record which bilateral assistive devices were used.",
+        "adl14_code": "at0020"
+    },
+    "ac9000": {
+        "text": "Unilateral Assistive Device (synthesised)",
+        "description": "Record which unilateral assistive devices were used. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Bilateral Assistive Device (synthesised)",
+        "description": "Record which bilateral assistive devices were used. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

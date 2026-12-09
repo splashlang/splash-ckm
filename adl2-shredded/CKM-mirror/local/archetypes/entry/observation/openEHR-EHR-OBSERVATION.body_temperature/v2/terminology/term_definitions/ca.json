@@ -1,0 +1,179 @@
+{
+    "id1": {
+        "text": "Temperatura corporal",
+        "description": "Mesura de la temperatura corporal, que és un substitut de la temperatura central del pacient.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Tree",
+        "description": "@ internal @",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Qualsevol esdeveniment",
+        "description": "Esdeveniment en un interval o moment no especificat, que es pot definir de manera explícita en una plantilla o en temps d'execució.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Temperatura",
+        "description": "La temperatura mesurada.",
+        "adl14_code": "at0004"
+    },
+    "id22": {
+        "text": "Lloc del mesurament",
+        "description": "Descripció senzilla sobre el lloc de mesura de la temperatura.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Boca",
+        "description": "La temperatura es mesura dins de la cavitat bucal.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Canal auditiu",
+        "description": "La temperatura es mesura des de l'interior del canal auditiu extern.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Axil·la",
+        "description": "La temperatura es mesura al buit axil·lar amb el braç posicionat al costat del cos.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Recte",
+        "description": "Mesurament de la temperatura pel recte.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Nasofaringe",
+        "description": "La temperatura es mesura dins de la nasofaringe.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Bufeta urinària",
+        "description": "La temperatura es mesura en la bufeta urinària.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Intravascular",
+        "description": "La temperatura es mesura dins del sistema vascular.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Estat",
+        "description": "Informació sobre el pacient.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Exposició corporal",
+        "description": "El grau d'exposició del pacient en el moment del mesurament.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Nu/a",
+        "description": "Sense roba, llençols ni cobertures.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Indumentària/roba de llit reduïda",
+        "description": "La persona es troba coberta per una quantitat d'indumentària o roba de llit inferior a la que es considera adequada per a les circumstàncies ambientals.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Indumentària/roba de llit adequada",
+        "description": "La persona es troba coberta amb una quantitat dʻindumentària o roba de llit que es considera adequada per a les circumstàncies ambientals.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Indumentària/roba de llit incrementada",
+        "description": "La persona es troba coberta per una quantitat d'indumentària o roba de llit superior a la que es considera adequada per a les circumstàncies ambientals.",
+        "adl14_code": "at0034"
+    },
+    "id42": {
+        "text": "Descripció d'estrès tèrmic",
+        "description": "Descripció narrativa de les condicions aplicades al pacient que podrien influir en el mesurament de la temperatura corporal.",
+        "adl14_code": "at0041"
+    },
+    "at43": {
+        "text": "Pell",
+        "description": "La temperatura es mesura sobre la pell exposada.",
+        "adl14_code": "at0043"
+    },
+    "at51": {
+        "text": "Vagina",
+        "description": "La temperatura es mesura dins de la vagina.",
+        "adl14_code": "at0051"
+    },
+    "at54": {
+        "text": "Esòfag",
+        "description": "La temperatura es mesura dins de l'esòfag.",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Plec inguinal",
+        "description": "La temperatura es mesura al plec inguinal entre la cuixa i la paret abdominal.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "Condicions ambientals",
+        "description": "Detalls sobre les condicions ambientals al moment del mesurament de la temperatura.",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "Activitat física",
+        "description": "Detalls sobre l'activitat física del pacient al moment del mesurament de la temperatura.",
+        "adl14_code": "at0057"
+    },
+    "id60": {
+        "text": "Dispositiu",
+        "description": "Detalls sobre el dispositiu utilitzat per mesurar la temperatura corporal.",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Templa",
+        "description": "La temperatura es mesura a la templa, sobre l'artèria temporal superficial.",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Front",
+        "description": "La temperatura es mesura en el front.",
+        "adl14_code": "at0061"
+    },
+    "id63": {
+        "text": "Extensió",
+        "description": "Informació addicional requerida per a capturar el contingut local o per alinear-se amb altres models/formalismes de referència.",
+        "comment": "Per exemple: requisits locals d'informació o metadades addicionals per alinear-se amb equivalents de FHIR.",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "Comentaris",
+        "description": "Comentaris addicionals sobre el mesurament de la temperatura corporal no recollits en altres camps.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "Part de mesurament detallada",
+        "description": "Detalls estructurats sobre la part de mesura.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Dia del cicle menstrual",
+        "description": "Dia actual del cicle menstrual.",
+        "comment": "Es considera que el primer dia de la menstruació és el dia 1 de cada cicle menstrual.",
+        "adl14_code": "at0065"
+    },
+    "id67": {
+        "text": "Factors de confusió",
+        "description": "Qüestions o factors addicionals que poden influir en el mesurament de la temperatura corporal, no recollits en altres camps.",
+        "adl14_code": "at0066"
+    },
+    "ac9000": {
+        "text": "Exposició corporal (synthesised)",
+        "description": "El grau d'exposició del pacient en el moment del mesurament. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Lloc del mesurament (synthesised)",
+        "description": "Descripció senzilla sobre el lloc de mesura de la temperatura. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

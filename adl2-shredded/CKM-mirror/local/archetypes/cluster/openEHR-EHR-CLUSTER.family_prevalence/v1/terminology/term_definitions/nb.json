@@ -1,0 +1,129 @@
+{
+    "id1": {
+        "text": "Familieprevalens",
+        "description": "Oppsummerende informasjon om forekomsten av en bestemt risikofaktor, problem eller diagnose hos familiemedlemmer.",
+        "adl14_code": "at0000"
+    },
+    "id31": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse av forekomsten i familien.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Affiserte familiemedlemmer",
+        "description": "Detaljer om antall familiemedlemmer som er affisert",
+        "comment": "Dette clusteret blir repetert for hver grad av slektskap, relasjonsgruppe, familielinje eller kjønn eller kombinasjonen av alle fire. For eksempel vil clusteret bli repetert for alle eller noen førstegradsslektninger (uten å nevne kjønn), førstegradsslektninger fra morssiden, foreldre, besteforeldre, mannlige førstegradsslektninger eller kvinnelige førstegradsslektninger; eller alle menn, alle kvinner.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Grad av slektskap",
+        "description": "Graden av slektskap mellom individet og et utvalg familiemedlemmer.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Biologisk kjønn",
+        "description": "Familiemedlemmenes biologiske kjønn.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Antall affisert",
+        "description": "Antall familiemedlemmer som er kjent affisert av tilstanden.",
+        "comment": "Dette er antall familiemedlemmer som er rammet OG som passer den valgte grad av slektskap, relasjonsgruppe, familieside og kjønn. I praksis er dette telleren for å regne ut andel affiserte familiemedlemmer.",
+        "adl14_code": "at0034"
+    },
+    "at37": {
+        "text": "Førstgradsslektning",
+        "description": "Deler 50% av genene med individet - for eksempel forelder, søsken eller barn.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Andregradsslektning",
+        "description": "Deler 25% av genene med individet - for eksempel besteforelder, tante, onkel, niese, nevø, barnebarn eller halvsøsken.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "Tredjegradsslektning",
+        "description": "Deler 12,5% av genene med individet - for eksempel oldeforelder, grandtante, grandonkel, fetter, kusine, barn av nieser og nevøer og barnebarns barn (oldebarn).",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Morssiden",
+        "description": "Er beslektet gjennom individets mor.",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Farssiden",
+        "description": "Er beslektet gjennom individets far.",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Genetisk familie",
+        "description": "Alle familiemedlemmer som er genetisk beslektet.",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "Mann",
+        "description": "Familiemedlem som er biologisk mann.",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "Kvinne",
+        "description": "Familiemedlem som er biologisk kvinne.",
+        "adl14_code": "at0044"
+    },
+    "at50": {
+        "text": "Ikke-genetisk familie",
+        "description": "Alle familiemedlemmer som ikke er genetisk beslektet.",
+        "adl14_code": "at0050"
+    },
+    "id52": {
+        "text": "Familieside",
+        "description": "Identifisering av morsside eller farsside i slektskapet.",
+        "comment": "Brukes bare for genetisk beslektede familiemedlemmer.",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "Ubestemt/Intersex/Uspesifisert",
+        "description": "Familiemedlemmer som enten har kjønnskarakteristika fra begge kjønn, eller mangler kjønnskarakteristika regnet som nødvendig for å bli definert som mann eller kvinne.",
+        "adl14_code": "at0052"
+    },
+    "id55": {
+        "text": "Antall familiemedlemmer i gruppen",
+        "description": "Antall familiemedlemmer som passer i dette utvalget.",
+        "comment": "Dette er antall familiemedlemmer som potensielt kan ha blitt rammet OG som også passer den valgte grad av slektskap, relasjonsgruppe, familieside og kjønn. I praksis er dette nevneren for å regne ut andel affiserte familiemedlemmer.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Genetisk predisposisjon?",
+        "description": "Har den identifiserte risikofaktoren, problemet eller diagnosen en genetisk årsak?",
+        "comment": "Valgfritt å registrere som \"Sann\" hvis det finnes en bekreftet genetisk predisposisjon. I mange tilfeller kan man resonnere seg til dette ut fra risikofaktoren, problemet eller diagnosen, og trenger ikke ble registrert eksplisitt.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "Type arvelighet",
+        "description": "Hvordan den identifiserte risikofaktoren, problemet eller diagnosen arves i familien.",
+        "comment": "For eksempel: autosomal dominant, autosmal recessiv, X-bundet dominant, X-bundet recessiv, condominant eller mitokondriell.",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "Relasjonsgruppe",
+        "description": "Relasjonen mellom en gruppe av familiemedlemmer og individet.",
+        "comment": "For eksempel: foreldre, besteforeldre, onkler. Koding av relasjonen med terminologi er foretrukket hvor det er mulig.",
+        "adl14_code": "at0057"
+    },
+    "ac9000": {
+        "text": "Grad av slektskap (synthesised)",
+        "description": "Graden av slektskap mellom individet og et utvalg familiemedlemmer. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Familieside (synthesised)",
+        "description": "Identifisering av morsside eller farsside i slektskapet. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Biologisk kjønn (synthesised)",
+        "description": "Familiemedlemmenes biologiske kjønn. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

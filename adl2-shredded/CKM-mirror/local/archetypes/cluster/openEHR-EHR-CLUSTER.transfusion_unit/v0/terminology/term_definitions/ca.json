@@ -1,0 +1,63 @@
+{
+    "id1": {
+        "text": "Detalls unitat transfusió",
+        "description": "Informació detallada sobre una única unitat de producte sanguini de la transfusió.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Identificador del producte sanguini",
+        "description": "Identificador únic del producte sanguini transfós.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Data/hora inici",
+        "description": "La data i hora en què comença la transfusió de la unitat.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Descripció",
+        "description": "Descripció narrativa sobre la transfusió de l'unitat.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Volum unitat",
+        "description": "Quantitat de producte sanguini contingut a cada unitat.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Detalls addicionals",
+        "description": "Més detalls estructurats de la unitat.",
+        "adl14_code": "at0007"
+    },
+    "id10": {
+        "text": "Durada unitat",
+        "description": "La durada de la transfusió de la unitat.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Data/hora de fi",
+        "description": "La data i hora en què acaba la transfusió de la unitat.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Motiu aturada",
+        "description": "El motiu pel qual es va aturar la transfusió.",
+        "adl14_code": "at0011"
+    },
+    "id15": {
+        "text": "Número seqüencial unitat",
+        "description": "L'ordre de la unitat dins la seqüència d'unitats transfoses.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Reacció adversa",
+        "description": "Informació addicional sobre un esdeveniment de reacció adversa específic causat per l'exposició a una substància específica.",
+        "comment": "Es recomana la utilització del CLUSTER \"Adverse reaction event\".",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Detalls administració",
+        "description": "Informació detallada sobre un esdeveniment d'administració clínica concret, i de la localització corporal on es realitza, amb una finalitat específica en una matèria.",
+        "adl14_code": "at0016"
+    }
+}

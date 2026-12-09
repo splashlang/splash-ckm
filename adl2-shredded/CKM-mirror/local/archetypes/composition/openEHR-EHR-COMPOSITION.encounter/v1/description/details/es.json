@@ -1,0 +1,13 @@
+{
+    "language": "[ISO_639-1::es]",
+    "purpose": "Registrar, a nivel de documento, una única interacción, contacto o evento de cuidado, entre un sujeto de cuidado (paciente) y un proveedor de servicios de salud (profesional médico, de enfermería, etc.). Puede ser una interacción cara a cara o remota.",
+    "use": "Utilícese como un contenedor genérico a nivel de documento para registrar detalles de una única interacción, contacto o evento asistencial entre un sujeto de atención y proveedores de atención clínica.\r\nEl contacto podrá ser presencial, vía telefónica u otro medio electrónico. La modalidad se puede capturar, si es necesario, a través del atributo del modelo de referencia COMPOSITION/modo .\r\n\r\nEl componente principal Secciones/Contenido se ha dejado deliberadamente sin restricciones. Esto permitirá que se complete con cualquier arquetipo de SECTION o ENTRY apropiado para el propósito clínico dentro de una plantilla.\r\n\r\nAunque no tiene restricciones para el contenido clínico, la especificación de COMPOSITION.Encuentro proporciona un valor significativo al permitir la consulta explícita de todos los Encuentros dentro de un registro de paciente.\r\n\r\nEl componente Contexto contiene una SLOT de \"Extensión\" opcional que se puede utilizar en el diseño de plantillas para:\r\n- agregar información contextual opcional, como información del episodio; o\r\n- permitir la armonización o alineación con otros formalismos del modelo como FHIR o CIMI, como la representación explícita de los participantes que normalmente son gestionados por el Modelo de Referencia de openEHR en un arquetipo openEHR.\r\n\r\nEjemplos típicos son una visita clínica, una observación de enfermería o una consulta de telemedicina.",
+    "misuse": "No se debe utilizar para registrar información de un episodio de salud entero.\r\n\r\nNo debe contener información persistente o resúmenes, como lista de problemas o medicación.\r\n\r\nNo se debe utilizar para registrar resultados de laboratorio o imagenología.\r\n\r\nNo debe utilizarse para representar el recurso FHIR del mismo nombre: existe una discrepancia en el alcance y la intención.",
+    "keywords": [
+        "encuentro",
+        "contacto",
+        "visita",
+        "evento de cuidado",
+        "evento asistencial"
+    ]
+}

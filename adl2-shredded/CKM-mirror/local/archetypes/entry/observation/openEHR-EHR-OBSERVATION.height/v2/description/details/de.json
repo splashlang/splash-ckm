@@ -1,0 +1,15 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Darstellung der Körpergröße in einer gestreckten Position, von Scheitel bis Sohle. Dies kann sowohl genau als auch ungefähr erfolgen, und entweder in einer stehenden oder liegenden Position.",
+    "use": "Wird verwendet um die tatsächliche Körpergröße/-länge eines Individuums zu repräsentieren. Eine Aussage über die physische Unvollständigkeit des Körpers kann in den \"Einflussfaktoren\" des Protokoll-Elements dargestellt werden. Dies ist der übliche Archetyp zur Darstellung einer typischen Messung von Körpergröße/-länge, unabhängig von der klinischen Situation.\r\n\r\nDer Archetyp kann auch verwendet werden, um eine geschätzte Größe oder Körperlänge darzustellen, wenn es nicht möglich ist, eine genaue Messung durchzuführen, z.B. das Messen bei einem unkooperativen Kind. Dies wird im Archetyp nicht explizit modelliert, da das openEHR-Referenzmodell Annäherungen für jeden Quantitätsdatentyp zulässt, indem das Attribut Magnitude_status auf den Wert '~' gesetzt wird. Bei der Implementierung könnte beispielsweise eine Anwendungsbenutzeroberfläche es Klinikern ermöglichen, ein entsprechend gekennzeichnetes Kontrollkästchen neben dem Feld \"Größe/Länge\" zu aktivieren, um anzuzeigen, dass die aufgezeichnete Größe eher eine Annäherung als ein tatsächlicher Wert ist.\r\n\r\nIm Allgemeinen werden Längenmessungen für Kinder bis zwei Jahren empfohlen, sowie für Individuen, die nicht stehen können; Größenmessungen für alle anderen. \r\n\r\nVerwenden Sie das Ereignis \"Geburt\", wenn Sie die erste Länge eines Kindes kurz nach der Geburt \"Geburtslänge\" darstellen.\r\n\r\nDer Archetyp wird auch benutzt, um eine Wachstum oder Verlust der Körpergröße/-länge darzustellen. Dies kann z.B. in einem Template modelliert werden, indem \"Beliebiges Ereignis\" auf ein Intervall eingeschränkt wird, mit der zugehörigen mathematischen Funktion \"Erhöhen\" oder \"Verringern\".",
+    "misuse": "*Not to be used to record an adjusted height, a calculation of the full height of a person who for example are missing parts or all of the lower limbs, or has contractures. A calculated height may be based on measurements of other body parts, and an algorithm. Use specific archetypes for this purpose.\r\n\r\nNot to be used to record growth velocity.\r\n\r\nNot to be used to record the length of an object or specific body part. (en)",
+    "keywords": [
+        "Schrumpfung",
+        "erhöhen, ansteigen",
+        "verringern",
+        "Größenverlust",
+        "Größe",
+        "Länge",
+        "Wachstum"
+    ]
+}

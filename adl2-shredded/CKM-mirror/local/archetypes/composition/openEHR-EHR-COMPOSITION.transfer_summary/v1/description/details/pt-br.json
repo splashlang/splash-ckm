@@ -1,0 +1,15 @@
+{
+    "language": "[ISO_639-1::pt-br]",
+    "purpose": "Para compartilhar informação clínica essencial registrada pela organização/provedor de saúde emitente para a organização/provedor que será responsável pela prestação dos cuidados de saúde do indivíduo.",
+    "use": "Usado para fornecer um relatório de sumário clínico sobre um episódio, ou período, de cuidado promovido por uma instituição ou profissional de saúde, para dar suporte à continuidade do cuidado enquanto o indivíduo transita sob os cuidados de outras instituições ou profissionais de saúde, incluindo o retorno às sua comunidade de origem. Esse documento irá tipicamente transmitir informações sobre eventos que ocorreram durante o período do cuidado, diagnósticos, resultados de investigação, gestão na alta e planos para continuidade.\r\nTransmissores típicos deste relatório serão os profissionais de saúde alocados dentro de uma instituição clínica incluindo, mas não limitados a:\r\n\r\n- clínicos que promovem o cuidado durante a internação hospitalar de um paciente;\r\n- clínicos que promovem tratamentos agudos ou avaliações como parte de uma visita de emergência.\r\n\r\nReceptores típicos deste relatório serão profissionais de saúde incluindo, mas não limitados a:\r\n- o clínico geral ou serviço de saúde usualmente procurado pelo indivíduo;\r\n- especialistas, cuidado domiciliar geriátrico ou instituição de reabilitação, bem-estar ou provedor de serviços comunitários; e\r\n- todos os profissionais de saúde que participam do cuidado pós-transferência do indivíduo.\r\n\r\nUm sumário de alta pode ser considerado como um tipo específico de sumário de transferência de cuidado. \r\n\r\nMúltiplos sumários de transferência de cuidado podem ser necessários para acompanhar o indivíduo em qualquer transferência individual, para garantir que o conjunto completo de informações médicas, de enfermagem e outros sejam compartilhadas com os provedores de saúde apropriados.\r\n\r\n",
+    "misuse": "Não deve ser usado para representar dados registrados como parte de um único encontro clínico ou visitas. Use COMPOSITION.encounter para esta finalidade.",
+    "keywords": [
+        "sumário de alta",
+        "comunidade",
+        "transferência",
+        "continuidade",
+        "alta",
+        "sumário",
+        "cuidado"
+    ]
+}

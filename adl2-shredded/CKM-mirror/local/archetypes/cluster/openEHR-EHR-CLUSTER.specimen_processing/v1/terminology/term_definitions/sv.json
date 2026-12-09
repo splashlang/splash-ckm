@@ -1,0 +1,72 @@
+{
+    "id1": {
+        "text": "Provberedning",
+        "description": "Uppgifter om hur ett prov har bearbetats eller beretts.",
+        "adl14_code": "at0000"
+    },
+    "id72": {
+        "text": "Sekvensnummer",
+        "description": "Sekvensnumret i en process med flera steg.",
+        "comment": "Till exempel 2 eller steg 2 av 3. Om processen består av ett enda bearbetningssteg, eller om denna instans ger en översikt över alla processteg, är datafältet överflödigt.",
+        "adl14_code": "at0071"
+    },
+    "id75": {
+        "text": "Metod",
+        "description": "Tekniken eller metoden som används för att bereda provmaterialet. ",
+        "comment": "Exempelvis fixering, inbäddning, snittning, färgning, skanning, centrifugering eller infrysning. Kodning av metoden till en terminologi är att föredra i de fall det är möjligt.",
+        "adl14_code": "at0074"
+    },
+    "id87": {
+        "text": "Bearbetningsaktivitet",
+        "description": "Uppgifter om en enskild aktivitet som utförs i en process med flera steg.",
+        "adl14_code": "at0086"
+    },
+    "id89": {
+        "text": "Utrustningsuppgifter",
+        "description": "Uppgifter om utrustningen som används vid beredning av provmaterial.",
+        "adl14_code": "at0088"
+    },
+    "id90": {
+        "text": "Beskrivning",
+        "description": "Beskrivning av beredningsprocessen. ",
+        "comment": "Exempel: EDTA-plasma centrifugerades, plasman separerades manuellt från cellerna med en enkanalspipett och frystes inom två timmar.",
+        "adl14_code": "at0089"
+    },
+    "id92": {
+        "text": "Tillsats",
+        "description": "Identifiering av ett ämne som används vid beredning av provmaterialet. ",
+        "comment": "Exempelvis formalin för fixering, odlingsmedium för embryon eller buffertlösning. Datafältet kan förekomma flera gånger så att mer än en tillsats kan dokumenteras.",
+        "adl14_code": "at0091"
+    },
+    "id93": {
+        "text": "Uppgifter om beredningsprocessen",
+        "description": "Uppgifter om en enskild aktivitet i en process med flera steg.",
+        "adl14_code": "at0092"
+    },
+    "id94": {
+        "text": "Ytterligare detaljer",
+        "description": "Ytterligare detaljer om beredning av ett provmaterial.",
+        "adl14_code": "at0093"
+    },
+    "id95": {
+        "text": "Processnamn",
+        "description": "Namnet på beredningsprocessen.",
+        "comment": "Exempelvis beredning för mikroskopisk undersökning, beredning av spermier inför IVF-behandling, fixering, dehydrering, paraffininfiltration eller centrifugering.",
+        "adl14_code": "at0094"
+    },
+    "id96": {
+        "text": "Kommentar",
+        "description": "Ytterligare fritext om provmaterialets beredning som inte beskrivs i andra datafält.",
+        "adl14_code": "at0095"
+    },
+    "id97": {
+        "text": "Tidpunkt för start",
+        "description": "Datum och tidpunkt då beredningsprocessen började.",
+        "adl14_code": "at0096"
+    },
+    "id98": {
+        "text": "Tidpunkt för slut",
+        "description": "Datum och tidpunkt då beredningsprocessen avslutades.",
+        "adl14_code": "at0097"
+    }
+}

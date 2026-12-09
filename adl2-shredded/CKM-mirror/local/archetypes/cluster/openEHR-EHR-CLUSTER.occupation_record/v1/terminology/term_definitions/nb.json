@@ -1,0 +1,89 @@
+{
+    "id1": {
+        "text": "Arbeidsforhold/rolle",
+        "description": "En jobb eller rolle individet har, eller har hatt i en spesifisert tidsperiode.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Status lønnet arbeid",
+        "description": "Om individet har lønnet eller ulønnet arbeid.",
+        "comment": "For eksempel: \"Ulønnet\", \"Lønnet\", \"Selvstendig næringsdrivende\" eller \"Frivillig arbeid\". Koding av denne statusen med en terminologi er anbefalt, der det er mulig.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Bransje",
+        "description": "Klassifisering av bransje eller sektor der individet har arbeidsforholdet/rollen.",
+        "comment": "For eksempel: \"Jordbruk, skogbruk og fiske\", \"Varehandel\", \"Bygg- og anleggsvirksomhet\". Koding av \"Bransje\" med en terminologi er anbefalt, der det er mulig.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Organisasjonsdetaljer",
+        "description": "Detaljer om arbeidsgiver eller institusjon/organisasjon.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Tittel/rolle",
+        "description": "Stillingstittel eller betegnelse for dette arbeidsforholdet/rollen/vervet.",
+        "comment": "For eksempel: Administrerende direktør, hjemmeværende eller student. Hver av disse stillingstitlene eller rollene kan omfatte flere arbeidsoppgaver.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Yrkeskategori",
+        "description": "Klassifisering av yrket individet har.",
+        "comment": "Koding med en terminologi er ønskelig om mulig. For eksempel kategorisering i henhold til STYRK-08.\r\nFor eksempel: \"Salgssjef\" eller \"Programvareutvikler\".",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Dato for oppstart",
+        "description": "Datoen arbeidsforholdet/rollen startet.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Dato for opphør",
+        "description": "Datoen arbeidsforholdet/rollen opphørte.",
+        "adl14_code": "at0008"
+    },
+    "id14": {
+        "text": "Heltidsekvivalent",
+        "description": "Arbeidsforholdet/rollens andel eller prosent av en heltidsstilling.",
+        "comment": "Definisjonen av \"heltid\" kan variere mellom ulike yrker. For eksempel \"0,5\", 50 %\" eller \"deltid\". I noen situasjoner kan det være passende å registrere faktisk antall arbeidstimer i elementet \"Antall arbeidstimer\".",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekstkommentar om arbeidsforholdet/rollen som ikke passer i andre felt.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse av arbeidsforholdet/rollen.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere detaljer om arbeidsforholdet/rollen.",
+        "comment": "For eksempel: Forhold på arbeidsplassen eller erfaring fra krigssoner.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Avsatt tid",
+        "description": "Den avtalte tiden som er satt av til å utføre jobben eller rollen per tidsperiode for dette arbeidsforholdet.",
+        "comment": "For eksempel: \"3 dager per uke\", \"10 dager per måned\" eller \"2 timer per dag\".",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Heltid",
+        "description": "Individet bruker lik eller lengre tid på jobben/rollen enn definisjonen av full stilling i lov- eller avtaleverk (tariffavtale).",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Deltid",
+        "description": "Individet bruker kortere tid på jobben/rollen enn definisjonen av full stilling i lov- eller avtaleverk (tariffavtale).",
+        "adl14_code": "at0021"
+    },
+    "ac9000": {
+        "text": "Heltidsekvivalent (synthesised)",
+        "description": "Arbeidsforholdet/rollens andel eller prosent av en heltidsstilling. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

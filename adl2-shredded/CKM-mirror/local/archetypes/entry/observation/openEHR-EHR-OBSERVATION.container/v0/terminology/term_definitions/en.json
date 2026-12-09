@@ -1,0 +1,17 @@
+{
+    "id1": {
+        "text": "Container",
+        "description": "Generic archetype to contain existing CLUSTER archetypes which need to be represented as standalone data.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Detail",
+        "description": "Clinical details held within CLUSTER archetypes.",
+        "adl14_code": "at0004"
+    }
+}

@@ -1,0 +1,334 @@
+{
+    "id1": {
+        "text": "Problem/Diagnosis qualifier",
+        "description": "Contextual or temporal qualifier for a specified problem or diagnosis.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Episodicity",
+        "description": "Category of this episode for the identified problem/diagnosis.",
+        "comment": "For example: 'New' will enable clinicians to distinguish a new, acute episode of otitis media that may have arisen soon after a previous diagnosis, to distinguish it from an unresolved or 'Ongoing' diagnosis of chronic otitis media. Treatment of recurring, new and acute, episodes of a condition may differ significantly from the same condition that is not resolving or responding to treatment. In many situations the clinician will not be able to tell, and so indeterminate may be appropriate.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Active/Inactive?",
+        "description": "Category that supports division of problems and diagnoses into Active or Inactive problem lists.",
+        "comment": "The Active/Inactive and Current/Past data elements have similar clinical impact but represent slightly different semantics. Both are actively used in different clinical settings, but usually not together. If a Current/Past qualifier is recorded, then this data element is likely to be redundant. An exception where a condition can be current but inactive is asthma that is not causing acute symptoms.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Diagnostic status",
+        "description": "Stage or phase of diagnostic process.",
+        "comment": "The status is usually determined by a combination of the timing of diagnosis plus level of clinical certainty resulting from diagnostic tests and clinical evidence available. This data element and 'Diagnostic certainty' in EVALUATION.problem_diagnosis are two important axes of the diagnostic process, and valid combinations will need to be presented by software that exposes both data elements, so it is not possible for users to select conflicting combinations. \r\nPreliminary or working diagnoses are intended to represent the single most likely choice out of all differential diagnosis options.",
+        "adl14_code": "at0004"
+    },
+    "at16": {
+        "text": "Preliminary",
+        "description": "The initial diagnosis made, usually associated with a low level of clinical certainty. It may change as test results or advice become available.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Working",
+        "description": "Interim diagnosis, based on a reasonable amount of clinical certainty but pending further test results or clinical advice. It may still change as test results or advice become available.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Established",
+        "description": "Final substantiated diagnosis, based on a high level of clinical certainty, which may include clinical evidence from test results. It is not expected to change.",
+        "adl14_code": "at0018"
+    },
+    "at26": {
+        "text": "Active",
+        "description": "The problem or diagnosis is currently active and clinically relevant.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Inactive",
+        "description": "The problem or diagnosis is not completely resolved but is inactive or felt less relevant to the current clinical context.",
+        "adl14_code": "at0027"
+    },
+    "at34": {
+        "text": "New",
+        "description": "A new occurrence of either a new or existing problem or diagnosis. A flag for 'First occurrence' can be recorded separately to distinguish the first from other occurrences.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Ongoing",
+        "description": "The issue, problem or diagnosis continues, without new, acute episodes occurring.",
+        "adl14_code": "at0035"
+    },
+    "id61": {
+        "text": "Current/Past?",
+        "description": "Category that supports division of problems and diagnoses into Current or Past problem lists.",
+        "comment": "The Current/Past and Active/Inactive data elements have similar clinical impact but represent slightly different semantics. Both are actively used in different clinical settings, but usually not together. If an Active/Inactive qualifier is recorded, then this data element is likely to be redundant. An exception where a condition can be current but inactive is asthma that is not causing acute symptoms.",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Past",
+        "description": "An issue which ocurred in the past.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Current",
+        "description": "An issue occuring at present.",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "Diagnostic category",
+        "description": "Category of the problem or diagnosis within a specified episode of care and/or local care context.",
+        "comment": "This data element contains a value set commonly used in diagnostic categorisation. In episodic care contexts (commonly secondary care) it is common to categorise/organise diagnoses according to their relationship to the principal diagnosis being addressed during that episode of care. These categories may also be used for clinical coding, reporting and billing purposes. In some countries the diagnostic category may be known as a DRG.\r\n In addition, the free text choice permits use of other local value sets, as required.",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Principal diagnosis",
+        "description": "The diagnosis determined to be the primary reason for an episode of admitted patient care, an episode of residential care or an attendance at the health care establishment.",
+        "adl14_code": "at0064"
+    },
+    "at66": {
+        "text": "Secondary diagnosis",
+        "description": "A problem or diagnosis that occurs at the same time as the primary problem or diagnosis. May also be known as a comorbid condition.",
+        "adl14_code": "at0066"
+    },
+    "at70": {
+        "text": "Indeterminate",
+        "description": "It is not possible to determine if this occurrence of the problem or diagnosis is new or ongoing.",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Occurrence",
+        "description": "Category of the occurrence for this problem or diagnosis.",
+        "comment": "This data element can be an additional qualifier to the 'New' value in the 'Episodicity' value set, that is a condition such as asthma can have recurring new episodes that have periods of resolution in between. However it can be important to identify the first ever episode of asthma from all of the other episodes.",
+        "adl14_code": "at0071"
+    },
+    "id74": {
+        "text": "Admission diagnosis?",
+        "description": "Was the problem or diagnosis present at admission?",
+        "comment": "Record as True or 'Yes' if the problem or diagnosis was present on admission. This data element is a requirement from DRG reporting in some countries.",
+        "adl14_code": "at0073"
+    },
+    "at76": {
+        "text": "Complication",
+        "description": "An unfavorable evolution of a problem or diagnosis.",
+        "adl14_code": "at0076"
+    },
+    "id78": {
+        "text": "Course label",
+        "description": "Category reflecting the speed of onset and/or duration and persistence of the problem or diagnosis.",
+        "comment": "Definitions of acute vs chronic will differ for each diagnosis.",
+        "adl14_code": "at0077"
+    },
+    "at79": {
+        "text": "Chronic",
+        "description": "A problem or diagnosis with persistent or long-lasting effects, or that evolves over time.",
+        "adl14_code": "at0079"
+    },
+    "at81": {
+        "text": "Acute",
+        "description": "A problem or diagnosis with a rapid onset, a short course, or both.",
+        "adl14_code": "at0081"
+    },
+    "id84": {
+        "text": "Resolution phase",
+        "description": "Phase of healing for an acute problem or diagnosis.",
+        "comment": "For example: tracking the progress of resolution of a middle ear infection.",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Resolved",
+        "description": "Problem or diagnosis has completed the normal phases of restoration or healing and can be considered resolved.",
+        "adl14_code": "at0084"
+    },
+    "at85": {
+        "text": "Resolving",
+        "description": "Problem or diagnosis is progressing satisfactorily through the normal stages of restoration or healing towards resolution.",
+        "adl14_code": "at0085"
+    },
+    "at86": {
+        "text": "Not resolving",
+        "description": "Problem or diagnosis is not progressing satisfactorily through the normal stages of restoration or healing towards resolution.",
+        "adl14_code": "at0086"
+    },
+    "at87": {
+        "text": "Indeterminate",
+        "description": "It is not possible to determine the resolution or healing status of the problem or diagnosis.",
+        "adl14_code": "at0087"
+    },
+    "at88": {
+        "text": "Refuted",
+        "description": "The previously recorded diagnosis has been clinically reassessed or disproved with a high level of clinical certainty. This status is used to correct an error in the health record.",
+        "adl14_code": "at0088"
+    },
+    "id90": {
+        "text": "Remission status",
+        "description": "Status of the remission of an incurable diagnosis.",
+        "comment": "For example: the status of a cancer or haematological diagnosis.",
+        "adl14_code": "at0089"
+    },
+    "at90": {
+        "text": "In remission",
+        "description": "No ongoing signs or symptoms of the disease have been identified.",
+        "adl14_code": "at0090"
+    },
+    "at92": {
+        "text": "Not in remission",
+        "description": "No diminution of the signs or symptoms of the disease have been identified.",
+        "adl14_code": "at0092"
+    },
+    "at93": {
+        "text": "Indeterminate",
+        "description": "It is not possible to determine if there have been diminution of the signs or symptoms of the disease have been identified.",
+        "adl14_code": "at0093"
+    },
+    "at94": {
+        "text": "Acute-on-chronic",
+        "description": "A problem or diagnosis with an acute exacerbation of a chronic condition.",
+        "adl14_code": "at0094"
+    },
+    "at95": {
+        "text": "First occurrence",
+        "description": "This is the first ever occurrence of this problem or diagnosis.",
+        "adl14_code": "at0095"
+    },
+    "at96": {
+        "text": "Recurrence",
+        "description": "New occurrence of the same problem or diagnosis after a previous episode was resolved.",
+        "adl14_code": "at0096"
+    },
+    "at97": {
+        "text": "Relapsed",
+        "description": "Problem or diagnosis has deteriorated after a period of temporary improvement.",
+        "adl14_code": "at0097"
+    },
+    "id99": {
+        "text": "Level of control",
+        "description": "Category of the level of control of the problem or diagnosis by the current management.",
+        "adl14_code": "at0098"
+    },
+    "at99": {
+        "text": "Controlled",
+        "description": "The problem or diagnosis is controlled by current management.",
+        "adl14_code": "at0099"
+    },
+    "at100": {
+        "text": "Indeterminate",
+        "description": "It is not possible to determine if the problem or diagnosis is controlled by current management.",
+        "adl14_code": "at0100"
+    },
+    "at101": {
+        "text": "Not controlled",
+        "description": "The problem or diagnosis is not controlled by current management.",
+        "adl14_code": "at0101"
+    },
+    "id103": {
+        "text": "Progression",
+        "description": "Category of the progression through the course of a chronic problem or diagnosis.",
+        "adl14_code": "at0102"
+    },
+    "at103": {
+        "text": "Improving",
+        "description": "The problem or diagnosis is improving.",
+        "adl14_code": "at0103"
+    },
+    "at104": {
+        "text": "Stable",
+        "description": "The problem or diagnosis is unchanged.",
+        "adl14_code": "at0104"
+    },
+    "at105": {
+        "text": "Worsening",
+        "description": "The problem or diagnosis is worsening.",
+        "adl14_code": "at0105"
+    },
+    "at106": {
+        "text": "Indeterminate",
+        "description": "It is not possible to determine the progression of the problem or diagnosis.",
+        "adl14_code": "at0106"
+    },
+    "id108": {
+        "text": "Reason for an ongoing episode",
+        "description": "Reason for a problem or diagnosis not resolving as expected.",
+        "comment": "For example: incomplete or failed treatment.",
+        "adl14_code": "at0107"
+    },
+    "at108": {
+        "text": "Yes",
+        "description": "",
+        "adl14_code": "at0108"
+    },
+    "at109": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0109"
+    },
+    "id111": {
+        "text": "Comment",
+        "description": "Additional narrative about the Problem/Diagnosis qualifier values, not captured in other fields.",
+        "adl14_code": "at0110"
+    },
+    "id112": {
+        "text": "Disorder category",
+        "description": "A high‑level grouping of the problem or diagnosis.",
+        "comment": "For example: 'Cancer', 'Mental health and/or addiction', 'Infectious disease', 'Rare disease'. \r\nCoding with a terminology is preferred, where possible.",
+        "adl14_code": "at0111"
+    },
+    "ac9000": {
+        "text": "Diagnostic status (synthesised)",
+        "description": "Stage or phase of diagnostic process. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Current/Past? (synthesised)",
+        "description": "Category that supports division of problems and diagnoses into Current or Past problem lists. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Active/Inactive? (synthesised)",
+        "description": "Category that supports division of problems and diagnoses into Active or Inactive problem lists. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Level of control (synthesised)",
+        "description": "Category of the level of control of the problem or diagnosis by the current management. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Progression (synthesised)",
+        "description": "Category of the progression through the course of a chronic problem or diagnosis. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "Resolution phase (synthesised)",
+        "description": "Phase of healing for an acute problem or diagnosis. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "Remission status (synthesised)",
+        "description": "Status of the remission of an incurable diagnosis. (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "ac9007": {
+        "text": "Episodicity (synthesised)",
+        "description": "Category of this episode for the identified problem/diagnosis. (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "Occurrence (synthesised)",
+        "description": "Category of the occurrence for this problem or diagnosis. (synthesised)",
+        "adl14_code": "ac9008"
+    },
+    "ac9009": {
+        "text": "Course label (synthesised)",
+        "description": "Category reflecting the speed of onset and/or duration and persistence of the problem or diagnosis. (synthesised)",
+        "adl14_code": "ac9009"
+    },
+    "ac9010": {
+        "text": "Diagnostic category (synthesised)",
+        "description": "Category of the problem or diagnosis within a specified episode of care and/or local care context. (synthesised)",
+        "adl14_code": "ac9010"
+    },
+    "ac9011": {
+        "text": "Admission diagnosis? (synthesised)",
+        "description": "Was the problem or diagnosis present at admission? (synthesised)",
+        "adl14_code": "ac9011"
+    }
+}

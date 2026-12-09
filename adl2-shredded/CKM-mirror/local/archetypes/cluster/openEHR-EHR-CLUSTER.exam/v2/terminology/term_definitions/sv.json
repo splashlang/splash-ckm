@@ -1,0 +1,56 @@
+{
+    "id1": {
+        "text": "*Physical examination findings (en)",
+        "description": "Observerade fynd vid fysisk undersökning av system i kroppen, eller av anatomisk struktur",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "System eller struktur som undersökts",
+        "description": "Identifiering av systemet eller strukturen som undersökts.",
+        "comment": "Om möjligt, koda systemet eller strukturen med hjälp av ett terminologisystem.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Klinisk beskrivning",
+        "description": "En övergripande beskrivning av fynden från den fysiska undersökningen. ",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Fynd vid undersökning",
+        "description": "Strukturerade detaljer om fynd vid den fysiska undersökningen.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Multimedia-representation",
+        "description": "Digital bild, video eller diagram som återger fynd från undersökningen.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Klinisk tolkning",
+        "description": "Ord, fras eller kort beskrivning av fyndens kliniska betydelse.",
+        "comment": "*For example: 'No abnormality detected' or 'Moderate inflammation present'. Coding of the 'Clinical interpretation' with a terminology is preferred, where possible. (en)",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Kommentar",
+        "description": "Kommentarer avseende undersökningsfynd som inte beskrivs i övriga fält.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Undersökning ej genomförd",
+        "description": "Detaljerad beskrivning om att undersökningen inte genomfördes.",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "Strukturerad anatomisk plats",
+        "description": "Strukturerad beskrivning av den anatomiska platsen som undersökts.",
+        "comment": "Om den anatomiska platsen kan identifieras helt via dataelementet \"System eller struktur som undersökts\" så blir denna del redundant.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Anatomisk plats",
+        "description": "*Identification of the area of the body under examination. (en)",
+        "comment": "*For example examination of a specific area of skin. If the body site has been fully identified in the 'System or structure examined' data element, this data element becomes redundant. (en)",
+        "adl14_code": "at0012"
+    }
+}

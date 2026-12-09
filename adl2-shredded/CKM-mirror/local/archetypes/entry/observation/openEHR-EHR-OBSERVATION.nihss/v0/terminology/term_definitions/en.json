@@ -1,0 +1,474 @@
+{
+    "id1": {
+        "text": "NIHSS",
+        "description": "15-item neurologic examination stroke scale that provides a quantitative measure of stroke-related neurological deficit.",
+        "comment": "NIHSS - National Institutes of Health Stroke Scale.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Baseline",
+        "description": "Baseline assessment.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "LOC responsiveness",
+        "description": "Level of Consciousness",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Alert; keenly responsive.",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Not Alert; but arousable by minor stimulation to obey, answer, or respond.",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Not Alert; requires repeated stimulation to attend, or is obtunded and requires strong or painful",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Responds only with reflex motor or autonomic effects, or totally unresponsive, flaccid, and areflexic.",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "LOC questions",
+        "description": "Level of Consciousness",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Answers both questions correctly.",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Answers one question correctly.",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Answers neither question correctly.",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "LOC commands",
+        "description": "Level of Consciousness",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Performs both tasks correctly.",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Performs one task correctly.",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Performs neither task correctly.",
+        "description": "",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Best Gaze",
+        "description": "",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Normal.",
+        "description": "",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Partial gaze palsy; gaze is abnormal in one or both eyes, but forced deviation or total gaze paresis is not present.",
+        "description": "",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Forced deviation, or total gaze paresis is not overcome by the oculocephalic maneuver.",
+        "description": "",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Visual",
+        "description": "",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "No visual loss.",
+        "description": "",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Partial hemianopia.",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Complete hemianopia.",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Bilateral hemianopia (blind including cortical blindness).",
+        "description": "",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Facial palsy",
+        "description": "",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Normal symmetrical movements.",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Minor paralysis (flattened nasolabial fold, asymmetry on smiling).",
+        "description": "",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Partial paralysis (total or near-total paralysis of lower face).",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Complete paralysis of one or both sides (absence of facial movement in the upper and lower face).",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "id68": {
+        "text": "Sensory",
+        "description": "",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "Normal; no sensory loss.",
+        "description": "",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Mild-to-moderate sensory loss; patient feels pinprick is less sharp or is dull on the affected side; or  there is a loss of superficial pain with pinprick, but patient is aware of being touched.",
+        "description": "",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "Severe or total sensory loss; patient is not aware of being touched in the face, arm, and leg.",
+        "description": "",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Best Language",
+        "description": "",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "No aphasia; normal.",
+        "description": "",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "Mild-to-moderate aphasia; some obvious loss of fluency or facility of comprehension, without  significant limitation on ideas expressed or form of expression. Reduction of speech and/or  comprehension, however, makes conversation about provided materials difficult or impossible. For  example, in conversation about provided materials, examiner can identify picture or naming card  content from patient’s response.",
+        "description": "",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "Severe aphasia; all communication is through fragmentary expression; great need for inference, questioning, and guessing by the listener. Range of information that can be exchanged is limited; listener carries burden of communication. Examiner cannot identify materials provided from patient response.",
+        "description": "",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "Mute, global aphasia; no usable speech or auditory comprehension.",
+        "description": "",
+        "adl14_code": "at0075"
+    },
+    "id83": {
+        "text": "Extinction and inattention",
+        "description": "",
+        "adl14_code": "at0082"
+    },
+    "at83": {
+        "text": "No abnormality.",
+        "description": "",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Visual, tactile, auditory, spatial, or personal inattention, or extinction to bilateral simultaneous stimulation in one of the sensory modalities.",
+        "description": "",
+        "adl14_code": "at0084"
+    },
+    "at85": {
+        "text": "Profound hemi-inattention or extinction to more than one modality; does not recognize own hand or orients to only one side of space.",
+        "description": "",
+        "adl14_code": "at0085"
+    },
+    "id87": {
+        "text": "Total score",
+        "description": "The total score is the arithmetic sum of all 15 responses, excluding any untestable responses.",
+        "adl14_code": "at0086"
+    },
+    "id32": {
+        "text": "Motor - left arm",
+        "description": "Observation of left arm motor function.",
+        "comment": "Only in the case of amputation or joint fusion at the shoulder, the examiner should record the score as 'Untestable' and record the reason in the 'Reason left arm untestable' data element. \r\nImplementation note: Although the 'Untestable' value is included in the ordinal to allow its inclusion in the user interface dropdown menu, NIHSS does not assign a numerical score for the 'Untestable' option in the total NIHSS score.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "No drift; limb holds 90 (or 45) degrees for full 10 seconds.",
+        "description": "",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Drift; limb holds 90 (or 45) degrees, but drifts down before full 10 seconds; does not hit bed or other support.",
+        "description": "",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Some effort against gravity; limb cannot get to or maintain (if cued) 90 (or 45) degrees, drifts down  to bed, but has some effort against gravity.",
+        "description": "",
+        "adl14_code": "at0034"
+    },
+    "at124": {
+        "text": "No effort against gravity; limb falls.",
+        "description": "",
+        "adl14_code": "at0124"
+    },
+    "at35": {
+        "text": "No movement.",
+        "description": "",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Untestable: Amputation or joint fusion.",
+        "description": "",
+        "adl14_code": "at0036"
+    },
+    "id39": {
+        "text": "Motor - right arm",
+        "description": "Observation of right arm motor function.",
+        "comment": "Only in the case of amputation or joint fusion at the shoulder, the examiner should record the score as 'Untestable' and record the reason in the 'Reason right arm untestable' data element. \r\nImplementation note: Although the 'Untestable' value is included in the ordinal to allow its inclusion in the user interface dropdown menu, NIHSS does not assign a numerical score for the 'Untestable' option in the total NIHSS score.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "No drift; limb holds 90 (or 45) degrees for full 10 seconds.",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Drift; limb holds 90 (or 45) degrees, but drifts down before full 10 seconds; does not hit bed or other support.",
+        "description": "",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Some effort against gravity; limb cannot get to or maintain (if cued) 90 (or 45) degrees, drifts down  to bed, but has some effort against gravity.",
+        "description": "",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "No effort against gravity; limb falls.",
+        "description": "",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "No movement.",
+        "description": "",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "Untestable: Amputation or joint fusion.",
+        "description": "",
+        "adl14_code": "at0044"
+    },
+    "id47": {
+        "text": "Motor - left leg",
+        "description": "Observation of left leg motor function.",
+        "comment": "Only in the case of amputation or joint fusion at the hip, the examiner should record the score as 'Untestable' and record the reason in the 'Reason left leg untestable' data element. \r\nImplementation note: Although the 'Untestable' value is included in the ordinal to allow its inclusion in the user interface dropdown menu, NIHSS does not assign a numerical score for the 'Untestable' option in the total NIHSS score.",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "No drift; leg holds 30-degree position for full 5 seconds.",
+        "description": "",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Drift; leg falls by the end of the 5-second period but does not hit the bed.",
+        "description": "",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Some effort against gravity; leg falls to bed by 5 seconds but has some effort against gravity.",
+        "description": "",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "No effort against gravity; leg falls to bed immediately.",
+        "description": "",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "No movement.",
+        "description": "",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "Untestable: Amputation or joint fusion.",
+        "description": "",
+        "adl14_code": "at0052"
+    },
+    "id142": {
+        "text": "Motor - right leg",
+        "description": "Observation of right leg motor function.",
+        "comment": "Only in the case of amputation or joint fusion at the hip, the examiner should record the score as 'Untestable' and record the reason in the 'Reason right leg untestable' data element.\r\nImplementation note: Although the 'Untestable' value is included in the ordinal to allow its inclusion in the user interface dropdown menu, NIHSS does not assign a numerical score for the 'Untestable' option in the total NIHSS score.",
+        "adl14_code": "at0141"
+    },
+    "at54": {
+        "text": "No drift; leg holds 30-degree position for full 5 seconds.",
+        "description": "",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Drift; leg falls by the end of the 5-second period but does not hit the bed.",
+        "description": "",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Some effort against gravity; leg falls to bed by 5 seconds but has some effort against gravity.",
+        "description": "",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "No effort against gravity; leg falls to bed immediately.",
+        "description": "",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "No movement.",
+        "description": "",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Untestable: Amputation or joint fusion.",
+        "description": "",
+        "adl14_code": "at0059"
+    },
+    "id62": {
+        "text": "Limb ataxia",
+        "description": "",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Absent",
+        "description": "",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Present in one limb",
+        "description": "",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Present in two limbs",
+        "description": "",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Untestable: Amputation or joint fusion, explain:",
+        "description": "",
+        "adl14_code": "at0065"
+    },
+    "id77": {
+        "text": "Dysarthria",
+        "description": "",
+        "comment": "Only if the patient is intubated or has other physical barriers to producing speech, the examiner should record the score as 'Untestable' and record the reason in the 'Reason speech untestable' data element. \r\nImplementation note: Although the 'Untestable' value is included in the ordinal to allow its inclusion in the user interface dropdown menu, NIHSS does not assign a numerical score for the 'Untestable' option in the total NIHSS score.",
+        "adl14_code": "at0076"
+    },
+    "at77": {
+        "text": "Normal",
+        "description": "",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "Mild-to-moderate dysarthria; patient slurs at least some words and, at worst, can be understood with some difficulty.",
+        "description": "",
+        "adl14_code": "at0078"
+    },
+    "at79": {
+        "text": "Severe dysarthria; patient’s speech is so slurred as to be unintelligible in the absence of or out of proportion to any dysphasia, or is mute/anarthric.",
+        "description": "",
+        "adl14_code": "at0079"
+    },
+    "id88": {
+        "text": "2 hours post treatment",
+        "description": "Assessment carried out 2 hours post treatment.",
+        "adl14_code": "at0087"
+    },
+    "id89": {
+        "text": "24 hours post symptom onset",
+        "description": "Assessment carried out 24 hours post onset of symptoms (with tolerance of +-20 minutes).",
+        "adl14_code": "at0088"
+    },
+    "id90": {
+        "text": "7–10 days",
+        "description": "Assessment carried out 7-10 days after stroke.",
+        "adl14_code": "at0089"
+    },
+    "id91": {
+        "text": "3 months",
+        "description": "Assessment carried out 3 months after stroke.",
+        "adl14_code": "at0090"
+    },
+    "id92": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0091"
+    },
+    "id38": {
+        "text": "Reason left arm untestable",
+        "description": "Amputation or joint fusion, explain:",
+        "adl14_code": "at0037"
+    },
+    "id46": {
+        "text": "Reason right arm untestable",
+        "description": "Amputation or joint fusion, explain:",
+        "adl14_code": "at0045"
+    },
+    "id54": {
+        "text": "Reason left leg untestable",
+        "description": "Amputation or joint fusion, explain:",
+        "adl14_code": "at0053"
+    },
+    "id61": {
+        "text": "Reason right leg untestable",
+        "description": "Amputation or joint fusion, explain:",
+        "adl14_code": "at0060"
+    },
+    "id67": {
+        "text": "Reason limb ataxia untestable",
+        "description": "Untestable: Amputation or joint fusion, explain:",
+        "adl14_code": "at0066"
+    },
+    "id82": {
+        "text": "Reason speech untestable",
+        "description": "Intubated or other physical barrier, explain:",
+        "adl14_code": "at0081"
+    },
+    "at80": {
+        "text": "Untestable: Intubated or other physical barrier.",
+        "description": "",
+        "adl14_code": "at0080"
+    },
+    "id94": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0093"
+    }
+}

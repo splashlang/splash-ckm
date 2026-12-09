@@ -1,0 +1,20 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Darstellung von Details zu einem Behälter, in dem eine Probe für eine Laboruntersuchung gehalten, transportiert und/oder aufbewahrt wird.",
+    "use": "Zur Darstellung von Details zu einem Behälter, in dem eine Probe für eine Laboruntersuchung gehalten, transportiert und/oder aufbewahrt wird.\r\n\t\r\nDieser Archetyp wurde für die Verwendung in OBSERVATION.laboratory test_result, CLUSTER.specimen, CLUSTER.biobank_storage, CLUSTER.biospecimen_summary und anderen klinisch geeigneten Archetypen entwickelt. Üblicherweise werden CLUSTER.specimen und CLUSTER.specimen_container als Paar verwendet, wobei die Reihenfolge der Verschachtelung je nach Anwendungsfall variiert.\r\nZum Beispiel:\r\n- Der „Probenbehälter“ kann innerhalb von „Probe“ verschachtelt werden; zum Beispiel, wenn eine venöse Blutprobe in zwei Röhrchen aufgeteilt wird oder ein ganzer Dickdarm in drei Behälter aufgeteilt wird.\r\n- Die \"Probe\" kann innerhalb des \"Probenbehälters\" verschachtelt werden; zum Beispiel, wenn ein Eimer Formalin einen Abschnitt des Dickdarms und ein Mastdarm enthält oder ein Behälter fünf einzeln markierte Muttermale enthält.",
+    "keywords": [
+        "Probe",
+        "Labor",
+        "Laboratorium",
+        "Pathologie",
+        "Transportmedium",
+        "Tupfer",
+        "Röhrchen",
+        "Flasche",
+        "Vakuumröhrchen",
+        "Objektträger",
+        "Zusatzstoff",
+        "Substanz",
+        "Additiv"
+    ]
+}

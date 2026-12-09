@@ -1,0 +1,118 @@
+{
+    "id1": {
+        "text": "Pulsoxymetrie",
+        "description": "Blutsauerstoff und verwandte Messungen, die mittels Pulsoxymetrie oder Puls-CO-Oximetrie gemessen wurden.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beliebiges Ereignis",
+        "description": "Standardwert, ein undefinierter/s Zeitpunkt oder Intervallereignis, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id7": {
+        "text": "SpO₂",
+        "description": "Die Sättigung des Sauerstoffs im peripheren Blut, mittels Pulsoxymetrie gemessen.",
+        "comment": "SpO₂ ist definiert als der prozentuale Anteil von Oxyhämoglobin (HbO₂) an der Gesamtkonzentration von Hämoglobin (HbO₂ + Deoxyhämoglobin) im peripheren Blut.",
+        "adl14_code": "at0006"
+    },
+    "id10": {
+        "text": "Sensor Stelle",
+        "description": "Die Stelle des Messsensors.",
+        "comment": "Zum Beispiel: Rechter Zeigefinger, linkes Ohrläppchen. Eine Kodierung mit einer Terminologie wird, wenn möglich, bevorzugt.",
+        "adl14_code": "at0009"
+    },
+    "id16": {
+        "text": "Eingeatmeter Sauerstoff",
+        "description": "Details über die Sauerstoffmenge, die dem Probanden zum Zeitpunkt der Beobachtung zur Verfügung steht.",
+        "comment": "Angenommene Werte von 21% Sauerstoffkonzentration, Fi0₂ von 0,21 und Sauerstoffdurchflussrate von 0 l/min oder 0 ml/min.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Einflussfaktoren",
+        "description": "Kommentar und Aufzeichung anderer Faktoren die ggf. die Interpretation der Beobachtung beeinflussen können\r\n\r\n",
+        "comment": "Zum Beispiel Bewegung, Schmerzen, schlechte Durchblutung, Säuglingsernährung, periphere Unterkühlung, Sedierung.\r\n",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Oxymetrie Gerät",
+        "description": "Details über das verwendeten nicht-invasiven Oximetriegeräte.",
+        "adl14_code": "at0018"
+    },
+    "id35": {
+        "text": "Anstrengung",
+        "description": "Details über physische Aktivitäten zur Zeit der Messung.",
+        "adl14_code": "at0034"
+    },
+    "id37": {
+        "text": "Kommentar",
+        "description": "Ein Kommentar über das Ergebnis der Pulsoximetrie.",
+        "adl14_code": "at0036"
+    },
+    "id45": {
+        "text": "SpOC",
+        "description": "Der Sauerstoffgehalt des peripheren Blutes, auf der Grundlage der Pulsoxymetrie und der Puls-CO-Oximetrie berechnet.",
+        "adl14_code": "at0044"
+    },
+    "id46": {
+        "text": "SpCO",
+        "description": "Die Sättigung des Carboxyhämoglobins im peripheren Blut, mittels Puls-CO-Oximetrie gemessen.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "SpMet",
+        "description": "Die Sättigung des Methämoglobins im peripheren Blut, mittels Puls-CO-Oximetrie gemessen.",
+        "adl14_code": "at0046"
+    },
+    "id55": {
+        "text": "Wellenform",
+        "description": "Eine mittels Oximetermessung verbundene Wellenformmessung.",
+        "adl14_code": "at0054"
+    },
+    "id59": {
+        "text": "Interpretation",
+        "description": "Ein einzelnes Wort, eine Phrase oder eine kurze Beschreibung, welches die klinische Bedeutung und Signifikanz der Messung darstellt.",
+        "comment": "Eine Kodierung mit einer Terminologie wird, wenn möglich, bevorzugt. Zum Beispiel: normale Sauerstoffsättigung oder Hypoxämie.",
+        "adl14_code": "at0058"
+    },
+    "id60": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Information, die für die Erfassung des lokalen Kontexts oder für die Anpassung an andere Referenzmodelle/Formalismen benötigt wird.\r\n",
+        "comment": "Zum Beispiel: Informationen bzgl. der lokalen Krankenhausabteilung oder zusätzliche Metadata zur Anpassung an entsprechende FHIR oder CIMI Gegenstücke.",
+        "adl14_code": "at0059"
+    },
+    "id61": {
+        "text": "Multimedia-Bild",
+        "description": "Details einer Reihe von Oximetrie-Messwerten, die keine Wellenformen sind, ausgedrückt als Multimediabild oder Bilderserie. Wellenformen sollten unter der Verwendung des Wellenform Slots und des zugehörigen Cluster-Archetyps dargestellt werden.",
+        "adl14_code": "at0060"
+    },
+    "id62": {
+        "text": "prä/postduktal",
+        "description": "Stelle des Sensors bezogen zum Ductus arteriosus bei Neugeborenen, um zu bestimmen, ob die Blutversorgung der Extremität der Sensorstelle prä- oder postduktal ist, wenn es sich um einen patentierten Ductus arteriosus handelt.\r\n",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Präduktal",
+        "description": "Die Senorstelle ist präduktal.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Postductal",
+        "description": "Die Senorstelle ist postductal.",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Unbestimmt",
+        "description": "Kann nicht beurteilen, ob die Sensorstelle prä- oder postductal ist.",
+        "adl14_code": "at0064"
+    },
+    "at9000": {
+        "text": "* Concentration (en)",
+        "description": "* Concentration (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "prä/postduktal (synthesised)",
+        "description": "Stelle des Sensors bezogen zum Ductus arteriosus bei Neugeborenen, um zu bestimmen, ob die Blutversorgung der Extremität der Sensorstelle prä- oder postduktal ist, wenn es sich um einen patentierten Ductus arteriosus handelt.\r\n (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

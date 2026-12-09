@@ -1,0 +1,339 @@
+{
+    "id1": {
+        "text": "혈압",
+        "description": "체순환에서 동맥압을 대신하는 동맥혈압의 국소 측정. 보통은 '혈압'이라는 용어의 사용은 상완에서 상완동맥의 측정을 의미함.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "*history(en)",
+        "description": "*History Structural node.(en)",
+        "adl14_code": "at0001"
+    },
+    "id5": {
+        "text": "수축기",
+        "description": "최대 체동맥 혈압 - 심장 싸이클의 수축기에서 측정.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "이완기",
+        "description": "최소 체동맥 혈압 - 심장 싸이클의 이완기에서 측정됨.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "자세",
+        "description": "측정 시에 대상의 자세",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "*Tree(en)",
+        "description": "*List structure.(en)",
+        "adl14_code": "at0011"
+    },
+    "id14": {
+        "text": "Cuff 크기",
+        "description": "혈압 측정을 위해 사용되는 cuff의 크기.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "*Location of measurement(en)",
+        "description": "*Simple body site where blood pressure was measured.(en)",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "성인 허벅지",
+        "description": "성인 허벅지을 위한 cuff - bladder가 약 20cm x 42cm.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "*큰 성인(ko)",
+        "description": "*큰 팔을 가진 성인을 위한 cuff - bladder가 약 16cm x 38cm.(ko)",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "*성인(ko)",
+        "description": "*성인을 위한 표준인 cuff - bladder가 약 13cm x 30cm.(ko)",
+        "adl14_code": "at0017"
+    },
+    "at25": {
+        "text": "*우측 팔(ko)",
+        "description": "*사람의 우측 팔.(ko)",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "*좌측 팔(ko)",
+        "description": "*사람의 좌측 팔.(ko)",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "*우측 허벅지(ko)",
+        "description": "*사람의 우측 허벅지.(ko)",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "*좌측 허벅지(ko)",
+        "description": "*사람의 좌측 허벅지.(ko)",
+        "adl14_code": "at0028"
+    },
+    "id34": {
+        "text": "*Comment(en)",
+        "description": "*Additional narrative about the measurement, not captured in other fields.(en)",
+        "adl14_code": "at0033"
+    },
+    "at1000": {
+        "text": "선 자세",
+        "description": "혈압측정 시에 서있는 자세.",
+        "adl14_code": "at1000"
+    },
+    "at1001": {
+        "text": "앉은 자세",
+        "description": "혈압 측정시에 앉은 자세(침대 또는 의자).",
+        "adl14_code": "at1001"
+    },
+    "at1002": {
+        "text": "비스듬한 자세",
+        "description": "혈압 측정시에 비스듬한 자세(reclining).",
+        "adl14_code": "at1002"
+    },
+    "at1003": {
+        "text": "누운 자세",
+        "description": "혈압 측정시에 바로 누운 자세.",
+        "adl14_code": "at1003"
+    },
+    "id1005": {
+        "text": "*Tilt(en)",
+        "description": "*The craniocaudal tilt of the surface on which the person is lying at the time of measurement.(en)",
+        "comment": "*PLEASE NOTE: '°' is a valid UCUM unit. Please use 'deg' as the correct unit.(en)",
+        "adl14_code": "at1005"
+    },
+    "id1006": {
+        "text": "평균 동맥압",
+        "description": "심장의 수축과 이완 싸이클 전체과정 동안에 발생하는 평균 동맥압.",
+        "adl14_code": "at1006"
+    },
+    "id1007": {
+        "text": "맥압",
+        "description": "수축기와 이완기 혈압 간의 차이.",
+        "adl14_code": "at1007"
+    },
+    "at1008": {
+        "text": "*작은 성인(ko)",
+        "description": "*작은 성인을 위해 사용되는 cuff - bladder가 약 10cm x 24cm.(ko)",
+        "adl14_code": "at1008"
+    },
+    "at1009": {
+        "text": "*소아/아동(ko)",
+        "description": "*아동이나 얋은 팔을 가진 성인에게 적합한 cuff - bladder가 약 8cm x 21cm.(ko)",
+        "adl14_code": "at1009"
+    },
+    "id1010": {
+        "text": "*이완기 종점(ko)",
+        "description": "*청진법을 이용하여 이완기 압력을 결정하는데 사용되는 Korotkoff sound를 기록.(ko)",
+        "adl14_code": "at1010"
+    },
+    "at1011": {
+        "text": "*Phase IV(en)",
+        "description": "*4번째 Korotkoff sound가 갑작스런 약해지는 소리로 확인된다.(ko)",
+        "adl14_code": "at1011"
+    },
+    "at1012": {
+        "text": "*Phase V(en)",
+        "description": "*5번째 Korotkoff sound는 cuff 압력이 이완기 혈압 아래로 떨어져 소리가 없어짐으로써 확인된다.(ko)\r\n\r\n",
+        "adl14_code": "at1012"
+    },
+    "at1014": {
+        "text": "왼쪽으로 누운 자세",
+        "description": "보통 왼쪽으로 기울린, 옆쪽으로 기울여 누운 자세. 보통 임신 3기에 동정맥압력을 완화하기위해 필요함.",
+        "adl14_code": "at1014"
+    },
+    "at1018": {
+        "text": "*영아(ko)",
+        "description": "*영아을 위해 사용되는 cuff - bladder가 약 5cm x 15cm.(ko)",
+        "adl14_code": "at1018"
+    },
+    "at1019": {
+        "text": "*신생아(ko)",
+        "description": "*신생아를 위해 사용되는 cuff, cuff는 신생아의 성숙도와 몸무게에 대한 적절한 크기가 가정됨.(ko)",
+        "adl14_code": "at1019"
+    },
+    "at1020": {
+        "text": "*우측 손목(ko)",
+        "description": "*대상의 우측 손목.(ko)",
+        "adl14_code": "at1020"
+    },
+    "at1021": {
+        "text": "*좌측 손목(ko)",
+        "description": "*대상의 좌측 손목.(ko)",
+        "adl14_code": "at1021"
+    },
+    "id1025": {
+        "text": "*장비(ko)",
+        "description": "*혈압을 측정하는데 사용되는 혈압계 또는 기타 장비에 대한 상세내용.(ko)",
+        "adl14_code": "at1025"
+    },
+    "at1026": {
+        "text": "*우측 발목(ko)",
+        "description": "*대상의 우측 발목.(ko)",
+        "adl14_code": "at1026"
+    },
+    "id1030": {
+        "text": "노력",
+        "description": "혈압 측정시에 수행 중인 육체활동에 대한 상세내용.",
+        "adl14_code": "at1030"
+    },
+    "at1031": {
+        "text": "*좌측 발목(ko)",
+        "description": "**대상의 좌측 발목.(ko)",
+        "adl14_code": "at1031"
+    },
+    "at1032": {
+        "text": "*Finger(en)",
+        "description": "*A finger of the individual.(en)",
+        "adl14_code": "at1032"
+    },
+    "id1035": {
+        "text": "*측정 방법(ko)",
+        "description": "*혈압 측정의 방법.(ko)",
+        "adl14_code": "at1035"
+    },
+    "at1036": {
+        "text": "*청진(ko)",
+        "description": "*청진기와 Korotkoff sounds을 사용하여 외부에서 혈압을 측정하는 방법.(ko)",
+        "adl14_code": "at1036"
+    },
+    "at1037": {
+        "text": "*타진(ko)",
+        "description": "*(보통 상완 또는 요골동맥의) 타진을 사용하여 외부에서 혈압을 측정하는 방법.(ko)",
+        "adl14_code": "at1037"
+    },
+    "id1038": {
+        "text": "*평균 동맥압 공식(ko)",
+        "description": "*(데이터 내에 기록되어 있다면) MAP를 계산하는데 사용되는 공식.(ko)",
+        "adl14_code": "at1038"
+    },
+    "at1039": {
+        "text": "*장비(ko)",
+        "description": "*혈압 측정 장비를 사용하여 외부에서 혈압을 측정하는 방법.(ko)",
+        "adl14_code": "at1039"
+    },
+    "at1040": {
+        "text": "*침습적 방법(ko)",
+        "description": "*내부에서 즉 피부를 통과하여 혈관 내에서 혈압을 측정하는 방법.(ko)",
+        "adl14_code": "at1040"
+    },
+    "id1042": {
+        "text": "24시간 평균",
+        "description": "24시간 동안의 평균 혈압의 추정.",
+        "adl14_code": "at1042"
+    },
+    "id1043": {
+        "text": "수면 상태",
+        "description": "수면 상태 - 24시간 활동 혈압기록에 대한 해석 지원.",
+        "adl14_code": "at1043"
+    },
+    "at1044": {
+        "text": "각성과 기상 상태",
+        "description": "대상은 완전한 의식이 있다.",
+        "adl14_code": "at1044"
+    },
+    "at1045": {
+        "text": "수면 상태",
+        "description": "대상은 신체적으로 자연적인 휴식 상태에 있다.",
+        "adl14_code": "at1045"
+    },
+    "at1051": {
+        "text": "*Toe(en)",
+        "description": "*A toe of the individual.(en)",
+        "adl14_code": "at1051"
+    },
+    "id1052": {
+        "text": "혼란변수",
+        "description": "혈압측정에 영향을 줄 수 있는 기타 우연한 변수들에 대한 코멘트와 기록. 예를 들어, 불안 또는 '백의신드롬'의 레벨; 통증 또는 발열; 대기압의 변화 등.",
+        "adl14_code": "at1052"
+    },
+    "at1053": {
+        "text": "*Intra-arterial(en)",
+        "description": "*Invasive measurement via transducer access line within an artery.(en)",
+        "adl14_code": "at1053"
+    },
+    "id1054": {
+        "text": "*Systolic pressure formula(en)",
+        "description": "*Formula used to calculate the systolic pressure from from mean arterial pressure (if recorded in data).(en)",
+        "adl14_code": "at1054"
+    },
+    "id1055": {
+        "text": "*Diastolic pressure formula(en)",
+        "description": "*Formula used to calculate the diastolic pressure from mean arterial pressure (if recorded in data).(en)",
+        "adl14_code": "at1055"
+    },
+    "id1057": {
+        "text": "*Structured measurement location(en)",
+        "description": "*Structured anatomical location of where the measurement was taken.(en)",
+        "adl14_code": "at1057"
+    },
+    "id1058": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local context or to align with other reference models/formalisms.(en)",
+        "comment": "*For example: Local hospital departmental infomation or additional metadata to align with FHIR or CIMI equivalents.(en)",
+        "adl14_code": "at1058"
+    },
+    "id1059": {
+        "text": "*New element(en)",
+        "description": "**(en)",
+        "adl14_code": "at1059"
+    },
+    "at1056": {
+        "text": "*Dorsum of foot(en)",
+        "description": "**(en)",
+        "adl14_code": "at1056"
+    },
+    "at9000": {
+        "text": "* Pressure (en)",
+        "description": "* Pressure (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "자세 (synthesised)",
+        "description": "측정 시에 대상의 자세 (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "수면 상태 (synthesised)",
+        "description": "수면 상태 - 24시간 활동 혈압기록에 대한 해석 지원. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "at9003": {
+        "text": "* Angle, plane (en)",
+        "description": "* Angle, plane (en)",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "* mean (en)",
+        "description": "* mean (en)",
+        "adl14_code": "at9004"
+    },
+    "ac9005": {
+        "text": "Cuff 크기 (synthesised)",
+        "description": "혈압 측정을 위해 사용되는 cuff의 크기. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "*Location of measurement(en) (synthesised)",
+        "description": "*Simple body site where blood pressure was measured.(en) (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "ac9007": {
+        "text": "*측정 방법(ko) (synthesised)",
+        "description": "*혈압 측정의 방법.(ko) (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "*이완기 종점(ko) (synthesised)",
+        "description": "*청진법을 이용하여 이완기 압력을 결정하는데 사용되는 Korotkoff sound를 기록.(ko) (synthesised)",
+        "adl14_code": "ac9008"
+    }
+}

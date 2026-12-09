@@ -1,0 +1,252 @@
+{
+    "id1": {
+        "text": "服务",
+        "description": "临床医务人员、组织机构或代理机构/服务机构所提供的，简单的，与健康相关的服务或活动。",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "服务已编制计划",
+        "description": "目前已经为针对健康医疗服务提供者提出的服务请求编制了计划。",
+        "adl14_code": "at0002"
+    },
+    "at2": {
+        "text": "服务已编制计划",
+        "description": "目前已经为针对健康医疗服务提供者提出的服务请求编制了计划。",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "服务已排程",
+        "description": "目前已经为此项服务安排了预约。",
+        "adl14_code": "at0003"
+    },
+    "at3": {
+        "text": "服务已排程",
+        "description": "目前已经为此项服务安排了预约。",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "服务已执行",
+        "description": "目前已经开展/执行此项服务（或一系列定期重复服务之中的某次单项服务）。",
+        "adl14_code": "at0004"
+    },
+    "at4": {
+        "text": "服务已执行",
+        "description": "目前已经开展/执行此项服务（或一系列定期重复服务之中的某次单项服务）。",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "服务活动已完成",
+        "description": "所有的服务活动目前均已完成。",
+        "adl14_code": "at0005"
+    },
+    "at5": {
+        "text": "服务活动已完成",
+        "description": "所有的服务活动目前均已完成。",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "服务已终止",
+        "description": "在完成此项服务之前已停止了相应的转诊介绍。",
+        "adl14_code": "at0006"
+    },
+    "at6": {
+        "text": "服务已终止",
+        "description": "在完成此项服务之前已停止了相应的转诊介绍。",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "服务已延期",
+        "description": "所计划的服务已推迟。",
+        "adl14_code": "at0008"
+    },
+    "at8": {
+        "text": "服务已延期",
+        "description": "所计划的服务已推迟。",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "服务已取消",
+        "description": "所计划的服务在开始前已被取消。",
+        "adl14_code": "at0009"
+    },
+    "at9": {
+        "text": "服务已取消",
+        "description": "所计划的服务在开始前已被取消。",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "服务已暂停",
+        "description": "目前已经中止了此项尚未完成的服务。",
+        "adl14_code": "at0010"
+    },
+    "at10": {
+        "text": "服务已暂停",
+        "description": "目前已经中止了此项尚未完成的服务。",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "服务名称",
+        "description": "对所执行临床服务的标识。",
+        "comment": "例如：“肉瘤多学科团队（MDT）会诊” 或 “物理治疗转诊”。尽可能优先采用指定的术语标准对具体的服务名称加以编码。",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "原因",
+        "description": "关于当时开展/执行针对所标识服务的活动或诊疗/照护服务路径步骤的原因。",
+        "comment": "例如：关于取消或暂停此项服务的原因。并不一定要为预期的每个路径步骤记录相应的原因。本数据元旨在记录偏离典型服务提供流程的原因，例如：因 “患者发烧” 导致服务 “延期”，或系列服务之中的某次已排程的服务因 “患者改变主意” 而 遭到“取消”。注：可以利用指令类服务请求原始型（INSTRUCTION.service_request）来记录触发服务提供流程的临床适应证/指征。",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "描述",
+        "description": "适合于相应路径步骤的，关于此项服务的叙述性说明。",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "服务类型",
+        "description": "所执行服务的类型。",
+        "comment": "例如：“多学科团队（MDT）会诊” 或 “转诊”。",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "请求方标识符",
+        "description": "请求此项服务的健康医疗服务提供者或机构为其医嘱所分配的本地标识符。",
+        "comment": "该标识符等同于健康医疗服务互操作型资源规范（FHIR）之中的 “申请方/委托方标识符”（Placer Identifier）。",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "请求方",
+        "description": "关于请求此项服务的健康医疗服务提供者或机构的相关详情。",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "服务提供方标识符",
+        "description": "提供此项服务的机构为其医嘱所分配的标识符。",
+        "comment": "该标识符等同于健康医疗服务互操作型资源规范（FHIR）之中的 “执行方标识符”（Filler Identifier）。",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "接收方",
+        "description": "关于接收此项服务请求的健康医疗服务提供者或机构的相关详情。",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "序号",
+        "description": "此项指定临床服务的序号。",
+        "comment": "仅仅旨在与 “服务已提供” 路径步骤联合运用。例如：记录本次为所计划序列之中的第 3 次物理治疗预约。",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "服务已过期",
+        "description": "在转诊流程/服务节段（referral episode）完成之前相应的转诊介绍已失效。",
+        "adl14_code": "at0023"
+    },
+    "at23": {
+        "text": "服务已过期",
+        "description": "在转诊流程/服务节段（referral episode）完成之前相应的转诊介绍已失效。",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "所排程的日期/时间",
+        "description": "预定执行此项服务的日期和/或时间。",
+        "comment": "仅仅旨在与 “服务已排程” 路径步骤联合运用。",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "服务请求已发送",
+        "description": "目前已经发送了服务请求。",
+        "adl14_code": "at0026"
+    },
+    "at26": {
+        "text": "服务请求已发送",
+        "description": "目前已经发送了服务请求。",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "服务详情",
+        "description": "关于服务的结构化信息。",
+        "comment": "用于记录此项服务特定方面的结构化详情。",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "注释",
+        "description": "未在其他字段中记录的、与相关活动或诊疗路径步骤有关的补充文字说明。",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "多媒体表现形式",
+        "description": "用于呈现此项服务的数字图像、视频、图表或其他媒体资料。",
+        "adl14_code": "at0029"
+    },
+    "id32": {
+        "text": "扩展",
+        "description": "采集本地内容或者实现与其他参考模型/形式化体系之间进行协调统一所额外需的其他信息。",
+        "comment": "例如：旨在满足本地信息需求或实现与FHIR或CIMI等效项进行协调统一的额外元数据。",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "所计划的日期/时间",
+        "description": "预定执行服务的预计日期和/或时间。",
+        "comment": "所计划的日期 / 时间可表示为具体日期/时间、日期/时间区间、自计划编制之时起的持续时长或持续时长区间，或自由文本型/编码型文本。仅可结合 “服务计划中” 路径步骤使用。",
+        "adl14_code": "at0032"
+    },
+    "id36": {
+        "text": "服务请求已接收",
+        "description": "相应的服务提供者已收到服务请求。",
+        "adl14_code": "at0035"
+    },
+    "at35": {
+        "text": "服务请求已接收",
+        "description": "相应的服务提供者已收到服务请求。",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "其他详情",
+        "description": "关于此项服务的其他结构化详情。",
+        "adl14_code": "at0036"
+    },
+    "at9000": {
+        "text": "* planned (en)",
+        "description": "* planned (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* postponed (en)",
+        "description": "* postponed (en)",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "* cancelled (en)",
+        "description": "* cancelled (en)",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "* scheduled (en)",
+        "description": "* scheduled (en)",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "* active (en)",
+        "description": "* active (en)",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "* suspended (en)",
+        "description": "* suspended (en)",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "* aborted (en)",
+        "description": "* aborted (en)",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "* expired (en)",
+        "description": "* expired (en)",
+        "adl14_code": "at9007"
+    },
+    "at9008": {
+        "text": "* complete (en)",
+        "description": "* complete (en)",
+        "adl14_code": "at9008"
+    }
+}

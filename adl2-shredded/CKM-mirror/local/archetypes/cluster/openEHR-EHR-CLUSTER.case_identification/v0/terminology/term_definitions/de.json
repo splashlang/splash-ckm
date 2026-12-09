@@ -1,0 +1,42 @@
+{
+    "id1": {
+        "text": "Fallidentifikation",
+        "description": "Zur Erfassung von Details zur Identifikation eines Falls im Gesundheitswesen.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Fall-Kennung",
+        "description": "Der Bezeichner/die Kennung dieses Falls.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Fall-Beginn",
+        "description": "Das Datum, an dem der Fall begann/eröffnet wurde.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Status",
+        "description": "Der Status des Falls. \r\nDer Status \"abgeschlossen\" bedeutet, dass dem Patienten die entsprechende Fallnummer zugeordnet wurde. \r\nDer Status \"abgebrochen\" bedeutet, dass dem Patienten die entsprechende Fallnummer fälschlicherweise zugeordnet wurde.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Abgeschlossen",
+        "description": "Dem Patienten wurde die entsprechende Fallkennung zugeordnet.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Abgebrochen",
+        "description": "Dem Patienten wurde die entsprechende Fallkennung fälschlicherweise zugeordnet.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Identifizierter fall",
+        "description": "Bezeichnung oder kodierter Text zur Bezeichnung des Falls.",
+        "adl14_code": "at0006"
+    },
+    "ac9000": {
+        "text": "Status (synthesised)",
+        "description": "Der Status des Falls. \r\nDer Status \"abgeschlossen\" bedeutet, dass dem Patienten die entsprechende Fallnummer zugeordnet wurde. \r\nDer Status \"abgebrochen\" bedeutet, dass dem Patienten die entsprechende Fallnummer fälschlicherweise zugeordnet wurde. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

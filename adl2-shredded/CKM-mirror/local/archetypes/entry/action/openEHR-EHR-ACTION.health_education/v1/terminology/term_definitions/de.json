@@ -1,0 +1,238 @@
+{
+    "id1": {
+        "text": "Gesundheitsberatung",
+        "description": "Kommunikation zur Verbesserung der Gesundheitskompetenz und der Lebenskompetenzen.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Thema",
+        "description": "Identifizierung des Themas der Gesundheitsberatung mit Namen.",
+        "comment": "Das \"Thema\" kann eine einzelne Information oder eine einzelne Kompetenz identifizieren, oder es kann der Name eines Schulungskurses oder -programms sein, der/das über mehrere Sitzungen oder Visiten hinweg angeboten werden kann. Der Name kann darauf hinweisen, dass die Beratung auf eine Gruppe oder eine Einzelperson gerichtet wurde.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Beschreibung",
+        "description": "Beschreibung der Gesundheitsberatung.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Methode",
+        "description": "Methode, mit der die Gesundheitsberatung der Person erteilt wurde.",
+        "comment": "Zum Beispiel: verbal, Demonstration, App oder gedrucktes Material.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Beratung geplant",
+        "description": "Beratung ist geplant, aber es wurden keine Schritte unternommen, um Beratung zu initiieren.",
+        "adl14_code": "at0006"
+    },
+    "at6": {
+        "text": "Beratung geplant",
+        "description": "Beratung ist geplant, aber es wurden keine Schritte unternommen, um Beratung zu initiieren.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Beratung terminiert",
+        "description": "Termin für die Beratung festgelegt.",
+        "adl14_code": "at0007"
+    },
+    "at7": {
+        "text": "Beratung terminiert",
+        "description": "Termin für die Beratung festgelegt.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Beratung angeboten",
+        "description": "Beratungssitzung oder Material angeboten.",
+        "adl14_code": "at0008"
+    },
+    "at8": {
+        "text": "Beratung angeboten",
+        "description": "Beratungssitzung oder Material angeboten.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Grund",
+        "description": "Grund, warum der Pathway-Schritt für die identifizierte Gesundheitsberatung durchgeführt wurde.",
+        "comment": "Zum Beispiel: \"Unterbrochen - Patient zu müde, um fortzufahren\"; oder \"Nicht abgeschlossen - Der Patient hat nicht an allen vier Terminen teilgenommen\".",
+        "adl14_code": "at0010"
+    },
+    "id14": {
+        "text": "Beratung abgeschlossen",
+        "description": "Alle geplanten Beratungsaktivitäten wurden erfolgreich abgeschlossen.",
+        "adl14_code": "at0013"
+    },
+    "at13": {
+        "text": "Beratung abgeschlossen",
+        "description": "Alle geplanten Beratungsaktivitäten wurden erfolgreich abgeschlossen.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Beratung verschoben",
+        "description": "Die Beratung wurde noch vor Beginn verschoben.",
+        "adl14_code": "at0014"
+    },
+    "at14": {
+        "text": "Beratung verschoben",
+        "description": "Die Beratung wurde noch vor Beginn verschoben.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Beratung abgesagt",
+        "description": "Die Beratung wurde noch vor Beginn abgesagt.",
+        "adl14_code": "at0015"
+    },
+    "at15": {
+        "text": "Beratung abgesagt",
+        "description": "Die Beratung wurde noch vor Beginn abgesagt.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Beratung nicht abgeschlossen",
+        "description": "Die Beratungssitzungen wurde vor Abschluss abgebrochen.",
+        "adl14_code": "at0016"
+    },
+    "at16": {
+        "text": "Beratung nicht abgeschlossen",
+        "description": "Die Beratungssitzungen wurde vor Abschluss abgebrochen.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Beratung unterbrochen",
+        "description": "Geplante Beratungssitzungen wurden nach Beginn ausgesetzt.",
+        "adl14_code": "at0017"
+    },
+    "at17": {
+        "text": "Beratung unterbrochen",
+        "description": "Geplante Beratungssitzungen wurden nach Beginn ausgesetzt.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Beratung empfohlen",
+        "description": "Beratung wurde empfohlen, aber es wurden keine Schritte unternommen, um Beratung zu initiieren.",
+        "adl14_code": "at0018"
+    },
+    "at18": {
+        "text": "Beratung empfohlen",
+        "description": "Beratung wurde empfohlen, aber es wurden keine Schritte unternommen, um Beratung zu initiieren.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Ergebnis",
+        "description": "Beschreibung des Ergebnisses der Gesundheitsberatung.",
+        "comment": "Die Codierung mit einer externen Terminologie ist optional. Zum Beispiel: eine einfache Beschreibung des Verständnisses und der Fähigkeiten der Person aus Sicht des Beraters oder von der Person weitergeleitet oder \"Bestanden/Nicht bestanden\"- Status für eine Bewertung.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Sitzungsnummer",
+        "description": "Nummer der Beratungssitzung in einem Kurs mit mehreren Sitzungen.",
+        "adl14_code": "at0020"
+    },
+    "id24": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen oder CIMI-Modelle.",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Material",
+        "description": "Strukturierte Angaben zum Beratungsmaterial, das der Person zur Verfügung gestellt wird.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Termin Datum/Uhrzeit",
+        "description": "Datum und / oder Uhrzeit der Durchführung der Beratungsaktivität.",
+        "comment": "Nur zur Verwendung in Verbindung mit dem Pfadschritt \"Beratung terminiert\".",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Beschreibung über den Aktivitäts- oder Pflegeschritt, der in anderen Feldern nicht erfasst wurde.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Anforderer",
+        "description": "Angaben über den Gesundheitsdienstleister oder die Organisation, die die Beratung anfordert.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Empfänger",
+        "description": "Angaben zu dem Gesundheitsdienstleister oder der Organisation, die die Anforderung zur Beratung erhalten hat.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Anforderer ID",
+        "description": "Die lokale ID, die dem Auftrag von dem Gesundheitsdienstleister oder der Organisation, die die Beratung anfordert, zugewiesen wurde.",
+        "comment": "Dies entspricht \"Placer Order Number\" in den HL7 v2-Spezifikationen.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Empfänger ID",
+        "description": "Die ID, die dem Antrag von dem Gesundheitsdienstleister oder der Organisation zugewiesen wurde, die den Antrag auf Beratung erhalten hat. Dies wird auch als Filler Order Identifier bezeichnet.",
+        "comment": "Dies entspricht \"Filler Order Number\" in den HL7 v2-Spezifikationen.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Beratungsempfänger",
+        "description": "Empfänger der Gesundheitsberatung.",
+        "comment": "In den meisten Situationen ist dies der Patient. Dieses Datenelement ist am relevantesten, wenn der Beratungsempfänger im Auftrag des Patienten beraten wird. Zum Beispiel: Betreuer, nächste Verwandte, Kind oder Eltern.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Zusätzliche Angaben",
+        "description": "Zusätzliche strukturierte Angaben zur Gesundheitsberatung.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Dolmetscher",
+        "description": "Angaben zum Dolmetscher.",
+        "comment": "Einschließlich Sprache, Methode und Identifikation des Dolmetschers.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Klinische Indikation",
+        "description": "Der klinische Grund für die Beratungsaktivität.",
+        "comment": "Zum Beispiel: „Diabetes“ oder „Krebsmanagement“. Eine Codierung der Indikation mit einer Terminologie wird nach Möglichkeit bevorzugt. Dieses Datenelement kann mehrmals auftreten.",
+        "adl14_code": "at0035"
+    },
+    "at9000": {
+        "text": "* planned (en)",
+        "description": "* planned (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* postponed (en)",
+        "description": "* postponed (en)",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "* cancelled (en)",
+        "description": "* cancelled (en)",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "* scheduled (en)",
+        "description": "* scheduled (en)",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "* active (en)",
+        "description": "* active (en)",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "* suspended (en)",
+        "description": "* suspended (en)",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "* aborted (en)",
+        "description": "* aborted (en)",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "* complete (en)",
+        "description": "* complete (en)",
+        "adl14_code": "at9007"
+    }
+}

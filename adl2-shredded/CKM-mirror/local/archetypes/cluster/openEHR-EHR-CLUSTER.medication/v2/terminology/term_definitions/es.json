@@ -1,0 +1,150 @@
+{
+    "id1": {
+        "text": "Detalles de la medicación",
+        "description": "Detalles sobre el medicamento o componente de un medicamento, incluido la dosis, forma o detalles de cualquier otro componente específico.",
+        "adl14_code": "at0000"
+    },
+    "at1": {
+        "text": "Producto combinado",
+        "description": "El medicamento o componente del medicamento consiste en un número separado de productos independientes previamente envasados por el fabricante; por ejemplo, Canesten Combi.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Caducidad",
+        "description": "La fecha y/u hora de caducidad del medicamento o componente del medicamento, indicadas por el fabricante o la persona que prepara la mezcla.",
+        "comment": "Cualquier otra forma de fecha de caducidad, como el tiempo transcurrido desde la producción o en función del entorno de almacenaje, se puede inserir utilizando un arquetipo tipo CLUSTER específico en la pestaña de \"Datos de la substancia\" o se puede añadir como parte de la Descripción. Por ejemplo: \"23/05/2017\".",
+        "adl14_code": "at0003"
+    },
+    "id72": {
+        "text": "Forma farmacéutica",
+        "description": "La formulación o presentación del medicamento o componente del medicamento.",
+        "comment": "Por ejemplo: \"comprimidos\", \"cápsulas\", \"crema\", \"líquido para infusión\" o \"polvo para inhalación\". Se recomienda codificar la forma farmacéutica con una terminología cuando sea posible. Los catálogos de medicamentos pueden diferenciar entre forma administrable \"solución inyectable\" y la forma del productor \"polvo para una solución inyectable\". La forma registrada dependerá del contexto exacto de uso, pero es probable que se utilice la forma administrable en la mayoría de los casos.",
+        "adl14_code": "at0071"
+    },
+    "at80": {
+        "text": "Terapéutico",
+        "description": "Componente que a solas o en combinación con uno o más ingredientes se considera que cumple la actividad prevista de un medicamento.",
+        "adl14_code": "at0080"
+    },
+    "at83": {
+        "text": "Adyuvante",
+        "description": "Componente del cual la función principal es modificar la actividad de un principio activo. Un componente adyuvante puede ser terapéuticamente activo o no.",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Excipiente",
+        "description": "Componente inerte en relación con la actividad prevista del medicamento.",
+        "adl14_code": "at0084"
+    },
+    "id116": {
+        "text": "Dosis (concentración)",
+        "description": "La dosis del medicamento o componente del medicamento, en forma de concentración.",
+        "comment": "Este elemento se utiliza para un medicamento líquido o semisólido, o medicamentos destinados a diluirse en un líquido antes de su administración. Por ejemplo: \"10 mg/ml\", \"20 mg/g\", \"5%\", \"10.000 SQ-U/ml\". Si se utiliza el grupo \"Dosis (presentación)\", este elemento se vuelve redundante.",
+        "adl14_code": "at0115"
+    },
+    "id128": {
+        "text": "Función",
+        "description": "La función del medicamento o componente del medicamento dentro de una mezcla.",
+        "adl14_code": "at0127"
+    },
+    "id133": {
+        "text": "Nombre",
+        "description": "Nombre del medicamento o componente del medicamento.",
+        "comment": "Por ejemplo: \"Zinacef 750 mg en polvo\" o \"cefuroxima\". Si es posible, codificar el elemento, utilizando, por ejemplo, RxNorm, DM+D, Terminologia Australiana de Medicamentos or FEST. La utilización de este elemento variará según el contexto de uso. Este elemento se puede omitir cuando el nombre del medicamento se registre en el arquetipo principal de tipo INSTRUCTION o ACTION, y este arquetipo únicamente se utilice para registro que la forma ha de ser o era \"líquida\".",
+        "adl14_code": "at0132"
+    },
+    "id134": {
+        "text": "Descripción",
+        "description": "Descripción narrativa sobre el medicamento o componente del medicamento cuando no sea posible describirlo completamente mediante elementos estructurados.",
+        "adl14_code": "at0133"
+    },
+    "id139": {
+        "text": "Componente",
+        "description": "Detalles de un ingrediente o producto utilizado para componer un envase mixto, un preparado o una infusión.",
+        "comment": "Este espacio está pensado para añadir datos sobre los componentes del medicamento o del componente del medicamento, utilizando instancias situadas de este arquetipo. Normalmente, no se requiere, excepto cuando se describe una mezcla.",
+        "adl14_code": "at0138"
+    },
+    "id140": {
+        "text": "Cantidad",
+        "description": "Cantidad de medicamento o componente del medicamento.",
+        "comment": "Por ejemplo: \"1 ml\", \"1.5 mg\", \"1000 ml\".",
+        "adl14_code": "at0139"
+    },
+    "id142": {
+        "text": "Detalles estructurados",
+        "description": "Detalles adicionales sobre el medicamento o componente del medicamento.",
+        "comment": "Por ejemplo: información detallada sobre el tipo de medicamento o las vías de administración, o información adicional sobre la caducidad.",
+        "adl14_code": "at0141"
+    },
+    "id143": {
+        "text": "Categoría",
+        "description": "La categoría del medicamento o componente del medicamento por lo que hace a la fabricación o preparación, y la cantidad de ingredientes.",
+        "comment": "Por ejemplo: \"Paracetamol/codeína\" es un producto con múltiples componentes, mientras que \"Morfina 60 mg + Haloperidol 2 mg + Midazolam 5 mg\" es una mezcla ad hoc, la composición del cual está totalmente especificada dentro de la prescripción.",
+        "adl14_code": "at0142"
+    },
+    "at143": {
+        "text": "Mezcla ad hoc",
+        "description": "La medicación o componentes de la medicación consisten en una serie de principios activos que el fabricante combina previamente en una forma única, como ahora un comprimido, una crema o un polvo; por ejemplo, paracetamol/codeína.",
+        "adl14_code": "at0143"
+    },
+    "at144": {
+        "text": "Producto con múltiples componentes",
+        "description": "El medicamento o componente del medicamento consiste en una serie de principios activos que el fabricante combina previamente en una forma única, como ahora un comprimido o una crema en polvo; por ejemplo, paracetamol/codeína.",
+        "adl14_code": "at0144"
+    },
+    "at145": {
+        "text": "Producto de un solo componente",
+        "description": "El medicamento o componente del medicamento es un producto fabricado que contiene un único principio activo.",
+        "adl14_code": "at0145"
+    },
+    "at146": {
+        "text": "Componente",
+        "description": "La medicación o componente del medicamento es un componente individual del medicamento. Este término se utiliza cuando el arquetipo está situado dentro de una instancia principal de sí mismo para describir los componentes individuales de un medicamento.",
+        "adl14_code": "at0146"
+    },
+    "id149": {
+        "text": "Cantidad alternativa",
+        "description": "Una representación equivalente de la cantidad de medicamento o componente del medicamento.",
+        "comment": "Por ejemplo: para un medicamento con una concentración de \"5 mg/ml\" y donde la Cantidad es \"1 ml\", el valor registrado de este elemento de datos sería \"5 mg\".",
+        "adl14_code": "at0148"
+    },
+    "id151": {
+        "text": "Identificación del lote",
+        "description": "El identificador asignado al lote de producción por el fabricante durante la fabricación del producto.",
+        "adl14_code": "at0150"
+    },
+    "id152": {
+        "text": "Fabricante",
+        "description": "El fabricante de la medicación o del componente de medicación.",
+        "comment": "Por ejemplo: \"Abbott\".",
+        "adl14_code": "at0151"
+    },
+    "id153": {
+        "text": "Dosis (presentación)",
+        "description": "La dosis del medicamento o del componente del medicamento, expresada en forma de proporción.",
+        "comment": "En algunos casos, como en los medicamentos líquidos o semisólidos, el denominador de la proporción de concentración es una cantidad física, por ejemplo, 2 mg/5 ml. En algunos de estos casos, el denominador también refleja el volumen real del componente: 5 ml en el ejemplo anterior. En este caso, la «Concentración (potencia)» sería 0,4 mg/ml. En otros casos, cuando la concentración incluye un denominador que no es una cantidad física, por ejemplo, 4 mg/comprimido, el denominador se expresa como un valor unitario '1' con la unidad 'comprimido'. Esta forma de representación se eligió para alinearse con el enfoque adoptado por la norma ISO IDMP para catálogos de medicamentos. Si se utiliza el elemento «Concentración (potencia)», este cluster se vuelve redundante.",
+        "adl14_code": "at0152"
+    },
+    "id154": {
+        "text": "Numerador de dosis",
+        "description": "El numerador de la fracción de dosis.",
+        "comment": "Por ejemplo: para una dosis de presentación de \"300 µg/0.3 ml\", el valor del denominador de dosis es de \"300 µg\". Para una dosis de presentación de \"100 mg/comprimido\", el valor del denominador de dosis es de \"100 mg\".",
+        "adl14_code": "at0153"
+    },
+    "id158": {
+        "text": "Denominador de dosis",
+        "description": "El denominador de la fracción de dosis.",
+        "comment": "Por ejemplo: Para una dosis de presentación \"300 µg/0.3 ml\", el valor del denominador de la dosis es \"0.3 ml\". Para una dosis de presentación de \"100 mg/comprimido\", el valor del denominador de dosis es \"100 mg\".",
+        "adl14_code": "at0157"
+    },
+    "ac9000": {
+        "text": "Categoría (synthesised)",
+        "description": "La categoría del medicamento o componente del medicamento por lo que hace a la fabricación o preparación, y la cantidad de ingredientes. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Función (synthesised)",
+        "description": "La función del medicamento o componente del medicamento dentro de una mezcla. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

@@ -1,0 +1,95 @@
+	OBSERVATION[id1] matches {
+		data matches {
+			HISTORY[id2] matches {
+				events cardinality matches {0..*; unordered} matches {
+					EVENT[id3] matches {
+						data matches {
+							ITEM_TREE[id4] matches {
+								items cardinality matches {0..*; unordered} matches {
+									ELEMENT[id35] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9002] 
+										}
+									}
+									ELEMENT[id29] matches {
+										value matches {
+											DV_CODED_TEXT[id9003] matches {
+												defining_code matches {[ac9000]}
+											}
+											DV_TEXT[id9004] 
+											DV_BOOLEAN[id9005] 
+										}
+									}
+									ELEMENT[id30] matches {
+										value matches {
+											DV_DATE_TIME[id9006] 
+											DV_INTERVAL<DV_DATE_TIME>[id9007] 
+											DV_TEXT[id9008] 
+											DV_DURATION[id9009] 
+											DV_INTERVAL<DV_DURATION>[id9010] 
+										}
+									}
+									ELEMENT[id37] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9011] 
+										}
+									}
+									CLUSTER[id23] matches {
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[id5] occurrences matches {1} matches {
+												value matches {
+													DV_TEXT[id9012] 
+												}
+											}
+											ELEMENT[id6] occurrences matches {0..1} matches {
+												value matches {
+													DV_CODED_TEXT[id9013] matches {
+														defining_code matches {[ac9001]}
+													}
+													DV_TEXT[id9014] 
+													DV_BOOLEAN[id9015] 
+												}
+											}
+											ELEMENT[id38] matches {
+												value matches {
+													DV_DURATION[id9016] 
+													DV_INTERVAL<DV_DURATION>[id9017] 
+													DV_DATE_TIME[id9018] 
+													DV_INTERVAL<DV_DATE_TIME>[id9019] 
+													DV_TEXT[id9020] 
+												}
+											}
+											allow_archetype CLUSTER[id27] matches {
+												include
+													archetype_id/value matches {/openEHR-EHR-CLUSTER\.exclusion_symptom_sign\.v0\..*|openEHR-EHR-CLUSTER\.symptom_sign\.v2\..*/}
+											}
+											ELEMENT[id36] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9021] 
+												}
+											}
+										}
+									}
+									allow_archetype CLUSTER[id40] matches {
+										include
+											archetype_id/value matches {/.*/}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id8] matches {
+				items cardinality matches {0..*; unordered} matches {
+					allow_archetype CLUSTER[id22] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+

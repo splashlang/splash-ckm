@@ -1,0 +1,6 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere fysiske og funksjonelle egenskaper ved fleksibelt tubulært medisinsk utstyr som settes inn gjennom kroppsåpninger eller i kroppshulrom, inkludert katetere, tuber, dren og kanyler.",
+    "use": "Brukes for å registrere generelle egenskaper ved fleksibelt tubulært medisinsk utstyr, enten det brukes intermitterende eller er liggende på plass, som endotrakealtuber, trakeostomituber, urinkatetere, arteriekatetere, sentralvenøse katetere, thoraxdren, sårdren og ernæringstuber.\r\n\r\nLumenspesifikke detaljer, inkludert intern diameter, registreres i CLUSTER.catheter_lumen.\r\n\r\nDenne arketypen er designet for å brukes i SLOTet 'Egenskaper' i CLUSTER.device-arketypen.",
+    "misuse": "Skal ikke brukes til å registrere tidspunktet for innsetting eller fjerning av enheten; bruk ACTION.procedure i stedet.\r\n\t\t\t\r\nSkal ikke brukes til å dokumentere innsettingsteknikker, prosedyretrinn, innsettingsutstyr (for eksempel punkteringsnåler, obturatorer) eller andre innsettingsrelaterte detaljer; bruk ACTION.procedure for disse i stedet."
+}

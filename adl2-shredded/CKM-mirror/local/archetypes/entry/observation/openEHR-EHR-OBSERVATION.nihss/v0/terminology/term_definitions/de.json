@@ -1,0 +1,474 @@
+{
+    "id1": {
+        "text": "NIHSS",
+        "description": "Neurologische Schlaganfallskala, die sich aus 15 Punkten zusammensetzt und ein quantitatives Maß für schlaganfallbedingte neurologische Defizite liefert.",
+        "comment": "NIHSS - National Institutes of Health Stroke Scale",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Baseline",
+        "description": "Basis-Bewertung",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Bewusstseinslage  (Vigilanz)",
+        "description": "Beim Patienten beobachtete Bewusstseinslage.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Wach",
+        "description": "Unmittelbar antwortend.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Benommen",
+        "description": "Benommen, aber durch geringe Stimulation zum Befolgen von Aufforderungen, Antworten oder Reaktionen zu bewegen.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Somnolent",
+        "description": "Bedarf wiederholter Stimulation um aufmerksam zu sein, oder ist soporös und bedarf starker oder schmerzhafter Stimulation zum Erzielen von Bewegungen.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Koma",
+        "description": "Antwortet nur mit motorischen oder vegetativen Reflexen oder reagiert gar nicht, ist schlaff und ohne Reflexe.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Orientierung",
+        "description": " Frage nach Monat und Alter des Patienten.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Beide Fragen richtig beantwortet.",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Eine Frage richtig beantwortet.",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Keine Frage richtig beantwortet.",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Befolgung von Aufforderungen",
+        "description": "Aufforderung die Augen und die nicht paretische Hand zu öffnen und zu schließen.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Beide Aufforderungen richtig befolgt.",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Eine Aufforderung richtig befolgt.",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Keine Aufforderung richtig befolgt.",
+        "description": "",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Blickbewegungen (Oculomotorik)",
+        "description": "Horizontale Bewegung der Augen.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Normal",
+        "description": "",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Partielle Blickparese",
+        "description": "Die Blickrichtung von einem oder beiden Augen ist abnormal, jedoch besteht keine forcierte Blickdeviation oder komplette Blickparese.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Forcierte Blickdeviation oder komplette Blickparese",
+        "description": "Forcierte Blickdeviation oder komplette Blickparese, die durch Ausführen des oculocephalen Reflexes nicht überwunden werden kann.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Gesichtsfeld",
+        "description": "Durchführung einer Gesichtsfelduntersuchung.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Keine Einschränkung",
+        "description": "",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Partielle Hemianopsie",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Komplette Hemianopsie",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Bilaterale Hemianopsie",
+        "description": "",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Facialisparese",
+        "description": "Prüfung auf Facialisparese.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Normal",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Gering",
+        "description": "Abgeflachte Nasolabialfalte, Asymmetrie beim Lächeln.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Partiell",
+        "description": "Vollständige oder fast vollständige Parese des unteren Gesichts.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Vollständig auf einer oder beiden Seiten",
+        "description": "Fehlende Bewegungen unterer und oberer Teil des Gesichts.",
+        "adl14_code": "at0030"
+    },
+    "id68": {
+        "text": "Sensibilität",
+        "description": "Untersuchung auf Sensibilitätsverlust.",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "Normal",
+        "description": "Kein Sensibilitätsverlust.",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Leichter bis mittelschwerer Sensibilitätsverlust",
+        "description": "Patient empfindet Nadelstiche auf der betroffenen Seite als stumpf, oder er nimmt diese nur als Berührung wahr.",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "Schwerer bis vollständiger Sensibilitätsverlust",
+        "description": "Patient nimmt die Berührung von Gesicht, Arm und Bein nicht wahr.",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Sprache",
+        "description": "Untersuchung der Sprachfähigkeiten.",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "Normal",
+        "description": "Keine Aphasie.",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "Leichte bis mittelschwere Aphasie",
+        "description": "Deutliche Einschränkung der Wortflüssigkeit oder des Sprachverständnisses, keine relevante Einschränkung von Umfang oder Art des Ausdruckes. Die  Einschränkung des Sprachvermögens und/oder des Sprachverständnisses macht die Unterhaltung schwierig bis unmöglich.",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "Schwere Aphasie",
+        "description": "Die Kommunikation findet über fragmentierte Ausdrucksformen statt. Der Untersucher muss das Gesagte in großem Umfang interpretieren, nachfragen oder erraten. Der Untersucher trägt im wesentlichen die Kommunikation.",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "Stumm, globale Aphasie",
+        "description": "Sprachproduktion oder Sprachverständnis nicht verwertbar (auch bei Koma).",
+        "adl14_code": "at0075"
+    },
+    "id83": {
+        "text": "Neglect",
+        "description": "Untersuchung auf Neglect.",
+        "adl14_code": "at0082"
+    },
+    "at83": {
+        "text": "Keine Abnormalität",
+        "description": "",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Visuelle, taktile, auditive oder personenbezogene Unaufmerksamkeit oder Auslöschung bei Überprüfung von gleichzeitiger bilateraler Stimulation in einer der sensiblen Qualitäten.",
+        "description": "",
+        "adl14_code": "at0084"
+    },
+    "at85": {
+        "text": "Schwere halbseitige Unaufmerksamkeit. Kein Erkennen der eigenen Hand oder Orientierung nur zu einer Seite des Raumes.",
+        "description": "",
+        "adl14_code": "at0085"
+    },
+    "id87": {
+        "text": "Gesamtscore",
+        "description": "Der Gesamtscore ergibt sich aus der Summe der 15 Kriterien ausgenommen der Kriterien, die nicht getestet werden konnten.",
+        "adl14_code": "at0086"
+    },
+    "id32": {
+        "text": "Motorik linker Arm",
+        "description": "Test der Motorik des linken Arms.",
+        "comment": "*Only in the case of amputation or joint fusion at the shoulder, the examiner should record the score as 'Untestable' and record the reason in the 'Reason left arm untestable' data element. \r\nImplementation note: Although the 'Untestable' value is included in the ordinal to allow its inclusion in the user interface dropdown menu, NIHSS does not assign a numerical score for the 'Untestable' option in the total NIHSS score.(en)",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Kein Absinken",
+        "description": "Der Arm wird über 10 Sekunden in der 90º/45º Position gehalten.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Absinken",
+        "description": "Der Arm wird zunächst bei 90º/45º gehalten, sinkt aber im Verlauf von 10 Sek. ab.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Anheben gegen Schwerkraft möglich",
+        "description": "Der Arm kann die 90º/45º Position nicht erreichen oder halten, sinkt auf die Liegefläche ab, kann aber gegen Schwerkraft angehoben werden.",
+        "adl14_code": "at0034"
+    },
+    "at124": {
+        "text": "Kein (aktives) Anheben gegen Schwerkraft möglich",
+        "description": "Der Arm fällt nach passivem Anheben sofort auf die Liegefläche.",
+        "adl14_code": "at0124"
+    },
+    "at35": {
+        "text": "Keine Bewegung",
+        "description": "",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Kann nicht getestet werden",
+        "description": "",
+        "adl14_code": "at0036"
+    },
+    "id39": {
+        "text": "Motorik rechter Arm",
+        "description": "Test der Motorik des rechten Arms.",
+        "comment": "*Only in the case of amputation or joint fusion at the shoulder, the examiner should record the score as 'Untestable' and record the reason in the 'Reason right arm untestable' data element. \r\nImplementation note: Although the 'Untestable' value is included in the ordinal to allow its inclusion in the user interface dropdown menu, NIHSS does not assign a numerical score for the 'Untestable' option in the total NIHSS score.(en)",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "Kein Absinken",
+        "description": "Der Arm wird über 10 Sekunden in der 90º/45º Position gehalten.",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Absinken",
+        "description": "Der Arm wird zunächst bei 90º/45º gehalten, sinkt aber im Verlauf von 10 Sek. ab.",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Anheben gegen Schwerkraft möglich",
+        "description": "Der Arm kann die 90º/45º Position nicht erreichen oder halten, sinkt auf die Liegefläche ab, kann aber gegen Schwerkraft angehoben werden.",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Kein (aktives) Anheben gegen Schwerkraft möglich",
+        "description": "Der Arm fällt nach passivem Anheben sofort auf die Liegefläche.",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "Keine Bewegung",
+        "description": "",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "Kann nicht getestet werden.",
+        "description": "",
+        "adl14_code": "at0044"
+    },
+    "id47": {
+        "text": "Motorik linkes Bein",
+        "description": "Test der Motorik des linken Beins.",
+        "comment": "*Only in the case of amputation or joint fusion at the hip, the examiner should record the score as 'Untestable' and record the reason in the 'Reason left leg untestable' data element. \r\nImplementation note: Although the 'Untestable' value is included in the ordinal to allow its inclusion in the user interface dropdown menu, NIHSS does not assign a numerical score for the 'Untestable' option in the total NIHSS score.(en)",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Kein Absinken",
+        "description": "Das Bein bleibt über 5 Sekunden in der 30º Position.",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Absinken",
+        "description": "Das Bein sinkt am Ende der 5 Sekundenperiode, berührt aber die Liegefläche nicht.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Aktive Bewegung gegen die Schwerkraft",
+        "description": "Das Bein sinkt binnen 5 Sek. auf die Liegefläche ab, kann aber gegen die Schwerkraft gehoben werden.",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "Kein (aktives) Anheben gegen die Schwerkraft",
+        "description": "Das Bein fällt nach passivem Anheben sofort auf die Liegefläche.",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "Keine Bewegung",
+        "description": "",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "Kann nicht getestet werden.",
+        "description": "",
+        "adl14_code": "at0052"
+    },
+    "id142": {
+        "text": "Motorik rechtes Bein",
+        "description": "Test der Motorik des rechten Beins.",
+        "comment": "*Only in the case of amputation or joint fusion at the hip, the examiner should record the score as 'Untestable' and record the reason in the 'Reason right leg untestable' data element.\r\nImplementation note: Although the 'Untestable' value is included in the ordinal to allow its inclusion in the user interface dropdown menu, NIHSS does not assign a numerical score for the 'Untestable' option in the total NIHSS score.(en)",
+        "adl14_code": "at0141"
+    },
+    "at54": {
+        "text": "Kein Absinken",
+        "description": "Das Bein bleibt über 5 Sekunden in der 30º Position.",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Absinken",
+        "description": "Das Bein sinkt am Ende der 5 Sekundenperiode, berührt aber die Liegefläche nicht.",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Aktive Bewegung gegen die Schwerkraft",
+        "description": "Das Bein sinkt binnen 5 Sek. auf die Liegefläche ab, kann aber gegen die Schwerkraft gehoben werden.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Kein (aktives) Anheben gegen die Schwerkraft",
+        "description": "Das Bein fällt nach passivem Anheben sofort auf die Liegefläche.",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Keine Bewegung",
+        "description": "",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Kann nicht getestet werden.",
+        "description": "",
+        "adl14_code": "at0059"
+    },
+    "id62": {
+        "text": "Extremitätenataxie",
+        "description": "Prüfung auf Extremitätenataxie als Hinweis auf einseitige Verletzung des Kleinhirns.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Fehlend",
+        "description": "",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "In einer Extremität vorhanden.",
+        "description": "",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "In zwei Extremitäten vorhanden.",
+        "description": "",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Kann nicht getestet werden.",
+        "description": "",
+        "adl14_code": "at0065"
+    },
+    "id77": {
+        "text": "Dysarthrie",
+        "description": "Untersuchung der Sprechfähigkeiten.",
+        "comment": "*Only if the patient is intubated or has other physical barriers to producing speech, the examiner should record the score as 'Untestable' and record the reason in the 'Reason speech untestable' data element. \r\nImplementation note: Although the 'Untestable' value is included in the ordinal to allow its inclusion in the user interface dropdown menu, NIHSS does not assign a numerical score for the 'Untestable' option in the total NIHSS score.(en)",
+        "adl14_code": "at0076"
+    },
+    "at77": {
+        "text": "Normal",
+        "description": "Normale Sprache.",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "Leicht bis mittelschwer",
+        "description": "Der Patient spricht zumindest einige Worte verwaschen und kann nur mit Schwierigkeiten verstanden werden.",
+        "adl14_code": "at0078"
+    },
+    "at79": {
+        "text": "Schwer, anarthrisch",
+        "description": "Die verwaschene Sprache des Patienten ist unverständlich und beruht nicht auf einer Aphasie.",
+        "adl14_code": "at0079"
+    },
+    "id88": {
+        "text": "2 Stunden nach Behandlung",
+        "description": "Beurteilung 2 Stunden nach der Behandlung.",
+        "adl14_code": "at0087"
+    },
+    "id89": {
+        "text": "24 Stunden nach Beginn der Symptome",
+        "description": "Beurteilung 24 Stunden nach Beginn der Symptome (mit einer Toleranz von +- 20 Minuten).",
+        "adl14_code": "at0088"
+    },
+    "id90": {
+        "text": "7-10 Tage",
+        "description": "Beurteilung 7-10 Tage nach dem Schlaganfall.",
+        "adl14_code": "at0089"
+    },
+    "id91": {
+        "text": "3 Monate",
+        "description": "Beurteilung 3 Monate nach dem Schlaganfall.",
+        "adl14_code": "at0090"
+    },
+    "id92": {
+        "text": "Beliebiges Ereignis",
+        "description": "Undefinierter Zeitpunkt, der explizit in einem Template oder zur Laufzeit der Anwendung definiert werden kann.",
+        "adl14_code": "at0091"
+    },
+    "id38": {
+        "text": "Grund, warum linker Arm nicht getestet werden kann",
+        "description": "Beschreibung, warum die Motorik des linken Arms nicht getestet werden kann.",
+        "adl14_code": "at0037"
+    },
+    "id46": {
+        "text": "Grund, warum rechter Arm nicht getestet werden kann",
+        "description": "Beschreibung, warum die Motorik des rechten Arms nicht getestet werden kann.",
+        "adl14_code": "at0045"
+    },
+    "id54": {
+        "text": "Grund, warum linkes Bein nicht getestet werden kann",
+        "description": "Beschreibung, warum die Motorik des linken Beins nicht getestet werden kann.",
+        "adl14_code": "at0053"
+    },
+    "id61": {
+        "text": "Grund, warum rechtes Bein nicht getestet werden kann",
+        "description": "Beschreibung, warum die Motorik des rechten Beins nicht getestet werden kann.",
+        "adl14_code": "at0060"
+    },
+    "id67": {
+        "text": "Grund, warum Extremitätenataxie nicht testbar ist",
+        "description": "Beschreibung, warum Extremitätenataxie nicht testbar ist.",
+        "adl14_code": "at0066"
+    },
+    "id82": {
+        "text": "Grund, warum die Sprechfähigkeit nicht testbar ist",
+        "description": "Beschreibung, warum die Sprechfähigkeit nicht getestet werden kann.",
+        "adl14_code": "at0081"
+    },
+    "at80": {
+        "text": "Kann nicht getestet werden",
+        "description": "",
+        "adl14_code": "at0080"
+    },
+    "id94": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder zur Anpassung an andere Referenzmodelle / Formalismen.",
+        "comment": "*For example: local information requirements; or additional metadata to align with FHIR.(en)",
+        "adl14_code": "at0093"
+    }
+}

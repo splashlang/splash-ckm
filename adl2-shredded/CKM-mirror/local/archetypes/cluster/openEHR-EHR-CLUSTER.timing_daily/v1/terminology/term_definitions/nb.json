@@ -1,0 +1,92 @@
+{
+    "id1": {
+        "text": "Timing - døgn",
+        "description": "Strukturert informasjon om planlagt timing av en terapeutisk eller diagnostisk aktivitet innenfor ett døgn.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Frekvens",
+        "description": "Frekvensen for aktiviteten som skal finne sted, angitt som antall ganger per tidsperiode.",
+        "comment": "For eksempel \"4 ganger per dag\" eller \"3-4 ganger per time\".",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Spesifikt tidspunkt",
+        "description": "Et spesifikt tidspunkt eller tidsintervall når aktiviteten skal finne sted.",
+        "comment": "For eksempel \"08:00\" eller \"15:00-16:00\".",
+        "adl14_code": "at0004"
+    },
+    "id15": {
+        "text": "Intervall",
+        "description": "Tidsintervall eller minimums- og maksimumsintervall mellom hver planlagte aktivitet.",
+        "comment": "For eksempel \"hver 4. time\" eller \"hver 4.-6. time\".",
+        "adl14_code": "at0014"
+    },
+    "id24": {
+        "text": "Nøyaktig timing kritisk",
+        "description": "Er nøyaktig timing av aktiviteten kritisk for effekt, eller pasientens sikkerhet eller velvære?",
+        "comment": "For eksempel ved administrering av antiparkinsonlegemidler.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Ved behov",
+        "description": "Registrer som Sann dersom aktiviteten kun skal utføres når \"Vilkår for \"Ved behov\"\" inntreffer.",
+        "comment": "Kalles \"PRN\" (\"pro re nata\", latin \"når situasjonen oppstår\") eller \"PN\" (\"per necessare\", latin: \"når påkrevet\") i noen kulturer.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Vilkår for \"Ved behov\"",
+        "description": "Vilkåret som utløser en aktivitet som er \"Ved behov\".",
+        "comment": "For eksempel \"Ved smerte\".",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Hendelsesnavn",
+        "description": "Navnet på hendelsen aktiviteten skal uføres i sammenheng med.",
+        "comment": "For eksempel: Før hvert måltid, ved leggetid, om morgenen. Det er underforstått at disse termene ikke nødvendigvis tilsvarer de samme tidspunktene i forskjellige kulturer. Koding med en terminologi, for eksempel HL7 Named events, anbefales der det er passende.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Timingbeskrivelse",
+        "description": "Tekstbeskrivelse av timingen innenfor et døgn. Dette elementet er ment for å tillate implementeringer å bruke de overordnede strukturene rundt timing, for eksempel økning eller nedtrapping, uten nødvendigvis å oppgi timingen strukturert.",
+        "comment": "For eksempel: \"Tas morgen og kveld\".",
+        "adl14_code": "at0027"
+    },
+    "id36": {
+        "text": "På / av-syklus",
+        "description": "En aktivitetssyklus som krever et på/av-mønster.",
+        "comment": "For eksempel \"bruk en ispose på i 20 minutter, av i en time, gjenta\".",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "På",
+        "description": "Tidsperioden da aktiviteten skal utføres.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Av",
+        "description": "Tidsperioden da aktiviteten IKKE skal utføres.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Repetisjoner",
+        "description": "Antall ganger på/av-syklusen skal repeteres.",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Spesifikk hendelse",
+        "description": "En spesifikk, navngitt hendelse aktiviteten skal utføres i sammenheng med.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Tidsforskyvelse",
+        "description": "Tidsintervallet før eller etter hendelsen når aktiviteten skal utføres. Negative intervaller kan benyttes for å spesifisere at aktiviteten skal utføres før den navngitte hendelsen.",
+        "comment": "For eksempel \"30 minutter etter måltid = måltid + 30 minutter\" eller \"2 timer før sengetid = sengetid -2 timer\".",
+        "adl14_code": "at0040"
+    },
+    "at9000": {
+        "text": "* Frequency (en)",
+        "description": "* Frequency (en)",
+        "adl14_code": "at9000"
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "language": "[ISO_639-1::pt-br]",
+    "purpose": "*To record structured information about the intended timing of a therapeutic activity over a time period longer than 24 hours.(en)",
+    "use": "*Use to record structured information about the intended timing of a therapeutic activity over a time period longer than 24 hours.\r\n\r\nThis archetype is designed to be used within the 'Direction repetition' SLOT within the CLUSTER.therapeutic_direction archetype, but can also be used in other CLUSTER and ENTRY class archetypes where clinically appropriate.(en)",
+    "misuse": "*Not to be used for recording timing details within a single 24 hour time period. Use the CLUSTER.timing_daily archetype for this purpose.(en)"
+}

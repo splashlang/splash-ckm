@@ -1,0 +1,48 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=88d12437-d75a-40e7-99ac-6d25061d1bdc; build_uid=5d0a752f-a2e2-4f12-9308-aae97d6e8617)
+	openEHR-EHR-EVALUATION.t_pgx_cumulative_pharmacogenetic_profile.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.pharmacogenetic_gene_profile.v0.0.1-alpha
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"unmanaged">
+	original_author = <
+		["name"] = <"Ian McNicoll">
+		["organisation"] = <"freshEHR Clinical Informatics Ltd.">
+		["email"] = <"ian@freshehr.com">
+		["date"] = <"2023-05-22">
+	>
+	copyright = <"© Apperta Foundation, openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template deb91c0c-dc1b-40f3-9059-5819a0ccecdb (PGX - Cumulative pharmacogenetic profile)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["sem_ver"] = <"1.0.0-alpha.1">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"PGX - Cumulative pharmacogenetic profile">
+			use = <"See purpose">
+		>
+	>
+
+definition
+	EVALUATION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"PGX - Cumulative pharmacogenetic profile">
+				description = <"Details of cumulative pharmacogenetic phenotype findings relating to a single gene, in particular to record metaboliser status / functional activity against an enzyme known to impact the effectiveness/ toxicity of one or more medications.
+
+As individual pharmacogenetic tests may provide only incomplete allele testing, this archetype is intended to act as an overall cumulative representation of tall individual tests, from which therapeutic recommendations should be derived.">
+			>
+		>
+	>
+

@@ -1,0 +1,6 @@
+{
+    "language": "[ISO_639-1::fr]",
+    "purpose": "Enregistrer des informations sommaires sur la situation financière d'un individu, en particulier l'impact sur les déterminants sociaux de la santé.",
+    "use": "À utiliser pour enregistrer des informations sommaires sur la situation financière d'une personne, en particulier l'impact sur les déterminants sociaux de la santé.\r\n\r\nPlusieurs instances du CLUSTER.financial_record utilisées dans le SLOT de l'enregistrement financier permettront d'agréger un historique des finances passées et présentes.\r\n\r\nL'élément de données \"Dernière mise à jour\" indique la date de la dernière mise à jour du résumé financier dans son ensemble, y compris les dossiers financiers individuels.\r\n\r\nA utiliser pour incorporer les descriptions narratives de l'historique financier dans les systèmes cliniques existants ou hérités dans un format archétypique, en utilisant l'élément de données \"Description\".",
+    "misuse": "Ne doit pas être utilisé pour enregistrer des informations sur la/les profession(s) de l'individu. Utiliser les archétypes EVALUATION.occupation_summary ou CLUSTER.occupation_record à cette fin."
+}

@@ -1,0 +1,71 @@
+{
+    "id1": {
+        "text": "Genre",
+        "description": "Détails sur le sexe d'une personne.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Identité de genre",
+        "description": "La perception qu'a l'individu de son propre sexe.",
+        "comment": "Par exemple : \"homme\", \"femme\" ou \"non-binaire\". Il est recommandé de coder avec une terminologie, dans la mesure du possible.",
+        "adl14_code": "at0001"
+    },
+    "id5": {
+        "text": "Dernière mise à jour",
+        "description": "Date de la dernière mise à jour des données relatives au genre.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Extension",
+        "description": "Informations supplémentaires requises pour tenir compte du contenu local ou pour s'aligner sur d'autres modèles/formalismes de référence.",
+        "comment": "Par exemple : exigences locales en matière d'information ou métadonnées supplémentaires pour s'aligner sur les équivalents FHIR.",
+        "adl14_code": "at0005"
+    },
+    "id15": {
+        "text": "Commentaire",
+        "description": "Description supplémentaire du sexe de l'individu qui n'a pas été saisie dans d'autres éléments de données.",
+        "adl14_code": "at0014"
+    },
+    "id20": {
+        "text": "Sexe assigné à la naissance",
+        "description": "Le sexe d'un individu déterminé par les caractéristiques anatomiques observées et enregistrées à la naissance.",
+        "comment": "Par exemple : \"Homme\", \"Femme\", \"Intersexe\". Il est recommandé de coder avec une terminologie, dans la mesure du possible. Utilisez l'élément \"Commentaire\" ou le SLOT \"Détails\" si nécessaire pour enregistrer des détails plus spécifiques sur le genre de l'individu.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Pronom préféré",
+        "description": "Le pronom qu'une personne choisit d'utiliser pour s'identifier et qu'elle préférerait que les autres utilisent lorsqu'ils s'adressent à elle ou parlent d'elle.",
+        "comment": "Par exemple : \"elle/il\" ; \"il/lui\" ; \"ils/leur\" ; ou \"ze/zir\".",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Genre administratif",
+        "description": "Le sexe d'une personne est utilisé à des fins administratives.",
+        "comment": "Cet élément correspond à ce que la plupart des systèmes actuels décrivent comme le \"sexe\" ou le \"genre\". Par exemple, \"Male\", \"Female\", \"Other\". Cet élément s'aligne sur HL7 FHIR \"Person.gender\". Il est recommandé de coder avec une terminologie, dans la mesure du possible.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Détails supplémentaires",
+        "description": "Détails structurés supplémentaires concernant le sexe des personnes.",
+        "comment": "Détails structurés supplémentaires sur le sexe d'un individu.",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Expression de genre",
+        "description": "L'expression du genre par l'individu tel que démontré par le comportement, la parole, les vêtements ou d'autres caractéristiques externes.",
+        "comment": "Par exemple, \"Masculin\", \"Féminin\", \"Androgyne\" ou \"Alternant\". Il est également possible d'utiliser une description narrative.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Genre légal",
+        "description": "Le genre d'une personne utilisé à des fins officielles ou légales.",
+        "comment": "Par exemple : les documents d'identification tels que l'acte de naissance ou le passeport.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Catégorie de sexe",
+        "description": "Catégorie décrivant l'alignement de l'identité de genre d'un individu sur le sexe qui lui a été assigné à la naissance.",
+        "comment": "Par exemple : cisgenre ; transgenre.",
+        "adl14_code": "at0027"
+    }
+}

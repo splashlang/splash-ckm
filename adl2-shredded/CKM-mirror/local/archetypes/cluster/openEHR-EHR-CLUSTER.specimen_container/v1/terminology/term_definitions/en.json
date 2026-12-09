@@ -1,0 +1,64 @@
+{
+    "id1": {
+        "text": "Specimen container",
+        "description": "Details of a container used to hold, transport and/or archive a specimen for laboratory examination.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Container ID",
+        "description": "The unique identifier given to the container.",
+        "comment": "This has multiple occurrence to make it possible to register several IDs, for example EUDAMED number, batch number, tracing number, suffix number for type of container or manufacturer's barcode.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Container type",
+        "description": "The type of container associated with the specimen.",
+        "comment": "Coding with an external terminology is strongly recommended, such as SNOMED CT, LOINC, or local lab terminologies.\r\n\r\nFor example: Loinc code 'LA20376-2' for Vial. \r\nSNOMED code '702283008' for Non-evacuated blood collection tube, gel separator, '22566001' for Cytology brush, device or '701394007' for General specimen receptacle transport container.",
+        "adl14_code": "at0005"
+    },
+    "id14": {
+        "text": "Description",
+        "description": "Narrative description about the container.",
+        "adl14_code": "at0013"
+    },
+    "id27": {
+        "text": "Additive/s",
+        "description": "Introduced substance to preserve, maintain or enhance the specimen.",
+        "comment": "This element has multiple occurrence to make it possible to register more than one container additives. \r\nCoding with an external terminology is strongly recommended, such as SNOMED CT, preferred IUPAC name (PIN), CAS Registry Number. \r\nExamples: Formalin, Citrate, EDTA.",
+        "adl14_code": "at0026"
+    },
+    "id29": {
+        "text": "Additional details",
+        "description": "Additional structured details related to the specimen container.",
+        "comment": "For example: the location of storage in a biobank, transportation details.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Contents",
+        "description": "The contents of this container.",
+        "comment": "For example: subcontainers; or a specimen.",
+        "adl14_code": "at0029"
+    },
+    "id36": {
+        "text": "Capacity",
+        "description": "The capacity of the container.",
+        "comment": "A narrativ description or the specific capacity, e.g. volume.\r\nFor example:  \"125\" (125 mL), or the text \"Draw volume of 2 mL - 5 ml\", \"Internal dimensions are 12 cm diameter by 9 cm high\".",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Comment",
+        "description": "Additional narrative about the transportation process not captured in other fields.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Components",
+        "description": "Description about the physical components of the container.",
+        "comment": "For example: lid color.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Minimum volum",
+        "description": "The minimum volume to be conditioned in the container.",
+        "adl14_code": "at0038"
+    }
+}

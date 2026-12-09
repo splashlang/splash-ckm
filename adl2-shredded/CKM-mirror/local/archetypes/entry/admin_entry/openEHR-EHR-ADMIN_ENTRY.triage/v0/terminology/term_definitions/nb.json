@@ -1,0 +1,25 @@
+{
+    "id1": {
+        "text": "Triage",
+        "description": "Hastegraden i forbindelse med akutt sykdom eller skade, for å bestemme rekkefølgen på behandling der antall pasienter er større enn kapasiteten for å gi samtidig behandling.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Hastegrad",
+        "description": "Klinisk vurdering av hastegrad for behandling av en skade eller sykdom.",
+        "comment": "Det finnes mange eksempler på triagekategorier. Denne arketypen tillater modellering av enhver kategori ved å inkludere spesifikke verdier i dette dataelementet i ett templat for et spesifikt klinisk scenario. For eksempel: Høy eller Lav; Nå (umiddelbart/livstruende), Snart (haster, inntil 1 time), Går (utsatt, inntil 3 timer), Død (ingen behandling); eller andre definerte kategorier.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Begrunnelse",
+        "description": "Begrunnelse for vurdering.",
+        "comment": "Det anbefales å kode \"Begrunnelse\" med en ekstern terminologi hvis mulig.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Disposisjon",
+        "description": "Den umiddelbare plan for å fortsette helsehjelp hos et individ etter tragering.",
+        "comment": "For eksempel: Må tilsees/regsitrert; henvises til høyere nivå; eller henvises til annen avdeling.\r\nDet anbefales å kode \"Disposisjon\" med en ekstern terminologi.",
+        "adl14_code": "at0004"
+    }
+}

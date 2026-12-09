@@ -1,0 +1,15 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere hver enkelt variabel i NEWS2 skår, og summen av dem.",
+    "use": "Bruk for å registrere hver enkel variabel i NEWS2 skår, og summen av dem.\r\n\r\nI klinisk praksis kan NEWS2 bli brukt til å identifisere klinisk forverring hos pasienter som er i faresonen, eller å legge til rette for en objektiv vurdering av grad av forverring hos en pasient som er akutt syk.\r\n\r\nHvis pasienten har hyperkapnisk respirasjonssvikt, skal man bruke \"SpO₂ Skala 2\" for å kalkulere skåren. I alle andre situasjoner skal man bruke \"SpO₂ Skala 1\".",
+    "misuse": "Skal ikke brukes for registrering av hver enkelt fysiologisk parameter eller klinisk observasjon. Bruk spesifikke OBSERVATION-arketyper for dette formål \r\n- OBSERVATION.blood_pressure (Blodtrykk), \r\n- OBSERVATION.pulse (Puls/ Hjertefrekvens), \r\n- OBSERVATION.respirations (Åndedrett), \r\n- OBSERVATION.body_temperature (Kroppstemperatur), \r\n- OBSERVATION.avpu, CLUSTER.ambient_oxygen (Innåndet oksygen) og \r\n- OBSERVATION.indirect_oximetry (Pulsoksymetri).\r\n\r\nSkal ikke brukes til barn og tenåringer under 16 år, bruk en egen arketype som representerer Pediatric Early Warning Score (PEWS/PEVS) for dette formålet.\r\n\r\nSkal ikke brukes under svangerskap og postpartum-perioden. Bruk en arketypen spesifikt for bruk under svangerskap, for eksempel ONEWS, for dette formålet.",
+    "keywords": [
+        "varsling",
+        "triage",
+        "NEWS",
+        "sats",
+        "MEWS",
+        "TILT",
+        "forverring"
+    ]
+}

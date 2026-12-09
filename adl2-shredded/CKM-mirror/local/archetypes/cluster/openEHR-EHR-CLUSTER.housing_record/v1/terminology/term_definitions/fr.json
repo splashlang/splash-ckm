@@ -1,0 +1,56 @@
+{
+    "id1": {
+        "text": "Fiche de logement",
+        "description": "Détails concernant un domicile unique ou un autre lieu de résidence d'une personne pendant une période donnée.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Cadre résidentiel",
+        "description": "Catégorie décrivant le lieu de vie d'un individu.",
+        "comment": "Dans la mesure du possible, il est préférable de coder le cadre résidentiel à l'aide d'une terminologie. Les ensembles de valeurs pour cet élément de données sont susceptibles de varier d'une juridiction à l'autre - on s'attend à ce qu'ils soient généralement définis dans un modèle spécifique au cas d'utilisation. Par exemple : \"résidence privée\", \"établissement d'hébergement assisté\", \"établissement de soins pour personnes âgées\", \"établissement d'hébergement de crise à court terme\" ou \"lieu public/refuge temporaire\".",
+        "adl14_code": "at0001"
+    },
+    "id5": {
+        "text": "Détails de l'adresse",
+        "description": "L'adresse de la résidence.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Nom/label",
+        "description": "Un nom ou une étiquette associé(e) à ce logement ou à ce cadre résidentiel, qui permet de le distinguer d'autres dossiers de logement.",
+        "comment": "Par exemple : \"Maison de vacances\" ; ; \"Premier domicile\" ; ou \"Sans domicile fixe\".",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Date de début",
+        "description": "Date à laquelle une personne a commencé à vivre dans le foyer ou l'établissement résidentiel.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Date de cessation",
+        "description": "Date à laquelle une personne a cessé de vivre dans le foyer ou l'établissement résidentiel.",
+        "adl14_code": "at0008"
+    },
+    "id14": {
+        "text": "Durée du contrat",
+        "description": "Le droit légal de l'individu d'occuper le domicile ou le cadre résidentiel.",
+        "comment": "Dans la mesure du possible, il est préférable de coder l'occupation à l'aide d'une terminologie. Les ensembles de valeurs pour cet élément de données sont susceptibles de varier d'une juridiction à l'autre - il est prévu qu'ils soient généralement définis dans le cadre d'un modèle spécifique à un cas d'utilisation. Par exemple : \"propriétaire ayant contracté une hypothèque\" ; \"locataire\" ; ou \"pas de mode d'occupation\".",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Commentaire",
+        "description": "Informations supplémentaires sur le foyer ou l'établissement résidentiel qui n'ont pas été saisies dans d'autres champs.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Description",
+        "description": "Description narrative du domicile ou du cadre résidentiel.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Détails supplémentaires",
+        "description": "Plus de détails sur le foyer ou l'établissement résidentiel.",
+        "comment": "Par exemple : des détails sur la structure d'un logement, y compris les escaliers, l'ascenseur, l'électricité ou la cave ; ou les personnes qui résident au même endroit, telles que les membres de la famille et le nombre d'enfants vivant dans l'appartement.",
+        "adl14_code": "at0018"
+    }
+}

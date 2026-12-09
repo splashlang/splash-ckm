@@ -1,0 +1,12 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Ein generischer Container-Archetyp, um Informationen über das Ergebnis eines Tests oder einer Bewertung zu erhalten.",
+    "use": "Wird als generischer Archetype verwednet, um Informationen über das Ergebnis eines eigenständigen Tests, einer unabhängigen Bewertung oder einer Gruppe von zugehörigen Ergebnissen zu erhalten.\r\n\r\nEs wird erwartet, dass jeder COMPOSITION.Ergebnisbericht-Archetyp mindestens einen OBSERVATION-Archetyp enthält, der die Testergebnisse beinhaltet. Um den kompletten klinischen Kontext abzudecken, könnten je nach Komplexität des Tests oder der Bewertung andere Archetypen mit intigriert werden.\r\n\r\nHäufige Anwendungsfälle sind:\r\n- eine oder mehrere Probenbezogene Pathologie- / Labortestergebnisse;\r\n- ein oder mehrere zeitbezogene bildgebende Untersuchungsergebnisse;\r\n- ein EKG-Ergebnis; oder\r\n- eine Audiogramm-Hörbewertung.\r\n\r\nDer Hauptabschnitt \"Content\" wurden absichtlich ausgelassen. Dadurch kann dieser Abschnitt mit beliebigen SECTION- oder ENTRY-Archetypen gefüllt werden.",
+    "misuse": "Nicht für Berichte zu verwenden, die nicht mit einem Ergebnis für eine Prüfung oder Bewertung zusammenhängen. Verwenden Sie gegebenenfalls den generischen COMPOSITION.Bericht oder zweckspezifische COMPOSITIONs.\r\n\r\n\r\nNicht für Test- oder Bewertungsergebnisse zu verwenden, die im Rahmen einer Beratungsnotiz aufgezeichnet werden, z.B. Glasgow Koma-Skala im Rahmen einer Notfallberatung - verwenden Sie dazu den Archetyp OBSERVATION.glasgow_coma_scale als eine Komponente innerhalb des COMPOSITION.encouter.",
+    "keywords": [
+        "Bericht",
+        "Test",
+        "Ergebnis",
+        "Diagnostik"
+    ]
+}

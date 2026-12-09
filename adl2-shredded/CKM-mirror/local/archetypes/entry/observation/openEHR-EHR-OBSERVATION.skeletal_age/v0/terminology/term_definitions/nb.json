@@ -1,0 +1,125 @@
+{
+    "id1": {
+        "text": "Skjelettalder",
+        "description": "Et estimat av biologisk alder ved å vurdere graden av modning av skjelettet.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i en template eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Skjelettalder",
+        "description": "Et estimat av biologisk alder ved å vurdere graden av modning av skjelettet.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om målingen som ikke er registrert i andre felt.",
+        "adl14_code": "at0006"
+    },
+    "id10": {
+        "text": "Modalitet",
+        "description": "Modalitet benyttet for å estimere skjelettalder.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Røntgen",
+        "description": "*",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "MR",
+        "description": "*",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "CT",
+        "description": "*",
+        "adl14_code": "at0012"
+    },
+    "id15": {
+        "text": "Kroppssted",
+        "description": "Registrering av ett enkelt område på kroppen hvor vurderingen ble utført.",
+        "comment": "Koding av \"Kroppssted\" med en terminologi er ønskelig om mulig.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Strukturert kroppssted",
+        "description": "Strukturert anatomisk lokalisering hvor undersøkelsen ble utført.",
+        "adl14_code": "at0015"
+    },
+    "at17": {
+        "text": "Hånd og håndledd",
+        "description": "*",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Nakkevirvler",
+        "description": "*",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Pannebihuler",
+        "description": "*",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Midt-palatin sutur",
+        "description": "*",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Vurderingsmetode",
+        "description": "Vurderingsmetoden som ble benyttet for å estimere skjelettalder.",
+        "comment": "For eksempel: Greulich & Pyle, Fishman method.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Ultralyd",
+        "description": "*",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Tenner",
+        "description": "*",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Kragebein",
+        "description": "*",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Tarmbeinet",
+        "description": "*",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Lårbeinshodet",
+        "description": "*",
+        "adl14_code": "at0026"
+    },
+    "id29": {
+        "text": "Konfunderende faktorer",
+        "description": "Fritekstbeskrivelse av problemer eller faktorer som kan ha påvirkning på målingen.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som er nødvendig for å registrere lokalt innhold/kontekst, eller for å sammenstille med andre referansemodeller/formalismer.",
+        "comment": "F.eks lokale informasjonskrav eller ekstra metadata for å tilpasse med FHIR eller CIMI ekvivalenter.",
+        "adl14_code": "at0029"
+    },
+    "ac9000": {
+        "text": "Modalitet (synthesised)",
+        "description": "Modalitet benyttet for å estimere skjelettalder. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Kroppssted (synthesised)",
+        "description": "Registrering av ett enkelt område på kroppen hvor vurderingen ble utført. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

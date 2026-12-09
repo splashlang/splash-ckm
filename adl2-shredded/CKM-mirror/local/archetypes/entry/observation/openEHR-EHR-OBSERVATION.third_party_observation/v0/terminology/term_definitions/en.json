@@ -1,0 +1,43 @@
+{
+    "id1": {
+        "text": "Carer observation",
+        "description": "Third party observer/carer's observations or concerns about an individual.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Stimulus",
+        "description": "Stimulus triggering the response being observed.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Description",
+        "description": "Narrative description about the observation or concern.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Comment",
+        "description": "Additional narrative about the observation or concern, not captured in other fields.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Level of concern",
+        "description": "Degree of concern displayed by third party.",
+        "adl14_code": "at0007"
+    },
+    "id15": {
+        "text": "Third party details",
+        "description": "Information about the observer.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0016"
+    }
+}

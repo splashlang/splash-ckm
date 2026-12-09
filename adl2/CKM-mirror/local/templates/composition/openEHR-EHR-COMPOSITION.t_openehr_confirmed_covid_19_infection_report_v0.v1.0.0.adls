@@ -1,0 +1,578 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=1b7dc82e-55a1-4033-b5ab-67e3194772f9; build_uid=c0d724e8-a2a9-487b-a8b9-57158ea96131)
+	openEHR-EHR-COMPOSITION.t_openehr_confirmed_covid_19_infection_report_v0.v1.0.0
+
+specialize
+	openEHR-EHR-COMPOSITION.report.v1.3.1
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"unmanaged">
+	original_author = <
+		["name"] = <"Ian McNicoll">
+		["date"] = <"2020-03-08">
+		["organisation"] = <"freshEHR Clinical Informatics">
+		["email"] = <"ian@freshEHR.com">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template 7426b67d-3011-4b5c-bff4-a8e5e728b1b9 (openEHR confirmed COVID-19 infection report.v0)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"openEHR Foundation">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"org.openehr">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"To provide an epidemiological report on Confirmed COVID-19 infection, in accordance with WHO guidance (10th March 2020).">
+			use = <"To provide an epidemiological report on Confirmed COVID-19 infection, in accordance with WHO guidance (10th March 2020).">
+		>
+	>
+
+definition
+	COMPOSITION[at0000.1] matches {
+		content matches {
+			use_archetype SECTION[at0.9000, openEHR-EHR-SECTION.t_openehr_confirmed-adhoc.v1] 
+			use_archetype SECTION[at0.9001, openEHR-EHR-SECTION.t_openehr_confirmed-adhoc_2.v1] 
+			use_archetype SECTION[at0.9002, openEHR-EHR-SECTION.t_openehr_confirmed-adhoc_3.v1] 
+			use_archetype SECTION[at0.9003, openEHR-EHR-SECTION.t_openehr_confirmed-adhoc_4.v1] 
+		}
+		/context[at9002]/other_context[at0001]/items matches {
+			ELEMENT[at0002.1] 
+		}
+		/context[at9002]/other_context[at0001]/items[at0005]/value[at9004]/value matches {"STATUS-NO", "PARTIAL", "YES"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"openEHR confirmed COVID-19 infection report.v0">
+				description = <"Document to communicate information to others, commonly in response to a request from another party.">
+			>
+			["at0002.1"] = <
+				text = <"Country case ID">
+				description = <"Identification information about the report.">
+			>
+			["at0.9000"] = <
+				text = <"Reporting">
+				description = <"Reporting">
+			>
+			["at0.9001"] = <
+				text = <"Clinical status">
+				description = <"Clinical status">
+			>
+			["at0.9002"] = <
+				text = <"Exposure">
+				description = <"Exposure">
+			>
+			["at0.9003"] = <
+				text = <"Outcome">
+				description = <"Outcome">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events matches {
+			EVENT[at0002.1] 
+			EVENT[at0002] occurrences matches {0} 
+		}
+		/protocol[at0004]/items matches {
+			ELEMENT[at0068] occurrences matches {0} 
+			CLUSTER[at0094] occurrences matches {0} 
+			ELEMENT[at0111] occurrences matches {0} 
+			ELEMENT[at0121] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"First test">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0002.1"] = <
+				text = <"First test">
+				description = <"Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_openehr_confirmed-adhoc.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype OBSERVATION[at0.9004, openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Reporting">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9004"] = <
+				text = <"First test">
+				description = <"First test">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events matches {
+			EVENT[at0002.1] 
+			EVENT[at0002] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Symptom/sign screening">
+				description = <"Series of questions and associated answers used to screen for symptoms or signs.">
+			>
+			["at0002.1"] = <
+				text = <"At test">
+				description = <"Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_openehr_confirmed-procedure_screening.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.procedure_screening.v1.0.7
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events matches {
+			EVENT[at0002.1] 
+			EVENT[at0002] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Procedure screening">
+				description = <"Series of questions and associated answers used to screen for procedures that has been carried out in the past.">
+			>
+			["at0002.1"] = <
+				text = <"At testing">
+				description = <"Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_openehr_confirmed-management_screening.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.management_screening.v2.0.4
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events matches {
+			EVENT[at0002.1] 
+			EVENT[at0002] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Management/treatment screening">
+				description = <"Series of questions and associated answers used to screen for clinical management including, but not limited to treatments, therapies and hospitalisation.">
+			>
+			["at0002.1"] = <
+				text = <"At testing">
+				description = <"Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_openehr_confirmed-adhoc_2.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype OBSERVATION[at0.9005, openEHR-EHR-OBSERVATION.story.v1] 
+			use_archetype OBSERVATION[at0.9006, openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign.v1] 
+			use_archetype OBSERVATION[at0.9007, openEHR-EHR-OBSERVATION.t_openehr_confirmed-procedure_screening.v1] 
+			use_archetype OBSERVATION[at0.9008, openEHR-EHR-OBSERVATION.t_openehr_confirmed-management_screening.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Clinical status">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9005"] = <
+				text = <"Story/History">
+				description = <"Story/History">
+			>
+			["at0.9006"] = <
+				text = <"Symptom/sign screening">
+				description = <"Symptom/sign screening">
+			>
+			["at0.9007"] = <
+				text = <"Procedure screening">
+				description = <"Procedure screening">
+			>
+			["at0.9008"] = <
+				text = <"Management/treatment screening">
+				description = <"Management/treatment screening">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_openehr_confirmed-occupation_record.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.occupation_record.v1.2.0
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0016] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0013] occurrences matches {0} 
+			ELEMENT[at0019] occurrences matches {0} 
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0014] occurrences matches {0} 
+		}
+		/items[at0005]/value matches {
+			DV_TEXT[at9001] matches {}.default matches {
+				value matches {"Healthcare worker"}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Occupation record">
+				description = <"A single job or role carried out by an individual during a specified period of time.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_openehr_confirmed-occupation_summary.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.occupation_summary.v1.0.3
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0004.1] 
+			use_archetype CLUSTER[at0003.1, openEHR-EHR-CLUSTER.t_openehr_confirmed-occupation_record.v1] 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+		}
+		/protocol[at0007]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Occupation">
+				description = <"Summary or persistent information about an individual's current and past jobs and/or roles.">
+			>
+			["at0004.1"] = <
+				text = <"Is healthcare worker?">
+				description = <"Statement about the individual's current employment.">
+			>
+			["at0003.1"] = <
+				text = <"Occupation record">
+				description = <"Occupation record">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_openehr_confirmed-adhoc_3.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9009, openEHR-EHR-EVALUATION.t_openehr_confirmed-occupation_summary.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Exposure">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9009"] = <
+				text = <"Occupation">
+				description = <"Occupation">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test_2.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events matches {
+			EVENT[at0002.1] 
+			EVENT[at0002] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Last test">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0002.1"] = <
+				text = <"Last test">
+				description = <"Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign_2.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events matches {
+			EVENT[at0002.1] 
+			EVENT[at0002] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Post test symptom/sign screening">
+				description = <"Series of questions and associated answers used to screen for symptoms or signs.">
+			>
+			["at0002.1"] = <
+				text = <"Post testing">
+				description = <"Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_openehr_confirmed-procedure_screening_2.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.procedure_screening.v1.0.7
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events matches {
+			EVENT[at0002.1] 
+			EVENT[at0002] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Post test procedure screening">
+				description = <"Series of questions and associated answers used to screen for procedures that has been carried out in the past.">
+			>
+			["at0002.1"] = <
+				text = <"Post testing">
+				description = <"Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_openehr_confirmed-management_screening_2.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.management_screening.v2.0.4
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events matches {
+			EVENT[at0002.1] 
+			EVENT[at0002] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Post test management/treatment screening">
+				description = <"Series of questions and associated answers used to screen for clinical management including, but not limited to treatments, therapies and hospitalisation.">
+			>
+			["at0002.1"] = <
+				text = <"At testing">
+				description = <"Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-ADMIN_ENTRY.t_openehr_confirmed-episode_institution.v1.0.0
+
+specialize
+	openEHR-EHR-ADMIN_ENTRY.episode_institution.v0.0.1-alpha
+
+definition
+	ADMIN_ENTRY[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0002.1] 
+			ELEMENT[at0006] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[at9018] matches {
+						value matches {"Recovered/healthy", "Not recovered", "Death"}
+					}
+				}
+			}
+			ELEMENT[at0003] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Admission">
+				description = <"Administrative details about a period of admitted patient care between a formal or statistical admission and a discharge, characterised by only one type of care from a healthcare institution or service.">
+			>
+			["at0002.1"] = <
+				text = <"Date of release or death">
+				description = <"The date or date-time of the formal or statistical end of the admission.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_openehr_confirmed-adhoc_4.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype OBSERVATION[at0.9010, openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test_2.v1] 
+			use_archetype OBSERVATION[at0.9011, openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign_2.v1] 
+			use_archetype OBSERVATION[at0.9012, openEHR-EHR-OBSERVATION.t_openehr_confirmed-procedure_screening_2.v1] 
+			use_archetype OBSERVATION[at0.9013, openEHR-EHR-OBSERVATION.t_openehr_confirmed-management_screening_2.v1] 
+			use_archetype ADMIN_ENTRY[at0.9014, openEHR-EHR-ADMIN_ENTRY.t_openehr_confirmed-episode_institution.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Outcome">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9010"] = <
+				text = <"Last test">
+				description = <"Last test">
+			>
+			["at0.9011"] = <
+				text = <"Post test symptom/sign screening">
+				description = <"Post test symptom/sign screening">
+			>
+			["at0.9012"] = <
+				text = <"Post test procedure screening">
+				description = <"Post test procedure screening">
+			>
+			["at0.9013"] = <
+				text = <"Post test management/treatment screening">
+				description = <"Post test management/treatment screening">
+			>
+			["at0.9014"] = <
+				text = <"Admission">
+				description = <"Admission">
+			>
+		>
+	>
+

@@ -1,0 +1,21 @@
+	SECTION[id1.1] matches {
+		items matches {
+			use_archetype OBSERVATION[id0.9027, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9028, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_2.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9029, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_3.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9030, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_4.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9031, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_5.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9032, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_6.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9033, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_7.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9034, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_8.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9035, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_9.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9036, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_10.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9037, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_11.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9038, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_12.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9039, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_13.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9040, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_14.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9041, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_15.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9042, openEHR-EHR-OBSERVATION.pf_ratio.v1] 
+		}
+	}
+

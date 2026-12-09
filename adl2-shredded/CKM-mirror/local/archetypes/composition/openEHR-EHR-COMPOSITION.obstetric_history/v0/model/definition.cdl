@@ -1,0 +1,15 @@
+	COMPOSITION[id1] matches {
+		category matches {
+			DV_CODED_TEXT[id2] matches {
+				defining_code matches {[at9000]}
+			}
+		}
+		context matches {
+			EVENT_CONTEXT[id3] matches {
+				other_context matches {
+					ITEM_TREE[id4] 
+				}
+			}
+		}
+	}
+

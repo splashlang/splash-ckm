@@ -1,0 +1,23 @@
+	CLUSTER[id1.1] matches {
+		items matches {
+			ELEMENT[id2.1] 
+			ELEMENT[id3] occurrences matches {0} 
+			use_archetype CLUSTER[id10.1, openEHR-EHR-CLUSTER.t_slovenia_res-hip_arthroplasty.v1] occurrences matches {0..1} 
+			ELEMENT[id22] occurrences matches {0} 
+			ELEMENT[id6] occurrences matches {0} 
+			ELEMENT[id21.1] 
+			ELEMENT[id23.1] 
+			ELEMENT[id24] occurrences matches {0} 
+			ELEMENT[id26] occurrences matches {0} 
+			ELEMENT[id8] occurrences matches {0} 
+			ELEMENT[id25] occurrences matches {0} 
+			ELEMENT[id9] occurrences matches {0} 
+			allow_archetype CLUSTER[id10] matches {
+				include
+					archetype_id/value matches {/.*/}
+			}
+		}
+		/items[id4]/value[id9001]/value matches {preferred "standard", "revision"}
+		/items[id5]/value[id9004]/value matches {"Zimmer", "Endoplus - S&N", "Link", "Lima", "Cremascoli - Wright", "Biomet", "J&J", "Protek", "Mathys", "Medacta International", "Unior", "Helipro", "Unknown"}
+	}
+

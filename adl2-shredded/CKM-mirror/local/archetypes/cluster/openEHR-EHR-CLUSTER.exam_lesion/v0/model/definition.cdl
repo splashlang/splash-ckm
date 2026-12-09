@@ -1,0 +1,108 @@
+	CLUSTER[id1] matches {
+		items cardinality matches {1..*; unordered} matches {
+			ELEMENT[id3] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9004] 
+				}
+			}
+			ELEMENT[id16] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9005] 
+				}
+			}
+			ELEMENT[id13] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9006] 
+				}
+			}
+			ELEMENT[id4] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9007] 
+				}
+			}
+			ELEMENT[id14] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id9008] matches {
+						property matches {[at9000]}
+						[magnitude, units] matches {
+							[{|>=0.0|}, {"mm"}],
+							[{|>=0.0|}, {"cm"}],
+							[{|>=0.0|}, {"[in_i]"}]
+						}
+					}
+				}
+				name matches {
+					DV_CODED_TEXT[id9009] matches {
+						defining_code matches {[ac9001]}
+					}
+				}
+			}
+			ELEMENT[id19] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id9010] matches {
+						property matches {[at9000]}
+						[magnitude, units] matches {
+							[{|>=0.0|}, {"mm"}],
+							[{|>=0.0|}, {"cm"}],
+							[{|>=0.0|}, {"[in_i]"}]
+						}
+					}
+				}
+			}
+			ELEMENT[id15] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id9011] matches {
+						property matches {[at9000]}
+						[magnitude, units] matches {
+							[{|>=0.0|}, {"mm"}],
+							[{|>=0.0|}, {"cm"}],
+							[{|>=0.0|}, {"[in_i]"}]
+						}
+					}
+				}
+				name matches {
+					DV_CODED_TEXT[id9012] matches {
+						defining_code matches {[ac9002]}
+					}
+				}
+			}
+			ELEMENT[id25] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id9013] matches {
+						property matches {[at9003]}
+						[magnitude, units] matches {
+							[{|>=0.0|}, {"mm2"}],
+							[{|>=0.0|}, {"cm2"}],
+							[{|>=0.0|}, {"[sin_i]"}],
+							[{|0.0..100.0|}, {"%{Body}"}]
+						}
+					}
+				}
+			}
+			ELEMENT[id2] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9014] 
+				}
+			}
+			allow_archetype CLUSTER[id12] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.anatomical_location(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.anatomical_location_relative(-[a-zA-Z0-9_]+)*\.v2\..*|openEHR-EHR-CLUSTER\.anatomical_location_circle(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+			allow_archetype CLUSTER[id5] 
+			allow_archetype CLUSTER[id6] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.media_file(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+			ELEMENT[id7] matches {
+				value matches {
+					DV_TEXT[id9015] 
+				}
+			}
+			ELEMENT[id8] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9016] 
+				}
+			}
+		}
+	}
+

@@ -1,0 +1,10 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere årsaker som kan ha vært av signifikans for pasientens helsetilstand, dette i tillegg til indirekte årsaker og umiddelbar dødsårsak.",
+    "use": "Brukes for å registrere årsaker som kan ha vært av signifikans for pasientens helsetilstand, dette i tillegg til indirekte årsaker og umiddelbar dødsårsak.\r\nDenne arketypen er spesifikt designet for bruk i konteksten av en EVALUATION.cause_of_death arketypen registrering.\r\n\r\nDet anbefales på det sterkeste å benytte ICD-10 eller tilsvarende koding.",
+    "misuse": "Skal ikke brukes for å registrere indirekte årsaker og umiddelbar dødsårsak, bruk i stedet EVALUATION.cause_of_death til dette.",
+    "keywords": [
+        "komorbiditet",
+        "sekundære tilstander"
+    ]
+}

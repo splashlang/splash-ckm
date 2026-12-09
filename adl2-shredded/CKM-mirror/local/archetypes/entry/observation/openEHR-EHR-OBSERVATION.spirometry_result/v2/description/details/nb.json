@@ -1,0 +1,24 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere resultatet av en lungefunksjonstest utført med et spirometer eller en PEF-måler.",
+    "use": "Brukes for å registrere resultatene av en spirometriundersøkelse eller en PEF-måling.\r\n\r\nDenne arketypen er ment for bruk til å registrere resultater fra: \r\n- elektroniske og mekaniske måleinstrumenter. Bruk elementet \"Målingstype\" under Protokoll for å registrere hvilken målemetode som ble brukt.\r\n- både oral og nasal ekspiratorisk og inspiratorisk testing. Bruk elementet \"Metode\" under Protokoll for å registrere hvordan målingen ble utført. For eksempel munnstykke eller maske. Målinger med ulikt \"Metode\" må registreres med separate instanser av arketypen.\r\n- inspiratoriske og ekspiratoriske målinger. Testens navn vil angi om den gir et ekspiratorisk eller inspiratorisk resultat. \r\n\r\nHvis spirometriundersøkelsen utføres i forbindelse med administrering av bronkodilatorer eller irritanter/allergener, så bør detaljene om hva som er administrert registreres ved bruk av arketypen ACTION.medication (Legemiddelhåndtering) i samme COMPOSITION. \r\n\r\nHvis man må registrere ytterligere informasjon om kroppstemperatur, lufttrykk eller luftfuktighet i omgivelsene, kan detaljene om dette registeres ved hjelp av andre arketyper. Kroppstemperatur kan registreres ved bruk av arketypen OBSERVATION.body_temperature (Kroppstemperatur) i samme COMPOSITION. Lufttrykk eller luftfuktighet kan registreres ved bruk av arketypen CLUSTER.environmental_conditions i SLOTet \"Omgivelsesforhold\".\r\n\r\n\"Uspesifisert hendelse\" kan repeteres og begrenses for å støtte representasjon av\r\n- Flere målinger og gjennomsnitt av disse – \"Uspesifisert hendelse\" repeteres så mange ganger som nødvendig, samt i tillegg en intervallhendelse med den matematiske funksjonen \"gjennomsnitt\"\r\n- Resultatet av provokasjons- eller reversilibilitetstest – repeter \"Uspesifisert hendelse\" og endre navn til \"Baseline\" og Etter provokasjon/bronkodilator. Der det er passende, kan det spesifiseres en tidsforskyvning.",
+    "misuse": "Skal ikke brukes for å registrere resultatene av andre typer lungefunksjonstester, som for eksempel plethysmografi eller lungediffusjonstester. Bruk spesifikke arketyper for disse formålene.\r\n\r\nSkal ikke brukes for å registrere blodgassverdier. Til dette brukes arketypen OBSERVATION.laboratory_test_result (Laboratorieresultat).\r\n\r\nSkal ikke brukes for å registrere pulsoksymetrimålinger. Til dette brukes arketypen OBSERVATION.pulse_oximetry (Pulsoksymetri).",
+    "keywords": [
+        "pulmonar,",
+        "lunge",
+        "spirometri",
+        "PEF",
+        "PEFR",
+        "bronkie",
+        "bronkial",
+        "luftvei",
+        "kols",
+        "astma",
+        "pusteprøve",
+        "blåsetest",
+        "belastningsspiro",
+        "løpetest",
+        "astmaundersøkelse",
+        "metakolintest"
+    ]
+}

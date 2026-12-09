@@ -1,0 +1,456 @@
+{
+    "id1": {
+        "text": "Graviditetssammenfatning",
+        "description": "En oversikt eller oppsummering av en bekreftet graviditet og utfall, inkludert svangerskapsperioden, fødselen og den umiddelbare postpartum perioden.",
+        "adl14_code": "at0000"
+    },
+    "id8": {
+        "text": "*Number of fetuses (en)",
+        "description": "Antall foster identifisert i livmoren.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Fødselsstart",
+        "description": "Måten fødselen startet på.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Spontant",
+        "description": "Spontan fødselssart, uten intervensjon.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Indusert",
+        "description": "Indusert fødsel(start).",
+        "adl14_code": "at0010"
+    },
+    "id17": {
+        "text": "Fødselens totale varighet",
+        "description": "Den totale varigheten av fødselens alle tre stadier.",
+        "adl14_code": "at0016"
+    },
+    "id23": {
+        "text": "Riestimmulerende metode",
+        "description": "Metoden brukt for stimulering av rier etter fødselsstart.",
+        "comment": "Koding av \"Riestimmulerende metode\" med en ønsket terminologi, hvor det er mulig.",
+        "adl14_code": "at0022"
+    },
+    "id29": {
+        "text": "*Per infant (en)",
+        "description": "*Information about a single fetus or newborn infant. (en)",
+        "comment": "Disse dataelementene kan brukes til å registrere detaljer om levedefødte eller dødfødte barn.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Fødselstidspunkt",
+        "description": "*Date and time of delivery for the infant. (en)",
+        "comment": "Dette dataelementet kan bli brukt til å befolke den nyfødtes helsejournal ved å bruke dataelementet \"Fødselsdato\" i arketypen EVALUATION.birth_details (Fødselsdetaljer).",
+        "adl14_code": "at0029"
+    },
+    "id37": {
+        "text": "Navn (label)",
+        "description": "*Identification of the infant. (en)",
+        "comment": "Identifikasjonen kan være navnet til det nyfødte barnet, eller en type identifikasjon gitt til ikke levedyktige foster.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Tilordnet kjønn",
+        "description": "*Sex of the infant  by direct observation of external genitalia. (en)",
+        "comment": "Kodet med en terminologi er foretrukket, om det er mulig. For eksemplel: Gutt, Jente, Uavklart kjønn. Uavklart kjønn brukes når det ikke er mulig å avgjøre om det er en gutt eller en jente ved å undersøke de ytre kjønnsorganene. Dette dataelementet kan bli brukt til å befolke den nyfødtes helsejournal ved å bruke dataelementet \"Tilordnet kjønn ved fødsel\" i arketypen EVALUATION.gender (Kjønn).",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "*Birthweight (en)",
+        "description": "*Weight of the infant at delivery. (en)",
+        "comment": "Dette dataelementet kan bli brukt til å befolke den nyfødtes helsejournal ved å bruke dataelementet \"Vekt\" og \"Fødsel\" Hendelse i arketypen EVALUATION.body_weight (Kroppsvekt).",
+        "adl14_code": "at0038"
+    },
+    "id46": {
+        "text": "Ledende del",
+        "description": "*Presenting part of the infant at delivery. (en)",
+        "comment": "Den kliniske konteksten for å registrere dette dataelementet er kun ved forløsning, ikke ved andre tidspunkt i fødselsforløpet.",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "Hodet",
+        "description": "*The vertex was the presenting part. (en)",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Sete",
+        "description": "*The breech was the presenting part. (en)",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Ansikt",
+        "description": "*The face was the presenting part. (en)",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Pannen",
+        "description": "*The brow was the presenting part. (en)",
+        "adl14_code": "at0049"
+    },
+    "id62": {
+        "text": "Nyfødt komplikasjon",
+        "description": "Detaljer om enhver komplikasjon som angår det nyfødte barnet.",
+        "comment": "Nyfødt komplikasjoner registrert i denne maternelle \"Graviditets sammenfatning\" arketypen, kan brukes til å befolke EVALUATION.problem_diagnosis (Problem/diagnose) eller ACTION.procedure (Prosedyre) arketypene som en del av en problemliste eller lignende i den nyfødtes helsejournal.",
+        "adl14_code": "at0061"
+    },
+    "id63": {
+        "text": "Komplikasjon",
+        "description": "Identifisering av komplikasjonen etter fødsel.",
+        "comment": "Koding av \"Komplikasjon\" med en ønsket terminologi, der det er mulig. For eksempel neonatal hypoglykemi eller hypotermi.",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "Startidspunkt/dato",
+        "description": "Startidspunkt og/eller dato for komplikasjonen.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse av komplikasjonen.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Maternell komplikasjon",
+        "description": "Detaljer angående graviditetskomplikasjoner eller fødselskomplikasjoner som påvirker moren.",
+        "comment": "Maternelle komplikasjoner registrert i denne maternelle \"Graviditets sammenfatning\" arketypen, kan brukes til å befolke EVALUATION.problem_diagnosis (Problem/diagnose) eller ACTION.procedure (Prosedyre) arketypene som en del av en maternell problemliste eller lignende. Alternativt, kan disse komplikasjonene hentes fra relevante registreringer fra tidligere dokumentert i den maternelle helsejournalen ved bruk av EVALUATION.problem_diagnosis (Problem/diagnose) or ACTION.procedure (Prosedyre) arketypene.",
+        "adl14_code": "at0065"
+    },
+    "id67": {
+        "text": "Komplikasjon",
+        "description": "Identifisering av komplikasjon.",
+        "comment": "Koding av \"Komplikasjon\" med en ønsket terminologi, hvor det er mulig. For eksempel postpartum blødning eller pre-eklampsi.",
+        "adl14_code": "at0066"
+    },
+    "id68": {
+        "text": "Starttidspunkt/dato",
+        "description": "Start tidspunkt/dato angående komplikasjonen, satt etter en vurdering gjort av en kliniker.",
+        "comment": "Finnes det bare et delvis/ufullstendig tidspunkt, så aksepteres det.",
+        "adl14_code": "at0067"
+    },
+    "id69": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse av den maternelle komplikasjonen.",
+        "adl14_code": "at0068"
+    },
+    "id83": {
+        "text": "Sist oppdatert",
+        "description": "Dato/tidspunktet graviditets sammenfatningen sist ble oppdatert.",
+        "adl14_code": "at0082"
+    },
+    "id84": {
+        "text": "Graviditetssammenfattning",
+        "description": "Fritekst beskrivelse som omhandler hele svangerskapet og fødsel, inkludert komplikasjoner.",
+        "comment": "Dette dataelementet kan brukes til å befolke dataelementet \"Svangerskap/fødsel sammendrag\" i arketypen EVALUATION.birth_detalis i barnets helsejournal.",
+        "adl14_code": "at0083"
+    },
+    "id95": {
+        "text": "*Early pregnancy outcome (en)",
+        "description": "*Outcome of the pregnancy as a whole. (en)",
+        "comment": "*This data element is only used to record the outcome of a pregnancy, before it is useful to record an outcome on a per fetus basis. For example: a 'miscarriage' or a 'missed abortion'. Coding of the 'Early pregnancy outcome' with an external terminology is recommended. If it is necessary to record outcome information per infant or fetus use the 'Infant outcome' data element instead.  This data element is redundant if 'Infant outcome' has been recorded.  (en)",
+        "adl14_code": "at0094"
+    },
+    "id97": {
+        "text": "Induksjonsmetode",
+        "description": "Induksjonsmetoden som er brukt.",
+        "comment": "Koding av \"Induksjonsmetode\" med en ønsket teminologi, hvor dette er mulig.",
+        "adl14_code": "at0096"
+    },
+    "id98": {
+        "text": "Induksjonsindikasjon",
+        "description": "Årsaken/indikasjonen til at fødselen blir indusert.",
+        "adl14_code": "at0097"
+    },
+    "id105": {
+        "text": "Assistert reproduksjon?",
+        "description": "Var graviditeten et resultat av assistert befuktningsteknologi?",
+        "comment": "Sant, dersom assistert befruktning var avgjørende for å bli gravid.",
+        "adl14_code": "at0104"
+    },
+    "id106": {
+        "text": "Assistert reproduksjon type",
+        "description": "Hvilken type assistert befruktning ble brukt for å oppnå graviditeten.",
+        "comment": "Kodet med terminologi er foretrukket, dersom det er mulig.",
+        "adl14_code": "at0105"
+    },
+    "at106": {
+        "text": "Fot",
+        "description": "*A foot was the presenting part. (en)",
+        "adl14_code": "at0106"
+    },
+    "at107": {
+        "text": "Arm",
+        "description": "*An arm was the presenting part. (en)",
+        "adl14_code": "at0107"
+    },
+    "id110": {
+        "text": "Ernæring",
+        "description": "*Narrative description about feeding of the infant. (en)",
+        "adl14_code": "at0109"
+    },
+    "at112": {
+        "text": "Ingen fødsel",
+        "description": "Ingen fødselsstart.",
+        "adl14_code": "at0112"
+    },
+    "at113": {
+        "text": "Gutt",
+        "description": "Barnet er tilsynelatende fysisk en gutt.",
+        "adl14_code": "at0113"
+    },
+    "at114": {
+        "text": "Jente",
+        "description": "Barnet er tilsynelatende fysisk en gutt.",
+        "adl14_code": "at0114"
+    },
+    "at115": {
+        "text": "Uavklart kjønn",
+        "description": "Barnets kjønn er uavklart, da det ikke er mulig å avgjøre ved observasjon av fysiske karakteristika.",
+        "adl14_code": "at0115"
+    },
+    "id119": {
+        "text": "Perineum",
+        "description": "Kodet eller fritekst beskrivelse av perineums tilstand etter fødsel, inkludert skader og reparasjoner.",
+        "adl14_code": "at0118"
+    },
+    "id120": {
+        "text": "Estimert blødning",
+        "description": "Estimert total blødningmengde iløpet av fødselen og postpartum (første 24 timene).",
+        "adl14_code": "at0119"
+    },
+    "at133": {
+        "text": "Skulder",
+        "description": "*A shoulder was the presenting part. (en)",
+        "adl14_code": "at0133"
+    },
+    "id147": {
+        "text": "Graviditet (label)",
+        "description": "*An informal identifier assigned to the pregnancy, used to distinguish it from other pregnancies. (en)",
+        "comment": "*For example: '1', 'Triplet', or 'Sam'.\" (en)",
+        "adl14_code": "at0146"
+    },
+    "id150": {
+        "text": "Leie",
+        "description": "*Position of the infant at delivery. (en)",
+        "adl14_code": "at0149"
+    },
+    "at150": {
+        "text": "Venstre occiput anterior/transvers",
+        "description": "Barnets rygg var mot venstre side av uterus ved fødselsstart. Førsteleie.",
+        "adl14_code": "at0150"
+    },
+    "at151": {
+        "text": "Høyre occiput anterior/transverse",
+        "description": "Barnets rygg var mot hørye side av uterus ved fødselsstart. Andre leie.",
+        "adl14_code": "at0151"
+    },
+    "at152": {
+        "text": "Ukjent",
+        "description": "Det er ikke kjent hvilken side barnets rygg lå til ved fødselssart.",
+        "adl14_code": "at0152"
+    },
+    "at153": {
+        "text": "Perinealruptur grad 1",
+        "description": "Overfladisk skade av hud i perineum eller vaginalslimhinne.",
+        "adl14_code": "at0153"
+    },
+    "at154": {
+        "text": "Perinealruptur grad 2",
+        "description": "Dyp perinealskade med affeksjon av muskulatur i perineum, men uten affeksjon av m. sphincter ani eksternus (EAS) (eksterne sfinkter).",
+        "adl14_code": "at0154"
+    },
+    "at155": {
+        "text": "Perinealruptur grad 3",
+        "description": "Skade av perineum som involverer analsfinkter\r\n3a: Ruptur av <50 % av EAS\r\n3b: Ruptur av ≥50 % av EAS\r\n3c: Ruptur av EAS og m. sphincter ani internus (IAS) (interne sfinkter).",
+        "adl14_code": "at0155"
+    },
+    "at156": {
+        "text": "Perinealruptur grad 4",
+        "description": "Skade av perineum som involverer analsfinkter og anal/rektumslimhinne.",
+        "adl14_code": "at0156"
+    },
+    "id158": {
+        "text": "Episiotomi",
+        "description": "Ble det utført en episiotomi?",
+        "adl14_code": "at0157"
+    },
+    "id159": {
+        "text": "Graviditet bekreftet",
+        "description": "Bekreftelse på graviditet.",
+        "comment": "Bekreftelsen kan dokumenteres i form av en dato, en avkryssingsrute eller ved å linke til et bekreftende testresultat i den elektroniske journalen. Dataelementet kan brukes til å trigge \"Nåværende gravid\" status i arketypen EVALUATION.pregnancy_status (Graviditet status).",
+        "adl14_code": "at0158"
+    },
+    "id160": {
+        "text": "Graviditetens varighet",
+        "description": "*The gestation when the pregnancy has ended. (en)",
+        "comment": "Også kjent som \"Gestasjonsalder ved fødsel\" for svangerskap som ender i fødsel.",
+        "adl14_code": "at0159"
+    },
+    "id161": {
+        "text": "*Birth detail (en)",
+        "description": "En valgt undergruppe av vedvarende eller oppsummerende informasjon om svangerskapet og fødselen til et spedbarn for bruk i både den maternelle og spedbarnets helsejournal.",
+        "adl14_code": "at0160"
+    },
+    "id162": {
+        "text": "Ytterligere detaljer",
+        "description": "Strukturerte detaljer relatert til graviditets sammenfatningen.",
+        "comment": "For eksempel: funn fra undersøkelse av placenta.",
+        "adl14_code": "at0161"
+    },
+    "id164": {
+        "text": "*Infant outcome (en)",
+        "description": "*Outcome of the pregnancy for the identified infant or fetus. (en)",
+        "comment": "*This data element is only used to record the outcome of a pregnancy for a single infant or fetus. For example: 'Live birth'; or 'Stillbirth'. Coding of the 'Infant outcome' with an external terminology is recommended.  If it is necessary to record outcome information for the pregnancy as a whole use the 'Early pregnancy outcome' data element instead. This data element is redundant if 'Early pregnancy outcome' has been recorded. (en)",
+        "adl14_code": "at0163"
+    },
+    "id165": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0164"
+    },
+    "id166": {
+        "text": "*Neonatal outcome (en)",
+        "description": "*Description of the outcome at the end of the neonatal period per newborn infant. (en)",
+        "adl14_code": "at0165"
+    },
+    "id167": {
+        "text": "*Age at neonatal death (en)",
+        "description": "*The age of the infant if they died during the neonatal  period. (en)",
+        "adl14_code": "at0166"
+    },
+    "id168": {
+        "text": "*Date/time of neonatal death (en)",
+        "description": "",
+        "adl14_code": "at0167"
+    },
+    "at168": {
+        "text": "*Live (en)",
+        "description": "*The infant survived the neonatal period. (en)",
+        "adl14_code": "at0168"
+    },
+    "at169": {
+        "text": "*Deceased (en)",
+        "description": "*The infant did not survive the neonatal period. (en)",
+        "adl14_code": "at0169"
+    },
+    "id171": {
+        "text": "*Neonatal summary (en)",
+        "description": "*Narrative description about issues, concerns about the infant or events occurring during the neonatal period. (en)",
+        "adl14_code": "at0170"
+    },
+    "id173": {
+        "text": "*Structured place of outcome (en)",
+        "description": "*Structured details about the  location where the pregnancy was delivered or an alternative outcome of the pregnancy was treated or managed. (en)",
+        "comment": "*For example: this data element will be renamed to 'Place of delivery' for a pregnancy that ends in the delivery of one or more newborns. (en)",
+        "adl14_code": "at0172"
+    },
+    "id174": {
+        "text": "*Place category (en)",
+        "description": "*Category of the place where the pregnancy was delivered or an alternative outcome of the pregnancy was treated or managed. (en)",
+        "comment": "*It is strongly recommended that 'Place category' be coded with an external terminology. For example: hospital; birthing clinic; or home. (en)",
+        "adl14_code": "at0173"
+    },
+    "id175": {
+        "text": "*Pregnancy end date (en)",
+        "description": "*The date and/or time marking the end of the pregnancy. (en)",
+        "comment": "*This data element may be renamed in a template, depending on the pregnancy outcome. For example: date of delivery for a live birth or stillbirth; date of miscarriage; or date of termination. (en)",
+        "adl14_code": "at0174"
+    },
+    "id176": {
+        "text": "*Place of outcome (en)",
+        "description": "*Simple details about the  location where the pregnancy was delivered or an alternative outcome of the pregnancy was treated or managed. (en)",
+        "comment": "*For example: the name of the hospital or clinic. (en)",
+        "adl14_code": "at0175"
+    },
+    "at176": {
+        "text": "*Intersex (en)",
+        "description": "",
+        "adl14_code": "at0176"
+    },
+    "at177": {
+        "text": "*Unknown (en)",
+        "description": "",
+        "adl14_code": "at0177"
+    },
+    "id179": {
+        "text": "*Multiple pregnancy? (en)",
+        "description": "*Assertion about whether the pregnancy is cateogrised as 'multiple pregnancy'. (en)",
+        "comment": "*This categorial data element is commonly required within registries or used in risk assessment, rather than recording the actual 'Number of fetuses'. (en)",
+        "adl14_code": "at0178"
+    },
+    "at179": {
+        "text": "*Present (en)",
+        "description": "*The pregnancy has more than one fetus. (en)",
+        "adl14_code": "at0179"
+    },
+    "at180": {
+        "text": "*Absent (en)",
+        "description": "*The pregnancy has only one fetus. (en)",
+        "adl14_code": "at0180"
+    },
+    "id182": {
+        "text": "*Pregnancy status (en)",
+        "description": "*Statement about the current status of a single pregnancy. (en)",
+        "comment": "*For example: pre-pregnant, such as intending to get pregnant, not taking contraception, actively undertaking IVF treatment; pregnant; post-partum.\r\nThis status could be designated as 'pre-pregnant' to initiate care pathways for a woman actively attempting to conceive, to ensure that clinical management carefully avoids treatment that could harm a mother or fetus in an unrecognised pregnancy.\r\n (en)",
+        "adl14_code": "at0181"
+    },
+    "id183": {
+        "text": "*Comment (en)",
+        "description": "*Additional narrative about the infant, not captured in other fields. (en)",
+        "adl14_code": "at0182"
+    },
+    "id184": {
+        "text": "*Comment (en)",
+        "description": "*Additional narrative about the pregnancy, not captured in other fields. (en)",
+        "adl14_code": "at0183"
+    },
+    "ac9000": {
+        "text": "*Multiple pregnancy? (en) (synthesised)",
+        "description": "*Assertion about whether the pregnancy is cateogrised as 'multiple pregnancy'. (en) (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Fødselsstart (synthesised)",
+        "description": "Måten fødselen startet på. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Perineum (synthesised)",
+        "description": "Kodet eller fritekst beskrivelse av perineums tilstand etter fødsel, inkludert skader og reparasjoner. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "at9003": {
+        "text": "* Volume (en)",
+        "description": "* Volume (en)",
+        "adl14_code": "at9003"
+    },
+    "ac9004": {
+        "text": "Tilordnet kjønn (synthesised)",
+        "description": "*Sex of the infant  by direct observation of external genitalia. (en) (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "Ledende del (synthesised)",
+        "description": "*Presenting part of the infant at delivery. (en) (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "Leie (synthesised)",
+        "description": "*Position of the infant at delivery. (en) (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "at9007": {
+        "text": "* Mass (en)",
+        "description": "* Mass (en)",
+        "adl14_code": "at9007"
+    },
+    "ac9008": {
+        "text": "*Neonatal outcome (en) (synthesised)",
+        "description": "*Description of the outcome at the end of the neonatal period per newborn infant. (en) (synthesised)",
+        "adl14_code": "ac9008"
+    }
+}

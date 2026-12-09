@@ -1,0 +1,23 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere et individs livssyn og/eller religiøs eller ikke-religiøs praksis som kan ha betydning for utføring av helsetjenester eller andre tjenester.",
+    "use": "Brukes for å registrere et individs livssyn og/eller religiøs eller ikke-religiøs praksis og en overordnet beskrivelse om hvordan livssynet kan ha betydning for utføringen av helsetjenester eller andre tjenester. \r\n\r\nBrukes denne arketypen i et EPJ som benytter seg av et sentralt demografiregister, kan relevante demografiske data fra registeret benyttes for å populere dataelementer i denne arketypen. \r\n\r\nArketypen er ment brukt i arketypen EVALUATION.social_summary (Sosialanamnese) eller i andre relevante arketyper.\r\n\r\nHar man behov for å registrere livssynet til noen andre enn individet som dokumentasjonen omhandler, for eksempel individets foreldre, settes begrensinger på referansemodellelementet \"Subject\" for å spesifisere rollen.",
+    "misuse": "Brukes ikke for å registrere pasientens behandlingsønsker som kan være knyttet til et livssyn, særlig de som kan benyttes ved beslutningsstøtte. For eksempel skal ønsker knyttet til ernæring registreres i arketyper som omhandler ernæringsbehov. Behandlingsønsker registreres i arketyper som omhandler pasientens behandlingsønsker.",
+    "keywords": [
+        "religion",
+        "åndelig",
+        "tro",
+        "religiøs",
+        "ateisme",
+        "ateist",
+        "agnostisisme",
+        "agnostiker",
+        "holdning",
+        "hellig",
+        "profan",
+        "sekulær",
+        "verdisyn",
+        "overbevisning",
+        "humanisme"
+    ]
+}

@@ -1,0 +1,38 @@
+{
+    "id1": {
+        "text": "Financial record",
+        "description": "Details about the financial situation of an individual during a specified period of time.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Name/label",
+        "description": "A name or label associated with this financial record to allow it to be distinguished from other financial records.",
+        "comment": "For example: <name of job or scholarship>.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Date commenced",
+        "description": "The date when this financial period or record commenced.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Date ceased",
+        "description": "The date when this financial period or record ceased.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Comment",
+        "description": "Additional narrative about the financial record not captured in other fields.",
+        "adl14_code": "at0006"
+    },
+    "id4": {
+        "text": "Description",
+        "description": "Narrative description about the financial situation or context.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Additional details",
+        "description": "Further details about the financial record.",
+        "adl14_code": "at0004"
+    }
+}

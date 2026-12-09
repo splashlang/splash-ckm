@@ -1,0 +1,16 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Aufzeichnung einer Zusammenfassung von Impfstoffverabreichungsereignissen, die auf eine einzelne Infektionskrankheit oder einen einzelnen Erreger oder eine Gruppe von Infektionskrankheiten oder Erregern abzielen, die gleichzeitig mit einem Kombinationsimpfstoff geimpft werden.",
+    "use": "Zur Aufzeichnung einer Zusammenfassung von Impfstoffverabreichungen gegen eine einzelne Infektionskrankheit oder einen Erreger oder gegen eine Gruppe von Infektionskrankheiten oder Erregern, die gleichzeitig mit einem Kombinationsimpfstoff geimpft werden.\r\n\r\nDer Zweck dieses Archetyps besteht darin, eine klinische Beurteilung zu ermöglichen, ob die Person auf dem aktuellsten Stand der Immunisierungsmaßnahmen gegen die betreffende(n) Krankheit(en) oder Erreger ist. Es soll keine Aussage über den Immunisierungsstatus getroffen werden, d. h. darüber, ob die Person nach der Impfung eine angemessene Immunantwort entwickelt hat oder ob die schützende Immunität nachgelassen hat. \r\n\r\nDieser Archetyp geht nicht von einem bestimmten Zeitplan oder Protokoll für die Immunisierung aus.",
+    "misuse": "Nicht für die Erfassung des Impfstatus einer Person zu einem bestimmten Zeitpunkt zu verwenden - verwenden Sie zu diesem Zweck OBSERVATION.vaccination_status. \r\n\r\nNicht zu verwenden für die Dokumentation der detaillierten Verabreichung eines Impfstoffs, einschließlich Körperstelle, Verabreichungsweg, Hersteller und Chargennummer usw. - verwenden Sie zu diesem Zweck ACTION.vaccination oder ACTION.medication.\r\n\r\nNicht zu verwenden für die Aufzeichnung von Screening-Frage/Antwort-Paaren zur Impftätigkeit - verwenden Sie zu diesem Zweck OBSERVATION.vaccination_screening.",
+    "keywords": [
+        "Immunisierung",
+        "Impfung",
+        "Schutzimpfung",
+        "Immunstatus",
+        "Zusammenfassung",
+        "primär",
+        "Erstimpfung",
+        "Auffrischung"
+    ]
+}

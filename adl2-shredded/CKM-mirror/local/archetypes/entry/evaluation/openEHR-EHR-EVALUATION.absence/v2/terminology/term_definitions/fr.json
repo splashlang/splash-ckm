@@ -1,0 +1,30 @@
+{
+    "id1": {
+        "text": "Absence d'information",
+        "description": "Déclaration selon laquelle les informations de santé spécifiées ne sont pas disponibles pour être incluses dans le dossier ou l'extrait de santé au moment de l'enregistrement.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Déclaration d'absence",
+        "description": "Déclaration d'absence",
+        "comment": "Déclaration d'absence",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Dernière mise à jour",
+        "description": "La date à laquelle l'absence a été mise à jour pour la dernière fois.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Motif de l'absence",
+        "description": "Description de la raison pour laquelle aucune information n'est disponible.",
+        "comment": "Par exemple : le patient est inconscient ou refuse de fournir des informations. Il est souhaitable, si possible, de coder la raison avec une terminologie.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Extension",
+        "description": "Informations supplémentaires requises pour saisir le contenu local ou pour s'aligner sur d'autres modèles/formalismes de référence.",
+        "comment": "Par exemple : exigences locales en matière d'information ou métadonnées supplémentaires à aligner sur les équivalents FHIR ou CIMI.",
+        "adl14_code": "at0006"
+    }
+}

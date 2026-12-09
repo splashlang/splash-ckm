@@ -1,0 +1,31 @@
+{
+    "language": "[ISO_639-1::fi]",
+    "purpose": "*To record blood oxygen and related measurements, measured by pulse oximetry or pulse CO-oximetry.(en)",
+    "use": "*Use to record blood oxygen and related measurements, measured by pulse oximetry or pulse CO-oximetry.\r\n\r\nWaveforms should be recorded here when used to document quality of the blood gas measurement.(en)",
+    "misuse": "*Not used for other non-invasive blood gas measurements such as transcutaneous CO₂, lateral end-tidal CO₂ or non-invasive cerebral oximetry.\r\n\r\nNot to be used for recording plethysmography. Use another appropriate archetype for this purpose.\r\n\r\nNot to be used for recording another type of measurement, such as pulse rate, where the recording device also provides this. This should be recorded in a separate archetype, appropriate for that particular measurement to allow consistent querying. In this example, record the pulse rate in the OBSERVATION.pulse archetype.\r\n\r\nNot to be used to record any peripheral blood gas measurement that involves direct contact with blood. For example, PaO₂, PaCO₂ should be recorded using the OBSERVATION.laboratory_test_result archetype.\r\n\r\nNot to be used to record invasive blood gas measurement. For example, arterial (SaO₂), venous (SvO₂) oxygen saturation or Oxygen content (CaOC) which are usually determined by invasive methods such as laboratory blood gases or vascular catheter devices. These should also be recorded within the OBSERVATION.laboratory_test_result archetype.(en)",
+    "keywords": [
+        "*oxygen(en)",
+        "*oxygenation(en)",
+        "*saturation(en)",
+        "*SpO2(en)",
+        "*spMet(en)",
+        "*spCO(en)",
+        "*spOC(en)",
+        "*carboxyhaemoglobin(en)",
+        "*methaemoglobin(en)",
+        "*pulse(en)",
+        "*oximeter(en)",
+        "*oximetry(en)",
+        "*concentration(en)",
+        "*partial(en)",
+        "*pressure(en)",
+        "*non-invasive(en)",
+        "*vital(en)",
+        "*O2(en)",
+        "*SaO₂(en)",
+        "*SaO2(en)",
+        "*sat(en)",
+        "*sats(en)",
+        "*hypoxaemia(en)"
+    ]
+}

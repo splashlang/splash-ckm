@@ -1,0 +1,38 @@
+{
+    "id1": {
+        "text": "Housing summary",
+        "description": "Summary or persistent information about an individual's current and past housing or accommodation situation.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Description",
+        "description": "Narrative description about the overall housing situation for the individual.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Additional details",
+        "description": "Structured details about the overall housing situation for an individual.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Comment",
+        "description": "Additional narrative about the overall housing situation, not captured in other fields.",
+        "adl14_code": "at0005"
+    },
+    "id10": {
+        "text": "Housing record",
+        "description": "Structured details about the each housing record, both current and past.",
+        "adl14_code": "at0009"
+    },
+    "id14": {
+        "text": "Last updated",
+        "description": "Date when the housing summary or associated housing records was updated.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0014"
+    }
+}

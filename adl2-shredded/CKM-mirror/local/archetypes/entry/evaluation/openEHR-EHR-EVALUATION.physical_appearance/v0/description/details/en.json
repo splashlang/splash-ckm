@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record details about the long-term or enduring physical appearance of an individual, common to all people.",
+    "use": "To record details about the long-term or enduring physical appearance of an individual, common to all people and that would not usually be recorded as part of a physical examination. \r\n\r\nThis archetype has been designed to be used alongside the Physical examination family and other archetypes to support a detailed description of the phenotype of an individual. \r\nExamples of use cases include:\r\n- gamete donor matching; or \r\n- assisting in post-mortem identification.\r\n\r\nThe initial scope of this archetype has been kept simple and it is likely that it will be extended further in the future as use cases are identified. Potential future additions for consideration have been captured in Change request CR-867.",
+    "misuse": "Not to be used to record aspects of physical appearance which are not enduring, such as the temporary dyeing of hair.\r\n\r\nNot to be used to record measured physical characteristics, such as height, weight and body mass index. Use the specific OBSERVATION archetypes for these purposes.\r\n\r\nNot to be used to record physical characteristics that would commonly be documented as part of a physical examination, such as walking with a limp, facial palsy, alopecia, and skin depigmentation. Use specific archetypes for physical examination for these purposes, including inspection of gait and the face.\r\n\r\nNot to be used to record a photograph or image of the individual - use the CLUSTER.media_file nested within the 'Photo' SLOT in the CLUSTER.person archetype.",
+    "keywords": [
+        "phenotype, skin, iris, stature, hair, characteristics, appearance"
+    ]
+}

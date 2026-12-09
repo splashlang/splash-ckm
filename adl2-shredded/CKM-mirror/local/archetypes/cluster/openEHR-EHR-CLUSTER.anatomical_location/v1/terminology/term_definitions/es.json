@@ -1,0 +1,199 @@
+{
+    "id1": {
+        "text": "Localización anatómica",
+        "description": "Una localización física en o dentro del cuerpo humano.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Nombre de la zona corporal",
+        "description": "Identificación de una sola zona corporal, ya sea en o dentro del cuerpo humano.",
+        "comment": "Este elemento de datos es el único punto de datos obligatorio en este arquetipo y debe utilizarse como punto de datos principal para registrar una localización anatómica con un nombre de uso común. Se recomienda encarecidamente que el \"Nombre de la zona corporal\" se registre de la forma más específica posible desde el punto de vista anatómico. Por ejemplo: registrar \"párpado superior\" en lugar de \"párpado\" con \"superior\" como calificador; \"quinta costilla\" en lugar de \"costilla\" con un calificador numérico. Utilice los demás elementos de datos para lateralidad, aspecto, región y línea anatómica para proporcionar más detalles.\r\n\r\nEste elemento de datos debe codificarse con una terminología que permita obtener apoyo en la toma de decisiones, siempre que sea posible. Un conjunto de términos adecuado para este uso podría incluir conceptos individuales o una lista de términos precoordinados. Solo se debe utilizar texto libre si no se dispone de terminología adecuada.\r\n\r\nSi el \"Nombre de la zona corporal\" ya está identificado en un arquetipo en el que se ha anidado este arquetipo de Localización anatómica, este elemento de datos puede ser redundante. Sin embargo, podría ser razonable duplicar el \"Nombre de la zona corporal\" en este arquetipo para soportar consultas semánticas usando este arquetipo, en lugar del arquetipo en el que ha sido anidado\".",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Lateralidad",
+        "description": "El lado del cuerpo donde se ubica la zona corporal.",
+        "comment": "*If the 'Body site name' includes a pre-coordinated term that already specifies laterality, this data element may be redundant. If the findings require documentation of a body site on both the left and right sides of the body, or involving both sides of a paired structure or region, use 'Left and right' only when the same anatomical site is affected on both sides and side-specific detail is not required. If the findings differ significantly between sides, each should be recorded as a separate instance of this archetype with the appropriate laterality. (en)",
+        "adl14_code": "at0002"
+    },
+    "at3": {
+        "text": "Izquierda",
+        "description": "Lado izquierdo del cuerpo.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Derecha",
+        "description": "Lado derecho del cuerpo.",
+        "adl14_code": "at0004"
+    },
+    "id24": {
+        "text": "Descripción",
+        "description": "Descripción narrativa que puede utilizarse para refinar y respaldar el \"Nombre de la zona corporal\".",
+        "comment": "Por ejemplo: adyacente al borde bermellón, un tatuaje cubre la mitad inferior de esta área.",
+        "adl14_code": "at0023"
+    },
+    "id54": {
+        "text": "Estructura alternativa",
+        "description": "Detalles adicionales sobre el sitio anatómico utilizando enfoques alternativos para describir el mismo sitio corporal.",
+        "comment": "Por ejemplo, ubicación relativa o ubicaciones precisas mediante coordenadas.",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "Representación multimedia",
+        "description": "Imagen u otro medio utilizado para respaldar la identificación de la zona corporal.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Línea anatómica",
+        "description": "Detalle adicional mediante líneas teóricas trazadas a través de estructuras anatómicas que proporcionan un punto de referencia consistente en el cuerpo humano.",
+        "comment": "Se han incluido líneas anatómicas comunes como un conjunto de valores ampliable, además de una opción de texto libre. El uso adicional de este elemento de datos permite registrar la posición típica del latido del ápice cardíaco en el quinto espacio intercostal, el lado izquierdo y la línea medioclavicular. Si el elemento de datos \"Nombre del sitio corporal\" utiliza términos precoordinados que incluyen la línea anatómica, este elemento de datos es redundante.",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Línea medioaxilar",
+        "description": "Línea que discurre verticalmente por la superficie del cuerpo y pasa por el vértice de la axila.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Línea axilar anterior",
+        "description": "Línea que discurre verticalmente por la superficie del cuerpo y pasa por el pliegue cutáneo axilar anterior.",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Línea axilar posterior",
+        "description": "Línea que discurre verticalmente por la superficie del cuerpo y pasa por el pliegue cutáneo axilar posterior.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Línea medioclavicular",
+        "description": "Línea que discurre verticalmente por la superficie del cuerpo, paralela a la línea media y que pasa por el punto medio de la clavícula.",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Línea mediopupilar",
+        "description": "Línea que discurre verticalmente por la cara y pasa por el punto medio de la pupila al mirar directamente al frente.",
+        "adl14_code": "at0060"
+    },
+    "at62": {
+        "text": "Línea media",
+        "description": "Línea que discurre verticalmente y divide el cuerpo en dos partes, izquierda y derecha, y pasa por la cabeza, la médula espinal y el ombligo. Alternativamente, puede referirse a una línea que divide una parte del cuerpo en dos partes iguales, por ejemplo, un dedo.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Línea medioescapular",
+        "description": "Línea que discurre verticalmente por la superficie posterior del cuerpo, paralela a la línea media y que pasa por el punto inferior de la escápula.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "Aspecto",
+        "description": "Detalle que califica el aspecto específico de la zona corporal identificada.",
+        "comment": "Utilizar para aumentar la precisión de la identificación de la zona corporal, si es necesario. Los aspectos comunes se han incluido como un conjunto de valores, ampliable con el tiempo, además de una opción de texto libre. Se asume que el cuerpo se describe en posición anatómica. Por ejemplo: uretra proximal; cara plantar del pulgar izquierdo. También se pueden describir múltiples aspectos, si es necesario, permitiendo entre 0 y 2 ocurrencias. Por ejemplo: una lesión puede estar en la pared torácica anterolateral izquierda. Si el elemento de datos \"Nombre de la zona corporal\" utiliza términos precoordinados que incluyen el aspecto, este elemento de datos es redundante.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Sitio específico",
+        "description": "Detalle adicional que utiliza una región o un punto específico en, o dentro de, la zona corporal identificada.",
+        "comment": "Utilizar para aumentar la precisión en la identificación de la zona corporal, si es necesario. Por ejemplo, el cuadrante superior derecho, el punto de McBurney en la pared abdominal o la articulación interfalángica del dedo gordo del pie. Si el elemento de datos \"Nombre de la localización anatómica\" utiliza términos precoordinados que incluyen la zona específica, este elemento de datos es redundante.\r\nEn la mayoría de los casos, se tratará de una única zona específica. Este elemento de datos aparece varias veces para facilitar casos de uso menos comunes que requieren identificar una localización anatómica que involucra dos o más zonas específicas adyacentes y continuas. Por ejemplo, para describir la zona específica de un único tumor que se extiende por la segunda, tercera y cuarta costillas.",
+        "adl14_code": "at0065"
+    },
+    "at67": {
+        "text": "Medial",
+        "description": "Hacia la línea media de la zona corporal.",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "Lateral",
+        "description": "Hacia el lateral o borde de la zona corporal.",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Superior",
+        "description": "Por encima de la zona corporal, a menudo significa hacia la cabeza.",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "Inferior",
+        "description": "Por debajo de la zona corporal, a menudo significa hacia los pies.",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "Anterior",
+        "description": "Hacia la superficie frontal o ventral de la zona corporal.",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "Posterior",
+        "description": "Hacia la superficie posterior o dorsal de la zona corporal.",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "Proximal",
+        "description": "Más central o más cercano al punto de inserción, y generalmente describe parte de una extremidad, un dedo o un apéndice.",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "Distal",
+        "description": "Más periférico, o más alejado del punto de inserción, y generalmente describe parte de una extremidad, dedo o apéndice.",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "Palmar",
+        "description": "Hacia la palma de la mano.",
+        "adl14_code": "at0075"
+    },
+    "at76": {
+        "text": "Plantar",
+        "description": "Hacia la planta del pie.",
+        "adl14_code": "at0076"
+    },
+    "at77": {
+        "text": "Medio",
+        "description": "En la parte media del cuerpo.",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "Oral",
+        "description": "Hacia la boca. Generalmente se usa para describir ubicaciones dentro del sistema digestivo.",
+        "adl14_code": "at0078"
+    },
+    "at79": {
+        "text": "Anal",
+        "description": "Hacia el ano. Generalmente se usa para describir ubicaciones dentro del sistema digestivo.",
+        "adl14_code": "at0079"
+    },
+    "at80": {
+        "text": "Profundo",
+        "description": "Lejos de la superficie del cuerpo.",
+        "adl14_code": "at0080"
+    },
+    "at81": {
+        "text": "Superficial",
+        "description": "Hacia la superficie del cuerpo.",
+        "adl14_code": "at0081"
+    },
+    "at82": {
+        "text": "Dorsal",
+        "description": "Hacia el dorso de la mano o la parte superior del pie. Debe usarse como opuesto de palmar o plantar, no como sinónimo de posterior.",
+        "adl14_code": "at0082"
+    },
+    "at83": {
+        "text": "*Right and left (en)",
+        "description": "*Both the right and sides of the body, or involving both sides of a paired organ, body structure, or anatomical region. (en)",
+        "adl14_code": "at0083"
+    },
+    "ac9000": {
+        "text": "Lateralidad (synthesised)",
+        "description": "El lado del cuerpo donde se ubica la zona corporal. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Aspecto (synthesised)",
+        "description": "Detalle que califica el aspecto específico de la zona corporal identificada. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Línea anatómica (synthesised)",
+        "description": "Detalle adicional mediante líneas teóricas trazadas a través de estructuras anatómicas que proporcionan un punto de referencia consistente en el cuerpo humano. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

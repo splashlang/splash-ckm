@@ -1,0 +1,84 @@
+{
+    "id1": {
+        "text": "Electronic communication",
+        "description": "Details about a specified type of electronic communication.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Type",
+        "description": "The type or form of electronic communication.",
+        "comment": "The DV_CODED_TEXT value set supports recording of the most common electronic communications used in health. If other alternatives are required the DV_TEXT data type can be used to record other types of electronic communication such as social media or video conferencing URLs within a template.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Value",
+        "description": "The unique combination of alphanumeric characters, relevant for representation of 'Type'.",
+        "comment": "For example: area code + landline phone/pager number; country code + mobile phone number; or email address.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Purpose",
+        "description": "The purpose or use for the identified type of electronic communication.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Comment",
+        "description": "Additional narrative about the electronic communication not captured in other fields.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Mobile (cellular) telephone",
+        "description": "For SMS or voice calls.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Telephone (excluding mobile telephone)",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Email",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Pager",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Fax",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Business use",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Personal use",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Both business and personal use",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Additional details",
+        "description": "Additional details about the electronic communication.",
+        "adl14_code": "at0013"
+    },
+    "ac9000": {
+        "text": "Type (synthesised)",
+        "description": "The type or form of electronic communication. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Purpose (synthesised)",
+        "description": "The purpose or use for the identified type of electronic communication. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

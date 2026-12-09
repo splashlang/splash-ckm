@@ -1,0 +1,50 @@
+{
+    "id1": {
+        "text": "Gait",
+        "description": "Findings observed about an individual's manner of walking.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "No abnormality detected",
+        "description": "Statement that no abnormality was detected (NAD) on physical examination.",
+        "comment": "Record as True if no abnormality was detected on examination. Specific statements about the examination can be included in the 'Clinical Interpretation' data element. If 'No abnormality detected' is selected, then recording of other examination data elements becomes redundant, with the exception of only the 'Clinical interpretation' data element, which may be useful if a normal statement is desired for recording, for example 'Normal examination'.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Clinical description",
+        "description": "Narrative description of the overall findings observed during the physical examination.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Examination findings",
+        "description": "Structured details about the physical examination findings.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Multimedia representation",
+        "description": "Digital image, video or diagram representing the physical examination findings.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Clinical interpretation",
+        "description": "Single word, phrase or brief description that represents the clinical meaning and significance of the physical examination findings.",
+        "comment": "Coding of the 'Clinical interpretation' with a terminology is preferred, where possible.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Comment",
+        "description": "Additional narrative about the physical examination findings, not captured in other fields.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Examination not done",
+        "description": "Details to explicitly record that this examination was not performed.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Character",
+        "description": "Description about the nature of the gait.",
+        "comment": "For example: wide-based; shuffling; high-stepping; antalgic, festinating; or ataxic. Coding with an external terminology is preferred, where possible.",
+        "adl14_code": "at0009"
+    }
+}

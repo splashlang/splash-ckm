@@ -1,0 +1,42 @@
+{
+    "id1": {
+        "text": "Genetic translocation variant",
+        "description": "Translocation variant.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Breakpoint position 1",
+        "description": "Position of first breakpoint relative to start of \"Chromosome 1\".",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Breakpoint position 2",
+        "description": "Position of second breakpoint relative to start of \"Chromosome 2\".",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Strand 1",
+        "description": "A value of \"+\" indicates that the chromosomal segment at the second breakpoint is connected to the chromosomal segment at the first breakpoint right of \"Breakpoint position 1\". A value of \"-\" indicates that the chromosomal segment at the second breakpoint is connected to the chromosomal segment of the first breakpoint left of \"Breakpoint position 1\".",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Strand 2",
+        "description": "A value of \"+\" indicates that the chromosomal segment at the first breakpoint is connected to the chromosomal segment at the second breakpoint right of \"Breakpoint position 2\". A value of \"-\" indicates that the chromosomal segment at the first breakpoint is connected to the chromosomal segment of the second breakpoint left of \"Breakpoint position 2\".",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Reference sequence 1",
+        "description": "Chromosome of first breakpoint.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Reference sequence 2",
+        "description": "Chromosome of second breakpoint.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "HGVS term",
+        "description": "The description of the variant using the recommendations of the accepted HGVS nomeclature named extension ISCN.",
+        "adl14_code": "at0009"
+    }
+}

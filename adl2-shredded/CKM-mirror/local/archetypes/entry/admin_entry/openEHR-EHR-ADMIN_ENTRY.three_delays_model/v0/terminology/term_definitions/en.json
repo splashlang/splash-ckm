@@ -1,0 +1,84 @@
+{
+    "id1": {
+        "text": "Three Delays Model (3DM)",
+        "description": "A framework to identify factors that lead to delays or problems in the provision of healthcare and poor outcomes.",
+        "comment": "The Three Delays Model was originally developed\r\nin the context of maternal mortality in low income settings but has been used in other contexts.",
+        "adl14_code": "at0000"
+    },
+    "id6": {
+        "text": "Delay category",
+        "description": "The type of delay.",
+        "comment": "For example: delay related to patient factors; delay related to socio-economic factors; or delay related to health facility factors.",
+        "adl14_code": "at0005"
+    },
+    "id9": {
+        "text": "Description",
+        "description": "Narrative description about the delay category.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Comment",
+        "description": "Narrative description about the delay category, not captured in other fields.",
+        "adl14_code": "at0009"
+    },
+    "id13": {
+        "text": "Delay details",
+        "description": "Additional details about subcategories of delay or specific delays.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Delay presence?",
+        "description": "Was the delay recognised as present, relevant to the identified 'Delay category'?",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Yes",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "at18": {
+        "text": "Unknown",
+        "description": "",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Seeking care",
+        "description": "Deciding to seek additional care",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Reaching care",
+        "description": "Reaching an appropriate health facility",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Receiving care",
+        "description": "Receiving appropriate care from the health facility",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Solution responsibility",
+        "description": "The name of the person or organisation assigned responsibility to solve or mitigate the identified delay category.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Solution timeline",
+        "description": "The due date or proposed timeframe for resolution or mitigation of the delay category.",
+        "adl14_code": "at0023"
+    },
+    "ac9000": {
+        "text": "Delay category (synthesised)",
+        "description": "The type of delay. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Delay presence? (synthesised)",
+        "description": "Was the delay recognised as present, relevant to the identified 'Delay category'? (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

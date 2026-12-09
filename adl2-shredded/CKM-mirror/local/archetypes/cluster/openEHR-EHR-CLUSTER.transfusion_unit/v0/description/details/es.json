@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::es]",
+    "purpose": "Para registrar información sobre una única unidad producto sanguíneo de la transfusión.",
+    "use": "Se utiliza para registrar información sobre una sola unidad producto sanguíneo de la transfusión. Los detalles específicos sobre toda la transfusión en la que está implicada se pueden registrar en un elemento apropiado del arquetipo padre en el que está este arquetipo.\r\n\r\nEste arquetipo está diseñado para ser incluido dentro de la ACTION.whole_transfusion_management y la EVALUATION.transfusion_summary, pero también se podría incluir dentro de otros arquetipos cuando sea clínicamente adecuado.",
+    "misuse": "No debe utilizarse para registrar información sobre una transfusión entera. \r\n\r\nNo debe utilizarse para registrar información sobre el producto sanguíneo en lugar de una unidad de dicho producto.\r\n\r\nEn caso de utilizarse conjuntamente con el arquetipo ACTION.unit_transfusion_management, vigilar que no haya información redundante.",
+    "keywords": [
+        "sangre, transfusión, unidad, plasma, plaquetas"
+    ]
+}

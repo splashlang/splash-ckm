@@ -1,0 +1,52 @@
+{
+    "id1": {
+        "text": "Death data",
+        "description": "Death demographic data",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Death date",
+        "description": "The date of death of a person",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Source of notification",
+        "description": "Indicates the source of information about a subject of care’s death. This field provides an indication of the certainty of the information",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Additional death data that are country specific",
+        "description": "Country specific data",
+        "adl14_code": "at0003"
+    },
+    "at20": {
+        "text": "Registry",
+        "description": "Indicate that the notification source is a registry",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Healthcare provider",
+        "description": "Indicate that the notification source is a healthcare provider",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Relative",
+        "description": "Indicate that the notification source is a relative",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Other",
+        "description": "Indicate that the notification source is another source",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Unknown",
+        "description": "Indicate that the notification source is unknown",
+        "adl14_code": "at0024"
+    },
+    "ac9000": {
+        "text": "Source of notification (synthesised)",
+        "description": "Indicates the source of information about a subject of care’s death. This field provides an indication of the certainty of the information (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

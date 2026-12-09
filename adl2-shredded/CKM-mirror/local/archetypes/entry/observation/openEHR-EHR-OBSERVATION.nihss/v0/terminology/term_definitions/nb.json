@@ -1,0 +1,475 @@
+{
+    "id1": {
+        "text": "NIHSS",
+        "description": "15-punkts nevrologisk hjerneslagskalaundersøkelse som gir en kvantitativ måling av slag-relaterte nevrologiske avvik.",
+        "comment": "NIHSS - National Institutes of Health Stroke Scale.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Baseline",
+        "description": "Vurdering ved mottak.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Bevissthetsnivå",
+        "description": "Observert bevissthetsnivå av individet.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Våken og adekvat",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Døsig, reagerer adekvat ved lett stimulering",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Døsig, reagerer først ved kraftigere/gjentatt stimulering",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Reagerer ikke, eller bare med ikke-målrettet bevegelse",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Orientering",
+        "description": "Individet spørres om måned og alder.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Riktig svar på begge spørsmål",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Riktig svar på ett spørsmål",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Ingen riktige svar",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Respons på kommando",
+        "description": "Individet bes åpne og lukke øyne, og knyte hånd.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Utfører begge kommandoer korrekt",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Utfører en kommando korrekt",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Utfører ingen korrekt",
+        "description": "",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Blikkbevegelse",
+        "description": "Horisontal bevegelse til begge sider.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Normal øyebevegelse",
+        "description": "",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Delvis blikkparese (eller ved øyemuskelparese)",
+        "description": "",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Fiksert blikkdreining til siden eller total blikkparese",
+        "description": "",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Synsfelt",
+        "description": "Bevege fingre/fingertelling i laterale synsfelt.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Normalt",
+        "description": "",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Delvis hemianopsi",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Total hemianopsi",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Bilateral hemianopsi/blind",
+        "description": "",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Ansikt",
+        "description": "Individet spørres om å vise tenner, knipe igjen øynene og løfte øyenbryn.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Normale symmetriske bevegelser",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Utvisket nasolabalfure, asymmetri ved smil",
+        "description": "",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Betydelig lammelse i nedre ansiktshalvdel",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Total lammelse i halve ansiktet",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Kraft i armen - venstre arm",
+        "description": "Holde venstre arm utstrakt 45 grader i 10 sekunder.",
+        "comment": "Bare i tilfeller som amputasjon eller skulderleddfusjon, bør helsepersonell registrere verdien 'Ikke testbar' og registrere beskrivelsen i dataelementet 'Beskriv Ikke testbar - venstre arm'.\r\nImplementeringsnotat: Selv om 'Ikke testbar' verdien er inkludert i ordinalen for å tillate inkludering i brukergrensesnittets nedtrekksmeny, tilegner NIHSS ikke en numerisk skår for 'Ikke testbar' valget til total NIHSS skår.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Ingen drifting",
+        "description": "",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Drifter til lavere posisjon (treffer ikke underlag)",
+        "description": "",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Noe bevegelse mot tyngdekraften, drifter til sengen",
+        "description": "",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Ingen bevegelse",
+        "description": "",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Ikke testbar",
+        "description": "",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Beskriv Ikke testbar - venstre arm",
+        "description": "Fritekstlig beskrivelse om hvorfor venstre arm er Ikke testbar.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Kraft i armen - høyre arm",
+        "description": "Holde høyre arm utstrakt 45 grader i 10 sekunder.",
+        "comment": "Bare i tilfeller som amputasjon eller skulderleddfusjon, bør helsepersonell registrere verdien 'Ikke testbar' og registrere beskrivelsen i dataelementet 'Beskriv Ikke testbar - høyre arm'.\r\nImplementeringsnotat: Selv om 'Ikke testbar' verdien er inkludert i ordinalen for å tillate inkludering i brukergrensesnittets nedtrekksmeny, tilegner NIHSS ikke en numerisk skår for 'Ikke testbar' valget til total NIHSS skår.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "Ingen drifting",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Drifter til lavere posisjon (treffer ikke underlag)",
+        "description": "",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Noe bevegelse mot tyngdekraften, drifter til sengen",
+        "description": "",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Kun små muskelbevegelser, faller til sengen",
+        "description": "",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "Ingen bevegelse",
+        "description": "",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "Ikke testbar",
+        "description": "",
+        "adl14_code": "at0044"
+    },
+    "id46": {
+        "text": "Beskriv Ikke testbar - høyre arm",
+        "description": "Fritekstlig beskrivelse om hvorfor høyre arm er Ikke testbar.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Kraft i benet - venstre ben",
+        "description": "Holde venstre ben utstrakt 30 grader i 5 sekunder.",
+        "comment": "Bare i tilfeller så som amputasjon eller hofteleddfusjon, bør helsepersonell registrere verdien 'Ikke testbar' og registrere beskrivelsen i 'Beskriv Ikke testbar - venstre ben' dataelementet.\r\nImplementeringsnotat: Selv om 'Ikke testbar' verdien er inkludert i ordinalen for å tillate inkludering i brukergrensesnittets nedtrekksmeny, tilegner NIHSS ikke en numerisk skår for 'Ikke testbar' valget til total NIHSS skår.",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Ingen drifting",
+        "description": "",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Drifter til lavere posisjon (treffer ikke underlag)",
+        "description": "",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Noe bevegelse mot tyngdekraften, drifter til sengen",
+        "description": "",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "Ingen bevegelse mot tyngdekraften, faller til sengen",
+        "description": "",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "Ingen bevegelse",
+        "description": "",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "Ikke testbar",
+        "description": "",
+        "adl14_code": "at0052"
+    },
+    "id54": {
+        "text": "Beskriv Ikke testbar - venstre ben",
+        "description": "Fritekstlig beskrivelse om hvorfor venstre ben er Ikke testbar.",
+        "adl14_code": "at0053"
+    },
+    "at54": {
+        "text": "Ingen drifting",
+        "description": "",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Drifter til lavere posisjon (treffer ikke underlag)",
+        "description": "",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Noe bevegelse mot tyngdekraften, drifter til sengen",
+        "description": "",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Kun små muskelbevegelser, faller til sengen",
+        "description": "",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Ingen bevegelse",
+        "description": "",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Ikke testbar",
+        "description": "",
+        "adl14_code": "at0059"
+    },
+    "id61": {
+        "text": "Beskriv Ikke testbar - høyre ben",
+        "description": "Fritekstlig beskrivelse om hvorfor høyre ben er Ikke testbar.",
+        "adl14_code": "at0060"
+    },
+    "id62": {
+        "text": "Ataksi",
+        "description": "Finger-nese-finger test/kne-hæl test.",
+        "comment": "Bare i tilfeller som amputasjon eller leddfusjon, bør helsepersonell registrere verdien 'Ikke testbar' og registrere beskrivelsen i 'Beskriv Ikke testbar - ataksi' dataelementet.\r\nImplementeringsnotat: Selv om 'Ikke testbar' verdien er inkludert i ordinalen for å tillate inkludering i brukergrensesnittets nedtrekksmeny, tilegner NIHSS ikke en numerisk skår for 'Ikke testbar' valget til total NIHSS skår.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Ingen ataksi",
+        "description": "",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Tilstede i en ekstremitet",
+        "description": "",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Tilstede i to ekstremiteter",
+        "description": "",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Ikke testbar",
+        "description": "",
+        "adl14_code": "at0065"
+    },
+    "id67": {
+        "text": "Beskriv Ikke testbar - ataksi",
+        "description": "Fritekstlig beskrivelse om hvorfor ataksi er Ikke testbar.",
+        "adl14_code": "at0066"
+    },
+    "id68": {
+        "text": "Sensibilitet",
+        "description": "Sensibilitet for stikk.",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "Normal",
+        "description": "",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Mild til moderat utfall (kjenne stikk som mindre skarpt)",
+        "description": "",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "Alvorlig til total utfall (også ved coma, kvadriplegisk)",
+        "description": "",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Språk",
+        "description": "Tale, taleforståelse, leseforståelse, benevning.",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "Ingen afasi",
+        "description": "",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "Mild til moderat afasi, samtale mulig",
+        "description": "",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "Alvorlig afasi, samtale svært vanskelig eller umulig",
+        "description": "",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "Ikke språk (også ved coma)",
+        "description": "",
+        "adl14_code": "at0075"
+    },
+    "id77": {
+        "text": "Dysartri",
+        "description": "Spontan tale.",
+        "comment": "Kun hvis individet er intubert eller har en annen fysisk sperre for å produsere tale, bør helsepersonell registrere verdien 'Ikke testbar' og registrere beskrivelsen i 'Beskriv Ikke testbar - dysartri' dataelementet.\r\nImplementeringsnotat: Selv om 'Ikke testbar' verdien er inkludert i ordinalen for å tillate inkludering i brukergrensesnittets nedtrekksmeny, tilegner NIHSS ikke en numerisk skår for 'Ikke testbar' valget til total NIHSS skår.",
+        "adl14_code": "at0076"
+    },
+    "at77": {
+        "text": "Ingen dysartri",
+        "description": "",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "Mild - moderat dysartri (lett snøvling)",
+        "description": "",
+        "adl14_code": "at0078"
+    },
+    "at79": {
+        "text": "Nær uforståelig tale eller stum/global afasi (også koma)",
+        "description": "",
+        "adl14_code": "at0079"
+    },
+    "at80": {
+        "text": "Ikke testbar",
+        "description": "",
+        "adl14_code": "at0080"
+    },
+    "id82": {
+        "text": "Beskriv Ikke testbar - dysartri",
+        "description": "Fritekstlig beskrivelse om hvorfor dysartri er Ikke testbar.",
+        "adl14_code": "at0081"
+    },
+    "id83": {
+        "text": "Neglekt",
+        "description": "Bilateral simultan stimulering av syn og hudfølelse.",
+        "adl14_code": "at0082"
+    },
+    "at83": {
+        "text": "Ingen neglekt (også ved hemianopsi med normal sensibilitet)",
+        "description": "",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Neglekt i en sansemodalitet",
+        "description": "",
+        "adl14_code": "at0084"
+    },
+    "at85": {
+        "text": "Neglekt i begge sansemodaliteter",
+        "description": "",
+        "adl14_code": "at0085"
+    },
+    "id87": {
+        "text": "Total NIHSS-Score",
+        "description": "Summen av ordinalverdier registrert for hver av de 15 komponentsvarene.",
+        "adl14_code": "at0086"
+    },
+    "id88": {
+        "text": "2 timer etter behandling",
+        "description": "Vurdering utført 2 timer etter behandling.",
+        "adl14_code": "at0087"
+    },
+    "id89": {
+        "text": "24 timer etter symptomdebut",
+        "description": "Vurdering utført 24 timer etter symptomdebut (med et slingringsmonn på +-20 minutter).",
+        "adl14_code": "at0088"
+    },
+    "id90": {
+        "text": "7–10 dager",
+        "description": "Vurdering utført 7-10 dager etter hjerneslag.",
+        "adl14_code": "at0089"
+    },
+    "id91": {
+        "text": "3 måneder",
+        "description": "Vurdering utført 3 måneder etter hjerneslag.",
+        "adl14_code": "at0090"
+    },
+    "id92": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard uspesifisert tidspunkt- eller intervallhendelse som kan defineres mer eksplisitt i et templat eller i en applikasjon.",
+        "adl14_code": "at0091"
+    },
+    "id94": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller eller formalismer.",
+        "comment": "For eksempel: lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0093"
+    },
+    "at124": {
+        "text": "Kun små muskelbevegelser, faller til sengen",
+        "description": "",
+        "adl14_code": "at0124"
+    },
+    "id142": {
+        "text": "Kraft i benet - høyre ben",
+        "description": "Holde høyre ben utstrakt 30 grader i 5 sekunder.",
+        "comment": "Bare i tilfeller så som amputasjon eller hofteleddfusjon, bør helsepersonell registrere verdien 'Ikke testbar' og registrere beskrivelsen i 'Beskriv Ikke testbar - høyre ben' dataelementet.\r\nImplementeringsnotat: Selv om 'Ikke testbar' verdien er inkludert i ordinalen for å tillate inkludering i brukergrensesnittets nedtrekksmeny, tilegner NIHSS ikke en numerisk skår for 'Ikke testbar' valget til total NIHSS skår.",
+        "adl14_code": "at0141"
+    }
+}

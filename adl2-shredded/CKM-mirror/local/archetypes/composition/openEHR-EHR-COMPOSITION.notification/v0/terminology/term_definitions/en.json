@@ -1,0 +1,23 @@
+{
+    "id1": {
+        "text": "Notification",
+        "description": "This is a generic composition used for all sorts of notifications, such as an infection event and surgical site surveillance event.  \r\nDocument to communicate notifications to healthcare providers or be used as triggers for automated business rules.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Extension",
+        "description": "Additional information required to capture local context or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Notification ID",
+        "description": "Identification information about the notification.",
+        "adl14_code": "at0003"
+    },
+    "at9000": {
+        "text": "event",
+        "description": "event",
+        "adl14_code": "at9000"
+    }
+}

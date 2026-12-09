@@ -1,0 +1,25 @@
+{
+    "id1": {
+        "text": "Triage",
+        "description": "The assignment of a degree of urgency to wounds or illnesses, in order to decide the order of treatment of a large number of patients or casualties.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Priority assignment",
+        "description": "Clinical assessment of the degree of urgency appropriate for treatement of an injury or illness.",
+        "comment": "There are many examples of triage categories in use. This archetype allows for any and all to be modelled by inclusion of specific values in this data element within a template for a specific clinical scenario. For example: High or Low; Now (immediate/life-threatening), Soon (urgent, up to 1 hour), Walk (delayed; up to 3 hours), Dead (no care required); or other defined categories.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Rationale",
+        "description": "The rationale for the assessment provided.",
+        "comment": "Coding with an external terminology is preferred, where possible.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Disposition",
+        "description": "The immediate plan for continuing health care for an individual after triage has occurred.",
+        "comment": "For example: To be seen/registered; refer to  other facility; or refer to other department.\r\n Coding with an external terminology is preferred, where possible.",
+        "adl14_code": "at0004"
+    }
+}

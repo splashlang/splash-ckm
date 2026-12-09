@@ -1,0 +1,8 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Darstellung des Transportprozesses eines identifizierten Gegenstandes zwischen zwei oder mehr Standorten.",
+    "use": "Zur Darstellung von Informationen zum Transportprozess eines identifizierten Gegenstandes zwischen zwei oder mehr Standorten, insbesondere wenn dies relevant ist, um Probleme, Zeitverzögerungen oder Störungen zu identifizieren, die die Qualität der transportierten Gegenstände für kritische Aktivitäten wie Laboranalysen oder Gewebetransplantationen beeinträchtigen können .\r\n\r\nDieser Archetyp soll im SLOT „Angaben zum Transport“ in allen Archetypen verschachtelt werden, wo er kontext- und inhaltsgerecht ist.\r\n\r\nDarüber hinaus ist es möglich, feine Details über jede Phase eines mehrstufigen Transportprozesses darzustellen, indem dieser Archetyp, eine Instanz pro Schritt, im SLOT „Transportschritt“ innerhalb dieses Archetyps verschachtelt wird.\r\n\r\nBeispiele für Anwendungsfälle sind unter anderem:\r\n- Innerhalb der INSTRUCTION.service_request, um den erforderlichen Transport einer Probe, eines Probenbehälters oder einer biologischen Probe wie z. B. eines Spenderorgans zu beschreiben.\r\n- Innerhalb eines laborbezogenen ACTION-Archetyps, um zu beschreiben, wie eine Probe oder ein Probenbehälter transportiert wurde, insbesondere wenn dies für potenzielle Probleme mit der Qualität der zu analysierenden Probe relevant ist.\r\n- innerhalb von OBSERVATION.laboratory_test_result, um Details des Proben- oder Behältertransports darzustellen.",
+    "keywords": [
+        "Probe, Transport, Entnahme, Lieferung, Zustellung, Behälter, Handhabung, Prozess, Schritt, Bioprobe"
+    ]
+}

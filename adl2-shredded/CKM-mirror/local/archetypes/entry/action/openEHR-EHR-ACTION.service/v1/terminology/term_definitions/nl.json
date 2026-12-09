@@ -1,0 +1,252 @@
+{
+    "id1": {
+        "text": "Dienst",
+        "description": "Een eenvoudige gezondheidsgerelateerde dienst of activiteit geleverd door een arts, organisatie of instantie.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Dienst gepland",
+        "description": "Dienstverzoek aan zorgverlener is gepland.",
+        "adl14_code": "at0002"
+    },
+    "at2": {
+        "text": "Dienst gepland",
+        "description": "Dienstverzoek aan zorgverlener is gepland.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Dienstafspraak gemaakt",
+        "description": "Een afspraak voor het uitvoeren van de dienst is gemaakt.",
+        "adl14_code": "at0003"
+    },
+    "at3": {
+        "text": "Dienstafspraak gemaakt",
+        "description": "Een afspraak voor het uitvoeren van de dienst is gemaakt.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Dienst geleverd",
+        "description": "De service, of een enkele activiteit in een reeks terugkerende serviceactiviteiten, is uitgevoerd.",
+        "adl14_code": "at0004"
+    },
+    "at4": {
+        "text": "Dienst geleverd",
+        "description": "De service, of een enkele activiteit in een reeks terugkerende serviceactiviteiten, is uitgevoerd.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Dienstenactiviteit voltooid",
+        "description": "Alle diensten zijn voltooid.",
+        "adl14_code": "at0005"
+    },
+    "at5": {
+        "text": "Dienstenactiviteit voltooid",
+        "description": "Alle diensten zijn voltooid.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Dienst stopgezet",
+        "description": "De verwijzing is stopgezet voordat de dienst is voltooid.",
+        "adl14_code": "at0006"
+    },
+    "at6": {
+        "text": "Dienst stopgezet",
+        "description": "De verwijzing is stopgezet voordat de dienst is voltooid.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Dienst uitgesteld",
+        "description": "De geplande dienst is uitgesteld.",
+        "adl14_code": "at0008"
+    },
+    "at8": {
+        "text": "Dienst uitgesteld",
+        "description": "De geplande dienst is uitgesteld.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Dienst geannuleerd",
+        "description": "De geplande dienst is voor de aanvang geannuleerd.",
+        "adl14_code": "at0009"
+    },
+    "at9": {
+        "text": "Dienst geannuleerd",
+        "description": "De geplande dienst is voor de aanvang geannuleerd.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Dienst opgeschort",
+        "description": "De dienst is opgeschort zonder voltooiing.",
+        "adl14_code": "at0010"
+    },
+    "at10": {
+        "text": "Dienst opgeschort",
+        "description": "De dienst is opgeschort zonder voltooiing.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Naam van de dienst",
+        "description": "Identificatie van de uitgevoerde klinische dienst.",
+        "comment": "Bijvoorbeeld: 'Fysiotherapie verwijzing'. Waar mogelijk wordt de voorkeur gegeven aan het coderen van de specifieke servicenaam met een terminologie.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Reden",
+        "description": "Reden dat de activiteit of zorgpadstap voor de geïdentificeerde dienst is uitgevoerd.",
+        "comment": "Bijvoorbeeld: de reden voor de annulering of opschorting van de dienst. Het is niet nodig om de reden vast te leggen voor elke stap in het traject dat verwacht wordt. Dit gegevenselement is eerder bedoeld om de reden vast te leggen voor elke afwijking van een typisch dienstverleningsproces, zoals 'Uitgesteld' vanwege 'De patiënt had koorts', of een geplande voorziening als onderdeel van een reeks kan 'Geannuleerd' zijn vanwege 'De patiënt is van gedachten veranderd'. NB: De klinische indicatie voor het triggeren van het dienstverleningsproces kan worden vastgelegd met behulp van het archetype INSTRUCTION.service_request.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Beschrijving",
+        "description": "Verhalende beschrijving over de dienst, zoals passend bij de stap van het traject.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Type dienst",
+        "description": "Type dienst die is uitgevoerd.",
+        "comment": "Bijvoorbeeld: \"Verwijzing\".",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Identificatiecode aanvrager",
+        "description": "De lokale ID die aan de opdracht is toegewezen door de zorgverlener of organisatie die de dienst aanvraagt.",
+        "comment": "Dit is gelijkwaardig aan Placer Identifier in FHIR.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Aanvrager",
+        "description": "Gegevens over de zorgverlener of organisatie die de dienst aanvraagt.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Identificatiecode serviceprovider",
+        "description": "Het ID dat aan de bestelling is toegewezen door de dienstverlener die de dienst uitvoert.",
+        "comment": "Dit is gelijkwaardig aan Filler Identifier in FHIR.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Ontvanger",
+        "description": "Gegevens over de zorgverlener of organisatie die de dienstaanvraag ontvangt.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Volgorde",
+        "description": "De volgorde van de gespecificeerde klinische dienst.",
+        "comment": "Alleen te gebruiken in combinatie met de stap \"Dienst geleverd\". Bijvoorbeeld: Registreer dat dit de 3de fysiotherapie afspraak is in een geplande reeks.",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "Dienst verlopen",
+        "description": "De verwijzing is verlopen voordat de verwijzingsepisode is afgerond.",
+        "adl14_code": "at0023"
+    },
+    "at23": {
+        "text": "Dienst verlopen",
+        "description": "De verwijzing is verlopen voordat de verwijzingsepisode is afgerond.",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Geplande datum/tijd",
+        "description": "De datum en/of het tijdstip waarop de dienst zal worden verricht.",
+        "comment": "Alleen te gebruiken in combinatie met de stap \"Dienstafspraak gemaakt\".",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Dienstverzoek verzonden",
+        "description": "Verzoek om dienst verstuurd.",
+        "adl14_code": "at0026"
+    },
+    "at26": {
+        "text": "Dienstverzoek verzonden",
+        "description": "Verzoek om dienst verstuurd.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Details over dienst",
+        "description": "Gestructureerde informatie over de dienst.",
+        "comment": "Voor het vastleggen van gedetailleerde, gestructureerde informatie over specifieke aspecten van de dienst.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Opmerking",
+        "description": "Aanvullende informatie over de activiteit of zorgtrajectstap die niet in andere velden is opgenomen.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Multimedia-representatie",
+        "description": "Digitale afbeelding, video, diagram of andere media die de service weergeven.",
+        "adl14_code": "at0029"
+    },
+    "id32": {
+        "text": "Uitbreiding",
+        "description": "Aanvullende informatie die nodig is om lokale inhoud vast te leggen of om aan te sluiten bij andere referentiemodellen/formaliseringen.",
+        "comment": "Bijvoorbeeld: lokale informatievereisten of aanvullende metadata om aan te sluiten bij FHIR-equivalenten.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Geplande datum/tijd",
+        "description": "De geschatte datum en/of tijd waarop de dienst zal worden uitgevoerd.",
+        "comment": "De geplande datum/tijd kan worden uitgedrukt als een datum/tijd, datum/tijd interval, duur of interval van duur vanaf het moment van planning, of vrije of gecodeerde tekst. Alleen te gebruiken in combinatie met de stap \"Dienst gepland\".",
+        "adl14_code": "at0032"
+    },
+    "id36": {
+        "text": "Dienstverzoek ontvangen",
+        "description": "Verzoek om dienst ontvangen door de uitvoerder.",
+        "adl14_code": "at0035"
+    },
+    "at35": {
+        "text": "Dienstverzoek ontvangen",
+        "description": "Verzoek om dienst ontvangen door de uitvoerder.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Extra details",
+        "description": "Extra gestructureerde details over de service.",
+        "adl14_code": "at0036"
+    },
+    "at9000": {
+        "text": "* planned (en)",
+        "description": "* planned (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* postponed (en)",
+        "description": "* postponed (en)",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "* cancelled (en)",
+        "description": "* cancelled (en)",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "* scheduled (en)",
+        "description": "* scheduled (en)",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "* active (en)",
+        "description": "* active (en)",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "* suspended (en)",
+        "description": "* suspended (en)",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "* aborted (en)",
+        "description": "* aborted (en)",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "* expired (en)",
+        "description": "* expired (en)",
+        "adl14_code": "at9007"
+    },
+    "at9008": {
+        "text": "* complete (en)",
+        "description": "* complete (en)",
+        "adl14_code": "at9008"
+    }
+}

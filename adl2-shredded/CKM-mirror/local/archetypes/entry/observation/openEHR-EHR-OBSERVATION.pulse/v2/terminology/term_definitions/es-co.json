@@ -1,0 +1,283 @@
+{
+    "id1": {
+        "text": "*Pulse/Heart beat(en)",
+        "description": "*The rate and associated attributes for a pulse or heart beat. (en)",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "*Rate(en)",
+        "description": "*The rate of the pulse or heart beat, measured in beats per minute. (en)",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "*Regular?(en)",
+        "description": "*Is the pulse or heart beat regular?(en)",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "*Regular(en)",
+        "description": "*The pattern is regular.(en)",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "*Regularly Irregular(en)",
+        "description": "*The pattern is irregular in a regular pattern,. For example, a dropped beat once every 'n' beats.(en)",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "*Irregularly Irregular(en)",
+        "description": "*The pattern is irregular in a chaotic and unpredictable manner. For example, atrial fibrillation.(en)",
+        "adl14_code": "at0008"
+    },
+    "id14": {
+        "text": "*Position(en)",
+        "description": "*The body position of the subject during the observation.(en)",
+        "adl14_code": "at0013"
+    },
+    "at1000": {
+        "text": "*Lying(en)",
+        "description": "*The subject was lying flat.(en)",
+        "adl14_code": "at1000"
+    },
+    "at1001": {
+        "text": "*Sitting(en)",
+        "description": "*The subject was sitting (for example on bed or chair).(en)",
+        "adl14_code": "at1001"
+    },
+    "at1002": {
+        "text": "*Reclining(en)",
+        "description": "*The subject was reclining at an approximate angle of 45 degrees, with the legs elevated to the level of the pelvis.(en)",
+        "adl14_code": "at1002"
+    },
+    "at1003": {
+        "text": "*Standing/upright(en)",
+        "description": "*The subject was standing, walking or running.(en)",
+        "adl14_code": "at1003"
+    },
+    "id1005": {
+        "text": "*Presence(en)",
+        "description": "*Presence of a pulse or heart beat.(en)",
+        "comment": "*It can be implied that the pulse or heart beat is present if Rate >0 /min. (en)",
+        "adl14_code": "at1005"
+    },
+    "id1013": {
+        "text": "*Device(en)",
+        "description": "*Details about the device used to measure the pulse rate or heart rate.(en)",
+        "adl14_code": "at1013"
+    },
+    "id1017": {
+        "text": "*Exertion(en)",
+        "description": "*Details about physical exertion being undertaken during the examination.(en)",
+        "adl14_code": "at1017"
+    },
+    "id1018": {
+        "text": "*Confounding factors(en)",
+        "description": "*Narrative description about any incidental factors that may affect interpretation of the physical findings.(en)",
+        "comment": "*For example, presence of a pacemaker, level of anxiety; pain or fever etc.(en)",
+        "adl14_code": "at1018"
+    },
+    "id1019": {
+        "text": "*Method(en)",
+        "description": "*Method used to observe the pulse or heart beat.(en)",
+        "comment": "*For example, auscultation or electronic monitoring. (en)",
+        "adl14_code": "at1019"
+    },
+    "id1022": {
+        "text": "*Clinical description(en)",
+        "description": "*Narrative description about the pulse or heart beat.(en)",
+        "adl14_code": "at1022"
+    },
+    "id1023": {
+        "text": "*Clinical interpretation(en)",
+        "description": "*Single word, phrase or brief description that represents the clinical meaning and significance of the pulse or heart beat findings, including the rhythm.(en)",
+        "comment": "*Coding with a terminology is preferred, where possible. For example: Bradycardia, Extrasystoles or Sinus rhythm. Multiple statements are allowed. (en)",
+        "adl14_code": "at1023"
+    },
+    "at1024": {
+        "text": "*Present(en)",
+        "description": "*A pulse or heart beat can be detected.(en)",
+        "adl14_code": "at1024"
+    },
+    "at1025": {
+        "text": "*Not detected(en)",
+        "description": "*A pulse or heart beat cannot be detected.(en)",
+        "adl14_code": "at1025"
+    },
+    "at1028": {
+        "text": "*Irregular(en)",
+        "description": "*The pattern is irregular.(en)",
+        "adl14_code": "at1028"
+    },
+    "id1030": {
+        "text": "*Character(en)",
+        "description": "*Description of the character of the pulse or heart beat.(en)",
+        "adl14_code": "at1030"
+    },
+    "at1032": {
+        "text": "*Palpation(en)",
+        "description": "*The findings are observed by physical touch of the observer on the subject.(en)",
+        "adl14_code": "at1032"
+    },
+    "at1033": {
+        "text": "*Auscultation(en)",
+        "description": "*The findings are observed with the assistance of a device, such as a stethoscope.(en)",
+        "adl14_code": "at1033"
+    },
+    "at1034": {
+        "text": "*Automatic, non-invasive(en)",
+        "description": "*The findings are observed non-invasively using a device such as a pulse oximeter or a stethoscope.(en)",
+        "adl14_code": "at1034"
+    },
+    "id1036": {
+        "text": "*Maximum(en)",
+        "description": "*Maximum pulse rate or heart rate observed during a period of exertion.(en)",
+        "adl14_code": "at1036"
+    },
+    "id1037": {
+        "text": "*Body site(en)",
+        "description": "*Body site where the pulse or heart beat were observed.(en)",
+        "adl14_code": "at1037"
+    },
+    "at1038": {
+        "text": "*Radial Artery - Left(en)",
+        "description": "*The left radial artery.(en)",
+        "adl14_code": "at1038"
+    },
+    "at1039": {
+        "text": "*Radial Artery - Right(en)",
+        "description": "*The right radial artery.(en)",
+        "adl14_code": "at1039"
+    },
+    "at1040": {
+        "text": "*Heart(en)",
+        "description": "*The region of the heart.(en)",
+        "adl14_code": "at1040"
+    },
+    "at1041": {
+        "text": "*Carotid Artery - Left(en)",
+        "description": "*The left carotid artery.(en)",
+        "adl14_code": "at1041"
+    },
+    "at1042": {
+        "text": "*Carotid Artery - Right(en)",
+        "description": "*The right carotid artery.(en)",
+        "adl14_code": "at1042"
+    },
+    "at1043": {
+        "text": "*Femoral Artery - Left(en)",
+        "description": "*The left femoral artery.(en)",
+        "adl14_code": "at1043"
+    },
+    "at1044": {
+        "text": "*Femoral Artery - Right(en)",
+        "description": "*The right femoral artery.(en)",
+        "adl14_code": "at1044"
+    },
+    "at1047": {
+        "text": "*Finger(en)",
+        "description": "*An unspecified finger.(en)",
+        "adl14_code": "at1047"
+    },
+    "at1048": {
+        "text": "*Brachial artery - Left(en)",
+        "description": "*The left brachial artery.(en)",
+        "adl14_code": "at1048"
+    },
+    "at1049": {
+        "text": "*Brachial artery - Right(en)",
+        "description": "*The right brachial artery.(en)",
+        "adl14_code": "at1049"
+    },
+    "at1050": {
+        "text": "*Automatic, invasive(en)",
+        "description": "*The findings are observed invasively using a device such as an arterial catheter.(en)",
+        "adl14_code": "at1050"
+    },
+    "at1051": {
+        "text": "*Ear lobe(en)",
+        "description": "*The lobe of an unspecified ear.(en)",
+        "adl14_code": "at1051"
+    },
+    "at1054": {
+        "text": "*Toe(en)",
+        "description": "*An unspecified toe.(en)",
+        "adl14_code": "at1054"
+    },
+    "id1055": {
+        "text": "*Irregular type(en)",
+        "description": "*More specific pattern of an irregular pulse or heart beat.(en)",
+        "comment": "*Selection of a value from this value set is only valid if 'Irregular' is selected from the 'Regularity' data element.(en)",
+        "adl14_code": "at1055"
+    },
+    "id1056": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms.(en)",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)",
+        "adl14_code": "at1056"
+    },
+    "at1057": {
+        "text": "*Clinical interpretation(en)",
+        "description": "*Generic label to allow for any or all statements about the pulse or heart beat.(en)",
+        "adl14_code": "at1057"
+    },
+    "at1058": {
+        "text": "*Rhythm(en)",
+        "description": "*Specific conclusion about the rhythm of the pulse or heartbeat, drawn from a combination of the heart rate, pattern and other characteristics observed on examination.(en)",
+        "adl14_code": "at1058"
+    },
+    "id1059": {
+        "text": "*Comment(en)",
+        "description": "*Additional narrative about the pulse or heart beat findings not captured in other fields.(en)",
+        "adl14_code": "at1059"
+    },
+    "ac9000": {
+        "text": "*Presence(en) (synthesised)",
+        "description": "*Presence of a pulse or heart beat.(en) (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Frequency (en)",
+        "description": "* Frequency (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "*Regular?(en) (synthesised)",
+        "description": "*Is the pulse or heart beat regular?(en) (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "*Irregular type(en) (synthesised)",
+        "description": "*More specific pattern of an irregular pulse or heart beat.(en) (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "*Clinical interpretation(en) (synthesised)",
+        "description": "*Single word, phrase or brief description that represents the clinical meaning and significance of the pulse or heart beat findings, including the rhythm.(en) (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "*Position(en) (synthesised)",
+        "description": "*The body position of the subject during the observation.(en) (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "at9006": {
+        "text": "* maximum (en)",
+        "description": "* maximum (en)",
+        "adl14_code": "at9006"
+    },
+    "ac9007": {
+        "text": "*Method(en) (synthesised)",
+        "description": "*Method used to observe the pulse or heart beat.(en) (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "*Body site(en) (synthesised)",
+        "description": "*Body site where the pulse or heart beat were observed.(en) (synthesised)",
+        "adl14_code": "ac9008"
+    }
+}

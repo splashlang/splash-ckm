@@ -1,0 +1,99 @@
+{
+    "id1": {
+        "text": "Kateterlumen",
+        "description": "Detaljer om et lumen av et kateter eller tubulært medisinsk utstyr.",
+        "adl14_code": "at0000"
+    },
+    "id13": {
+        "text": "Navn",
+        "description": "Et navn eller identifikator for dette lumenet.",
+        "comment": "For eksempel 'hoved', 'distal', 'proksimal', 'ventil' eller 'sug'.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Indre diameter",
+        "description": "Den indre diameter av dette lumenet.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Lengde",
+        "description": "Lengden eller dybden på dette lumenet.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Formål",
+        "description": "Den primære funksjonen eller formålet med dette lumenet.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Luftvei",
+        "description": "Lumenet brukes til luftveisbehandling.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Legemiddellevering",
+        "description": "Lumenet brukes til administrering av legemidler.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Væskeadministrasjon",
+        "description": "Lumenet brukes til administrering av væsker.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Overvåking/trykk",
+        "description": "Lumenet brukes til overvåking eller trykkmåling.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Dren",
+        "description": "Lumenet brukes til drenering av væsker.",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Kobling",
+        "description": "Detaljer om koblingen for dette lumenet.",
+        "comment": "Mer enn én kobling kan være relevant når ett lumen har både en primær kobling og ett eller flere ekstra tilgangspunkter, for eksempel en forlengelseskobling, prøvetakingsport eller nålefri tilgangskobling.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Type",
+        "description": "Typen kobling som brukes for dette lumenet.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Push-fit",
+        "description": "En push-fit kobling.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Luer-lock",
+        "description": "En Luer-lock kobling.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Slip-fit",
+        "description": "En slip-fit kobling.",
+        "adl14_code": "at0026"
+    },
+    "id29": {
+        "text": "Størrelse",
+        "description": "Størrelsen på koblingen for dette lumenet.",
+        "adl14_code": "at0028"
+    },
+    "at9000": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Formål (synthesised)",
+        "description": "Den primære funksjonen eller formålet med dette lumenet. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Type (synthesised)",
+        "description": "Typen kobling som brukes for dette lumenet. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

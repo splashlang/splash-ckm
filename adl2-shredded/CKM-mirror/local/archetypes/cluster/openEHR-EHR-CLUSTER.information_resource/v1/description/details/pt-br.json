@@ -1,0 +1,16 @@
+{
+    "language": "[ISO_639-1::pt-br]",
+    "purpose": "*To record details about information, instructional or educational material supplied to the individual, or their carer, as part of the provision of healthcare. (en)",
+    "use": "*Use to record details about text, audio, images, animations, video and interactive content that is supplied to an individual, or their carer, as part of the provision of healthcare.\r\n\r\nExamples include but are not limited to:\r\n- A book; \r\n- A patient-education leaflet;\r\n- A mobile application;\r\n- A website, web portal or web-based platform; \r\n- A podcast; or\r\n- An instructional video.\r\n\r\nThe 'Content' data element allows for the multimedia content to be captured and stored using the Multimedia data type, or to be referenced elsewhere using the URI data type.\r\n\r\nIf more than one resource is supplied as part of a single activity, use one instance of this archetype to represent each resource.\r\n\r\nThe context of each resource should be contained within the parent archetype. For example: details about healthcare education material provided as part of a course will be captured within the ACTION.health_education archetype. (en)",
+    "misuse": "*Not to be used to represent media, including images, video and audio files, that are generated or captured during provision of healthcare, such as an X-ray or image of a wound - use CLUSTER.media_capture for this purpose. (en)",
+    "keywords": [
+        "*image (en)",
+        "*audio (en)",
+        "*text (en)",
+        "*video (en)",
+        "*application (en)",
+        "*file (en)",
+        "*pamphlet (en)",
+        "*form (en)"
+    ]
+}

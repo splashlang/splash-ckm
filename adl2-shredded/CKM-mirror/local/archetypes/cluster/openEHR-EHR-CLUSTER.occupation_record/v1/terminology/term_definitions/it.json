@@ -1,0 +1,89 @@
+{
+    "id1": {
+        "text": "Occupazione",
+        "description": "Singola professione svolta o ruolo ricoperto da un individuo durante un determinato periodo di tempo.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Stato di retribuzione",
+        "description": "Lo status di un lavoratore in termini di retribuzione o non retribuzione.",
+        "comment": "Ad esempio:  non retribuito; retribuito; lavoratore autonomo; o volontario. \r\n\r\nSi preferisce, ove possibile, la codifica con una terminologia.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Settore industriale",
+        "description": "Il settore dell'azienda in cui l'individuo lavora.",
+        "comment": "Ad esempio: Estrazione, produzione, costruzione.\r\n\r\nSi preferisce, ove possibile, la codifica con una terminologia.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Dettagli sull'azienda",
+        "description": "Dettagli sul datore di lavoro o sull'azienda.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Qualifica/ruolo",
+        "description": "La qualifica professionale o il ruolo dell'individuo.",
+        "comment": "Ad esempio: Amminstratore delegato; Assistente; o Studente. Ciascuna qualifica o ruolo può comprendere più mansioni.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Categoria professionale",
+        "description": "Il tipo di lavoro svolto dall'individuo.",
+        "comment": "La codifica con una terminologia è preferibile, quando possibile, ad esempio attraverso la ISCO-08.\r\n\r\nAd esempio: Responsabile delle vendite o ingegnere del software.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Data di inizio",
+        "description": "Data in cui l'individuo a iniziato ad esercitare la professione o ricoprire il ruolo.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Data di cessazione",
+        "description": "Data in cui l'individuo a terminato di esercitare la professione o ricoprire il ruolo.",
+        "adl14_code": "at0008"
+    },
+    "id14": {
+        "text": "Equivalente a tempo pieno",
+        "description": "La porzione di tempo dedicato a questa professione/ruolo rispetto al tempo pieno.  ",
+        "comment": "L' equivalente a tempo pieno è anche conosciuto come 'FTE' - Full time equivalent.\r\n\r\nAd esempio:  0.5; 50 %; o \"part time\". ",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Commento",
+        "description": "Note aggiuntive sull'occupazione non rilevate dagli altri campi. ",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Descrizione",
+        "description": "Descrizione narrativa della professione svolta o del ruolo ricoperto dall'individuo. ",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Ulteriori dettagli",
+        "description": "Ulteriori dettagli sull'occupazione.",
+        "comment": "Ad esempio: l'ubicazione del posto di lavoro e le condizioni; o esperienza in zone di combattimento.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Orario di lavoro",
+        "description": "Il tempo assegnato all'individuo per svolgere la professione/ruolo nel periodo specificato.",
+        "comment": "Ad esempio: '3 giorni a settimana', '10 giorni al mese' o '2 ore al giorno'.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Tempo pieno",
+        "description": "Il lavoro è svolto per un periodo di tempo pari o superiore a quello ufficialmente considerato a \"tempo pieno\" per l'occupazione.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Tempo parziale",
+        "description": "Il lavoro è svolto per un periodo di tempo inferiore a quello ufficialmente considerato a \"tempo pieno\" per l'occupazione.",
+        "adl14_code": "at0021"
+    },
+    "ac9000": {
+        "text": "Equivalente a tempo pieno (synthesised)",
+        "description": "La porzione di tempo dedicato a questa professione/ruolo rispetto al tempo pieno.   (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

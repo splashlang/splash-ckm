@@ -1,0 +1,58 @@
+{
+    "id1": {
+        "text": "Utdanningssammendrag",
+        "description": "Sammendrag eller varig (persistent) informasjon om et individs nåværende og tidligere utdanning eller opplæring.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Høyeste fullførte utdanningsnivå",
+        "description": "Beskrivelse av det høyeste fullførte nivået av utdanning eller opplæring.",
+        "comment": "Koding av \"Høyeste fullførte utdanningsnivå\" med en terminologi er anbefalt der det er mulig. For eksempel med NUS 2000 eller Unescos ISCED klassifikasjon. Sistnevnte forefinnes ikke på norsk, men eksempel er \"'Upper secondary vocational education\"; \"Post-secondary non-tertiary vocational education\"; \"Bachelor’s or equivalent level, professional\"; \"Doctoral or equivalent level, academic\"; \"Post-secondary non-tertiary vocational education\"; or \"Never attended an educational program\".",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Alder skolestart",
+        "description": "Alder da individet begynte sin skolegang.",
+        "comment": "Med utdanning menes all formell opplæring som er basert på et definert pensum og gitt i en profesjonell setting.",
+        "adl14_code": "at0003"
+    },
+    "id8": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om utdanningssammendraget som ikke er fanget opp i andre felt.",
+        "adl14_code": "at0007"
+    },
+    "id19": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse om individets overordnede utdannings- og opplæringshistorikk.",
+        "adl14_code": "at0018"
+    },
+    "id28": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Sist oppdatert",
+        "description": "Datoen da dette sammendraget om utdanning sist ble oppdatert.",
+        "comment": "Ved implementering av arketypen forutsettes det at dersom en utdanning eller opplæring legges til eller oppdateres i CLUSTER.education_record (Utdanning), vil også denne datoen oppdateres.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Utdanningsdetaljer",
+        "description": "Strukturerte detaljer om hver enkelt utdanning eller opplæring, både nåværende og tidligere.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere strukturerte detaljer om individets nåværende eller tidligere skolegang/utdanning.",
+        "comment": "For eksempel: \"Behov for spesialundervisning\".",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Alder skoleslutt",
+        "description": "Alder da individet avsluttet sin formelle skolegang.",
+        "comment": "Registreres vanligvis bare når et individ ikke fullfører en formell utdanning (eller obligatorisk skole), for eksempel et individ som slutter skolen ved 13 års alder.",
+        "adl14_code": "at0031"
+    }
+}

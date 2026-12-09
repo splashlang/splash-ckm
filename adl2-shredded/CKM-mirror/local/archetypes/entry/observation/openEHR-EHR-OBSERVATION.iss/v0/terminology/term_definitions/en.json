@@ -1,0 +1,88 @@
+{
+    "id1": {
+        "text": "International Staging System for Multiple Myeloma (ISS)",
+        "description": "A staging system for classifying and stratifying patients with multiple myeloma.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Serum β2 microglobulin",
+        "description": "",
+        "adl14_code": "at0004"
+    },
+    "id9": {
+        "text": "Serum albumin",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "ISS stage",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "ISS I",
+        "description": "Serum β2-microglobulin <3.5 mg/L and serum albumin ≥3.5 g/dL.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "ISS II",
+        "description": "Not stage I or III.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "ISS III",
+        "description": "Serum β2-microglobulin ≥5.5 mg/L.",
+        "adl14_code": "at0014"
+    },
+    "at5": {
+        "text": "<3.5 mg/L",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "3.5-5.4 mg/L",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": ">5.4 mg/L",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at9": {
+        "text": "<3.5 g/dL",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "≥3.5 g/dL",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "id17": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0016"
+    },
+    "ac9000": {
+        "text": "Serum β2 microglobulin (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Serum albumin (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "ISS stage (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

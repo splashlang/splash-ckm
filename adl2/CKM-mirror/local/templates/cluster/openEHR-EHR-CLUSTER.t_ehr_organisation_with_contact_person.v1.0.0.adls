@@ -1,0 +1,128 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=18f96334-947e-4451-ba42-1d790977f553; build_uid=dad5a265-3adc-46ea-af19-0af3935a76c6)
+	openEHR-EHR-CLUSTER.t_ehr_organisation_with_contact_person.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.organisation.v1.0.4
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"Initial">
+	original_author = <
+		["name"] = <"????">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template 776fb2ba-a489-4545-9ab5-c8fbe3b1372d (EHR Organisation with contact person)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["MetaDataSet:Sample Set"] = <"Template metadata sample set">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"EHR Organisation with contact person">
+			use = <"See purpose">
+		>
+	>
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0003] occurrences matches {0} 
+			use_archetype CLUSTER[at0005.1, openEHR-EHR-CLUSTER.t_ehr_organisation-address.v1] 
+			use_archetype CLUSTER[at0002.1, openEHR-EHR-CLUSTER.t_ehr_organisation-person.v1] occurrences matches {0..1} 
+			ELEMENT[at0019] occurrences matches {0} 
+			allow_archetype CLUSTER[at0002] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.person(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+		/items[at0004]/value[at9003]/value matches {"District Nursing Service"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"EHR Organisation with contact person">
+				description = <"An entity comprising one or more people and having a particular purpose.">
+			>
+			["at0005.1"] = <
+				text = <"Address">
+				description = <"Address">
+			>
+			["at0002.1"] = <
+				text = <"Contact person">
+				description = <"Contact person">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ehr_organisation-address.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.address.v1.1.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			allow_archetype CLUSTER[at0020] occurrences matches {0} matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.structured_address(-[a-zA-Z0-9_]+)*\.v0\..*/}
+			}
+			ELEMENT[at0019] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Address">
+				description = <"Details about the location of a person, physical building or landmark.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ehr_organisation-person.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.person.v1.0.5
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[at9004] matches {
+						value matches {"Nursing care coordinator"}
+					}
+				}
+			}
+			allow_archetype CLUSTER[at0006] occurrences matches {0} matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.electronic_communication(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Contact person">
+				description = <"An individual human being.">
+			>
+		>
+	>
+

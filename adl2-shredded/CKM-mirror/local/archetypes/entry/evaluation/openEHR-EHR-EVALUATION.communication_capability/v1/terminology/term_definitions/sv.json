@@ -1,0 +1,76 @@
+{
+    "id1": {
+        "text": "Kommunikationsförmåga",
+        "description": "En individs förmåga att kommunicera.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beskrivning",
+        "description": "Beskrivning av en individs övergripande förmåga att kommunicera, inklusive försämringar och behov av kommunikationshjälpmedel.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Språk",
+        "description": "Språk och kommunikationssätt för en individ.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Ytterligare detaljer",
+        "description": "Ytterligare strukturerade detaljer om individens övergripande kommunikationsförmåga.",
+        "adl14_code": "at0005"
+    },
+    "id10": {
+        "text": "Övergripande kommentar",
+        "description": "Övergripande kommentarer avseende kommunikationsförmågan som inte beskrivs i övriga fält.",
+        "adl14_code": "at0009"
+    },
+    "id13": {
+        "text": "Tilläggsinformation",
+        "description": "Plats för att infoga tilläggsinformation som krävs för lokala anpassningar eller anpassning till andra referensmodeller eller formella krav.",
+        "comment": "*For example: local information requirements; or additional metadata to align with FHIR. (en)",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Senast uppdaterad",
+        "description": "Datum då kommunikationsförmågan senast uppdaterades.",
+        "adl14_code": "at0013"
+    },
+    "id16": {
+        "text": "Per språk",
+        "description": "Detaljer om individens funktioner för ett visst språk.",
+        "comment": "The run-time name constraint kan användas för att specificera om språket, eller ett alternativ, föredras för kommunikation av individen.",
+        "adl14_code": "at0015"
+    },
+    "id19": {
+        "text": "Detaljer om kommunikationsförmåga",
+        "description": "Ytterligare strukturerad information om kommunikationsförmågan för det specifika språket.",
+        "comment": "Exempelvis detaljer om skicklighet.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Föredraget språk",
+        "description": "Föredraget språk och/eller ett kommunikationssätt för en individ.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Alternativt språk",
+        "description": "Annat språk och/eller kommunikationsmetoder som kan användas för en individ.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Kommentar",
+        "description": "Kommentarer avseende den specifika språkförmågan som inte beskrivs i övriga fält.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Kommunikationshjälpmedel",
+        "description": "Identifiering av ett hjälpmedel för att underlätta kommunikationen.",
+        "comment": "Exempelvis en hörapparat eller en taktil läsanordning. Om möjligt, benämn kommunikationshjälpmedlet med en terminologi. Detaljer om det faktiska kommunikationshjälpmedlet bör helst registreras med EVALUATION.device_summary-arketyp.",
+        "adl14_code": "at0022"
+    },
+    "ac9000": {
+        "text": "Per språk (synthesised)",
+        "description": "Detaljer om individens funktioner för ett visst språk. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

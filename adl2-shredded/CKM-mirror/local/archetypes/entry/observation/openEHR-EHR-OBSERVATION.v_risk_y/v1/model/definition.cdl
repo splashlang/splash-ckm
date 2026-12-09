@@ -1,0 +1,142 @@
+	OBSERVATION[id1] matches {
+		data matches {
+			HISTORY[id2] matches {
+				events cardinality matches {1..*; unordered} matches {
+					EVENT[id3] matches {
+						data matches {
+							ITEM_TREE[id4] matches {
+								items cardinality matches {0..*; unordered} matches {
+									ELEMENT[id5] occurrences matches {0..1} matches {
+										value matches {
+											DV_CODED_TEXT[id9015] matches {
+												defining_code matches {[ac9000]}
+											}
+										}
+									}
+									ELEMENT[id6] occurrences matches {0..1} matches {
+										value matches {
+											DV_CODED_TEXT[id9016] matches {
+												defining_code matches {[ac9001]}
+											}
+										}
+									}
+									ELEMENT[id7] occurrences matches {0..1} matches {
+										value matches {
+											DV_CODED_TEXT[id9017] matches {
+												defining_code matches {[ac9002]}
+											}
+										}
+									}
+									ELEMENT[id8] occurrences matches {0..1} matches {
+										value matches {
+											DV_CODED_TEXT[id9018] matches {
+												defining_code matches {[ac9003]}
+											}
+										}
+									}
+									ELEMENT[id9] occurrences matches {0..1} matches {
+										value matches {
+											DV_CODED_TEXT[id9019] matches {
+												defining_code matches {[ac9004]}
+											}
+										}
+									}
+									ELEMENT[id10] occurrences matches {0..1} matches {
+										value matches {
+											DV_CODED_TEXT[id9020] matches {
+												defining_code matches {[ac9005]}
+											}
+										}
+									}
+									ELEMENT[id11] occurrences matches {0..1} matches {
+										value matches {
+											DV_CODED_TEXT[id9021] matches {
+												defining_code matches {[ac9006]}
+											}
+										}
+									}
+									ELEMENT[id12] occurrences matches {0..1} matches {
+										value matches {
+											DV_CODED_TEXT[id9022] matches {
+												defining_code matches {[ac9007]}
+											}
+										}
+									}
+									ELEMENT[id13] occurrences matches {0..1} matches {
+										value matches {
+											DV_CODED_TEXT[id9023] matches {
+												defining_code matches {[ac9008]}
+											}
+										}
+									}
+									ELEMENT[id14] occurrences matches {0..1} matches {
+										value matches {
+											DV_CODED_TEXT[id9024] matches {
+												defining_code matches {[ac9009]}
+											}
+										}
+									}
+									ELEMENT[id15] occurrences matches {0..1} matches {
+										value matches {
+											DV_CODED_TEXT[id9025] matches {
+												defining_code matches {[ac9010]}
+											}
+										}
+									}
+									ELEMENT[id16] occurrences matches {0..1} matches {
+										value matches {
+											DV_CODED_TEXT[id9026] matches {
+												defining_code matches {[ac9011]}
+											}
+										}
+									}
+									ELEMENT[id17] occurrences matches {0..1} matches {
+										value matches {
+											DV_CODED_TEXT[id9027] matches {
+												defining_code matches {[ac9012]}
+											}
+										}
+									}
+									ELEMENT[id84] occurrences matches {0..1} matches {
+										value matches {
+											DV_CODED_TEXT[id9028] matches {
+												defining_code matches {[ac9013]}
+											}
+										}
+									}
+									ELEMENT[id82] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9029] 
+										}
+									}
+									ELEMENT[id87] occurrences matches {0..1} matches {
+										value matches {
+											DV_CODED_TEXT[id9030] matches {
+												defining_code matches {[ac9014]}
+											}
+										}
+									}
+									ELEMENT[id83] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9031] 
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id90] matches {
+				items cardinality matches {0..*; unordered} matches {
+					allow_archetype CLUSTER[id91] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+

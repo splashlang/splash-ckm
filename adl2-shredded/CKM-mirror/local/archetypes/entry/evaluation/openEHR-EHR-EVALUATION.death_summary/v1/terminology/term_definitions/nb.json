@@ -1,0 +1,161 @@
+{
+    "id1": {
+        "text": "Dødssammenfatning",
+        "description": "Oppsummerende informasjon om omstendighetene og konteksten om et individs død, med unntak av dødsårsak(er).",
+        "adl14_code": "at0000"
+    },
+    "id11": {
+        "text": "Dødsmåte",
+        "description": "Kontekst eller omstendighet rundt dødsfallet, dette er også kjent som dødsmåte.",
+        "comment": "For eksempel: 'Naturlig'; 'Ulykke'; 'Forgiftning'; 'Mord'; 'Drap'; 'Ubestemt'.\r\nDet anbefales å kode \"Dødsmåte\" med en ekstern terminologi.",
+        "adl14_code": "at0010"
+    },
+    "id22": {
+        "text": "Stedskategori",
+        "description": "Stedskategori der individet døde.",
+        "comment": "Dette dataelementet har multiple forekomster for å tillate mer enn ett kategorinivå, inkludert underkategorier om dødssted. Det anbefales å kode \"Stedskategori\" med en ekstern terminologi. For eksempel: sykehus eller hjemme; eller, innenfor sykehuskontekst: 'Intensivavdeling'; 'sengepost'; eller 'operasjonsstue'.\r\nDet finnes et verdisett for stedskategorier tilgjengelig i FHI sitt skjema for Dødsårsak.",
+        "adl14_code": "at0021"
+    },
+    "id43": {
+        "text": "Ytterligere detaljer",
+        "description": "Strukturerte detaljer relatert til død.",
+        "adl14_code": "at0042"
+    },
+    "id45": {
+        "text": "Gestasjon ved død",
+        "description": "Antall fullførte gestasjonsuker av fosteret ved fosterdødstidspunktet.",
+        "adl14_code": "at0044"
+    },
+    "id55": {
+        "text": "Alder ved død",
+        "description": "Individets alder ved dødstidspunktet.",
+        "comment": "Hvis alderen er ≤28 dager så kan død kategoriseres som neonatal død.",
+        "adl14_code": "at0054"
+    },
+    "id93": {
+        "text": "Dødsdato/tidspunkt",
+        "description": "Kjent eller antatt dødsdato og tidspunkt for død.",
+        "comment": "Partiell dato og manglende tidspunkt er tillatt. For eksempel: Basert på funn ved undersøkelse av liket og patologens rekonstruksjon av dødstidspunkt basert på obduksjonsfunn, temperatur, etc. Kan også være forkortet DOD (date of death). Hvis flere enn ett 'Dødsdato alternativer' foreslås, så kan dette dataelementet omdøpes i ett templat til \"Bekreftet/omforent dødsdato\".",
+        "adl14_code": "at0092"
+    },
+    "id94": {
+        "text": "Dødsmåte beskrivelse",
+        "description": "Fritekstlig kontekst- eller omstendighetsbeskrivelse rundt dødsfallet.",
+        "adl14_code": "at0093"
+    },
+    "id101": {
+        "text": "Strukturert dødssted",
+        "description": "Strukturerte detaljer om dødsstedet til individet.",
+        "comment": "For eksempel: Detaljer om et anlegg eller institusjon; orienteringspunkt; eller et veikryss.",
+        "adl14_code": "at0100"
+    },
+    "id102": {
+        "text": "Sist oppdatert",
+        "description": "Dato for når dødssammendrag sist ble oppdatert.",
+        "adl14_code": "at0101"
+    },
+    "id103": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0102"
+    },
+    "id104": {
+        "text": "Informasjonskilder",
+        "description": "Tekstlig beskrivelse av informasjonskilder.",
+        "comment": "For eksempel: registrere informasjon om en eller flere informasjonskilder, inkludert bidragende informasjon. Dette kan være nyttig hvis det finnes potensielle motstridende informasjonskilder og for å kunne gjøre en vurdering av informasjonskildens kredibilitet/pålitelighet.",
+        "adl14_code": "at0103"
+    },
+    "id105": {
+        "text": "Alternativ dødsdato",
+        "description": "Ytterligere detaljer om mulig alternativ dødsdato.",
+        "comment": "I situasjoner der det ikke er et enkeltstående autorativ kilde til dødsfallet, så kan det potensielt være flere kilder til alternativ dødsdato som ikke samsvarer med den antatte dødsdatoen.\r\nFor eksempel: Naboen har ikke sett individet siden høsten.",
+        "adl14_code": "at0104"
+    },
+    "id106": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om død som ikke er fanget i andre felt.",
+        "comment": "For eksempel: Registrering av grad av visshet for dødssted.",
+        "adl14_code": "at0105"
+    },
+    "id107": {
+        "text": "Dager post partum",
+        "description": "Antall dager fra fødsel til morens død.",
+        "comment": "Mens post partum perioden normalt sett er ansett som 42 dager, så er perioden sent postnatal brukt i rapportering i inntil 1 år etter fødsel.",
+        "adl14_code": "at0106"
+    },
+    "id110": {
+        "text": "Dødssted",
+        "description": "Navngitt sted, beskrivelse av stedet eller et landemerke på stedet hvor individet døde.",
+        "comment": "For eksempel: 'Lokalsykehus', 'Foreldres hus'; eller 'Lyngsalpene'; eller 'Østre ende av Ring 4'. Dette dataelementet har multiple forekomster for å tillate mer enn ett detaljnivå om dødssted, som for eksempel å registrere både 'Lokalsykehus' og 'Kirurgisk sengepost nord'.\r\nDette registreres som dødskommune i FHI sitt skjema for Dødsårsak.",
+        "adl14_code": "at0109"
+    },
+    "id111": {
+        "text": "Svangerskapskontekst",
+        "description": "Tidsangivelse for kvinnens død kategorisert etter fase i svangerskap/barselperiode.",
+        "adl14_code": "at0110"
+    },
+    "at112": {
+        "text": "Antenatal",
+        "description": "Kvinnen døde mens fortsatt gravid eller før fødselsforløpet var kommet i gang.",
+        "adl14_code": "at0112"
+    },
+    "at113": {
+        "text": "Under fødselsforløpet/forløsning",
+        "description": "Kvinnen døde under fødselsforløpet eller ved forløsning.",
+        "adl14_code": "at0113"
+    },
+    "at114": {
+        "text": "Postnatal",
+        "description": "Kvinnen døde ≤42 dager etter forløsning.",
+        "adl14_code": "at0114"
+    },
+    "at115": {
+        "text": "Sent postnatal",
+        "description": "Kvinnen døde >42 dager og ≤1 år etter forløsning.",
+        "adl14_code": "at0115"
+    },
+    "id117": {
+        "text": "Dødfødt kontekst",
+        "description": "Tidsangivelse om et dødfødt fosters død kategorisert som en fase i graviditeten.",
+        "adl14_code": "at0116"
+    },
+    "at117": {
+        "text": "Intrauterin forsterdød",
+        "description": "Fosteret døde i livmoren før fødselen ble startet.",
+        "adl14_code": "at0117"
+    },
+    "at118": {
+        "text": "Under fødselsforløpet/forløsning",
+        "description": "Fosteret døde under fødselsforløpet eller ved forløsning.",
+        "adl14_code": "at0118"
+    },
+    "id120": {
+        "text": "Skadested",
+        "description": "Kategorien for stedet hvor skaden som bidro til død forekom.",
+        "comment": "Bruk dette dataelementet for å registrere tilleggsdetaljer hvis ytre årsaker eller forgiftning registreres i 'Dødsmåte'.\r\nFor eksempel: 'Bofellesskap'; 'Hjemme'; 'Gate eller motorvei'; 'Gård' og 'Sports og idrettsarena'.",
+        "adl14_code": "at0119"
+    },
+    "id121": {
+        "text": "Skadetidspunkt",
+        "description": "Kjent eller antatt skadedato og skadetidspunkt.",
+        "comment": "Bruk dette dataelementet for å registrere tilleggsdetaljer hvis ytre årsak eller forgiftning er registrert i 'Dødsmåte'.",
+        "adl14_code": "at0120"
+    },
+    "id122": {
+        "text": "Skadeaktivitet",
+        "description": "Type aktivitet ved skadetidspunkt.\r\n",
+        "comment": "Bruk dette dataelementet for å registrere tilleggsdetaljer hvis ytre årsak eller forgiftning er registrert i 'Dødsmåte'.\r\nFor eksempel: 'Førte bil'; 'Skikjøring' og 'Dusjing'.\r\nDet finnes et verdisett for skadeaktivitet tilgjengelig i FHI sitt skjema for Dødsårsak.",
+        "adl14_code": "at0121"
+    },
+    "ac9000": {
+        "text": "Svangerskapskontekst (synthesised)",
+        "description": "Tidsangivelse for kvinnens død kategorisert etter fase i svangerskap/barselperiode. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Dødfødt kontekst (synthesised)",
+        "description": "Tidsangivelse om et dødfødt fosters død kategorisert som en fase i graviditeten. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

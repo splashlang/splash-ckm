@@ -1,0 +1,125 @@
+{
+    "id1": {
+        "text": "Skeletal age",
+        "description": "An estimate of biological age by assessing the degree of maturation of an individual's bones.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Skeletal age",
+        "description": "An estimate of biological age by assessing the degree of maturation of an individual's bones.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Comment",
+        "description": "Additional narrative not covered in other fields.",
+        "adl14_code": "at0006"
+    },
+    "id10": {
+        "text": "Modality",
+        "description": "The  modality used to estimate the skeletal age.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Radiograph",
+        "description": "*",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "MRI",
+        "description": "*",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "CT",
+        "description": "*",
+        "adl14_code": "at0012"
+    },
+    "id15": {
+        "text": "Body site",
+        "description": "Simple bodysite where the assessment was performed.",
+        "comment": "Coding of the 'Body site' with a coding system is desirable, if available.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Structured body site",
+        "description": "The structured  bodysite where the assessment where performed.",
+        "adl14_code": "at0015"
+    },
+    "at17": {
+        "text": "Hand and wrist",
+        "description": "*",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Cervical vertebrae",
+        "description": "*",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Frontal sinus",
+        "description": "*",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Midpalatal suture",
+        "description": "*",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Assesment method",
+        "description": "The assessment method used to estimate the skeletal age.",
+        "comment": "For example: Greulich & Pyle, Fishman method.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Ultrasound",
+        "description": "*",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Teeth",
+        "description": "*",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Clavicle",
+        "description": "*",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Iliac bone",
+        "description": "*",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Femoral head",
+        "description": "*",
+        "adl14_code": "at0026"
+    },
+    "id29": {
+        "text": "Confounding factors",
+        "description": "Narrative descripiton of any issues or factors that may impact on the assessment.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Extension",
+        "description": "Additional information required to capture local context or to align with other reference models/formalisms.",
+        "comment": "For example: Local hospital departmental infomation or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0029"
+    },
+    "ac9000": {
+        "text": "Modality (synthesised)",
+        "description": "The  modality used to estimate the skeletal age. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Body site (synthesised)",
+        "description": "Simple bodysite where the assessment was performed. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

@@ -1,0 +1,22 @@
+	ACTION[id1.1] matches {
+		/description[id2]/items matches {
+			ELEMENT[id3.1] 
+			ELEMENT[id50] occurrences matches {0} 
+			ELEMENT[id59] occurrences matches {0} 
+			use_archetype CLUSTER[id4.1, openEHR-EHR-CLUSTER.t_ear_revision_hip-device_6.v1] occurrences matches {0..1} 
+			ELEMENT[id49] occurrences matches {0} 
+			ELEMENT[id7] occurrences matches {0} 
+			ELEMENT[id6] occurrences matches {0} 
+			use_archetype CLUSTER[id0.9005, openEHR-EHR-CLUSTER.t_ear_revision_hip-anatomical_location_2.v1] 
+			allow_archetype CLUSTER[id4] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.anatomical_location(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.anatomical_location_circle(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.anatomical_location_relative(-[a-zA-Z0-9_]+)*\.v2\..*/}
+			}
+		}
+		/description[id2]/items[id15]/value[id9050]/value matches {preferred "Para-articular ossification", "Luxation", "Wear", "Early infection", "Chronic infection", "Metal/taper related pathology", "Loosening acetabular component", "Loosening femoral component", "Osteolysis acetabulum", "Osteolysis femur", "Large bone defect acetabulum", "Large bone defect femur (distal minor trochanter)", "Periprosthetic fracture", "Implant broken"}
+		/protocol[id54]/items matches {
+			ELEMENT[id55] occurrences matches {0} 
+			ELEMENT[id57] occurrences matches {0} 
+		}
+	}
+

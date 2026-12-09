@@ -1,0 +1,207 @@
+{
+    "id1": {
+        "text": "Skin sensation",
+        "description": "A physical feeling or perception resulting from a stimulus or comes into contact with the skin.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "System or structure examined",
+        "description": "Identification of the examined body system or anatomical structure.",
+        "comment": "Coding of the system or structure examined with a terminology is preferred, where possible.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "No abnormality detected",
+        "description": "Statement that no abnormality was detected (NAD) on physical examination.",
+        "comment": "Record as True if no abnormality was detected on examination. Specific statements about the examination can be included in the 'Clinical Interpretation' data element. If 'No abnormality detected' is selected, then recording of other examination data elements becomes redundant, with the exception of only the 'Clinical interpretation' data element, which may be useful if a normal statement is desired for recording, for example 'Normal examination'.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Clinical description",
+        "description": "Narrative description of the overall findings observed during the skin sensation examination.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Examination findings",
+        "description": "Structured details about the physical examination findings.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Multimedia representation",
+        "description": "Digital image, video or diagram representing the physical examination findings.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Clinical interpretation",
+        "description": "Single word, phrase or brief description that represents the clinical meaning and significance of the sensation findings.",
+        "comment": "Coding of the 'Clinical interpretation' with a terminology is preferred, where possible.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Comment",
+        "description": "Additional narrative about the physical examination findings, not captured in other fields.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Examination not done",
+        "description": "Details to explicitly record that this examination was not performed.",
+        "adl14_code": "at0008"
+    },
+    "at13": {
+        "text": "Skin",
+        "description": "The sensation of the skin was examined.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Light touch",
+        "description": "Findings observed during testing of light touch.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Normal (++)",
+        "description": "The response to light touch is normal.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Diminished (+)",
+        "description": "The response to light touch is reduced.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Absent (-)",
+        "description": "The response to light touch is absent.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Vibration",
+        "description": "Findings observed during testing of vibration.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Normal (++)",
+        "description": "The response to vibration is normal.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Diminished (+)",
+        "description": "The response to vibration is reduced.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Absent (-)",
+        "description": "The response to vibration is absent.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Pain",
+        "description": "Findings observed during testing of pain.",
+        "adl14_code": "at0022"
+    },
+    "id12": {
+        "text": "Structured body site",
+        "description": "A structured description of the area of the body, nerve or dermatome under examination.",
+        "comment": "If the body site has been fully identified in the 'System or structure examined' or the 'Body site' data element, this SLOT becomes redundant.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Body site",
+        "description": "Identification of the area of the body, nerve or dermatome under examination.",
+        "comment": "If the body site has been fully identified in the parent archetype in which this archetype is nested, this data element becomes redundant.",
+        "adl14_code": "at0012"
+    },
+    "at23": {
+        "text": "Normal (++)",
+        "description": "The response to pain is normal.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Diminished (+)",
+        "description": "The response to pain is reduced.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Absent (-)",
+        "description": "The response to pain is absent.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Temperature",
+        "description": "Findings observed during testing of temperature.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Normal (++)",
+        "description": "The response to temperature is normal.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Diminished (+)",
+        "description": "The response to temperature is reduced.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Absent (-)",
+        "description": "The response to temperature is absent.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Touch localisation",
+        "description": "Findings observed during testing of touch localisation.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Normal (++)",
+        "description": "The response to touch localisation is normal.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Diminished (+)",
+        "description": "The response to touch localisation is reduced.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Absent (-)",
+        "description": "The response to touch localisation is absent.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Dermatome",
+        "description": "The sensation related an identified dermatome was examined.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Nerve",
+        "description": "The sensation related to an identified nerve was examined.",
+        "adl14_code": "at0035"
+    },
+    "ac9000": {
+        "text": "System or structure examined (synthesised)",
+        "description": "Identification of the examined body system or anatomical structure. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Light touch (synthesised)",
+        "description": "Findings observed during testing of light touch. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Vibration (synthesised)",
+        "description": "Findings observed during testing of vibration. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Pain (synthesised)",
+        "description": "Findings observed during testing of pain. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Temperature (synthesised)",
+        "description": "Findings observed during testing of temperature. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "Touch localisation (synthesised)",
+        "description": "Findings observed during testing of touch localisation. (synthesised)",
+        "adl14_code": "ac9005"
+    }
+}

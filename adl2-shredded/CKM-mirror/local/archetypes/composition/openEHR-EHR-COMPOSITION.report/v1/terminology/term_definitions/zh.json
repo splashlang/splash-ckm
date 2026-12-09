@@ -1,0 +1,35 @@
+{
+    "id1": {
+        "text": "报告",
+        "description": "用于交流信息的文件，通常是为了响应某一方的请求",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "报告ID",
+        "description": "关于这份报告的标识信息。",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "状态",
+        "description": "整份报告的状态。注意：这不是指报告的任何一个组成部分的状态",
+        "comment": "*Multiple instances are allowed to represent different aspects or categories of status. (en)",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "扩展",
+        "description": "*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)",
+        "comment": "*For example: local information requirements; or additional metadata to align with FHIR. (en)",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "*Comment (en)",
+        "description": "*A narrative statement concerning the diagnostic report as a whole. (en)",
+        "comment": "*For example: justification for a change or cancellation, recommended time frame for action, or a recommendation to repeat the investigation. (en)",
+        "adl14_code": "at0007"
+    },
+    "at9000": {
+        "text": "事件类",
+        "description": "事件类",
+        "adl14_code": "at9000"
+    }
+}

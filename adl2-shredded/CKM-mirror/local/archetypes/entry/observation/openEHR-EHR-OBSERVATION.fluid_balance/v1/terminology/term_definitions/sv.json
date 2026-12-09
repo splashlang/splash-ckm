@@ -1,0 +1,61 @@
+{
+    "id1": {
+        "text": "Vätskebalans",
+        "description": "Skillnaden mellan vätskeintag och vätskeutsöndring under ett angivet tidsintervall.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Ospecificerad intervallhändelse",
+        "description": "Ospecificerad händelse under ett tidsintervall som explicit kan definieras i en mall eller vid körning av applikation.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Vätskeförlust",
+        "description": "Vätskevolym som förloras genom avdunstning från hud och andningsvägar.",
+        "comment": "Vätskeförlusten beräknas med hjälp av en rad parametrar som kroppsvikt, kroppstemperatur, tid i öppen kirurgi och användning av en mekanisk ventilator.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Totalt vätskeintag",
+        "description": "Den totala mängden vätska som administreras eller intas under ett angivet tidsintervall.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Total vätskeutsöndring",
+        "description": "Den totala mängden vätska som förloras eller utsöndras under ett angivet tidsintervall.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Vätskebalans",
+        "description": "Skillnaden mellan vätskeintag och vätskeutsöndring under ett angivet tidsintervall.",
+        "comment": "Vätskebalans = Totalvolym vätskeintag - (totalvolym vätskeutsöndring + vätskeförlust).",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "24 timmar totalt",
+        "description": "Totala vätskevolymen registreras under en 24-timmars period.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Formel för vätskeförlust",
+        "description": "Formeln som används för att beräkna volymen av vätskeförlust.",
+        "comment": "Exempelvis: \"10 ml/kg/dag vid inte intuberad\"; \"5 ml/kg/dag vid intuberad\"; och \"+ 10% per grad Celsius över 37C\".",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Övriga upplysningar",
+        "description": "Ytterligare information som krävs för att fånga lokalt innehåll eller för att anpassa sig till andra referensmodeller/formalismer.",
+        "comment": "Exempelvis: lokala informationskrav eller ytterligare metadata för att anpassa sig till FHIR eller CIMI-motsvarigheter.",
+        "adl14_code": "at0011"
+    },
+    "at9000": {
+        "text": "* Volume (en)",
+        "description": "* Volume (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* total (en)",
+        "description": "* total (en)",
+        "adl14_code": "at9001"
+    }
+}

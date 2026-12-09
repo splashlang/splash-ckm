@@ -1,0 +1,150 @@
+{
+    "id1": {
+        "text": "Detalls de la medicació",
+        "description": "Dades sobre un medicament o un component d'un medicament, inclosa la concentració, la forma i els detalls de qualsevol component específic.",
+        "adl14_code": "at0000"
+    },
+    "at1": {
+        "text": "Producte combinat",
+        "description": "El medicament o component del medicament consisteix en una sèrie de productes independents preenvasats pel fabricant, per exemple Canesten Combi.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Caducitat",
+        "description": "La data i/o hora de caducitat del medicament o del component del medicament, indicades pel fabricant o la persona que prepara la barreja.",
+        "comment": "Qualsevol altra forma de data de caducitat, com el temps transcorregut des de la producció o en funció de l'entorn d'emmagatzematge, es pot inserir utilitzant un arquetip de tipus CLUSTER específic a l'slot Detalls de la substància o afegir-se com a part de la Descripció. Per exemple: \"2017-05-23\".",
+        "adl14_code": "at0003"
+    },
+    "id72": {
+        "text": "Forma farmacèutica",
+        "description": "La formulació o presentació del medicament o component del medicament.",
+        "comment": "Per exemple: \"comprimit\", \"càpsula\", \"crema\", \"líquid per a infusió\" o \"pols per a inhalació\". Sempre que sigui possible és preferible codificar la forma amb una terminologia. Els catàlegs de medicaments poden diferenciar entre la forma administrable \"solució injectable\" i la forma de producte \"pols per a solució injectable\". La forma registrada dependrà del context exacte dús, però és probable que sutilitza la forma administrable en la majoria dels casos.",
+        "adl14_code": "at0071"
+    },
+    "at80": {
+        "text": "Terapèutic",
+        "description": "Constituent que només o en combinació amb un o més ingredients es considera que compleix l'activitat prevista d'un medicament.",
+        "adl14_code": "at0080"
+    },
+    "at83": {
+        "text": "Adjuvant",
+        "description": "Constituent de la qual la funció principal és modificar l'activitat d'un constituent actiu. Un component adjuvant pot ser terapèuticament actiu o no.",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Excipient",
+        "description": "Constituent inert en relació amb l'activitat prevista del medicament.",
+        "adl14_code": "at0084"
+    },
+    "id116": {
+        "text": "Dosi (concentració)",
+        "description": "La dosi del medicament o component del medicament, en forma de concentració.",
+        "comment": "Aquest element es fa servir per a medicaments líquids o semisòlids, o medicaments destinats a diluir-se en un líquid abans de la seva administració. Per exemple: “10 mg/ml”, “20 mg/g”, “5 %”, “10.000 SQ-U/ml”. Si utilitzeu el grup \"Dosi (presentació)\", aquest element és redundant.",
+        "adl14_code": "at0115"
+    },
+    "id128": {
+        "text": "Rol (funció)",
+        "description": "El paper que juga el medicament o component del medicament dins una barreja.",
+        "adl14_code": "at0127"
+    },
+    "id133": {
+        "text": "Nom",
+        "description": "Nom del medicament o del component del medicament.",
+        "comment": "Per exemple: \"Zinacef 750 mg pols\" o \"cefuroxima\". Aquest element s'ha de codificar, si és possible, utilitzant, per exemple, RxNorm, DM+D, Australian Medicines Terminology o FEST. La utilització daquest element variarà segons el context d'ús. Aquest element es pot ometre quan el nom del medicament es registri a l'arquetip principal INSTRUCTION o ACTION, i aquest arquetip només s'utilitzi per registrar que la forma ha de ser o era \"líquida\".",
+        "adl14_code": "at0132"
+    },
+    "id134": {
+        "text": "Descripció",
+        "description": "Descripció narrativa del medicament o del component del medicament quan no sigui possible descriure'l completament mitjançant elements estructurats.",
+        "adl14_code": "at0133"
+    },
+    "id139": {
+        "text": "Constituent",
+        "description": "Dades d'un ingredient o producte utilitzat per compondre un envàs mixt, un preparat o una infusió.",
+        "comment": "Aquest slot està pensat per afegir detalls sobre el component o components del medicament, utilitzant instàncies imbricades d'aquest arquetip. Normalment no cal, excepte quan es descriu una barreja.",
+        "adl14_code": "at0138"
+    },
+    "id140": {
+        "text": "Quantitat",
+        "description": "Quantitat de medicament o component del medicament.",
+        "comment": "Per exemple: “1 ml”, “1,5 mg”, “1000 ml”.",
+        "adl14_code": "at0139"
+    },
+    "id142": {
+        "text": "Detalls estructurats",
+        "description": "Detalls addicionals sobre el medicament o el component del medicament.",
+        "comment": "Per exemple: informació detallada sobre la classe de medicament o les vies dadministració previstes, o informació addicional sobre la caducitat.",
+        "adl14_code": "at0141"
+    },
+    "id143": {
+        "text": "Categoria",
+        "description": "La categoria del medicament o component del medicament, pel que fa a la fabricació o la preparació, i el nombre d'ingredients.",
+        "comment": "Per exemple: \"Paracetamol/codeïna\" és un producte multiingredient, mentre que \"Morfina 60 mg + Haloperidol 2 mg + Midazolam 5 mg\" és una barreja ad hoc, la composició del qual està totalment especificada a l'ordre.",
+        "adl14_code": "at0142"
+    },
+    "at143": {
+        "text": "Barreja ad hoc",
+        "description": "El medicament o el component del medicament es compon d'una barreja d'ingredients especificats a l'ordre. Normalment els prepara el personal de farmàcia o de la sala per adaptar-los a cada pacient.",
+        "adl14_code": "at0143"
+    },
+    "at144": {
+        "text": "Producte amb diversos ingredients",
+        "description": "El medicament o component del medicament consisteix en una sèrie de principis actius que el fabricant combina prèviament en una forma única, com ara un comprimit, una crema o una pols, per exemple Paracetamol/codeïna.",
+        "adl14_code": "at0144"
+    },
+    "at145": {
+        "text": "Producte monocomponent",
+        "description": "El medicament o component del medicament és un producte manufacturat que conté un únic principi actiu.",
+        "adl14_code": "at0145"
+    },
+    "at146": {
+        "text": "Ingredient",
+        "description": "El medicament o component del medicament és un ingredient individual del medicament. Aquest terme s'utilitza quan l'arquetip està imbricat dins d'una instància pare de si mateix, per descriure els ingredients individuals d'un medicament.",
+        "adl14_code": "at0146"
+    },
+    "id149": {
+        "text": "Quantitat alternativa",
+        "description": "Una representació equivalent de la quantitat de medicament o component del medicament.",
+        "comment": "Per exemple: per a un medicament amb una concentració de \"5 mg/ml\" i on la quantitat és \"1 ml\", el valor registrat en aquest element de dades seria \"5 mg\".",
+        "adl14_code": "at0148"
+    },
+    "id151": {
+        "text": "ID de lot",
+        "description": "Identificador assignat al lot de producció pel fabricant durant la fabricació.",
+        "adl14_code": "at0150"
+    },
+    "id152": {
+        "text": "Fabricant",
+        "description": "El fabricant del medicament o del component del medicament.",
+        "comment": "Per exemple: 'Abbott'.",
+        "adl14_code": "at0151"
+    },
+    "id153": {
+        "text": "Dosi (presentació)",
+        "description": "La dosi del medicament o del component del medicament, expressada en forma de proporció.",
+        "comment": "En alguns casos, com per als medicaments líquids o semisòlids, el denominador de proporció de dosi és una quantitat física, per exemple 2 mg/5 ml. En alguns casos, el denominador també reflecteix el volum real del component: 5 ml a l'exemple anterior. En aquest cas, la \"Dosi (concentració)\" seria de 0,4 mg/ml. En altres casos, quan la dosi implica un denominador que no és una quantitat física, per exemple 4 mg/comprimit, el denominador s'expressa com un valor unitari “1” amb una unitat de “comprimit”. Aquesta disposició s'ha optat per ajustar-se a l'enfocament adoptat per la norma ISO IDMP per als catàlegs de medicaments. Si utilitzeu l'element \"Dosi (concentració)\", aquest grup és redundant.",
+        "adl14_code": "at0152"
+    },
+    "id154": {
+        "text": "Numerador de dosi",
+        "description": "El numerador de la fracció de dosi.",
+        "comment": "Per exemple: Per a una dosi de presentació de \"300 µg/0,3 ml\", el numerador de dosi és \"300 µg\". Per a una dosi de presentació de \"100 mg/tauleta\", el valor del numerador de dosi és \"100 mg\".",
+        "adl14_code": "at0153"
+    },
+    "id158": {
+        "text": "Denominador de dosi",
+        "description": "El denominador de la fracció de dosi.",
+        "comment": "Per exemple: Per a una dosi de presentació de “300 µg/0,3 ml”, el denominador de la dosi serà “0,3 ml”. Per a una dosi de presentació de \"100 mg/comprimit\", el valor del denominador de dosi és \"1 comprimit\".",
+        "adl14_code": "at0157"
+    },
+    "ac9000": {
+        "text": "Categoria (synthesised)",
+        "description": "La categoria del medicament o component del medicament, pel que fa a la fabricació o la preparació, i el nombre d'ingredients. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Rol (funció) (synthesised)",
+        "description": "El paper que juga el medicament o component del medicament dins una barreja. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

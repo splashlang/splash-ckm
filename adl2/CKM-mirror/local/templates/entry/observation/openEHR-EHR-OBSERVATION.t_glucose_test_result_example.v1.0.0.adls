@@ -1,0 +1,55 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=90225e36-20a8-403a-8172-77e53b9990b2; build_uid=f4a7641f-8b09-4a06-b0d8-306eaa56b9af)
+	openEHR-EHR-OBSERVATION.t_glucose_test_result_example.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"unmanaged">
+	original_author = <
+		["name"] = <"Silje Ljosland Bakke">
+		["organisation"] = <"Helse Vest IKT AS">
+		["email"] = <"silje.ljosland.bakke@helse-vest-ikt.no">
+		["date"] = <"2021-05-18">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template f6eef076-e52c-47c8-8046-bc3396e0860e (Glucose test result example)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["sem_ver"] = <"1.0.2">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"Example template for demonstrating how to use the Laboratory test result archetype for simple lab results.">
+			use = <"For example use, for demonstrating how to use the Laboratory test result archetype for simple lab results. Laboratory analytes are coded using SNOMED CT. No elements have been constrained out. An oral glucose tolerance test (OGTT) has been used as the example use case.">
+		>
+	>
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events matches {
+			EVENT[at0002.1] 
+			EVENT[at0002] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Glucose test result example">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0002.1"] = <
+				text = <"Baseline blood glucose, OGTT">
+				description = <"Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.">
+			>
+		>
+	>
+

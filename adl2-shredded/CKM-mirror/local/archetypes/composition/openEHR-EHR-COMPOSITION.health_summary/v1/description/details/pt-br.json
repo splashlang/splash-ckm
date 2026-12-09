@@ -1,0 +1,12 @@
+{
+    "language": "[ISO_639-1::pt-br]",
+    "purpose": "Gravar um sumário de informações de saúde sobre um indivíduo, representando um subconjunto de seu registro de saúde em um ponto específico no tempo.",
+    "use": "Usado como um repositório genérico para gravar um sumário ou visão geral da saúde e/ou situação do bem-estar de um paciente como um retrato da sua saúde em um ponto específico do tempo.\r\n\r\nO autor de um sumário de saúde é usualmente um clínico que está familiarizado com todos os aspectos relevantes da saúde do indivíduo, que é o conteúdo do sumário.\r\n\r\nO escopo de um sumário de saúde pode variar em diferentes contextos, indo de uma visão geral de todos os aspectos principais da saúde e/ou bem-estar do indivíduo a um sumário de informação focado em um aspecto restrito da saúde do indivíduo.\r\n\r\nOs leitores alvo do sumário de saúde irão variar de acordo com o propósito primário e o foco do sumário, e pode incluir:\r\n- qualquer provedor de saúde futuro;\r\n- clínicos que não tem nenhum conhecimento pessoal do indivíduo, mas são requeridos a fornecer cuidado em saúde, como no tratamento de emergência ou quando o indivíduo está em trânsito;\r\n- clínicos que administram apenas aspectos específicos da saúde do indivíduo, como diabetes e gravidez; e\r\n- os próprios indivíduos.\r\n\r\nOs componentes das Seções/Conteúdo principais foram deixados sem restrição deliberadamente. Isso permite que os campos sejam populados com quaisquer arquétipos tipo SECTION ou ENTRY apropriados para o propósito clínico dentro do modelo.\r\n\r\nEmbora o conteúdo clínico seja irrestrito, este arquétipo suporta buscas simples para todos os sumários de saúde que podem estar contidos dentro de um registro de saúde.",
+    "misuse": "Não deve ser usado para gravar detalhes sobre uma única consulta clínica, procedimento, teste ou avaliação, etc.",
+    "keywords": [
+        "sumário",
+        "sinopse",
+        "visão geral",
+        "estado"
+    ]
+}

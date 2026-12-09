@@ -1,0 +1,29 @@
+	CLUSTER[id1.1] matches {
+		items matches {
+			after [id8]
+			ELEMENT[id0.2] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id0.9001] matches {
+						property matches {[at0.9000]}
+						magnitude matches {|0.0..360.0|}
+						units matches {"deg"}
+					}
+				}
+			}
+			ELEMENT[id0.3] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id0.9002] matches {
+						property matches {[at0.9000]}
+						magnitude matches {|0.0..360.0|}
+						units matches {"deg"}
+					}
+				}
+			}
+		}
+		/items[id2.1]/value matches {
+			DV_CODED_TEXT[id9000.1] matches {
+				defining_code matches {[at0.1]}
+			}
+		}
+	}
+

@@ -1,0 +1,31 @@
+{
+    "id1": {
+        "text": "Genetisk variant - inversjon",
+        "description": "En endring i den humane gensekvensen hvor mer enn ett nukleotid er blitt erstattet med samme sekvens i omvendt rekkefølge (reversering av rekkefølgen i et kromosomsegment), sammenliknet med referansesekvensen.\" Engelsk: inversion.",
+        "comment": "For eksempel: endring fra 'TCAG' til 'CTGA'.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Startposisjonen",
+        "description": "Posisjonen til det første nukleotidet i inversjonen i forhold til referansesekvensen.",
+        "comment": "For eksempel: for en variant hvor referansesekvensen 'CAtcagCCT' har blitt endret til 'CActgaCCT', er startposisjonen 3.",
+        "adl14_code": "at0001"
+    },
+    "id5": {
+        "text": "Sluttposisjonen",
+        "description": "Posisjonen til det siste nukleotidet i inversjonen i forhold til referansesekvensen.",
+        "comment": "For eksempel: for en variant hvor en referansesekvens 'CAtcagCCT' er endret til 'CActgaCCT', er sluttposisjonen 6.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Inverterte sekvensen",
+        "description": "Den omvendte/inverterte nukleotidsekvensen på referansesekvensen.",
+        "comment": "For eksempel: for en variant hvor referansesekvensen 'CAtcagCCT' er endret til 'CActgaCCT', er den omvendte/inverterte sekvensen 'TCAG'.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Referansesekvens",
+        "description": "Sekvensfilen som har blitt brukt som en referanse for å beskrive varianten.",
+        "adl14_code": "at0007"
+    }
+}

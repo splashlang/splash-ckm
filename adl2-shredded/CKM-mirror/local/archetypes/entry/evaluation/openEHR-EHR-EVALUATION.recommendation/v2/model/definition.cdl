@@ -1,0 +1,39 @@
+	EVALUATION[id1] matches {
+		data matches {
+			ITEM_TREE[id2] matches {
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[id7] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9000] 
+						}
+					}
+					ELEMENT[id3] occurrences matches {1..*} matches {
+						value matches {
+							DV_TEXT[id9001] 
+						}
+					}
+					ELEMENT[id4] matches {
+						value matches {
+							DV_TEXT[id9002] 
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id5] matches {
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[id8] occurrences matches {0..1} matches {
+						value matches {
+							DV_DATE_TIME[id9003] 
+						}
+					}
+					allow_archetype CLUSTER[id6] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+

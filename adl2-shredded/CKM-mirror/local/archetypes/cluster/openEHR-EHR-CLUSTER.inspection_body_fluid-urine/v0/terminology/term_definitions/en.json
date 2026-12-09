@@ -1,0 +1,109 @@
+{
+    "id1.1": {
+        "text": "Inspection of urine",
+        "description": "Findings observed during the macroscopic inspection of urine.",
+        "adl14_code": "at0000.1"
+    },
+    "id4.1": {
+        "text": "Description",
+        "description": "Narrative description about the fluid.",
+        "comment": "For example: the presence of sediments; renal stones; or foaminess.",
+        "adl14_code": "at0003.1"
+    },
+    "id19.1": {
+        "text": "Colour",
+        "description": "The colour of the body fluid.",
+        "comment": "The intent of this data element is to record either a narrative description of the colour or to code with a value set, appropriate to the body fluid, in a template.",
+        "adl14_code": "at0018.1"
+    },
+    "at0.1": {
+        "text": "Transparent/colourless",
+        "description": "*",
+        "adl14_code": "at0.1"
+    },
+    "at0.2": {
+        "text": "Pale straw",
+        "description": "*",
+        "adl14_code": "at0.2"
+    },
+    "at0.3": {
+        "text": "Transparent yellow",
+        "description": "*",
+        "adl14_code": "at0.3"
+    },
+    "at0.4": {
+        "text": "Darke yellow",
+        "description": "*",
+        "adl14_code": "at0.4"
+    },
+    "at0.5": {
+        "text": "Amber/honey",
+        "description": "*",
+        "adl14_code": "at0.5"
+    },
+    "at0.6": {
+        "text": "Brown",
+        "description": "*",
+        "adl14_code": "at0.6"
+    },
+    "at0.7": {
+        "text": "Orange",
+        "description": "*",
+        "adl14_code": "at0.7"
+    },
+    "at0.8": {
+        "text": "Pink/red",
+        "description": "*",
+        "adl14_code": "at0.8"
+    },
+    "at0.9": {
+        "text": "Blue/green",
+        "description": "*",
+        "adl14_code": "at0.9"
+    },
+    "at0.10": {
+        "text": "Black",
+        "description": "*",
+        "adl14_code": "at0.10"
+    },
+    "id0.11": {
+        "text": "Clarity",
+        "description": "The amount of transparency of the urine.",
+        "adl14_code": "at0.11"
+    },
+    "at0.12": {
+        "text": "Clear",
+        "description": "*",
+        "adl14_code": "at0.12"
+    },
+    "at0.13": {
+        "text": "Hazy",
+        "description": "*",
+        "adl14_code": "at0.13"
+    },
+    "at0.14": {
+        "text": "Cloudy",
+        "description": "*",
+        "adl14_code": "at0.14"
+    },
+    "at0.15": {
+        "text": "Turbid",
+        "description": "*",
+        "adl14_code": "at0.15"
+    },
+    "id22.1": {
+        "text": "Blood clots",
+        "description": "Blood clots are observed within or associated with the body fluid.",
+        "adl14_code": "at0021.1"
+    },
+    "ac0.9000": {
+        "text": "Colour (synthesised)",
+        "description": "The colour of the body fluid. (synthesised)",
+        "adl14_code": "ac0.9000"
+    },
+    "ac0.9001": {
+        "text": "Clarity (synthesised)",
+        "description": "The amount of transparency of the urine. (synthesised)",
+        "adl14_code": "ac0.9001"
+    }
+}

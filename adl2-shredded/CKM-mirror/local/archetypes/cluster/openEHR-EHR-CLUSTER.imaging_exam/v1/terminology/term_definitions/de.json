@@ -1,0 +1,46 @@
+{
+    "id1": {
+        "text": "Bildgebende Untersuchung einer Körperstruktur",
+        "description": "Befunde zur radiologischen Untersuchung einer bestimmten Körperstruktur oder -region.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Körperstruktur",
+        "description": "Identifizierung der untersuchten Körperstruktur oder Region.",
+        "comment": "Zum Beispiel: „Leber“, „Rechter Knöchel“ oder „Lymphknotengruppe“. Es wird empfohlen, die Körperstruktur mit einer geeigneten Terminologie, wie SNOMED CT, zu kodieren. Wenn die Körperstruktur in diesem Element „Körperstruktur“ vollständig identifiziert wurde, dann werden das Datenelement „Körperstelle“ und der SLOT „Strukturierte Körperstelle“ überflüssig.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Körperstelle",
+        "description": "Identifizierung des zu untersuchenden Bereichs des Körpers.",
+        "comment": "Zum Beispiel: eine Lymphknotengruppe (Körperstruktur), die sich in der „rechten Achselhöhle“ befindet. Eine Kodierung von „Körperstelle“ mit einer Terminologie, wie z. B. SNOMED CT, ist wünschenswert. Wenn die Körperstelle im Datenelement „Körperstruktur“ vollständig identifiziert wurde, wird dieses Datenelement überflüssig.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Körperstelle strukturiert",
+        "description": "Strukturierte Angaben zum untersuchten Körperbereich.",
+        "comment": "Zum Beispiel: Angaben zu einer relativen anatomischen Lokalisation, wie z. B. „2 cm distal zum Blinddarm“. Wenn die Körperstelle in den Datenelementen „Körperstruktur“ oder „Körperstelle“ vollständig identifiziert wurde, wird dieser SLOT überflüssig.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Bildgebende Befunde",
+        "description": "Beschreibung der bei dieser Untersuchung beobachteten bildgebenden Befunde.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Zusätzliche Angaben",
+        "description": "Zusätzliche strukturierte Angaben zu bildgebenden Befunden für die identifizierte Körperstruktur oder -region oder befundbezogene Strukturen.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Interpretation",
+        "description": "Einzelnes Wort, Satz oder kurze Beschreibung, die die klinische Bedeutung und Signifikanz aller bildgebenden Befunde für die identifizierte Körperstruktur darstellt.",
+        "comment": "Auch als „Eindruck“ oder „Meinung“ bezeichnet. Zum Beispiel: „Keine Anomalie erkannt“ oder „Freie Flüssigkeit vorhanden“. Eine Kodierung des „Interpretation“ mit einer Terminologie ist zulässig, sofern sinnvoll. Mehrere Vorkommen ermöglichen mehr als eine codierte Interpretation. Eine einfache Beschreibung kann gegebenenfalls einen Vergleich mit früheren Studien der identifizierten Körperstruktur beinhalten.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Kommentar",
+        "description": "Zusätzlicher Text über die bildgebenden Befunde der Körperstruktur, der in anderen Bereichen nicht erfasst wurde.",
+        "adl14_code": "at0007"
+    }
+}

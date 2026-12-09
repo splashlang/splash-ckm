@@ -1,0 +1,107 @@
+{
+    "id1": {
+        "text": "Affected body surface area",
+        "description": "Estimation of the proportion of body surface area affected by a skin injury or disease.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Condition name",
+        "description": "The name of the injury or disease affected the skin.",
+        "comment": "For example: burn; or psoriasis. Coding of the condition name with an external terminology is preferred, where possible. ",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Description",
+        "description": "Narrative description about the affected body surface area assessment.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Per body site",
+        "description": "Details about body surface area affected at each body site.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Body site name",
+        "description": "The name of the body site assessed.",
+        "comment": "Coding of the body site name with an external terminology is preferred, where possible. ",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Site surface area",
+        "description": "The estimated percentage of total body surface area apportioned for the entire identified body site.",
+        "comment": "For example: when using the 'Rule of nines' method of estimation, 9% is apportioned for each arm, 18% for the back of the torso, and 1% for the genitalia.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Affected site surface area",
+        "description": "The estimated extent of total body surface area affected at the identified body site.",
+        "comment": "For example: when using the 'Rule of nines' method, if half of an arm is affected, the affected site surface area value is 4.5%; or if a third of the back is affected, the value is 6%.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Per severity",
+        "description": "Details about each severity of findings at the identified body site.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Severity",
+        "description": "The degree of severity of the condition at the identified site.",
+        "comment": "For example: mild, moderate or severe for a rash; or first degree, second degree or third degree for a burn. Coding of the severity with an external terminology is preferred, where possible. It is expected that the severity values will be identical as the values used in the 'Affected body surface area per severity' cluster.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Affected site surface area",
+        "description": "The estimated extent of total body surface area affected by the degree of identified severity, at the identified body site.",
+        "comment": "For example: when using the 'Rule of nines' method, if half of an arm is affected, the affected site surface area value is 4.5%; or if a third of the back is affected, the value is 6%.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Total body surface area (TBSA) affected",
+        "description": "The total sum of affected surface area across all body sites.",
+        "comment": "For example: if 4.5% of an arm and 6% of the back is affected, then the TBSA is 10%.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Total body surface area per severity",
+        "description": "Details about the total sum of surface area affected per severity, across all body sites.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Severity",
+        "description": "The degree of severity of the condition.",
+        "comment": "For example: mild, moderate or severe for a rash; or first degree, second degree or third degree for a burn. Coding of the severity with an external terminology is preferred, where possible. It is expected that the severity values will be identical as the values used in the 'Per severity' cluster.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Total body surface area affected",
+        "description": "The total sum of body surface area affected by the degree of the identified severity, across all body sites.",
+        "comment": "For example: when using the 'Rule of nines' method, if half of an arm is affected, the affected site surface area value is 4.5 %; or if a third of the back is affected, the value is 6 %.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Additional detail",
+        "description": "Additional details about the estimation of affected body surface area.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Image representation",
+        "description": "Digital image, video or diagram representing the affected body surface area findings.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Comment",
+        "description": "Additional narrative about the estimation of affected body surface area, not captured in other fields.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0021"
+    }
+}

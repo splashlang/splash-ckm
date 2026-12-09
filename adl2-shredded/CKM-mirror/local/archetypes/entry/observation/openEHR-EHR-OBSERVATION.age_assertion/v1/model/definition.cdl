@@ -1,0 +1,72 @@
+	OBSERVATION[id1] matches {
+		data matches {
+			HISTORY[id2] matches {
+				events cardinality matches {1..*; unordered} matches {
+					POINT_EVENT[id3] occurrences matches {0..1} matches {
+						data matches {
+							ITEM_TREE[id4] matches {
+								items cardinality matches {0..*; unordered} matches {
+									ELEMENT[id5] matches {
+										value matches {
+											DV_DURATION[id9000] matches {
+												value matches {|>=PT0S|}
+											}
+											DV_QUANTITY[id9001] matches {
+												[magnitude, units] matches {
+													[{|0.0..<200.0|}, {"a"}],
+													[{|0.0..<200.0|}, {"a_j"}]
+												}
+											}
+											DV_TEXT[id9002] 
+											DV_INTERVAL<DV_DURATION>[id9003] matches {
+												lower matches {
+													DV_DURATION[id9004] matches {
+														value matches {|PT0S..<P200Y|}
+													}
+												}
+												upper matches {
+													DV_DURATION[id9005] matches {
+														value matches {|PT0S..<P200Y|}
+													}
+												}
+											}
+										}
+									}
+									ELEMENT[id6] matches {
+										value matches {
+											DV_DURATION[id9006] matches {
+												value matches {|>-P1Y|}
+											}
+											DV_QUANTITY[id9007] matches {
+												[magnitude, units] matches {
+													[{|>-1.0..<10.0|}, {"a"}],
+													[{|>-1.0..<10.0|}, {"a_j"}]
+												}
+											}
+											DV_TEXT[id9008] 
+										}
+									}
+									ELEMENT[id7] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9009] 
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id9] matches {
+				items cardinality matches {0..*; unordered} matches {
+					allow_archetype CLUSTER[id10] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+

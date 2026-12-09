@@ -1,0 +1,23 @@
+{
+    "language": "[ISO_639-1::pt-pt]",
+    "purpose": "Registar informações clínicas da criança ou bebé a estímulos definidos com o objectivo de definir uma avaliação do nível de consciência apropriado à sua idade e capacidade.",
+    "use": "Utilizar para registar informações clínicas da criança ou recém nascido a estímulos definidos com o objectivo de definir uma avaliação do nível de consciência apropriado à sua idade e capacidade. \r\nÉ habitualmente usado para estabelecer uma avaliação do estado de consciência e da função neurológica e/ou para detectar pacientes (com idade inferior ou igual a 2 anos) que possam necessitar de intervenção médica imediata.\r\n\r\nA escala de coma de Glasgow pediátrica possui três sub-escalas O (ocular), V (verbal) e M (motora). Na prática clínica, todas as três sub-escalas são registadas individualmente acrescendo a “Pontuação total”, se aplicável.\r\n\r\nÉ obrigatório o registo das três sub-escalas. Se uma resposta não puder ser avaliada, o tipo nulo 'Não aplicável' deverá ser registado; \r\nNão usar o valor ordinal 'None' para registar um componente ausente. Os detalhes sobre a razão pela qual não foi possível testar uma resposta podem ser registados no elemento de dados “Factores de confusão”.\r\n\r\nA 'pontuação total' pode ser obtida da soma das pontuações registadas das respostas oculares, motoras e verbais. \r\nNão é apropriado reportar uma “pontuação total” quando um ou mais componentes não são testáveis ​​porque a pontuação será artificialmente baixa – nesta situação registe em vez disso o perfil OVM.\r\n\r\nOs três valores de resposta são considerados separadamente, bem como a sua soma. O 'perfil OVM' pode ser entendido como uma concatenação de cada uma das pontuações registadas para a resposta ocular, motora e verbal. \r\nPor exemplo, O3 V4 M2 representa o estado consciente de um sujeito que abre os olhos em resposta à fala de alguém, emite sons incompreensíveis e tem uma resposta em extensão à estimulação.\r\n\r\nO valor mínimo possível de 'Pontuação total' é 3 (equivalente a O1 V1 M1) e o máximo possível é 15 (equivalente a O4 V5 M6).\r\n\r\nNa utilização prática, a escala de coma de Glasgow pediátrica é registada como um componente da monitorização clínica, utilizando medições pontuais sequenciais e repetidas. \r\nA data e a hora devem ser registadas para cada medição, bem como quaisquer factores que possam influenciar a interpretação das alterações. Alterações na “pontuação total” ou em quaisquer valores de O, V ou M podem ter tanto significado clínico quanto o valor registado inicialmente.",
+    "misuse": "Não deve ser utilizado para avaliar adultos ou crianças com mais de 2 anos de idade. Para tal utilizar OBSERVATION.glasgow_coma_scale.",
+    "keywords": [
+        "resposta",
+        "motora",
+        "verbal",
+        "ocular",
+        "estímulo",
+        "glasgow",
+        "coma",
+        "escala",
+        "neurológica",
+        "responsividade",
+        "OVM",
+        "consciência",
+        "ECG",
+        "trauma",
+        "sistema nervoso central"
+    ]
+}

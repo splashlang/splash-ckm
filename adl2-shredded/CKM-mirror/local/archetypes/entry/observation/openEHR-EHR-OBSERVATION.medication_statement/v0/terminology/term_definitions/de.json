@@ -1,0 +1,83 @@
+{
+    "id1": {
+        "text": "Aussage zur Medikamenteneinnahme",
+        "description": "Eine Aussage über die aktuelle Einnahme eines einzelnen Medikaments durch eine Person.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beliebiges Ereignis",
+        "description": "Standardwert, ein undefinierter/s Zeitpunkt oder Intervallereignis, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Medikamentenname",
+        "description": "Name des Medikaments, des Impfstoffs oder eines anderen therapeutischen / verschreibungsfähigen Mittels.",
+        "comment": "Es wird dringend empfohlen, den \"Medikamentennamen\" mit einer Terminologie zu kodieren, die nach Möglichkeit eine Entscheidungshilfe auslösen kann. Freitexteingaben sollten nur dann verwendet werden, wenn keine geeignete Terminologie zur Verfügung steht oder wenn es sich um maßgeschneiderte, improvisierte Zubereitungen handelt. Der Umfang der Kodierung kann vom einfachen generischen oder Produktnamen des Arzneimittels bis hin zu strukturierten Angaben über die tatsächlich zu verwendende Arzneimittelpackung reichen. Freitexteingaben sollten nur verwendet werden, wenn keine geeignete Terminologie verfügbar ist. Zum Beispiel: \"Plaquenil\"; \"Ibrutinib 420 mg Tablette\"; \"Rectinol-Salbe, 50 g, Tube\"; oder \"Hydrofaserverband mit Silber\".",
+        "adl14_code": "at0006"
+    },
+    "id24": {
+        "text": "Klinische Indikation",
+        "description": "Der klinische Grund für die Anwendung des Medikaments.",
+        "comment": "Zum Beispiel: \"Angina\" oder \"Migräne\". Die Kodierung der klinischen Indikation mit einer Terminologie wird, wenn möglich, bevorzugt. Dieses Datenelement ist mehrfach vorhanden, um die Erfassung von mehr als einer klinischen Indikation pro Medikament zu ermöglichen.",
+        "adl14_code": "at0023"
+    },
+    "id27": {
+        "text": "Zuletzt verabreicht",
+        "description": "Datum und Uhrzeit der letzten Einnahme oder Verabreichung des Medikaments durch die betreffende Person.",
+        "comment": "Zum Beispiel: der Zeitpunkt der letzten Einnahme von Warfarin zu Hause vor der Einlieferung ins Krankenhaus; oder wann die letzte Dosis vor einer Verlegung vom Krankenhaus in die Altenpflege verabreicht wurde.",
+        "adl14_code": "at0026"
+    },
+    "id30": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Kommentare über den Medikationseintrag, die nicht in anderen Feldern erfasst wurden.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Art der Verabreichung",
+        "description": "Der Weg, über den das Medikament in den Körper gelangt.",
+        "comment": "Zum Beispiel: \"oral\", \"intravenös\" oder \"topisch\". Die Kodierung des Verabreichungsweges mit einer Terminologie ist vorzuziehen, sofern dies möglich ist.",
+        "adl14_code": "at0030"
+    },
+    "id33": {
+        "text": "Beschreibung",
+        "description": "Beschreibung über die Anwendung des identifizierten Medikaments.",
+        "adl14_code": "at0032"
+    },
+    "id38": {
+        "text": "Endzeitpunkt",
+        "description": "Das vorgesehene absolute Enddatum für die Verwendung des Medikaments oder ein textlicher Hinweis, dass das Medikament auf unbestimmte Zeit verwendet werden soll.",
+        "comment": "Mit dem Datentyp DV_DATE_TIME kann ein genaues, absolutes Datum und optional eine Uhrzeit für das beabsichtigte Ende einer begrenzten Medikamenteneinnahme angegeben werden, z. B. der Endzeitpunkt einer Antibiotikaeinnahme, die der Absender gerade begonnen hat. Die Option DV_CODED_TEXT kann auch verwendet werden, um zu vermerken, dass das Medikament für eine unbefristete Einnahme vorgesehen ist, z. B. für die potenziell lebenslange Einnahme eines blutdrucksenkenden Medikaments.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Unbestimmt",
+        "description": "Es gibt kein vorgeschlagenes Enddatum für dieses Medikament.",
+        "adl14_code": "at0038"
+    },
+    "id46": {
+        "text": "Strukturierte Dosis und Zeitangabe",
+        "description": "Einzelheiten der strukturierten Dosierung und der Zeitangaben.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Angaben zur Medikation",
+        "description": "Strukturierte Angaben über das gesamte Medikament, einschließlich Stärke, Form und Inhaltsstoffe.",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "Beschreibung der allgemeinen Anwendung",
+        "description": "Vollständige Beschreibung, wie der bestellte Artikel verwendet werden soll.",
+        "adl14_code": "at0047"
+    },
+    "id49": {
+        "text": "Zusätzliche Angaben",
+        "description": "*Structured details about the medication use. (en)",
+        "adl14_code": "at0048"
+    }
+}

@@ -1,0 +1,220 @@
+{
+    "id1": {
+        "text": "NEWS",
+        "description": "NEWS (National Early Warning Score) är en poängskala som används för att ge en objektiv indikation om försämring av patientens kliniska status. Denna version följer riktlinjer utfärdade av UK Royal College of Physicians.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Tidpunkt",
+        "description": "Den specifika tidpunkten när bedömningen är gjord.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Systoliskt blodtryck",
+        "description": "Intervall för uppmätt systoliskt blodtryck.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Hjärtfrekvens",
+        "description": "Intervall för uppmätt hjärtfrekvens.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Andningsfrekvens",
+        "description": "Intervall för uppmätt andningsfrekvens (AF).",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Kroppstemperatur",
+        "description": "Intervall för uppmätt kroppstemperatur.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Medvetandegrad",
+        "description": "Kategorier för bedömning av medvetandegrad enligt AVPU-skalan.",
+        "adl14_code": "at0008"
+    },
+    "at10": {
+        "text": "<=40 eller >=131",
+        "description": "Hjärtfrekvens lägre än eller lika med 40 slag per minut, alternativt högre än eller lika med 131 slag per minut. Sätts till 3 poäng.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "111-130",
+        "description": "Hjärtfrekvens mellan 111 och 130 slag per minut . Sätts till 2 poäng.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "41-50 eller 91-110",
+        "description": "Hjärtfrekvens mellan 41 och 50 slag per minut, alternativt mellan 91 och 110 slag per minut. Sätts till 1 poäng.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "51-90",
+        "description": "Hjärtfrekvens mellan 51 och 90 slag per minut. Sätts till 0 poäng.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "111-219",
+        "description": "Systoliskt blodtryck mellan 111 och 219 mmHg. Sätts till 0 poäng.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "101-110",
+        "description": "Systoliskt blodtryck mellan 101 och 110 mmHg. Sätts till 1 poäng.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "91-100",
+        "description": "Systoliskt blodtryck mellan 91 och 100 mmHg. Sätts till 2 poäng.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "<=90 eller >= 220",
+        "description": "Systoliskt blodtryck lägre än eller lika med 90 mmHg, alternativt högre än eller lika med 220 mmHg. Sätts till 3 poäng.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "12-20",
+        "description": "Andningsfrekvens mellan 12 och 20 andetag per minut. Sätts till 0 poäng.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "9-11",
+        "description": "Andningsfrekvens mellan 9 och 11 andetag per minut. Sätts till 1 poäng.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "21-24",
+        "description": "Andningsfrekvens mellan 21 och 24 andetag per minut. Sätts till 2 poäng.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "<=8 eller >=25",
+        "description": "Andningsfrekvens fler än eller lika med 8 andetag per minut, alternativt färre än eller lika med 25 andetag per minut. Sätts till 3 poäng.\r\n",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "36,1-38,0",
+        "description": "Kroppstemperatur mellan 36,1 och 38,0 grader Celsius. Sätts till 0 poäng.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "35,1-36,0 eller 38,1-39,0",
+        "description": "Kroppstemperatur mellan 35,1 och 36,0 grader Celsius alternativt 38,1 och 39,0 grader Celsius. Sätts till 0 poäng.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "A",
+        "description": "Alert och vaken. Sätts till 0 poäng.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "V, P eller U",
+        "description": "Patienten reagerar endast på tilltal eller smärta, eller reagerar ej. Sätts till 3 poäng.",
+        "adl14_code": "at0025"
+    },
+    "id29": {
+        "text": "Totalpoäng (NEWS)",
+        "description": "Summan av alla NEWS-poäng.",
+        "comment": "Vissa IT-system kan automatiskt räkna ut totalpoängen. Detta kan variera mellan olika IT-system.\r\n",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Syremättnad",
+        "description": "Intervall för uppmätt syremättnad (saturation).",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": ">= 96",
+        "description": "Syremättnad (saturation) högre än eller lika med 96%. Sätts till 0 poäng.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "94-95",
+        "description": "Syremättnad (saturation) mellan 94% och 95%. Sätts till 1 poäng.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "92-93",
+        "description": "Syremättnad (saturation) mellan 92% och 93%. Sätts till 2 poäng.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "<=91",
+        "description": "Syremättnad (saturation) lägre än eller lika med 91%. Sätts till 3 poäng.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Syrgastillförsel",
+        "description": "Kategorier för aktiv syrgastillförsel.",
+        "adl14_code": "at0034"
+    },
+    "at36": {
+        "text": "Nej",
+        "description": "Patienten ges ingen syrgastillförsel. Sätts till 0 poäng.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Ja",
+        "description": "Patienten ges syrgastillförsel. Sätts till 2 poäng.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": ">=39,1",
+        "description": "Kroppstemperatur högre än eller lika med 39,1 grader Celcius. Sätts till 2 poäng.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "<=35,0",
+        "description": "Kroppstemperatur lägre än eller lika med 35 grader Celsius. Sätts till 3 poäng.",
+        "adl14_code": "at0039"
+    },
+    "id44": {
+        "text": "Möjliga felkällor",
+        "description": "Beskrivning av faktorer och felkällor som kan påverka bedömningen av totalpoängen.",
+        "comment": "Exempelvis om patienten har KOL.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Kommentar",
+        "description": "Kommentarer avseende den sammanräknade NEWS-poängen som inte beskrivs i övriga fält.",
+        "adl14_code": "at0044"
+    },
+    "id47": {
+        "text": "Tilläggsinformation",
+        "description": "Plats för att infoga tilläggsinformation som krävs för lokala anpassningar eller anpassning till andra referensmodeller eller formella krav.",
+        "comment": "Exempelvis lokala informationskrav eller metadata för anpassning till FHIR- eller CIMI-motsvarigheter.",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "Klinisk riskkategori",
+        "description": "Riskkategorisering baserad på de fysiologiska parametrarna samt beskrivning av lämplig responsnivå för avdelningen.",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Låg",
+        "description": "Avdelningsbaserade åtgärder.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Låg/medium",
+        "description": "Brådskande avdelningsbaserade åtgärder.",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "Medium",
+        "description": "Brådskande åtgärder.",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "Hög",
+        "description": "Akuta åtgärder.",
+        "adl14_code": "at0051"
+    },
+    "ac9000": {
+        "text": "Klinisk riskkategori (synthesised)",
+        "description": "Riskkategorisering baserad på de fysiologiska parametrarna samt beskrivning av lämplig responsnivå för avdelningen. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

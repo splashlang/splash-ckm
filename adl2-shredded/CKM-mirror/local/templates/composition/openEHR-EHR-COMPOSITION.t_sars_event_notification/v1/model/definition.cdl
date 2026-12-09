@@ -1,0 +1,20 @@
+	COMPOSITION[id1.1] matches {
+		content matches {
+			use_archetype ADMIN_ENTRY[id0.9000, openEHR-EHR-ADMIN_ENTRY.episode_institution.v0] occurrences matches {0..1} 
+			use_archetype EVALUATION[id0.9001, openEHR-EHR-EVALUATION.t_sars_event-education_summary.v1] 
+			use_archetype OBSERVATION[id0.9002, openEHR-EHR-OBSERVATION.symptom_sign_screening.v1] 
+			use_archetype EVALUATION[id0.9003, openEHR-EHR-EVALUATION.t_sars_event-occupation_summary.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9004, openEHR-EHR-OBSERVATION.t_sars_event-story.v1] 
+			use_archetype EVALUATION[id0.9005, openEHR-EHR-EVALUATION.health_risk.v1] 
+			use_archetype EVALUATION[id0.9006, openEHR-EHR-EVALUATION.problem_diagnosis.v1] 
+			use_archetype OBSERVATION[id0.9007, openEHR-EHR-OBSERVATION.imaging_exam_result.v1] 
+			use_archetype OBSERVATION[id0.9008, openEHR-EHR-OBSERVATION.laboratory_test_result.v1] 
+			use_archetype ACTION[id0.9009, openEHR-EHR-ACTION.medication.v1] 
+			use_archetype EVALUATION[id0.9010, openEHR-EHR-EVALUATION.t_sars_event-advance_care.v1] 
+			use_archetype SECTION[id0.9011, openEHR-EHR-SECTION.t_sars_event-conclusion.v1] 
+		}
+		/context[id9002]/other_context[id2]/items matches {
+			use_archetype CLUSTER[id3.1, openEHR-EHR-CLUSTER.organisation.v1] 
+		}
+	}
+

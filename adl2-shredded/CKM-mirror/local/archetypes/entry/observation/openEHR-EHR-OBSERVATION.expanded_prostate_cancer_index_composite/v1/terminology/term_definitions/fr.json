@@ -1,0 +1,1751 @@
+{
+    "id1": {
+        "text": "Questionnaire spécifique du cancer de la prostate (EPIC)",
+        "description": "Un questionnaire destiné à évaluer les problèmes liés à la qualité de vie des patients atteints d’un cancer de la prostate.",
+        "adl14_code": "at0000"
+    },
+    "id5": {
+        "text": "Au cours des 4 dernières semaines, à quelle fréquence avez-vous eu des fuites urinaires ?",
+        "description": "",
+        "epic_item_id": "23",
+        "subscale2": "Incontinence",
+        "subscale": "Urinary function",
+        "epic_2_2002_number": "1",
+        "domain": "Urinary",
+        "sf_6_2002_number": "1",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Plus d'une fois par jour",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Environ une fois par jour",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Plus d'une fois par semaine",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Environ une fois par semaine",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Rarement ou jamais",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Parmi les réponses suivantes, quelle est celle qui décrit le mieux votre contrôle sur la vessie au cours des 4 dernières semaines ?",
+        "description": "",
+        "epic_item_id": "26",
+        "subscale2": "Urinary function",
+        "subscale": "Incontinence",
+        "epic_2_2002_number": "4",
+        "domain": "Urinary",
+        "sf_6_2002_number": "2",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Aucun contrôle sur la vessie",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Goutte à goutte fréquent",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Goutte à goutte occasionnel",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Contrôle total",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "*How many bowel movements have you had on a typical day during the last 4 weeks?(en)",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "at17": {
+        "text": "*Two or less(en)",
+        "description": "",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "*Three to four(en)",
+        "description": "",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "*Five or more(en)",
+        "description": "",
+        "adl14_code": "at0019"
+    },
+    "id23": {
+        "text": "Goutte à goutte ou fuite urinaire",
+        "description": "",
+        "epic_item_id": "28",
+        "subscale2": "Urinary bother",
+        "subscale": "Incontinence",
+        "epic_2_2002_number": "6a",
+        "domain": "Urinary",
+        "sf_6_2002_number": "4a",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Aucun problème",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Un très léger problème",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Un léger problème",
+        "description": "",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Un problème modéré",
+        "description": "",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Un gros problème",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Douleur ou sensation de brûlure lorsque vous urinez",
+        "description": "",
+        "epic_item_id": "29",
+        "subscale2": "Irritative/Obstructive",
+        "subscale": "Urinary bother",
+        "epic_2_2002_number": "6b",
+        "domain": "Urinary",
+        "sf_6_2002_number": "4b",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Aucun problème",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Un très léger problème",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Un léger problème",
+        "description": "",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Un problème modéré",
+        "description": "",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Un gros problème",
+        "description": "",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Saignement lorsque vous urinez",
+        "description": "",
+        "epic_item_id": "30",
+        "subscale2": "Irritative/Obstructive",
+        "subscale": "Urinary bother",
+        "epic_2_2002_number": "6c",
+        "domain": "Urinary",
+        "sf_6_2002_number": "4c",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Aucun problème",
+        "description": "",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Un très léger problème",
+        "description": "",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Un léger problème",
+        "description": "",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Un problème modéré",
+        "description": "",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "Un gros problème",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Jet d'urine faible ou vidange incomplète de la vessie",
+        "description": "",
+        "epic_item_id": "31",
+        "subscale2": "Irritative/Obstructive",
+        "subscale": "Urinary bother",
+        "epic_2_2002_number": "6d",
+        "domain": "Urinary",
+        "sf_6_2002_number": "4d",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Aucun problème",
+        "description": "",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Un très léger problème",
+        "description": "",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "Un léger problème",
+        "description": "",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "Un problème modéré",
+        "description": "",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "Un gros problème",
+        "description": "",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Besoin fréquent d'uriner au cours de la journée",
+        "description": "",
+        "epic_item_id": "33",
+        "subscale2": "Irritative/Obstructive",
+        "subscale": "Urinary bother",
+        "epic_2_2002_number": "6f",
+        "domain": "Urinary",
+        "sf_6_2002_number": "4e",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Aucun problème",
+        "description": "",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Un très léger problème",
+        "description": "",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Un léger problème",
+        "description": "",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "Un problème modéré",
+        "description": "",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "Un gros problème",
+        "description": "",
+        "adl14_code": "at0051"
+    },
+    "id53": {
+        "text": "Globalement, quelle a été l'importance du problème posé par votre fonction urinaire au cours des 4 dernières semaines ?",
+        "description": "",
+        "epic_item_id": "34",
+        "subscale": "Urinary bother",
+        "epic_2_2002_number": "7",
+        "domain": "Urinary",
+        "sf_6_2002_number": "5",
+        "adl14_code": "at0052"
+    },
+    "at53": {
+        "text": "Aucun problème",
+        "description": "",
+        "adl14_code": "at0053"
+    },
+    "at54": {
+        "text": "Un très léger problème",
+        "description": "",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Un léger problème",
+        "description": "",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Un problème modéré",
+        "description": "",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Un gros problème",
+        "description": "",
+        "adl14_code": "at0057"
+    },
+    "id60": {
+        "text": "Augmentation de la fréquence des selles",
+        "description": "",
+        "epic_item_id": "50",
+        "subscale": "Bowel bother",
+        "epic_2_2002_number": "15b",
+        "domain": "Bowel",
+        "sf_6_2002_number": "6b",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Aucun problème",
+        "description": "",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Un très léger problème",
+        "description": "",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Un léger problème",
+        "description": "",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Un problème modéré",
+        "description": "",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Un gros problème",
+        "description": "",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "*Watery bowel movements(en)",
+        "description": "",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "*No problem(en)",
+        "description": "",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "*Very small problem(en)",
+        "description": "",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "*Small problem(en)",
+        "description": "",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "*Moderate problem(en)",
+        "description": "",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "*Big problem(en)",
+        "description": "",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Perte du contrôle de vos selles",
+        "description": "",
+        "epic_item_id": "52",
+        "subscale": "Bowel bother",
+        "epic_2_2002_number": "15d",
+        "domain": "Bowel",
+        "sf_6_2002_number": "6c",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "Aucun problème",
+        "description": "",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "Un très léger problème",
+        "description": "",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "Un léger problème",
+        "description": "",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "Un problème modéré",
+        "description": "",
+        "adl14_code": "at0075"
+    },
+    "at76": {
+        "text": "Un gros problème",
+        "description": "",
+        "adl14_code": "at0076"
+    },
+    "id78": {
+        "text": "Sang dans les selles",
+        "description": "",
+        "epic_item_id": "53",
+        "subscale": "Bowel bother",
+        "epic_2_2002_number": "15e",
+        "domain": "Bowel",
+        "sf_6_2002_number": "6d",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "Aucun problème",
+        "description": "",
+        "adl14_code": "at0078"
+    },
+    "at79": {
+        "text": "Un très léger problème",
+        "description": "",
+        "adl14_code": "at0079"
+    },
+    "at80": {
+        "text": "Un léger problème",
+        "description": "",
+        "adl14_code": "at0080"
+    },
+    "at81": {
+        "text": "Un problème modéré",
+        "description": "",
+        "adl14_code": "at0081"
+    },
+    "at82": {
+        "text": "Un gros problème",
+        "description": "",
+        "adl14_code": "at0082"
+    },
+    "id84": {
+        "text": "Douleur abdominale/pelvienne/rectale",
+        "description": "",
+        "epic_item_id": "54",
+        "subscale": "Bowel bother",
+        "epic_2_2002_number": "15f",
+        "domain": "Bowel",
+        "sf_6_2002_number": "6e",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Aucun problème",
+        "description": "",
+        "adl14_code": "at0084"
+    },
+    "at85": {
+        "text": "Un très léger problème",
+        "description": "",
+        "adl14_code": "at0085"
+    },
+    "at86": {
+        "text": "Un léger problème",
+        "description": "",
+        "adl14_code": "at0086"
+    },
+    "at87": {
+        "text": "Un problème modéré",
+        "description": "",
+        "adl14_code": "at0087"
+    },
+    "at88": {
+        "text": "Un gros problème",
+        "description": "",
+        "adl14_code": "at0088"
+    },
+    "id90": {
+        "text": "Globalement, quelle a été l'importance du problème posé par vos habitudes intestinales au cours des 4 dernières semaines ?",
+        "description": "",
+        "epic_item_id": "55",
+        "subscale": "Bowel bother",
+        "epic_2_2002_number": "16",
+        "domain": "Bowel",
+        "sf_6_2002_number": "7",
+        "adl14_code": "at0089"
+    },
+    "at90": {
+        "text": "Aucun problème",
+        "description": "",
+        "adl14_code": "at0090"
+    },
+    "at91": {
+        "text": "Un très léger problème",
+        "description": "",
+        "adl14_code": "at0091"
+    },
+    "at92": {
+        "text": "Un léger problème",
+        "description": "",
+        "adl14_code": "at0092"
+    },
+    "at93": {
+        "text": "Un problème modéré",
+        "description": "",
+        "adl14_code": "at0093"
+    },
+    "at94": {
+        "text": "Un gros problème",
+        "description": "",
+        "adl14_code": "at0094"
+    },
+    "id96": {
+        "text": "Votre capacité à avoir une érection ?",
+        "description": "",
+        "epic_item_id": "57",
+        "subscale": "Sexual function",
+        "epic_2_2002_number": "17b",
+        "domain": "Sexual",
+        "sf_6_2002_number": "8a",
+        "adl14_code": "at0095"
+    },
+    "id98": {
+        "text": "Votre capacité à atteindre l’orgasme (la jouissance) ?",
+        "description": "",
+        "epic_item_id": "58",
+        "subscale": "Sexual function",
+        "epic_2_2002_number": "17c",
+        "domain": "Sexual",
+        "sf_6_2002_number": "8b",
+        "adl14_code": "at0097"
+    },
+    "at98": {
+        "text": "Très limitée à inexistante",
+        "description": "",
+        "adl14_code": "at0098"
+    },
+    "at99": {
+        "text": "Limitée",
+        "description": "",
+        "adl14_code": "at0099"
+    },
+    "at100": {
+        "text": "Correcte",
+        "description": "",
+        "adl14_code": "at0100"
+    },
+    "at101": {
+        "text": "Satisfaisante",
+        "description": "",
+        "adl14_code": "at0101"
+    },
+    "at102": {
+        "text": "Très satisfaisante",
+        "description": "",
+        "adl14_code": "at0102"
+    },
+    "at103": {
+        "text": "Très limitée à inexistante",
+        "description": "",
+        "adl14_code": "at0103"
+    },
+    "at104": {
+        "text": "Limitée",
+        "description": "",
+        "adl14_code": "at0104"
+    },
+    "at105": {
+        "text": "Correcte",
+        "description": "",
+        "adl14_code": "at0105"
+    },
+    "at106": {
+        "text": "Satisfaisante",
+        "description": "",
+        "adl14_code": "at0106"
+    },
+    "at107": {
+        "text": "Très satisfaisante",
+        "description": "",
+        "adl14_code": "at0107"
+    },
+    "id109": {
+        "text": "En règle générale, comment décririez-vous la QUALITÉ de vos érections au cours des 4 dernières semaines ?",
+        "description": "",
+        "epic_item_id": "59",
+        "subscale": "Sexual function",
+        "epic_2_2002_number": "18",
+        "domain": "Sexual",
+        "sf_6_2002_number": "9",
+        "adl14_code": "at0108"
+    },
+    "at109": {
+        "text": "Aucune érection",
+        "description": "",
+        "adl14_code": "at0109"
+    },
+    "at110": {
+        "text": "Pas assez ferme pour une quelconque activité sexuelle",
+        "description": "",
+        "adl14_code": "at0110"
+    },
+    "at111": {
+        "text": "Assez ferme pour la masturbation et les préliminaires uniquement",
+        "description": "",
+        "adl14_code": "at0111"
+    },
+    "at112": {
+        "text": "Assez ferme pour un rapport sexuel",
+        "description": "",
+        "adl14_code": "at0112"
+    },
+    "id114": {
+        "text": "Comment décririez-vous la FRÉQUENCE de vos érections au cours des 4 dernières semaines ?",
+        "description": "",
+        "epic_item_id": "60",
+        "subscale": "Sexual function",
+        "epic_2_2002_number": "19",
+        "domain": "Sexual",
+        "sf_6_2002_number": "10",
+        "adl14_code": "at0113"
+    },
+    "at114": {
+        "text": "Je n'ai JAMAIS eu d'érection lorsque je le voulais",
+        "description": "",
+        "adl14_code": "at0114"
+    },
+    "at115": {
+        "text": "J'ai eu une érection MOINS D'UNE FOIS SUR DEUX lorsque je le voulais",
+        "description": "",
+        "adl14_code": "at0115"
+    },
+    "at116": {
+        "text": "J'ai eu une érection ENVIRON UNE FOIS SUR DEUX lorsque je le voulais",
+        "description": "",
+        "adl14_code": "at0116"
+    },
+    "at117": {
+        "text": "J'ai eu une érection PLUS D'UNE FOIS SUR DEUX lorsque je le voulais",
+        "description": "",
+        "adl14_code": "at0117"
+    },
+    "at118": {
+        "text": "J'ai eu une érection CHAQUE FOIS que je le voulais",
+        "description": "",
+        "adl14_code": "at0118"
+    },
+    "id120": {
+        "text": "Globalement, comment évalueriez-vous votre fonction sexuelle au cours des 4 dernières semaines ?",
+        "description": "",
+        "epic_item_id": "64",
+        "subscale": "Sexual function",
+        "epic_2_2002_number": "23",
+        "domain": "Sexual",
+        "sf_6_2002_number": "11",
+        "adl14_code": "at0119"
+    },
+    "at120": {
+        "text": "Très limitée",
+        "description": "",
+        "adl14_code": "at0120"
+    },
+    "at121": {
+        "text": "Limitée",
+        "description": "",
+        "adl14_code": "at0121"
+    },
+    "at122": {
+        "text": "Correcte",
+        "description": "",
+        "adl14_code": "at0122"
+    },
+    "at123": {
+        "text": "Satisfaisante",
+        "description": "",
+        "adl14_code": "at0123"
+    },
+    "at124": {
+        "text": "Très satisfaisante",
+        "description": "",
+        "adl14_code": "at0124"
+    },
+    "id126": {
+        "text": "Globalement, quelle a été l'importance du problème posé par votre fonction sexuelle, voire son absence, au cours des 4 dernières semaines ?",
+        "description": "",
+        "epic_item_id": "68",
+        "subscale": "Sexual bother",
+        "epic_2_2002_number": "25",
+        "domain": "Sexual",
+        "sf_6_2002_number": "12",
+        "adl14_code": "at0125"
+    },
+    "at126": {
+        "text": "Aucun problème",
+        "description": "",
+        "adl14_code": "at0126"
+    },
+    "at127": {
+        "text": "Un très léger problème",
+        "description": "",
+        "adl14_code": "at0127"
+    },
+    "at128": {
+        "text": "Un léger problème",
+        "description": "",
+        "adl14_code": "at0128"
+    },
+    "at129": {
+        "text": "Un problème modéré",
+        "description": "",
+        "adl14_code": "at0129"
+    },
+    "at130": {
+        "text": "Un gros problème",
+        "description": "",
+        "adl14_code": "at0130"
+    },
+    "id133": {
+        "text": "Bouffées de chaleur",
+        "description": "",
+        "epic_item_id": "74",
+        "subscale": "Hormonal bother",
+        "epic_2_2002_number": "31a",
+        "domain": "Hormonal",
+        "sf_6_2002_number": "13a",
+        "adl14_code": "at0132"
+    },
+    "at133": {
+        "text": "Aucun problème",
+        "description": "",
+        "adl14_code": "at0133"
+    },
+    "at134": {
+        "text": "Un très léger problème",
+        "description": "",
+        "adl14_code": "at0134"
+    },
+    "at135": {
+        "text": "Un léger problème",
+        "description": "",
+        "adl14_code": "at0135"
+    },
+    "at136": {
+        "text": "Un problème modéré",
+        "description": "",
+        "adl14_code": "at0136"
+    },
+    "at137": {
+        "text": "Un gros problème",
+        "description": "",
+        "adl14_code": "at0137"
+    },
+    "id139": {
+        "text": "Sensibilité/augmentation du volume de vos seins",
+        "description": "",
+        "epic_item_id": "75",
+        "subscale": "Hormonal bother",
+        "epic_2_2002_number": "31b",
+        "domain": "Hormonal",
+        "sf_6_2002_number": "13b",
+        "adl14_code": "at0138"
+    },
+    "at139": {
+        "text": "Aucun problème",
+        "description": "",
+        "adl14_code": "at0139"
+    },
+    "at140": {
+        "text": "Un très léger problème",
+        "description": "",
+        "adl14_code": "at0140"
+    },
+    "at141": {
+        "text": "Un léger problème",
+        "description": "",
+        "adl14_code": "at0141"
+    },
+    "at142": {
+        "text": "Un problème modéré",
+        "description": "",
+        "adl14_code": "at0142"
+    },
+    "at143": {
+        "text": "Un gros problème",
+        "description": "",
+        "adl14_code": "at0143"
+    },
+    "id145": {
+        "text": "Sentiment de déprime",
+        "description": "",
+        "epic_item_id": "77",
+        "subscale": "Hormonal bother",
+        "epic_2_2002_number": "31d",
+        "domain": "Hormonal",
+        "sf_6_2002_number": "13c",
+        "adl14_code": "at0144"
+    },
+    "at145": {
+        "text": "Aucun problème",
+        "description": "",
+        "adl14_code": "at0145"
+    },
+    "at146": {
+        "text": "Un très léger problème",
+        "description": "",
+        "adl14_code": "at0146"
+    },
+    "at147": {
+        "text": "Un léger problème",
+        "description": "",
+        "adl14_code": "at0147"
+    },
+    "at148": {
+        "text": "Un problème modéré",
+        "description": "",
+        "adl14_code": "at0148"
+    },
+    "at149": {
+        "text": "Un gros problème",
+        "description": "",
+        "adl14_code": "at0149"
+    },
+    "id151": {
+        "text": "Manque d'énergie",
+        "description": "",
+        "epic_item_id": "78",
+        "subscale": "Hormonal bother",
+        "epic_2_2002_number": "31e",
+        "domain": "Hormonal",
+        "sf_6_2002_number": "13d",
+        "adl14_code": "at0150"
+    },
+    "at151": {
+        "text": "Aucun problème",
+        "description": "",
+        "adl14_code": "at0151"
+    },
+    "at152": {
+        "text": "Un très léger problème",
+        "description": "",
+        "adl14_code": "at0152"
+    },
+    "at153": {
+        "text": "Un léger problème",
+        "description": "",
+        "adl14_code": "at0153"
+    },
+    "at154": {
+        "text": "Un problème modéré",
+        "description": "",
+        "adl14_code": "at0154"
+    },
+    "at155": {
+        "text": "Un gros problème",
+        "description": "",
+        "adl14_code": "at0155"
+    },
+    "id157": {
+        "text": "Modification de votre poids",
+        "description": "",
+        "epic_item_id": "79",
+        "subscale": "Hormonal bother",
+        "epic_2_2002_number": "31f",
+        "domain": "Hormonal",
+        "sf_6_2002_number": "13e",
+        "adl14_code": "at0156"
+    },
+    "at157": {
+        "text": "Aucun problème",
+        "description": "",
+        "adl14_code": "at0157"
+    },
+    "at158": {
+        "text": "Un très léger problème",
+        "description": "",
+        "adl14_code": "at0158"
+    },
+    "at159": {
+        "text": "Un léger problème",
+        "description": "",
+        "adl14_code": "at0159"
+    },
+    "at160": {
+        "text": "Un problème modéré",
+        "description": "",
+        "adl14_code": "at0160"
+    },
+    "at161": {
+        "text": "Un gros problème",
+        "description": "",
+        "adl14_code": "at0161"
+    },
+    "id163": {
+        "text": "*Over the past 4 weeks, how often have you urinated blood?(en)",
+        "description": "",
+        "adl14_code": "at0162"
+    },
+    "at163": {
+        "text": "*More than once a day(en)",
+        "description": "",
+        "adl14_code": "at0163"
+    },
+    "at164": {
+        "text": "*About once a day(en)",
+        "description": "",
+        "adl14_code": "at0164"
+    },
+    "at165": {
+        "text": "*More than once a week(en)",
+        "description": "",
+        "adl14_code": "at0165"
+    },
+    "at166": {
+        "text": "*About once a week(en)",
+        "description": "",
+        "adl14_code": "at0166"
+    },
+    "at167": {
+        "text": "*Rarely or never(en)",
+        "description": "",
+        "adl14_code": "at0167"
+    },
+    "id169": {
+        "text": "*Over the past 4 weeks, how often have you had pain or burning with urination?(en)",
+        "description": "",
+        "adl14_code": "at0168"
+    },
+    "at169": {
+        "text": "*More than once a day(en)",
+        "description": "",
+        "adl14_code": "at0169"
+    },
+    "at170": {
+        "text": "*About once a day(en)",
+        "description": "",
+        "adl14_code": "at0170"
+    },
+    "at171": {
+        "text": "*More than once a week(en)",
+        "description": "",
+        "adl14_code": "at0171"
+    },
+    "at172": {
+        "text": "*About once a week(en)",
+        "description": "",
+        "adl14_code": "at0172"
+    },
+    "at173": {
+        "text": "*Rarely or never(en)",
+        "description": "",
+        "adl14_code": "at0173"
+    },
+    "id175": {
+        "text": "*Waking up to urinate(en)",
+        "description": "",
+        "adl14_code": "at0174"
+    },
+    "at175": {
+        "text": "*No problem(en)",
+        "description": "",
+        "adl14_code": "at0175"
+    },
+    "at176": {
+        "text": "*Very small problem(en)",
+        "description": "",
+        "adl14_code": "at0176"
+    },
+    "at177": {
+        "text": "*Small problem(en)",
+        "description": "",
+        "adl14_code": "at0177"
+    },
+    "at178": {
+        "text": "*Moderate problem(en)",
+        "description": "",
+        "adl14_code": "at0178"
+    },
+    "at179": {
+        "text": "*Big problem(en)",
+        "description": "",
+        "adl14_code": "at0179"
+    },
+    "id181": {
+        "text": "*How often have you had rectal urgency (felt like I had to pass stool, but did not) during the last 4 weeks?(en)",
+        "description": "",
+        "adl14_code": "at0180"
+    },
+    "at181": {
+        "text": "*More than once a day(en)",
+        "description": "",
+        "adl14_code": "at0181"
+    },
+    "at182": {
+        "text": "*About once a day(en)",
+        "description": "",
+        "adl14_code": "at0182"
+    },
+    "at183": {
+        "text": "*More than once a week(en)",
+        "description": "",
+        "adl14_code": "at0183"
+    },
+    "at184": {
+        "text": "*About once a week(en)",
+        "description": "",
+        "adl14_code": "at0184"
+    },
+    "at185": {
+        "text": "*Rarely or never(en)",
+        "description": "",
+        "adl14_code": "at0185"
+    },
+    "id187": {
+        "text": "*How often have you had bloody stools during the last 4 weeks?(en)",
+        "description": "",
+        "adl14_code": "at0186"
+    },
+    "at187": {
+        "text": "*Never(en)",
+        "description": "",
+        "adl14_code": "at0187"
+    },
+    "at188": {
+        "text": "*Rarely(en)",
+        "description": "",
+        "adl14_code": "at0188"
+    },
+    "at189": {
+        "text": "*About half the time(en)",
+        "description": "",
+        "adl14_code": "at0189"
+    },
+    "at190": {
+        "text": "*Usually(en)",
+        "description": "",
+        "adl14_code": "at0190"
+    },
+    "at191": {
+        "text": "*Always(en)",
+        "description": "",
+        "adl14_code": "at0191"
+    },
+    "id193": {
+        "text": "*How often have you had stools (bowel movements) that were loose or liquid (no form, watery, mushy) during the last 4 weeks?(en)",
+        "description": "",
+        "adl14_code": "at0192"
+    },
+    "at193": {
+        "text": "*Never(en)",
+        "description": "",
+        "adl14_code": "at0193"
+    },
+    "at194": {
+        "text": "*Rarely(en)",
+        "description": "",
+        "adl14_code": "at0194"
+    },
+    "at195": {
+        "text": "*About half the time(en)",
+        "description": "",
+        "adl14_code": "at0195"
+    },
+    "at196": {
+        "text": "*Usually(en)",
+        "description": "",
+        "adl14_code": "at0196"
+    },
+    "at197": {
+        "text": "*Always(en)",
+        "description": "",
+        "adl14_code": "at0197"
+    },
+    "id199": {
+        "text": "*How often have you had crampy pain in your abdomen, pelvis or rectum during the last 4 weeks?(en)",
+        "description": "",
+        "adl14_code": "at0198"
+    },
+    "at199": {
+        "text": "*More than once a day(en)",
+        "description": "",
+        "adl14_code": "at0199"
+    },
+    "at200": {
+        "text": "*About once a day(en)",
+        "description": "",
+        "adl14_code": "at0200"
+    },
+    "at201": {
+        "text": "*More than once a week(en)",
+        "description": "",
+        "adl14_code": "at0201"
+    },
+    "at202": {
+        "text": "*About once a week(en)",
+        "description": "",
+        "adl14_code": "at0202"
+    },
+    "at203": {
+        "text": "*Rarely or never(en)",
+        "description": "",
+        "adl14_code": "at0203"
+    },
+    "id205": {
+        "text": "*How often have your bowel movements been painful during the last 4 weeks?(en)",
+        "description": "",
+        "adl14_code": "at0204"
+    },
+    "at205": {
+        "text": "*Never(en)",
+        "description": "",
+        "adl14_code": "at0205"
+    },
+    "at206": {
+        "text": "*Rarely(en)",
+        "description": "",
+        "adl14_code": "at0206"
+    },
+    "at207": {
+        "text": "*About half the time(en)",
+        "description": "",
+        "adl14_code": "at0207"
+    },
+    "at208": {
+        "text": "*Usually(en)",
+        "description": "",
+        "adl14_code": "at0208"
+    },
+    "at209": {
+        "text": "*Always(en)",
+        "description": "",
+        "adl14_code": "at0209"
+    },
+    "id211": {
+        "text": "Besoin urgent d'aller à la selle",
+        "description": "",
+        "epic_item_id": "49",
+        "subscale": "Bowel bother",
+        "epic_2_2002_number": "15a",
+        "domain": "Bowel",
+        "sf_6_2002_number": "6a",
+        "adl14_code": "at0210"
+    },
+    "at211": {
+        "text": "Aucun problème",
+        "description": "",
+        "adl14_code": "at0211"
+    },
+    "at212": {
+        "text": "Un très léger problème",
+        "description": "",
+        "adl14_code": "at0212"
+    },
+    "at213": {
+        "text": "Un léger problème",
+        "description": "",
+        "adl14_code": "at0213"
+    },
+    "at214": {
+        "text": "Un problème modéré",
+        "description": "",
+        "adl14_code": "at0214"
+    },
+    "at215": {
+        "text": "Un gros problème",
+        "description": "",
+        "adl14_code": "at0215"
+    },
+    "id217": {
+        "text": "*Your level of sexual desire(en)",
+        "description": "",
+        "adl14_code": "at0216"
+    },
+    "at217": {
+        "text": "*Very poor to none(en)",
+        "description": "",
+        "adl14_code": "at0217"
+    },
+    "at218": {
+        "text": "*Poor(en)",
+        "description": "",
+        "adl14_code": "at0218"
+    },
+    "at219": {
+        "text": "*Fair(en)",
+        "description": "",
+        "adl14_code": "at0219"
+    },
+    "at220": {
+        "text": "*Good(en)",
+        "description": "",
+        "adl14_code": "at0220"
+    },
+    "at221": {
+        "text": "*Very good(en)",
+        "description": "",
+        "adl14_code": "at0221"
+    },
+    "id223": {
+        "text": "Combien de protections ou de couches pour adulte avez-vous généralement utilisées chaque jour pour contrôler vos fuites au cours des 4 dernières semaines ?",
+        "description": "",
+        "epic_item_id": "27",
+        "subscale2": "Urinary function",
+        "subscale": "Incontinence",
+        "epic_2_2002_number": "5",
+        "domain": "Urinary",
+        "sf_6_2002_number": "3",
+        "adl14_code": "at0222"
+    },
+    "id224": {
+        "text": "*How often have you had uncontrolled leakage of stool or feces?(en)",
+        "description": "",
+        "adl14_code": "at0223"
+    },
+    "at224": {
+        "text": "*More than once a day(en)",
+        "description": "",
+        "adl14_code": "at0224"
+    },
+    "at225": {
+        "text": "*About once a day(en)",
+        "description": "",
+        "adl14_code": "at0225"
+    },
+    "at226": {
+        "text": "*More than once a week(en)",
+        "description": "",
+        "adl14_code": "at0226"
+    },
+    "at227": {
+        "text": "*About once a week(en)",
+        "description": "",
+        "adl14_code": "at0227"
+    },
+    "at228": {
+        "text": "*Rarely or never(en)",
+        "description": "",
+        "adl14_code": "at0228"
+    },
+    "id236": {
+        "text": "*How often have you awakened in the morning or night with an erection during the last 4 weeks?(en)",
+        "description": "",
+        "adl14_code": "at0235"
+    },
+    "at236": {
+        "text": "*Never(en)",
+        "description": "",
+        "adl14_code": "at0236"
+    },
+    "at237": {
+        "text": "*Less than once a week(en)",
+        "description": "",
+        "adl14_code": "at0237"
+    },
+    "at238": {
+        "text": "*About once a week(en)",
+        "description": "",
+        "adl14_code": "at0238"
+    },
+    "at239": {
+        "text": "*Several times a week(en)",
+        "description": "",
+        "adl14_code": "at0239"
+    },
+    "at240": {
+        "text": "*Daily(en)",
+        "description": "",
+        "adl14_code": "at0240"
+    },
+    "id242": {
+        "text": "*During the last 4 weeks, how often did you have any sexual activity?(en)",
+        "description": "",
+        "adl14_code": "at0241"
+    },
+    "at242": {
+        "text": "*Not at all(en)",
+        "description": "",
+        "adl14_code": "at0242"
+    },
+    "at243": {
+        "text": "*Less than once a week(en)",
+        "description": "",
+        "adl14_code": "at0243"
+    },
+    "at244": {
+        "text": "*About once a week(en)",
+        "description": "",
+        "adl14_code": "at0244"
+    },
+    "at245": {
+        "text": "*Several times a week(en)",
+        "description": "",
+        "adl14_code": "at0245"
+    },
+    "at246": {
+        "text": "*Daily(en)",
+        "description": "",
+        "adl14_code": "at0246"
+    },
+    "id248": {
+        "text": "*During the last 4 weeks, how often did you have sexual intercourse?(en)",
+        "description": "",
+        "adl14_code": "at0247"
+    },
+    "at248": {
+        "text": "*Not at all(en)",
+        "description": "",
+        "adl14_code": "at0248"
+    },
+    "at249": {
+        "text": "*Less than once a week(en)",
+        "description": "",
+        "adl14_code": "at0249"
+    },
+    "at250": {
+        "text": "*About once a week(en)",
+        "description": "",
+        "adl14_code": "at0250"
+    },
+    "at251": {
+        "text": "*Several times a week(en)",
+        "description": "",
+        "adl14_code": "at0251"
+    },
+    "at252": {
+        "text": "*Daily(en)",
+        "description": "",
+        "adl14_code": "at0252"
+    },
+    "id254": {
+        "text": "*Your ability to have an erection(en)",
+        "description": "",
+        "adl14_code": "at0253"
+    },
+    "at254": {
+        "text": "*No problem(en)",
+        "description": "",
+        "adl14_code": "at0254"
+    },
+    "at255": {
+        "text": "*Very small problem(en)",
+        "description": "",
+        "adl14_code": "at0255"
+    },
+    "at256": {
+        "text": "*Small problem(en)",
+        "description": "",
+        "adl14_code": "at0256"
+    },
+    "at257": {
+        "text": "*Moderate problem(en)",
+        "description": "",
+        "adl14_code": "at0257"
+    },
+    "at258": {
+        "text": "*Big problem(en)",
+        "description": "",
+        "adl14_code": "at0258"
+    },
+    "id260": {
+        "text": "*Your level of sexual desire(en)",
+        "description": "",
+        "adl14_code": "at0259"
+    },
+    "at260": {
+        "text": "*No problem(en)",
+        "description": "",
+        "adl14_code": "at0260"
+    },
+    "at261": {
+        "text": "*Very small problem(en)",
+        "description": "",
+        "adl14_code": "at0261"
+    },
+    "at262": {
+        "text": "*Small problem(en)",
+        "description": "",
+        "adl14_code": "at0262"
+    },
+    "at263": {
+        "text": "*Moderate problem(en)",
+        "description": "",
+        "adl14_code": "at0263"
+    },
+    "at264": {
+        "text": "*Big problem(en)",
+        "description": "",
+        "adl14_code": "at0264"
+    },
+    "id266": {
+        "text": "*Your ability to reach an orgasm(en)",
+        "description": "",
+        "adl14_code": "at0265"
+    },
+    "at266": {
+        "text": "*No problem(en)",
+        "description": "",
+        "adl14_code": "at0266"
+    },
+    "at267": {
+        "text": "*Very small problem(en)",
+        "description": "",
+        "adl14_code": "at0267"
+    },
+    "at268": {
+        "text": "*Small problem(en)",
+        "description": "",
+        "adl14_code": "at0268"
+    },
+    "at269": {
+        "text": "*Moderate problem(en)",
+        "description": "",
+        "adl14_code": "at0269"
+    },
+    "at270": {
+        "text": "*Big problem(en)",
+        "description": "",
+        "adl14_code": "at0270"
+    },
+    "id272": {
+        "text": "*Over the last 4 weeks, how often have you experienced hot flashes?(en)",
+        "description": "",
+        "adl14_code": "at0271"
+    },
+    "at272": {
+        "text": "*More than once a day(en)",
+        "description": "",
+        "adl14_code": "at0272"
+    },
+    "at273": {
+        "text": "*About once a day(en)",
+        "description": "",
+        "adl14_code": "at0273"
+    },
+    "at274": {
+        "text": "*More than once a week(en)",
+        "description": "",
+        "adl14_code": "at0274"
+    },
+    "at275": {
+        "text": "*About once a week(en)",
+        "description": "",
+        "adl14_code": "at0275"
+    },
+    "at276": {
+        "text": "*Rarely or never(en)",
+        "description": "",
+        "adl14_code": "at0276"
+    },
+    "id278": {
+        "text": "*How often have you had breast tenderness during the last 4 weeks?(en)",
+        "description": "",
+        "adl14_code": "at0277"
+    },
+    "at278": {
+        "text": "*More than once a day(en)",
+        "description": "",
+        "adl14_code": "at0278"
+    },
+    "at279": {
+        "text": "*About once a day(en)",
+        "description": "",
+        "adl14_code": "at0279"
+    },
+    "at280": {
+        "text": "*More than once a week(en)",
+        "description": "",
+        "adl14_code": "at0280"
+    },
+    "at281": {
+        "text": "*About once a week(en)",
+        "description": "",
+        "adl14_code": "at0281"
+    },
+    "at282": {
+        "text": "*Rarely or never(en)",
+        "description": "",
+        "adl14_code": "at0282"
+    },
+    "id284": {
+        "text": "*During the last 4 weeks, how often have you felt depressed?(en)",
+        "description": "",
+        "adl14_code": "at0283"
+    },
+    "at284": {
+        "text": "*More than once a day(en)",
+        "description": "",
+        "adl14_code": "at0284"
+    },
+    "at285": {
+        "text": "*About once a day(en)",
+        "description": "",
+        "adl14_code": "at0285"
+    },
+    "at286": {
+        "text": "*More than once a week(en)",
+        "description": "",
+        "adl14_code": "at0286"
+    },
+    "at287": {
+        "text": "*About once a week(en)",
+        "description": "",
+        "adl14_code": "at0287"
+    },
+    "at288": {
+        "text": "*Rarely or never(en)",
+        "description": "",
+        "adl14_code": "at0288"
+    },
+    "id290": {
+        "text": "*During the last 4 weeks, how often have you felt a lack of energy?(en)",
+        "description": "",
+        "adl14_code": "at0289"
+    },
+    "at290": {
+        "text": "*More than once a day(en)",
+        "description": "",
+        "adl14_code": "at0290"
+    },
+    "at291": {
+        "text": "*About once a day(en)",
+        "description": "",
+        "adl14_code": "at0291"
+    },
+    "at292": {
+        "text": "*More than once a week(en)",
+        "description": "",
+        "adl14_code": "at0292"
+    },
+    "at293": {
+        "text": "*About once a week(en)",
+        "description": "",
+        "adl14_code": "at0293"
+    },
+    "at294": {
+        "text": "*Rarely or never(en)",
+        "description": "",
+        "adl14_code": "at0294"
+    },
+    "id296": {
+        "text": "*How much change in your weight have you experienced during the last 4 weeks, if any?(en)",
+        "description": "",
+        "adl14_code": "at0295"
+    },
+    "at296": {
+        "text": "*Gained 10 pounds or more(en)",
+        "description": "",
+        "adl14_code": "at0296"
+    },
+    "at297": {
+        "text": "*Gained less than 10 pounds(en)",
+        "description": "",
+        "adl14_code": "at0297"
+    },
+    "at298": {
+        "text": "*No change in weight(en)",
+        "description": "",
+        "adl14_code": "at0298"
+    },
+    "at299": {
+        "text": "*Lost less than 10 pounds(en)",
+        "description": "",
+        "adl14_code": "at0299"
+    },
+    "at300": {
+        "text": "*Lost 10 pounds or more(en)",
+        "description": "",
+        "adl14_code": "at0300"
+    },
+    "id302": {
+        "text": "*Loss of body hair(en)",
+        "description": "",
+        "adl14_code": "at0301"
+    },
+    "at302": {
+        "text": "*No problem(en)",
+        "description": "",
+        "adl14_code": "at0302"
+    },
+    "at303": {
+        "text": "*Very small problem(en)",
+        "description": "",
+        "adl14_code": "at0303"
+    },
+    "at304": {
+        "text": "*Small problem(en)",
+        "description": "",
+        "adl14_code": "at0304"
+    },
+    "at305": {
+        "text": "*Moderate problem(en)",
+        "description": "",
+        "adl14_code": "at0305"
+    },
+    "at306": {
+        "text": "*Big problem(en)",
+        "description": "",
+        "adl14_code": "at0306"
+    },
+    "id308": {
+        "text": "*Overall, how satisfied are you with the treatment you received for your prostate cancer?(en)",
+        "description": "",
+        "adl14_code": "at0307"
+    },
+    "at308": {
+        "text": "*Extremely dissatisfied(en)",
+        "description": "",
+        "adl14_code": "at0308"
+    },
+    "at309": {
+        "text": "*Dissatisfied(en)",
+        "description": "",
+        "adl14_code": "at0309"
+    },
+    "at310": {
+        "text": "*Uncertain(en)",
+        "description": "",
+        "adl14_code": "at0310"
+    },
+    "at311": {
+        "text": "*Satisfied(en)",
+        "description": "",
+        "adl14_code": "at0311"
+    },
+    "at312": {
+        "text": "*Extremely satisfied(en)",
+        "description": "",
+        "adl14_code": "at0312"
+    },
+    "id314": {
+        "text": "Tout événement",
+        "description": "Par défaut, événement ponctuel ou d’intervalle non spécifié, pouvant être défini explicitement dans un template ou au moment de l’exécution.",
+        "comment": "Dans la pratique clinique, il est habituel d’effectuer une mesure de référence avant le traitement. Toutefois, lorsque la personne fait l’objet d’une surveillance active dans l’attente d’un traitement futur, plusieurs mesures de référence peuvent exister. La mesure est également réalisée à plusieurs reprises pendant et après le traitement. La dénomination correcte de l’événement doit être définie au moment de l’exécution.",
+        "adl14_code": "at0313"
+    },
+    "at315": {
+        "text": "Aucune",
+        "description": "",
+        "adl14_code": "at0315"
+    },
+    "at316": {
+        "text": "1 protection par jour",
+        "description": "",
+        "adl14_code": "at0316"
+    },
+    "at317": {
+        "text": "2 protections par jour",
+        "description": "",
+        "adl14_code": "at0317"
+    },
+    "at318": {
+        "text": "3 protections par jour ou plus",
+        "description": "",
+        "adl14_code": "at0318"
+    },
+    "id320": {
+        "text": "Quelle a été l'importance du problème posé par chacune des situations suivantes si vous les avez vécues au cours des 4 dernières semaines ?",
+        "description": "Une question d’en-tête, dont les réponses doivent être enregistrées uniquement dans les éléments du Cluster.",
+        "adl14_code": "at0319"
+    },
+    "id321": {
+        "text": "Quelle a été l'importance du problème posé par chacune des situations suivantes si vous les avez vécues ?",
+        "description": "Une question d’en-tête, dont les réponses doivent être enregistrées uniquement dans les éléments du Cluster.",
+        "adl14_code": "at0320"
+    },
+    "id322": {
+        "text": "Comment évalueriez-vous chacune des capacités suivantes au cours des 4 dernières semaines ?",
+        "description": "Une question d’en-tête, dont les réponses doivent être enregistrées uniquement dans les éléments du Cluster.",
+        "adl14_code": "at0321"
+    },
+    "id323": {
+        "text": "*How big a problem during the last 4 weeks, if any, has each of the following been for you?(en)",
+        "description": "*A header question, with answers to be recorded in the elements within the Cluster only.(en)",
+        "adl14_code": "at0322"
+    },
+    "id324": {
+        "text": "Quelle a été l'importance du problème posé par chacune des situations suivantes si vous les avez vécues au cours des 4 dernières semaines ?",
+        "description": "Une question d’en-tête, dont les réponses doivent être enregistrées uniquement dans les éléments du Cluster.",
+        "adl14_code": "at0323"
+    },
+    "id325": {
+        "text": "Urinary summary score",
+        "description": "Le score récapitulatif du domaine urinaire de la qualité de vie liée à la santé",
+        "adl14_code": "at0324"
+    },
+    "id326": {
+        "text": "Bowel summary score",
+        "description": "Le score récapitulatif du domaine intestinal de la qualité de vie.",
+        "adl14_code": "at0325"
+    },
+    "id327": {
+        "text": "Sexual summary score",
+        "description": "Le score récapitulatif du domaine sexuel de la qualité de vie.",
+        "adl14_code": "at0326"
+    },
+    "id328": {
+        "text": "Hormonal summary score",
+        "description": "Le score récapitulatif du domaine hormonal de la qualité de vie.",
+        "adl14_code": "at0327"
+    },
+    "id329": {
+        "text": "Urinary function subscale",
+        "description": "La sous-échelle de la fonction urinaire.",
+        "adl14_code": "at0328"
+    },
+    "id330": {
+        "text": "Urinary bother subscale",
+        "description": "La sous-échelle des problèmes urinaires.",
+        "adl14_code": "at0329"
+    },
+    "id331": {
+        "text": "Urinary incontinence subscale",
+        "description": "La sous-échelle de l’incontinence urinaire.",
+        "adl14_code": "at0330"
+    },
+    "id332": {
+        "text": "Urinary irritative/obstructive subscale",
+        "description": "La sous-échelle de l’irritation/obstruction urinaire.",
+        "adl14_code": "at0331"
+    },
+    "id333": {
+        "text": "Bowel function subscale",
+        "description": "La sous-échelle de la fonction intestinale.",
+        "adl14_code": "at0332"
+    },
+    "id334": {
+        "text": "Bowel bother subscale",
+        "description": "La sous-échelle des problèmes intestinaux.",
+        "adl14_code": "at0333"
+    },
+    "id335": {
+        "text": "Sexual function subscale",
+        "description": "La sous-échelle de la fonction sexuelle.",
+        "adl14_code": "at0334"
+    },
+    "id336": {
+        "text": "Sexual bother subscale",
+        "description": "La sous-échelle des problèmes liés à la fonction sexuelle.",
+        "adl14_code": "at0335"
+    },
+    "id337": {
+        "text": "Hormonal function subscale",
+        "description": "La sous-échelle de la fonction hormonale.",
+        "adl14_code": "at0336"
+    },
+    "id338": {
+        "text": "Hormonal bother subscale",
+        "description": "La sous-échelle des problèmes liés à la fonction hormonale.",
+        "adl14_code": "at0337"
+    }
+}

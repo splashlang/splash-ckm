@@ -1,0 +1,341 @@
+{
+    "id1": {
+        "text": "Presión arterial",
+        "description": "La medición local de la presión arterial, que es un sustituto de la presión arterial en la circulación sistémica.",
+        "comment": "Por lo general, el término «presión arterial» se refiere a la medición de la presión en la arteria braquial, situada en la parte superior del brazo.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Historia",
+        "description": "Nodo estructural de historia.",
+        "adl14_code": "at0001"
+    },
+    "id5": {
+        "text": "Sistólica",
+        "description": "Presión arterial sistémica máxima - medida en la fase sistólica o de contracción del ciclo cardíaco.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Diastólica",
+        "description": "Presión arterial sistémica mínima - medida en la fase diastólica o de relajación del ciclo cardíaco.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Cualquier evento",
+        "description": "Evento predeterminado, sin especificar en el tiempo o intervalo, que puede definirse explícitamente en una plantilla o en tiempo de ejecución.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Posición",
+        "description": "La posición del individuo en el momento de la medición.",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "Árbol",
+        "description": "Estructura de la lista.",
+        "adl14_code": "at0011"
+    },
+    "id14": {
+        "text": "Tamaño del manguito",
+        "description": "El tamaño del manguito utilizado para medir la presión arterial.",
+        "comment": "Perloff D, Grim C, Flack J, Frohlich ED, Hill M, McDonald M, Morgenstern BZ. Human blood pressure determination by sphygmomanometry. Circulation 1993;88;2460-2470.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Localización de la medición",
+        "description": "Zona del cuerpo donde se midió la presión arterial.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Muslo Adulto",
+        "description": "Un manguito utilizado para el muslo de un adulto.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Adulto Grande",
+        "description": "Un manguito para adultos con brazos más grandes.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Adulto",
+        "description": "Un manguito estándar para adultos.",
+        "adl14_code": "at0017"
+    },
+    "at25": {
+        "text": "Brazo derecho",
+        "description": "El brazo derecho de la persona.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Brazo izquierdo",
+        "description": "El brazo izquierdo de la persona.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Muslo derecho",
+        "description": "El muslo derecho de la persona.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Muslo izquierdo",
+        "description": "Muslo izquierdo del paciente",
+        "adl14_code": "at0028"
+    },
+    "id34": {
+        "text": "Comentario",
+        "description": "Información adicional sobre la medición que no se recoge en otros campos.",
+        "adl14_code": "at0033"
+    },
+    "at1000": {
+        "text": "De pie",
+        "description": "De pie en el momento de la medición de la presión arterial.",
+        "adl14_code": "at1000"
+    },
+    "at1001": {
+        "text": "Sentado",
+        "description": "Sentado (por ejemplo, en la cama o en una silla) en el momento de la medición de la presión arterial.",
+        "adl14_code": "at1001"
+    },
+    "at1002": {
+        "text": "Reclinado",
+        "description": "Reclinado en el momento de la medición de la presión arterial.",
+        "adl14_code": "at1002"
+    },
+    "at1003": {
+        "text": "Acostado",
+        "description": "Acostado en el momento de la medición de la presión arterial.",
+        "adl14_code": "at1003"
+    },
+    "id1005": {
+        "text": "Inclinación",
+        "description": "La inclinación craneocaudal de la superficie sobre la que se encuentra la persona en el momento de la medición.",
+        "comment": "NOTA: \"°\" es una unidad válida en UCUM. Utilice \"deg\" como unidad correcta.",
+        "adl14_code": "at1005"
+    },
+    "id1006": {
+        "text": "Presión arterial media",
+        "description": "La presión arterial media que se produce a lo largo de todo el ciclo de contracción y relajación del corazón.",
+        "adl14_code": "at1006"
+    },
+    "id1007": {
+        "text": "Presión del pulso",
+        "description": "La diferencia entre la presión sistólica y la presión diastólica.",
+        "adl14_code": "at1007"
+    },
+    "at1008": {
+        "text": "Adulto Pequeño",
+        "description": "Un manguito utilizado para adultos de complexión pequeña.",
+        "adl14_code": "at1008"
+    },
+    "at1009": {
+        "text": "Pediátrico/Niños",
+        "description": "Un manguito adecuado para niños o adultos con brazos delgados.",
+        "adl14_code": "at1009"
+    },
+    "id1010": {
+        "text": "Punto final diastólico",
+        "description": "Registre qué sonido de Korotkoff se utiliza para determinar la presión diastólica mediante el método auscultativo.",
+        "adl14_code": "at1010"
+    },
+    "at1011": {
+        "text": "Fase IV",
+        "description": "El cuarto sonido de Korotkoff se identifica como un abrupto amortiguamiento de los sonidos.",
+        "adl14_code": "at1011"
+    },
+    "at1012": {
+        "text": "Fase V",
+        "description": "El quinto sonido de Korotkoff se identifica por la ausencia de sonidos cuando la presión del manguito desciende por debajo de la presión arterial diastólica.",
+        "adl14_code": "at1012"
+    },
+    "at1014": {
+        "text": "Tumbado con inclinación hacia la izquierda",
+        "description": "Acostada boca arriba con cierta inclinación lateral, normalmente hacia el lado izquierdo. Se suele requerir en el último trimestre del embarazo para aliviar la compresión aortocava.",
+        "adl14_code": "at1014"
+    },
+    "at1018": {
+        "text": "Bebé",
+        "description": "Un manguito utilizado para bebés.",
+        "adl14_code": "at1018"
+    },
+    "at1019": {
+        "text": "Neonatal",
+        "description": "Un manguito utilizado para un recién nacido, suponiendo que el manguito sea del tamaño adecuado para la madurez y el peso al nacer del recién nacido.",
+        "adl14_code": "at1019"
+    },
+    "at1020": {
+        "text": "Muñeca derecha",
+        "description": "La muñeca derecha de la persona.",
+        "adl14_code": "at1020"
+    },
+    "at1021": {
+        "text": "Muñeca izquierda",
+        "description": "La muñeca izquierda de la persona.",
+        "adl14_code": "at1021"
+    },
+    "id1025": {
+        "text": "Dispositivo",
+        "description": "Detalles sobre el esfigmomanómetro u otro dispositivo utilizado para medir la presión arterial.",
+        "adl14_code": "at1025"
+    },
+    "at1026": {
+        "text": "Tobillo derecho",
+        "description": "El tobillo derecho de la persona.",
+        "adl14_code": "at1026"
+    },
+    "id1030": {
+        "text": "Esfuerzo",
+        "description": "Detalles sobre la actividad física realizada en el momento de la medición de la presión arterial.",
+        "adl14_code": "at1030"
+    },
+    "at1031": {
+        "text": "Tobillo izquierdo",
+        "description": "El tobillo izquierdo de la persona.",
+        "adl14_code": "at1031"
+    },
+    "at1032": {
+        "text": "Dedo de la mano",
+        "description": "Un dedo de la mano de la persona.",
+        "adl14_code": "at1032"
+    },
+    "id1035": {
+        "text": "Método",
+        "description": "Método de medición de la presión arterial.",
+        "adl14_code": "at1035"
+    },
+    "at1036": {
+        "text": "Auscultación",
+        "description": "Método para medir la presión arterial de forma externa, utilizando un estetoscopio y los sonidos de Korotkoff.",
+        "adl14_code": "at1036"
+    },
+    "at1037": {
+        "text": "Palpación",
+        "description": "Método para medir la presión arterial de forma externa, mediante palpación (normalmente de las arterias braquial o radial).",
+        "adl14_code": "at1037"
+    },
+    "id1038": {
+        "text": "Fórmula de la presión arterial media",
+        "description": "Fórmula utilizada para calcular la presión arterial media (si se registra en los datos).",
+        "adl14_code": "at1038"
+    },
+    "at1039": {
+        "text": "Aparato",
+        "description": "Método para medir la presión arterial de forma externa, utilizando un tensiómetro.",
+        "adl14_code": "at1039"
+    },
+    "at1040": {
+        "text": "Invasivo",
+        "description": "Método para medir la presión arterial internamente, es decir, mediante la penetración de la piel y la medición dentro de los vasos sanguíneos.",
+        "adl14_code": "at1040"
+    },
+    "id1042": {
+        "text": "Promedio de 24 horas",
+        "description": "Estimación de la presión arterial media durante un periodo de 24 horas.",
+        "adl14_code": "at1042"
+    },
+    "id1043": {
+        "text": "Estado del sueño",
+        "description": "Estado del sueño - permite interpretar los registros de presión arterial ambulatoria de 24 horas.",
+        "adl14_code": "at1043"
+    },
+    "at1044": {
+        "text": "Despierto",
+        "description": "El individuo está plenamente consciente.",
+        "adl14_code": "at1044"
+    },
+    "at1045": {
+        "text": "Durmiendo",
+        "description": "El individuo se encuentra en un estado natural de reposo corporal.",
+        "adl14_code": "at1045"
+    },
+    "at1051": {
+        "text": "Dedo del pie",
+        "description": "Un dedo del pie de la persona.",
+        "adl14_code": "at1051"
+    },
+    "id1052": {
+        "text": "Factores de confusión",
+        "description": "Comente y registre otros factores incidentales que puedan estar contribuyendo a la medición de la presión arterial. Por ejemplo, el nivel de ansiedad o el «síndrome de la bata blanca», dolor o fiebre, cambios en la presión atmosférica, etc.",
+        "adl14_code": "at1052"
+    },
+    "at1053": {
+        "text": "Intraarterial",
+        "description": "Medición invasiva mediante una línea de acceso al transductor dentro de una arteria.",
+        "adl14_code": "at1053"
+    },
+    "id1054": {
+        "text": "Fórmula de la presión sistólica",
+        "description": "Fórmula utilizada para calcular la presión sistólica a partir de la presión arterial media (si se registra en los datos).",
+        "adl14_code": "at1054"
+    },
+    "id1055": {
+        "text": "Fórmula de la presión diastólica",
+        "description": "Fórmula utilizada para calcular la presión diastólica a partir de la presión arterial media (si se registra en los datos).",
+        "adl14_code": "at1055"
+    },
+    "at1056": {
+        "text": "Dorso del pie",
+        "description": "El dorso del pie de la persona.",
+        "adl14_code": "at1056"
+    },
+    "id1057": {
+        "text": "Lugar de medición estructurado",
+        "description": "Localización anatómica estructurada del lugar donde se tomó la medida.",
+        "adl14_code": "at1057"
+    },
+    "id1058": {
+        "text": "Extensión",
+        "description": "Información adicional necesaria para captar el contexto local o para alinearse con otros modelos de referencia/formalismos.",
+        "comment": "Por ejemplo: información departamental de hospitales locales o metadatos adicionales para alinearse con los equivalentes FHIR o CIMI.",
+        "adl14_code": "at1058"
+    },
+    "id1059": {
+        "text": "Interpretación clínica",
+        "description": "Palabra, frase o breve descripción que representa el significado clínico y la importancia de la medición de la presión arterial.",
+        "adl14_code": "at1059"
+    },
+    "at9000": {
+        "text": "Presión",
+        "description": "Presión",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Posición (synthesised)",
+        "description": "La posición del individuo en el momento de la medición. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Estado del sueño (synthesised)",
+        "description": "Estado del sueño - permite interpretar los registros de presión arterial ambulatoria de 24 horas. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "at9003": {
+        "text": "Ángulo, plano",
+        "description": "Ángulo, plano",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "media",
+        "description": "media",
+        "adl14_code": "at9004"
+    },
+    "ac9005": {
+        "text": "Tamaño del manguito (synthesised)",
+        "description": "El tamaño del manguito utilizado para medir la presión arterial. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "Localización de la medición (synthesised)",
+        "description": "Zona del cuerpo donde se midió la presión arterial. (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "ac9007": {
+        "text": "Método (synthesised)",
+        "description": "Método de medición de la presión arterial. (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "Punto final diastólico (synthesised)",
+        "description": "Registre qué sonido de Korotkoff se utiliza para determinar la presión diastólica mediante el método auscultativo. (synthesised)",
+        "adl14_code": "ac9008"
+    }
+}

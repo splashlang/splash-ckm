@@ -1,0 +1,55 @@
+{
+    "id1": {
+        "text": "Pregnancy assertion",
+        "description": "A declaration made by a clinician of the presence or absence of pregnancy at a specific point in time, as confirmed by available clinical evidence and valid only at the time it is made.",
+        "adl14_code": "at0000"
+    },
+    "id5": {
+        "text": "Pregnancy assertion",
+        "description": "A declaration made by a clinician of the presence or absence of pregnancy at a specific point in time.",
+        "comment": "This assertion is valid only at the time it is made, and is typically made to support safe clinical decision-making. It should be based on clinical evidence, not assumed or defaulted, for example from sex, age or the absence of a recorded pregnancy.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Pregnant",
+        "description": "Pregnancy has been confirmed.",
+        "adl14_code": "at0005"
+    },
+    "at7": {
+        "text": "Not pregnant",
+        "description": "Pregnancy has been excluded, as best as can be determined.",
+        "adl14_code": "at0007"
+    },
+    "id10": {
+        "text": "Justification",
+        "description": "Narrative description of the clinical evidence supporting the assertion.",
+        "adl14_code": "at0009"
+    },
+    "id16": {
+        "text": "Comment",
+        "description": "Additional narrative about the pregnancy assertion, not captured in other fields.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Any point in time event",
+        "description": "Default, unspecified point in time event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Clinical evidence",
+        "description": "Structured clinical evidence supporting the assertion.",
+        "comment": "For example: examination findings; test results; past diagnoses or surgical procedures.",
+        "adl14_code": "at0019"
+    },
+    "ac9000": {
+        "text": "Pregnancy assertion (synthesised)",
+        "description": "A declaration made by a clinician of the presence or absence of pregnancy at a specific point in time. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

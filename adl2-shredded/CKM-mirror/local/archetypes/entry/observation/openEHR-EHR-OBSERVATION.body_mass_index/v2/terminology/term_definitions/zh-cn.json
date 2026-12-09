@@ -1,0 +1,71 @@
+{
+    "id1": {
+        "text": "体重指数",
+        "description": "对个人的体重与身高加以比较而获得的计算型指标。",
+        "comment": "体质指数（BMI）是一种计算出来的比值，旨在反映个人的实际/实测体重与正常或理想的个人体重（相对于个人的实际/实测身高而言）之间的关系。",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "任何事件",
+        "description": "默认值，模板之中或运行时所可能明确定义的，未加详细说明的时间点或时间区间事件。",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "体重指数",
+        "description": "用于描述体重与身高之间比例的指数。",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "方法",
+        "description": "用于录入体重指数的方法。",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "自动录入法",
+        "description": "在没有用户干预的情况下自动计算并录入体重指数。",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "直接录入法",
+        "description": "由用户直接计算并录入体重指数。",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "公式",
+        "description": "用于计算得出体重指数的公式。",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "干扰因素",
+        "description": "用于记录任何可能对计算体质指数造成影响的问题或因素",
+        "comment": "例如，计算采用的是经过调整的体重或身高。",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "备注",
+        "description": "其他字段之中并未记录的，额外关于BMI计算方法/过程的叙述型文本。",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "临床解释",
+        "description": "表示体质指数的临床含义和意义的单个单词、短语或简短描述。",
+        "comment": "例如，体重不足、体重正常、体重过重、肥胖",
+        "adl14_code": "at0013"
+    },
+    "id16": {
+        "text": "扩展",
+        "description": "记录本地语境/内容时或者是与其他的参考模型/形式化体系进行协调统一时所需的附加信息。",
+        "comment": "例如，本地医院科室信息或其他的元数据，旨在与FHIR或CIMI对等内容进行协调统一。",
+        "adl14_code": "at0015"
+    },
+    "at9000": {
+        "text": "* Mass per area (en)",
+        "description": "* Mass per area (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "方法 (synthesised)",
+        "description": "用于录入体重指数的方法。 (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

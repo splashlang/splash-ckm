@@ -1,0 +1,456 @@
+{
+    "id1": {
+        "text": "Mini-Balance Evaluation Systems Test (Mini-BESTest)",
+        "description": "Et kvantitativt verktøy for vurdering av balanse.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard uspesifisert tidspunkt- eller intervallhendelse som kan defineres mer eksplisitt i et templat eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Antisipatorisk stillingsendring",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "1. Sittende til stående",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Normal",
+        "description": "Reiser seg opp uten å bruke hendene og finner balansen selvstendig.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Moderat",
+        "description": "Reiser seg opp på første forsøk MED bruk av hendene.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Alvorlig",
+        "description": "Kan ikke reise seg opp uten støtte ELLER trenger flere forsøk ved bruk av hendene.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "2. Reise seg opp på tå",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Normal",
+        "description": "Stabil i 3 sek. med full høyde.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Moderat",
+        "description": "Reiser seg opp på tå, men ikke full høyde (kommer høyere opp hvis pasienten får støtte) ELLER kan stå med lett instabilitet i 3 sek.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Alvorlig",
+        "description": "< 3 sek.",
+        "adl14_code": "at0013"
+    },
+    "id16": {
+        "text": "3. Stå på et ben",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Venstre stå på et ben",
+        "description": "",
+        "comment": "Bruk forsøket med lengst tid.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Normal",
+        "description": "20 sek.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Moderat",
+        "description": "< 20 sek.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Alvorlig",
+        "description": "Kan ikke.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Høyre stå på et ben",
+        "description": "",
+        "comment": "Bruk forsøket med lengst tid.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Normal",
+        "description": "20 sek.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Moderat",
+        "description": "< 20 sek.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Alvorlig",
+        "description": "Kan ikke.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Tid venstre fot forsøk 1",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Tid venstre fot forsøk 2",
+        "description": "",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Tid høyre fot forsøk 1",
+        "description": "",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Tid høyre fot forsøk 2",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Delskår",
+        "description": "Summen av alle elementene under antisipatorisk stillingsendring.",
+        "comment": "For å beregne delskåren, bruk den dårligste siden (høyre eller venstre) med lavest poengskår.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Reaktiv postural kontroll",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "4. Korreksjon ved hjelp av kompensatorisk skritt - fremover",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Normal",
+        "description": "Gjenvinner balansen selvstendig med et enkelt, langt skritt (et andre justeringsskritt er tillatt).",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Moderat",
+        "description": "Bruker mer enn ett skritt for å gjenvinne balansen.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Alvorlig",
+        "description": "Tar ingen skritt ELLER ville falt hvis ikke tatt imot ELLER faller umiddelbart.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "5. Korreksjon ved hjelp av kompensatorisk skritt - bakover",
+        "description": "",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Normal",
+        "description": "Gjenvinner balansen selvstendig med et enkelt, langt skritt.",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Moderat",
+        "description": "Bruker mer enn ett skritt for å gjenvinne balansen.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Alvorlig",
+        "description": "Tar ingen skritt ELLER ville falt hvis ikke tatt imot ELLER faller umiddelbart.",
+        "adl14_code": "at0037"
+    },
+    "id40": {
+        "text": "6. Korreksjon ved hjelp av kompensatorisk skritt - til siden",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Venstre",
+        "description": "",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Normal",
+        "description": "Gjenvinner balansen selvstendig med 1 skritt (i kryss eller til siden er OK).",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Moderat",
+        "description": "Bruker flere skritt for å gjenvinne balansen.",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "Alvorlig",
+        "description": "Faller, eller kan ikke ta et skritt.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Høyre",
+        "description": "",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "Normal",
+        "description": "Gjenvinner balansen selvstendig med 1 skritt (i kryss eller til siden er OK).",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "Moderat",
+        "description": "Bruker flere skritt for å gjenvinne balansen.",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Alvorlig",
+        "description": "Faller, eller kan ikke ta et skritt.",
+        "adl14_code": "at0047"
+    },
+    "id53": {
+        "text": "Delskår",
+        "description": "Summen av alle elementene under reaktiv postural kontroll.",
+        "comment": "Bruk siden med det laveste resultatet for å beregne delskår og totalskår.",
+        "adl14_code": "at0052"
+    },
+    "id56": {
+        "text": "Sensorisk orientering",
+        "description": "",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "7. Stå med samlede føtter; åpne øyne, fast underlag",
+        "description": "",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Normal",
+        "description": "30 sek.",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Moderat",
+        "description": "< 30 sek.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Alvorlig",
+        "description": "Kan ikke.",
+        "adl14_code": "at0059"
+    },
+    "id61": {
+        "text": "8. Stå med samlede føtter; lukkede øyne, balansepute",
+        "description": "",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Normal",
+        "description": "30 sek.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Moderat",
+        "description": "< 30 sek.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Alvorlig",
+        "description": "Kan ikke.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "9. Skråbrett - lukkede øyne",
+        "description": "",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Normal",
+        "description": "Står selvstendig i 30 sek. og justerer seg i forhold til loddlinjen.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Moderat",
+        "description": "Står selvstendig < 30 sek. ELLER justerer seg i forhold til underlaget.",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "Alvorlig",
+        "description": "Kan ikke.",
+        "adl14_code": "at0067"
+    },
+    "id69": {
+        "text": "Delskår",
+        "description": "Summen av alle elementene under sensorisk orientering.",
+        "adl14_code": "at0068"
+    },
+    "id70": {
+        "text": "Dynamisk gange",
+        "description": "",
+        "adl14_code": "at0069"
+    },
+    "id71": {
+        "text": "10. Endring i ganghastighet",
+        "description": "",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "Normal",
+        "description": "Betydelig endring i ganghastighet uten at det påvirker balansen.",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "Moderat",
+        "description": "Kan ikke endre ganghastighet eller nedsatt balanse.",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "Alvorlig",
+        "description": "Kan ikke oppnå betydelig endring i ganghastighet OG nedsatt balanse.",
+        "adl14_code": "at0073"
+    },
+    "id75": {
+        "text": "12. Gange med 180 graders vending",
+        "description": "",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "Normal",
+        "description": "Snur og har føttene samlet, RASKT (≤ 3 skritt) og med god balanse.",
+        "adl14_code": "at0075"
+    },
+    "at76": {
+        "text": "Moderat",
+        "description": "Snur og har føttene samlet, SAKTE (≥ 4 skritt) og med god balanse.",
+        "adl14_code": "at0076"
+    },
+    "at77": {
+        "text": "Alvorlig",
+        "description": "Kan ikke snu og ha føttene samlet, uansett hastighet, uten at balansen blir nedsatt.",
+        "adl14_code": "at0077"
+    },
+    "id80": {
+        "text": "11. Gange med horisontale hodebevegelser",
+        "description": "",
+        "adl14_code": "at0079"
+    },
+    "at80": {
+        "text": "Normal",
+        "description": "Utfører hodebevegelsene uten endring i ganghastighet og med god balanse.",
+        "adl14_code": "at0080"
+    },
+    "at81": {
+        "text": "Moderat",
+        "description": "Utfører hodebevegelser med reduksjon i ganghastighet.",
+        "adl14_code": "at0081"
+    },
+    "at82": {
+        "text": "Alvorlig",
+        "description": "Utfører hodebevegelsene med nedsatt balanse.",
+        "adl14_code": "at0082"
+    },
+    "id84": {
+        "text": "13. Gå over hindring",
+        "description": "",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Normal",
+        "description": "Kan gå over hindring med minimal endring i ganghastighet og med god balanse.",
+        "adl14_code": "at0084"
+    },
+    "at85": {
+        "text": "Moderat",
+        "description": "Går over hindringen men berører ELLER fremviser forsiktig atferd gjennom å redusere ganghastigheten.",
+        "adl14_code": "at0085"
+    },
+    "at86": {
+        "text": "Alvorlig",
+        "description": "Kan ikke gå over hindringen ELLER går rundt hindringen.",
+        "adl14_code": "at0086"
+    },
+    "id89": {
+        "text": "14. Timed up & go (TUG) med dual task",
+        "description": "",
+        "adl14_code": "at0088"
+    },
+    "id94": {
+        "text": "Dual task TUG",
+        "description": "",
+        "adl14_code": "at0093"
+    },
+    "at94": {
+        "text": "Normal",
+        "description": "Ingen tydelig endring mellom sittende, stående eller gående i å telle bakover sammenlignet med TUG uten Dual Task.",
+        "adl14_code": "at0094"
+    },
+    "at95": {
+        "text": "Moderat",
+        "description": "Dual Task påvirker enten tellingen ELLER gangen (>10%) sammenlignet med TUG uten Dual Task.",
+        "adl14_code": "at0095"
+    },
+    "at96": {
+        "text": "Alvorlig",
+        "description": "Stopper å telle mens de går ELLER stopper å gå mens de teller.",
+        "adl14_code": "at0096"
+    },
+    "id98": {
+        "text": "Tid TUG",
+        "description": "",
+        "adl14_code": "at0097"
+    },
+    "id99": {
+        "text": "Tid Dual Task TUG",
+        "description": "",
+        "adl14_code": "at0098"
+    },
+    "id100": {
+        "text": "Delskår",
+        "description": "Summen av alle elementene under dynamisk gange.",
+        "adl14_code": "at0099"
+    },
+    "id101": {
+        "text": "Total skår",
+        "description": "Summen av alle delskårer.",
+        "adl14_code": "at0100"
+    },
+    "id103": {
+        "text": "Ståtid - åpne øyne",
+        "description": "Tiden, i sekunder, man kan opprettholde en stilling med føttene samlet og øynene åpne på et fast underlag.",
+        "adl14_code": "at0102"
+    },
+    "id104": {
+        "text": "Ståtid - lukkede øyne",
+        "description": "Tiden, i sekunder, man kan opprettholde en stilling med føttene samlet og øynene lukket på et skumunderlag.",
+        "adl14_code": "at0103"
+    },
+    "id105": {
+        "text": "Tid skråbrett",
+        "description": "Tiden, i sekunder, man kan opprettholde en stilling med føttene samlet og øynene lukket på et skråbrett.",
+        "adl14_code": "at0104"
+    },
+    "id106": {
+        "text": "Hastighetsendring",
+        "description": "Relativ hastighetsreduksjon mellom TUG og dual task TUG.",
+        "adl14_code": "at0105"
+    },
+    "at9000": {
+        "text": "* Time (en)",
+        "description": "* Time (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* Qualified real (en)",
+        "description": "* Qualified real (en)",
+        "adl14_code": "at9001"
+    }
+}

@@ -1,0 +1,220 @@
+{
+    "id1": {
+        "text": "NEWS (UK RCP)",
+        "description": "NEWS (National Early Warning Score) on yksinkertainen pisteytysjärjestelmä, jolla saadaan objektiivista tietoa potilaan tilan kliinisestä heikkenemisestä. Tämä versio noudattaa UK Royal College of Physicians -järjestön ohjeita.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Ajankohta",
+        "description": "Tietty päivämäärä ja/tai kellonaika, joka voi olla määritetty tarkasti jossakin mallissa tai suorituksen aikana.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Systolinen verenpaine",
+        "description": "Arvoalueluokka potilaan systolisen verenpaineen (SVP) mittausta varten.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Syke",
+        "description": "Arvoalueluokka potilaan sykkeen mittausta varten.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Hengitystaajuus",
+        "description": "Arvoalueluokka potilaan hengitystaajuuden (HT) mittausta varten.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Ruumiinlämpö",
+        "description": "Arvoalueluokka potilaan ruumiinlämmön (lämpö) mittausta varten.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Tajunnantaso",
+        "description": "Potilaan tajunnantason pisteet AVPU-asteikolla.",
+        "adl14_code": "at0008"
+    },
+    "at10": {
+        "text": "<= 40 tai >= 131",
+        "description": "Mitattu syke on pienempi tai yhtä suuri kuin 40 lyöntiä minuutissa tai suurempi tai yhtä suuri kuin 131 lyöntiä minuutissa; annetaan 3 pistettä.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "111-130",
+        "description": "Mitattu syke on 111–130 lyöntiä minuutissa; annetaan 2 pistettä.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "41–50 tai 91–110",
+        "description": "Mitattu syke on 41–50 lyöntiä minuutissa tai 91–110 lyöntiä minuutissa; annetaan 1 piste.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "51-90",
+        "description": "Mitattu syke on 51–90 lyöntiä minuutissa; annetaan 0 pistettä.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "111-219",
+        "description": "Mitattu systolinen verenpaine on 111–219 mmHg; annetaan 0 pistettä.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "101-110",
+        "description": "Mitattu systolinen verenpaine on 101–110 mmHg; annetaan 1 piste.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "91-100",
+        "description": "Mitattu systolinen verenpaine on 91–100 mmHg; annetaan 2 pistettä.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "<= 90 tai >= 220",
+        "description": "Mitattu systolinen verenpaine on pienempi tai yhtä suuri kuin 90 mmHg tai suurempi tai yhtä suuri kuin 220 mmHg; annetaan 3 pistettä.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "12-20",
+        "description": "Mitattu hengitystaajuus on 12–20 hengitystä minuutissa; annetaan 0 pistettä.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "9-11",
+        "description": "Mitattu hengitystaajuus on 9–11 hengitystä minuutissa; annetaan 1 pistettä.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "21-24",
+        "description": "Mitattu hengitystaajuus on 21–24 hengitystä minuutissa; annetaan 2 pistettä.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "<= 8 tai >= 25",
+        "description": "Mitattu hengitystaajuus on pienempi tai yhtä suuri kuin 8 hengitystä minuutissa tai suurempi tai yhtä suuri kuin 25 hengitystä minuutissa; annetaan 3 pistettä.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "36,1-38,0",
+        "description": "Mitattu ruumiinlämpö on 36,1–38,0 celsiusastetta; annetaan 0 pistettä.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "35,1–36,0 tai 38,1–39,0",
+        "description": "Mitattu ruumiinlämpö on 35,1–36,0 celsiusastetta tai 38,1–39,0 celsiusastetta; annetaan 1 piste.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "A",
+        "description": "Potilas on valppaana tai hereillä; annetaan 0 pistettä.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "V, P tai U",
+        "description": "Potilas reagoi vain puhutteluun, kipuun tai ärsykkeeseen; annetaan 3 pistettä.",
+        "adl14_code": "at0025"
+    },
+    "id29": {
+        "text": "Kokonaispisteet",
+        "description": "NEWS-parametrin osa-alueiden pisteiden summa.",
+        "comment": "Kokonaispisteet voidaan luoda suorituksen aikana.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Happisaturaatio",
+        "description": "Arvoalueluokka potilaan happisaturaation mittausta varten.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": ">= 96",
+        "description": "Happisaturaatiotaso on suurempi tai yhtä suuri kuin 96%; annetaan 0 pistettä.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "94-95",
+        "description": "Happisaturaatiotaso on 94–95 %; annetaan 1 piste.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "92-93",
+        "description": "Happisaturaatiotaso on 92–93 %; annetaan 2 pistettä.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "<=91",
+        "description": "Happisaturaatiotaso on pienempi tai yhtä suuri kuin 91 %; annetaan 3 pistettä.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Lisähappi",
+        "description": "Arvoalueluokka sen mukaan, saako potilas lisähappea.",
+        "adl14_code": "at0034"
+    },
+    "at36": {
+        "text": "Ei",
+        "description": "Potilas ei saa lisähappea; annetaan 0 pistettä.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Kyllä",
+        "description": "Potilas saa lisähappea; annetaan 2 pistettä.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": ">=39,1",
+        "description": "Ruumiinlämpö on suurempi kuin/yhtä suuri kuin 39,1 celsiusastetta; annetaan 2 pistettä.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "<=35,0",
+        "description": "Ruumiinlämpö on pienempi kuin/yhtä suuri kuin 35 celsiusastetta; annetaan 3 pistettä.",
+        "adl14_code": "at0039"
+    },
+    "id44": {
+        "text": "Sekoittavat tekijät",
+        "description": "Kuvaus mahdollisista satunnaisista tekijöistä, jotka ovat saattaneet vaikuttaa pistemäärään.",
+        "comment": "Esimerkki: Potilaalla on keuhkoahtaumatauti.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Kommentti",
+        "description": "NEWS-kokonaispisteiden kertomusmuodossa olevat lisätiedot, joita ei voida ilmoittaa muissa kentissä.",
+        "adl14_code": "at0044"
+    },
+    "id47": {
+        "text": "Laajennus",
+        "description": "Lisätiedot, joita tarvitaan paikallisen asiayhteyden kirjaamiseksi tai yhtenäistämiseksi muiden viitemallien tai formalismien kanssa.",
+        "comment": "Esimerkiksi paikalliset tietovaatimukset tai muu metadata, joilla saadaan aikaan vastaavuus vastaavien FHIR- tai CIMI-tietojen kanssa.",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "Riskiluokka",
+        "description": "Luokitus, joka kuvaa fysiologisiin parametreihin tarvittavan kliinisen vasteen kiireellisyyttä ja laajuutta. ",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Matala",
+        "description": "Matala riski",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Matala-kohtalainen",
+        "description": "Matala/kohtalainen riski",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "Kohtalainen",
+        "description": "Kohtalainen riski",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "Korkea",
+        "description": "Korkea riski",
+        "adl14_code": "at0051"
+    },
+    "ac9000": {
+        "text": "Riskiluokka (synthesised)",
+        "description": "Luokitus, joka kuvaa fysiologisiin parametreihin tarvittavan kliinisen vasteen kiireellisyyttä ja laajuutta.  (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

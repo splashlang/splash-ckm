@@ -1,0 +1,2248 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=aab23408-3f8d-4bc8-b214-34af97e9abbd; build_uid=f9f7d158-cc9b-4a04-8830-44e60129d110)
+	openEHR-EHR-COMPOSITION.t_international_patient_summary.v1.0.0
+
+specialize
+	openEHR-EHR-COMPOSITION.health_summary.v1.0.3
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"unmanaged">
+	original_author = <
+		["name"] = <"Heather Leslie">
+		["organisation"] = <"Atomica Informatics">
+		["email"] = <"heather.leslie@atomicainformatics.com">
+		["date"] = <"2020-08-17">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template 937fca6c-ec24-4c0f-8986-623843b6ebca (International Patient Summary)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"An International Patient Summary (IPS) document is an electronic health record extract containing essential healthcare information about a subject of care. As specified in EN 17269 and ISO/DIS 27269, it is designed for supporting the use case scenario for ‘unplanned, cross border care’, but it is not limited to it. It is intended to be international, i.e., to provide generic solutions for global application beyond a particular region or country.
+
+The IPS dataset is minimal and non-exhaustive; specialty-agnostic and condition-independent; but still clinically relevant.
+
+The IPS document is composed by a set of robust, well-defined and potentially reusable sets of core data items (indicated as IPS library in the figure below). The tight focus of the IPS on unplanned care is in this case not a limitation, but, on the contrary, facilitates their potential re-use beyond the IPS.">
+			use = <"Use this template as an early draft representation of the FHIR IG v1.0.0 - http://www.hl7.org/fhir/uv/ips/STU1/index.html">
+		>
+	>
+
+definition
+	COMPOSITION[at0000.1] matches {
+		content matches {
+			use_archetype SECTION[at0.9000, openEHR-EHR-SECTION.t_international-adhoc.v1] occurrences matches {1} 
+			use_archetype SECTION[at0.9001, openEHR-EHR-SECTION.t_international-adhoc_2.v1] occurrences matches {1} 
+			use_archetype SECTION[at0.9002, openEHR-EHR-SECTION.t_international-adhoc_3.v1] occurrences matches {1} 
+			use_archetype SECTION[at0.9003, openEHR-EHR-SECTION.t_international-adhoc_4.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9004, openEHR-EHR-SECTION.t_international-adhoc_5.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9005, openEHR-EHR-SECTION.t_international-adhoc_6.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9006, openEHR-EHR-SECTION.t_international-adhoc_7.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9007, openEHR-EHR-SECTION.t_international-adhoc_8.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9008, openEHR-EHR-SECTION.t_international-adhoc_9.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9009, openEHR-EHR-SECTION.t_international-adhoc_10.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9010, openEHR-EHR-SECTION.t_international-adhoc_11.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9011, openEHR-EHR-SECTION.t_international-adhoc_12.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9012, openEHR-EHR-SECTION.t_international-adhoc_13.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9013, openEHR-EHR-SECTION.t_international-adhoc_14.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"International Patient Summary">
+				description = <"Generic document containing a summary of health information about an individual.">
+			>
+			["at0.9000"] = <
+				text = <"Medication Summary">
+				description = <"Medication Summary">
+			>
+			["at0.9001"] = <
+				text = <"Allergies & Intolerances">
+				description = <"Allergies & Intolerances">
+			>
+			["at0.9002"] = <
+				text = <"Problem List">
+				description = <"Problem List">
+			>
+			["at0.9003"] = <
+				text = <"Immunizations">
+				description = <"Immunizations">
+			>
+			["at0.9004"] = <
+				text = <"History of Procedures">
+				description = <"History of Procedures">
+			>
+			["at0.9005"] = <
+				text = <"Medical Devices">
+				description = <"Medical Devices">
+			>
+			["at0.9006"] = <
+				text = <"Diagnostic Results">
+				description = <"Diagnostic Results">
+			>
+			["at0.9007"] = <
+				text = <"Vital Signs">
+				description = <"Vital Signs">
+			>
+			["at0.9008"] = <
+				text = <"Past History of Illnesses">
+				description = <"Past History of Illnesses">
+			>
+			["at0.9009"] = <
+				text = <"Pregnancy">
+				description = <"Pregnancy">
+			>
+			["at0.9010"] = <
+				text = <"Social History">
+				description = <"Social History">
+			>
+			["at0.9011"] = <
+				text = <"Plan of Care">
+				description = <"Plan of Care">
+			>
+			["at0.9012"] = <
+				text = <"Functional Status">
+				description = <"Functional Status">
+			>
+			["at0.9013"] = <
+				text = <"Advanced Directives">
+				description = <"Advanced Directives">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_international-dosage.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.dosage.v2.0.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0164] occurrences matches {0} 
+			use_archetype CLUSTER[at0037.1, openEHR-EHR-CLUSTER.timing_daily.v1] occurrences matches {0..1} 
+			ELEMENT[at0134] occurrences matches {0} 
+			ELEMENT[at0102] occurrences matches {0} 
+			ELEMENT[at0176] occurrences matches {0} 
+			allow_archetype CLUSTER[at0037] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.timing_daily(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Dosage">
+				description = <"The combination of a medication amount and administration timing for a single day, in the context of a medication order or medication management.">
+			>
+			["at0037.1"] = <
+				text = <"Timing - daily">
+				description = <"Timing - daily">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-ACTION.t_international-medication.v1.0.0
+
+specialize
+	openEHR-EHR-ACTION.medication.v1.6.0
+
+definition
+	ACTION[at0000.1] matches {
+		ism_transition matches {
+			ISM_TRANSITION[at0109.1] 
+			ISM_TRANSITION[at0145] occurrences matches {0} 
+			ISM_TRANSITION[at0013] occurrences matches {0} 
+			ISM_TRANSITION[at0012] occurrences matches {0} 
+			ISM_TRANSITION[at0150] occurrences matches {0} 
+			ISM_TRANSITION[at0016] occurrences matches {0} 
+			ISM_TRANSITION[at0153] occurrences matches {0} 
+			ISM_TRANSITION[at0002] occurrences matches {0} 
+			ISM_TRANSITION[at0003] occurrences matches {0} 
+			ISM_TRANSITION[at0106] occurrences matches {0} 
+			ISM_TRANSITION[at0010] occurrences matches {0} 
+			ISM_TRANSITION[at0148] occurrences matches {0} 
+			ISM_TRANSITION[at0004] occurrences matches {0} 
+			ISM_TRANSITION[at0041] occurrences matches {0} 
+			ISM_TRANSITION[at0005] occurrences matches {0} 
+			ISM_TRANSITION[at0018] occurrences matches {0} 
+			ISM_TRANSITION[at0044] occurrences matches {0} 
+			ISM_TRANSITION[at0008] occurrences matches {0} 
+			ISM_TRANSITION[at0009.1] 
+			ISM_TRANSITION[at0011] occurrences matches {0} 
+			ISM_TRANSITION[at0015.1] 
+			ISM_TRANSITION[at0039] occurrences matches {0} 
+			ISM_TRANSITION[at0151] occurrences matches {0} 
+			ISM_TRANSITION[at0007.1] 
+			ISM_TRANSITION[at0152] occurrences matches {0} 
+		}
+		/description[at0017]/items matches {
+			use_archetype CLUSTER[at0104.1, openEHR-EHR-CLUSTER.medication.v2] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0131.1, openEHR-EHR-CLUSTER.t_international-dosage.v1] occurrences matches {0..1} 
+			ELEMENT[at0132] occurrences matches {0} 
+			ELEMENT[at0133] occurrences matches {0} 
+			ELEMENT[at0043] occurrences matches {0} 
+			ELEMENT[at0154] occurrences matches {0} 
+			ELEMENT[at0155] occurrences matches {0} 
+			ELEMENT[at0021] occurrences matches {0} 
+			use_archetype CLUSTER[at0053.1, openEHR-EHR-CLUSTER.timing_nondaily.v1] occurrences matches {0..1} 
+			ELEMENT[at0033] occurrences matches {0} 
+			ELEMENT[at0149] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			allow_archetype CLUSTER[at0104] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.medication(-[a-zA-Z0-9_]+)*\.v2\..*/}
+			}
+			allow_archetype CLUSTER[at0131] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.medication_supply_amount(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.medication_supply_amount(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.dosage(-[a-zA-Z0-9_]+)*\.v2\..*/}
+			}
+			allow_archetype CLUSTER[at0053] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.medication_authorisation(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.medication_authorisation(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+		/description[at0017]/items[at0140]/items matches {
+			ELEMENT[at0143] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Medication statement">
+				description = <"Any activity related to the planning, scheduling, prescription management, dispensing, administration, cessation and other use of a medication, vaccine, nutritional product or other therapeutic item.">
+			>
+			["at0109.1"] = <
+				text = <"Intended">
+				description = <"The medication has been recommended but no steps have been taken to initiate prescribing.">
+			>
+			["at0009.1"] = <
+				text = <"On hold">
+				description = <"The administration of the medication has been suspended until further notice. No further doses should be given until the restart date or conditions have been met. When setting the date/conditions for restart after suspending, a step from ‘Administrations suspended’ and back to 'Medication start date/condition set' should be performed.">
+			>
+			["at0015.1"] = <
+				text = <"Stopped">
+				description = <"Administration of the medication has been ceased during the period of the intended course.">
+			>
+			["at0007.1"] = <
+				text = <"Completed">
+				description = <"The medication course has been completed as planned.">
+			>
+			["at0131.1"] = <
+				text = <"Dosage">
+				description = <"Dosage">
+			>
+			["at0053.1"] = <
+				text = <"Timing - non-daily">
+				description = <"Timing - non-daily">
+			>
+			["at0104.1"] = <
+				text = <"Medication details">
+				description = <"Medication details">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-exclusion_global.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.exclusion_global.v1.1.4
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0002.1] 
+			ELEMENT[at0011] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Exclusion - global">
+				description = <"An overall statement of exclusion about all Problems/diagnoses, Family history, Medications, Procedures, Adverse reactions or other clinical items that are either not currently present, or have not been present in the past.">
+			>
+			["at0002.1"] = <
+				text = <"Global exclusion of medication use">
+				description = <"An overall statement of exclusion about all Problems/diagnoses, Family history, Medications, Procedures, Adverse reactions or other clinical items.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-absence.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.absence.v2.0.2
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0002]/value[at9000]/value matches {"No information about medications"}
+		/data[at0001]/items matches {
+			ELEMENT[at0005] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Absence of information">
+				description = <"Statement that specified health information is not available for inclusion in the health record or extract at the time of recording.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_international-adhoc.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype ACTION[at0.9014, openEHR-EHR-ACTION.t_international-medication.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9015, openEHR-EHR-EVALUATION.t_international-exclusion_global.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9016, openEHR-EHR-EVALUATION.t_international-absence.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Medication Summary">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9014"] = <
+				text = <"Medication statement">
+				description = <"Medication statement">
+			>
+			["at0.9015"] = <
+				text = <"Exclusion - global">
+				description = <"Exclusion - global">
+			>
+			["at0.9016"] = <
+				text = <"Absence of information">
+				description = <"Absence of information">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0063.1] 
+			ELEMENT[at0120] occurrences matches {0} 
+			ELEMENT[at0117] occurrences matches {0} 
+			ELEMENT[at0058.1] 
+		}
+		/protocol[at0042]/items matches {
+			ELEMENT[at0047] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Allergy Intolerance">
+				description = <"Clinical assessment of the propensity for an individual to experience a harmful or undesirable physiological response if exposed, or re-exposed, to a substance.">
+			>
+			["at0063.1"] = <
+				text = <"Verification status">
+				description = <"Assertion about the certainty of the propensity, or potential future risk, of the identified 'Substance' to cause a reaction.">
+			>
+			["at0058.1"] = <
+				text = <"Type">
+				description = <"Identification of the underlying physiological mechanism for the adverse reaction.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-exclusion_global_2.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.exclusion_global.v1.1.4
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0002.1] 
+			ELEMENT[at0011] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Exclusion - global">
+				description = <"An overall statement of exclusion about all Problems/diagnoses, Family history, Medications, Procedures, Adverse reactions or other clinical items that are either not currently present, or have not been present in the past.">
+			>
+			["at0002.1"] = <
+				text = <"Global exclusion of adverse reactions">
+				description = <"An overall statement of exclusion about all Problems/diagnoses, Family history, Medications, Procedures, Adverse reactions or other clinical items.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-absence_2.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.absence.v2.0.2
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0002]/value[at9000]/value matches {"No information about allergies"}
+		/data[at0001]/items matches {
+			ELEMENT[at0005] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Absence of information">
+				description = <"Statement that specified health information is not available for inclusion in the health record or extract at the time of recording.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_international-adhoc_2.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9017, openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9018, openEHR-EHR-EVALUATION.t_international-exclusion_global_2.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9019, openEHR-EHR-EVALUATION.t_international-absence_2.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Allergies & Intolerances">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9017"] = <
+				text = <"Allergy Intolerance">
+				description = <"Allergy Intolerance">
+			>
+			["at0.9018"] = <
+				text = <"Exclusion - global">
+				description = <"Exclusion - global">
+			>
+			["at0.9019"] = <
+				text = <"Absence of information">
+				description = <"Absence of information">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_international-problem_qualifier.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.problem_qualifier.v2.1.1
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0060] occurrences matches {0} 
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0063] occurrences matches {0} 
+			ELEMENT[at0073] occurrences matches {0} 
+		}
+		/items[at0083]/value[at9021]/defining_code matches {[ac9005.1]}
+		/items[at0089]/value[at9023]/defining_code matches {[ac9006.1]}
+		/items[at0071]/value[at9028]/defining_code matches {[ac9008.1]}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Problem/Diagnosis qualifier">
+				description = <"Contextual or temporal qualifier for a specified problem or diagnosis.">
+			>
+			["ac9005.1"] = <
+				text = <"Resolution phase (synthesised)">
+				description = <"Phase of healing for an acute problem or diagnosis. (synthesised)">
+			>
+			["ac9006.1"] = <
+				text = <"Remission status (synthesised)">
+				description = <"Status of the remission of an incurable diagnosis. (synthesised)">
+			>
+			["ac9008.1"] = <
+				text = <"Occurrence (synthesised)">
+				description = <"Category of the occurrence for this problem or diagnosis. (synthesised)">
+			>
+		>
+	>
+	value_sets = <
+		["ac9005.1"] = <
+			id = <"ac9005.1">
+			members = <"at0084", "at0097">
+		>
+		["ac9006.1"] = <
+			id = <"ac9006.1">
+			members = <"at0090", ...>
+		>
+		["ac9008.1"] = <
+			id = <"ac9008.1">
+			members = <"at0096", ...>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-problem_diagnosis.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0072] occurrences matches {0} 
+			ELEMENT[at0030.1] 
+			use_archetype CLUSTER[at0046.1, openEHR-EHR-CLUSTER.t_international-problem_qualifier.v1] occurrences matches {0..1} 
+			ELEMENT[at0069] occurrences matches {0} 
+			allow_archetype CLUSTER[at0046] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.problem_qualifier(-[a-zA-Z0-9_]+)*\.v2\..*/}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Details about a single identified health condition, injury, disability or any other issue which impacts on the physical, mental and/or social well-being of an individual.">
+			>
+			["at0030.1"] = <
+				text = <"Date of abatement">
+				description = <"Estimated or actual date/time of resolution or remission for this problem or diagnosis, as determined by a healthcare professional.">
+			>
+			["at0046.1"] = <
+				text = <"Problem/Diagnosis qualifier">
+				description = <"Problem/Diagnosis qualifier">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-exclusion_global_3.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.exclusion_global.v1.1.4
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0002.1] 
+			ELEMENT[at0011] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Exclusion - global">
+				description = <"An overall statement of exclusion about all Problems/diagnoses, Family history, Medications, Procedures, Adverse reactions or other clinical items that are either not currently present, or have not been present in the past.">
+			>
+			["at0002.1"] = <
+				text = <"Global exclusion of problems/diagnoses">
+				description = <"An overall statement of exclusion about all Problems/diagnoses, Family history, Medications, Procedures, Adverse reactions or other clinical items.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-absence_3.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.absence.v2.0.2
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0002]/value[at9000]/value matches {"No information about current problems"}
+		/data[at0001]/items matches {
+			ELEMENT[at0005] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Absence of information">
+				description = <"Statement that specified health information is not available for inclusion in the health record or extract at the time of recording.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_international-adhoc_3.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9020, openEHR-EHR-EVALUATION.t_international-problem_diagnosis.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9021, openEHR-EHR-EVALUATION.t_international-exclusion_global_3.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9022, openEHR-EHR-EVALUATION.t_international-absence_3.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Problem List">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9020"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Problem/Diagnosis">
+			>
+			["at0.9021"] = <
+				text = <"Exclusion - global">
+				description = <"Exclusion - global">
+			>
+			["at0.9022"] = <
+				text = <"Absence of information">
+				description = <"Absence of information">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-ACTION.t_international-medication_2.v1.0.0
+
+specialize
+	openEHR-EHR-ACTION.medication.v1.6.0
+
+definition
+	ACTION[at0000.1] matches {
+		ism_transition matches {
+			ISM_TRANSITION[at0109.1] 
+			ISM_TRANSITION[at0145] occurrences matches {0} 
+			ISM_TRANSITION[at0013] occurrences matches {0} 
+			ISM_TRANSITION[at0012] occurrences matches {0} 
+			ISM_TRANSITION[at0150] occurrences matches {0} 
+			ISM_TRANSITION[at0016] occurrences matches {0} 
+			ISM_TRANSITION[at0153] occurrences matches {0} 
+			ISM_TRANSITION[at0002] occurrences matches {0} 
+			ISM_TRANSITION[at0003] occurrences matches {0} 
+			ISM_TRANSITION[at0106] occurrences matches {0} 
+			ISM_TRANSITION[at0010] occurrences matches {0} 
+			ISM_TRANSITION[at0148] occurrences matches {0} 
+			ISM_TRANSITION[at0004] occurrences matches {0} 
+			ISM_TRANSITION[at0041] occurrences matches {0} 
+			ISM_TRANSITION[at0005] occurrences matches {0} 
+			ISM_TRANSITION[at0018] occurrences matches {0} 
+			ISM_TRANSITION[at0044] occurrences matches {0} 
+			ISM_TRANSITION[at0008] occurrences matches {0} 
+			ISM_TRANSITION[at0009.1] 
+			ISM_TRANSITION[at0011] occurrences matches {0} 
+			ISM_TRANSITION[at0015.1] 
+			ISM_TRANSITION[at0039] occurrences matches {0} 
+			ISM_TRANSITION[at0151] occurrences matches {0} 
+			ISM_TRANSITION[at0007.1] 
+			ISM_TRANSITION[at0152] occurrences matches {0} 
+		}
+		/description[at0017]/items matches {
+			ELEMENT[at0020.1] 
+			ELEMENT[at0132] occurrences matches {0} 
+			ELEMENT[at0133] occurrences matches {0} 
+			ELEMENT[at0043] occurrences matches {0} 
+			ELEMENT[at0154] occurrences matches {0} 
+			ELEMENT[at0155] occurrences matches {0} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0033] occurrences matches {0} 
+			ELEMENT[at0149] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+		}
+		/description[at0017]/items[at0140]/items matches {
+			ELEMENT[at0141.1] 
+			ELEMENT[at0143] occurrences matches {0} 
+		}
+		/protocol[at0030]/items matches {
+			ELEMENT[at0103] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Immunization statement">
+				description = <"Any activity related to the planning, scheduling, prescription management, dispensing, administration, cessation and other use of a medication, vaccine, nutritional product or other therapeutic item.">
+			>
+			["at0109.1"] = <
+				text = <"Intended">
+				description = <"The medication has been recommended but no steps have been taken to initiate prescribing.">
+			>
+			["at0009.1"] = <
+				text = <"On hold">
+				description = <"The administration of the medication has been suspended until further notice. No further doses should be given until the restart date or conditions have been met. When setting the date/conditions for restart after suspending, a step from ‘Administrations suspended’ and back to 'Medication start date/condition set' should be performed.">
+			>
+			["at0015.1"] = <
+				text = <"Stopped">
+				description = <"Administration of the medication has been ceased during the period of the intended course.">
+			>
+			["at0007.1"] = <
+				text = <"Completed">
+				description = <"The medication course has been completed as planned.">
+			>
+			["at0020.1"] = <
+				text = <"Immunisation item">
+				description = <"Name of the medication, vaccine or other therapeutic/prescribable item which was the focus of the activity.">
+			>
+			["at0141.1"] = <
+				text = <"Target site">
+				description = <"Structured description of the site of administration of the ordered item.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-absence_4.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.absence.v2.0.2
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0002]/value[at9000]/value matches {"No information about immunizations"}
+		/data[at0001]/items matches {
+			ELEMENT[at0005] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Absence of information">
+				description = <"Statement that specified health information is not available for inclusion in the health record or extract at the time of recording.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_international-adhoc_4.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype ACTION[at0.9023, openEHR-EHR-ACTION.t_international-medication_2.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9024, openEHR-EHR-EVALUATION.t_international-absence_4.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Immunizations">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9023"] = <
+				text = <"Immunization statement">
+				description = <"Immunization statement">
+			>
+			["at0.9024"] = <
+				text = <"Absence of information">
+				description = <"Absence of information">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-ACTION.t_international-procedure.v1.0.0
+
+specialize
+	openEHR-EHR-ACTION.procedure.v1.5.3
+
+definition
+	ACTION[at0000.1] matches {
+		ism_transition matches {
+			ISM_TRANSITION[at0004.1] 
+			ISM_TRANSITION[at0034] occurrences matches {0} 
+			ISM_TRANSITION[at0035] occurrences matches {0} 
+			ISM_TRANSITION[at0038.1] 
+			ISM_TRANSITION[at0039.1] 
+			ISM_TRANSITION[at0036] occurrences matches {0} 
+			ISM_TRANSITION[at0068.1] 
+			ISM_TRANSITION[at0047] occurrences matches {0} 
+			ISM_TRANSITION[at0040] occurrences matches {0} 
+			ISM_TRANSITION[at0041.1] 
+			ISM_TRANSITION[at0043.1] 
+		}
+		/description[at0001]/items matches {
+			ELEMENT[at0049] occurrences matches {0} 
+			ELEMENT[at0065] occurrences matches {0} 
+			ELEMENT[at0058] occurrences matches {0} 
+			ELEMENT[at0048] occurrences matches {0} 
+			ELEMENT[at0069] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0066] occurrences matches {0} 
+			ELEMENT[at0060] occurrences matches {0} 
+			ELEMENT[at0061] occurrences matches {0} 
+			ELEMENT[at0067] occurrences matches {0} 
+			ELEMENT[at0014] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+		}
+		/protocol[at0053]/items matches {
+			ELEMENT[at0054] occurrences matches {0} 
+			ELEMENT[at0056] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Procedure">
+				description = <"A clinical activity carried out for screening, investigative, diagnostic, curative, therapeutic, evaluative or palliative purposes.">
+			>
+			["at0004.1"] = <
+				text = <"Preparation">
+				description = <"The procedure to be undertaken is planned.">
+			>
+			["at0038.1"] = <
+				text = <"On hold">
+				description = <"The procedure has been postponed.">
+			>
+			["at0039.1"] = <
+				text = <"Not done">
+				description = <"The planned procedure has been cancelled prior to commencement.">
+			>
+			["at0068.1"] = <
+				text = <"In progress">
+				description = <"The procedure, or subprocedure in a multicomponent procedure, has been commenced.">
+			>
+			["at0041.1"] = <
+				text = <"Stopped">
+				description = <"The procedure has been aborted.">
+			>
+			["at0043.1"] = <
+				text = <"Completed">
+				description = <"The procedure has been performed and all associated clinical activities completed.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-absence_5.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.absence.v2.0.2
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0002]/value[at9000]/value matches {"No information about past history of procedures"}
+		/data[at0001]/items matches {
+			ELEMENT[at0005] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Absence of information">
+				description = <"Statement that specified health information is not available for inclusion in the health record or extract at the time of recording.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-exclusion_global_4.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.exclusion_global.v1.1.4
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0002.1] 
+			ELEMENT[at0011] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Exclusion - global">
+				description = <"An overall statement of exclusion about all Problems/diagnoses, Family history, Medications, Procedures, Adverse reactions or other clinical items that are either not currently present, or have not been present in the past.">
+			>
+			["at0002.1"] = <
+				text = <"Global exclusion of procedures">
+				description = <"An overall statement of exclusion about all Problems/diagnoses, Family history, Medications, Procedures, Adverse reactions or other clinical items.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_international-adhoc_5.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype ACTION[at0.9025, openEHR-EHR-ACTION.t_international-procedure.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9026, openEHR-EHR-EVALUATION.t_international-absence_5.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9027, openEHR-EHR-EVALUATION.t_international-exclusion_global_4.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"History of Procedures">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9025"] = <
+				text = <"Procedure">
+				description = <"Procedure">
+			>
+			["at0.9026"] = <
+				text = <"Absence of information">
+				description = <"Absence of information">
+			>
+			["at0.9027"] = <
+				text = <"Exclusion - global">
+				description = <"Exclusion - global">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-device_summary.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.device_summary.v0.0.1-alpha
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0020.1] 
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0015] occurrences matches {0} 
+		}
+		/data[at0001]/items[at0022]/items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0014] occurrences matches {0} 
+			use_archetype CLUSTER[at0010.1, openEHR-EHR-CLUSTER.device.v1] occurrences matches {0..1} 
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0019] occurrences matches {0} 
+			allow_archetype CLUSTER[at0010] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+		/protocol[at0016]/items matches {
+			ELEMENT[at0017] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Device use statement">
+				description = <"An ongoing and persistent overview about medical devices that have been fitted or implanted.">
+			>
+			["at0020.1"] = <
+				text = <"Device">
+				description = <"Name of the type of medical device.">
+			>
+			["at0010.1"] = <
+				text = <"Medical device">
+				description = <"Medical device">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_international-adhoc_6.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9028, openEHR-EHR-EVALUATION.t_international-device_summary.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Medical Devices">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9028"] = <
+				text = <"Device use statement">
+				description = <"Device use statement">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_international-laboratory_test.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.laboratory_test_analyte.v1.2.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0027] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"The result of a laboratory test for a single analyte value.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_international-specimen.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen.v1.1.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0088] occurrences matches {0} 
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0007.1] 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0087.1] 
+			ELEMENT[at0015] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0067] occurrences matches {0} 
+			ELEMENT[at0070] occurrences matches {0} 
+			ELEMENT[at0080] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0042] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Specimen">
+				description = <"A physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.">
+			>
+			["at0007.1"] = <
+				text = <"Method">
+				description = <"The method of collection used.">
+			>
+			["at0087.1"] = <
+				text = <"Body site">
+				description = <"Identification of the body site or other location from where the specimen is collected.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_international-laboratory_test.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			use_archetype CLUSTER[at0065.1, openEHR-EHR-CLUSTER.t_international-specimen.v1] occurrences matches {0..1} 
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0075] occurrences matches {0} 
+			ELEMENT[at0100] occurrences matches {0} 
+			use_archetype CLUSTER[at0097.1, openEHR-EHR-CLUSTER.t_international-laboratory_test.v1] occurrences matches {0..1} 
+			ELEMENT[at0057.1] 
+			ELEMENT[at0098] occurrences matches {0} 
+			ELEMENT[at0101] occurrences matches {0} 
+			allow_archetype CLUSTER[at0065] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.specimen(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+			allow_archetype CLUSTER[at0097] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.laboratory_test_analyte(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.laboratory_test_panel(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.laboratory_test_panel(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items[at0077]/value[at9005]/value matches {"Laboratory", "Pathology"}
+		/data[at0001]/events[at0002]/state[at0112]/items matches {
+			ELEMENT[at0113] occurrences matches {0} 
+		}
+		/protocol[at0004]/items matches {
+			ELEMENT[at0068] occurrences matches {0} 
+			CLUSTER[at0094] occurrences matches {0} 
+			ELEMENT[at0111] occurrences matches {0} 
+			ELEMENT[at0121] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Laboratory test result">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0057.1"] = <
+				text = <"Interpretation">
+				description = <"Narrative description of the key findings.">
+			>
+			["at0097.1"] = <
+				text = <"Laboratory analyte result">
+				description = <"Laboratory analyte result">
+			>
+			["at0065.1"] = <
+				text = <"Specimen">
+				description = <"Specimen">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_international-imaging_exam_result.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0014] occurrences matches {0} 
+			ELEMENT[at0059] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0047]/items matches {
+			ELEMENT[at0048] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Imaging examination result">
+				description = <"The result of an imaging examination performed on an individual, using radiological techniques.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_international-adhoc_7.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype OBSERVATION[at0.9029, openEHR-EHR-OBSERVATION.t_international-laboratory_test.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9030, openEHR-EHR-OBSERVATION.t_international-imaging_exam_result.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Diagnostic Results">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9029"] = <
+				text = <"Laboratory test result">
+				description = <"Laboratory test result">
+			>
+			["at0.9030"] = <
+				text = <"Imaging examination result">
+				description = <"Imaging examination result">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_international-body_weight.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.body_weight.v2.1.12
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0002]/events[at0003]/data[at0001]/items matches {
+			ELEMENT[at0024] occurrences matches {0} 
+		}
+		/data[at0002]/events[at0003]/state[at0008]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+		}
+		/data[at0002]/events matches {
+			POINT_EVENT[at0026] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Body weight">
+				description = <"Measurement of the body weight of an individual.">
+			>
+			["at9006.1"] = <
+				text = <"Simple">
+				description = <"Simple">
+			>
+			["at9007.1"] = <
+				text = <"state structure">
+				description = <"state structure">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_international-height.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.height.v2.1.1
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0018] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0013]/items matches {
+			ELEMENT[at0014] occurrences matches {0} 
+			ELEMENT[at0019] occurrences matches {0} 
+		}
+		/data[at0001]/events matches {
+			POINT_EVENT[at0021] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Height/Length">
+				description = <"Height, or body length, is measured from crown of head to sole of foot.">
+			>
+			["at9006.1"] = <
+				text = <"Simple">
+				description = <"Simple">
+			>
+			["at9007.1"] = <
+				text = <"Tree">
+				description = <"Tree">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_international-respiration.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.respiration.v2.0.12
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0062] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0016] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0070] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0022]/items matches {
+			ELEMENT[at0065] occurrences matches {0} 
+			ELEMENT[at0056] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Respiration">
+				description = <"The characteristics of spontaneous breathing by an individual.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_international-pulse.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.pulse.v2.0.9
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0002]/events[at0003]/data[at0001]/items matches {
+			ELEMENT[at1005] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at1055] occurrences matches {0} 
+			ELEMENT[at1030] occurrences matches {0} 
+			ELEMENT[at1022] occurrences matches {0} 
+			ELEMENT[at1023] occurrences matches {0} 
+			ELEMENT[at1059] occurrences matches {0} 
+		}
+		/data[at0002]/events[at0003]/state[at0012]/items matches {
+			ELEMENT[at0013] occurrences matches {0} 
+			ELEMENT[at1018] occurrences matches {0} 
+		}
+		/data[at0002]/events matches {
+			INTERVAL_EVENT[at1036] occurrences matches {0} 
+		}
+		/protocol[at0010]/items matches {
+			ELEMENT[at1019] occurrences matches {0} 
+			ELEMENT[at1037] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Pulse/Heart beat">
+				description = <"The rate and associated attributes for a pulse or heart beat.">
+			>
+			["at9021.1"] = <
+				text = <"structure">
+				description = <"structure">
+			>
+			["at9022.1"] = <
+				text = <"List">
+				description = <"List">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_international-body_temperature.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.body_temperature.v2.1.11
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0002]/events[at0003]/data[at0001]/items matches {
+			ELEMENT[at0063] occurrences matches {0} 
+		}
+		/data[at0002]/events[at0003]/state[at0029]/items matches {
+			ELEMENT[at0030] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0065] occurrences matches {0} 
+			ELEMENT[at0066] occurrences matches {0} 
+		}
+		/protocol[at0020]/items matches {
+			ELEMENT[at0021] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Body temperature">
+				description = <"A measurement of the body temperature, which is a surrogate for the core body temperature of the individual.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_international-head_circumference.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.head_circumference.v1.0.4
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0010]/data[at0003]/items matches {
+			ELEMENT[at0007] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0010]/state[at0008]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+		}
+		/data[at0001]/events matches {
+			POINT_EVENT[at0011] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Head circumference">
+				description = <"The measurement of the longest distance around the head.">
+			>
+			["at9004.1"] = <
+				text = <"Tree">
+				description = <"Tree">
+			>
+			["at9005.1"] = <
+				text = <"Tree">
+				description = <"Tree">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_international-pulse_oximetry.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.pulse_oximetry.v1.1.6
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0044] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+			ELEMENT[at0046] occurrences matches {0} 
+			ELEMENT[at0058] occurrences matches {0} 
+			ELEMENT[at0036] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0014]/items matches {
+			ELEMENT[at0016] occurrences matches {0} 
+		}
+		/protocol[at0007]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0061] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Pulse oximetry">
+				description = <"Blood oxygen and related measurements, measured by pulse oximetry or pulse CO-oximetry.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_international-body_mass_index.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.body_mass_index.v2.1.0
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0013] occurrences matches {0} 
+			ELEMENT[at0012] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0014]/items matches {
+			ELEMENT[at0011] occurrences matches {0} 
+		}
+		/protocol[at0005]/items matches {
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0010] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Body Mass Index (BMI)">
+				description = <"Calculated measurement which compares a person's weight and height.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_international-blood_pressure.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0006]/data[at0003]/items matches {
+			ELEMENT[at1006] occurrences matches {0} 
+			ELEMENT[at1007] occurrences matches {0} 
+			ELEMENT[at1059] occurrences matches {0} 
+			ELEMENT[at0033] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0006]/state[at0007]/items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at1052] occurrences matches {0} 
+			ELEMENT[at1043] occurrences matches {0} 
+			ELEMENT[at1005] occurrences matches {0} 
+		}
+		/data[at0001]/events matches {
+			INTERVAL_EVENT[at1042] occurrences matches {0} 
+		}
+		/protocol[at0011]/items matches {
+			ELEMENT[at0013] occurrences matches {0} 
+			ELEMENT[at0014] occurrences matches {0} 
+			ELEMENT[at1035] occurrences matches {0} 
+			ELEMENT[at1038] occurrences matches {0} 
+			ELEMENT[at1054] occurrences matches {0} 
+			ELEMENT[at1055] occurrences matches {0} 
+			ELEMENT[at1010] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Blood pressure">
+				description = <"The local measurement of arterial blood pressure which is a surrogate for arterial pressure in the systemic circulation.">
+			>
+			["at9021.1"] = <
+				text = <"blood pressure">
+				description = <"blood pressure">
+			>
+			["at9022.1"] = <
+				text = <"state structure">
+				description = <"state structure">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_international-adhoc_8.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype OBSERVATION[at0.9031, openEHR-EHR-OBSERVATION.t_international-body_weight.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9032, openEHR-EHR-OBSERVATION.t_international-height.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9033, openEHR-EHR-OBSERVATION.t_international-respiration.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9034, openEHR-EHR-OBSERVATION.t_international-pulse.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9035, openEHR-EHR-OBSERVATION.t_international-body_temperature.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9036, openEHR-EHR-OBSERVATION.t_international-head_circumference.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9037, openEHR-EHR-OBSERVATION.t_international-pulse_oximetry.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9038, openEHR-EHR-OBSERVATION.t_international-body_mass_index.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9039, openEHR-EHR-OBSERVATION.t_international-blood_pressure.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Vital Signs">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9031"] = <
+				text = <"Body weight">
+				description = <"Body weight">
+			>
+			["at0.9032"] = <
+				text = <"Height/Length">
+				description = <"Height/Length">
+			>
+			["at0.9033"] = <
+				text = <"Respiration">
+				description = <"Respiration">
+			>
+			["at0.9034"] = <
+				text = <"Pulse/Heart beat">
+				description = <"Pulse/Heart beat">
+			>
+			["at0.9035"] = <
+				text = <"Body temperature">
+				description = <"Body temperature">
+			>
+			["at0.9036"] = <
+				text = <"Head circumference">
+				description = <"Head circumference">
+			>
+			["at0.9037"] = <
+				text = <"Pulse oximetry">
+				description = <"Pulse oximetry">
+			>
+			["at0.9038"] = <
+				text = <"Body Mass Index (BMI)">
+				description = <"Body Mass Index (BMI)">
+			>
+			["at0.9039"] = <
+				text = <"Blood pressure">
+				description = <"Blood pressure">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_international-problem_qualifier_2.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.problem_qualifier.v2.1.1
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0060] occurrences matches {0} 
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0063] occurrences matches {0} 
+			ELEMENT[at0073] occurrences matches {0} 
+		}
+		/items[at0083]/value[at9021]/defining_code matches {[ac9005.1]}
+		/items[at0089]/value[at9023]/defining_code matches {[ac9006.1]}
+		/items[at0071]/value[at9028]/defining_code matches {[ac9008.1]}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Problem/Diagnosis qualifier">
+				description = <"Contextual or temporal qualifier for a specified problem or diagnosis.">
+			>
+			["ac9005.1"] = <
+				text = <"Resolution phase (synthesised)">
+				description = <"Phase of healing for an acute problem or diagnosis. (synthesised)">
+			>
+			["ac9006.1"] = <
+				text = <"Remission status (synthesised)">
+				description = <"Status of the remission of an incurable diagnosis. (synthesised)">
+			>
+			["ac9008.1"] = <
+				text = <"Occurrence (synthesised)">
+				description = <"Category of the occurrence for this problem or diagnosis. (synthesised)">
+			>
+		>
+	>
+	value_sets = <
+		["ac9005.1"] = <
+			id = <"ac9005.1">
+			members = <"at0084", "at0097">
+		>
+		["ac9006.1"] = <
+			id = <"ac9006.1">
+			members = <"at0090", ...>
+		>
+		["ac9008.1"] = <
+			id = <"ac9008.1">
+			members = <"at0096", ...>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-problem_diagnosis_2.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0072] occurrences matches {0} 
+			ELEMENT[at0030.1] 
+			use_archetype CLUSTER[at0046.1, openEHR-EHR-CLUSTER.t_international-problem_qualifier_2.v1] occurrences matches {0..1} 
+			ELEMENT[at0069] occurrences matches {0} 
+			allow_archetype CLUSTER[at0046] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.problem_qualifier(-[a-zA-Z0-9_]+)*\.v2\..*/}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Details about a single identified health condition, injury, disability or any other issue which impacts on the physical, mental and/or social well-being of an individual.">
+			>
+			["at0030.1"] = <
+				text = <"Date of abatement">
+				description = <"Estimated or actual date/time of resolution or remission for this problem or diagnosis, as determined by a healthcare professional.">
+			>
+			["at0046.1"] = <
+				text = <"Problem/Diagnosis qualifier">
+				description = <"Problem/Diagnosis qualifier">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_international-adhoc_9.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9040, openEHR-EHR-EVALUATION.t_international-problem_diagnosis_2.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Past History of Illnesses">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9040"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Problem/Diagnosis">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-pregnancy_summary.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.pregnancy_summary.v0.0.1-alpha
+
+definition
+	EVALUATION[at0000.1] matches {
+		/protocol[at0081]/items matches {
+			ELEMENT[at0082] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Pregnancy summary">
+				description = <"Overview or summary record of a pregnancy and outcome, including the antenatal period, labour, birth and the immediate postnatal period.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-estimated_date.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.estimated_date_delivery.v0.0.1-alpha
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0002]/items[at0006]/items matches {
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+		}
+		/data[at0002]/items[at0009]/items matches {
+			ELEMENT[at0011] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Estimated date of delivery (EDD)">
+				description = <"Estimated date of delivery for a pregnancy.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_international-adhoc_10.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9041, openEHR-EHR-EVALUATION.t_international-pregnancy_summary.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9042, openEHR-EHR-EVALUATION.t_international-estimated_date.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Pregnancy">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9041"] = <
+				text = <"Pregnancy summary">
+				description = <"Pregnancy summary">
+			>
+			["at0.9042"] = <
+				text = <"Estimated date of delivery (EDD)">
+				description = <"Estimated date of delivery (EDD)">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-tobacco_smoking.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.tobacco_smoking_summary.v2.0.2
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0043] occurrences matches {0} 
+			ELEMENT[at0015] occurrences matches {0} 
+			ELEMENT[at0080] occurrences matches {0} 
+			CLUSTER[at0029] occurrences matches {0} 
+			ELEMENT[at0016] occurrences matches {0} 
+			ELEMENT[at0093] occurrences matches {0} 
+			ELEMENT[at0094] occurrences matches {0} 
+			ELEMENT[at0074] occurrences matches {0} 
+			ELEMENT[at0019] occurrences matches {0} 
+		}
+		/protocol[at0021]/items matches {
+			ELEMENT[at0071] occurrences matches {0} 
+			ELEMENT[at0085] occurrences matches {0} 
+			ELEMENT[at0075] occurrences matches {0} 
+			ELEMENT[at0076] occurrences matches {0} 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0072] occurrences matches {0} 
+			ELEMENT[at0022] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Tobacco smoking summary">
+				description = <"Summary or persistent information about the tobacco smoking habits of an individual.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-alcohol_consumption.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.alcohol_consumption_summary.v1.1.0
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0043] occurrences matches {0} 
+			ELEMENT[at0015] occurrences matches {0} 
+			ELEMENT[at0080] occurrences matches {0} 
+			ELEMENT[at0114] occurrences matches {0} 
+			ELEMENT[at0016] occurrences matches {0} 
+			ELEMENT[at0019] occurrences matches {0} 
+		}
+		/data[at0001]/items[at0064]/items matches {
+			ELEMENT[at0052] occurrences matches {0} 
+			ELEMENT[at0112] occurrences matches {0} 
+			ELEMENT[at0081] occurrences matches {0} 
+			ELEMENT[at0013] occurrences matches {0} 
+			ELEMENT[at0082] occurrences matches {0} 
+			ELEMENT[at0030] occurrences matches {0} 
+			ELEMENT[at0097] occurrences matches {0} 
+			ELEMENT[at0113] occurrences matches {0} 
+			ELEMENT[at0110] occurrences matches {0} 
+			CLUSTER[at0029] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0014] occurrences matches {0} 
+			ELEMENT[at0087] occurrences matches {0} 
+		}
+		/protocol[at0021]/items matches {
+			ELEMENT[at0071] occurrences matches {0} 
+			ELEMENT[at0085] occurrences matches {0} 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0075] occurrences matches {0} 
+			ELEMENT[at0076] occurrences matches {0} 
+			ELEMENT[at0104] occurrences matches {0} 
+			ELEMENT[at0022] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Alcohol consumption summary">
+				description = <"Summary or persistent information about the typical alcohol consumption of an individual.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_international-adhoc_11.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9043, openEHR-EHR-EVALUATION.t_international-tobacco_smoking.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9044, openEHR-EHR-EVALUATION.t_international-alcohol_consumption.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Social History">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9043"] = <
+				text = <"Tobacco smoking summary">
+				description = <"Tobacco smoking summary">
+			>
+			["at0.9044"] = <
+				text = <"Alcohol consumption summary">
+				description = <"Alcohol consumption summary">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_international-adhoc_12.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype ACTION[at0.9045, openEHR-EHR-ACTION.care_plan.v0] occurrences matches {0..1} 
+			use_archetype INSTRUCTION[at0.9046, openEHR-EHR-INSTRUCTION.service_request.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Plan of Care">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9045"] = <
+				text = <"Care Plan">
+				description = <"Care Plan">
+			>
+			["at0.9046"] = <
+				text = <"Service request">
+				description = <"Service request">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_international-problem_qualifier_3.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.problem_qualifier.v2.1.1
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0060] occurrences matches {0} 
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0077] occurrences matches {0} 
+			ELEMENT[at0063] occurrences matches {0} 
+			ELEMENT[at0073] occurrences matches {0} 
+		}
+		/items[at0083]/value[at9021]/defining_code matches {[ac9005.1]}
+		/items[at0089]/value[at9023]/defining_code matches {[ac9006.1]}
+		/items[at0071]/value[at9028]/defining_code matches {[ac9008.1]}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Problem/Diagnosis qualifier">
+				description = <"Contextual or temporal qualifier for a specified problem or diagnosis.">
+			>
+			["ac9005.1"] = <
+				text = <"Resolution phase (synthesised)">
+				description = <"Phase of healing for an acute problem or diagnosis. (synthesised)">
+			>
+			["ac9006.1"] = <
+				text = <"Remission status (synthesised)">
+				description = <"Status of the remission of an incurable diagnosis. (synthesised)">
+			>
+			["ac9008.1"] = <
+				text = <"Occurrence (synthesised)">
+				description = <"Category of the occurrence for this problem or diagnosis. (synthesised)">
+			>
+		>
+	>
+	value_sets = <
+		["ac9005.1"] = <
+			id = <"ac9005.1">
+			members = <"at0084", "at0097">
+		>
+		["ac9006.1"] = <
+			id = <"ac9006.1">
+			members = <"at0090", ...>
+		>
+		["ac9008.1"] = <
+			id = <"ac9008.1">
+			members = <"at0096", ...>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-problem_diagnosis_3.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0072] occurrences matches {0} 
+			ELEMENT[at0030.1] 
+			use_archetype CLUSTER[at0046.1, openEHR-EHR-CLUSTER.t_international-problem_qualifier_3.v1] occurrences matches {0..1} 
+			ELEMENT[at0069] occurrences matches {0} 
+			allow_archetype CLUSTER[at0046] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.problem_qualifier(-[a-zA-Z0-9_]+)*\.v2\..*/}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Details about a single identified health condition, injury, disability or any other issue which impacts on the physical, mental and/or social well-being of an individual.">
+			>
+			["at0030.1"] = <
+				text = <"Date of abatement">
+				description = <"Estimated or actual date/time of resolution or remission for this problem or diagnosis, as determined by a healthcare professional.">
+			>
+			["at0046.1"] = <
+				text = <"Problem/Diagnosis qualifier">
+				description = <"Problem/Diagnosis qualifier">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_international-clinical_synopsis.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.clinical_synopsis.v1.0.6
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0002.1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Clinical impression">
+				description = <"Narrative summary or overview about a patient, specifically from the perspective of a healthcare provider, and with or without associated interpretations.">
+			>
+			["at0002.1"] = <
+				text = <"Impression">
+				description = <"The summary, assessment, conclusions or evaluation of the clinical findings.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_international-adhoc_13.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9047, openEHR-EHR-EVALUATION.t_international-problem_diagnosis_3.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9048, openEHR-EHR-EVALUATION.t_international-clinical_synopsis.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Functional Status">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9047"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Problem/Diagnosis">
+			>
+			["at0.9048"] = <
+				text = <"Clinical impression">
+				description = <"Clinical impression">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_international-adhoc_14.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9049, openEHR-EHR-EVALUATION.advance_care_directive.v2] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Advanced Directives">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9049"] = <
+				text = <"Advance care directive">
+				description = <"Advance care directive">
+			>
+		>
+	>
+

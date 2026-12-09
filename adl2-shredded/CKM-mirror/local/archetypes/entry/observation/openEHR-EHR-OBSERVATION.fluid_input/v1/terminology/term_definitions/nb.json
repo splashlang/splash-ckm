@@ -1,0 +1,83 @@
+{
+    "id1": {
+        "text": "Væskeinntak",
+        "description": "Mengden væske som er drukket av, eller administrert til et individ.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i en template eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "at18": {
+        "text": "Estimert",
+        "description": "Mengden væskeinntak er estimert.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Målt",
+        "description": "Mengden væskeinntak er direkte observert og målt.",
+        "adl14_code": "at0019"
+    },
+    "id29": {
+        "text": "Måleutstyr",
+        "description": "Detaljer om måleutstyret som er brukt for å måle væskeinntaket.",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "Målemetode",
+        "description": "Metoden man har brukt til å kvantifisere mengden av væske.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om væskeinntaket som ikke er registrert i andre felt.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Utstyr",
+        "description": "Typen utstyr som er brukt for å administrere væsken.",
+        "comment": "For eksempel CVK for intravenøst eller tutekopp for per oralt.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Administrasjonsvei",
+        "description": "Administrasjonsveien til væsken.",
+        "comment": "For eksempel ernæringssonde, per oralt, intravenøst eller intraossøst. Administrasjonsveien kan bli registrert manuelt eller hentet fra en applikasjon.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Mengde",
+        "description": "Mengden væske som er drukket eller administrert.",
+        "comment": "Mengden kan bli registrert manuelt eller hentet fra en applikasjon.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Navn på væsken",
+        "description": "Navn på væsken som er drukket eller administrert.",
+        "comment": "For eksempel fysiologisk saltvann, kaffe eller parenteral ernæring. Navnet på væsken kan bli registrert manuelt eller hentet fra en applikasjon.",
+        "adl14_code": "at0036"
+    },
+    "id40": {
+        "text": "Detaljer om væsken",
+        "description": "Ytterligere detaljer om væsken.",
+        "comment": "For eksempel ytterligere detaljer om væsken, som ernæringsinnhold.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at0040"
+    },
+    "at9000": {
+        "text": "* Volume (en)",
+        "description": "* Volume (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Målemetode (synthesised)",
+        "description": "Metoden man har brukt til å kvantifisere mengden av væske. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

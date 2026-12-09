@@ -1,0 +1,37 @@
+	CLUSTER[id1] matches {
+		items cardinality matches {1..*; unordered} matches {
+			ELEMENT[id3] occurrences matches {0..1} matches {
+				value matches {
+					DV_COUNT[id9000] matches {
+						magnitude matches {|>=0|}
+					}
+				}
+			}
+			allow_archetype CLUSTER[id4] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.anatomical_location(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+			allow_archetype CLUSTER[id2] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.physical_properties(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+			allow_archetype CLUSTER[id5] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.tumour_invasion(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+			allow_archetype CLUSTER[id6] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.tumour_resection_margins(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+			allow_archetype CLUSTER[id7] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.lymph_node_metastases(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+			ELEMENT[id8] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9001] 
+				}
+			}
+		}
+	}
+

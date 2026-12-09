@@ -1,0 +1,118 @@
+{
+    "id1": {
+        "text": "Pulsoksymetri",
+        "description": "Blodoksygen og beslektede målinger, målt ved pulsoksymetri eller puls-CO-oksymetri.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i en template eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id7": {
+        "text": "SpO₂",
+        "description": "Oksygenmetning i perifert blod, målt via pulsoksymetri.",
+        "comment": "SpO₂ er definert som forholdet mellom oksyhemoglobin (HbO₂) og den totale konsentrasjonen av hemoglobin (HbO₂ + deoksyhemoglobin) i perifert blod.",
+        "adl14_code": "at0006"
+    },
+    "id10": {
+        "text": "Målested",
+        "description": "Stedet for målingen.",
+        "comment": "For eksempel: Høyre pekefinger, venstre øreflipp. Koding med en terminologi foretrekkes, der det er mulig.",
+        "adl14_code": "at0009"
+    },
+    "id16": {
+        "text": "Innåndet oksygen",
+        "description": "Detaljer om mengden oksygen som var tilgjengelig for individet ved målingstidspunktet.",
+        "comment": "Antatt å være 21% oksygenkonsentrasjon, FiO₂ på 0,21, og oksygenflow på 0 l/min eller 0 ml/min.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Konfunderende faktorer",
+        "description": "Fritekstbeskrivelse av problemer eller faktorer som kan ha påvirkning på målingene.",
+        "comment": "For eksempel bevegelse, smerte, dårlig perfusjon, amming, perifer hypotermi, sedasjon.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Måleutstyr",
+        "description": "Detaljer om måleutstyret som ble brukt.",
+        "adl14_code": "at0018"
+    },
+    "id35": {
+        "text": "Belastning",
+        "description": "Detaljer om den fysiske belastningen på måletidspunktet.",
+        "adl14_code": "at0034"
+    },
+    "id37": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om målingen som ikke er dekket av andre felt.",
+        "adl14_code": "at0036"
+    },
+    "id45": {
+        "text": "SpOC",
+        "description": "Oksygeninnholdet i perifert blod, kalkulert basert på pulsoksymetri og puls-CO-oksymetri.",
+        "adl14_code": "at0044"
+    },
+    "id46": {
+        "text": "SpCO",
+        "description": "Metningen av karboksyhemoglobin i perifert blod, målt via puls-CO-oksymetri.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "SpMet",
+        "description": "Metning av methemoglobin i perifert blod, målt via puls-CO-oksymetri.",
+        "adl14_code": "at0046"
+    },
+    "id55": {
+        "text": "Kurveform",
+        "description": "En avlesning av en kurveform i forbindelse med indirekte blodgassmålinger.",
+        "adl14_code": "at0054"
+    },
+    "id59": {
+        "text": "Fortolkning",
+        "description": "Et enkelt ord, frase eller kort beskrivelse som representerer den kliniske betydningen og viktigheten av målingen.",
+        "comment": "Koding med en standardisert terminologi er å foretrekke, hvis mulig. For eksempel, normal oksygenmetning eller hypoksemi.",
+        "adl14_code": "at0058"
+    },
+    "id60": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at0059"
+    },
+    "id61": {
+        "text": "Multimedia-bilde",
+        "description": "Detaljer fra en serie oksymetrimålinger, annet enn kurveformer, uttrykt som multimediabilder eller serier av bilder. Kurveformer bør registreres i Kurveform-SLOTet.",
+        "adl14_code": "at0060"
+    },
+    "id62": {
+        "text": "Pre/postduktal",
+        "description": "Sensor-målested i forhold til ductus arteriosus hos nyfødte, for å fastsette om blodtilførselen til ekstremiteten der sensoren er festet er pre- eller postduktalt i tilfeller med persisterende ductus arteriosus.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Preduktalt",
+        "description": "Sensor-målestedet er preduktalt.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Postduktalt",
+        "description": "Sensor-målestedet er postduktalt.",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Ubestemmelig",
+        "description": "Det er ikke mulig å vurdere hvorvidt målestedet er pre- eller postduktalt.",
+        "adl14_code": "at0064"
+    },
+    "at9000": {
+        "text": "* Concentration (en)",
+        "description": "* Concentration (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Pre/postduktal (synthesised)",
+        "description": "Sensor-målested i forhold til ductus arteriosus hos nyfødte, for å fastsette om blodtilførselen til ekstremiteten der sensoren er festet er pre- eller postduktalt i tilfeller med persisterende ductus arteriosus. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

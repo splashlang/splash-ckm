@@ -1,0 +1,56 @@
+{
+    "id1": {
+        "text": "Organisation",
+        "description": "En organisatorisk entitet som består av en eller flera personer och som har ett särskilt syfte.",
+        "comment": "Exempelvis företag, institution, förening, nätverk, avdelning, samhällsgrupp, vårdgivargrupp, försäkringstagare eller försäkringsgivare, vårdteam, eller grupp som ger vård eller stöd.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Namn",
+        "description": "Namnet som en organisation är känd under.",
+        "comment": "Exempelvis Akademiska sjukhuset, Sahlgrenska universitetssjukhuset, YNWA Oslo, Karolinska universitetssjukhuset or JB Smith Lawyers.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Kontaktperson",
+        "description": "Uppgifter om en eller flera kontaktpersoner inom organisationen.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Identifierare",
+        "description": "Identifierare associerad med organisationen.",
+        "comment": "Förekomsten av identifierare är satt till 0..*, vilket innebär att mer en typ av identifierare kan användas. Observera att det finns möjlighet att använda underliggande id-komponenter som typ, utfärdare och tillståndsgivare.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Roll",
+        "description": "Organisationens relation till eller roll gentemot vårdtagaren.",
+        "comment": "Exempelvis onkolog, palliativ hemsjukvård eller informell stödorganisation.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Adress",
+        "description": "Organisationens adressuppgifter.",
+        "adl14_code": "at0005"
+    },
+    "id18": {
+        "text": "Ytterligare detaljer",
+        "description": "Ytterligare uppgifter om organisationen.",
+        "adl14_code": "at0017"
+    },
+    "id20": {
+        "text": "Kommentar",
+        "description": "Kommentarer avseende organisationen som inte beskrivs i övriga datafält.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Överordnad organisation",
+        "description": "Den större organisation som denna organisation är en del i.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Elektronisk kommunikation",
+        "description": "Ett eller flera elektroniska kommunikationssätt som organisationen använder.",
+        "adl14_code": "at0022"
+    }
+}

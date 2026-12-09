@@ -1,0 +1,91 @@
+{
+    "id1": {
+        "text": "Precaution",
+        "description": "A condition or state of the individual that is clinically significant and unique or idiosyncratic for this individual, and is considered vital information when making treatment decisions.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Condition",
+        "description": "Identification, by name, of a condition or state.",
+        "comment": "Coding of the identified 'Condition' with a terminology is desirable, where possible.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Evidence",
+        "description": "Description of the evidence identified to support the precaution.",
+        "comment": "This data element can be optionally linked to a diagnosis, test result, medication order etc via a URI (as per the Reference Model) in order to provide the rationale or evidence for the precaution assertion. Please note: as this URI link may not be accessible from a message or by receiving clinical system it is desirable that a narrative description of the evidence should also be explicitly recorded.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Last updated",
+        "description": "Date when the precaution information was last updated.",
+        "adl14_code": "at0004"
+    },
+    "id9": {
+        "text": "Comment",
+        "description": "Additional narrative about the precaution, not captured in other fields.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Review date",
+        "description": "Date when next due for review by a clinician.",
+        "comment": "In circumstances where precautions are not indefinite or life-long, use this data element to record the date/time when this precaution should be reassessed in the context of the clinical circumstances at the time.",
+        "adl14_code": "at0009"
+    },
+    "id14": {
+        "text": "Category",
+        "description": "Type of the 'Condition' identified.",
+        "comment": "This data element has been included because it is currently being captured in some clinical systems. This information could be derived when terminology codes are used to represent the condition in clinical systems, and is effectively redundant in that situation.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Status",
+        "description": "Assertion about the current state of the identified 'Precaution'.",
+        "comment": "Decision support would typically raise alerts for 'Active' and ignore a 'Resolved' or 'Refuted' precaution. Clinical systems may choose not to display Precaution entries with a 'Refuted' status in the Precaution list. However, 'Refuted' may be useful for reconciliation of the Precaution list or when communicating between systems. Some implementations may choose to make this field mandatory. 'Resolved' may be used variably across systems, depending on clinical use and context. The free text data type will allow for local variation by enabling other value sets to be applied to this data element in a template - in this situation it is recommended that values should be coded using a terminology.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Active",
+        "description": "The precaution is currently active.",
+        "adl14_code": "at0015"
+    },
+    "at18": {
+        "text": "Resolved",
+        "description": "The previously asserted precaution has been clinically reassessed and considered no longer to be an active risk.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Refuted",
+        "description": "The precaution has been clinically reassessed or has been disproved with a high level of clinical certainty by testing.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Valid period start",
+        "description": "Date/time after which the 'Condition' is regarded as active.",
+        "comment": "This data element is intended for use when a precaution is identified to start at some time in the future. For example: the commencement date for a pharmaceutical trial.",
+        "adl14_code": "at0022"
+    },
+    "id25": {
+        "text": "Valid period end",
+        "description": "Date/time after which the 'Condition' is regarded as inactive.",
+        "comment": "This data element is intended for use when a precaution is known to have a definitive end date/time in the future. For example: the cessation date for a pharmaceutical trial.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Additional details",
+        "description": "Additional structured details about the precaution.",
+        "comment": "For example: clinical evidence supporting the precaution.",
+        "adl14_code": "at0025"
+    },
+    "ac9000": {
+        "text": "Status (synthesised)",
+        "description": "Assertion about the current state of the identified 'Precaution'. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

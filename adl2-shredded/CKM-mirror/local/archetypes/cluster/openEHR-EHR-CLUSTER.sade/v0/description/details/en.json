@@ -1,0 +1,13 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record the grading of tympanic membrane pars tensa retraction based on the classification by Sade.",
+    "use": "Use to record the grading of tympanic membrane retraction, particularly by specialist physicians. \r\n\r\nDesigned to be optionally nested within the CLUSTER.exam_tympanic_membrane archetype to provide additional detail on tympanic membrane retraction, if it is useful within a given clinical scenario.\r\n\r\nThis archetype extends the Sade Classification to allow recording of 'No visible retraction' where applicable.\r\nSade Stage 5 (spontaneous perforation) is described in some documentation but is not described in the original paper and appears not to be in common usage.",
+    "keywords": [
+        "retraction",
+        "atelectasis",
+        "tympanic",
+        "membrane",
+        "drum",
+        "pars tensa"
+    ]
+}

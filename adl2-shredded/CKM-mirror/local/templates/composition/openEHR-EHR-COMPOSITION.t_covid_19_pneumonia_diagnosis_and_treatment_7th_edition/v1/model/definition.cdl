@@ -1,0 +1,10 @@
+	COMPOSITION[id1.1] matches {
+		content matches {
+			use_archetype SECTION[id0.9000, openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9001, openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_2.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9002, openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_3.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9003, openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_4.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9004, openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_5.v1] occurrences matches {0..1} 
+		}
+	}
+

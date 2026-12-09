@@ -1,0 +1,8 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record the histological grading of soft tissue sarcoma using the FNCLCC grading system.",
+    "use": "Use to record the histological grading of soft tissue sarcoma using the FNCLCC grading system.\r\n\r\nThe archetype is designed to be used in an ENTRY archetype that will provide the clinical or pathological context. For example: In the \"Specific Details\" SLOT in the EVALUATION.problem_diagnose (Problem/Diagnosis) archetype, or nested in a relevant pathology-related CLUSTER archetype which is again nested in the laboratory response archetype (OBSERVATION.laboratory_test_result). This will also allow for documentation of body site.",
+    "keywords": [
+        "sarcoma, soft tissue, tumour, cancer, neoplasia, oncology, malignancy, tumor differentiation, tumor necrosis, mitotic count, grading, grade, FNCLCC"
+    ]
+}

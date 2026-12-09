@@ -1,0 +1,52 @@
+{
+    "lifecycle_state": "in_development",
+    "original_author": {
+        "name": "Ian McNicoll",
+        "organisation": "Ocean Informatics, UK",
+        "email": "ian.mcnicoll@oceaninformatics.com",
+        "date": "2012-07-18"
+    },
+    "original_namespace": "org.openehr",
+    "original_publisher": "openEHR Foundation",
+    "other_contributors": [
+        "Silje Ljosland Bakke, Norway",
+        "Severin Kohler, Germany",
+        "Lars Fuhrmann, Germany (Editor)",
+        "Bill Aylward, openEyes Project, UK",
+        "Gustavo Bacelar-Silva, Brazil (Editor)",
+        "Stephen Chu, NeHTA, Australia",
+        "Alistair Laidlaw, Guys and St Thomas NHS Trust, UK",
+        "Heather Leslie, Ocean Informatics, Australia",
+        "Gustavo M Bacelar-Silva, Brazil",
+        "Mike Mair, Timaru Eye Clinic, New Zealand",
+        "Ian McNicoll, Ocean Informatics, United Kingdom (Editor)"
+    ],
+    "custodian_namespace": "org.openehr",
+    "custodian_organisation": "openEHR Foundation",
+    "copyright": "© openEHR Foundation",
+    "licence": "This work is licensed under the Creative Commons Attribution-ShareAlike 3.0 License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/3.0/.",
+    "ip_acknowledgements": {
+        "1": "This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org."
+    },
+    "references": {
+        "1": "Elliott DB. The good (logMAR), the bad (Snellen) and the ugly (BCVA, number of letters read) of visual acuity measurement. Ophthalmic Physiol Opt. 2016 Jul;36(4):355-8. doi: 10.1111/opo.12310. PMID: 27350181.",
+        "2": "Bach M. Visual acuity “cheat sheet” for high and low vision [Internet]. Freiburg (Germany): Michael Bach; 2017 Oct 20 [updated 2026 Jun 11; cited 2026 Jun 13]. Available from: https://michaelbach.de/sci/acuity.html",
+        "3": "Beck RW, Moke PS, Turpin AH, Ferris FL 3rd, SanGiovanni JP, Johnson CA, Birch EE, Chandler DL, Cox TA, Blair RC, Kraker RT. A computerized method of visual acuity testing: adaptation of the early treatment of diabetic retinopathy study testing protocol. Am J Ophthalmol. 2003 Feb;135(2):194-205. doi: 10.1016/s0002-9394(02)01825-1. PMID: 12566024.",
+        "4": "Early Treatment Diabetic Retinopathy Study design and baseline patient characteristics. ETDRS report number 7. Ophthalmology. 1991 May;98(5 Suppl):741-56. doi: 10.1016/s0161-6420(13)38009-9. PMID: 2062510.",
+        "5": "de Jong PTVM. A history of visual acuity testing and optotypes. Eye (Lond). 2024 Jan;38(1):13-24. doi: 10.1038/s41433-022-02180-6. Epub 2022 Aug 3. Erratum in: Eye (Lond). 2024 Jan;38(1):226. doi: 10.1038/s41433-023-02612-x. PMID: 35922542; PMCID: PMC10764321.",
+        "6": "Radner W. Toward an internationally accepted standard for reading charts. Prog Retin Eye Res. 2024 Jul;101:101262. doi: 10.1016/j.preteyeres.2024.101262. Epub 2024 Apr 2. PMID: 38574851.",
+        "7": "IHE Eye Care Domain. General Eye Evaluation (GEE) [Internet]. IHE; 2012. Available from: http://www.ihe.net/Technical_Framework/upload/IHE_EyeCare_Supp_GEE_Rev1-1_TI_2012-06-29.pdf",
+        "8": "Royal College of Ophthalmologists. Cataract National Dataset for Adults [Internet]. 2011. Available from: http://www.rcophth.ac.uk/page.asp?section=583&sectionTitle=Cataract+National+Data+Set+for+Adults",
+        "9": "Laidlaw D a. H, Tailor V, Shah N, Atamian S, Harcourt C. Validation of a computerised logMAR visual acuity measurement system (COMPlog): comparison with ETDRS and the electronic ETDRS testing algorithm in adults and amblyopic children. Br J Ophthalmol [Internet]. 2008 Feb 1 [cited 2012 Sep 26];92(2):241–4. Available from: http://bjo.bmj.com/content/92/2/241",
+        "10": "Chiang MF, Boland MV, Brewer A, Epley KD, Horton MB, Lim MC, et al. Special Requirements for Electronic Health Record Systems in Ophthalmology. Ophthalmology [Internet]. 2011 Aug [cited 2012 Sep 26];118(8):1681–7. Available from: http://www.aaojournal.org/article/S0161-6420(11)00374-5/abstract",
+        "11": "Chen DZ, Tham YC, Shen L, Chee SP. A Comparative Validation Study of Near Visual Acuity Assessment Using Different Handheld Acuity Charts. Ophthalmol Sci. 2025 Apr 8;5(5):100790. doi: 10.1016/j.xops.2025.100790. PMID: 40469897; PMCID: PMC12135357."
+    },
+    "conversion_details": {
+        "date": "2026-12-08",
+        "tool": "SPLASH amm-tools ADL 1.4 converter",
+        "source_adl_version": "1.4"
+    },
+    "other_details": {
+        "MD5-CAM-1.0.1": "6DDF574B48E4DABA41B58EF810674487"
+    }
+}

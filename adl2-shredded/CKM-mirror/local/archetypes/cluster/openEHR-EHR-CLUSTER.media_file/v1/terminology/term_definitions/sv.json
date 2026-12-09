@@ -1,0 +1,55 @@
+{
+    "id1": {
+        "text": "Mediefil",
+        "description": "En mediefil och dess metadata som förvärvats eller använts som del i en vårdprocess.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Innehåll",
+        "description": "Digitalt åskådliggörande av mediefilen.",
+        "comment": "Om filen lagras lokalt kommer det faktiska innehållet att fångas och lagras med hjälp av datatypen Multimedia. Till exempel: RTF eller PDF för ett dokument; JPG för en bild; MP4 för en video; eller WAV för en ljudfil. Fullständig lista över tillgängliga mediatyper: https://specifications.openehr.org/releases/TERM/latest/SupportTerminology.html#_media_types. Om filen lagras på en plats utanför hälsojournalen, fångas den detaljerade sökvägen till filen med URI-attributet i datatypen Multimedia. Datatypen Multimedia har många Referens Modell-attribut som filstorlek och URI till en extern källa - se https://specifications.openehr.org/releases/RM/latest/data_types.html#_dv_multimedia_class.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Innehållets namn",
+        "description": "Beskrivande namn eller titel för mediefilen.",
+        "comment": "En beskrivning av innehållet i mediefilen. Om tillgängligt, använd ett standardiserat sätt för att namnge filen. Till exempel: \"Höger hand brännskada #1\" eller \"Kardiologi video konsultation 2/5\".",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Skapad",
+        "description": "Datum och tid eller period då mediefilen skapades.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Beskrivning",
+        "description": "Beskrivning av mediefilen.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Kommentar",
+        "description": "Ytterligare redogörelse om mediefilen som inte beskrivits i andra fält.",
+        "adl14_code": "at0007"
+    },
+    "id11": {
+        "text": "Identifierare",
+        "description": "Unikt ID för mediefilen.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Källutrustning",
+        "description": "Detaljer om den utrustning som användes för att skapa mediefilen.",
+        "comment": "Till exempel: kameran som användes för att ta en bild.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Skapare",
+        "description": "Detaljer om den individ eller organisation som skapade mediefilen.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Ytterligare detaljer",
+        "description": "Ytterligare strukturerade detaljer om mediefilen.",
+        "adl14_code": "at0013"
+    }
+}

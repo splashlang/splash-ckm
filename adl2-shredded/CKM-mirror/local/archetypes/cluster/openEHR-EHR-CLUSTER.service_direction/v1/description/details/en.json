@@ -1,0 +1,14 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record structured details of a complex direction for an ordered or requested service.",
+    "use": "Use to record structured details of a single, complex direction for an ordered or requested service. \r\n\r\nThis archetype has been designed to be nested within the 'Complex timing' SLOT in the INSTRUCTION.service_request archetype, but may be used within other clinically relevant archetypes, as required. Multiple instances of this archetype may be required to represent a complex order for services, especially ones with changing frequency or patterns of delivery over time.\r\n\r\nEach service direction provides detailed guidance about one or more sequential activities, each comprising an amount and an intradaily timing, together with an overall direction duration and details of any repetitive pattern outside a single day. Each activity pair allows for a complex intradaily pattern to be described, such as 2 hours of nursing assistance in the morning and one hour in the evening.\r\n\r\nEach service direction may apply for a fixed duration of time, or fixed number of services, which is specified using the 'Total amount' data element.\r\n\r\nThe total amount for the entire service request, is recorded in the INSTRUCTION.service_request.\r\n\r\nFor example: \r\n- 'Home nursing assistance for 2 hours in the morning and 1 hour in the evening for a period of 6 weeks, followed by 1 hour in the morning only for a further 6 weeks';\r\n- 'Dialysis blood test package to be carried out: The second Wednesday of the month in January, March, May, July, September and November';\r\n- 'INR daily for one week, weekly for one month, monthly for six months'; or\r\n- 'Vital signs observations every hour for four hours, then every two hours for 12 hours'.\r\n\r\nThe CLUSTER can be renamed in template or at run-time to represent a specific service direction such as 'First four hours after surgery'.",
+    "misuse": "Not to be used to record information about any request or order where a dosage is required, for example medication or transfusion orders. Use the CLUSTER.therapeutic_direction for these purposes.",
+    "keywords": [
+        "request",
+        "service",
+        "procedure",
+        "examination",
+        "treatment",
+        "timing"
+    ]
+}

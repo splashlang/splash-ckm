@@ -1,0 +1,78 @@
+{
+    "id1": {
+        "text": "Anatomical pathology examination",
+        "description": "Findings and interpretation of an anatomical pathology examination performed on tissues and body fluids.",
+        "adl14_code": "at0000"
+    },
+    "id6": {
+        "text": "Anatomical pathology finding",
+        "description": "Details of an individual anatomical pathology finding, often related to a specific anatomical location or specimen.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Tissue available",
+        "description": "True if the tissue is available for examination.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Finding description",
+        "description": "A narrative description of the anatomical pathology finding.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Structured findings",
+        "description": "Detailed structured findings.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Pathology interpretation",
+        "description": "Single word, phrase of brief description representing the interpretation of the anatomical pathology finding. A coded term is preferred.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Examination description",
+        "description": "A narrative description of the entire anatomical pathology examination.",
+        "adl14_code": "at0011"
+    },
+    "id18": {
+        "text": "Specimen container ID",
+        "description": "Reference ID, URI or text for a specimen container related to this finding.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Specimen container ID",
+        "description": "Reference ID, URI or text for a specimen containera related to this finding.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Examination type",
+        "description": "Identification of the type of anatomical pathology examination performed.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Macroscopic examination",
+        "description": "Findings recorded on examination of a gross specimen.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Microscopic examination",
+        "description": "Findings recorded after microsopic examination.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Multimedia representation",
+        "description": "Digital image, video or diagram representing the examination.",
+        "comment": "Multiple formats are allowed but they should represent equivalent clinical content.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Finding label",
+        "description": "A text label for the specific finding.",
+        "adl14_code": "at0023"
+    },
+    "ac9000": {
+        "text": "Examination type (synthesised)",
+        "description": "Identification of the type of anatomical pathology examination performed. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

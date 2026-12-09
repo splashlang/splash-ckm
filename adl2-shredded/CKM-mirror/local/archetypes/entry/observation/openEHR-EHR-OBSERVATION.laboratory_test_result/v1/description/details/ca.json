@@ -1,0 +1,28 @@
+{
+    "language": "[ISO_639-1::ca]",
+    "purpose": "Registrar el resultat, incloses les conclusions i la interpretació del laboratori, d'una investigació realitzada amb mostres recollides o relacionades amb un individu.",
+    "use": "S'utilitza per registrar el resultat, incloses les troballes i la interpretació del laboratori, d'una investigació realitzada en mostres recol·lectades d'un individu o relacionades amb aquest individu. Això normalment es fa en un laboratori, però es pot fer en altres entorns, com ara el lloc d'atenció.\r\n\r\nAquest arquetip pretén cobrir el resultat d'una única investigació ordenada on les mostres es recullen com un únic procediment i pot incloure múltiples resultats d'analits o altres components. Exemples d'això podrien incloure un \"compte sanguini complet\", que donaria un resultat d'anàlit separat per al recompte de cada tipus de cèl·lula sanguínia, o una \"biòpsia renal no neoplàsica\", que donaria resultats mitjançant microscòpia, immunohistoquímica i microscòpia electrònica.\r\n\r\nAquest arquetip ha estat dissenyat per ser un esborrany que generalment s'anirà ampliant amb arquetips CLUSTER per permetre el registre apropiat de patrons de resultats de proves de laboratori específics. Això inclou, entre d'altres, proves de bioquímica, hematologia, immunologia i serveis de transfusió, etc. i patrons específics per als requisits únics de microbiologia i anatomia patològica. Si les proves o les investigacions sol·licitades no estan englobades en cap grup, cada resultat de la prova normalment es representaria utilitzant instàncies separades d'aquest arquetip. No obstant això, hi ha una variació considerable a la pràctica real d'informes/missatgeria i aquest arquetip/arquetips relacionats estan dissenyats per manejar aquesta variació.\r\n\r\nAquest arquetip admet múltiples enfocaments per al registre de mostres, cosa que reflecteix la pràctica actual que varia enormement. El resultat d‟una prova de laboratori té un alt grau d‟alineació amb un recurs d‟Informe de diagnòstic HL7 FHIR.\r\n\r\nEs preveu que una o més instàncies d'aquest arquetip o família d'arquetips s'enviaran de tornada al metge sol·licitant dins d'un document d'informe de laboratori que comprengui l'arquetip COMPOSITION.report_result, o similar, i altres arquetips ENTRY rellevants.\r\n\r\nEl registre de factors de confusió pot ser inconsistent, depenent sovint del laboratori analitzador i de la informació clínica enviada pel sol·licitant. A la secció Estat de l'arquetip hi ha un element de dades simple de 'Factors de confusió', que és opcional i es pot repetir com una forma de registrar una varietat de factors simples que s'han de fer explícits, ja que poden influir en la interpretació dels resultats . Si els factors de confusió són més complexos, pot ser apropiat crear un arquetip de tipus CLUSTER local/compartit, que es pugui niar al SLOT 'Detalls dels factors de confusió'.\r\nNota 1: Les condicions prèvies conegudes o requerides, com \"dejuni\" o \"Dia 1 del cicle menstrual\", s'han d'informar a l'element de dades \"Condicions de mostreig\" a l'arquetip CLUSTER.specimen, niat dins d'aquest arquetip OBSERVATION.\r\nNota 2: Els problemes coneguts amb la recol·lecció o manipulació de mostres, com ara \"mostra hemolitzada\" o \"ús prolongat de torniquet\", s'han d'informar a \"Qualitat de la mostra\" a l'arquetip CLUSTER.specimen, niat dins d'aquest arquetip OBSERVATION.\r\n\r\nQuan el laboratori realitza \"proves de reflexos\", aquestes es poden manejar segons la guia US/FHIR (consulteu https://www.hl7.org/fhir/2015may/uslabreport-guide.html) o una altra política local. Per exemple, un dels següents...\r\n1. Registreu els resultats de la prova reflex addicional 'Resultats de la prova' dins del mateix 'openEHR-EHR-OBSERVATION.laboratory_test_result'\r\n2. Registreu els resultats de la prova reflex, com ara 'Resultats de la prova', dins d'un nou 'openEHR-EHR-OBSERVATION.laboratory_test_result' però consulteu la sol·licitud de prova de laboratori original a través de 'Detalls de la sol·licitud de prova'.\r\n3. Registreu els resultats de la prova reflex, com ara 'Resultats de la prova' dins d'un nou 'openEHR-EHR-OBSERVATION.laboratory_test_result' però feu referència a una nova sol·licitud de prova de laboratori, així com a la sol·licitud de prova de laboratori original a través de 'Detalls de la sol·licitud de prova'.",
+    "misuse": "No s'ha d'utilitzar per registrar una autòpsia o informe forense, encara que les proves d'algunes mostres que es prenen en aquestes situacions es poden representar utilitzant aquest arquetip. En aquests casos, caldrà arquetips addicionals o especialitzats per representar les dades.\r\n\r\nAquest arquetip és adequat per a la representació de resultats generals de proves de laboratori, però no pretén abastar informes sinòptics complets. En aquests casos, caldrà arquetips especialitzats addicionals per representar les dades.",
+    "keywords": [
+        "laboratori",
+        "patologia",
+        "bioquímica",
+        "hematologia",
+        "microbiologia",
+        "immunologia",
+        "anatòmic",
+        "químic",
+        "clínic",
+        "immunopatologia",
+        "citologia",
+        "histopatologia",
+        "prova",
+        "biòpsia",
+        "mostra",
+        "forense",
+        "genètic",
+        "medicina de laboratori",
+        "resultats",
+        "anàlisi"
+    ]
+}

@@ -1,0 +1,106 @@
+{
+    "id1": {
+        "text": "Inspektion av kroppsvätska",
+        "description": "Fynd som observerats vid makroskopisk undersökning av en extracellulär kroppsvätska.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Namn på kroppsvätskan",
+        "description": "Namnet på den kroppsvätska som undersöks.",
+        "comment": "Kodning av \"Kroppsvätska\" till en terminologi är att föredra i de fall det är möjligt.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Beskrivning",
+        "description": "Beskrivning om kroppsvätskan.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Specifika fynd",
+        "description": "Ytterligare strukturerade uppgifter om kroppsvätskan.",
+        "comment": "Exempelvis kan specifika CLUSTER-arketyper användas för att registrera detaljerade uppgifter om vissa typer av kroppsvätskor, såsom klara vätskor. Ytterligare CLUSTER-arketyper kan användas för att beskriva olika komponenter i en kroppsvätska, exempelvis en blandning av blod och mekonium efter förlossning.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Multimediarepresentation",
+        "description": "Digital bild, video eller diagram som visar fynd från undersökningen.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Klinisk tolkning",
+        "description": "Enstaka ord, fras eller kort beskrivning som anger undersökningsfyndens kliniska innebörd och relevans.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Kommentar",
+        "description": "Kommentarer avseende fynd från undersökningen som inte beskrivs i övriga datafält.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Undersökning ej utförd",
+        "description": "Uppgifter för att explicit registrera att denna undersökning inte har utförts.",
+        "adl14_code": "at0008"
+    },
+    "id18": {
+        "text": "Lukt",
+        "description": "Kroppsvätskans lukt.",
+        "comment": "Avsikten med detta datafält är att registrera en beskrivning av lukten eller, i en template, koda den med hjälp av en lämplig värdeuppsättning.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Färg",
+        "description": "Färgen på kroppsvätskan.",
+        "comment": "Avsikten med detta datafält är att registrera en beskrivning av färgen eller, i en template, välja en eller flera koder från en värdeuppsättning som är lämplig för kroppsvätskan.",
+        "adl14_code": "at0018"
+    },
+    "id22": {
+        "text": "Blodkoagel",
+        "description": "Förekomst av blodkoagel i eller i anslutning till kroppsvätskan.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Blod",
+        "description": "Kvalitativ bedömning av mängden blod som observerats i kroppsvätskan.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Frånvarande",
+        "description": "Inget blod har observerats i kroppsvätskan.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Liten",
+        "description": "En liten mängd blod har observerats.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Måttlig",
+        "description": "En måttlig mängd blod har observerats.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Stor",
+        "description": "En stor mängd blod har observerats.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Förekommer",
+        "description": "Blodkoagel förekommer.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Förekommer inte",
+        "description": "Blodkoagel förekommer inte.",
+        "adl14_code": "at0028"
+    },
+    "ac9000": {
+        "text": "Blod (synthesised)",
+        "description": "Kvalitativ bedömning av mängden blod som observerats i kroppsvätskan. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Blodkoagel (synthesised)",
+        "description": "Förekomst av blodkoagel i eller i anslutning till kroppsvätskan. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "id1": {
+        "text": "Temperature",
+        "description": "A measurement of temperature of a specified object.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Temperature",
+        "description": "The measured temperature of the object.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Object",
+        "description": "Identify the object for which the temperature is being measured.",
+        "adl14_code": "at0006"
+    },
+    "id10": {
+        "text": "Device",
+        "description": "Details of the device used to measure the temperature.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or equivalents.",
+        "adl14_code": "at0010"
+    }
+}

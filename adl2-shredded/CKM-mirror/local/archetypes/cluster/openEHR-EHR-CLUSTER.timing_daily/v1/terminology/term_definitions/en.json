@@ -1,0 +1,92 @@
+{
+    "id1": {
+        "text": "Timing - daily",
+        "description": "Structured information about the intended timing of a therapeutic or diagnostic activity within any 24 hour period.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Frequency",
+        "description": "The frequency as number of times per time period that the activity is to take place.",
+        "comment": "For example: \"4 times per day\" or \"3 to 4 times per hour\".",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Specific time",
+        "description": "A specific time or interval of time when the activity should occur.",
+        "comment": "For example: \"08:00\" or \"15:00-16:00\".",
+        "adl14_code": "at0004"
+    },
+    "id15": {
+        "text": "Interval",
+        "description": "The time interval or minimum and maximum range of an interval between each scheduled activity.",
+        "comment": "For example: \"Every 4 hours\" or \"Every 4 to 6 hours\".",
+        "adl14_code": "at0014"
+    },
+    "id24": {
+        "text": "Exact timing critical?",
+        "description": "Is exact timing of the activity critical to effectiveness, or patient safety or wellbeing?",
+        "comment": "For example when administering antiparkinson medications.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "As required",
+        "description": "Record as True if the activity should only occur when the \"'As required' criterion\" is met.",
+        "comment": "Termed 'PRN' (\"pro re nata\", latin: \"as the situation arises\") or 'PN' (\"per necessare\", latin: \"when required\") in some cultures.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "'As required' criterion",
+        "description": "The condition which triggers an 'As required' activity.",
+        "comment": "For example: \"for pain\".",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Event name",
+        "description": "The name of the event that triggers the activity to take place.",
+        "comment": "For example: \"Before each meal\", \"at bedtime\", \"in the morning\". It is understood that these event names may not equate to the same exact times in different cultures. Coding with a terminology, for example HL7 FHIR Named events, is recommended where appropriate.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Timing description",
+        "description": "Text description of the daily timing. This element is intended to allow implementers to use the structures for different timings without necessarily specifying the timings in a structured way.",
+        "comment": "For example: \"Take morning and evening\".",
+        "adl14_code": "at0027"
+    },
+    "id36": {
+        "text": "On / off cycle",
+        "description": "A cycle of activity where an on-off pattern is required.",
+        "comment": "For example: \"Apply an ice pack on for 20 minutes, off for an hour, repeat\".",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "On",
+        "description": "The period of time for which the activity should take place.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Off",
+        "description": "The period of time for which the activity should NOT take place.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Repetitions",
+        "description": "The number of repetitions of the on/off cycle.",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Specific event",
+        "description": "A specific, named time event that the activity should occur in relation to.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Time offset",
+        "description": "The period of time before or after the named event when the activity should take place. Negative durations can be used to signify that the activity should take place before the event.",
+        "comment": "For example: '30 minutes after meal = meal + 30 minutes', '2 hours before bedtime = bedtime -2 hours'.",
+        "adl14_code": "at0040"
+    },
+    "at9000": {
+        "text": "Frequency",
+        "description": "Frequency",
+        "adl14_code": "at9000"
+    }
+}

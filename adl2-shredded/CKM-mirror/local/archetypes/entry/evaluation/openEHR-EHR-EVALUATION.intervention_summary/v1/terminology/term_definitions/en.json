@@ -1,0 +1,159 @@
+{
+    "id1": {
+        "text": "Intervention summary",
+        "description": "A summary about a therapeutic activity intended to prevent, diagnose, treat, or manage health conditions, support mental or physical well-being, or address social and environmental factors that influence health outcomes.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Intervention name",
+        "description": "The name of the intervention.",
+        "comment": "For example: 'Radiotherapy', 'Smoking cessation brief intervention' or 'Appendectomy'. Coding with an external terminology is preferred, where possible.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Stop date",
+        "description": "The date/time when the identified intervention was completed, or stopped prior to the completion.",
+        "comment": "For example the date when the last in a series of chemotherapy infusions was administered.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Delivery outcome",
+        "description": "The outcome of the intervention based on whether it was delivered as originally intended.",
+        "comment": "This element should only be used when the intervention has ended. \"As originally intended\" as mentioned in the description of this element may range from the unstated intent of a single clinician responding to an acute situation, to a formal and evidence-based clinical protocol or pathway.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Reason for delivery outcome",
+        "description": "Description of the reason for the delivery outcome.",
+        "comment": "Coding with an external terminology is preferred, where possible.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Therapeutic outcome",
+        "description": "The outcome of the intervention based on its therapeutic effectiveness.",
+        "comment": "For example: successful, failed, indeterminate. \r\nCoding with an external terminology is preferred, where possible.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Date of last interaction",
+        "description": "Date of the most recent contact between the individual and a healthcare provider or service, whether clinical or non-clinical, including formal encounters, consultations, outreach, or other forms of communication.",
+        "adl14_code": "at0010"
+    },
+    "id17": {
+        "text": "Comment",
+        "description": "Narrative description about the intervention, not captured in other fields.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Last updated",
+        "description": "The date this intervention summary was last updated.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Additional details",
+        "description": "Additional structured details about the intervention.",
+        "comment": "For example: drug resistance profile; clinical evidence.",
+        "adl14_code": "at0019"
+    },
+    "at21": {
+        "text": "Delivered as intended",
+        "description": "The intervention was delivered in full and as originally intended.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Delivered with deviations",
+        "description": "The intervention was delivered in full, but not as originally intended.",
+        "adl14_code": "at0022"
+    },
+    "id28": {
+        "text": "Reason for therapeutic outcome",
+        "description": "Description of the reason for the therapeutic outcome.",
+        "comment": "For example: 'Drug resistance', 'Tumour responded to treatment' and 'Tumour did not respond to treatment'.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Description",
+        "description": "Narrative description about the intervention.",
+        "adl14_code": "at0028"
+    },
+    "id33": {
+        "text": "Start date",
+        "description": "The date/time when the identified intervention first commenced.",
+        "comment": "For example the date when the first in a series of chemotherapy infusions started.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Clinical indication",
+        "description": "The symptom, sign, problem or diagnosis that necessitates the intervention.",
+        "comment": "Coding of the 'Clinical indication' with an external terminology is recommended, if available. This data element has multiple occurrences to allow the recording of more than one clinical indication per intervention.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Intent",
+        "description": "Description of the intent for the intervention.",
+        "comment": "For example preventive, diagnostic, curative or palliative intent. Coding of the 'Intent\" with an external terminology is recommended, if available. This data element has multiple occurrences to allow the recording of more than one intent.",
+        "adl14_code": "at0034"
+    },
+    "id52": {
+        "text": "Therapeutic sequence",
+        "description": "The position of this 'Intervention' within a sequence defined by a broader treatment protocol.",
+        "comment": "For example: First-line, second-line, or rescue/salvage treatments.",
+        "adl14_code": "at0051"
+    },
+    "id55": {
+        "text": "Clinical protocol",
+        "description": "Identification of the clinical protocol, guideline, or authoritative reference that supports or justifies the intervention.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Therapeutic role",
+        "description": "The clinical purpose of an intervention within the context of a broader treatment protocol, specifying its intended timing or function in relation to the overall therapeutic strategy.",
+        "comment": "For example main treatment, neoadjuvant, concomitant, adjuvant, preoperative or postoperative, acute, continuation, maintenance.",
+        "adl14_code": "at0055"
+    },
+    "id58": {
+        "text": "Intervention ID",
+        "description": "Identification of the intervention.",
+        "comment": "The identifier assigned to the intervention by the clinical system requesting or performing the intervention. This can be from the local EHR in a INSTRUCTION or ACTION archetype, or from an external requester or health service provider.",
+        "adl14_code": "at0057"
+    },
+    "id59": {
+        "text": "Intervention type",
+        "description": "A more specific method or process for delivering the intervention identified in ‘Intervention name’.",
+        "comment": "For example ‘Brachytherapy’, ‘Motivational interviewing technique’ or ‘Laparoscopic’.",
+        "adl14_code": "at0058"
+    },
+    "id60": {
+        "text": "Intervention category",
+        "description": "An overarching grouping for the intervention identified in 'Intervention name'.",
+        "comment": "For example 'Cancer treatment', 'Psychosocial' or ‘Surgical'.",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Unknown",
+        "description": "It is unknown whether the intervention was delivered as originally intended.",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Partially delivered",
+        "description": "The intervention was commenced, but not all parts were delivered as originally intended.",
+        "adl14_code": "at0061"
+    },
+    "id63": {
+        "text": "Impact",
+        "description": "Assessment of the impact of a procedure or its outcome for a specific patient.",
+        "comment": "The same procedure, with the same severity or outcome, can have a different impact on each patient. This relevance factor involves adjusting the overall impact of that procedure or outcome according to the patient's characteristics.\r\n\r\nFor example: Two patients have undergone the same procedure with the same outcome: osteosynthesis repair of the fifth finger of their non-dominant hand.\r\n\r\nOne is a gardener or construction worker; the other, a pianist.\r\n\r\nThe impact of that procedure on the pianist is GREATER (longer sick leave, need for full functional rehabilitation to adapt to the high fine motor demands of work).\r\n\r\nThis element is intended to allow for multiple types of impact, including but not limited to: clinical treatment, home functioning, or work life.",
+        "adl14_code": "at0062"
+    },
+    "ac9000": {
+        "text": "Delivery outcome (synthesised)",
+        "description": "The outcome of the intervention based on whether it was delivered as originally intended. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

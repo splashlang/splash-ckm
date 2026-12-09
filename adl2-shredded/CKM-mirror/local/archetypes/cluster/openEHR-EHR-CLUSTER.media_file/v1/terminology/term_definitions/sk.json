@@ -1,0 +1,55 @@
+{
+    "id1": {
+        "text": "Mediálny súbor",
+        "description": "Mediálny súbor, ktorý sa získava alebo používa ako súčasť procesu zdravotnej starostlivosti, a súvisiace metadáta",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Obsah",
+        "description": "Digitálna reprezentácia mediálneho súboru.",
+        "comment": "*If the file is stored locally, the actual content will be captured and stored using the Multimedia data type. For example: RTF or PDF for a document; JPG for an image; MP4 for a video; or WAV for an audio file. Full list of available media types: https://specifications.openehr.org/releases/TERM/latest/SupportTerminology.html#_media_types.  If the file is stored at a location outside of the health record, the detailed path to the file is captured using the URI attribute in the Multimedia data type. The Multimedia data type has many RM attributes such as the size of file and URI to an external source - see https://specifications.openehr.org/releases/RM/latest/data_types.html#_dv_multimedia_class. (en)",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Názov obsahu",
+        "description": "Popisný názov alebo názov pre mediálny súbor.",
+        "comment": "Popis obsahu mediálneho súboru. Použite dohodnutú štandardizovanú konvenciu pomenovania, ak je k dispozícii. Napríklad: „Popálenina pravej ruky č. 1“ alebo „Kardiologická videokonzultácia 2. mája“.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Vytvorený",
+        "description": "Dátum/čas, čiastočný dátum alebo obdobie, kedy bol mediálny súbor vygenerovaný alebo vytvorený.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Popis",
+        "description": "Naratívny popis o mediálnom súbore.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Poznámky",
+        "description": "Dodatočné poznámky o mediálnom súbore nezachytené v iných poliach.",
+        "adl14_code": "at0007"
+    },
+    "id11": {
+        "text": "Identifikátor",
+        "description": "Jedinečný identifikátor pre mediálny súbor.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Zdrojový prístroj",
+        "description": "Podrobnosti o prístroji použitom na generovanie alebo vytvorenie mediálneho súboru.",
+        "comment": "Napríklad: fotoaparát použitý zachytenie snímky.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Tvorca",
+        "description": "Podrobnosti o jednotlivcovi alebo organizácii, ktorá vygenerovala alebo vytvorila mediálny súbor.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Ďalšie detaily",
+        "description": "Ďalšie štruktúrované detaily o mediálnom súbore.",
+        "adl14_code": "at0013"
+    }
+}

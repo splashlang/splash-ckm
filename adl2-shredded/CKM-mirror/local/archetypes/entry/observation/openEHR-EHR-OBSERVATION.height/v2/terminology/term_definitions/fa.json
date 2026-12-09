@@ -1,0 +1,69 @@
+{
+    "id1": {
+        "text": "قد و یا طول",
+        "description": "قد یا طول بدن از نوک سر تا کف پا اندازه گیری می شود.بلندی در حالت ایستاده و طول بدن فرد در حالت خوابیده اندازه گیری می شود ",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "قد و یا طول",
+        "description": "طول فرد از نوک سر تا کف پا ",
+        "adl14_code": "at0004"
+    },
+    "id12": {
+        "text": "تجهیز",
+        "description": "توصیف تجهیز استفاده شده برای اندازه گیری قد یا طول فرد",
+        "adl14_code": "at0011"
+    },
+    "id15": {
+        "text": "موقعیت",
+        "description": "وضعیت فرد در حال اندازه گیری",
+        "adl14_code": "at0014"
+    },
+    "at16": {
+        "text": "ایستاده",
+        "description": "قد بصورت ایستاده بر هر دو پا، پاشنه  ها کنار هم ، باسن و پاشنه ها در راستای خط عمودی پشت  با توزیع وزن مساوی اندازه گیری می شود",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "*Comment(en)",
+        "description": "*Additional narrative about the measurement, not captured in other fields.(en)",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "*Confounding factors(en)",
+        "description": "*Narrative description of any issues or factors that may impact on the measurement. (en)",
+        "comment": "*For example: noting of amputation.(en)",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "خوابیده",
+        "description": "  طول در حالت کاملا کشیده و طاقباز با لگن صاف، ساق های کشیده و پاهای جمع شده از مچ پا اندازه گیری می شود",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "*Birth(en)",
+        "description": "*Usually the first length measurement, recorded soon after birth. This event will only be used once per health record\r\n.(en)",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms.(en)",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)",
+        "adl14_code": "at0022"
+    },
+    "at9000": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "موقعیت (synthesised)",
+        "description": "وضعیت فرد در حال اندازه گیری (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

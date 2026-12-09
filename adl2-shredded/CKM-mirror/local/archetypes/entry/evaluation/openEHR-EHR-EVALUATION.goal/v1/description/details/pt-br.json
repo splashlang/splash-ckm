@@ -1,0 +1,11 @@
+{
+    "language": "[ISO_639-1::pt-br]",
+    "purpose": "Para gravar detalhes sobre um objetico de saúde e as metas e prazos associados.",
+    "use": "Use para gravar uma meta relacionada à saúde, bem como um ou mais alvos específicos e mensuráveis que irão apoiar a avaliação do sucesso ou permitir o registro de dificuldades em atingir o alvo.\r\n\r\nEste arquétipo é destinado ao uso como um componente de um plano de cuidados, COMPOSITION.care_plan e vai ser versionado ao longo do tempo, como todas as alterações são feitas. Por exemplo, se uma nova meta é adicionada a um plano de cuidados, ou a qualquer outra alteração feita, os dados serão adicionados/atualizados e o plano de cuidados salvo como uma nova versão. Ele pode ser usado em qualquer outro arquétipo COMPOSITION ou SEÇTION, quando clinicamente relevante.",
+    "keywords": [
+        "objetivo",
+        "alvo",
+        "plano",
+        "resultado"
+    ]
+}

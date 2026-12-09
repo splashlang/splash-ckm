@@ -1,0 +1,83 @@
+{
+    "id1": {
+        "text": "Pes corporal",
+        "description": "Mesura del pes corporal d'un pacient.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Qualsevol esdeveniment",
+        "description": "Esdeveniment predeterminat i no especificat d’un moment donat específic o interval que es pot definir explícitament en una plantilla o en temps d’execució.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Pes",
+        "description": "Pes del pacient.",
+        "adl14_code": "at0004"
+    },
+    "id10": {
+        "text": "Vestimenta",
+        "description": "Descripció de la vestimenta del pacient al moment de la mesura del pes corporal.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Totalment vestit/da, incloent calçat",
+        "description": "La indumentària, incloent-hi calçat, que pot incrementar significativament el pes.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Indumentària lleugera/Roba interior",
+        "description": "Vestimenta que no incrementa significativament el pes.",
+        "adl14_code": "at0011"
+    },
+    "at13": {
+        "text": "Nu/a",
+        "description": "Sense roba.",
+        "adl14_code": "at0013"
+    },
+    "at17": {
+        "text": "Bolquers",
+        "description": "Únicament amb bolquers, la qual cosa pot incrementar significativament el pes.",
+        "adl14_code": "at0017"
+    },
+    "id21": {
+        "text": "Dispositiu",
+        "description": "Detalls sobre el dispositiu de pesatge.",
+        "adl14_code": "at0020"
+    },
+    "id25": {
+        "text": "Observacions",
+        "description": "Informació addicional sobre la mesura del Pes corporal, no recollida en altres caselles.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Factors de confusió",
+        "description": "Registrar qualsevol problema o factor que pugui afectar la mesura del pes corporal; per exemple, en el cicle menstrual, moviment intestinal recent o registre d'una amputació.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Naixement",
+        "description": "Generalment, la primera mesura de pes corporal, presa poc després del naixement. Aquest esdeveniment només es farà servir una vegada per registre mèdic.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Extensió",
+        "description": "Informació addicional necessària per a recollir el contingut local o per alinear-se amb altres models/formalismes de referència.",
+        "comment": "Per exemple: requisits locals d'informació o metadades addicionals per alinear-se amb equivalents de FHIR o CIMI.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Totalment vestit/da, sense calçat",
+        "description": "La vestimenta, sense calçat, que pot incrementar significativament el pes.",
+        "adl14_code": "at0028"
+    },
+    "at9000": {
+        "text": "* Mass (en)",
+        "description": "* Mass (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Vestimenta (synthesised)",
+        "description": "Descripció de la vestimenta del pacient al moment de la mesura del pes corporal. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

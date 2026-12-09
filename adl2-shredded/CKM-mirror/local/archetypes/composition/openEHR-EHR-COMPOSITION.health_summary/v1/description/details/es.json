@@ -1,0 +1,12 @@
+{
+    "language": "[ISO_639-1::es]",
+    "purpose": "Para registrar un resumen de información de salud sobre un individuo, que representa un subconjunto de su registro de salud en un momento de tiempo específico.",
+    "use": "Usar como un contenedor genérico para registrar un resumen o revisión de la salud y/o bienestar de un paciente como una instantánea de su salud en un punto especificado en el tiempo.\r\n\r\nEl autor de un resumen de salud es normalmente un profesional clínico familiar con todos los aspectos relevantes de la salud del individuo que compone el contenido del informe.\r\n\r\nEl alcance de un resumen de salud puede variar en diferentes contextos, extendiéndose desde una revisión de todos los aspectos claves de la salud y/o bienestar del individuo a un resumen de la información focalizada en un aspecto en concreto de la salud del individuo.\r\n\r\nLos destinatarios de un resumen de salud variarán de acuerdo con el propósito principal del resumen, y puede incluir:\r\n- cualquier proveedor de salud futuro del paciente;\r\n- personal clínico que no tengan conocimiento personal del individuo pero tengan que proveer cuidados de salud al mismo, como pueden ser cuidados de urgencias o cuando el individuo se encuentra de viaje:\r\n- personal clínico que gestione solamente aspectos específicos de la salud del individuo, tal como diabetes o embarazos;\r\n- los propios individuos.\r\n\r\nLas secciones y contenidos principales se han dejado deliberadamente sin restringir. Esto permitirá popularlos con cualquier número de arquetipos Sección (SECTION) o Entrada (ENTRY) apropiados para el propósito clínico dentro de una plantilla.\r\n\r\nIncluso si el contenido clínico no se ha restringido, este arquetipo soporta consultas sencillas para obtener todos los resúmenes de salud que puedan estar contenidos dentro de un registro de salud",
+    "misuse": "No debe ser usado para registrar detalles sobre una única consulta, procedimiento, prueba o evaluación clínica, etc.",
+    "keywords": [
+        "resumen",
+        "sinopsis",
+        "revisión",
+        "estatus"
+    ]
+}

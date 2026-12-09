@@ -1,0 +1,199 @@
+{
+    "id1": {
+        "text": "Anatomisk lokalisation",
+        "description": "Ett fysiskt ställe på eller i människokroppen.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Kroppslokalisation",
+        "description": "Identifiering av enskilt fysiskt ställe på eller i människokroppen.",
+        "comment": "Detta är det enda obligatoriska datafältet i arketypen och ska användas som det primära fältet för att registrera en anatomisk lokalisation med ett vedertaget namn. Det rekommenderas starkt att ”Kroppslokalisation” registreras så anatomiskt specifikt som möjligt. Exempelvis bör ”övre ögonlock” registreras i stället för ”ögonlock” med ”övre” som bestämning, och ”femte revbenet” i stället för ”revben” med en numerisk bestämning. Använd övriga datafält för sidangivelse, aspekt, region och anatomisk linje för att ange ytterligare detaljer.\r\n\r\nDetta datafält bör om möjligt kodas med en terminologi som kan användas för att trigga beslutsstöd. En lämplig termuppsättning kan bestå av enskilda begrepp eller en lista med förkoordinerade termer. Fritext bör endast användas om det inte finns någon lämplig terminologi tillgänglig.\r\n\r\nOm ”Kroppslokalisation” redan anges i en arketyp där denna arketyp för anatomisk lokalisation är nästlad kan detta datafält vara överflödigt. Det kan dock vara lämpligt att även registrera ”Kroppslokalisation” i denna arketyp för att möjliggöra semantiska sökningar baserade på denna arketyp, i stället för på den arketyp där den är nästlad.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Lateralitiet",
+        "description": "Den sidan av kroppen där det identifierade kroppstället är lokaliserad. \r\n",
+        "comment": "Om ”Kroppslokalisation” innehåller en förkoordinerad term som redan anger sida kan detta datafält vara överflödigt. Om fynden behöver dokumenteras för en kroppslokalisation på både vänster och höger sida av kroppen, eller på båda sidor av en parig struktur eller region, ska ”Höger och vänter” endast användas när samma anatomiska struktur är berörd på båda sidor och sidospecifika uppgifter inte behöver anges. Om fynden skiljer sig väsentligt mellan sidorna ska varje sida registreras i en separat instans av denna arketyp med lämplig sidangivelse.",
+        "adl14_code": "at0002"
+    },
+    "at3": {
+        "text": "Vänster",
+        "description": "Kroppens vänster sida.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Höger",
+        "description": "Kroppens högra sida.",
+        "adl14_code": "at0004"
+    },
+    "id24": {
+        "text": "Beskrivning",
+        "description": "Beskrivning för att ytterligare specificera och detaljera \"Namn på kroppsställe\".",
+        "comment": "Exempelvis intill läpprödsgränsen eller att en tatuering täcker den nedre halvan av området.",
+        "adl14_code": "at0023"
+    },
+    "id54": {
+        "text": "Alternativ kroppsstruktur",
+        "description": "Ytterligare information om den anatomiska lokalisationen med hjälp av ett alternativt sätt för att beskriva samma kroppsstruktur.",
+        "comment": "Exempelvis relativ plats eller exakt plats med hjälp av koordinater.",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "Multimediarepresentation",
+        "description": "Bild eller annat medium som används för att stödja identifiering av kroppslokalisation.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Anatomisk linje",
+        "description": "Ytterligare detaljer med hjälp av teoretiska linjer ritade genom anatomiska strukturer som används för att ge en konsekvent referenspunkt på människokroppen.",
+        "comment": "Vanliga anatomiska linjer har inkluderats som ett urval, som kan utökas över tid, samt ett fritextalternativ. Ytterligare användning av detta dataelement möjliggör registrering av den typiska positionen för hjärtspetsstöt vid femte interkostalrummet på vänster sida vid mitralområdet. Om dataelementet 'Kroppslokalisation' använder prekoordinerade termer som inkluderar anatomisk linje, är detta datafält överflödigt.\r\n\r\n\r\n",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Mellersta axillarlinjen",
+        "description": "En vertikal linje som går över kroppsytan genom axillspetsen.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Främre axillarlinjen",
+        "description": "En linje som löper vertikalt ner över kroppens yta och passerar genom det främre axillära hudvecket.",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Bakre axillarlinje",
+        "description": "En linje som löper vertikalt ner över kroppens yta och passerar genom det bakre axillära hudvecket.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Medioklavikularlinje",
+        "description": "En linje som löper vertikalt ner på kroppens yta, parallellt med mittlinjen och passerar genom nyckelbenets mittpunkt.",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Mellersta pupillinjen",
+        "description": "En linje som löper vertikalt längs ansiktet genom pupillens mittpunkt när man tittar direkt framåt.",
+        "adl14_code": "at0060"
+    },
+    "at62": {
+        "text": "Mittlinje",
+        "description": "En vertikal linje som delar in kroppen i vänster och höger halva. Den går genom huvud, ryggmärg och navel. Alternativt åsyftas en linje som delar in en kroppsdel i två lika stora delar, exempelvis en tå eller ett finger.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Mellersta skapularlinjen",
+        "description": "En linje som löper vertikalt längs kroppens bakre yta, parallellt med mittlinjen och passerar genom den lägre punkten på skulderbladet.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "Del",
+        "description": "Kvalificerande detalj om den specifika delen av den identifierade kroppstället.\r\n\r\n",
+        "comment": "Används för att öka precisionen i identifiering av det kroppstället, när det behövs. Vanliga aspekter har inkluderats som ett urval, som kan utökas över tid, samt ett fritextalternativ. Arketypen antar att kroppen beskrivs utifrån den anatomiska grundställningen. Till exempel: proximal uretra, plantar sida av vänster tumme. Flera delar kan också beskrivas, om så krävs, genom att tillåta 0..2 förekomster. Exempelvis en lesion kan vara på den vänstra främre/laterala (dvs anterolaterala) bröstkorgsväggen. Om datafältet \"Kroppslokalisation\" använder pre-koordinerade termer som innefattar del, då blir detta datafält överflödigt.\r\n\r\n\r\n",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Preciserad kroppslokalisation",
+        "description": "Ytterligare detalj angiven som ett specifikt område eller en punkt på eller i den identifierade kropplokalisationen.",
+        "comment": "Används för att vid behov ange kroppslokalisationen med större precision. Exempelvis övre högra kvadranten, McBurneys punkt på bukväggen eller stortåns interfalangealled. Om datafältet ”Kroppsokalisation” använder förkoordinerade termer som redan inkluderar den specifika lokalisationen är detta datafält överflödigt.\r\n\r\nAnvänds i de flesta situationer för att ange en enskild specifik lokalisation. Datafältet kan förekomma flera gånger för att stödja mindre vanliga användningsfall där en och samma anatomiska lokalisation omfattar två eller flera intilliggande och sammanhängande specifika lokalisationer. Exempelvis för att beskriva den specifika lokalisationen för en enskild tumör som sträcker sig över det andra, tredje och fjärde revbenet.",
+        "adl14_code": "at0065"
+    },
+    "at67": {
+        "text": "Medial",
+        "description": "Mot mittlinjen av kroppslokalisationen.",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "Lateral",
+        "description": "Mot sida eller kant av kroppslokalisationen.",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Superior",
+        "description": "Ovanför kroppslokalisationen, ofta i betydelsen i riktning mot huvudet.",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "Inferior",
+        "description": "Nedanför kroppslokalisationen, ofta i betydelsen i riktning mot fötterna.",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "Främre",
+        "description": "Mot den främre eller ventrala ytan av kroppslokalisationen.",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "Bakre",
+        "description": "Bakre delen eller dorsala ytan av kroppslokalisationen.",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "Proximal",
+        "description": "Mer central eller närmare fastsättningspunkten, vanligtvis en beskrivning av en del av extremitet, finger, tå eller bihang.",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "Distal",
+        "description": "Mer perifert, eller längre bort från fästsättningspunkten, och beskriver vanligtvis en del av extremitet, finger, tå eller bihang.",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "Palmar",
+        "description": "I riktning mot handflatan.",
+        "adl14_code": "at0075"
+    },
+    "at76": {
+        "text": "Plantar",
+        "description": "I riktning mot fotsulan.",
+        "adl14_code": "at0076"
+    },
+    "at77": {
+        "text": "I mitten av",
+        "description": "I mitten av kroppslokalisationen.",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "Oral",
+        "description": "I riktning mot munnen. Används vanligtvis för att beskriva platser i matspjälkningssystemet.\r\n\r\n",
+        "adl14_code": "at0078"
+    },
+    "at79": {
+        "text": "Anal",
+        "description": "I riktning mot anus. Används vanligtvis för att beskriva lokalisation inom matspjälkningssystemet.",
+        "adl14_code": "at0079"
+    },
+    "at80": {
+        "text": "Djup",
+        "description": "I riktning bort från kroppslokalisationens yta.",
+        "adl14_code": "at0080"
+    },
+    "at81": {
+        "text": "Ytlig",
+        "description": "I riktning mot kroppslokalisationens yta.",
+        "adl14_code": "at0081"
+    },
+    "at82": {
+        "text": "Dorsal",
+        "description": "I riktning mot handens baksida eller fotens ovansida. Används som motsats till palmar och plantar, inte som en synonym till bakre.",
+        "adl14_code": "at0082"
+    },
+    "at83": {
+        "text": "Höger och vänster",
+        "description": "Både höger och vänster sida av kroppen, eller omfattande båda sidor av ett parigt organ, en kroppsstruktur eller en anatomisk region.",
+        "adl14_code": "at0083"
+    },
+    "ac9000": {
+        "text": "Lateralitiet (synthesised)",
+        "description": "Den sidan av kroppen där det identifierade kroppstället är lokaliserad. \r\n (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Del (synthesised)",
+        "description": "Kvalificerande detalj om den specifika delen av den identifierade kroppstället.\r\n\r\n (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Anatomisk linje (synthesised)",
+        "description": "Ytterligare detaljer med hjälp av teoretiska linjer ritade genom anatomiska strukturer som används för att ge en konsekvent referenspunkt på människokroppen. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

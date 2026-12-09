@@ -1,0 +1,129 @@
+{
+    "id1": {
+        "text": "Screening-Fragebogen zur Exposition",
+        "description": "Eine Reihe von Fragen und zugehörigen Antworten, die dazu dienen, eine mögliche Exposition gegenüber einem chemischen, physikalischen oder biologischen Stoff zu ermitteln, der einer Person Schaden zugefügt hat oder zufügen kann.",
+        "comment": "Die Antworten können als Selbstauskunft gegeben werden.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beliebiges Ereignis",
+        "description": "Standardwert, ein undefinierter/s Zeitpunkt oder Intervallereignis, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Zweck des Screenings",
+        "description": "Der Kontext oder der Grund für das Screening.",
+        "comment": "Dieses Datenelement soll bei einer späteren Abfrage den Erfassungskontext für die Frage-/Antwortgruppen liefern. Es wird nicht erwartet, dass dieses Datenelement der Person zugänglich gemacht wird, sondern nur in den Daten gespeichert wird. Beispiel: Screening vor der Aufnahme, der Name des eigentlichen Fragebogens oder Screening auf frühere Exposition gegenüber einer Gruppe von Erregern, wie antibiotikaresistente Bakterien.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Exposition vorhanden?",
+        "description": "Vorhandensein einer relevanten Exposition.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Ja",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Nein",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Unbekannt",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Spezifische Exposition",
+        "description": "Details zu jedem möglichen spezifischen Expositionsumstand.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Situation",
+        "description": "Das Expositionsereignis bzw. die Situation oder Tätigkeit, bei der es zu einer Exposition gekommen sein könnte.",
+        "comment": "Zum Beispiel: Bienenstich; Reise zu einem \"gefährdeten\" Ort; Kontakt mit infizierten Körperflüssigkeiten; oder Arbeit als Gesundheitsdienstleister. Die Kodierung von \"Situation\" mit einer Terminologie wird, wenn möglich, bevorzugt.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Anwesenheit?",
+        "description": "Ist die angegebene \"Situation\" eingetreten?",
+        "comment": "In einer Vorlage würde das Datenelement in der Regel in die spezifische Frage umbenannt, die gestellt wird. Der vorgeschlagene Wertesatz kann für die lokale Verwendung angepasst werden, indem die Datentypen DV_TEXT oder DV_BOOLEAN verwendet werden, um jedem spezifischen Anwendungsfall gerecht zu werden.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Ja",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Nein",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Unbekannt",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Zeitpunkt",
+        "description": "Angabe des Zeitpunkts in Bezug auf die Expositionssituation.",
+        "comment": "Das Datenelement \"Zeitpunkt\" wurde bewusst offen modelliert, um die unzähligen Möglichkeiten zu unterstützen, mit denen es in Fragebögen verwendet werden kann, um zu erfassen, wann eine Expositionssituation eingetreten ist. Die spezifische und beabsichtigte Semantik kann in einer Vorlage weiter geklärt werden. Zum Beispiel: das tatsächliche Datum und/oder die Uhrzeit; die Start- und Endzeit der Expositionssituation; das Zeitintervall, in dem die Expositionssituation auftrat; die Dauer der Expositionssituation; das Alter der Person zum Zeitpunkt der Expositionssituation; oder die Zeitdauer seit dem Auftreten der Situation. Bei Verwendung des Datentyps DV_DATE_TIME ist ein Teildatum zulässig, um nur ein Jahr zu erfassen.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Zusätzliche Details",
+        "description": "Zusätzliche Einzelheiten über das spezifische Expositionsereignis, den Ort oder die zugehörigen Kontakte.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Angaben zur spezifischen Expositionssituation, die nicht in anderen Feldern erfasst werden.",
+        "adl14_code": "at0017"
+    },
+    "id20": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen oder CIMI-Modelle.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Name des Erregers",
+        "description": "Der Name des chemischen, physikalischen oder biologischen Erregers oder der Gruppe von Erregern, denen eine Person ausgesetzt gewesen sein könnte.",
+        "comment": "Zum Beispiel: Lärm, Zigarettenrauch in der Umgebung, Insektengift, ionisierende Strahlung oder ein Virus. Die Kodierung des \"Erregernamens\" mit einer Terminologie wird, wenn möglich, bevorzugt. Freier Text sollte nur verwendet werden, wenn keine geeignete Terminologie verfügbar ist.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Unsicher",
+        "description": "",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Beschreibung",
+        "description": "Narrative Beschreibung der Vorgeschichte der Exposition gegenüber dem identifizierten chemischen, physikalischen oder biologischen Wirkstoff oder der Gruppe von Wirkstoffen.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Zusätzliche Angaben",
+        "description": "Strukturierte Angaben oder Fragen zum Expositionsscreening.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Unsicher",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "ac9000": {
+        "text": "Exposition vorhanden? (synthesised)",
+        "description": "Vorhandensein einer relevanten Exposition. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Anwesenheit? (synthesised)",
+        "description": "Ist die angegebene \"Situation\" eingetreten? (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

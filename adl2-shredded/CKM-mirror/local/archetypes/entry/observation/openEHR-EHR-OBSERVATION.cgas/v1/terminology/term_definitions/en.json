@@ -1,0 +1,29 @@
+{
+    "id1": {
+        "text": "Children's Global Assessment Scale",
+        "description": "Children's Global Assessment Scale (CGAS) to score a subject's most impaired level of emotional and behavioural functioning in a specified period of time.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Unspecified event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Score",
+        "description": "The child's most impaired level of emotional and behavioural functioning in a specified period of time.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Comment",
+        "description": "Additional comment about the overall CGAS score not captured in other fields.",
+        "comment": "For example: \"The child is under the age of 4\" or \"Not enough information available to perform the score\". Coding of the \"Comment\" with a codeset is possible, where appropriate.",
+        "adl14_code": "at0005"
+    },
+    "id14": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "e.g. Local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0013"
+    }
+}

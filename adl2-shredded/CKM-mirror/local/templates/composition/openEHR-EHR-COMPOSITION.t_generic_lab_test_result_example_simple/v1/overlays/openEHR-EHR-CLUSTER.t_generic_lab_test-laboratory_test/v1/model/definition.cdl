@@ -1,0 +1,28 @@
+	CLUSTER[id1.1] matches {
+		items matches {
+			ELEMENT[id28] occurrences matches {0} 
+			ELEMENT[id25] occurrences matches {1} matches {
+				value matches {
+					DV_TEXT[id9002] matches {
+						value matches {"ALT", "AST", "ALT/AST", "GGT", "ALP", "CHE", "TP", "ALB", "GLO", "A/G", "TBIL", "DBIL", "IBiL", "PA"}
+					}
+				}
+			}
+			ELEMENT[id2] occurrences matches {1} matches {
+				value matches {
+					DV_QUANTITY[id0.9001] matches {
+						magnitude matches {|>=0.0|}
+						units matches {"mg/L"}
+					}
+				}
+			}
+			ELEMENT[id5] occurrences matches {0} 
+			ELEMENT[id29] occurrences matches {0} 
+			ELEMENT[id26] occurrences matches {0} 
+			ELEMENT[id6] occurrences matches {0} 
+			ELEMENT[id7] occurrences matches {0} 
+			ELEMENT[id27] occurrences matches {0} 
+			ELEMENT[id4] occurrences matches {0} 
+		}
+	}
+

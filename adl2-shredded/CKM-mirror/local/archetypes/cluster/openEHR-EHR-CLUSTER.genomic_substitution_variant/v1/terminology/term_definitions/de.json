@@ -1,0 +1,31 @@
+{
+    "id1": {
+        "text": "Genomic substitution variant",
+        "description": "Eine humangenetische Sequenzänderung, bei der im Vergleich zu einer genomischen Referenzsequenz ein Nukleotid durch ein anderes Nukleotid ersetzt wird.",
+        "comment": "For example: changing \"AGTAgAGG\" to \"AGTAtAGG\".",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Position substituted",
+        "description": "The position of the sustituted nucleotide.",
+        "comment": "For example: for a variant where the reference sequence \"AGTAgAGG\" is changed to \"AGTAtAGG\", the position substituted is 5.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Reference nucleotide",
+        "description": "The nucleotide at reference position.",
+        "comment": "For example: for a variant where the reference sequence \"AGTAgAGG\" is changed to \"AGTAtAGG\", the reference nucleotide is \"G\".",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "New nucleotide",
+        "description": "Substituted nucleotide.",
+        "comment": "For example: for a variant where the reference sequence \"AGTAgAGG\" is changed to \"AGTAtAGG\", the new nucleotide is \"T\".",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Reference sequence",
+        "description": "The sequence file used as a reference to describe this variant.",
+        "adl14_code": "at0006"
+    }
+}

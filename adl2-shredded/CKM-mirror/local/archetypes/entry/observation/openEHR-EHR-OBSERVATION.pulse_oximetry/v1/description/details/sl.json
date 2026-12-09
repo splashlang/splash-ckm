@@ -1,0 +1,29 @@
+{
+    "language": "[ISO_639-1::sl]",
+    "purpose": "Za beleženje kisika v krvi in povezanih meritev, izmerjenih s pulzno oksimetrijo ali pulzno CO-oksimetrijo.",
+    "use": "Uporabite za beleženje kisika v krvi in povezanih meritev, izmerjenih s pulzno oksimetrijo ali pulzno CO-oksimetrijo.\r\n\r\nOblike valov je treba zabeležiti tukaj, ko se uporabljajo za dokumentiranje kakovosti meritve plinov v krvi.",
+    "misuse": "Ne uporabljajte za druge neinvazivne meritve plinov v krvi, kot so transkutani CO₂, lateralni CO₂ ob koncu izdiha ali neinvazivna cerebralna oksimetrija.\r\n\r\nNe uporabljajte za beleženje pletizmografije. Za ta namen uporabite drug ustrezen arhetip.\r\n\r\nNe uporabljajte za beleženje druge vrste meritev, kot je frekvenca pulza, kjer naprava za snemanje to tudi zagotavlja. To je treba zabeležiti v ločenem arhetipu, primernem za to določeno meritev, da se omogoči dosledno poizvedovanje. V tem primeru zabeležite frekvenco pulza v arhetipu OBSERVATION.pulse.\r\n\r\nNe uporabljajte za beleženje katerekoli periferne meritve plinov v krvi, ki vključuje neposreden stik s krvjo. Na primer, PaO₂, PaCO₂ je treba zabeležiti z uporabo arhetipa OBSERVATION.laboratory_test_result.\r\n\r\nNe uporabljajte za beleženje invazivnih meritev plinov v krvi. Na primer, arterijska (SaO₂), venska (SvO₂) saturacija kisika ali vsebnost kisika (CaOC), ki se običajno določijo z invazivnimi metodami, kot so laboratorijski plini v krvi ali naprave z žilnimi katetri. Te je treba prav tako zabeležiti v arhetipu OBSERVATION.laboratory_test_result.",
+    "keywords": [
+        "kisik",
+        "oksigenacija",
+        "saturacija",
+        "SpO2",
+        "spMet",
+        "spCO",
+        "spOC",
+        "karboksihemoglobin",
+        "methemoglobin",
+        "pulz",
+        "oksimeter",
+        "oksimetrija",
+        "koncentracija",
+        "parcialni",
+        "pritisk",
+        "neinvazivno",
+        "vitalno",
+        "O2",
+        "SaO₂",
+        "SaO2",
+        "hipoksemija"
+    ]
+}

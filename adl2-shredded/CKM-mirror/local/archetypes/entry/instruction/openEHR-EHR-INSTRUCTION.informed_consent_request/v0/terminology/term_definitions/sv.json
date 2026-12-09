@@ -1,0 +1,89 @@
+{
+    "id1": {
+        "text": "Begäran om informerat samtycke",
+        "description": "Begäran om att få inhämta och registrera informerat samtycke för en patient (eller dennes ombud) för en föreslagen åtgärd, prövning eller annan vårdrelaterad aktivitet (inklusive behandlingar och utredningar), grundat på en tydlig förståelse av fakta, konsekvenser och möjliga framtida konsekvenser för patienten (eller dennes ombud).",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Nuvarande aktivitet",
+        "description": "Nuvarande aktivitet.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Föreslagen åtgärd/prövning/aktivitet",
+        "description": "Identifiering av det föreslagna indexförförandet/prövningen/aktiviteten (inklusive rätt sida/rätt plats där det är lämpligt).",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Samtyckesbeskrivning",
+        "description": "Beskrivning av det informerade samtycke som krävs innan förslagen åtgärd, klinisk prövning eller annan vårdrelaterad aktivitet utförs.",
+        "adl14_code": "at0005"
+    },
+    "id9": {
+        "text": "Detaljerad information",
+        "description": "Detaljerad information om förslagen åtgärd, klinisk prövning eller annan vårdrelaterad aktivitet, alternativt enskilda komponentaktiviteter i indexförförandet/prövningen/aktiviteten.",
+        "comment": "Till exempel: avsikt/syfte; detaljer kring anestesi; avslöjande av väsentliga risker; och förslagna förmåner.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Startdatum",
+        "description": "Föreslaget startdatum samt tid (valfritt) för det föreslagna indexförfarandet, kliniska prövningen eller annan vårdrelaterad aktivitet.",
+        "adl14_code": "at0009"
+    },
+    "id14": {
+        "text": "Ansvarig vårdgivare",
+        "description": "Ansvarig vårdgivare för föreslagen åtgärd, prövning eller annan vårdrelaterad aktivitet.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Förfrågare",
+        "description": "Vårdgivare som begär samtycke från patienten.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Datum då samtycket krävs",
+        "description": "Datum och tid (valfritt) då samtycket krävs.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Beskrivning",
+        "description": "Beskrivning av förslagen åtgärd, klinisk prövning eller annan vårdrelaterad aktivitet.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Avsikt",
+        "description": "Beskrivning av avsikten med föreslagen åtgärd, klinisk prövning eller annan vårdrelaterad aktivitet.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Dokument med patients samtycke",
+        "description": "Identifiering av samtyckesform eller dokument.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Patientinformation",
+        "description": "Detaljerad patientinformation tillgänglig för patienten eller dennes ombud.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Namn",
+        "description": "Identifiering av information som skall göras tillgänglig.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Beskrivning",
+        "description": "Beskrivning av den patientinformation som skall göras tillgänglig.",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "Multimedia",
+        "description": "Digital representation av den patientinformation som skall göras tillgänglig.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Tilläggsinformation",
+        "description": "Plats för att infoga tilläggsinformation som krävs för lokala anpassningar eller anpassning till andra referensmodeller eller formella krav.",
+        "comment": "Exempelvis lokala informationskrav eller metadata för anpassning till FHIR- eller CIMI-motsvarigheter.",
+        "adl14_code": "at0024"
+    }
+}

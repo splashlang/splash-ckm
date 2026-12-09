@@ -1,0 +1,106 @@
+{
+    "id1": {
+        "text": "Oedema",
+        "description": "An excess of watery fluid collecting in the cavities or tissues of the body.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Clinical description",
+        "description": "Narrative description of the oedema findings observed during the physical examination.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Examination findings",
+        "description": "Structured details about the physical examination findings.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Multimedia representation",
+        "description": "Digital image, video or diagram representing the physical examination findings.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Clinical interpretation",
+        "description": "Single word, phrase or brief description that represents the clinical meaning and significance of the physical examination findings.",
+        "comment": "Coding of the 'Clinical interpretation' with a terminology is preferred, where possible.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Comment",
+        "description": "Additional narrative about the physical examination findings, not captured in other fields.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Examination not done",
+        "description": "Details to explicitly record that this examination was not performed.",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "Structured body site",
+        "description": "A structured description of the area of the body under examination.",
+        "comment": "If the body site has been fully identified in the 'System or structure examined' or the 'Body site' data element, this SLOT becomes redundant.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Body site",
+        "description": "Identification of the area of the body under examination.",
+        "comment": "If the body site has been fully identified in the parent archetype in which this archetype is nested, this data element becomes redundant.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Severity",
+        "description": "Estimation of the severity of oedema.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "None",
+        "description": "No oedema is present.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Mild (+)",
+        "description": "The oedema is mild.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Moderate (++)",
+        "description": "The oedema is moderate.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Severe (+++)",
+        "description": "The oedema is severe.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Character",
+        "description": "The nature of the oedema.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Pitting",
+        "description": "Pitting of the skin on finger pressure.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Non-pitting",
+        "description": "No pitting of the skin on finger pressure.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Extent",
+        "description": "Description of the extent of the oedema.",
+        "comment": "For example: to mid calf; or to L2 level.",
+        "adl14_code": "at0021"
+    },
+    "ac9000": {
+        "text": "Severity (synthesised)",
+        "description": "Estimation of the severity of oedema. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Character (synthesised)",
+        "description": "The nature of the oedema. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

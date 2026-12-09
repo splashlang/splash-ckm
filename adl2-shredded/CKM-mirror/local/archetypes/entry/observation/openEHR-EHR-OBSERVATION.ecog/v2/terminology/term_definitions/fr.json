@@ -1,0 +1,53 @@
+{
+    "id1": {
+        "text": "État des performances de l'ECOG",
+        "description": "*A scale used by clinicians to assess the functional performance status of a patient with a diagnosis of cancer. (en)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "État des performances de l'ECOG",
+        "description": "L'état de performance fonctionnelle d'un patient diagnostiqué comme ayant un cancer.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Asymptomatique",
+        "description": "Entièrement actif, capable de maintenir toutes ses performances avant la maladie sans restriction.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Symptomatique, entièrement ambulatoire",
+        "description": "Limité dans ses activités physiques pénibles mais ambulatoire et capable d'effectuer des travaux de nature légère ou sédentaire, par exemple des travaux légers à la maison ou au bureau.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Symptomatique, au lit <50% de la journée",
+        "description": "Ambulatoire et capable de prendre soin de soi-même, mais incapable d'effectuer des activités professionnelles, et ce pendant plus de 50 % des heures de veille.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Symptomatique, au lit >50% de la journée (mais pas alité)",
+        "description": "Capable de prendre soin de soi de manière limitée seulement ; confiné au lit ou à une chaise pendant plus de 50 % des heures de veille.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Bedridden",
+        "description": "Complètement handicapé ; ne peut pas prendre soin de lui-même ; totalement alité ou confiné à une chaise.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Mort",
+        "description": "Le patient est décédé.",
+        "adl14_code": "at0010"
+    },
+    "id13": {
+        "text": "Extension",
+        "description": "Informations supplémentaires requises pour saisir le contenu local ou pour s'aligner sur d'autres modèles/formalismes de référence.",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR. (en)",
+        "adl14_code": "at0012"
+    }
+}

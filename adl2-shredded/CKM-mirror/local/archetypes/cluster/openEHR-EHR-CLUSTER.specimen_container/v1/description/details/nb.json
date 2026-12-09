@@ -1,0 +1,22 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere detaljer om en prøvebeholder brukt til å oppbevare, transportere og/eller arkivere en laboratorieprøve.",
+    "use": "Brukes for å registrere detaljer om en prøvebeholder brukt til å oppbevare, transportere og/eller arkivere en laboratorieprøve.\r\n\r\nDenne arketypen er laget for å brukes innenfor arketypen OBSERVATION.laboratory_test_result (Laboratorieresultat), CLUSTER.specimen (Prøvemateriale), Cluster.biospecimen_summary (Biologisk prøve sammendrag) og andre kliniske passende arketyper. Vanligvis vil CLUSTER.specimen (Prøvemateriale) og CLUSTER.specimen_container (Prøvebeholder) arketypene bli brukt som et par, nøstet inn i hverandre ut i fra hva som passer seg ut i fra brukertilfellet. \r\nFor eksempel:\r\n- Prøvebeholderen kan nøstes i prøvematerialet; for eksempel når en venøs blodprøve fordeles mellom to prøverør, eller en hel tykktarm fordeles i tre prøvebeholdere.\r\n- Prøvemateriale kan nøstes i prøvebeholderen; for eksempel når en enkelt prøvebeholder med formalin inneholder en del av tykktarmen samt endetarmen, eller en enkelt prøvebeholder inneholder fem individuelt merket føflekker.",
+    "keywords": [
+        "prøve",
+        "laboratorium",
+        "lab",
+        "patologi",
+        "beholder",
+        "glass",
+        "pensel",
+        "transportmedie",
+        "prøveglass",
+        "vakumglass",
+        "vakumrør",
+        "swab",
+        "dyrkningsmedie",
+        "filterkort",
+        "objektglass"
+    ]
+}

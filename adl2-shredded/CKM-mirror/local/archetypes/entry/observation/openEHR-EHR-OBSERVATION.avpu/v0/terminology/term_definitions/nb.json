@@ -1,0 +1,64 @@
+{
+    "id1": {
+        "text": "AVPU",
+        "description": "En enkel skala for å vurdere et individs bevissthetsnivå. AVPU er en forkortelse for engelsk \"Alert\", \"Voice\", \"Pain\" og \"Unresponsive\", på norsk \"Våken\", \"Tiltale\", \"Smerte\" og \"Reagerer ikke\".",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifikk hendelse.",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i en template eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "AVPU-observasjon",
+        "description": "Observasjonen av individets bevissthetsnivå.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Våken",
+        "description": "Øynene åpnes spontant, orientert tale, adlyder kommandoer (A).",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Tiltale",
+        "description": "Hvilken som helst verbal, motorisk eller øye-respons på verbal tiltale (rop høyt eller rist forsiktig) (V).",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Smerte",
+        "description": "En hvilken som helst verbal, motorisk eller øye-respons på smertestimuli (eksempelvis press på neglerot), men ikke på verbal tiltale (P).",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Reagerer ikke",
+        "description": "Ingen respons på tale- eller smertestimuli (U).",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Smertestimuli",
+        "description": "Beskrivelse av type smertestimuli. Bør kodes ved hjelp av kodeverk eller terminologi.",
+        "comment": "Eksempler: Trykk på neglerot og press mot sternum.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Comment",
+        "description": "Ytterligere fritekst om observasjonen som ikke passer inn i andre elementer.",
+        "adl14_code": "at0012"
+    },
+    "id15": {
+        "text": "Konfunderende faktorer",
+        "description": "Fritekstbeskrivelse av problemer eller faktorer som kan ha påvirkning på observasjonen.",
+        "adl14_code": "at0014"
+    },
+    "ac9000": {
+        "text": "AVPU-observasjon (synthesised)",
+        "description": "Observasjonen av individets bevissthetsnivå. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

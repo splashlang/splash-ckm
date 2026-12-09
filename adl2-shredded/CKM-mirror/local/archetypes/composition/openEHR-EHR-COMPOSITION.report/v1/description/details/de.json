@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Ein generischer Container-Archetyp zur Bereitstellung von Informationen, die mit anderen geteilt werden müssen.",
+    "use": "Als generischer Archetyp zur Bereitstellung von Informationen, die mit anderen geteilt werden müssen, wenn kein spezialisierter Archetyp für einen bestimmten Berichtstyp existiert.\r\n\r\nÜbliche Anwendungsfälle sind: Dokumentation einer Antwort auf eine Informationsanfrage; Dokumentation des Ergebnisses einer Untersuchung; Dokumentation von Maßnahmen die durchgeführt wurden; oder Dokumentation von eingetretenen Ereignissen.\r\n\r\nDer Hauptabschnitt \"Content\" wurden absichtlich ausgelassen. Dadurch kann dieser Abschnitt mit beliebigen SECTION- oder ENTRY-Archetypen gefüllt werden.",
+    "keywords": [
+        "Bericht",
+        "Report"
+    ]
+}

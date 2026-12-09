@@ -1,0 +1,83 @@
+{
+    "id1": {
+        "text": "Paino",
+        "description": "Henkilön painon mittaustulos.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Mikä tahansa tapahtuma",
+        "description": "Oletusarvo, määrittämätön ajanhetki tai aikaväli, joka voidaan nimenomaisesti määritellä templaatilla tai suorituksen aikana.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Paino",
+        "description": "Henkilön paino.",
+        "adl14_code": "at0004"
+    },
+    "id10": {
+        "text": "Vaatetus",
+        "description": "Kuvaus henkilön vaatetuksesta painon mittaushetkellä.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Vaatteet päällä, kengät jalassa",
+        "description": "Vaatetus, joka voi merkittävästi lisätä painoa, sisältäen kengät.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Kevyt vaatetus/alusvaatteet",
+        "description": "Vaatetus, joka ei merkittävästi lisää painoa.",
+        "adl14_code": "at0011"
+    },
+    "at13": {
+        "text": "Alasti",
+        "description": "Ilman vaatteita.",
+        "adl14_code": "at0013"
+    },
+    "at17": {
+        "text": "Vaippa",
+        "description": "Päällä ainoastaan vaippa - voi lisätä merkittävästi painoa.",
+        "adl14_code": "at0017"
+    },
+    "id21": {
+        "text": "Laite",
+        "description": "Lisätietoja käytetystä mittalaitteesta.",
+        "adl14_code": "at0020"
+    },
+    "id25": {
+        "text": "Kommentti",
+        "description": "Lisätietoa liittyen Painon mittaamiseen, jota ei ole tallennettu muissa kentissä.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Sekoittavat tekijät",
+        "description": "Kirjaa tekijät, jotka voivat vaikuttaa painon mittaustulokseen. Esimerkiksi kuukautiskierron vaihe, suolen toiminnan edellinen ajankohta tai amputaation huomioiminen.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Syntymä",
+        "description": "Ensimmäinen painotieto, joka on mitattu pian syntymän jälkeen. Kyseinen tieto kirjataan vain yhden kerran henkilön terveystietoihin.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Laajennus",
+        "description": "Lisätietoja joita on tarvittu mittaustuloksen tallentamiseen tai yhdistämiseen toisiin referenssimalleihin.",
+        "comment": "Esimerkki: paikallisia tietovaatimuksia tai metadataa yhdistettäväksi FHIR tai CIMI tietomalleihin.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Vaatteet päällä, ilman kenkiä.",
+        "description": "Vaatetus, joka voi merkittävästi lisätä painoa.",
+        "adl14_code": "at0028"
+    },
+    "at9000": {
+        "text": "* Mass (en)",
+        "description": "* Mass (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Vaatetus (synthesised)",
+        "description": "Kuvaus henkilön vaatetuksesta painon mittaushetkellä. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

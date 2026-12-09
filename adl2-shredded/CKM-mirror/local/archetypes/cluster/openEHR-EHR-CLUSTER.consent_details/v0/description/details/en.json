@@ -1,0 +1,14 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record additional common details about the informed consent request, or the status of the request for informed consent.",
+    "use": "Use to optionally record additional details about the informed consent request by optionally nesting this archetype within the INSTRUCTION.informed_consent.\r\n\r\nUse to optionally record additional details about the status of the request for consent by optionally nesting this archetype within the ACTION.informed_consent.",
+    "misuse": "Not to be used to record the actual request for informed consent or the status of the request for informed consent - use the INSTRUCTION.informed_consent or ACTION.informed_consent for this purpose.",
+    "keywords": [
+        "informed",
+        "consent",
+        "request",
+        "risk",
+        "benefit",
+        "intent"
+    ]
+}

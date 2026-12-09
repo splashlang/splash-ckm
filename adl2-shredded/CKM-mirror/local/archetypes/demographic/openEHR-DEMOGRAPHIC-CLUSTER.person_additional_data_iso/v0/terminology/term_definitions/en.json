@@ -1,0 +1,47 @@
+{
+    "id1": {
+        "text": "Person additional demographic data",
+        "description": "Person additional demographic data according to ISO 22220: sex and mother's family name",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Sex",
+        "description": "The sex of the subject.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Mother's family name",
+        "description": "Mother's original family name",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Identification comment",
+        "description": "Comments recorded for a person registration to distinguish between two or more persons with the same or similar demographic information",
+        "adl14_code": "at0003"
+    },
+    "at10": {
+        "text": "Male",
+        "description": "Male",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Female",
+        "description": "Female",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Intersex or indeterminate",
+        "description": "is normally used for babies for whom sex has not been determined for whatever reason, should not generally be used on data collection forms completed by the respondent and should only be used if the person or respondent volunteers that the person is intersex or where it otherwise becomes clear during the collection process that the individual is neither male nor female",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Not declared/inadequately described",
+        "description": "is not to be used on primary collection forms. It is primarily for use in administrative collections when transferring data from data sets where the item has not been collected.",
+        "adl14_code": "at0013"
+    },
+    "ac9000": {
+        "text": "Sex (synthesised)",
+        "description": "The sex of the subject. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

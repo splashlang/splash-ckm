@@ -1,0 +1,141 @@
+{
+    "id1": {
+        "text": "Glasgow Coma Scale",
+        "description": "En femtenpoengs skala som brukes for å anslå svekkelse av bevissthetsnivå ut fra et definert stimuli.",
+        "comment": "Skalaen er mer korrekt kalt Modified Glasgow Coma Scale.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i en template eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id8": {
+        "text": "Verbal respons (V)",
+        "description": "Beste verbal respons på stimuli.",
+        "comment": "Vanligvis vil skår for verbalrespons velges fra en av ordinalverdiene, men i tilfeller hvor verbalrespons ikke kan testes for eksempel om pasienten er intubert, skal null-verdien \"Not Applicable\" registreres.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Motorisk respons (M)",
+        "description": "Beste motoriske respons på stimuli.",
+        "comment": "Vanligvis vil skår for motorisk respons velges fra en av ordinalverdiene, men i tilfeller hvor en respons ikke kan testes for eksempel om pasienten ikke kan bevege lemmene som følge av skade eller lammelse skal null-verdien \"Not Applicable\" registreres.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Åpning av øynene (Ø)",
+        "description": "Beste øyerespons ved stimuli.",
+        "comment": "Vanligvis vil skår for øyerespons velges fra en av ordinalverdiene, men i tilfeller hvor øyerespons ikke kan testes, for eksempel om pasienten ikke fysisk kan åpne øynene grunnet skade, skal null-verdien \"Not Applicable\" registreres.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Ingen reaksjon",
+        "description": "Øynene åpnes ikke, ingen forstyrrende faktorer som for eksempel lukkede øyne på grunn av lokal hevelse.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Ved smertestimulering",
+        "description": "Åpner øynene etter stimulering av fingertuppen.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Ved tiltale",
+        "description": "Øynene åpnes ved tiltale eller ved roping. Må ikke forveksles med vekking av en sovende person.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Spontant",
+        "description": "Øyne åpnes spontant uten stimuli.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Ingen reaksjon",
+        "description": "Ingen hørbar respons og ingen forstyrrende faktorer, som for eksempel intubasjon eller døvhet.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Uforståelige lyder",
+        "description": "Bare stønning/jamring.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Usammenhengende tale",
+        "description": "Forståelige enkeltord.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Forvirret, desorientert",
+        "description": "Ikke orientert men kommuniserer sammenhengende.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Orientert",
+        "description": "Oppgir riktig navn, sted og dato.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Ingen reaksjon",
+        "description": "Ingen bevegelse i armer/bein, ingen forstyrrende faktorer som for eksempel lammelser.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Ekstensjon ved smerte",
+        "description": "Decerebrert ekstensjon av armer og/eller bein som respons på stimuli. For eksempel kan armen ekstenderes ved albuen.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Abnormal fleksjon",
+        "description": "Sakte, decortikert fleksjon av armer og/eller bein. For eksempel kan armen bøyes ved albuen, men trekkene er hovedsakelig abnormale.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Normal fleksjon",
+        "description": "Hurtig fleksjon som respons på stimuli, men trekkene er hovedsakelig normale. For eksempel kan håndleddet bøyes når det utføres supraorbitalt trykk, eller lemmet trekkes til seg ved trykk på negleroten.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Lokaliserer smerte",
+        "description": "Målrettet fleksjon mot smertestimuli. For eksempel kan hånden løftes til over kragebeinet når det utføres supraorbitalt trykk.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Følger oppfordringer",
+        "description": "Følger verbal oppfordring for bevegelse.",
+        "adl14_code": "at0024"
+    },
+    "id27": {
+        "text": "Totalskår",
+        "description": "Sum av verdiene som er registrert for hver enkelt av de tre undersøkelsesdelene.",
+        "comment": "Totalskåren kan regnes ut ved å summere de tre undersøkelsesdelene. Totalskår skal ikke regnes ut når en eller flere undersøkelsesdeler ikke er mulig å gjennomføre, fordi skåren da vil bli kunstig lav. I disse situasjonene skal ØVM-profilen registreres.",
+        "adl14_code": "at0026"
+    },
+    "id31": {
+        "text": "ØVM-profil",
+        "description": "Alternativ til Totalskår der responsen til Øye, Verbal og Motorisk er uttrykt som tre separate verdier.",
+        "comment": "ØVM-profilen kan genereres automatisk ved å sette sammen de tre undersøkelsesdelene. Hvis dette gjøres bør resultatet sammenlignes mellom det som det som det kliniske informasjonssystemet presenterer og det som klinikere har registrert for å utelukke konflikter eller inkonsistens. Nullverdien \"Not applicable\" registreres som \"IT\", for \"ikke testet\", som beskrevet på http://www.glasgowcomascale.org/.",
+        "adl14_code": "at0030"
+    },
+    "id38": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om målingen som ikke er fanget i andre felt.",
+        "comment": "Registrer årsaker for at testen ikke var gjennomførbar i dataelementet \"Konfunderende faktorer\".",
+        "adl14_code": "at0037"
+    },
+    "id40": {
+        "text": "Utvidelse",
+        "description": "Ytterligere informasjon som er nødvendig for å sammenstille med andre referansemodeller/formalismer.\r\n",
+        "comment": "For eksempel: lokale informasjonskrav eller ekstra metadata for å samsvare med FHIR eller CIMI ekvivalenter.",
+        "adl14_code": "at0039"
+    },
+    "id42": {
+        "text": "Konfunderende faktorer",
+        "description": "Fritekst om faktorer som kan ha bidratt til GCS-skåringene.",
+        "comment": "For eksempel: Døvhet, afasi, språkproblemer, bruk av beroligende medisin, hypotermi eller paralyser, alvorlige hevelser i ansikt/øyne, trakeal intubasjon som årsaker til at en ikke kunne registrere en eller flere av ordinalene i Ø-, V- eller M-vurderingene.",
+        "adl14_code": "at0041"
+    },
+    "at9000": {
+        "text": "* not applicable (en)",
+        "description": "* not applicable (en)",
+        "adl14_code": "at9000"
+    }
+}

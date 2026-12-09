@@ -1,0 +1,78 @@
+{
+    "id1": {
+        "text": "Patologiundersøkelse",
+        "description": "Funn og tolkninger av patologiundersøkelser utført på vev, celler og kroppsvæsker.",
+        "adl14_code": "at0000"
+    },
+    "id6": {
+        "text": "Patologifunn",
+        "description": "Detaljer om et individuelt patologifunn, ofte relatert til en spesifikk anatomisk lokalisering eller prøvemateriale.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Vev tilgjengelig",
+        "description": "Sann dersom vevet er tilgjengelig for undersøkelse.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Funnbeskrivelse",
+        "description": "Fritekstbeskrivelse av patologifunnet.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Strukturerte funn",
+        "description": "Detaljerte strukturerte funn.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Tolkning",
+        "description": "Enkeltord, frase eller kort beskrivelse som representerer tolkningen av patologifunnet. Koding med en terminologi foretrekkes.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Undersøkelsesbeskrivelse",
+        "description": "Fritekstbeskrivelse av patologiundersøkelsen.",
+        "adl14_code": "at0011"
+    },
+    "id18": {
+        "text": "Prøvebeholder-ID",
+        "description": "Referanse ID, URI eller tekst til en prøvebeholder relatert til dette funnet.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Prøvebeholder-ID",
+        "description": "Referanse ID, URI eller tekst til en prøvebeholder relatert til denne undersøkelsen.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Undersøkelsestype",
+        "description": "Spesifisering av hvilken type patologiundersøkelse som er utført.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Makroskopisk undersøkelse",
+        "description": "Funn er basert på en makroskopisk undersøkelse.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Mikroskopisk undersøkelse",
+        "description": "Funn er basert på en mikroskopisk undersøkelse.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Multimediarepresentasjon",
+        "description": "Digitalt bilde, video eller diagram som representerer undersøkelsen.",
+        "comment": "Flere formater tillates, men innholdet i de forskjellige formatene må representere det samme innholdet.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Funnavn",
+        "description": "Tekstlig navn på det spesifikke funnet.",
+        "adl14_code": "at0023"
+    },
+    "ac9000": {
+        "text": "Undersøkelsestype (synthesised)",
+        "description": "Spesifisering av hvilken type patologiundersøkelse som er utført. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

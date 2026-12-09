@@ -1,0 +1,192 @@
+{
+    "id1": {
+        "text": "Bilddiagnostisk undersökning",
+        "description": "Klinisk aktivitet relaterad till utförande av bilddiagnostisk undersökning.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Undersökning planerad",
+        "description": "Bilddiagnostisk undersökning är planerad.",
+        "adl14_code": "at0002"
+    },
+    "at2": {
+        "text": "Undersökning planerad",
+        "description": "Bilddiagnostisk undersökning är planerad.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Undersökning beställd",
+        "description": "Bilddiagnostisk undersökning är beställd.",
+        "adl14_code": "at0003"
+    },
+    "at3": {
+        "text": "Undersökning beställd",
+        "description": "Bilddiagnostisk undersökning är beställd.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Besök bokat",
+        "description": "Besök för bilddiagnostisk undersökning är bokat.",
+        "adl14_code": "at0004"
+    },
+    "at4": {
+        "text": "Besök bokat",
+        "description": "Besök för bilddiagnostisk undersökning är bokat.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Besök ombokat",
+        "description": "Besök för bilddiagnostisk undersökning har flyttats till annan tidpunkt.",
+        "adl14_code": "at0005"
+    },
+    "at5": {
+        "text": "Besök ombokat",
+        "description": "Besök för bilddiagnostisk undersökning har flyttats till annan tidpunkt.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Undersökningen slutförd",
+        "description": "Den bilddiagnostiska undersökningen har utförts och alla relaterade aktiviteter är slutförda.",
+        "adl14_code": "at0007"
+    },
+    "at7": {
+        "text": "Undersökningen slutförd",
+        "description": "Den bilddiagnostiska undersökningen har utförts och alla relaterade aktiviteter är slutförda.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Undersökning utförd",
+        "description": "Undersökningen är utförd, men relaterade aktiviteter är inte avslutade.",
+        "adl14_code": "at0008"
+    },
+    "at8": {
+        "text": "Undersökning utförd",
+        "description": "Undersökningen är utförd, men relaterade aktiviteter är inte avslutade.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Undersökning framflyttad",
+        "description": "Undersökningen har blivit framflyttad.",
+        "adl14_code": "at0009"
+    },
+    "at9": {
+        "text": "Undersökning framflyttad",
+        "description": "Undersökningen har blivit framflyttad.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Undersökning tillfälligt stoppad",
+        "description": "Undersökning har tillfälligt stoppats.",
+        "adl14_code": "at0010"
+    },
+    "at10": {
+        "text": "Undersökning tillfälligt stoppad",
+        "description": "Undersökning har tillfälligt stoppats.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Undersökning inställd",
+        "description": "Den planerade undersökningen är inställd.",
+        "adl14_code": "at0011"
+    },
+    "at11": {
+        "text": "Undersökning inställd",
+        "description": "Den planerade undersökningen är inställd.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Undersökning avbruten",
+        "description": "Undersökningen har avbrutits.",
+        "adl14_code": "at0012"
+    },
+    "at12": {
+        "text": "Undersökning avbruten",
+        "description": "Undersökningen har avbrutits.",
+        "adl14_code": "at0012"
+    },
+    "id15": {
+        "text": "Misslyckat försök",
+        "description": "Undersökningen påbörjades, men slutfördes inte på rätt sätt.",
+        "adl14_code": "at0014"
+    },
+    "at14": {
+        "text": "Misslyckat försök",
+        "description": "Undersökningen påbörjades, men slutfördes inte på rätt sätt.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Startdatum/tid",
+        "description": "Datum och/eller tid för undersökningens slutförande. Registreringen kommer, i samband med processteget \"Ställ in tid för undersökning\", ange det planerade datumet/tiden för undersökningen eller det faktiska datumet/tiden för undersökningen när den används i samband med processteget \"Undersökning utförd\".",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Undersökningsnamn",
+        "description": "Namnet på den undersökningen som ska utföras/har blivit utförd. Kodning av det specifika förfarandet med en terminologi är att föredra, där det är möjligt.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Beskrivning",
+        "description": "Fritextbeskrivning av undersökningen, anpassad till relevant processteg. Till exempel en beskrivning av genomförandet och undersökningsresultaten, det avbrutna försöket eller annulleringen av undersökningen.\r\n\r\n",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Orsak",
+        "description": "Motivering för aktivitets- eller processteget för att relevant undersökning genomfördes. Till exempel anledningen till att undersökningen avbröts eller tillfälligt stoppades.\r\n\r\n",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Kommentar",
+        "description": "Ytterligare fritextbeskrivning av aktiviteter eller processteg som inte har registrerats i andra fält.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Undersökningsdetaljer",
+        "description": "Strukturerad information om undersökningen. Används för att registrerade detaljerad och strukturerad information avseende metod, teknik etc.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Anatomisk lokalisation",
+        "description": "Strukturerade detaljer om den specifika anatomiska lokalisationen som undersökts.",
+        "adl14_code": "at0022"
+    },
+    "at9000": {
+        "text": "* planned (en)",
+        "description": "* planned (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* postponed (en)",
+        "description": "* postponed (en)",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "* cancelled (en)",
+        "description": "* cancelled (en)",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "* scheduled (en)",
+        "description": "* scheduled (en)",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "* active (en)",
+        "description": "* active (en)",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "* suspended (en)",
+        "description": "* suspended (en)",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "* aborted (en)",
+        "description": "* aborted (en)",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "* complete (en)",
+        "description": "* complete (en)",
+        "adl14_code": "at9007"
+    }
+}

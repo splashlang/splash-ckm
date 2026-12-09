@@ -1,0 +1,78 @@
+{
+    "id1": {
+        "text": "Encounter details",
+        "description": "Details about an encounter.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Location",
+        "description": "The physical location where the encounter took place.",
+        "comment": "Coding with an external terminology is preferred, where possible. For example: doctor's office, emergency room, clinic.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Structured location",
+        "description": "Structured details about where the encounter took place.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Reason",
+        "description": "The reason for the encounter.",
+        "comment": "Coding with an external terminology is preferred, where possible. For example: diagnosis, elective surgery, or childbirth.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Start",
+        "description": "The date/date-time when the encounter started.",
+        "comment": "For example: admitted to inpatient facility, transferred to different ward.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "End",
+        "description": "The date/date-time when the encounter ended.",
+        "adl14_code": "at0005"
+    },
+    "id20": {
+        "text": "Sub-episode",
+        "description": "Details about a sub-episode that consitutes part of the original encounter.",
+        "comment": "This slot is intended to be used to add details about sub-episodes using nested instances of this archetype. Examples of sub-episodes can be transfers to different department or room/bed changes.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Comment",
+        "description": "Additional narrative about the encounter not captured in other fields.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Source",
+        "description": "The location/organization the patient was prior to the encounter.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Source category",
+        "description": "The type of location the patient was prior to the encounter.",
+        "comment": "Coding with a terminology is desirable, where possible. For example: home, nursing home, incident site",
+        "adl14_code": "at0022"
+    },
+    "id46": {
+        "text": "Destination",
+        "description": "Location/organization to which the patient went to following the encounter.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Encounter ID",
+        "description": "An identifier for the encounter.",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "Destination category",
+        "description": "The type of location to which the patient went to following the encounter.",
+        "comment": "Coding with a terminology is desirable, where possible.  For example: home, nursing home, other healthcare facility",
+        "adl14_code": "at0047"
+    },
+    "id49": {
+        "text": "Additional details",
+        "description": "Further details about the encounter.",
+        "adl14_code": "at0048"
+    }
+}

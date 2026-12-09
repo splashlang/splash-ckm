@@ -1,0 +1,79 @@
+{
+    "id1": {
+        "text": "Breast feeding summary",
+        "description": "Summary or persistent information about the all breastfeeding experience of an individual.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Status",
+        "description": "",
+        "adl14_code": "at0002"
+    },
+    "id7": {
+        "text": "Description",
+        "description": "Narrative description about the overall breastfeeding history for an individual.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Per episode",
+        "description": "Detail about a discrete episode of breastfeeding activity.",
+        "adl14_code": "at0007"
+    },
+    "id11": {
+        "text": "Start date",
+        "description": "The date when the episode of breastfeeding commenced.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Stop date",
+        "description": "The date when the episode of breastfeeding ceased.",
+        "adl14_code": "at0011"
+    },
+    "id10": {
+        "text": "Episode description",
+        "description": "Narrative description about breastfeeding during the identified episode.",
+        "adl14_code": "at0009"
+    },
+    "id15": {
+        "text": "Last updated",
+        "description": "The date when the breast feeding summary was last updated.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0015"
+    },
+    "at3": {
+        "text": "Currently breastfeeding",
+        "description": "The individual is currently breastfeeding.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Previous breastfeeding",
+        "description": "The individual has breastfed in the past.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Never breastfed",
+        "description": "The individual has never breastfed.",
+        "adl14_code": "at0005"
+    },
+    "id13": {
+        "text": "Comment",
+        "description": "Additional narrative about all breastfeeding not captured in other fields.",
+        "adl14_code": "at0012"
+    },
+    "id9": {
+        "text": "Episode label",
+        "description": "Identification of an episode of breastfeeding - either as a number in a sequence and/or a named event.",
+        "comment": "For example: '2' as the second episode within a sequence of episodes; or 'James' if describing the breastfeeding after the birth of an infant named James.",
+        "adl14_code": "at0008"
+    },
+    "ac9000": {
+        "text": "Status (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

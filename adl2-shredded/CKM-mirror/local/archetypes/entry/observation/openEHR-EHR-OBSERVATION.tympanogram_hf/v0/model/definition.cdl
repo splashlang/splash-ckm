@@ -1,0 +1,305 @@
+	OBSERVATION[id1] matches {
+		data matches {
+			HISTORY[id2] matches {
+				events cardinality matches {1..*; unordered} matches {
+					EVENT[id3] occurrences matches {0..1} matches {
+						data matches {
+							ITEM_TREE[id4] matches {
+								items cardinality matches {0..*; unordered} matches {
+									CLUSTER[id13] occurrences matches {0..2} matches {
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[id10] occurrences matches {1} matches {
+												value matches {
+													DV_CODED_TEXT[id9015] matches {
+														defining_code matches {[ac9000]}
+													}
+												}
+											}
+											CLUSTER[id28] occurrences matches {0..1} matches {
+												items cardinality matches {2..*; unordered} matches {
+													ELEMENT[id14] occurrences matches {0..1} matches {
+														value matches {
+															DV_QUANTITY[id9016] matches {
+																property matches {[at9001]}
+																[magnitude, units, precision] matches {
+																	[{|-600.0..200.0|}, {"daPa"}, {0}],
+																	[{|>=0.0|}, {"mm[H2O]"}, {|>=0|}]
+																}
+															}
+														}
+													}
+													ELEMENT[id15] occurrences matches {0..1} matches {
+														value matches {
+															DV_QUANTITY[id9017] matches {
+																property matches {[at9002]}
+																magnitude matches {|0.0..5.0|}
+																units matches {"mmho"}
+																precision matches {1}
+															}
+														}
+													}
+													ELEMENT[id75] occurrences matches {0..1} matches {
+														value matches {
+															DV_QUANTITY[id9018] matches {
+																property matches {[at9002]}
+																units matches {"mmho"}
+															}
+														}
+													}
+													ELEMENT[id87] occurrences matches {0..1} matches {
+														value matches {
+															DV_QUANTITY[id9019] matches {
+																property matches {[at9002]}
+																units matches {"mmho"}
+															}
+														}
+													}
+													ELEMENT[id19] occurrences matches {0..1} matches {
+														value matches {
+															DV_QUANTITY[id9020] matches {
+																property matches {[at9003]}
+																[magnitude, units, precision] matches {
+																	[{|0.0..5.0|}, {"cc3"}, {1}],
+																	[{|0.0..5.0|}, {"ml"}, {1}]
+																}
+															}
+														}
+													}
+													ELEMENT[id76] occurrences matches {0..1} matches {
+														value matches {
+															DV_QUANTITY[id9021] matches {
+																property matches {[at9003]}
+																[units] matches {
+																	[{"ml"}],
+																	[{"cc3"}]
+																}
+															}
+														}
+													}
+													ELEMENT[id77] occurrences matches {0..1} matches {
+														value matches {
+															DV_QUANTITY[id9022] matches {
+																property matches {[at9004]}
+																[magnitude, units, precision] matches {
+																	[{|200.0..2000.0|}, {"Hz"}, {0}],
+																	[{|0.2..2.0|}, {"kHz"}, {1}]
+																}
+															}
+														}
+													}
+													ELEMENT[id78] occurrences matches {0..1} matches {
+														value matches {
+															DV_QUANTITY[id9023] matches {
+																property matches {[at9004]}
+																[units] matches {
+																	[{"Hz"}],
+																	[{"kHz"}]
+																}
+															}
+														}
+													}
+													ELEMENT[id30] occurrences matches {0..1} matches {
+														value matches {
+															DV_QUANTITY[id9024] matches {
+																property matches {[at9001]}
+																magnitude matches {|0.0..400.0|}
+																units matches {"daPa"}
+																precision matches {0}
+															}
+														}
+													}
+													ELEMENT[id31] occurrences matches {0..1} matches {
+														value matches {
+															DV_QUANTITY[id9025] matches {
+																property matches {[at9002]}
+																units matches {"mmho"}
+															}
+															DV_PROPORTION[id9026] matches {
+																numerator matches {|0.0..1.0|}
+																is_integral matches {false}
+																type matches {1}
+															}
+														}
+													}
+												}
+											}
+											ELEMENT[id32] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9027] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id33] matches {
+												value matches {
+													DV_TEXT[id9028] 
+												}
+											}
+											ELEMENT[id5] occurrences matches {0..1} matches {
+												value matches {
+													DV_CODED_TEXT[id9029] matches {
+														defining_code matches {[ac9005]}
+													}
+												}
+											}
+											ELEMENT[id67] occurrences matches {0..1} matches {
+												value matches {
+													DV_CODED_TEXT[id9030] matches {
+														defining_code matches {[ac9006]}
+													}
+												}
+											}
+											ELEMENT[id34] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9031] 
+												}
+											}
+										}
+									}
+									ELEMENT[id37] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9032] 
+										}
+									}
+									ELEMENT[id21] matches {
+										value matches {
+											DV_MULTIMEDIA[id9033] matches {
+												media_type matches {[ac9012]}
+											}
+										}
+									}
+									ELEMENT[id22] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9034] 
+										}
+									}
+								}
+							}
+						}
+					}
+					POINT_EVENT[id38] occurrences matches {0..1} matches {
+						data matches {
+							use_node ITEM_TREE[id9035] /data[id2]/events[id3]/data[id4]
+						}
+					}
+					POINT_EVENT[id39] occurrences matches {0..1} matches {
+						data matches {
+							use_node ITEM_TREE[id9036] /data[id2]/events[id3]/data[id4]
+						}
+					}
+					POINT_EVENT[id40] occurrences matches {0..1} matches {
+						data matches {
+							use_node ITEM_TREE[id9037] /data[id2]/events[id3]/data[id4]
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id41] matches {
+				items cardinality matches {0..*; unordered} matches {
+					CLUSTER[id83] occurrences matches {0..1} matches {
+						items cardinality matches {1..*; unordered} matches {
+							ELEMENT[id81] occurrences matches {0..1} matches {
+								value matches {
+									DV_QUANTITY[id9038] matches {
+										property matches {[at9004]}
+										[magnitude, units, precision] matches {
+											[{|226.0..2000.0|}, {"Hz"}, {0}],
+											[{|0.226..2.0|}, {"kHz"}, {3}]
+										}
+									}
+								}
+							}
+							ELEMENT[id47] occurrences matches {0..1} matches {
+								value matches {
+									DV_QUANTITY[id9039] matches {
+										property matches {[at9013]}
+										[units] matches {
+											[{"daPa/s"}],
+											[{"mm[H2O]/s"}]
+										}
+									}
+								}
+							}
+							ELEMENT[id52] occurrences matches {0..1} matches {
+								value matches {
+									DV_QUANTITY[id9040] matches {
+										property matches {[at9001]}
+										magnitude matches {|-600.0..400.0|}
+										units matches {"daPa"}
+										precision matches {0}
+									}
+								}
+							}
+							ELEMENT[id53] occurrences matches {0..1} matches {
+								value matches {
+									DV_QUANTITY[id9041] matches {
+										property matches {[at9001]}
+										magnitude matches {|-600.0..400.0|}
+										units matches {"daPa"}
+										precision matches {0}
+									}
+								}
+							}
+						}
+					}
+					CLUSTER[id51] occurrences matches {0..1} matches {
+						items cardinality matches {1..*; unordered} matches {
+							ELEMENT[id82] occurrences matches {0..1} matches {
+								value matches {
+									DV_QUANTITY[id9042] matches {
+										property matches {[at9001]}
+										[magnitude, units, precision] matches {
+											[{|-600.0..400.0|}, {"daPa"}, {0}],
+											[{|-600.0..400.0|}, {"mm[H2O]"}, {|>=0|}]
+										}
+									}
+								}
+							}
+							ELEMENT[id86] occurrences matches {0..1} matches {
+								value matches {
+									DV_QUANTITY[id9043] matches {
+										property matches {[at9014]}
+										units matches {"Hz/s"}
+									}
+								}
+							}
+							ELEMENT[id84] occurrences matches {0..1} matches {
+								value matches {
+									DV_QUANTITY[id9044] matches {
+										property matches {[at9004]}
+										[magnitude, units, precision] matches {
+											[{|200.0..2000.0|}, {"Hz"}, {0}],
+											[{|0.2..2.0|}, {"kHz"}, {1}]
+										}
+									}
+								}
+							}
+							ELEMENT[id85] occurrences matches {0..1} matches {
+								value matches {
+									DV_QUANTITY[id9045] matches {
+										property matches {[at9004]}
+										[magnitude, units, precision] matches {
+											[{|200.0..2000.0|}, {"Hz"}, {0}],
+											[{|0.2..2.0|}, {"kHz"}, {1}]
+										}
+									}
+								}
+							}
+						}
+					}
+					allow_archetype CLUSTER[id54] matches {
+						include
+							archetype_id/value matches {/openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*/}
+					}
+					ELEMENT[id55] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9046] 
+						}
+					}
+				}
+			}
+		}
+	}
+

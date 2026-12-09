@@ -1,0 +1,96 @@
+{
+    "id1": {
+        "text": "Menstruasjonssyklus",
+        "description": "Detaljer om én menstruasjonssyklus.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i et templat eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Menstruasjonens start",
+        "description": "Startdato for menstruasjonsblødningen i én syklus.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Menstruasjonens varighet",
+        "description": "Menstruasjonsblødningens varighet i denne syklusen.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Beskrivelse av menstruasjonssyklusen",
+        "description": "Fritekstbeskrivelse av menstruasjonssyklusen.",
+        "comment": "For eksempel en gjennombruddsblødning eller avvik fra en typisk syklus.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Relativ mengde",
+        "description": "En subjektiv vurdering av blødningsmengden for gjeldende syklus, relatert til typiske sykluser for individet.",
+        "adl14_code": "at0007"
+    },
+    "at9": {
+        "text": "Mer enn normalt",
+        "description": "Økt blødning i forhold til normalt.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Normal, eller typisk blødning",
+        "description": "Normal menstruasjonsblødning.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Mindre enn normalt",
+        "description": "Mindre blødning enn normalt.",
+        "adl14_code": "at0011"
+    },
+    "id14": {
+        "text": "Blodkoagler",
+        "description": "Tilstedeværelse av koagler.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Tilstede",
+        "description": "Det forekom blodkoagler i menstruasjonsblødningen.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Fraværende",
+        "description": "Det forekom ikke blodkoagler i menstruasjonsblødningen.",
+        "adl14_code": "at0015"
+    },
+    "id20": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere strukturerte detaljer om menstruasjonssyklusen.",
+        "comment": "For eksempel menstruasjonssymptomer.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Bakenforliggende faktorer",
+        "description": "Bakenforliggende faktorer som kan ha innvirkning på menstruasjonen",
+        "comment": "For eksempel: stress, Hormonell antikonsepsjon, postpartum perioden, perimenopausal eller hormonerstatningsterapi (HRT), kjente fibromyomer, intrauterin antikonsepsjon (ikke hormonell) eller medisiner. Koding med en terminologi foretrekkes der det er mulig.",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0023"
+    },
+    "id33": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om menstruasjonssyklusen som ikke er omfattet av andre felt.",
+        "adl14_code": "at0032"
+    },
+    "ac9000": {
+        "text": "Relativ mengde (synthesised)",
+        "description": "En subjektiv vurdering av blødningsmengden for gjeldende syklus, relatert til typiske sykluser for individet. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Blodkoagler (synthesised)",
+        "description": "Tilstedeværelse av koagler. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

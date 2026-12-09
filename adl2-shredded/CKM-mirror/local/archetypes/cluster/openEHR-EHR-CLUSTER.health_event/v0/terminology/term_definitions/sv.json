@@ -1,0 +1,58 @@
+{
+    "id1": {
+        "text": "Hälsorelaterad händelse",
+        "description": "Detaljer om en specifik hälsorelaterad händelse.",
+        "comment": "Till exempel: en förgiftning, överdos eller trauma.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Händelsenamn",
+        "description": "Identifiering av händelsen som inträffade.",
+        "adl14_code": "at0001"
+    },
+    "id8": {
+        "text": "Omständigheter",
+        "description": "Berättande beskrivning av sammanhanget och omständigheterna kring evenemanget.",
+        "adl14_code": "at0007"
+    },
+    "id3": {
+        "text": "Beskrivning",
+        "description": "En berättande beskrivning av händelsen.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Tiden som gått",
+        "description": "Tiden mellan händelsen och tiden för klinisk bedömning.",
+        "adl14_code": "at0005"
+    },
+    "id9": {
+        "text": "Bidragande faktor",
+        "description": "Identifiering av faktorer som bidrar till händelsen.",
+        "adl14_code": "at0008"
+    },
+    "id4": {
+        "text": "Tidigare symtom och händelser",
+        "description": "Symtom och händelser som föregick indexhändelsen.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Associerade symtom och händelser",
+        "description": "Symtom och händelser som inträffade vid tidpunkten för indexhändelsen.",
+        "adl14_code": "at0004"
+    },
+    "id10": {
+        "text": "Ytterligare detaljer",
+        "description": "Strukturerad information om specifika aspekter av händelsen.",
+        "adl14_code": "at0009"
+    },
+    "id7": {
+        "text": "Bevittna",
+        "description": "Identifiering av andra som bevittnat händelsen.",
+        "adl14_code": "at0006"
+    },
+    "id11": {
+        "text": "*Comment (en)",
+        "description": "*Additional narrative about the health event, not captured in other fields. (en)",
+        "adl14_code": "at0010"
+    }
+}

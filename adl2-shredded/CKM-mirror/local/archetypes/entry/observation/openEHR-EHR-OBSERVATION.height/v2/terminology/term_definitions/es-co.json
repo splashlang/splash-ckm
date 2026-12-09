@@ -1,0 +1,70 @@
+{
+    "id1": {
+        "text": "Altura/Longitud",
+        "description": "La altura o longitud del cuerpo se mide desde la coronilla de la cabeza hasta la planta del pie.",
+        "comment": "La altura se mide con la persona en posición de pie y la longitud del cuerpo en posición decúbito.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Cualquier evento",
+        "description": "Instante de tiempo predeterminado, no especificado o evento de intervalo que puede definirse explícitamente en una plantilla o durante la ejecución.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Altura/Longitud",
+        "description": "La longitud del cuerpo desde la coronilla de la cabeza hasta la planta del pie.",
+        "adl14_code": "at0004"
+    },
+    "id12": {
+        "text": "Dispositivo",
+        "description": "Descripción del dispositivo utilizado para medir la altura o longitud del cuerpo.",
+        "adl14_code": "at0011"
+    },
+    "id15": {
+        "text": "Posición",
+        "description": "Posición del individuo al momento de la medición.",
+        "adl14_code": "at0014"
+    },
+    "at16": {
+        "text": "De pie",
+        "description": "La altura se mide estando de pie sobre ambos pies con el peso distribuido uniformemente, talones juntos y ambas nalgas y talones en contacto con una tabla vertical.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Comentario",
+        "description": "Información narrativa adicional sobre la medición, no capturada en otros campos.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Factores confusos",
+        "description": "Descripción narrativa de cualquier problema o factor que pueda afectar a la medición.",
+        "comment": "Por ejemplo: notificación de amputación.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Acostado",
+        "description": "La longitud se mide en posición totalmente extendida y decúbito, con la pelvis plana, piernas extendidas y pies flexionados.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Nacimiento",
+        "description": "Por lo general, la primera medición de longitud, registrada poco después del nacimiento. Este evento se utilizará solo una vez por historial médico.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Extensión",
+        "description": "Información adicional necesaria para capturar contenido local o alinearse con otros modelos/formalismos de referencia.",
+        "comment": "Por ejemplo: requisitos de información local o metadatos adicionales para alinearse con equivalentes en FHIR o CIMI.",
+        "adl14_code": "at0022"
+    },
+    "at9000": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Posición (synthesised)",
+        "description": "Posición del individuo al momento de la medición. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

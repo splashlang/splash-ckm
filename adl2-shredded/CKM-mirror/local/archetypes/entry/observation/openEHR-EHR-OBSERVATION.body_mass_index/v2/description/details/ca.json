@@ -1,0 +1,21 @@
+{
+    "language": "[ISO_639-1::ca]",
+    "purpose": "Registrar l'índex de massa corporal (IMC) d'un pacient.",
+    "use": "S'utilitza per registrar l'índex de massa corporal tant d'adults com de nens.\r\n\r\nS'utilitza per introduir l'Índex de Massa corporal de forma manual (és a dir, calculat i introduït directament pel clínic), o automàticament (és a dir, el càlcul i l'entrada es fa automàticament per una aplicació de programari, basada en mesures d'alçada i pes separades).\r\n\r\nFórmules: l'índex de massa corporal es calcula normalment com a pes (kg) / [alçada (m) al quadrat). Aquesta és la fórmula assumida llevat que s'especifiqui el contrari en l'element Fórmula dins del Protocol. Alternativament estimeu l'índex de massa corporal utilitzant lliures i polzades: pes (lb) / [alçada (a) al quadrat] x 703 (amb unces (oz) i fraccions canviades a valors decimals).\r\n\r\nEn algunes situacions, la fórmula de l'Índex de Massa del Cos és corregida per exemple per al seu ús en amputats - aquesta fórmula específica es pot registrar com a part del protocol. Alternativament, el càlcul de l'Índex de Massa del Cos comú es pot utilitzar amb amputats i lesions o discapacitats similars si s'utilitza l'alçada i/o el pes ajustat, segons correspongui, en lloc de l'alçada i el pes reals. Vegeu openEHR-EHR-OBSERVATION.height-adjusted i openEHR-EHR-OBSERVATION.body.weight-adjusted.\r\n\r\nVegeu la referència de l'OMS per ajustar l'alçada/longitud de l'índex de massa corporal en pediatria.\r\n\r\nEn nens i adolescents, l'IMC ha de ser avaluat utilitzant gràfics de referència relacionats amb l'edat.",
+    "misuse": "No està destinat a registrar informació relativa als percentils de l'índex de massa corporal - utilitzeu l'arquetip OBSERVATION.child.growth per a aquest propòsit.",
+    "keywords": [
+        "obesitat",
+        "índex",
+        "massa",
+        "corporal",
+        "IMC",
+        "anorèxia",
+        "Quetelet",
+        "desnutrició",
+        "problemes",
+        "en",
+        "el",
+        "desenvolupament",
+        "bulímia"
+    ]
+}

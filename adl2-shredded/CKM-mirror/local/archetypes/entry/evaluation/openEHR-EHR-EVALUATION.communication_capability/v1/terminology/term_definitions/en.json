@@ -1,0 +1,76 @@
+{
+    "id1": {
+        "text": "Communication capability",
+        "description": "The ability of an individual to communicate.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Description",
+        "description": "Narrative description about the overall capability of an individual to communicate, including impairments and need for communication aids.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Language",
+        "description": "Language and method of communication for an individual.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Additional details",
+        "description": "Additional structured details about the individual's overall communication capability.",
+        "adl14_code": "at0005"
+    },
+    "id10": {
+        "text": "Overall comment",
+        "description": "Additional overall narrative about the communication capability of an individual not captured in other fields.",
+        "adl14_code": "at0009"
+    },
+    "id13": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Last updated",
+        "description": "Date when the Communication capability was last updated.",
+        "adl14_code": "at0013"
+    },
+    "id16": {
+        "text": "Per language",
+        "description": "Details about the capabilities of an individual for a specific language.",
+        "comment": "The run-time name constraint can be used to specify whether the language is preferred for communication by the individual, or an alternative.",
+        "adl14_code": "at0015"
+    },
+    "id19": {
+        "text": "Capability details",
+        "description": "Additional structured details about the communication capability for the specific language.",
+        "comment": "For example: details about proficiency.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Preferred language",
+        "description": "Preferred language and/or method of communication for an individual.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Alternative language",
+        "description": "Other language, and/or method of communication that could be used for an individual.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Comment",
+        "description": "Additional narrative about the specific language capability not captured in other fields.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Communication aid",
+        "description": "Identification of an aid to assist communication.",
+        "comment": "For example: a hearing aid or tactile reading device. Coding of 'Communication aid' with a terminology is preferred, where possible. Details about the actual communication aid should preferably be recorded using the EVALUATION.device_summary archetype.",
+        "adl14_code": "at0022"
+    },
+    "ac9000": {
+        "text": "Per language (synthesised)",
+        "description": "Details about the capabilities of an individual for a specific language. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

@@ -1,0 +1,84 @@
+{
+    "id1": {
+        "text": "Communication électronique",
+        "description": "Détails relatifs à un type spécifique de communication électronique.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Type",
+        "description": "Le type ou la forme de communication électronique.",
+        "comment": "L'ensemble de valeurs DV_CODED_TEXT permet d'enregistrer les communications électroniques les plus courantes utilisées dans le domaine de la santé. Si d'autres alternatives sont nécessaires, le type de données DV_TEXT peut être utilisé pour enregistrer d'autres types de communications électroniques, tels que les réseaux sociaux ou les URL de visioconférence, au sein d'un template.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Valeur",
+        "description": "Combinaison unique de caractères alphanumériques, permettant de représenter le « Type ».",
+        "comment": "Par exemple : indicatif régional + numéro de téléphone fixe/de téléavertisseur ; indicatif pays + numéro de téléphone mobile ; ou adresse e-mail.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Usage",
+        "description": "La fonction ou l'usage du type de communication électronique identifié.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Commentaire",
+        "description": "Informations supplémentaires concernant la communication électronique qui ne sont pas reprises dans d’autres champs.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Téléphone mobile (portable)",
+        "description": "Pour les SMS ou les appels vocaux.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Téléphone (à l'exclusion des téléphones portables)",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Courriel",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Téléavertisseur",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Fax",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Usage professionnelle",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Usage personnel",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Usage professionnel et personnel",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Détails supplémentaires",
+        "description": "Détails supplémentaires concernant la communication électronique.",
+        "adl14_code": "at0013"
+    },
+    "ac9000": {
+        "text": "Type (synthesised)",
+        "description": "Le type ou la forme de communication électronique. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Usage (synthesised)",
+        "description": "La fonction ou l'usage du type de communication électronique identifié. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

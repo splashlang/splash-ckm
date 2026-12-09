@@ -1,0 +1,13 @@
+	EVALUATION[id1.1] matches {
+		/data[id2]/items matches {
+			ELEMENT[id3] occurrences matches {0} 
+			ELEMENT[id5.1] 
+			use_archetype CLUSTER[id4.1, openEHR-EHR-CLUSTER.t_openehr_confirmed-occupation_record.v1] 
+			ELEMENT[id7] occurrences matches {0} 
+			ELEMENT[id5] occurrences matches {0} 
+		}
+		/protocol[id8]/items matches {
+			ELEMENT[id10] occurrences matches {0} 
+		}
+	}
+

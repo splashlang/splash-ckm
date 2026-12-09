@@ -1,0 +1,118 @@
+{
+    "id1": {
+        "text": "*Pulse oximetry(en)",
+        "description": "*Blood oxygen and related measurements, measured by pulse oximetry or pulse CO-oximetry.(en)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "إحدى الوقائع",
+        "description": " \r\nواقعة زمنية\r\n",
+        "adl14_code": "at0002"
+    },
+    "id7": {
+        "text": "*SpO₂(en)",
+        "description": "*The saturation of oxygen in the peripheral blood, measured via pulse oximetry.(en)",
+        "comment": "*SpO₂ is defined as the percentage of oxyhaemoglobin (HbO₂) to the total concentration of haemoglobin (HbO₂ + deoxyhaemoglobin) in peripheral blood.(en)",
+        "adl14_code": "at0006"
+    },
+    "id10": {
+        "text": "*Sensor site(en)",
+        "description": "*The site of the measurement sensor.(en)",
+        "comment": "*For example: Right index finger, left earlobe. Coding with a terminology is preferred, if possible.(en)",
+        "adl14_code": "at0009"
+    },
+    "id16": {
+        "text": "*Inspired oxygen(en)",
+        "description": "*Details of the amount of oxygen available to the subject at the time of observation.(en)",
+        "comment": "*Assumed values of 21% oxygen concentration, Fi02 of 0.21 and oxygen flow rate of 0 l/min or 0 ml/min.(en)",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "*Confounding factors(en)",
+        "description": "*Comment on and record other incidental factors that may be affect interpretation of the observation.(en)",
+        "comment": "*For example, motion, pain, poor perfusion, infant feeding, peripheral hypothermia, sedation.(en)",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "الجهيزة",
+        "description": " \r\nتفاصيل حول جهيزة قياس التأكسج بطريقة غير باضعة.\r\n",
+        "adl14_code": "at0018"
+    },
+    "id35": {
+        "text": "المجهود",
+        "description": " \r\nتفاصيل حول النشاط البدني الذي تتم ممارسته في وقت القياس.\r\n",
+        "adl14_code": "at0034"
+    },
+    "id37": {
+        "text": "*Comment(en)",
+        "description": "*A text comment about the pulse oximetry result.(en)",
+        "adl14_code": "at0036"
+    },
+    "id45": {
+        "text": "*SpOC(en)",
+        "description": "*The oxygen content of the peripheral blood, calculated based on pulse oximetry and pulse CO-oximetry.(en)",
+        "adl14_code": "at0044"
+    },
+    "id46": {
+        "text": "*SpCO(en)",
+        "description": "*The saturation of carboxyhaemoglobin in the perpiheral blood, measured via pulse CO-oximetry.(en)",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "*SpMet(en)",
+        "description": "*The saturation of metaemoglobin in the peripheral blood, measured via pulse CO-oximetry.(en)",
+        "adl14_code": "at0046"
+    },
+    "id55": {
+        "text": "التموج",
+        "description": " \r\nقراءة تموجية متعلقة بقياس التأكسج.\r\n",
+        "adl14_code": "at0054"
+    },
+    "id59": {
+        "text": "*Interpretation(en)",
+        "description": "*Single word, phrase or brief description which represents the clinical meaning and significance of the measurements.(en)",
+        "comment": "*Coding with a terminology is preferred, if possible. For example, normal oxygen saturation or hypoxaemia.(en)",
+        "adl14_code": "at0058"
+    },
+    "id60": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local context or to align with other reference models/formalisms.(en)",
+        "comment": "*e.g. Local hospital departmental infomation or additional metadata to align with HL7 or CDISC equivalents.(en)",
+        "adl14_code": "at0059"
+    },
+    "id61": {
+        "text": "*Multimedia image(en)",
+        "description": "*Details of a series of oximetry readings, other than waveforms, expressed as a multimedia image or series of images. Waveforms should be recorded using the Waveform slot and associated cluster archetype.(en)",
+        "adl14_code": "at0060"
+    },
+    "id62": {
+        "text": "*Pre/post-ductal(en)",
+        "description": "*Sensor site relative to the ductus arteriosus in neonates, to determine whether the blood supply to limb of the sensor site is pre- or post-ductal in cases of patent ductus arteriosa.(en)",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "*Pre-ductal(en)",
+        "description": "*The sensor site is pre-ductal.(en)",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "*Post-ductal(en)",
+        "description": "*The sensor site is post-ductal.(en)",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "*Indeterminate(en)",
+        "description": "*Unable to assess whether the sensor site is pre- or post-ductal.(en)",
+        "adl14_code": "at0064"
+    },
+    "at9000": {
+        "text": "* Concentration (en)",
+        "description": "* Concentration (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "*Pre/post-ductal(en) (synthesised)",
+        "description": "*Sensor site relative to the ductus arteriosus in neonates, to determine whether the blood supply to limb of the sensor site is pre- or post-ductal in cases of patent ductus arteriosa.(en) (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

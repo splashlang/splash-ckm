@@ -1,0 +1,474 @@
+	CLUSTER[id1] matches {
+		items cardinality matches {1..*; unordered} matches {
+			ELEMENT[id50] matches {
+				value matches {
+					DV_QUANTITY[id9002] matches {
+						property matches {[at9000]}
+						[magnitude, units] matches {
+							[{|>=0.0|}, {"nm"}],
+							[{|>=0.0|}, {"um"}],
+							[{|>=0.0|}, {"mm"}],
+							[{|>=0.0|}, {"cm"}],
+							[{|>=0.0|}, {"m"}],
+							[{|>=0.0|}, {"[in_i]"}],
+							[{|>=0.0|}, {"[ft_i]"}]
+						}
+					}
+					DV_INTERVAL<DV_QUANTITY>[id9003] matches {
+						lower matches {
+							DV_QUANTITY[id9004] matches {
+								property matches {[at9000]}
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"nm"}],
+									[{|>=0.0|}, {"um"}],
+									[{|>=0.0|}, {"mm"}],
+									[{|>=0.0|}, {"cm"}],
+									[{|>=0.0|}, {"m"}],
+									[{|>=0.0|}, {"[in_i]"}],
+									[{|>=0.0|}, {"[ft_i]"}]
+								}
+							}
+						}
+						upper matches {
+							DV_QUANTITY[id9005] matches {
+								property matches {[at9000]}
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"nm"}],
+									[{|>=0.0|}, {"um"}],
+									[{|>=0.0|}, {"mm"}],
+									[{|>=0.0|}, {"cm"}],
+									[{|>=0.0|}, {"m"}],
+									[{|>=0.0|}, {"[in_i]"}],
+									[{|>=0.0|}, {"[ft_i]"}]
+								}
+							}
+						}
+					}
+				}
+			}
+			ELEMENT[id51] matches {
+				value matches {
+					DV_QUANTITY[id9006] matches {
+						property matches {[at9000]}
+						[magnitude, units] matches {
+							[{|>=0.0|}, {"nm"}],
+							[{|>=0.0|}, {"um"}],
+							[{|>=0.0|}, {"mm"}],
+							[{|>=0.0|}, {"cm"}],
+							[{|>=0.0|}, {"m"}],
+							[{|>=0.0|}, {"[in_i]"}],
+							[{|>=0.0|}, {"[ft_i]"}]
+						}
+					}
+					DV_INTERVAL<DV_QUANTITY>[id9007] matches {
+						lower matches {
+							DV_QUANTITY[id9008] matches {
+								property matches {[at9000]}
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"nm"}],
+									[{|>=0.0|}, {"um"}],
+									[{|>=0.0|}, {"mm"}],
+									[{|>=0.0|}, {"cm"}],
+									[{|>=0.0|}, {"m"}],
+									[{|>=0.0|}, {"[in_i]"}],
+									[{|>=0.0|}, {"[ft_i]"}]
+								}
+							}
+						}
+						upper matches {
+							DV_QUANTITY[id9009] matches {
+								property matches {[at9000]}
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"nm"}],
+									[{|>=0.0|}, {"um"}],
+									[{|>=0.0|}, {"mm"}],
+									[{|>=0.0|}, {"cm"}],
+									[{|>=0.0|}, {"m"}],
+									[{|>=0.0|}, {"[in_i]"}],
+									[{|>=0.0|}, {"[ft_i]"}]
+								}
+							}
+						}
+					}
+				}
+			}
+			ELEMENT[id55] matches {
+				value matches {
+					DV_QUANTITY[id9010] matches {
+						property matches {[at9000]}
+						[magnitude, units] matches {
+							[{|>=0.0|}, {"nm"}],
+							[{|>=0.0|}, {"um"}],
+							[{|>=0.0|}, {"mm"}],
+							[{|>=0.0|}, {"cm"}],
+							[{|>=0.0|}, {"m"}],
+							[{|>=0.0|}, {"[in_i]"}],
+							[{|>=0.0|}, {"[ft_i]"}]
+						}
+					}
+					DV_INTERVAL<DV_QUANTITY>[id9011] matches {
+						lower matches {
+							DV_QUANTITY[id9012] matches {
+								property matches {[at9000]}
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"nm"}],
+									[{|>=0.0|}, {"um"}],
+									[{|>=0.0|}, {"mm"}],
+									[{|>=0.0|}, {"cm"}],
+									[{|>=0.0|}, {"m"}],
+									[{|>=0.0|}, {"[in_i]"}],
+									[{|>=0.0|}, {"[ft_i]"}]
+								}
+							}
+						}
+						upper matches {
+							DV_QUANTITY[id9013] matches {
+								property matches {[at9000]}
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"nm"}],
+									[{|>=0.0|}, {"um"}],
+									[{|>=0.0|}, {"mm"}],
+									[{|>=0.0|}, {"cm"}],
+									[{|>=0.0|}, {"m"}],
+									[{|>=0.0|}, {"[in_i]"}],
+									[{|>=0.0|}, {"[ft_i]"}]
+								}
+							}
+						}
+					}
+				}
+			}
+			ELEMENT[id54] matches {
+				value matches {
+					DV_QUANTITY[id9014] matches {
+						property matches {[at9000]}
+						[magnitude, units] matches {
+							[{|>=0.0|}, {"nm"}],
+							[{|>=0.0|}, {"um"}],
+							[{|>=0.0|}, {"mm"}],
+							[{|>=0.0|}, {"cm"}],
+							[{|>=0.0|}, {"m"}],
+							[{|>=0.0|}, {"[in_i]"}],
+							[{|>=0.0|}, {"[ft_i]"}]
+						}
+					}
+					DV_INTERVAL<DV_QUANTITY>[id9015] matches {
+						lower matches {
+							DV_QUANTITY[id9016] matches {
+								property matches {[at9000]}
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"nm"}],
+									[{|>=0.0|}, {"um"}],
+									[{|>=0.0|}, {"mm"}],
+									[{|>=0.0|}, {"cm"}],
+									[{|>=0.0|}, {"m"}],
+									[{|>=0.0|}, {"[in_i]"}],
+									[{|>=0.0|}, {"[ft_i]"}]
+								}
+							}
+						}
+						upper matches {
+							DV_QUANTITY[id9017] matches {
+								property matches {[at9000]}
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"nm"}],
+									[{|>=0.0|}, {"um"}],
+									[{|>=0.0|}, {"mm"}],
+									[{|>=0.0|}, {"cm"}],
+									[{|>=0.0|}, {"m"}],
+									[{|>=0.0|}, {"[in_i]"}],
+									[{|>=0.0|}, {"[ft_i]"}]
+								}
+							}
+						}
+					}
+				}
+			}
+			ELEMENT[id83] matches {
+				value matches {
+					DV_QUANTITY[id9018] matches {
+						property matches {[at9000]}
+						[magnitude, units] matches {
+							[{|>=0.0|}, {"nm"}],
+							[{|>=0.0|}, {"um"}],
+							[{|>=0.0|}, {"mm"}],
+							[{|>=0.0|}, {"cm"}],
+							[{|>=0.0|}, {"m"}],
+							[{|>=0.0|}, {"[in_i]"}],
+							[{|>=0.0|}, {"[ft_i]"}]
+						}
+					}
+					DV_INTERVAL<DV_QUANTITY>[id9019] matches {
+						lower matches {
+							DV_QUANTITY[id9020] matches {
+								property matches {[at9000]}
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"nm"}],
+									[{|>=0.0|}, {"um"}],
+									[{|>=0.0|}, {"mm"}],
+									[{|>=0.0|}, {"cm"}],
+									[{|>=0.0|}, {"m"}],
+									[{|>=0.0|}, {"[in_i]"}],
+									[{|>=0.0|}, {"[ft_i]"}]
+								}
+							}
+						}
+						upper matches {
+							DV_QUANTITY[id9021] matches {
+								property matches {[at9000]}
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"nm"}],
+									[{|>=0.0|}, {"um"}],
+									[{|>=0.0|}, {"mm"}],
+									[{|>=0.0|}, {"cm"}],
+									[{|>=0.0|}, {"m"}],
+									[{|>=0.0|}, {"[in_i]"}],
+									[{|>=0.0|}, {"[ft_i]"}]
+								}
+							}
+						}
+					}
+				}
+			}
+			ELEMENT[id53] matches {
+				value matches {
+					DV_QUANTITY[id9022] matches {
+						property matches {[at9000]}
+						[magnitude, units] matches {
+							[{|>=0.0|}, {"nm"}],
+							[{|>=0.0|}, {"um"}],
+							[{|>=0.0|}, {"mm"}],
+							[{|>=0.0|}, {"cm"}],
+							[{|>=0.0|}, {"m"}],
+							[{|>=0.0|}, {"[in_i]"}],
+							[{|>=0.0|}, {"[ft_i]"}]
+						}
+					}
+					DV_INTERVAL<DV_QUANTITY>[id9023] matches {
+						lower matches {
+							DV_QUANTITY[id9024] matches {
+								property matches {[at9000]}
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"nm"}],
+									[{|>=0.0|}, {"um"}],
+									[{|>=0.0|}, {"mm"}],
+									[{|>=0.0|}, {"cm"}],
+									[{|>=0.0|}, {"m"}],
+									[{|>=0.0|}, {"[in_i]"}],
+									[{|>=0.0|}, {"[ft_i]"}]
+								}
+							}
+						}
+						upper matches {
+							DV_QUANTITY[id9025] matches {
+								property matches {[at9000]}
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"nm"}],
+									[{|>=0.0|}, {"um"}],
+									[{|>=0.0|}, {"mm"}],
+									[{|>=0.0|}, {"cm"}],
+									[{|>=0.0|}, {"m"}],
+									[{|>=0.0|}, {"[in_i]"}],
+									[{|>=0.0|}, {"[ft_i]"}]
+								}
+							}
+						}
+					}
+				}
+			}
+			ELEMENT[id81] matches {
+				value matches {
+					DV_QUANTITY[id9026] matches {
+						property matches {[at9000]}
+						[magnitude, units] matches {
+							[{|>=0.0|}, {"nm"}],
+							[{|>=0.0|}, {"um"}],
+							[{|>=0.0|}, {"mm"}],
+							[{|>=0.0|}, {"cm"}],
+							[{|>=0.0|}, {"m"}],
+							[{|>=0.0|}, {"[in_i]"}],
+							[{|>=0.0|}, {"[ft_i]"}]
+						}
+					}
+					DV_INTERVAL<DV_QUANTITY>[id9027] matches {
+						lower matches {
+							DV_QUANTITY[id9028] matches {
+								property matches {[at9000]}
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"nm"}],
+									[{|>=0.0|}, {"um"}],
+									[{|>=0.0|}, {"mm"}],
+									[{|>=0.0|}, {"cm"}],
+									[{|>=0.0|}, {"m"}],
+									[{|>=0.0|}, {"[in_i]"}],
+									[{|>=0.0|}, {"[ft_i]"}]
+								}
+							}
+						}
+						upper matches {
+							DV_QUANTITY[id9029] matches {
+								property matches {[at9000]}
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"nm"}],
+									[{|>=0.0|}, {"um"}],
+									[{|>=0.0|}, {"mm"}],
+									[{|>=0.0|}, {"cm"}],
+									[{|>=0.0|}, {"m"}],
+									[{|>=0.0|}, {"[in_i]"}],
+									[{|>=0.0|}, {"[ft_i]"}]
+								}
+							}
+						}
+					}
+				}
+			}
+			ELEMENT[id56] matches {
+				value matches {
+					DV_QUANTITY[id9030] matches {
+						property matches {[at9000]}
+						[magnitude, units] matches {
+							[{|>=0.0|}, {"nm"}],
+							[{|>=0.0|}, {"um"}],
+							[{|>=0.0|}, {"mm"}],
+							[{|>=0.0|}, {"cm"}],
+							[{|>=0.0|}, {"m"}],
+							[{|>=0.0|}, {"[in_i]"}],
+							[{|>=0.0|}, {"[ft_i]"}]
+						}
+					}
+					DV_INTERVAL<DV_QUANTITY>[id9031] matches {
+						lower matches {
+							DV_QUANTITY[id9032] matches {
+								property matches {[at9000]}
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"nm"}],
+									[{|>=0.0|}, {"um"}],
+									[{|>=0.0|}, {"mm"}],
+									[{|>=0.0|}, {"cm"}],
+									[{|>=0.0|}, {"m"}],
+									[{|>=0.0|}, {"[in_i]"}],
+									[{|>=0.0|}, {"[ft_i]"}]
+								}
+							}
+						}
+						upper matches {
+							DV_QUANTITY[id9033] matches {
+								property matches {[at9000]}
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"nm"}],
+									[{|>=0.0|}, {"um"}],
+									[{|>=0.0|}, {"mm"}],
+									[{|>=0.0|}, {"cm"}],
+									[{|>=0.0|}, {"m"}],
+									[{|>=0.0|}, {"[in_i]"}],
+									[{|>=0.0|}, {"[ft_i]"}]
+								}
+							}
+						}
+					}
+				}
+			}
+			ELEMENT[id82] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id9034] matches {
+						property matches {[at9001]}
+						[units] matches {
+							[{"um2"}],
+							[{"mm2"}],
+							[{"cm2"}],
+							[{"m2"}],
+							[{"[sin_i]"}],
+							[{"[sft_i]"}]
+						}
+					}
+					DV_INTERVAL<DV_QUANTITY>[id9035] matches {
+						lower matches {
+							DV_QUANTITY[id9036] matches {
+								property matches {[at9001]}
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"um2"}],
+									[{|>=0.0|}, {"mm2"}],
+									[{|>=0.0|}, {"cm2"}],
+									[{|>=0.0|}, {"m2"}],
+									[{|>=0.0|}, {"[sin_i]"}],
+									[{|>=0.0|}, {"[sft_i]"}]
+								}
+							}
+						}
+						upper matches {
+							DV_QUANTITY[id9037] matches {
+								property matches {[at9001]}
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"um2"}],
+									[{|>=0.0|}, {"mm2"}],
+									[{|>=0.0|}, {"cm2"}],
+									[{|>=0.0|}, {"m2"}],
+									[{|>=0.0|}, {"[sin_i]"}],
+									[{|>=0.0|}, {"[sft_i]"}]
+								}
+							}
+						}
+					}
+				}
+			}
+			ELEMENT[id47] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id9038] matches {
+						[magnitude, units] matches {
+							[{|>=0.0|}, {"uL"}],
+							[{|>=0.0|}, {"ml"}],
+							[{|>=0.0|}, {"cl"}],
+							[{|>=0.0|}, {"dL"}],
+							[{|>=0.0|}, {"L"}],
+							[{|>=0.0|}, {"um3"}],
+							[{|>=0.0|}, {"mm3"}],
+							[{|>=0.0|}, {"cm3"}],
+							[{|>=0.0|}, {"dm3"}],
+							[{|>=0.0|}, {"[foz_us]"}],
+							[{|>=0.0|}, {"[gal_us]"}],
+							[{|>=0.0|}, {"[pt_us]"}]
+						}
+					}
+					DV_INTERVAL<DV_QUANTITY>[id9039] matches {
+						lower matches {
+							DV_QUANTITY[id9040] matches {
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"uL"}],
+									[{|>=0.0|}, {"ml"}],
+									[{|>=0.0|}, {"cl"}],
+									[{|>=0.0|}, {"dL"}],
+									[{|>=0.0|}, {"L"}],
+									[{|>=0.0|}, {"um3"}],
+									[{|>=0.0|}, {"mm3"}],
+									[{|>=0.0|}, {"cm3"}],
+									[{|>=0.0|}, {"dm3"}],
+									[{|>=0.0|}, {"[foz_us]"}],
+									[{|>=0.0|}, {"[gal_us]"}],
+									[{|>=0.0|}, {"[pt_us]"}]
+								}
+							}
+						}
+						upper matches {
+							DV_QUANTITY[id9041] matches {
+								[magnitude, units] matches {
+									[{|>=0.0|}, {"uL"}],
+									[{|>=0.0|}, {"ml"}],
+									[{|>=0.0|}, {"cl"}],
+									[{|>=0.0|}, {"dL"}],
+									[{|>=0.0|}, {"L"}],
+									[{|>=0.0|}, {"um3"}],
+									[{|>=0.0|}, {"mm3"}],
+									[{|>=0.0|}, {"cm3"}],
+									[{|>=0.0|}, {"dm3"}],
+									[{|>=0.0|}, {"[foz_us]"}],
+									[{|>=0.0|}, {"[gal_us]"}],
+									[{|>=0.0|}, {"[pt_us]"}]
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+

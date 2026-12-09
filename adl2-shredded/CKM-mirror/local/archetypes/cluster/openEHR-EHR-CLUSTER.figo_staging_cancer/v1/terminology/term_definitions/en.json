@@ -1,0 +1,78 @@
+{
+    "id1": {
+        "text": "FIGO staging of gynaecological cancer",
+        "description": "The staging of gynaecological cancer using the FIGO staging system.",
+        "comment": "FIGO - The International Federation of Gynecology and Obstetrics.\r\n",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "FIGO stage",
+        "description": "The FIGO stage selected from the specified 'Staging criteria'.",
+        "comment": "Coding with a FIGO stage appropriate for the gynaecological cancer is expected. For example: 'IIA' or 'IVB'.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Molecular subtype",
+        "description": "FIGO molecular subtype related to the gynaecological cancer being classified.",
+        "comment": "Coding with a FIGO molecular subtype appropriate for the gynaecological cancer is expected. For example: p53abn or POLEmut.\r\nThis information can be used in conjunction with traditional staging criteria to provide a more comprehensive understanding of the cancer and enhance clinical decision-making.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "FIGO version",
+        "description": "The version of the FIGO staging system used for the assessment.",
+        "comment": "For example: 2009.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Staging criteria",
+        "description": "Identification of the organ- or tissue-specific FIGO criteria used for staging.",
+        "comment": "Coding with a FIGO stage appropriate for the gynaecological cancer is expected. For example: 'IIA' or 'IVB'.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "FIGO stage with molecular classification",
+        "description": "Concatenation of FIGO stage and molecular subtype with 'm' as delimiter.",
+        "comment": "For example: IIImPOLEmut or IVmPOLEmut.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Cervix uteri",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Corpus uteri (endometrium)",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Uterine sarcoma",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Ovary, fallopian tube, and peritoneum",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Vagina",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Vulva",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Gestational trophoblastic neoplasia",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "ac9000": {
+        "text": "Staging criteria (synthesised)",
+        "description": "Identification of the organ- or tissue-specific FIGO criteria used for staging. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

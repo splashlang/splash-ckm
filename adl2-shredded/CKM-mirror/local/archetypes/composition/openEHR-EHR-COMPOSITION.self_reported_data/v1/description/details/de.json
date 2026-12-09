@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Ein Container für Informationen, die von einer Person bereitgestellt werden, um patientengenerierten von klinisch generierten Gesundheitsdaten zu unterscheiden.",
+    "use": "Zur Verwendung als genirischer Container zur Repräsentation von Informationen, die von einer Person bereitgestellt werden, um patientengenerierten von klinisch generierten Gesundheitsdaten zu unterscheiden.\r\n\r\nDer inhaltliche Umfang dieses Archetyps kann sehr breit sein und viele Kontexte umfassen. Der erwartete Umfang des Inhalts umfasst, ist aber nicht beschränkt auf:\r\n\r\n- selbst erstellte Antworten auf Fragebögen, einschließlich PREMs oder PROMs\r\n- Schmerz- oder Stimmungstagebuch\r\n- Rauchertagebuch\r\n- selbst erstellte Gesundheitszusammenfassung zum Teilen mit anderen\r\n- Selbstüberwachung von Messungen und Beobachtungen\r\n\r\nDie erwartete Verwendung dieses Archetyps umfasst, ist aber nicht beschränkt auf:\r\n\r\n- Abgabe eines selbstbeantworteten Fragebogens an einen Kliniker vor einem geplanten Kontakt\r\n- Übermittlung eines Kontaktanfrageformulars\r\n- tägliche Messungen innerhalb einer persönlichen Gesundheitsakte\r\n- von Patienten eingegebene Daten in einem gemeinsam genutzten klinischen Portal\r\n- Patientengenerierte Datensätze von Informationen von persönlichen oder medizinischen Geräten\r\n\r\nDie Hauptkomponente Sections/Content wurde absichtlich nicht eingeschränkt. Dadurch kann sie mit beliebigen SECTION- oder ENTRY-Archetypen gefüllt werden, die für den klinischen Zweck innerhalb eines Templates geeignet sind.",
+    "misuse": "Nicht zur Repräsentation von klinisch generierten Datensätzen verwenden.",
+    "keywords": [
+        "Fragebogen, Selbstauskunft, Selbstbericht, Formular, Bogen, Umfrage, PROM, PREM, PRO, Tagebuch, Diary"
+    ]
+}

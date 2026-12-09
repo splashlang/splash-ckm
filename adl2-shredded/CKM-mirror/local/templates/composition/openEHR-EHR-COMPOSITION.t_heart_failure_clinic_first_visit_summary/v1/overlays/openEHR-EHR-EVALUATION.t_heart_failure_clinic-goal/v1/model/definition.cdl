@@ -1,0 +1,19 @@
+	EVALUATION[id1.1] matches {
+		/data[id2]/items[id3]/value matches {
+			DV_TEXT[id9003] matches {}.default matches {
+				value matches {"Control blood pressure"}
+			}
+		}
+		/data[id2]/items matches {
+			ELEMENT[id4] occurrences matches {0} 
+			ELEMENT[id5] occurrences matches {0} 
+			ELEMENT[id14] occurrences matches {0} 
+		}
+		/data[id2]/items[id6]/items[id8]/value[id9020]/magnitude matches {|0..200|}
+		/data[id2]/items[id6]/items[id8]/value[id9020]/units matches {"mm[Hg]"}
+		/data[id2]/items[id6]/items matches {
+			ELEMENT[id9] occurrences matches {0} 
+			ELEMENT[id10] occurrences matches {0} 
+		}
+	}
+

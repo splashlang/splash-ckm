@@ -1,0 +1,20 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For registrering av strukturerte detaljer om et enkelt fysisk sted på eller i menneskekroppen i forhold til andre makroskopiske anatomiske landemerker.",
+    "use": "Brukes for å registrere strukturerte og ensartede detaljer om et enkelt identifisert fysisk sted på eller i menneskekroppen ved å beskrive lokaliseringen i relasjon til identifiserte makroskopiske anatomiske landemerker. Det kan være nødvendig å beskrive en enkel fysisk lokalisering med mer enn en relativ lokalisering - for eksempel 2 cm inferiort for \"landemerke A\" OG 3 cm medialt for \"landemerke B\".\r\n\r\nNoen arketyper inneholder et enkelt dataelement for enkel beskrivelse av et sted på kroppen - for eksempel OBSERVATION.blood_pressure (Blodtrykk), og CLUSTER.symptom_sign (Symptom/sykdomstegn). I tilfeller hvor verdisettet er forutsigbart og enkelt å definere, er disse dataelementene en meget nøyaktig og praktisk måte for å registrere og gjenfinne et anatomisk sted. I tilfeller når den anatomiske lokaliseringen ikke er veldefinert eller må defineres i en applikasjon, kan det være mer fleksibelt å bruke denne strukturerte arketypen.\r\n\r\nDenne arketypen er spesifikt designet for bruk i ENTRY- og CLUSTER-arketyper som gir konteksten for det identifiserte kroppsstedet.\r\n\r\nKliniske brukstilfeller:\r\n-5 cm inferiort i forhold til venstre tibiale tuberositas.\r\n-2 cm medialt for den høyre brystvorten.\r\n-5 cm innenfor analåpningen.\r\n\r\nI en situasjon hvor CLUSTER.anatomical_location (Anatomisk lokalisering) bare kan brukes for å navngi en større eller uspesifikk kroppsdel, kan bruken av denne arketypen i \"Alternativ struktur\"-SLOTet understøtte registreringen av en mer presis lokasjon - f.eks. 2 cm anteriort for fossa cubiti på venstre arm eller 4 cm under høyre costal kant i midtclaviculær linjen på brystveggen på høyre side.",
+    "misuse": "Brukes ikke for å registrere \"unilateral\" eller \"bilateral\", da disse uttrykkene er kvalifikatorer for konklusjoner heller enn anatomiske lokaliseringer.\r\n\r\nBrukes ikke for spesifisering av et enkelt navngitt fysisk sted på kroppen som venstre femur eller den mediale del av nesen. Bruk arketypen CLUSTER.anatomical_location (Anatomisk lokalisering) for dette.\r\n\r\nBrukes ikke for å spesifisere mikroskopiske anatomiske lokaliseringer.",
+    "keywords": [
+        "sted",
+        "lokalisering",
+        "anatomisk",
+        "relativ",
+        "omtrentlig",
+        "anatomisk region",
+        "topografisk sted",
+        "topografisk anatomi",
+        "makroskopisk anatomi",
+        "makroskopisk",
+        "anatomi",
+        "plassering"
+    ]
+}

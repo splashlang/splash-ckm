@@ -1,0 +1,24 @@
+{
+    "id1.1": {
+        "text": "Burn-affected body surface area",
+        "description": "Estimation of the proportion of body surface area affected by a burn.",
+        "adl14_code": "at0000.1"
+    },
+    "id5.1": {
+        "text": "Condition name",
+        "description": "The name of the injury or disease affected the skin.",
+        "comment": "For example: burn; or psoriasis. Coding of the condition name with an external terminology is preferred, where possible. ",
+        "adl14_code": "at0004.1"
+    },
+    "at0.1": {
+        "text": "Burn",
+        "description": "The condition is a burn.",
+        "adl14_code": "at0.1"
+    },
+    "id0.2": {
+        "text": "Cause of burn",
+        "description": "The aetiology of the burn.",
+        "comment": "For example: thermal; cold; radiation; chemical; or electrical.",
+        "adl14_code": "at0.2"
+    }
+}

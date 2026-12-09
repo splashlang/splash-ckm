@@ -1,0 +1,12 @@
+	SECTION[id1.1] matches {
+		items matches {
+			use_archetype OBSERVATION[id0.9013, openEHR-EHR-OBSERVATION.t_treat_registry-blood_pressure.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9014, openEHR-EHR-OBSERVATION.t_treat_registry-height.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9015, openEHR-EHR-OBSERVATION.t_treat_registry-body_weight.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9016, openEHR-EHR-OBSERVATION.t_treat_registry-exam.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9017, openEHR-EHR-OBSERVATION.t_treat_registry-fitzpatrick_skin.v1] 
+			use_archetype OBSERVATION[id0.9018, openEHR-EHR-OBSERVATION.t_treat_registry-exam_2.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9019, openEHR-EHR-OBSERVATION.t_treat_registry-exam_3.v1] occurrences matches {0..1} 
+		}
+	}
+

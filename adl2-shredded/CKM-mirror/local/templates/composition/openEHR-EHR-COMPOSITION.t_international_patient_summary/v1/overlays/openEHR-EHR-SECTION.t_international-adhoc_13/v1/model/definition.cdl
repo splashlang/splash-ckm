@@ -1,0 +1,7 @@
+	SECTION[id1.1] matches {
+		items matches {
+			use_archetype EVALUATION[id0.9047, openEHR-EHR-EVALUATION.t_international-problem_diagnosis_3.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[id0.9048, openEHR-EHR-EVALUATION.t_international-clinical_synopsis.v1] occurrences matches {0..1} 
+		}
+	}
+

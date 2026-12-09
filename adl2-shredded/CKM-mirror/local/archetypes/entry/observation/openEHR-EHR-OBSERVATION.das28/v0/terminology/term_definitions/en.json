@@ -1,0 +1,59 @@
+{
+    "id1": {
+        "text": "Disease Activity Score-28 (DAS28)",
+        "description": "Assessment tool used as a measure of disease activity in rheumatoid arthritis (RA), using ESR result.",
+        "comment": "28 joints are examined in this assessment.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Point in time",
+        "description": "Default, unspecified point in time event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Tender joint count",
+        "description": "The total number of tender joints observed.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Swollen joint count",
+        "description": "The total number of swollen joints observed.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "ESR result",
+        "description": "Erythrocyte sedimentation rate test result.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Global health",
+        "description": "Visual analogue scale assessment of overall health and disease activity.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "DAS28 score",
+        "description": "Total DAS 28 score.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0010"
+    },
+    "id16": {
+        "text": "DAS28(3) score",
+        "description": "DAS 28 score using only 3 variables, when the Global health parameter is not available.",
+        "adl14_code": "at0015"
+    },
+    "at9000": {
+        "text": "Velocity",
+        "description": "Velocity",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "Qualified real",
+        "description": "Qualified real",
+        "adl14_code": "at9001"
+    }
+}

@@ -1,0 +1,48 @@
+	CLUSTER[id1.1] matches {
+		items matches {
+			allow_archetype CLUSTER[id6] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.imaging_exam-lymph_node(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.imaging_exam-lymph_node_group(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.imaging_exam-abnormality(-[a-zA-Z0-9_]+)*\.v0\..*/}
+			}
+			after [id8]
+			ELEMENT[id0.2] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id0.9001] matches {
+						property matches {[at0.9000]}
+						[magnitude, units, precision] matches {
+							[{|>=0.0|}, {"mm"}, {0}],
+							[{|>=0.0|}, {"cm"}, {1}]
+						}
+					}
+				}
+			}
+			ELEMENT[id0.3] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id0.9002] matches {
+						property matches {[at0.9000]}
+						[magnitude, units, precision] matches {
+							[{|>=0.0|}, {"mm"}, {0}],
+							[{|>=0.0|}, {"cm"}, {1}]
+						}
+					}
+				}
+			}
+			ELEMENT[id0.4] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id0.9003] matches {
+						property matches {[at0.9000]}
+						[magnitude, units, precision] matches {
+							[{|>=0.0|}, {"mm"}, {0}],
+							[{|>=0.0|}, {"cm"}, {1}]
+						}
+					}
+				}
+			}
+		}
+		/items[id2.1]/value matches {
+			DV_CODED_TEXT[id9000.1] matches {
+				defining_code matches {[at0.1]}
+			}
+		}
+	}
+

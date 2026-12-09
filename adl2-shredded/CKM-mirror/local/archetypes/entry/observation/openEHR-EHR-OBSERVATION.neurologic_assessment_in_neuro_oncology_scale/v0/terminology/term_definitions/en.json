@@ -1,0 +1,353 @@
+{
+    "id1": {
+        "text": "Neurologic Assessment in Neuro-Oncology (NANO) scale",
+        "description": "The NANO scale is a tool for assessing neurologic function in patients with brain tumor.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Gait",
+        "description": "",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Normal",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Abnormal but walks without assistance",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Abnormal and requires assistance (companion, cane, walker, etc.)",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Unable to walk",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Strength",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Normal",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Movement present but decreased against resistance",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Movement present but none against resistance",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "No movement",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Ataxia (upper extremity)",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Able to finger to nose touch without difficulty",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Able to finger to nose touch but difficult",
+        "description": "",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Unable to finger to nose touch",
+        "description": "",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Sensation",
+        "description": "",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Normal",
+        "description": "",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Decreased but aware of sensory modality",
+        "description": "",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Unaware of sensory modality",
+        "description": "",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Visual fields",
+        "description": "",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Normal",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Inconsistent or equivocal partial hemianopsia (≥ quadrantopsia)",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Consistent or unequivocal partial hemianopsia (≥ quadrantopsia)",
+        "description": "",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Complete hemianopsia",
+        "description": "",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Facial strength",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Normal",
+        "description": "",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Mild/moderate weakness",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Severe facial weakness",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Language",
+        "description": "",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Normal",
+        "description": "",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Abnormal but easily conveys meaning to examiner",
+        "description": "Includes word finding difficulty; few paraphasic errors/neologisms/word substitutions; but able to form sentences (full/broken).",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Abnormal and difficulty conveying meaning to examiner",
+        "description": "Includes inability to form sentences (<4 words per phrase/sentence); limited word output; fluent but \"empty\" speech.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Abnormal. If verbal, unable to convey meaning to the examiner OR non-verbal (mute/global aphasia)",
+        "description": "",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Level of consciousness",
+        "description": "",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Normal",
+        "description": "",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Drowsy (easily arousable)",
+        "description": "",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "Somnolent (difficult to arouse)",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Unarousable/coma",
+        "description": "",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Behavior",
+        "description": "",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Normal",
+        "description": "",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "Mild/moderate alteration",
+        "description": "",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "Severe alteration",
+        "description": "",
+        "adl14_code": "at0044"
+    },
+    "id47": {
+        "text": "ITEM_TREE",
+        "description": "",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Not assessed",
+        "description": "",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Not evaluable",
+        "description": "",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Not assessed",
+        "description": "",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "Not evaluable",
+        "description": "",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "Not assessed",
+        "description": "",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "Not evaluable",
+        "description": "",
+        "adl14_code": "at0052"
+    },
+    "at53": {
+        "text": "Not assessed",
+        "description": "",
+        "adl14_code": "at0053"
+    },
+    "at54": {
+        "text": "Not evaluable",
+        "description": "",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Not assessed",
+        "description": "",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Not evaluable",
+        "description": "",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Not assessed",
+        "description": "",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Not evaluable",
+        "description": "",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Not assessed",
+        "description": "",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Not evaluable",
+        "description": "",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Not assessed",
+        "description": "",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Not evaluable",
+        "description": "",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Not assessed",
+        "description": "",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Not evaluable",
+        "description": "",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Additional details",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0065"
+    },
+    "id67": {
+        "text": "Overall NANO score",
+        "description": "",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "Neurological response",
+        "description": "≥2 level improvement in at least one domain without worsening in other domains from baseline or best level of function that is not attributable to change in concurrent medications or recovery from a comorbid event.",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "Neurological progression",
+        "description": "≥2 level worsening from baseline or best level of function within ≥1 domain or worsening to the highest score within ≥1 domain that is felt to be related to underlying tumor progression and not attributable to a comorbid event or change in concurrent medication.",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Neurological stability",
+        "description": "Neurologic function that does not meet criteria for neurologic response, neurologic progression, non-evaluable, or not assessed.",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "Not assessed",
+        "description": "If the clinician omits evaluation of that particular domain during his/her examination.",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "Non-evaluable",
+        "description": "If it is more likely than not that a factor other than underlying tumor activity contributed to an observed change in neurologic function.",
+        "adl14_code": "at0071"
+    },
+    "ac9000": {
+        "text": "Overall NANO score (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

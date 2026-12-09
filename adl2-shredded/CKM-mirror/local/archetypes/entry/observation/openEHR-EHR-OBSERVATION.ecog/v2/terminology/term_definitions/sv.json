@@ -1,0 +1,53 @@
+{
+    "id1": {
+        "text": "Performance status enligt ECOG",
+        "description": "En skala som används av vårdpersonal för att bedöma patientens funktionsstatus vid cancer.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Ospecificerad händelse",
+        "description": "Ospecificerad standardhändelse vid en tidpunkt eller inom ett tidsintervall som explicit kan definieras i en mall eller genereras automatiskt av vissa IT-system.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Performance status enligt ECOG",
+        "description": "Funktionsstatus enligt ECOG hos en patient med cancer.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Asymtomatisk",
+        "description": "Fullt aktiv, kan utföra alla aktiviteter som innan sjukdomen debuterade, utan restriktioner.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Symtomatisk men fullt rörlig",
+        "description": "Begränsningar i fysiskt krävande aktiviteter men rörlig och kan utföra lättare arbeten, till exempel lättare hushållsarbete, kontorsarbete.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Symtomatisk, tillbringar mindre än 50 % av tiden i sängen under dagtid",
+        "description": "Rörlig och kan ta hand om sig själv men inte utföra något arbete, är uppegående mer än 50 % under dagtid.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Symtomatisk, är inte sängbunden men tillbringar mer än 50 % av tiden till sängs",
+        "description": "Kapabel till begränsad självskötsel, ligger till sängs eller sitter i stol 50 % eller mer under dagtid.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Sängbunden",
+        "description": "Kan inte utföra någon självskötsel.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Avliden",
+        "description": "Patienten har avlidit.",
+        "adl14_code": "at0010"
+    },
+    "id13": {
+        "text": "Tilläggsinformation",
+        "description": "Plats för tilläggsinformation som krävs för lokala anpassningar eller anpassning till andra referensmodeller eller formella krav.",
+        "comment": "Exempelvis lokala informationskrav eller metadata för anpassning till FHIR.",
+        "adl14_code": "at0012"
+    }
+}

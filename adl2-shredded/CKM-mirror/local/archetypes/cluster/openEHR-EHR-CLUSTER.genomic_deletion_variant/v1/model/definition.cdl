@@ -1,0 +1,24 @@
+	CLUSTER[id1] matches {
+		items cardinality matches {1..*; unordered} matches {
+			ELEMENT[id2] occurrences matches {1} matches {
+				value matches {
+					DV_COUNT[id9000] 
+				}
+			}
+			ELEMENT[id6] occurrences matches {0..1} matches {
+				value matches {
+					DV_COUNT[id9001] 
+				}
+			}
+			ELEMENT[id9] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9002] 
+				}
+			}
+			allow_archetype CLUSTER[id10] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.reference_sequence(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+	}
+

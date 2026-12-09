@@ -1,0 +1,18 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere den histologiske graden av uroteliale neoplasmer i henhold til WHO Histological Typing of Urinary Bladder Tumours (1973).",
+    "use": "Brukes for å registrere den histologiske graden av uroteliale neoplasmer i henhold til WHO Histological Typing of Urinary Bladder Tumours (1973).\r\n\r\nArketypen er laget for å benyttes i en ENTRY-arketype som vil gi den kliniske eller patologiske konteksten. For eksempel: I SLOTet \"Spesifikke detaljer\" i arketypen EVALUATION.problem_diagnosis (Problem/diagnose), i en relevant patologirelatert CLUSTER-arketype som igjen nøstes i arketypen OBSERVATION.laboratory_test_result (Laboratoriesvar) eller innen andre ENTRY- eller CLUSTER-arketyper der det er klinisk passende.",
+    "misuse": "Brukes ikke for å registrere 2004/2016-revisjonen av WHO histologisk grad av uroteliale neoplasmer. Bruk arketypen CLUSTER.who_grade_urothelial_neoplasms_2004 for dette formålet.",
+    "keywords": [
+        "urotelial",
+        "blære",
+        "tumor",
+        "neoplasme",
+        "carcinom",
+        "histologi",
+        "patologi",
+        "grad",
+        "gradering",
+        "klassifikasjon"
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record details of the transportation process of an identified item between two or more sites.",
+    "use": "Use to record details of the transportation process of an identified item between two or more sites, particularly when this is relevant to identify any issues, time delays or problems that may impact the quality of transported items for critical activities such as laboratory analysis or tissue transplantation.\r\n\r\nThis archetype is intended to be nested within the 'Transportation details' SLOT in any archetypes where it is context- & content-appropriate. \r\n\r\nIn addition, it is possible to record fine details about each phase of a multi-step transportation process by nesting this archetype, one instance per step, within the 'Transportation step' SLOT within this archetype.\r\n\r\nExample use cases include, but are not limited to:\r\n- within the INSTRUCTION.service_request to describe the required transportation for a specimen, specimen container or biological specimen such as a donated organ.\r\n- within a laboratory-related ACTION archetype to describe how a specimen or specimen container has been transported, particularly where this is relevant to potential issues with the quality of the specimen for analysis.\r\n- within OBSERVATION.laboratory_test_result to record details of the specimen or container transportation.",
+    "keywords": [
+        "specimen, transport, collection, delivery, container, handling, process, step, biospecimen"
+    ]
+}

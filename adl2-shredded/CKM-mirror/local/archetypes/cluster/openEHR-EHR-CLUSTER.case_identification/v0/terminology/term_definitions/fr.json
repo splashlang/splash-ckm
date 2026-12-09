@@ -1,0 +1,42 @@
+{
+    "id1": {
+        "text": "Identification de cas",
+        "description": "Pour enregistrer des détails d'identification d'un cas à des fins de santé publique.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Identifiant de cas",
+        "description": "L'identifiant de ce cas.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Date de début du cas",
+        "description": "La date de début du cas.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Statut",
+        "description": "Le statut du cas. Un statut « complété » signifie que le patient a été associé à l'identifiant de cas indiqué.\r\nUn statut « annulé » signifie que le patient a été associé par erreur à l'identifiant de cas.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Complété",
+        "description": "Le cas a été associé à l'identifiant de cas indiqué.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Annulé",
+        "description": "Le sujet a été associé par erreur à l'identifiant de cas.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Cas identifié",
+        "description": "Description textuelle ou codée du cas identifié.",
+        "adl14_code": "at0006"
+    },
+    "ac9000": {
+        "text": "Statut (synthesised)",
+        "description": "Le statut du cas. Un statut « complété » signifie que le patient a été associé à l'identifiant de cas indiqué.\r\nUn statut « annulé » signifie que le patient a été associé par erreur à l'identifiant de cas. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

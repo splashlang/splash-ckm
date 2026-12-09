@@ -1,0 +1,196 @@
+{
+    "id1": {
+        "text": "Kroppssegmentets längd",
+        "description": "Mätning av avståndet mellan två ytanatomiska punkter.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Ospecificerad händelse",
+        "description": "Ospecificerad standardhändelse vid en tidpunkt eller inom ett tidsintervall som explicit kan definieras i en mall eller genereras automatiskt av vissa IT-system.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Benämning på kroppssegment",
+        "description": "Benämning på det uppmätta kroppssegmentet.",
+        "comment": "Använd elementet \"Mätmetod\" och/eller \"Mätningens start-/slutpunkt\" för att registrera hur mätningen genomförs.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Lateralitet",
+        "description": "Sida för det uppmätta segmentet.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Vänster",
+        "description": "Kroppens vänstra sida.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Höger",
+        "description": "Kroppens högra sida.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Längd",
+        "description": "Uppmätt längd av kroppssegmentet.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Kommentar",
+        "description": "Kommentarer avseende mätning av omkrets för kroppssegmentet som inte beskrivs i övriga fält.",
+        "adl14_code": "at0009"
+    },
+    "id12": {
+        "text": "Möjliga felkällor",
+        "description": "Beskrivning av faktorer och felkällor som kan påverka bedömningen av det uppmätta kroppssegmentet.",
+        "comment": "Exempelvis ett samarbetsovilligt barn.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Medelvärdesmått",
+        "description": "Medelvärdet av ett flertal mätningar utförda vid samma tillfälle och på samma kroppssegment.",
+        "adl14_code": "at0012"
+    },
+    "id16": {
+        "text": "Mätinstrument",
+        "description": "Information om det instrument som används för mätning.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Tilläggsinformation",
+        "description": "Plats för att infoga tilläggsinformation som krävs för lokala anpassningar eller anpassning till andra referensmodeller eller formella krav.",
+        "comment": "Exempelvis lokala informationskrav eller metadata för anpassning till FHIR- eller CIMI-motsvarigheter.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Sitthöjd",
+        "description": "Vertikalt avstånd mellan sittyta och hjässa. Mätning av överkroppslängd utförs när individen sitter upprätt.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Överarmslängd",
+        "description": "Avstånd mellan skuldra och armbåge.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Benlängd",
+        "description": "Avstånd mellan höftled och fotled.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Femurlängd",
+        "description": "Avstånd mellan höftled och knäled.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Fotlängd",
+        "description": "Avstånd mellan häl och spetsen på längsta tå.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Crown-rump length",
+        "description": "Avstånd mellan hjässa och nedre delen av torso.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Knähöjd",
+        "description": "Avstånd mellan fotsulan och toppen av underbenet.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Armlängd",
+        "description": "Avstånd från fingertopp till fingertopp när båda armarna är utsträckta vinkelrätt mot kroppen.",
+        "adl14_code": "at0024"
+    },
+    "id28": {
+        "text": "Mätmetod",
+        "description": "Beskrivning av den metod som används för mätning.",
+        "comment": "Specificera för att säkerställa att en sekvens av mätningar är utförda vid samma punkt och på samma sätt. Till exempel: 'Sitter med knä böjda i 90 grader'.",
+        "adl14_code": "at0027"
+    },
+    "id30": {
+        "text": "Mätningens startpunkt",
+        "description": "Identifiering av kroppsområde där mätningens startpunkt befinner sig.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Strukturerad startpunkt",
+        "description": "En strukturerad anatomisk lokalisering av startpunkten för mätningen.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Kroppsposition",
+        "description": "Individens position vid mätningstillfället.",
+        "adl14_code": "at0031"
+    },
+    "id34": {
+        "text": "Mätningens slutpunkt",
+        "description": "Identifiering av kroppsområde där mätningens slutpunkt befinner sig.",
+        "adl14_code": "at0033"
+    },
+    "id36": {
+        "text": "Strukturerad slutpunkt",
+        "description": "En strukturerad anatomisk lokalisering av slutpunkten för mätningen.",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Upprättstående ställning",
+        "description": "Upprättstående ställning vid tidpunkt för mätning.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Sittställning",
+        "description": "Sittställning (till exempel på säng eller stol) vid tidpunkt för mätning.",
+        "adl14_code": "at0037"
+    },
+    "at39": {
+        "text": "Liggande ställning",
+        "description": "Liggande ställning vid tidpunkt för mätning.",
+        "adl14_code": "at0039"
+    },
+    "at41": {
+        "text": "Underarmslängd",
+        "description": "Avstånd mellan armbåge och handled.",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Underbenslängd",
+        "description": "Avstånd mellan knäled och fotled.",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "*Shoulder height(en)",
+        "description": "*Vertical distance from the standing surface to the acromion.(en)",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "*Sitting shoulder height(en)",
+        "description": "*Vertical distance from the sitting surface to the acromion.(en)",
+        "adl14_code": "at0044"
+    },
+    "ac9000": {
+        "text": "Benämning på kroppssegment (synthesised)",
+        "description": "Benämning på det uppmätta kroppssegmentet. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Lateralitet (synthesised)",
+        "description": "Sida för det uppmätta segmentet. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "at9002": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9002"
+    },
+    "ac9003": {
+        "text": "Kroppsposition (synthesised)",
+        "description": "Individens position vid mätningstillfället. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "at9004": {
+        "text": "* mean (en)",
+        "description": "* mean (en)",
+        "adl14_code": "at9004"
+    }
+}

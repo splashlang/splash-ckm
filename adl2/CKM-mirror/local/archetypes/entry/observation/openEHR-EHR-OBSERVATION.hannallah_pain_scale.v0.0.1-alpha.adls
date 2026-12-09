@@ -1,0 +1,389 @@
+archetype (adl_version=2.3.0; rm_release=1.1.0; generated; uid=ee69ed3c-ec37-481e-8a5f-c0fe5255350d; build_uid=4823aaf9-986e-4680-9fca-e217d3a119e4)
+	openEHR-EHR-OBSERVATION.hannallah_pain_scale.v0.0.1-alpha
+
+language
+	original_language = <[ISO_639-1::en]>
+	translations = <
+		["es-ar"] = <
+			language = <[ISO_639-1::es-ar]>
+			author = <
+				["name"] = <"Alan D. March">
+				["organisation"] = <"Hospital Universitario Austral, Pilar, Buenos Aires, Argentina">
+				["email"] = <"alandmarch@gmail.com">
+			>
+		>
+	>
+
+description
+	lifecycle_state = <"in_development">
+	original_author = <
+		["name"] = <"Alan D. March">
+		["organisation"] = <"Hospital Universitario Austral, Pilar, Buenos Aires, Argentina">
+		["email"] = <"alandmarch@gmail.com">
+		["date"] = <"2016-07-21">
+	>
+	original_namespace = <"org.openehr">
+	original_publisher = <"openEHR Foundation">
+	custodian_namespace = <"org.openehr">
+	custodian_organisation = <"openEHR Foundation">
+	copyright = <"© openEHR Foundation">
+	licence = <"This work is licensed under the Creative Commons Attribution-ShareAlike 3.0 License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/3.0/.">
+	references = <
+		["1"] = <"Hannallah R, Broadman L, et al. Comparison of caudal and ilioinguinal/iliohypogastric nerve blocks for control of post-orchiopexy pain in pediatric ambulatory surgery. Anesthesiol. 1987; 66: 832-834.">
+		["2"] = <"Broadman LM, Rice LJ, Hannallah RS. Comparison of physiological and a visual analogue pain scale in children. Canadian J Anaesthes. 1988; 35 (Supplement): S137-S138.">
+		["3"] = <"Norden J, Hanallah R, et al. Reliability of an objective pain scale in children. J Pain and Symptom Management. 1991; 6: 196.">
+	>
+	conversion_details = <
+		["date"] = <"2026-12-08">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+		["source_adl_version"] = <"1.4">
+	>
+	other_details = <
+		["current_contact"] = <"Alan D. March <alandmarch@gmail.com>">
+		["MD5-CAM-1.0.1"] = <"B712FCDDBE36527346D1261C824CFB2F">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"A numerical scale for monitoring pain in children after surgery. Also used for monitoring pain in children outside postoperative setting.">
+			use = <"To be user only in patients age 8 months to 13 years.">
+			misuse = <"Not to be used for patients outside the intended age range.">
+			keywords = <"pain", "score", "blood pressure", "crying", "movements", "agitation", "Hannallah">
+		>
+		["es-ar"] = <
+			language = <[ISO_639-1::es-ar]>
+			purpose = <"Escala numérica para el monitoreo del dolor postoperatorio en niños. Tambén se la utiliza para el monitoreo del dolor en niños fuera del postoperatorio.">
+			use = <"Solo para ser utilizado en pacientes de edades entre 8 meses y 13 años.
+
+Para la evaluación de la tensión arterial sistólica se debe utilizar el promedio de los tres últimos registros.">
+			misuse = <"No se debe utilizar for fuera de los rangos etarios definidos.">
+			keywords = <"dolor", "escala", "tensión arterial", "presión arterial", "llanto", "movimientos", "agitación", "excitación", "Hannallah">
+		>
+	>
+
+definition
+	OBSERVATION[at0000] matches {
+		data matches {
+			HISTORY[at0001] matches {
+				events cardinality matches {1..*; unordered} matches {
+					POINT_EVENT[at0002] matches {
+						data matches {
+							ITEM_TREE[at0003] matches {
+								items cardinality matches {0..*; unordered} matches {
+									ELEMENT[at0004] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[at9000] matches {
+												[value, symbol] matches {
+													[{0}, {[at0005]}],
+													[{1}, {[at0006]}],
+													[{2}, {[at0007]}]
+												}
+											}
+										}
+									}
+									ELEMENT[at0008] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[at9001] matches {
+												[value, symbol] matches {
+													[{0}, {[at0009]}],
+													[{1}, {[at0010]}],
+													[{2}, {[at0011]}]
+												}
+											}
+										}
+									}
+									ELEMENT[at0012] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[at9002] matches {
+												[value, symbol] matches {
+													[{0}, {[at0013]}],
+													[{1}, {[at0014]}],
+													[{2}, {[at0015]}]
+												}
+											}
+										}
+									}
+									ELEMENT[at0016] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[at9003] matches {
+												[value, symbol] matches {
+													[{0}, {[at0017]}],
+													[{1}, {[at0018]}],
+													[{2}, {[at0019]}]
+												}
+											}
+										}
+									}
+									ELEMENT[at0020] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[at9004] matches {
+												[value, symbol] matches {
+													[{0}, {[at0021]}],
+													[{1}, {[at0022]}],
+													[{2}, {[at0023]}]
+												}
+											}
+										}
+									}
+									ELEMENT[at0024] occurrences matches {0..1} matches {
+										value matches {
+											DV_COUNT[at9005] matches {
+												magnitude matches {|0..10|}
+											}
+										}
+									}
+									ELEMENT[at0027] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[at9006] 
+										}
+									}
+								}
+							}
+						}
+						state matches {
+							ITEM_TREE[at0025] matches {
+								items cardinality matches {0..*; unordered} matches {
+									ELEMENT[at0026] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[at9007] 
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[at0028] matches {
+				items cardinality matches {0..*; unordered} matches {
+					allow_archetype CLUSTER[at0029] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000"] = <
+				text = <"Hannallah Objective Pain Scale (OPS)">
+				description = <"Numerical scale for monitoring pain in children after surgery.">
+			>
+			["at0002"] = <
+				text = <"Any event">
+				description = <"Specified point in time which may be explicitly defined in a template or at run-time.">
+			>
+			["at0004"] = <
+				text = <"Systolic blood pressure">
+				description = <"Changes in systolic blood pressure.">
+				comment = <"Use the average of the 3 previous measurements to determine the value for this parameter.">
+			>
+			["at0005"] = <
+				text = <"Increase < 20% of preoperative blood pressure">
+				description = <"Increase of preoperative blood pressure below 20%.">
+			>
+			["at0006"] = <
+				text = <"Increase 20-30% of preoperative blood pressure">
+				description = <"Increase of preoperative blood pressure between 20 and 30%.">
+			>
+			["at0007"] = <
+				text = <"Increase > 30% of preoperative blood pressure">
+				description = <"Increase of preoperative blood pressure above 30%.">
+			>
+			["at0008"] = <
+				text = <"Crying">
+				description = <"Presence and degree of crying.">
+			>
+			["at0009"] = <
+				text = <"Not crying">
+				description = <"Patient not crying.">
+			>
+			["at0010"] = <
+				text = <"Responds to age appropriate nurturing (tender loving care)">
+				description = <"Patient responds to age appropriate nurturing (tender loving care).">
+			>
+			["at0011"] = <
+				text = <"Does not respond to nurturing">
+				description = <"Patient does not respond to nurturing.">
+			>
+			["at0012"] = <
+				text = <"Movements">
+				description = <"Patient's movements.">
+			>
+			["at0013"] = <
+				text = <"No movements, relaxed">
+				description = <"Patient shows no movements and/or is relaxed.">
+			>
+			["at0014"] = <
+				text = <"Restless, moving about in bed constantly">
+				description = <"Patient is restless, moving about in bed constantly.">
+			>
+			["at0015"] = <
+				text = <"Thrashing (moving wildly) or rigid (stiff)">
+				description = <"Patient thrashing (moving wildly) or rigid (stiff).">
+			>
+			["at0016"] = <
+				text = <"Agitation">
+				description = <"Presence and degree of agitation.">
+			>
+			["at0017"] = <
+				text = <"Asleep or calm">
+				description = <"Patient asleep or calm.">
+			>
+			["at0018"] = <
+				text = <"Can be comforted to lessen the agitation (mild)">
+				description = <"Patient can be comforted to lessen the agitation (mild).">
+			>
+			["at0019"] = <
+				text = <"Cannot be comforted (hysterical)">
+				description = <"Patient cannot be comforted (hysterical).">
+			>
+			["at0020"] = <
+				text = <"Complaints of pain">
+				description = <"Presence and degree of pain.">
+			>
+			["at0021"] = <
+				text = <"Asleep or states no pain">
+				description = <"Patient asleep or states no pain.">
+			>
+			["at0022"] = <
+				text = <"Cannot localize">
+				description = <"Patient cannot localize pain.">
+			>
+			["at0023"] = <
+				text = <"Localizes pain">
+				description = <"Patient localizes pain.">
+			>
+			["at0024"] = <
+				text = <"Total score">
+				description = <"Total score.">
+			>
+			["at0026"] = <
+				text = <"Confounding factors">
+				description = <"Factors that may interfere with interpretation of the measurement.">
+			>
+			["at0027"] = <
+				text = <"Comment">
+				description = <"Any information not captured in the structured variables but important for adequate interpretation of the score.">
+			>
+			["at0029"] = <
+				text = <"Extension">
+				description = <"Additional information required to capture local content or to align with other reference models/formalisms.">
+				comment = <"For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.">
+			>
+		>
+		["es-ar"] = <
+			["at0000"] = <
+				text = <"Escala Objetiva del Dolor de Hannallah">
+				description = <"Escala numérica para el monitoreo del dolor en el postoperatorio de niños.">
+			>
+			["at0002"] = <
+				text = <"*Any event(en)">
+				description = <"*Specified point in time which may be explicitly defined in a template or at run-time.(en)">
+			>
+			["at0004"] = <
+				text = <"*Systolic blood pressure(en)">
+				description = <"*Changes in systolic blood pressure.(en)">
+				comment = <"*Use the average of the 3 previous measurements to determine the value for this parameter.(en)">
+			>
+			["at0005"] = <
+				text = <"*Increase < 20% of preoperative blood pressure(en)">
+				description = <"*Increase of preoperative blood pressure below 20%.(en)">
+			>
+			["at0006"] = <
+				text = <"*Increase 20-30% of preoperative blood pressure(en)">
+				description = <"*Increase of preoperative blood pressure between 20 and 30%.(en)">
+			>
+			["at0007"] = <
+				text = <"*Increase > 30% of preoperative blood pressure(en)">
+				description = <"*Increase of preoperative blood pressure above 30%.(en)">
+			>
+			["at0008"] = <
+				text = <"Llanto">
+				description = <"Presencia e intensidad del llanto.">
+			>
+			["at0009"] = <
+				text = <"Sin llanto">
+				description = <"Paciente sin llanto.">
+			>
+			["at0010"] = <
+				text = <"Llora pero responde a los cuidados (afectuosos) apropiados a la edad">
+				description = <"Paciente llora pero responde a los cuidados (afectuosos) apropiados a la edad.">
+			>
+			["at0011"] = <
+				text = <"*Does not respond to nurturing(en)">
+				description = <"*Patient does not respond to nurturing.(en)">
+			>
+			["at0012"] = <
+				text = <"Movimientos">
+				description = <"Movimientos del paciente.">
+			>
+			["at0013"] = <
+				text = <"Sin movimientos, relajado/a">
+				description = <"Paciente sin movimientos, relajado/a.">
+			>
+			["at0014"] = <
+				text = <"*Restless, moving about in bed constantly(en)">
+				description = <"*Patient is restless, moving about in bed constantly.(en)">
+			>
+			["at0015"] = <
+				text = <"Agresivo (movimientos desenfrenados) o en estado de rigidez">
+				description = <"Paciente agresivo (movimientos desenfrenados) o en estado de rigidez">
+			>
+			["at0016"] = <
+				text = <"Agitado">
+				description = <"Presencia e intensidad del estado de agitación.">
+			>
+			["at0017"] = <
+				text = <"Dormido o en calma">
+				description = <"Paciente dormido o en calma.">
+			>
+			["at0018"] = <
+				text = <"Puede ser calmado para disminuir la agitación (leve)">
+				description = <"Paciente puede ser calmado para disminuir la agitación (leve).">
+			>
+			["at0019"] = <
+				text = <"No puede ser calmado (histérico/a)">
+				description = <"Paciente no puede ser calmado (histérico/a).">
+			>
+			["at0020"] = <
+				text = <"*Complaints of pain(en)">
+				description = <"*Presence and degree of pain.(en)">
+			>
+			["at0021"] = <
+				text = <"Dormido, o no expresa dolor">
+				description = <"Paciente dormido, o no expresa dolor.">
+			>
+			["at0022"] = <
+				text = <"No localiza dolor">
+				description = <"Paciente no localiza dolor.">
+			>
+			["at0023"] = <
+				text = <"Localiza dolor">
+				description = <"Paciente localiza dolor.">
+			>
+			["at0024"] = <
+				text = <"*Total score(en)">
+				description = <"*Total score.(en)">
+			>
+			["at0026"] = <
+				text = <"Factores de confusión">
+				description = <"Factores que pueden interferir con la interpretación de un parametro de la medición.">
+			>
+			["at0027"] = <
+				text = <"Comentario">
+				description = <"Cualquier inforamción no capturada en las variables estructuradas pero de importancia para la adecuada interpretación del puntaje.">
+			>
+			["at0029"] = <
+				text = <"*Extension(en)">
+				description = <"*Additional information required to capture local content or to align with other reference models/formalisms.(en)">
+				comment = <"*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)">
+			>
+		>
+	>
+

@@ -1,0 +1,334 @@
+{
+    "id1": {
+        "text": "Qualificador de problemes/diagnòstic",
+        "description": "Qualificador contextual o temporal per a un problema o diagnòstic específic.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Episodicitat",
+        "description": "Categoria d'aquest episodi per al problema/diagnòstic identificat.",
+        "comment": "Per exemple: \"Nou\" permetrà als metges distingir un nou episodi agut d'otitis mitjana que pot haver sorgit poc després d'un diagnòstic anterior, per distingir-lo d'un diagnòstic no resolt o \"Actual\" d'otitis crònica. Tractament d'episodis recurrents, nous i aguts d'una condició pot diferir significativament de la mateixa condició que no està resolent o responent al tractament. En moltes situacions el professional d’atenció sanitària no podrà dir-ho, i per tant la indeterminació pot ser apropiada.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Actiu/Inactiu?",
+        "description": "Categoria que dona suport a la divisió de problemes i diagnòstics en llistes de problemes actius o inactius.",
+        "comment": "Els elements Actiu/Inactiu i Actual/Passat tenen un impacte clínic similar, però representen semàntica lleugerament diferent. Tots dos s'utilitzen activament en diferents entorns clínics, però normalment no junts. Si es registra un qualificador de Actual/Passat, és probable que aquest element de dades sigui redundant. Una excepció on una condició pot ser actual però inactiva és l'asma que no està causant símptomes aguts.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Estat del diagnòstic",
+        "description": "Estat o fase del procés diagnòstic.",
+        "comment": "L'estat normalment es determina per una combinació del moment del diagnòstic més el nivell de certesa clínica resultant de les proves diagnòstiques i l'evidència clínica disponible. Aquest element de dades i 'certesa diagnòstica' en EVALUATION.problem_diagnosis són dos eixos importants del procés de diagnòstic, i les combinacions vàlides hauran de ser presentades per un programari que exposi els dos elements de dades, de manera que no és possible que els usuaris seleccionin combinacions incompatibles.\r\nEls diagnòstics preliminars o de treball estan destinats a representar l'elecció més probable de totes les opcions de diagnòstic diferencial.",
+        "adl14_code": "at0004"
+    },
+    "at16": {
+        "text": "Preliminar",
+        "description": "El diagnòstic inicial realitzat, normalment associat a un baix nivell de certesa clínica. Pot canviar a mesura que els resultats de les proves estiguin disponibles.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Present",
+        "description": "Diagnòstic provisional, basat en una quantitat raonable de certesa clínica però pendent de nous resultats de prova o consell clínic. Encara pot canviar a mesura que els resultats de les proves estiguin disponibles.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Establert",
+        "description": "Diagnòstic final fonamentat, basat en un alt nivell de certesa clínica, que pot incloure evidència clínica dels resultats de les proves. No s'espera que canviï.",
+        "adl14_code": "at0018"
+    },
+    "at26": {
+        "text": "Actiu",
+        "description": "El problema o diagnòstic està actualment actiu i és clínicament rellevant.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Inactiu",
+        "description": "El problema o diagnòstic no està completament resolt però està inactiu o se sent menys rellevant per al context clínic actual.",
+        "adl14_code": "at0027"
+    },
+    "at34": {
+        "text": "Nou",
+        "description": "Un nou episodi d'un problema o diagnòstic nou o existent. Una marca per a 'Primera ocurrència' es pot enregistrar per separat per distingir la primera d'altres ocurrències.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "En curs",
+        "description": "El problema o diagnòstic continua, sense que es produeixin nous episodis aguts.",
+        "adl14_code": "at0035"
+    },
+    "id61": {
+        "text": "Actual/Passat?",
+        "description": "Categoria que admet la divisió de problemes i diagnòstics en llistes de problemes actuals o passats.",
+        "comment": "Els elements Actual/Passat i Actiu/Inactiu tenen un impacte clínic similar, però representen semàntica lleugerament diferent. Tots dos s'utilitzen activament en diferents entorns clínics, però normalment no junts. Si es registra un qualificador actiu/inactiu, és probable que aquest element de dades sigui redundant. Una excepció on una condició pot ser actual però inactiva és l'asma que no està causant símptomes aguts.",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Passat",
+        "description": "Hi havia un problema en el passat.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Actual",
+        "description": "Hi ha un problema en l'actualitat.",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "Categoria diagnòstica",
+        "description": "Categoria del problema o diagnòstic dins d'un episodi especificat de l'atenció i/o context d'atenció local.",
+        "comment": "Aquest element conté un conjunt de valors comunament usats en la categorització de diagnòstic. En contextos d'atenció episòdica (atenció comunament secundària) és habitual categoritzar/organitzar diagnòstics segons la seva relació amb el diagnòstic principal que s'aborda durant aquest episodi d'atenció. Aquestes categories també es poden utilitzar amb finalitats de codificació clínica, informes i facturació. En alguns països, la categoria de diagnòstic pot ser coneguda com a DRG.\r\nA més, l'elecció de text lliure permet l'ús d'altres conjunts de valors locals, segons sigui necessari.",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Diagnòstic principal",
+        "description": "El diagnòstic determina quin és el motiu principal d'un episodi d'atenció al pacient ingressat, un episodi d'atenció residencial o una assistència al lloc d'atenció sanitària.",
+        "adl14_code": "at0064"
+    },
+    "at66": {
+        "text": "Diagnòstic secundari",
+        "description": "Un problema o diagnòstic que es produeix al mateix temps que el problema o diagnòstic primari. També es pot conèixer com una condició comòrbida.",
+        "adl14_code": "at0066"
+    },
+    "at70": {
+        "text": "Indeterminat",
+        "description": "No és possible determinar si aquesta ocurrència del problema o del diagnòstic és nova o persistent.",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Ocurrència",
+        "description": "Categoria de l'ocurrència d'aquest problema o diagnòstic.",
+        "comment": "Aquest element pot ser un qualificador addicional al valor 'Nou' en el conjunt de valors 'Episodicitat', que és una condició com l'asma pot tenir episodis nous recurrents que tenen períodes de resolució entre si. No obstant això, pot ser important identificar el primer episodi d'asma de tots els altres episodis.",
+        "adl14_code": "at0071"
+    },
+    "id74": {
+        "text": "Diagnòstic d'admissió?",
+        "description": "El problema o el diagnòstic estaven presents al moment de l'admissió?",
+        "comment": "Registra com a Cert o \"Sí\" si el problema o el diagnòstic estava present en l'admissió. Aquest element de dades és un requisit de la informació del DRG en alguns països.",
+        "adl14_code": "at0073"
+    },
+    "at76": {
+        "text": "Complicació",
+        "description": "Una evolució desfavorable d'un problema o diagnòstic.",
+        "adl14_code": "at0076"
+    },
+    "id78": {
+        "text": "Etiqueta del curs",
+        "description": "Categoria que reflecteix la celeritat d'inici i/o durada i persistència del problema o diagnòstic.",
+        "comment": "Les definicions d'agut i crònic seran diferents per a cada diagnòstic.",
+        "adl14_code": "at0077"
+    },
+    "at79": {
+        "text": "Crònic",
+        "description": "Un problema o diagnòstic amb efectes persistents, o que evolucioni amb el temps.",
+        "adl14_code": "at0079"
+    },
+    "at81": {
+        "text": "Agut",
+        "description": "Un problema o diagnòstic amb un inici ràpid, un curs curt, o tots dos.",
+        "adl14_code": "at0081"
+    },
+    "id84": {
+        "text": "Fase de resolució",
+        "description": "Fase de curació per a un problema agut o diagnòstic.",
+        "comment": "Per exemple: seguiment del progrés de la curació d'una infecció d'oïda.",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Resolt",
+        "description": "El problema o el diagnòstic avança satisfactòriament a través de les etapes normals de curació.",
+        "adl14_code": "at0084"
+    },
+    "at85": {
+        "text": "En curació",
+        "description": "El problema o el diagnòstic avança satisfactòriament a través de les etapes normals de curació.",
+        "adl14_code": "at0085"
+    },
+    "at86": {
+        "text": "No resolt",
+        "description": "El problema o el diagnòstic no avança satisfactòriament a través de les etapes normals de curació.",
+        "adl14_code": "at0086"
+    },
+    "at87": {
+        "text": "Indeterminat",
+        "description": "No és possible determinar l'estat de curació del problema o diagnòstic.",
+        "adl14_code": "at0087"
+    },
+    "at88": {
+        "text": "Refutat",
+        "description": "El diagnòstic prèviament enregistrat ha estat reavaluat clínicament o refutat amb un alt nivell de certesa clínica. Aquest estat s'utilitza per corregir un error en el registre de salut.",
+        "adl14_code": "at0088"
+    },
+    "id90": {
+        "text": "Estat de remissió",
+        "description": "Estat de remissió d'un diagnòstic incurable.",
+        "comment": "Per exemple: l'estat d'un càncer o un diagnòstic hematològic.",
+        "adl14_code": "at0089"
+    },
+    "at90": {
+        "text": "En remissió",
+        "description": "No s'han identificat signes o símptomes de la malaltia.",
+        "adl14_code": "at0090"
+    },
+    "at92": {
+        "text": "Sense remissió",
+        "description": "No s'ha identificat cap disminució dels signes o símptomes de la malaltia.",
+        "adl14_code": "at0092"
+    },
+    "at93": {
+        "text": "Indeterminat",
+        "description": "No és possible determinar si s'han detectat disminucions dels signes o símptomes de la malaltia.",
+        "adl14_code": "at0093"
+    },
+    "at94": {
+        "text": "Agut i crònic",
+        "description": "Un problema o diagnòstic amb una exacerbació aguda d'una condició crònica.",
+        "adl14_code": "at0094"
+    },
+    "at95": {
+        "text": "Primera ocurrència",
+        "description": "Aquesta és la primera aparició d'aquest problema o diagnòstic.",
+        "adl14_code": "at0095"
+    },
+    "at96": {
+        "text": "Recurrent",
+        "description": "Nova ocurrència del mateix problema o diagnòstic després que es resolgués un episodi anterior.",
+        "adl14_code": "at0096"
+    },
+    "at97": {
+        "text": "Recaiguda",
+        "description": "El problema o el diagnòstic ha empitjorat després d'un període de millora temporal.",
+        "adl14_code": "at0097"
+    },
+    "id99": {
+        "text": "Nivell de control",
+        "description": "Categoria del nivell de control del problema o diagnòstic segons el maneig actual.",
+        "adl14_code": "at0098"
+    },
+    "at99": {
+        "text": "Controlat",
+        "description": "El problema o diagnòstic està controlat amb el maneig actual.",
+        "adl14_code": "at0099"
+    },
+    "at100": {
+        "text": "Indeterminat",
+        "description": "No és possible determinar si el problema o el diagnòstic està controlat amb el maneig actual.",
+        "adl14_code": "at0100"
+    },
+    "at101": {
+        "text": "No controlat",
+        "description": "El problema o diagnòstic no està controlat amb el maneig actual.",
+        "adl14_code": "at0101"
+    },
+    "id103": {
+        "text": "Progressió",
+        "description": "Categoria de la progressió a través del curs d'un problema o diagnòstic crònic.",
+        "adl14_code": "at0102"
+    },
+    "at103": {
+        "text": "Millora",
+        "description": "El problema o el diagnòstic està millorant.",
+        "adl14_code": "at0103"
+    },
+    "at104": {
+        "text": "Estable",
+        "description": "El problema o el diagnòstic no canvia.",
+        "adl14_code": "at0104"
+    },
+    "at105": {
+        "text": "Empitjora",
+        "description": "El problema o el diagnòstic està empitjorant.",
+        "adl14_code": "at0105"
+    },
+    "at106": {
+        "text": "Indeterminat",
+        "description": "No és possible determinar la progressió del problema o el diagnòstic.",
+        "adl14_code": "at0106"
+    },
+    "id108": {
+        "text": "Motiu d'un episodi en curs",
+        "description": "Raó per a un problema o diagnòstic que no es resol com s'esperava.",
+        "comment": "Per exemple: tractament incomplet o fallit.",
+        "adl14_code": "at0107"
+    },
+    "at108": {
+        "text": "Sí",
+        "description": "",
+        "adl14_code": "at0108"
+    },
+    "at109": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0109"
+    },
+    "id111": {
+        "text": "Comentaris",
+        "description": "Informació addicional sobre els valors del qualificador del problema/diagnòstic, no capturats en altres camps.",
+        "adl14_code": "at0110"
+    },
+    "id112": {
+        "text": "*Disorder category (en)",
+        "description": "*A high‑level grouping of the problem or diagnosis. (en)",
+        "comment": "*For example: 'Cancer', 'Mental health and/or addiction', 'Infectious disease', 'Rare disease'. \r\nCoding with a terminology is preferred, where possible. (en)",
+        "adl14_code": "at0111"
+    },
+    "ac9000": {
+        "text": "Estat del diagnòstic (synthesised)",
+        "description": "Estat o fase del procés diagnòstic. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Actual/Passat? (synthesised)",
+        "description": "Categoria que admet la divisió de problemes i diagnòstics en llistes de problemes actuals o passats. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Actiu/Inactiu? (synthesised)",
+        "description": "Categoria que dona suport a la divisió de problemes i diagnòstics en llistes de problemes actius o inactius. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Nivell de control (synthesised)",
+        "description": "Categoria del nivell de control del problema o diagnòstic segons el maneig actual. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Progressió (synthesised)",
+        "description": "Categoria de la progressió a través del curs d'un problema o diagnòstic crònic. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "Fase de resolució (synthesised)",
+        "description": "Fase de curació per a un problema agut o diagnòstic. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "Estat de remissió (synthesised)",
+        "description": "Estat de remissió d'un diagnòstic incurable. (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "ac9007": {
+        "text": "Episodicitat (synthesised)",
+        "description": "Categoria d'aquest episodi per al problema/diagnòstic identificat. (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "Ocurrència (synthesised)",
+        "description": "Categoria de l'ocurrència d'aquest problema o diagnòstic. (synthesised)",
+        "adl14_code": "ac9008"
+    },
+    "ac9009": {
+        "text": "Etiqueta del curs (synthesised)",
+        "description": "Categoria que reflecteix la celeritat d'inici i/o durada i persistència del problema o diagnòstic. (synthesised)",
+        "adl14_code": "ac9009"
+    },
+    "ac9010": {
+        "text": "Categoria diagnòstica (synthesised)",
+        "description": "Categoria del problema o diagnòstic dins d'un episodi especificat de l'atenció i/o context d'atenció local. (synthesised)",
+        "adl14_code": "ac9010"
+    },
+    "ac9011": {
+        "text": "Diagnòstic d'admissió? (synthesised)",
+        "description": "El problema o el diagnòstic estaven presents al moment de l'admissió? (synthesised)",
+        "adl14_code": "ac9011"
+    }
+}

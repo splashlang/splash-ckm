@@ -1,0 +1,134 @@
+{
+    "id1": {
+        "text": "Smärtskattningsskala enligt Abbey Pain Scale",
+        "description": "Verktyg för att snabbt bedöma och dokumentera graden av upplevd smärta hos individer med nedsatta kognitiva funktioner och andra som har svårt att beskriva sin smärta i tal.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Ospecificerad händelse",
+        "description": "Ospecificerad standardhändelse vid en tidpunkt eller inom ett tidsintervall som explicit kan definieras i en mall eller genereras automatiskt av vissa IT-system.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Röstuttryck eller ljud",
+        "description": "",
+        "comment": "Exempelvis gnyr, jämrar sig eller gråter.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Ansiktsuttryck",
+        "description": "",
+        "comment": "Exempelvis spänd, rynkar näsan, grimaserar eller ser rädd ut.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Förändrat kroppsspråk",
+        "description": "",
+        "comment": "Exempelvis rastlös, vaggar, skyddar en kroppsdel eller ihopkrupen.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Fysiologisk förändring",
+        "description": "",
+        "comment": "Exempelvis förändrad kroppstemperatur, puls eller blodtryck, svettningar, rodnad eller blekhet i hyn.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Kroppsliga förändringar",
+        "description": "",
+        "comment": "Exempelvis rivet skinn, tryckskador, kontrakturer eller andra skador.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Inte alls",
+        "description": "*",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Sällan",
+        "description": "*",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Ibland",
+        "description": "*",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Ofta",
+        "description": "*",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Summa",
+        "description": "*The total sum of each component parameter for the Abbey pain scale. (en)",
+        "adl14_code": "at0014"
+    },
+    "id26": {
+        "text": "Tilläggsinformation",
+        "description": "Plats för att infoga tilläggsinformation som krävs för lokala anpassningar eller anpassning till andra referensmodeller eller formella krav.",
+        "comment": "Exempelvis lokala informationskrav eller metadata för anpassning till FHIR- eller CIMI-motsvarigheter.",
+        "adl14_code": "at0025"
+    },
+    "id8": {
+        "text": "Förändrat beteende",
+        "description": "",
+        "comment": "Exempelvis ökad förvirring, matvägran, ökad eller minskad kroppsaktivitet.",
+        "adl14_code": "at0007"
+    },
+    "id16": {
+        "text": "Grad av smärta",
+        "description": "Grad av smärta, baserat på den totala poängen.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Ingen smärta",
+        "description": "Sammanlagd smärtpoäng 0-2.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Mild smärta",
+        "description": "Sammanlagd smärtpoäng 3-7.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Måttlig smärta",
+        "description": "Sammanlagd smärtpoäng 8-13.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Svår smärta",
+        "description": "Sammanlagd smärtpoäng 14 eller högre.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Typ av smärta",
+        "description": "",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Långvarig",
+        "description": "",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Akut",
+        "description": "",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Blandad",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "ac9000": {
+        "text": "Grad av smärta (synthesised)",
+        "description": "Grad av smärta, baserat på den totala poängen. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Typ av smärta (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

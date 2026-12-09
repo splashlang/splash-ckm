@@ -1,0 +1,118 @@
+{
+    "id1": {
+        "text": "Pulzna oksimetrija",
+        "description": "Kisik v krvi in povezane meritve, izmerjene s pulzno oksimetrijo ali pulzno CO-oksimetrijo.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Katerikoli dogodek",
+        "description": "Privzeta, nedoločena točka v času ali intervalni dogodek, ki je lahko izrecno opredeljen v predlogi ali ob času izvajanja.",
+        "adl14_code": "at0002"
+    },
+    "id7": {
+        "text": "SpO₂",
+        "description": "Saturacija kisika v periferni krvi, izmerjena s pulzno oksimetrijo.",
+        "comment": "SpO₂ je opredeljena kot odstotek oksihemoglobina (HbO₂) glede na skupni hemoglobin, ki lahko veže kisik, izmerjen s pulzno oksimetrijo. Imenuje se tudi saturacija z oksihemoglobinom. Običajno se izključi dishemoglobine, kot sta karboksihemoglobin in methemoglobin. SpO₂ se lahko imenuje tudi SaO₂, vendar se SaO₂ običajno uporablja v kontekstu invazivnih meritev s katetrskimi sistemi ali krvnih plinov.",
+        "adl14_code": "at0006"
+    },
+    "id10": {
+        "text": "Mesto senzorja",
+        "description": "Mesto merilnega senzorja.",
+        "comment": "Na primer: desni kazalec, levi ušesni mečica. Kodiranje s terminologijo je zaželeno, če je mogoče.",
+        "adl14_code": "at0009"
+    },
+    "id16": {
+        "text": "Vdihani kisik",
+        "description": "Podrobnosti o količini kisika, ki je bil na voljo subjektu v času merjenja.",
+        "comment": "Privzete vrednosti 21% koncentracije kisika, Fi0₂ 0,21 in pretoka kisika 0 l/min ali 0 ml/min.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Moteči dejavniki",
+        "description": "Komentar in zapis drugih naključnih dejavnikov, ki lahko vplivajo na interpretacijo opazovanja.",
+        "comment": "Na primer: gibanje, bolečina, slaba perfuzija, hranjenje dojenčka, periferna vazokonstrikcija, lak za nohte, neprimerno velikost senzorja.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Naprava za oksimetrijo",
+        "description": "Podrobnosti o uporabljeni neinvazivni napravi za oksimetrijo.",
+        "adl14_code": "at0018"
+    },
+    "id35": {
+        "text": "Napor",
+        "description": "Podrobnosti o telesni aktivnosti v času merjenja.",
+        "adl14_code": "at0034"
+    },
+    "id37": {
+        "text": "Komentar",
+        "description": "Besedilni komentar o rezultatu pulzne oksimetrije.",
+        "adl14_code": "at0036"
+    },
+    "id45": {
+        "text": "SpOC",
+        "description": "Vsebnost kisika v periferni krvi, izračunana na podlagi pulzne CO-oksimetrije.",
+        "adl14_code": "at0044"
+    },
+    "id46": {
+        "text": "SpCO",
+        "description": "Saturacija karboksihemoglobina v periferni krvi, izmerjena s pulzno CO-oksimetrijo.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "SpMet",
+        "description": "Saturacija methemoglobina v periferni krvi, izmerjena s pulzno CO-oksimetrijo.",
+        "adl14_code": "at0046"
+    },
+    "id55": {
+        "text": "Oblika vala",
+        "description": "Odčitek oblike vala, povezan z meritvijo oksimetrije.",
+        "adl14_code": "at0054"
+    },
+    "id59": {
+        "text": "Interpretacija",
+        "description": "Ena beseda, fraza ali kratek opis, ki predstavlja klinični pomen ugotovitev.",
+        "comment": "Kodiranje s terminologijo je zaželeno, če je mogoče. Na primer: normalno, nizko, kritično nizko, hipoksija.",
+        "adl14_code": "at0058"
+    },
+    "id60": {
+        "text": "Razširitev",
+        "description": "Dodatne informacije, potrebne za zajemanje lokalnega konteksta ali za uskladitev z drugimi referenčnimi modeli/formalizmi.",
+        "comment": "Na primer: informacije lokalnega bolnišničnega oddelka ali dodatni metapodatki za uskladitev z FHIR ekvivalenti.",
+        "adl14_code": "at0059"
+    },
+    "id61": {
+        "text": "Multimedijska slika",
+        "description": "Podrobnosti serije odčitkov oksimetrije, razen oblik valov, izraženih kot grafična podoba.",
+        "adl14_code": "at0060"
+    },
+    "id62": {
+        "text": "Pred/po duktalno",
+        "description": "Mesto senzorja v razmerju do ductus arteriosus pri novorojenčkih, da se določi razlika med sistemsko in pljučno cirkulacijo.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Pred duktalno",
+        "description": "Mesto senzorja je pred duktalno.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Po duktalno",
+        "description": "Mesto senzorja je po duktalno.",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Nedoločljivo",
+        "description": "Ni mogoče oceniti, ali je mesto senzorja pred ali po duktalno.",
+        "adl14_code": "at0064"
+    },
+    "at9000": {
+        "text": "* Concentration (en)",
+        "description": "* Concentration (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Pred/po duktalno (synthesised)",
+        "description": "Mesto senzorja v razmerju do ductus arteriosus pri novorojenčkih, da se določi razlika med sistemsko in pljučno cirkulacijo. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

@@ -1,0 +1,151 @@
+{
+    "id1": {
+        "text": "Reaksjonshendelse",
+        "description": "Informasjon om en spesifikk overfølsomhetsreaksjonshendelse forårsaket av eksponering for en spesifikk substans.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Spesifikk substans",
+        "description": "Substansen som anses for å være årsaken til den spesifikke reaksjonshendelsen.",
+        "comment": "For eksempel \"Amoxicillin\". I feltet \"Spesifikk substans\" kan kun en spesifikk substans, og ikke en substansgruppe, registreres. En substans kan være en blanding av enkeltsubstanser, for eksempel et legemiddelprodukt. Om verdien som registreres i \"Substans\" i foreldrearketypen er en spesifikk substans kan verdien dupliseres i dette dataelementet. Det anbefales sterkt at \"Spesifikk substans\" kodes med en terminologi, for eksempel FEST, ATC eller SNOMED CT.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Sikkerhet",
+        "description": "Graden av klinisk sikkerhet om at reaksjonsmanifestasjonen av denne reaksjonshendelsen ble forårsaket av eksponering for den angitte substansen.",
+        "comment": "Fritekst-datatypen tillater lokal variasjon ved å gjøre det mulig å legge til andre verdisett i et templat. I disse tilfellene er det anbefalt at verdiene kodes med en terminologi.",
+        "adl14_code": "at0002"
+    },
+    "at5": {
+        "text": "Bekreftet",
+        "description": "Det har blitt objektivt verifisert at manifestasjonen i denne reaksjonshendelsen ble forårsaket av eksponering for den angitte substansen. Dette kan omfatte klinisk evidens fra testing, provokasjonstesting eller observasjon.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Reaksjonsmanifestasjon",
+        "description": "Kliniske symptomer og/eller tegn som observeres eller assosieres med reaksjonen.",
+        "comment": "Reaksjonsmanifestasjon kan uttrykkes som et enkeltord, en setning eller kort beskrivelse, for eksempel \"kvalme\" eller \"utslett\". \"Ingen reaksjon\" kan være passende når en reaksjon har skjedd tidligere, men ikke skjedde igjen ved ny eksponering. Det foretrekkes at reaksjonsmanifestasjon kodes ved hjelp av en terminologi når dette er mulig. Verdiene som registreres her kan vises i et skjermbilde som en del av en liste over uønskede reaksjoner.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Reaksjonsbeskrivelse",
+        "description": "En fritekstbeskrivelse om den uønskede reaksjonen som helhet, inklusiv detaljer om reaksjonsmanifestasjonen dersom påkrevd.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Reaksjonsdebut",
+        "description": "Dato og tidspunkt for når reaksjonen startet.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Reaksjonens varighet",
+        "description": "Den totale tidsperioden reaksjonsmanifestasjonen var tilstede.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Reaksjonens alvorlighetsgrad",
+        "description": "Klinisk vurdering av hendelsens alvorlighetsgrad som helhet, potensielt med vurderinger av de ulike manifestasjonene.",
+        "comment": "Det anerkjennes at denne vurderingen er svært subjektiv. Det kan være noen kliniske områder hvor objektive scoringer brukes. Objektive scoringer kan inkluderes i denne modellen ved bruk av SLOTet \"Reaksjonsdetaljer\".",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Mild",
+        "description": "Forårsaker milde fysiologiske effekter.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Moderat",
+        "description": "Forårsaker moderate fysiologiske effekter.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Alvorlig",
+        "description": "Forårsaker alvorlige fysiologiske effekter.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Reaksjonsdetaljer",
+        "description": "Ytterligere detaljer om den uønskede reaksjonen, f.eks. anatomisk lokalisering og/eller Common Terminology Criteria for Adverse Events, kan brukes ved inklusjon av spesifikke arketyper i dette SLOTet.",
+        "comment": "Kan omfatte strukturerte detaljer om symptomer, den anatomiske lokaliseringen av manifestasjonen, gradering, klassifisering eller formelle vurderingskriterier for alvorlighetsgrad som Common Terminology Criteria for Adverse Events, eller en mediarepresentasjon.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Første eksponering",
+        "description": "Dato og tid for første eksponering for substansen i denne reaksjonshendelsen.",
+        "comment": "Eksponering kan kompliseres ved at flere enn en eksponeringshendelse leder fram til en reaksjon. Videre detaljer om eksponeringen kan gis ved bruk av flere arketyper i SLOTet \"Eksponeringsdetaljer\" eller som tekst i \"Eksponeringsbeskrivelse\".",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Eksponeringsvarighet",
+        "description": "Total tidsperiode som individet ble eksponert for den angitte substansen.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Eksponeringsvei",
+        "description": "Eksponeringsveien hvor subjektet ble eksponert for den angitte substansen.",
+        "comment": "Eksponeringsvei bør kodes med en terminologi når mulig.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Eksponeringsbeskrivelse",
+        "description": "Fritekstbeskrivelse om eksponeringen for den angitte substansen.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Eksponeringsdetaljer",
+        "description": "Ytterligere detaljer om eksponeringen for den angitte substansen.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Beskrivelse av klinisk håndtering",
+        "description": "Fritekstbeskrivelse om den kliniske håndteringen av reaksjonen.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Detaljer om klinisk håndtering",
+        "description": "Ytterligere strukturerte detaljer om den kliniske håndteringen av reaksjonen.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Rapporteringsdetaljer",
+        "description": "Ytterligere strukturerte detaljer som kreves for rapportering til myndigheter.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Informasjonskilde",
+        "description": "Detaljer om informasjonskilde.",
+        "comment": "Dette SLOTet er ment for detaljer om informasjonskilden for denne spesifikke reaksjonshendelsen.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Reaksjonskommentar",
+        "description": "Ytterligere fritekstkommentarer om reaksjonshendelsen som ikke fanges opp i andre felter.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Understøttende journalinformasjon",
+        "description": "Lenke til ytterligere informasjon om presentasjonen og funnene som finnes andre steder i journalen, inkludert resultatet av allergitesting.",
+        "comment": "For eksempel symptomer, undersøkelsesfunn eller diagnoser.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Ubekreftet",
+        "description": "Det har ikke blitt objektivt verifisert at manifestasjonen i denne reaksjonshendelsen ble forårsaket av eksponering for den angitte substansen.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Avkreftet",
+        "description": "Det har blitt avkreftet at manifestasjonen i denne reaksjonshendelsen ble forårsaket av eksponering for den angitte substansen, med tilstrekkelig nivå av klinisk sikkerhet til at utsagnet kan invalideres. Dette kan omfatte klinisk evidens fra testing, provokasjonstesting eller observasjon.",
+        "adl14_code": "at0027"
+    },
+    "ac9000": {
+        "text": "Sikkerhet (synthesised)",
+        "description": "Graden av klinisk sikkerhet om at reaksjonsmanifestasjonen av denne reaksjonshendelsen ble forårsaket av eksponering for den angitte substansen. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Reaksjonens alvorlighetsgrad (synthesised)",
+        "description": "Klinisk vurdering av hendelsens alvorlighetsgrad som helhet, potensielt med vurderinger av de ulike manifestasjonene. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

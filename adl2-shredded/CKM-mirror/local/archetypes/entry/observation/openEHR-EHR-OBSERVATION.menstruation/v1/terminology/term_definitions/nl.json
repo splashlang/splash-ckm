@@ -1,0 +1,96 @@
+{
+    "id1": {
+        "text": "Menstruatie cyclus",
+        "description": "Details over één menstruatie cyclus.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Gebeurtenis",
+        "description": "Standaard, niet specifiek tijdstip of gebeurtenis die expliciet kan worden gedefinieerd in een sjabloon of runtime.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Start van de periode",
+        "description": "Datum van het begin van de menstruele bloeding binnen een cyclus",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Duur van de menstruatie",
+        "description": "Duur van de menstruele bloeding tijdens deze cyclus",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Beschrijving van de cyclus",
+        "description": "Verhalende beschrijving van de menstruatie cyclus.",
+        "comment": "Bijvoorbeeld bloeding halverwege de cyclus of afwijking van de gebruikelijke cyclus.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Vloeiing",
+        "description": "Subjectieve beschrijving van de menstruele bloeding tijdens deze cyclus, in verhouding tot gebruikelijke cycli.",
+        "adl14_code": "at0007"
+    },
+    "at9": {
+        "text": "Meer dan gebruikelijk",
+        "description": "Zwaardere menstruele bloeding dan gebruikelijk.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Normaal, gebruikelijke, vloeiing",
+        "description": "Normale menstruele bloeding.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Minder dan gebruikelijk",
+        "description": "Lichtere menstruele bloeding dan gebruikelijk.",
+        "adl14_code": "at0011"
+    },
+    "id14": {
+        "text": "Bloedproppen",
+        "description": "Aanwezigheid van bloedproppen.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Aanwezig",
+        "description": "Er was wel sprake van bloedproppen tijdens de menstruele bloeding.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Afwezig",
+        "description": "Er was geen sprake van bloedproppen tijdens de menstruele bloeding.",
+        "adl14_code": "at0015"
+    },
+    "id20": {
+        "text": "Aanvullende informatie",
+        "description": "Aanvullende informatie over de menstruatie cyclus.",
+        "comment": "Bij voorbeeld menstruatie symptomen.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Verstorende factoren",
+        "description": "Verstorende factoren die de menstruatie mogelijk beïnvloeden.",
+        "comment": "Bijvoorbeeld: stress, hormonale anticonceptie, postnatale periode, perimenopauze of HST-gebruik, bekende vleesbomen, spiraaltje (niet-hormonaal) of medicijnen. Indien mogelijk, vastleggen in standaard terminologie.",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "Uitbreiding",
+        "description": "Extra informatie noodzakelijk om lokale inhoud vast te leggen of in lijn te zijn met andere referentie modellen.",
+        "comment": "Bijvoorbeeld: lokale informatie behoefte of aanvullende metagegevens in lijn met FHIR.",
+        "adl14_code": "at0023"
+    },
+    "id33": {
+        "text": "Commentaar",
+        "description": "Aanvullende beschrijving over de menstruatie cyclus die niet in andere velden is vastgelegd.",
+        "adl14_code": "at0032"
+    },
+    "ac9000": {
+        "text": "Vloeiing (synthesised)",
+        "description": "Subjectieve beschrijving van de menstruele bloeding tijdens deze cyclus, in verhouding tot gebruikelijke cycli. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Bloedproppen (synthesised)",
+        "description": "Aanwezigheid van bloedproppen. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

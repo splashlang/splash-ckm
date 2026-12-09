@@ -1,0 +1,23 @@
+{
+    "language": "[ISO_639-1::ca]",
+    "purpose": "Per donar suport a l'enregistrament d'una visió general o un registre resum d'un determinat embaràs i resultat, inclòs el període prenatal, el treball de part, el naixementi el període postnatal immediat.",
+    "use": "Utilitzeu-lo per registrar una visió general o un registre resum d'un embaràs i resultat identificats, inclosos el període prenatal, el treball de part, el naixement i el període postnatal immediat.\r\n\r\nDurant un embaràs actiu, aquest arquetip dóna suport a l'evolució d'un registre persistent del resum de salut relacionat amb l'embaràs, amb informació acumulada o actualitzada progressivament, al llarg de la durada de l'embaràs, treball de part, part i postnatal immediat. Com que les dades estan compromeses amb la història clínica persistent, la data de l'actualització també es registra a l'element de dades \"Darrera actualització\" del Protocol, per garantir que si aquest resum de l'embaràs es treu fora de context de la història clínica per a altres finalitats, com ara l'intercanvi de dades, la data de l'última actualització es manté amb les dades clíniques.\r\n\r\nDesprés del part, aquest registre resum es pot utilitzar per compartir informació essencial amb altres proveïdors d'atenció mèdica sobre l'embaràs, el treball de part, el part i el període postnatal immediat.\r\n\r\nCada resum de l'embaràs completat desat al registre de salut es pot reutilitzar per omplir els detalls de l'historial d'embaràs anterior als registres d'embaràs posteriors.\r\n\r\nEn situacions en què els resums d'embaràs completats no estan disponibles per a cada embaràs anterior, aquest arquetip també es pot utilitzar per registrar un subconjunt d'informació rellevant que es pot utilitzar per omplir els detalls de l'historial d'embaràs anterior amb registres d'embaràs nous o actius.",
+    "misuse": "No s'ha d'utilitzar per registrar informació basada en esdeveniments durant l'embaràs, el treball de part, el naixement i el període postnatal immediat. Aquests es registraran mitjançant arquetips d'OBSERVATION, per exemple, la informació relacionada amb la història i l'examen durant les visites prenatals o durant el part.\r\n\r\nNo s'ha d'utilitzar per registrar informació resumida sobre la història obstètrica d'una dona - utilitzeu EVALUATION.obstetric_summary.\r\n\r\nNo s'ha d'utilitzar per registrar informació detallada sobre el cicle menstrual d'una dona - utilitzeu OBSERVATION.menstrual_cycle.\r\n\r\nNo s'utilitzarà per registrar informació detallada sobre l'alimentació infantil - s'utilitzarà un arquetip separat.\r\n\r\nNo s'utilitzarà per registrar un resum o un diari general de la història menstrual - s'utilitzaran arquetips separats.",
+    "keywords": [
+        "embaràs",
+        "fetus",
+        "infant",
+        "nounat",
+        "deslliurament",
+        "concepció",
+        "previst",
+        "data",
+        "esperat",
+        "treball de part",
+        "part",
+        "naixement",
+        "nadó",
+        "nadons",
+        "DPP"
+    ]
+}

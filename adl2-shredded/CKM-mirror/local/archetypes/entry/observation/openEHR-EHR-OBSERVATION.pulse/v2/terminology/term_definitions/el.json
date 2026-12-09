@@ -1,0 +1,283 @@
+{
+    "id1": {
+        "text": "Παλμός/Καρδιακός παλμός",
+        "description": "*The rate and associated attributes for a pulse or heart beat.(en)",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Ρυθμός",
+        "description": "*The rate of the pulse or heart beat, measured in beats per minute.(en)",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Κανονικότητα",
+        "description": "*Regularity of the pulse or heart beat.(en)",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Τακτικός",
+        "description": "*The pattern is regular.(en)",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Τακτικά ακανόνιστο",
+        "description": "Το μοτίβο είναι ακανόνιστο σε κανονικό μοτίβο,. Για παράδειγμα, ένας ρυθμός που πέφτει μία φορά κάθε 'n' χτυπάει.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Ακανόνιστα",
+        "description": "Το μοτίβο είναι ακανόνιστο με χαοτικό και απρόβλεπτο τρόπο. Για παράδειγμα, κολπική μαρμαρυγή.",
+        "adl14_code": "at0008"
+    },
+    "id14": {
+        "text": "Τοποθεσία",
+        "description": "Η θέση του σώματος του υποκειμένου κατά τη διάρκεια της παρατήρησης.",
+        "adl14_code": "at0013"
+    },
+    "at1000": {
+        "text": "Ξαπλωμένη",
+        "description": "*The subject was lying flat.(en)",
+        "adl14_code": "at1000"
+    },
+    "at1001": {
+        "text": "Καθιστή",
+        "description": "*The subject was sitting (for example on bed or chair).(en)",
+        "adl14_code": "at1001"
+    },
+    "at1002": {
+        "text": "Σε ανάκλιση",
+        "description": "*The subject was reclining at an approximate angle of 45 degrees, with the legs elevated to the level of the pelvis.(en)",
+        "adl14_code": "at1002"
+    },
+    "at1003": {
+        "text": "Ορθοστασία",
+        "description": "*The subject was standing, walking or running.(en)",
+        "adl14_code": "at1003"
+    },
+    "id1005": {
+        "text": "Παρουσία",
+        "description": "Παρουσία παλμού ή καρδιακού παλμού.",
+        "comment": "Μπορεί να υπονοηθεί ότι ο παλμός ή ο καρδιακός παλμός είναι παρών εάν Ρυθμός >0 / λεπτό.",
+        "adl14_code": "at1005"
+    },
+    "id1013": {
+        "text": "Συσκευή",
+        "description": "Λεπτομέρειες σχετικά με τη συσκευή που χρησιμοποιείται για τη μέτρηση του παλμού ή του καρδιακού ρυθμού.",
+        "adl14_code": "at1013"
+    },
+    "id1017": {
+        "text": "Άσκηση",
+        "description": "Λεπτομέρειες σχετικά με τη σωματική άσκηση που πραγματοποιείται κατά τη διάρκεια της εξέτασης.",
+        "adl14_code": "at1017"
+    },
+    "id1018": {
+        "text": "Συγχυτικοί παράγοντες",
+        "description": "Αφηγηματική περιγραφή τυχόν τυχαίων παραγόντων που μπορεί να επηρεάσουν την ερμηνεία των φυσικών ευρημάτων.",
+        "comment": "Για παράδειγμα, παρουσία βηματοδότη, επίπεδο άγχους. πόνος ή πυρετός κ. λπ.",
+        "adl14_code": "at1018"
+    },
+    "id1019": {
+        "text": "Μέθοδος",
+        "description": "Μέθοδος που χρησιμοποιείται για την παρατήρηση του παλμού ή του καρδιακού παλμού.",
+        "comment": "Για παράδειγμα, ακρόαση ή ηλεκτρονική παρακολούθηση.",
+        "adl14_code": "at1019"
+    },
+    "id1022": {
+        "text": "Κλινική Περιγραφή",
+        "description": "Αφηγηματική περιγραφή σχετικά με τον παλμό ή τον καρδιακό παλμό.",
+        "adl14_code": "at1022"
+    },
+    "id1023": {
+        "text": "Κλινική ερμηνεία",
+        "description": "Μία λέξη, φράση ή σύντομη περιγραφή που αντιπροσωπεύει την κλινική σημασία και σημασία των ευρημάτων παλμού ή καρδιακού παλμού, συμπεριλαμβανομένου του ρυθμού.",
+        "comment": "Προτιμάται η κωδικοποίηση με ορολογία, όπου είναι δυνατόν. Για παράδειγμα: Βραδυκαρδία, Εξωσυστολές ή Φλεβοκομβικός ρυθμός. Επιτρέπονται πολλαπλές δηλώσεις.",
+        "adl14_code": "at1023"
+    },
+    "at1024": {
+        "text": "Παρών",
+        "description": "Μπορεί να ανιχνευθεί παλμός ή καρδιακός παλμός.",
+        "adl14_code": "at1024"
+    },
+    "at1025": {
+        "text": "Δεν εντοπίστηκε",
+        "description": "*A pulse or heart beat cannot be detected.(en)",
+        "adl14_code": "at1025"
+    },
+    "at1028": {
+        "text": "Ακανόνιστος",
+        "description": "*The pattern is irregular.(en)",
+        "adl14_code": "at1028"
+    },
+    "id1030": {
+        "text": "Χαρακτηριστικό",
+        "description": "Περιγραφή του χαρακτήρα του παλμού ή του καρδιακού παλμού.",
+        "comment": "Η κωδικοποίηση με ορολογία είναι επιθυμητή, όπου είναι δυνατόν. Για παράδειγμα: πλήρης, με σπείρωμα, οριοθέτηση, αργή άνοδος ή σύμπτυξη. Μπορούν να καταγραφούν πολλαπλοί όροι.",
+        "adl14_code": "at1030"
+    },
+    "at1032": {
+        "text": "Ψηλάφιση",
+        "description": "*The findings are observed by physical touch of the observer on the subject.(en)",
+        "adl14_code": "at1032"
+    },
+    "at1033": {
+        "text": "Ακρόαση",
+        "description": "*The findings are observed with the assistance of a device, such as a stethoscope.(en)",
+        "adl14_code": "at1033"
+    },
+    "at1034": {
+        "text": "Αυτόματο , Μη επεμβατικό",
+        "description": "*The findings are observed non-invasively using a device such as a pulse oximeter or a stethoscope.(en)",
+        "adl14_code": "at1034"
+    },
+    "id1036": {
+        "text": "Μέγιστο",
+        "description": "*Maximum pulse rate or heart rate observed during a period of exertion.(en)",
+        "adl14_code": "at1036"
+    },
+    "id1037": {
+        "text": "Μέρος σώματος",
+        "description": "*Body site where the pulse or heart beat were observed.(en)",
+        "adl14_code": "at1037"
+    },
+    "at1038": {
+        "text": "Κερκιδική αρτηρία - αριστερά",
+        "description": "*The left radial artery.(en)",
+        "adl14_code": "at1038"
+    },
+    "at1039": {
+        "text": "Κερκιδική αρτηρία - Δεξιά",
+        "description": "*The right radial artery.(en)",
+        "adl14_code": "at1039"
+    },
+    "at1040": {
+        "text": "Καρδιά",
+        "description": "*The region of the heart.(en)",
+        "adl14_code": "at1040"
+    },
+    "at1041": {
+        "text": "Καρωτιδική αρτηρία - αριστερά",
+        "description": "*The left carotid artery.(en)",
+        "adl14_code": "at1041"
+    },
+    "at1042": {
+        "text": "Καρωτίδα - Δεξιά",
+        "description": "*The right carotid artery.(en)",
+        "adl14_code": "at1042"
+    },
+    "at1043": {
+        "text": "Μηριαία αρτηρία - Αριστερά",
+        "description": "*The left femoral artery.(en)",
+        "adl14_code": "at1043"
+    },
+    "at1044": {
+        "text": "Μηριαία αρτηρία - Δεξιά",
+        "description": "*The right femoral artery.(en)",
+        "adl14_code": "at1044"
+    },
+    "at1047": {
+        "text": "Δάχτυλο",
+        "description": "*An unspecified finger.(en)",
+        "adl14_code": "at1047"
+    },
+    "at1048": {
+        "text": "Βραχιονική αρτηρία - Αριστερά",
+        "description": "*The left brachial artery.(en)",
+        "adl14_code": "at1048"
+    },
+    "at1049": {
+        "text": "Βραχιονική αρτηρία - Δεξιά",
+        "description": "*The right brachial artery.(en)",
+        "adl14_code": "at1049"
+    },
+    "at1050": {
+        "text": "Αυτόματο, επεμβατικό",
+        "description": "*The findings are observed invasively using a device such as an arterial catheter.(en)",
+        "adl14_code": "at1050"
+    },
+    "at1051": {
+        "text": "Λοβός αυτιού",
+        "description": "*The lobe of an unspecified ear.(en)",
+        "adl14_code": "at1051"
+    },
+    "at1054": {
+        "text": "Δάχτυλο ποδιού",
+        "description": "*An unspecified toe.(en)",
+        "adl14_code": "at1054"
+    },
+    "id1055": {
+        "text": "Ακανόνιστος τύπος",
+        "description": "Πιο συγκεκριμένο μοτίβο ακανόνιστου παλμού ή καρδιακού ρυθμού.",
+        "comment": "Η επιλογή μιας τιμής από αυτό το σύνολο τιμών είναι έγκυρη μόνο εάν έχει επιλεγεί «Ακανόνιστη» από το στοιχείο δεδομένων «Κανονικότητα».",
+        "adl14_code": "at1055"
+    },
+    "id1056": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms.(en)",
+        "adl14_code": "at1056"
+    },
+    "at1057": {
+        "text": "Κλινική ερμηνεία",
+        "description": "Γενική ετικέτα που επιτρέπει οποιαδήποτε ή όλες τις δηλώσεις σχετικά με τον παλμό ή τον καρδιακό παλμό.",
+        "adl14_code": "at1057"
+    },
+    "at1058": {
+        "text": "Ρυθμός",
+        "description": "Ειδικό συμπέρασμα σχετικά με το ρυθμό του παλμού ή του καρδιακού παλμού, που αντλείται από ένα συνδυασμό του καρδιακού ρυθμού, του προτύπου και άλλων χαρακτηριστικών που παρατηρήθηκαν κατά την εξέταση.",
+        "adl14_code": "at1058"
+    },
+    "id1059": {
+        "text": "Σχόλιο",
+        "description": "*Additional narrative about the pulse or heart beat findings not captured in other fields.(en)",
+        "adl14_code": "at1059"
+    },
+    "ac9000": {
+        "text": "Παρουσία (synthesised)",
+        "description": "Παρουσία παλμού ή καρδιακού παλμού. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Frequency (en)",
+        "description": "* Frequency (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Κανονικότητα (synthesised)",
+        "description": "*Regularity of the pulse or heart beat.(en) (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Ακανόνιστος τύπος (synthesised)",
+        "description": "Πιο συγκεκριμένο μοτίβο ακανόνιστου παλμού ή καρδιακού ρυθμού. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Κλινική ερμηνεία (synthesised)",
+        "description": "Μία λέξη, φράση ή σύντομη περιγραφή που αντιπροσωπεύει την κλινική σημασία και σημασία των ευρημάτων παλμού ή καρδιακού παλμού, συμπεριλαμβανομένου του ρυθμού. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "Τοποθεσία (synthesised)",
+        "description": "Η θέση του σώματος του υποκειμένου κατά τη διάρκεια της παρατήρησης. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "at9006": {
+        "text": "* maximum (en)",
+        "description": "* maximum (en)",
+        "adl14_code": "at9006"
+    },
+    "ac9007": {
+        "text": "Μέθοδος (synthesised)",
+        "description": "Μέθοδος που χρησιμοποιείται για την παρατήρηση του παλμού ή του καρδιακού παλμού. (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "Μέρος σώματος (synthesised)",
+        "description": "*Body site where the pulse or heart beat were observed.(en) (synthesised)",
+        "adl14_code": "ac9008"
+    }
+}

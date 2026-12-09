@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "Måling av bevegelsesutslag for en spesifisert enkel eller sammensatt bevegelse i et ledd eller segment av ryggraden.",
+    "use": "Brukes for måling av bevegelsesutslag for en enkel eller sammensatt bevegelse i et ledd eller segment av ryggraden.\r\n\r\nDenne arketypen har vært designet spesifikt for å kunne brukes i SLOT'et \"Undersøkelsesdetaljer\" i arketypen OBSERVATION.exam (Funn ved fysisk undersøkelse) eller i en spesialisering av arketypen CLUSTER.exam for et spesifikt ledd, men kan også bli brukt i andre ENTRY- eller CLUSTER-arketyper der det er klinisk passende.\r\n\r\nHvilket spesifikt ledd undersøkelsen omfatter registeres i dataelementet \"Undersøkt organsystem eller struktur\" i den CLUSTER.exam arketypen hvor denne arketypen er nøstet inn. For å registrere flere ulike bevegelser må man bruke flere instanser av denne arketypen.\r\n\r\nVanlige leddbevegelser er lagt til DV_CODED_TEXT datatypen i elementet \"Bevegelse\". Om det er behov for å registrere ytterligere bevegelser kan disse legges til listen over tid.",
+    "misuse": "Benyttes ikke for å registrere spesifikke, navngitte undersøkelser som utføres på et ledd. For eksempel Thomas test eller Ortolani test for hofteleddet. Bruk exam-hip_joint arketypen for dette formålet.",
+    "keywords": [
+        "ROM, AAROM, PROM, AROM, ledd, bevegelse, vinkel"
+    ]
+}

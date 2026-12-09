@@ -1,0 +1,134 @@
+{
+    "id1": {
+        "text": "Adres",
+        "description": "Details van de locatie van een persoon, gebouw of oriëntatiepunt.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Adresregel",
+        "description": "Een ongestructureerde adresregel die alle relevante informatie voor een locatie op niveau van straat of postbus aangeeft.",
+        "comment": "*en Occurrences for this data element is set to 0..* to allow one or more free text 'Address line' data elements to represent the huge variety of ways that ‘street-level' details may need to be recorded within the context of a specified 'Town'. Multiple address lines can be represented in a template, renamed as 'Address line 1', 'Address line 2,' etc. For example: '7A/52 Davis Street' or 'Apartment 7A' as Address line 1 with '52 Davis Street' as Address line 2; a roadside mail box location, such as 'RMB 725, Princes Highway'; or using a descriptive landmark, such as or 'Corner of Smith & Brown Streets' or 'Second house north of the general store with the red door'.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Plaats",
+        "description": "De naam van de meest specifieke plaats waar het adres zich bevindt. Bijvoorbeeld een stad of een dorp.",
+        "comment": "Bijvoorbeeld: wijk, stad, nederzetting, dorp of gemeente. Het coderen met een externe terminologie verdient de voorkeur, indien mogelijk. \r\nBijvoorbeeld: 'Katendrecht', 'Rotterdam', 'Sliedrecht'.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "*District/County(en)",
+        "description": "*The name of a local government district or geographical area that contains the address.(en)",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "*State/Territory/Province(en)",
+        "description": "*The name of a major government district or geographical area that contains the address.(en)",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "*Postal code(en)",
+        "description": "*The code for a postal delivery area containing the address, as defined by the relevant postal delivery service.(en)",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "*Country(en)",
+        "description": "*The name of the country containing the address.(en)",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "*Latitude(en)",
+        "description": "*Horizontal (y) coordinate of a geolocation for the address.(en)",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "*Longitude(en)",
+        "description": "*Horizontal (x) coordinate of a geolocation for the address.(en)",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "*Altitude(en)",
+        "description": "*The vertical coordinate of a geolocation representing height or depth of the address.(en)",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "*Type(en)",
+        "description": "*The type of address.(en)",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "*Physical(en)",
+        "description": "*A physical location that can be visited.(en)",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "*Postal(en)",
+        "description": "*Address used as a destination for mailing letters or parcels.(en)",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "*Both(en)",
+        "description": "*Address of a physical location, also used as a destination for mail.(en)",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "*Use(en)",
+        "description": "*The primary purpose or use for the address.(en)",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "*Business(en)",
+        "description": "*Address of the physical location of a business or office.(en)",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "*Residential(en)",
+        "description": "*Address of where a person is living on a regular basis.(en)",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "*Temporary accommodation(en)",
+        "description": "*Address of where a person is living on a temporary basis.(en)",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "*Comment(en)",
+        "description": "*Additional narrative about the address not captured in other fields.(en)",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "*Map URL(en)",
+        "description": "*Link to a location on an online map.(en)",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "*Structured address(en)",
+        "description": "*Structured details or extensions to the address.(en)",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "*Geolocation code(en)",
+        "description": "*Unique identifier that represents a precise geographical location.(en)",
+        "adl14_code": "at0021"
+    },
+    "at9000": {
+        "text": "* Angle, plane (en)",
+        "description": "* Angle, plane (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "*Type(en) (synthesised)",
+        "description": "*The type of address.(en) (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "*Use(en) (synthesised)",
+        "description": "*The primary purpose or use for the address.(en) (synthesised)",
+        "adl14_code": "ac9003"
+    }
+}

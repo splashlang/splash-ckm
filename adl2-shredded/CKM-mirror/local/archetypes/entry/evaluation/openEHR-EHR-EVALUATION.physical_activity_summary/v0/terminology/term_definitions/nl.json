@@ -1,0 +1,85 @@
+{
+    "id1": {
+        "text": "Fysieke activiteit overzicht",
+        "description": "Een overzicht van het typische niveau van fysieke activiteit ondernomen door het individu.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Physical activity level (PAL) status",
+        "description": "De categorie van het typische of gebruikelijke fysieke activiteitsniveau van een individu.",
+        "comment": "Coderen met een terminologie is wenselijk, waar mogelijk.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Omschrijving",
+        "description": "Een verhalende omschrijving over het individu's typische activiteitsniveau.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Barrière",
+        "description": "Factor die het individu ervan weerhoudt om meer fysiek actief te worden.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Motivator",
+        "description": "Factor die een individu motiveert om meer fysiek actief te worden.",
+        "comment": "Bijvoorbeeld: dicht bij een zwembad wonen; voormalig topatleet.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Typische krachtige oefening",
+        "description": "Typische aantal minuten krachtige oefening.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Typische gematigde oefening",
+        "description": "Typische aantal minuten van gematigde oefening.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Extreem inactief",
+        "description": "Het individu is extreem inactief, bijvoorbeeld een bedlegerige patient.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Sedentair",
+        "description": "Het individu brengt het grootste deel van de tijd zitten door, bijvoorbeeld een kantoorwerker die niet of nauwelijks beweegt.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Matig actief",
+        "description": "Het individu is matig actief, bijvoorbeeld een bouwvakker of een persoon die dagelijks een uur hardloopt.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Krachtig actief",
+        "description": "Het individu is erg actief, bijvoorbeeld een handarbeider of iemand die twee uur per dag zwemt.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Extreem actief",
+        "description": "Het individu is extreem actief, bijvoorbeeld een competitiewielrenner.",
+        "adl14_code": "at0013"
+    },
+    "id16": {
+        "text": "Uitbreiding",
+        "description": "Aanvullende informatie vereist om lokale inhoud vast te leggen of om aan te sluiten bij andere referentiemodellen/formalismen.",
+        "comment": "Bijvoorbeeld: lokale informatie eisen of additionele metadata om aan te sluiten bij FHIR of CIMI equivalenten.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Laatst bijgewerkt",
+        "description": "De datum waarop deze Fysieke activiteit overzicht voor het laatst is bijgewerkt.",
+        "adl14_code": "at0016"
+    },
+    "ac9000": {
+        "text": "Physical activity level (PAL) status (synthesised)",
+        "description": "De categorie van het typische of gebruikelijke fysieke activiteitsniveau van een individu. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Frequency (en)",
+        "description": "* Frequency (en)",
+        "adl14_code": "at9001"
+    }
+}

@@ -1,0 +1,1482 @@
+archetype (adl_version=2.3.0; rm_release=1.1.0; generated; uid=e8f2d2fb-1d9f-4352-8e84-6d1b421fb830; build_uid=b7d89068-76f8-41ed-b729-2dc725e17dd7)
+	openEHR-EHR-EVALUATION.menstruation_summary.v1.1.2-alpha
+
+language
+	original_language = <[ISO_639-1::en]>
+	translations = <
+		["de"] = <
+			language = <[ISO_639-1::de]>
+			author = <
+				["name"] = <"Darin Leonhardt">
+				["organisation"] = <"PLRI">
+				["email"] = <"leonhardt.darin@mh-hannover.de">
+			>
+		>
+		["fi"] = <
+			language = <[ISO_639-1::fi]>
+			author = <
+				["name"] = <"Vesa Peltola">
+				["organisation"] = <"Tieto Finland">
+				["email"] = <"vesa.peltola@tieto.com">
+			>
+		>
+		["sv"] = <
+			language = <[ISO_639-1::sv]>
+			author = <
+				["name"] = <"Therese Lindberg, Marit Alice Venheim">
+				["organisation"] = <"Cambio CDS, Helse Vest IKT">
+				["email"] = <"therese.lindberg@cambio.se, marit.alice.venheim@helse-vest-ikt.no">
+			>
+		>
+		["nb"] = <
+			language = <[ISO_639-1::nb]>
+			author = <
+				["name"] = <"John Tore Valand, Vebjørn Arntzen og Silje Ljosland Bakke, Marit Alice Venheim">
+				["organisation"] = <"Helse Bergen Hospital Trust, Norway, Oslo University Hospital, Helse Vest IKT, Helse Vest IKT">
+				["email"] = <"john.tore.valand@helse-bergen.no, marit.alice.venheim@helse-vest-ikt.no, varntzen@ous-hf.no">
+			>
+		>
+	>
+
+description
+	lifecycle_state = <"in_development">
+	original_author = <
+		["name"] = <"Heather Leslie">
+		["organisation"] = <"Atomica Informatics, Australia">
+		["email"] = <"heather.leslie@atomicainformatics.com">
+		["date"] = <"2011-03-09">
+	>
+	original_namespace = <"org.openehr">
+	original_publisher = <"openEHR Foundation">
+	other_contributors = <"Vebjørn Arntzen, Oslo University Hospital, Norway (openEHR Editor)", "Silje Ljosland Bakke, Helse Vest IKT AS, Norway (openEHR Editor)", "Malin Berg, DIPS ASA, Norway", "SB BHATTACHARYYA, Sudisa Consultancy Services, India", "Anita Bjørnnes, Helse Bergen, Norway", "Randi Brendberg, Helse Nord RHF, Norway", "Bjørn Christensen, Helse Bergen HF, Norway", "anne clarke, HSE, Ireland", "Peter Fedorcsak, Oslo universitetssykehus, Norway", "Heather Grain, Llewelyn Grain Informatics, Australia", "Mikkel Johan Gaup Grønmo, Forvaltningssenter EPJ, Helse-Nord, Norway (openEHR Editor)", "Sam Heard, Ocean Informatics, Australia", "Ingrid Heitmann, Oslo universitetssykehus HF, Norway", "Anca Heyd, DIPS ASA, Norway", "Hilde Hollås, Norway", "Roar Holm, Helse Vest IKT A/S, Norway", "Evelyn Hovenga, EJSH Consulting, Australia", "Pétur Júlíusson, Barneklinikken, HUS og K2, UIB, Norway", "Nils Kolstrup, Skansen Legekontor og Nasjonalt Senter for samhandling og telemedisin, Norway", "Harmony Kosola, Alberta Health Services, Canada", "Liv Laugen, ​Oslo University Hospital, Norway, Norway", "Heather Leslie, Atomica Informatics, Australia (openEHR Editor)", "Hallvard Lærum, Direktoratet for e-helse, Norway", "Siv Marie Lien, DIPS ASA, Norway", "Hildegard McNicoll, freshEHR Clinical Informatics Ltd., United Kingdom", "Ian McNicoll, freshEHR Clinical Informatics, United Kingdom", "Lars Morgan Karlsen, Nordlandssykehuset Bodø, Norway", "Bjorn Naess, DIPS", "Anne Pauline Anderssen, Helse Nord RHF, Norway", "Danielle Santos Alves, Federal University of Pernambuco, Brazil", "Gro-Hilde Severinsen, Norwegian center for ehealthresearch, Norway", "Line Silsand, Universitetssykehuset i Nord-Norge, Norway", "Iztok Stotl, UKCLJ, Slovenia", "Norwegian Review Summary, Nasjonal IKT HF, Norway", "Eli Taranger Ljønes, Bodø kommune, Norway", "Nyree Taylor, Ocean Informatics, Australia", "John Tore Valand, Helse Bergen, Norway (openEHR Editor)", "Marit Alice Venheim, Helse Vest IKT, Norway (openEHR Editor)">
+	custodian_namespace = <"org.openehr">
+	custodian_organisation = <"openEHR Foundation">
+	copyright = <"© openEHR Foundation">
+	licence = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+	references = <
+		["1"] = <"Derived from: Menstrual cycle summary, draft archetype [Internet]. Australian Digital Health Agency (NEHTA), ADHA Clinical Knowledge Manager. No longer available.">
+		["2"] = <"Munro MG, Critchley HOD, Fraser IS; FIGO Menstrual Disorders Committee. The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes of abnormal uterine bleeding in the reproductive years: 2018 revisions. Int J Gynaecol Obstet. 2018;143(3):393–408. doi:10.1002/ijgo.12666.">
+		["3"] = <"Jain V, Munro MG, Critchley HOD. Contemporary evaluation of women and girls with abnormal uterine bleeding: FIGO Systems 1 and 2. Int J Gynaecol Obstet. 2023;162(Suppl 2):29–42. doi:10.1002/ijgo.14946.">
+	>
+	conversion_details = <
+		["date"] = <"2026-12-08">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+		["source_adl_version"] = <"1.4">
+	>
+	other_details = <
+		["MD5-CAM-1.0.1"] = <"74484D7ABCA7E28346ECF97D858A675C">
+	>
+	details = <
+		["de"] = <
+			language = <[ISO_639-1::de]>
+			purpose = <"*To record summary information about an individual's history of menstruation, including menstrual patterns. (en)">
+			use = <"*Use to record summary information about an individual's history of menstruation, including menstrual patterns, from before first menstruation to after final menstruation.
+
+This archetype is intended to be recorded once in the health record, updated as the menstrual pattern changes, and completed when final menstruation is identified. It applies to any individual assigned female at birth, and to any other individual who has, or has had, a uterus.
+
+The archetype is designed to support assessment of abnormal uterine bleeding using System 1 of the International Federation of Gynecology and Obstetrics (FIGO). Some FIGO categories, such as infrequent menstrual bleeding, can be derived from the data recorded using this archetype.
+
+Each 'Per menstrual pattern' records a distinct pattern over a period of time, for example, during adolescence, during breastfeeding or after starting contraception. A significant change can be recorded as a new pattern, with an 'End date' recorded for the previous pattern.
+
+Scheduled withdrawal bleeding during gonadal steroid treatment, such as combined hormonal contraception, sequential menopausal hormone therapy or hormone therapy following pubertal induction, can also be recorded as a 'Per menstrual pattern' with 'Status' set to 'Withdrawal bleeding', allowing it to be distinguished from, and compared with, 'Menstruating' patterns.
+
+If 'Overall status' is 'Not started' or 'Not applicable', 'First menstruation' and 'Final menstruation' do not apply, and 'Per menstrual pattern' is used only to record withdrawal bleeding. Temporary absence of bleeding, for example, during breastfeeding, with a hormonal intrauterine device or while taking testosterone, is recorded as a 'Per menstrual pattern' with 'Status' recorded as 'No bleeding'. Once recorded, 'Not applicable' can be used to avoid unnecessary menstruation-related questioning or prompts, particularly where repeated questioning may be distressing or traumatic.
+
+Use to incorporate the narrative descriptions of menstruation or menstrual history within existing or legacy clinical systems into an archetyped format, using the 'Overall description' data element. (en)">
+			misuse = <"*Not to be used to record information about a specific menstrual cycle. Use the OBSERVATION.menstruation archetype for this purpose.
+
+Not to be used to record menopause status or the onset of menopause. Use the EVALUATION.menopause_summary archetype for this purpose.
+
+Not to be used to record diagnoses related to menstruation, for example, heavy menstrual bleeding or amenorrhoea. Use the EVALUATION.problem_diagnosis archetype for this purpose.
+
+Not to be used to record the last menstrual period for pregnancy dating. Use the EVALUATION.last_menstrual_period archetype for this purpose.
+
+Not to be used to record bleeding during pregnancy or the postpartum period, or postmenopausal bleeding, other than a 'Withdrawal bleeding' pattern during sequential menopausal hormone therapy. Use the CLUSTER.symptom_sign archetype for this purpose. (en)">
+			keywords = <"*menstruation (en)", "*menarche (en)", "*menses (en)", "*period (en)", "*menstrual (en)", "*bleeding (en)", "*AUB (en)", "*FIGO (en)", "*abnormal (en)", "*uterine (en)">
+		>
+		["fi"] = <
+			language = <[ISO_639-1::fi]>
+			purpose = <"*To record summary information about an individual's history of menstruation, including menstrual patterns. (en)">
+			use = <"*Use to record summary information about an individual's history of menstruation, including menstrual patterns, from before first menstruation to after final menstruation.
+
+This archetype is intended to be recorded once in the health record, updated as the menstrual pattern changes, and completed when final menstruation is identified. It applies to any individual assigned female at birth, and to any other individual who has, or has had, a uterus.
+
+The archetype is designed to support assessment of abnormal uterine bleeding using System 1 of the International Federation of Gynecology and Obstetrics (FIGO). Some FIGO categories, such as infrequent menstrual bleeding, can be derived from the data recorded using this archetype.
+
+Each 'Per menstrual pattern' records a distinct pattern over a period of time, for example, during adolescence, during breastfeeding or after starting contraception. A significant change can be recorded as a new pattern, with an 'End date' recorded for the previous pattern.
+
+Scheduled withdrawal bleeding during gonadal steroid treatment, such as combined hormonal contraception, sequential menopausal hormone therapy or hormone therapy following pubertal induction, can also be recorded as a 'Per menstrual pattern' with 'Status' set to 'Withdrawal bleeding', allowing it to be distinguished from, and compared with, 'Menstruating' patterns.
+
+If 'Overall status' is 'Not started' or 'Not applicable', 'First menstruation' and 'Final menstruation' do not apply, and 'Per menstrual pattern' is used only to record withdrawal bleeding. Temporary absence of bleeding, for example, during breastfeeding, with a hormonal intrauterine device or while taking testosterone, is recorded as a 'Per menstrual pattern' with 'Status' recorded as 'No bleeding'. Once recorded, 'Not applicable' can be used to avoid unnecessary menstruation-related questioning or prompts, particularly where repeated questioning may be distressing or traumatic.
+
+Use to incorporate the narrative descriptions of menstruation or menstrual history within existing or legacy clinical systems into an archetyped format, using the 'Overall description' data element. (en)">
+			misuse = <"*Not to be used to record information about a specific menstrual cycle. Use the OBSERVATION.menstruation archetype for this purpose.
+
+Not to be used to record menopause status or the onset of menopause. Use the EVALUATION.menopause_summary archetype for this purpose.
+
+Not to be used to record diagnoses related to menstruation, for example, heavy menstrual bleeding or amenorrhoea. Use the EVALUATION.problem_diagnosis archetype for this purpose.
+
+Not to be used to record the last menstrual period for pregnancy dating. Use the EVALUATION.last_menstrual_period archetype for this purpose.
+
+Not to be used to record bleeding during pregnancy or the postpartum period, or postmenopausal bleeding, other than a 'Withdrawal bleeding' pattern during sequential menopausal hormone therapy. Use the CLUSTER.symptom_sign archetype for this purpose. (en)">
+			keywords = <"*menstruation (en)", "*menarche (en)", "*menses (en)", "*period (en)", "*menstrual (en)", "*bleeding (en)", "*AUB (en)", "*FIGO (en)", "*abnormal (en)", "*uterine (en)">
+		>
+		["sv"] = <
+			language = <[ISO_639-1::sv]>
+			purpose = <"*To record summary information about an individual's history of menstruation, including menstrual patterns. (en)">
+			use = <"*Use to record summary information about an individual's history of menstruation, including menstrual patterns, from before first menstruation to after final menstruation.
+
+This archetype is intended to be recorded once in the health record, updated as the menstrual pattern changes, and completed when final menstruation is identified. It applies to any individual assigned female at birth, and to any other individual who has, or has had, a uterus.
+
+The archetype is designed to support assessment of abnormal uterine bleeding using System 1 of the International Federation of Gynecology and Obstetrics (FIGO). Some FIGO categories, such as infrequent menstrual bleeding, can be derived from the data recorded using this archetype.
+
+Each 'Per menstrual pattern' records a distinct pattern over a period of time, for example, during adolescence, during breastfeeding or after starting contraception. A significant change can be recorded as a new pattern, with an 'End date' recorded for the previous pattern.
+
+Scheduled withdrawal bleeding during gonadal steroid treatment, such as combined hormonal contraception, sequential menopausal hormone therapy or hormone therapy following pubertal induction, can also be recorded as a 'Per menstrual pattern' with 'Status' set to 'Withdrawal bleeding', allowing it to be distinguished from, and compared with, 'Menstruating' patterns.
+
+If 'Overall status' is 'Not started' or 'Not applicable', 'First menstruation' and 'Final menstruation' do not apply, and 'Per menstrual pattern' is used only to record withdrawal bleeding. Temporary absence of bleeding, for example, during breastfeeding, with a hormonal intrauterine device or while taking testosterone, is recorded as a 'Per menstrual pattern' with 'Status' recorded as 'No bleeding'. Once recorded, 'Not applicable' can be used to avoid unnecessary menstruation-related questioning or prompts, particularly where repeated questioning may be distressing or traumatic.
+
+Use to incorporate the narrative descriptions of menstruation or menstrual history within existing or legacy clinical systems into an archetyped format, using the 'Overall description' data element. (en)">
+			misuse = <"*Not to be used to record information about a specific menstrual cycle. Use the OBSERVATION.menstruation archetype for this purpose.
+
+Not to be used to record menopause status or the onset of menopause. Use the EVALUATION.menopause_summary archetype for this purpose.
+
+Not to be used to record diagnoses related to menstruation, for example, heavy menstrual bleeding or amenorrhoea. Use the EVALUATION.problem_diagnosis archetype for this purpose.
+
+Not to be used to record the last menstrual period for pregnancy dating. Use the EVALUATION.last_menstrual_period archetype for this purpose.
+
+Not to be used to record bleeding during pregnancy or the postpartum period, or postmenopausal bleeding, other than a 'Withdrawal bleeding' pattern during sequential menopausal hormone therapy. Use the CLUSTER.symptom_sign archetype for this purpose. (en)">
+			keywords = <"*menstruation (en)", "*menarche (en)", "*menses (en)", "*period (en)", "*menstrual (en)", "*bleeding (en)", "*AUB (en)", "*FIGO (en)", "*abnormal (en)", "*uterine (en)">
+		>
+		["nb"] = <
+			language = <[ISO_639-1::nb]>
+			purpose = <"*To record summary information about an individual's history of menstruation, including menstrual patterns. (en)">
+			use = <"*Use to record summary information about an individual's history of menstruation, including menstrual patterns, from before first menstruation to after final menstruation.
+
+This archetype is intended to be recorded once in the health record, updated as the menstrual pattern changes, and completed when final menstruation is identified. It applies to any individual assigned female at birth, and to any other individual who has, or has had, a uterus.
+
+The archetype is designed to support assessment of abnormal uterine bleeding using System 1 of the International Federation of Gynecology and Obstetrics (FIGO). Some FIGO categories, such as infrequent menstrual bleeding, can be derived from the data recorded using this archetype.
+
+Each 'Per menstrual pattern' records a distinct pattern over a period of time, for example, during adolescence, during breastfeeding or after starting contraception. A significant change can be recorded as a new pattern, with an 'End date' recorded for the previous pattern.
+
+Scheduled withdrawal bleeding during gonadal steroid treatment, such as combined hormonal contraception, sequential menopausal hormone therapy or hormone therapy following pubertal induction, can also be recorded as a 'Per menstrual pattern' with 'Status' set to 'Withdrawal bleeding', allowing it to be distinguished from, and compared with, 'Menstruating' patterns.
+
+If 'Overall status' is 'Not started' or 'Not applicable', 'First menstruation' and 'Final menstruation' do not apply, and 'Per menstrual pattern' is used only to record withdrawal bleeding. Temporary absence of bleeding, for example, during breastfeeding, with a hormonal intrauterine device or while taking testosterone, is recorded as a 'Per menstrual pattern' with 'Status' recorded as 'No bleeding'. Once recorded, 'Not applicable' can be used to avoid unnecessary menstruation-related questioning or prompts, particularly where repeated questioning may be distressing or traumatic.
+
+Use to incorporate the narrative descriptions of menstruation or menstrual history within existing or legacy clinical systems into an archetyped format, using the 'Overall description' data element. (en)">
+			misuse = <"*Not to be used to record information about a specific menstrual cycle. Use the OBSERVATION.menstruation archetype for this purpose.
+
+Not to be used to record menopause status or the onset of menopause. Use the EVALUATION.menopause_summary archetype for this purpose.
+
+Not to be used to record diagnoses related to menstruation, for example, heavy menstrual bleeding or amenorrhoea. Use the EVALUATION.problem_diagnosis archetype for this purpose.
+
+Not to be used to record the last menstrual period for pregnancy dating. Use the EVALUATION.last_menstrual_period archetype for this purpose.
+
+Not to be used to record bleeding during pregnancy or the postpartum period, or postmenopausal bleeding, other than a 'Withdrawal bleeding' pattern during sequential menopausal hormone therapy. Use the CLUSTER.symptom_sign archetype for this purpose. (en)">
+			keywords = <"*menstruation (en)", "*menarche (en)", "*menses (en)", "*period (en)", "*menstrual (en)", "*bleeding (en)", "*AUB (en)", "*FIGO (en)", "*abnormal (en)", "*uterine (en)">
+		>
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"To record summary information about an individual's history of menstruation, including menstrual patterns.">
+			use = <"Use to record summary information about an individual's history of menstruation, including menstrual patterns, from before first menstruation to after final menstruation.
+
+This archetype is intended to be recorded once in the health record, updated as the menstrual pattern changes, and completed when final menstruation is identified. It applies to any individual assigned female at birth, and to any other individual who has, or has had, a uterus.
+
+The archetype is designed to support assessment of abnormal uterine bleeding using System 1 of the International Federation of Gynecology and Obstetrics (FIGO). Some FIGO categories, such as infrequent menstrual bleeding, can be derived from the data recorded using this archetype.
+
+Each 'Per menstrual pattern' records a distinct pattern over a period of time, for example, during adolescence, during breastfeeding or after starting contraception. A significant change can be recorded as a new pattern, with an 'End date' recorded for the previous pattern.
+
+Scheduled withdrawal bleeding during gonadal steroid treatment, such as combined hormonal contraception, sequential menopausal hormone therapy or hormone therapy following pubertal induction, can also be recorded as a 'Per menstrual pattern' with 'Status' set to 'Withdrawal bleeding', allowing it to be distinguished from, and compared with, 'Menstruating' patterns.
+
+If 'Overall status' is 'Not started' or 'Not applicable', 'First menstruation' and 'Final menstruation' do not apply, and 'Per menstrual pattern' is used only to record withdrawal bleeding. Temporary absence of bleeding, for example, during breastfeeding, with a hormonal intrauterine device or while taking testosterone, is recorded as a 'Per menstrual pattern' with 'Status' recorded as 'No bleeding'. Once recorded, 'Not applicable' can be used to avoid unnecessary menstruation-related questioning or prompts, particularly where repeated questioning may be distressing or traumatic.
+
+Use to incorporate the narrative descriptions of menstruation or menstrual history within existing or legacy clinical systems into an archetyped format, using the 'Overall description' data element.">
+			misuse = <"Not to be used to record information about a specific menstrual cycle. Use the OBSERVATION.menstruation archetype for this purpose.
+
+Not to be used to record menopause status or the onset of menopause. Use the EVALUATION.menopause_summary archetype for this purpose.
+
+Not to be used to record diagnoses related to menstruation, for example, heavy menstrual bleeding or amenorrhoea. Use the EVALUATION.problem_diagnosis archetype for this purpose.
+
+Not to be used to record the last menstrual period for pregnancy dating. Use the EVALUATION.last_menstrual_period archetype for this purpose.
+
+Not to be used to record bleeding during pregnancy or the postpartum period, or postmenopausal bleeding, other than a 'Withdrawal bleeding' pattern during sequential menopausal hormone therapy. Use the CLUSTER.symptom_sign archetype for this purpose.">
+			keywords = <"menstruation", "menarche", "menses", "period", "menstrual", "bleeding", "AUB", "FIGO", "abnormal", "uterine">
+		>
+	>
+
+definition
+	EVALUATION[at0000] matches {
+		data matches {
+			ITEM_TREE[at0001] matches {
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[at0025] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[at9006] 
+						}
+					}
+					ELEMENT[at0027] occurrences matches {0..1} matches {
+						value matches {
+							DV_CODED_TEXT[at9007] matches {
+								defining_code matches {[ac9000]}
+							}
+						}
+					}
+					ELEMENT[at0002] occurrences matches {0..1} matches {
+						value matches {
+							DV_DURATION[at9008] matches {
+								value matches {PYM/|>=P0M|}
+							}
+							DV_DATE[at9009] 
+						}
+					}
+					CLUSTER[at0010] matches {
+						items cardinality matches {1..*; unordered} matches {
+							ELEMENT[at0011] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[at9010] 
+								}
+							}
+							ELEMENT[at0012] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE[at9011] 
+								}
+							}
+							ELEMENT[at0033] occurrences matches {0..1} matches {
+								value matches {
+									DV_CODED_TEXT[at9012] matches {
+										defining_code matches {[ac9001]}
+									}
+								}
+							}
+							ELEMENT[at0013] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[at9013] 
+								}
+							}
+							ELEMENT[at0051] occurrences matches {0..1} matches {
+								value matches {
+									DV_CODED_TEXT[at9014] matches {
+										defining_code matches {[ac9002]}
+									}
+									DV_TEXT[at9015] 
+								}
+							}
+							ELEMENT[at0017] occurrences matches {0..1} matches {
+								value matches {
+									DV_DURATION[at9016] matches {
+										value matches {PD/|P1D..P999D|}
+									}
+									DV_INTERVAL<DV_DURATION>[at9017] matches {
+										lower matches {
+											DV_DURATION[at9018] matches {
+												value matches {PD/|P1D..P999D|}
+											}
+										}
+										upper matches {
+											DV_DURATION[at9019] matches {
+												value matches {PD/|P1D..P999D|}
+											}
+										}
+									}
+								}
+							}
+							ELEMENT[at0018] occurrences matches {0..1} matches {
+								value matches {
+									DV_DURATION[at9020] matches {
+										value matches {PD/|P1D..P999D|}
+									}
+									DV_INTERVAL<DV_DURATION>[at9021] matches {
+										lower matches {
+											DV_DURATION[at9022] matches {
+												value matches {PD/|P1D..P999D|}
+											}
+										}
+										upper matches {
+											DV_DURATION[at9023] matches {
+												value matches {PD/|P1D..P999D|}
+											}
+										}
+									}
+								}
+							}
+							ELEMENT[at0036] occurrences matches {0..1} matches {
+								value matches {
+									DV_CODED_TEXT[at9024] matches {
+										defining_code matches {[ac9003]}
+									}
+									DV_TEXT[at9025] 
+								}
+							}
+							ELEMENT[at0040] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[at9026] 
+								}
+							}
+							ELEMENT[at0041] occurrences matches {0..1} matches {
+								value matches {
+									DV_CODED_TEXT[at9027] matches {
+										defining_code matches {[ac9004]}
+									}
+								}
+							}
+							ELEMENT[at0047] occurrences matches {0..1} matches {
+								value matches {
+									DV_CODED_TEXT[at9028] matches {
+										defining_code matches {[ac9005]}
+									}
+								}
+							}
+							allow_archetype CLUSTER[at0020] matches {
+								include
+									archetype_id/value matches {/.*/}
+							}
+							ELEMENT[at0021] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE[at9029] 
+								}
+							}
+							ELEMENT[at0022] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[at9030] 
+								}
+							}
+						}
+					}
+					ELEMENT[at0032] occurrences matches {0..1} matches {
+						value matches {
+							DV_DURATION[at9031] matches {
+								value matches {PYM/|>=P0M|}
+							}
+							DV_DATE[at9032] 
+						}
+					}
+					ELEMENT[at0023] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[at9033] 
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[at0008] matches {
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[at0024] occurrences matches {0..1} matches {
+						value matches {
+							DV_DATE_TIME[at9034] 
+						}
+					}
+					allow_archetype CLUSTER[at0009] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000"] = <
+				text = <"Menstruation summary">
+				description = <"Summary information about an individual's history of menstruation, from before first menstruation to after final menstruation.">
+				comment = <"In this archetype, \"bleeding\" refers to uterine bleeding.">
+			>
+			["at0002"] = <
+				text = <"First menstruation">
+				description = <"The date of, or the individual's age at, the first menstrual bleed.">
+				comment = <"Also known as menarche. A withdrawal bleed induced by hormone treatment, for example, during pubertal induction, is not first menstruation, and the treatment may mask identification of a spontaneous first menstruation. Use the DV_DATE data type to represent the date, or a partial date, of first menstruation, or the DV_DURATION data type to represent the age at first menstruation.">
+			>
+			["at0009"] = <
+				text = <"Extension">
+				description = <"Additional information required to capture local content or to align with other reference models/formalisms.">
+				comment = <"For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.">
+			>
+			["at0010"] = <
+				text = <"Per menstrual pattern">
+				description = <"Details about the typical bleeding pattern during a distinct period of time.">
+				comment = <"A new pattern can be recorded when the menstrual pattern changes significantly, for example, after a pregnancy, during breastfeeding or after starting or changing contraception.">
+			>
+			["at0011"] = <
+				text = <"Label">
+				description = <"A word or short phrase to distinguish this menstrual pattern from others.">
+				comment = <"For example, 'Adolescence', 'During breastfeeding', 'After second pregnancy' or 'After starting POP'.">
+			>
+			["at0012"] = <
+				text = <"Start date">
+				description = <"Date when this pattern commenced.">
+				comment = <"Partial dates are permitted, for example, only a year.">
+			>
+			["at0013"] = <
+				text = <"Description">
+				description = <"Narrative description about this menstrual pattern.">
+			>
+			["at0017"] = <
+				text = <"Cycle length">
+				description = <"The typical number of days from the first day of bleeding in one cycle to the first day of bleeding in the next.">
+				comment = <"The typical length across cycles, not the length of a single cycle. A range, from the shortest to the longest cycle, can be recorded and supports assessment of 'Regularity'. FIGO frequency categories, such as frequent, normal or infrequent, are derived from this data element. With withdrawal bleeding, cycle length reflects the treatment regimen and FIGO frequency categories do not apply.">
+			>
+			["at0018"] = <
+				text = <"Bleeding duration">
+				description = <"The typical number of consecutive days of bleeding in each cycle, including light bleeding or spotting.">
+				comment = <"Bleeding between periods is recorded in 'Intermenstrual bleeding' or, during gonadal steroid treatment, 'Unscheduled bleeding'.">
+			>
+			["at0020"] = <
+				text = <"Additional details">
+				description = <"Additional structured details about this menstrual pattern.">
+			>
+			["at0021"] = <
+				text = <"End date">
+				description = <"Date when this pattern ceased.">
+				comment = <"Partial dates are permitted, for example, only a year. This data field will be empty if the pattern is current and ongoing.">
+			>
+			["at0022"] = <
+				text = <"Comment">
+				description = <"Additional narrative about this menstrual pattern not captured in other fields.">
+			>
+			["at0023"] = <
+				text = <"Overall comment">
+				description = <"Additional narrative about this Menstruation summary not captured in other fields.">
+			>
+			["at0024"] = <
+				text = <"Last updated">
+				description = <"Date when this Menstruation summary was updated.">
+			>
+			["at0025"] = <
+				text = <"Overall description">
+				description = <"Narrative description about the individual's history of menstruation.">
+			>
+			["at0027"] = <
+				text = <"Overall status">
+				description = <"The individual's current status in relation to first menstruation and the permanent cessation of menstruation.">
+				comment = <"'Not started' applies, for example, to a child before puberty or where first menstruation is delayed. Temporary absence of bleeding does not change the status from 'Started'. 'Ceased' applies when menstruation has stopped and is not expected to resume, for example, after menopause, hysterectomy or endometrial ablation. If spontaneous menstruation unexpectedly resumes, for example, in primary ovarian insufficiency or with endometrial regrowth after ablation, the status can be revised to 'Started'. 'Not applicable' applies when a uterus has never been present or there is no functioning ovarian tissue. Withdrawal bleeds during hormone treatment do not change this status.">
+			>
+			["at0028"] = <
+				text = <"Not started">
+				description = <"Spontaneous first menstruation has not occurred.">
+			>
+			["at0029"] = <
+				text = <"Started">
+				description = <"Spontaneous first menstruation has occurred, and menstruation has not permanently ceased.">
+			>
+			["at0030"] = <
+				text = <"Ceased">
+				description = <"Spontaneous menstruation has permanently ceased.">
+			>
+			["at0031"] = <
+				text = <"Not applicable">
+				description = <"Spontaneous menstruation is physiologically not possible.">
+			>
+			["at0032"] = <
+				text = <"Final menstruation">
+				description = <"The date of, or the individual's age at, the final menstrual bleed.">
+				comment = <"Also known as the final menstrual period. A withdrawal bleed during hormone treatment is not final menstruation, and the treatment may mask identification of final menstruation. In spontaneous menopause, identified retrospectively after 12 months without menstruation. After hysterectomy or endometrial ablation, the final menstruation before the procedure. Independent of 'Menopause onset' in the EVALUATION.menopause_summary archetype; the two are expected to agree only in spontaneous menopause. Use the DV_DATE data type to represent the date, or a partial date, of final menstruation, or the DV_DURATION data type to represent the age at final menstruation.">
+			>
+			["at0033"] = <
+				text = <"Status">
+				description = <"The type of cyclical uterine bleeding, if any, that occurs during this pattern.">
+				comment = <"If 'No bleeding' is recorded, the data elements describing cyclical bleeding do not apply. If the type of bleeding changes, for example, on starting or stopping hormonal treatment, a new 'Per menstrual pattern' is recorded.">
+			>
+			["at0034"] = <
+				text = <"Menstruating">
+				description = <"Spontaneous menstrual bleeding occurs during this pattern.">
+			>
+			["at0035"] = <
+				text = <"No bleeding">
+				description = <"No cyclical uterine bleeding occurs during this pattern.">
+			>
+			["at0036"] = <
+				text = <"Flow volume">
+				description = <"The typical volume of bleeding in each cycle, as perceived by the individual.">
+				comment = <"The values in this data element reference the FIGO System 1 definitions. Quantitative measures, such as pad counts or pictorial blood loss scores, are recorded per cycle or per day using the OBSERVATION.menstruation or OBSERVATION.menstrual_diary archetypes.">
+			>
+			["at0037"] = <
+				text = <"Light">
+				description = <"Bleeding perceived by the individual as light in volume.">
+			>
+			["at0038"] = <
+				text = <"Normal">
+				description = <"Bleeding perceived by the individual as normal in volume.">
+			>
+			["at0039"] = <
+				text = <"Heavy">
+				description = <"Excessive bleeding which interferes with the individual's physical, emotional, social or material quality of life.">
+			>
+			["at0040"] = <
+				text = <"Flow description">
+				description = <"Narrative description of the typical pattern, progression and physical characteristics of bleeding within each cycle.">
+				comment = <"For example, 'Heavy for the first 2 days with occasional clots, then gradually lighter'.">
+			>
+			["at0041"] = <
+				text = <"Intermenstrual bleeding">
+				description = <"Bleeding that typically occurs between menstrual periods during this pattern.">
+				comment = <"The values in this data element reference the FIGO System 1 definitions. Applies when 'Status' is 'Menstruating'. During gonadal steroid treatment, bleeding outside the expected pattern is recorded in 'Unscheduled bleeding'.">
+			>
+			["at0042"] = <
+				text = <"None">
+				description = <"No bleeding occurs between menstrual periods.">
+			>
+			["at0043"] = <
+				text = <"Random">
+				description = <"Bleeding occurs between menstrual periods with no predictable timing in the cycle.">
+			>
+			["at0044"] = <
+				text = <"Cyclic – early cycle">
+				description = <"Bleeding occurs predictably in the early part of the cycle.">
+			>
+			["at0045"] = <
+				text = <"Cyclic – mid cycle">
+				description = <"Bleeding occurs predictably in the middle of the cycle.">
+			>
+			["at0046"] = <
+				text = <"Cyclic – late cycle">
+				description = <"Bleeding occurs predictably in the late part of the cycle.">
+			>
+			["at0047"] = <
+				text = <"Unscheduled bleeding">
+				description = <"Bleeding that typically occurs outside the expected bleeding pattern during gonadal steroid treatment, such as hormonal contraception or menopausal hormone therapy.">
+				comment = <"Also known as breakthrough bleeding. Unscheduled bleeding is the FIGO System 1 term. Depending on the regimen, the expected pattern may be regular withdrawal bleeds or no bleeding. Withdrawal bleeds are part of the expected pattern and are not unscheduled bleeding.">
+			>
+			["at0048"] = <
+				text = <"Not applicable">
+				description = <"The individual is not using gonadal steroid treatment.">
+			>
+			["at0049"] = <
+				text = <"None">
+				description = <"No bleeding occurs outside the expected bleeding pattern.">
+			>
+			["at0050"] = <
+				text = <"Present">
+				description = <"Bleeding occurs outside the expected bleeding pattern.">
+			>
+			["at0051"] = <
+				text = <"Regularity">
+				description = <"The typical consistency of cycle length across multiple cycles.">
+				comment = <"A summary judgement across multiple cycles, made against the expected range for the type of bleeding. For menstruation, the expected range references the FIGO System 1 definitions of regular and irregular, which vary by age and are not well defined below 18 or above 45 years of age. For withdrawal bleeding, the expected range is set by the treatment regimen.">
+			>
+			["at0052"] = <
+				text = <"Regular">
+				description = <"The variation between the shortest and longest cycle is within the expected range.">
+			>
+			["at0053"] = <
+				text = <"Irregular">
+				description = <"The variation between the shortest and longest cycle exceeds the expected range.">
+			>
+			["at0054"] = <
+				text = <"Withdrawal bleeding">
+				description = <"Scheduled withdrawal bleeding occurs during gonadal steroid treatment.">
+			>
+			["ac9000"] = <
+				text = <"Overall status (synthesised)">
+				description = <"The individual's current status in relation to first menstruation and the permanent cessation of menstruation. (synthesised)">
+			>
+			["ac9001"] = <
+				text = <"Status (synthesised)">
+				description = <"The type of cyclical uterine bleeding, if any, that occurs during this pattern. (synthesised)">
+			>
+			["ac9002"] = <
+				text = <"Regularity (synthesised)">
+				description = <"The typical consistency of cycle length across multiple cycles. (synthesised)">
+			>
+			["ac9003"] = <
+				text = <"Flow volume (synthesised)">
+				description = <"The typical volume of bleeding in each cycle, as perceived by the individual. (synthesised)">
+			>
+			["ac9004"] = <
+				text = <"Intermenstrual bleeding (synthesised)">
+				description = <"Bleeding that typically occurs between menstrual periods during this pattern. (synthesised)">
+			>
+			["ac9005"] = <
+				text = <"Unscheduled bleeding (synthesised)">
+				description = <"Bleeding that typically occurs outside the expected bleeding pattern during gonadal steroid treatment, such as hormonal contraception or menopausal hormone therapy. (synthesised)">
+			>
+		>
+		["nb"] = <
+			["at0000"] = <
+				text = <"Sammendrag om menstruasjon">
+				description = <"*Summary information about an individual's history of menstruation, from before first menstruation to after final menstruation. (en)">
+				comment = <"*In this archetype, \"bleeding\" refers to uterine bleeding. (en)">
+			>
+			["at0002"] = <
+				text = <"*First menstruation (en)">
+				description = <"*The date of, or the individual's age at, the first menstrual bleed. (en)">
+				comment = <"*Also known as menarche. A withdrawal bleed induced by hormone treatment, for example, during pubertal induction, is not first menstruation, and the treatment may mask identification of a spontaneous first menstruation. Use the DV_DATE data type to represent the date, or a partial date, of first menstruation, or the DV_DURATION data type to represent the age at first menstruation. (en)">
+			>
+			["at0009"] = <
+				text = <"Tilleggsinformasjon">
+				description = <"Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.">
+				comment = <"For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.">
+			>
+			["at0010"] = <
+				text = <"*Per menstrual pattern (en)">
+				description = <"*Details about the typical bleeding pattern during a distinct period of time. (en)">
+				comment = <"*A new pattern can be recorded when the menstrual pattern changes significantly, for example, after a pregnancy, during breastfeeding or after starting or changing contraception. (en)">
+			>
+			["at0011"] = <
+				text = <"*Label (en)">
+				description = <"*A word or short phrase to distinguish this menstrual pattern from others (en)">
+				comment = <"*For example, 'Adolescence', 'During breastfeeding', 'After second pregnancy' or 'After starting POP'. (en)">
+			>
+			["at0012"] = <
+				text = <"*Start date (en)">
+				description = <"*Date when this pattern commenced. (en)">
+				comment = <"*Partial dates are permitted, for example, only a year. (en)">
+			>
+			["at0013"] = <
+				text = <"Beskrivelse">
+				description = <"*Narrative description about this menstrual pattern. (en)">
+			>
+			["at0017"] = <
+				text = <"*Cycle length (en)">
+				description = <"*The typical number of days from the first day of bleeding in one cycle to the first day of bleeding in the next. (en)">
+				comment = <"*The typical length across cycles, not the length of a single cycle. A range, from the shortest to the longest cycle, can be recorded and supports assessment of 'Regularity'. FIGO frequency categories, such as frequent, normal or infrequent, are derived from this data element. With withdrawal bleeding, cycle length reflects the treatment regimen and FIGO frequency categories do not apply. (en)">
+			>
+			["at0018"] = <
+				text = <"*Bleeding duration (en)">
+				description = <"*The typical number of consecutive days of bleeding in each cycle, including light bleeding or spotting. (en)">
+				comment = <"*Bleeding between periods is recorded in 'Intermenstrual bleeding' or, during gonadal steroid treatment, 'Unscheduled bleeding'. (en)">
+			>
+			["at0020"] = <
+				text = <"Ytterligere detaljer">
+				description = <"*Additional structured details about this menstrual pattern. (en)">
+			>
+			["at0021"] = <
+				text = <"*End date (en)">
+				description = <"*Date when this pattern ceased. (en)">
+				comment = <"*Partial dates are permitted, for example, only a year. This data field will be empty if the pattern is current and ongoing. (en)">
+			>
+			["at0022"] = <
+				text = <"*Comment (en)">
+				description = <"*Additional narrative about this menstrual pattern not captured in other fields. (en)">
+			>
+			["at0023"] = <
+				text = <"*Overall comment (en)">
+				description = <"*Additional narrative about this Menstruation summary not captured in other fields. (en)">
+			>
+			["at0024"] = <
+				text = <"*Last updated (en)">
+				description = <"*Date when this Menstruation summary was updated. (en)">
+			>
+			["at0025"] = <
+				text = <"Overordnet beskrivelse">
+				description = <"*Narrative description about the individual's history of menstruation. (en)">
+			>
+			["at0027"] = <
+				text = <"*Overall status (en)">
+				description = <"*The individual's current status in relation to first menstruation and the permanent cessation of menstruation. (en)">
+				comment = <"*'Not started' applies, for example, to a child before puberty or where first menstruation is delayed. Temporary absence of bleeding does not change the status from 'Started'. 'Ceased' applies when menstruation has stopped and is not expected to resume, for example, after menopause, hysterectomy or endometrial ablation. If spontaneous menstruation unexpectedly resumes, for example, in primary ovarian insufficiency or with endometrial regrowth after ablation, the status can be revised to 'Started'. 'Not applicable' applies when a uterus has never been present or there is no functioning ovarian tissue. Withdrawal bleeds during hormone treatment do not change this status. (en)">
+			>
+			["at0028"] = <
+				text = <"*Not started (en)">
+				description = <"*Spontaneous first menstruation has not occurred. (en)">
+			>
+			["at0029"] = <
+				text = <"*Started (en)">
+				description = <"*Spontaneous first menstruation has occurred, and menstruation has not permanently ceased. (en)">
+			>
+			["at0030"] = <
+				text = <"*Ceased (en)">
+				description = <"*Spontaneous menstruation has permanently ceased. (en)">
+			>
+			["at0031"] = <
+				text = <"*Not applicable (en)">
+				description = <"*Spontaneous menstruation is physiologically not possible. (en)">
+			>
+			["at0032"] = <
+				text = <"*Final menstruation (en)">
+				description = <"*The date of, or the individual's age at, the final menstrual bleed. (en)">
+				comment = <"*Also known as the final menstrual period. A withdrawal bleed during hormone treatment is not final menstruation, and the treatment may mask identification of final menstruation. In spontaneous menopause, identified retrospectively after 12 months without menstruation. After hysterectomy or endometrial ablation, the final menstruation before the procedure. Independent of 'Menopause onset' in the EVALUATION.menopause_summary archetype; the two are expected to agree only in spontaneous menopause. Use the DV_DATE data type to represent the date, or a partial date, of final menstruation, or the DV_DURATION data type to represent the age at final menstruation. (en)">
+			>
+			["at0033"] = <
+				text = <"*Status (en)">
+				description = <"*The type of cyclical uterine bleeding, if any, that occurs during this pattern. (en)">
+				comment = <"*If 'No bleeding' is recorded, the data elements describing cyclical bleeding do not apply. If the type of bleeding changes, for example, on starting or stopping hormonal treatment, a new 'Per menstrual pattern' is recorded. (en)">
+			>
+			["at0034"] = <
+				text = <"*Menstruating (en)">
+				description = <"*Spontaneous menstrual bleeding occurs during this pattern. (en)">
+			>
+			["at0035"] = <
+				text = <"*No bleeding (en)">
+				description = <"*No cyclical uterine bleeding occurs during this pattern. (en)">
+			>
+			["at0036"] = <
+				text = <"*Flow volume (en)">
+				description = <"*The typical volume of bleeding in each cycle, as perceived by the individual. (en)">
+				comment = <"*The values in this data element reference the FIGO System 1 definitions. Quantitative measures, such as pad counts or pictorial blood loss scores, are recorded per cycle or per day using the OBSERVATION.menstruation or OBSERVATION.menstrual_diary archetypes. (en)">
+			>
+			["at0037"] = <
+				text = <"*Light (en)">
+				description = <"*Bleeding perceived by the individual as light in volume. (en)">
+			>
+			["at0038"] = <
+				text = <"*Normal (en)">
+				description = <"*Bleeding perceived by the individual as normal in volume. (en)">
+			>
+			["at0039"] = <
+				text = <"*Heavy (en)">
+				description = <"*Excessive bleeding which interferes with the individual's physical, emotional, social or material quality of life. (en)">
+			>
+			["at0040"] = <
+				text = <"*Flow description (en)">
+				description = <"*Narrative description of the typical pattern, progression and physical characteristics of bleeding within each cycle. (en)">
+				comment = <"*For example, 'Heavy for the first 2 days with occasional clots, then gradually lighter'. (en)">
+			>
+			["at0041"] = <
+				text = <"*Intermenstrual bleeding (en)">
+				description = <"*Bleeding that typically occurs between menstrual periods during this pattern. (en)">
+				comment = <"*The values in this data element reference the FIGO System 1 definitions. Applies when 'Status' is 'Menstruating'. During gonadal steroid treatment, bleeding outside the expected pattern is recorded in 'Unscheduled bleeding'. (en)">
+			>
+			["at0042"] = <
+				text = <"*None (en)">
+				description = <"*No bleeding occurs between menstrual periods. (en)">
+			>
+			["at0043"] = <
+				text = <"*Random (en)">
+				description = <"*Bleeding occurs between menstrual periods with no predictable timing in the cycle. (en)">
+			>
+			["at0044"] = <
+				text = <"*Cyclic – early cycle (en)">
+				description = <"*Bleeding occurs predictably in the early part of the cycle. (en)">
+			>
+			["at0045"] = <
+				text = <"*Cyclic – mid cycle (en)">
+				description = <"*Bleeding occurs predictably in the middle of the cycle. (en)">
+			>
+			["at0046"] = <
+				text = <"*Cyclic – late cycle (en)">
+				description = <"*Bleeding occurs predictably in the late part of the cycle. (en)">
+			>
+			["at0047"] = <
+				text = <"*Unscheduled bleeding (en)">
+				description = <"*Bleeding that typically occurs outside the expected bleeding pattern during gonadal steroid treatment, such as hormonal contraception or menopausal hormone therapy. (en)">
+				comment = <"*Also known as breakthrough bleeding. Unscheduled bleeding is the FIGO System 1 term. Depending on the regimen, the expected pattern may be regular withdrawal bleeds or no bleeding. Withdrawal bleeds are part of the expected pattern and are not unscheduled bleeding. (en)">
+			>
+			["at0048"] = <
+				text = <"*Not applicable (en)">
+				description = <"*The individual is not using gonadal steroid treatment. (en)">
+			>
+			["at0049"] = <
+				text = <"*None (en)">
+				description = <"*No bleeding occurs outside the expected bleeding pattern. (en)">
+			>
+			["at0050"] = <
+				text = <"*Present (en)">
+				description = <"*Bleeding occurs outside the expected bleeding pattern. (en)">
+			>
+			["at0051"] = <
+				text = <"*Regularity (en)">
+				description = <"*The typical consistency of cycle length across multiple cycles. (en)">
+				comment = <"*A summary judgement across multiple cycles, made against the expected range for the type of bleeding. For menstruation, the expected range references the FIGO System 1 definitions of regular and irregular, which vary by age and are not well defined below 18 or above 45 years of age. For withdrawal bleeding, the expected range is set by the treatment regimen. (en)">
+			>
+			["at0052"] = <
+				text = <"*Regular (en)">
+				description = <"*The variation between the shortest and longest cycle is within the expected range. (en)">
+			>
+			["at0053"] = <
+				text = <"*Irregular (en)">
+				description = <"*The variation between the shortest and longest cycle exceeds the expected range. (en)">
+			>
+			["at0054"] = <
+				text = <"*Withdrawal bleeding (en)">
+				description = <"*Scheduled withdrawal bleeding occurs during gonadal steroid treatment. (en)">
+			>
+			["ac9000"] = <
+				text = <"*Overall status (en) (synthesised)">
+				description = <"*The individual's current status in relation to first menstruation and the permanent cessation of menstruation. (en) (synthesised)">
+			>
+			["ac9001"] = <
+				text = <"*Status (en) (synthesised)">
+				description = <"*The type of cyclical uterine bleeding, if any, that occurs during this pattern. (en) (synthesised)">
+			>
+			["ac9002"] = <
+				text = <"*Regularity (en) (synthesised)">
+				description = <"*The typical consistency of cycle length across multiple cycles. (en) (synthesised)">
+			>
+			["ac9003"] = <
+				text = <"*Flow volume (en) (synthesised)">
+				description = <"*The typical volume of bleeding in each cycle, as perceived by the individual. (en) (synthesised)">
+			>
+			["ac9004"] = <
+				text = <"*Intermenstrual bleeding (en) (synthesised)">
+				description = <"*Bleeding that typically occurs between menstrual periods during this pattern. (en) (synthesised)">
+			>
+			["ac9005"] = <
+				text = <"*Unscheduled bleeding (en) (synthesised)">
+				description = <"*Bleeding that typically occurs outside the expected bleeding pattern during gonadal steroid treatment, such as hormonal contraception or menopausal hormone therapy. (en) (synthesised)">
+			>
+		>
+		["fi"] = <
+			["at0000"] = <
+				text = <"Kuukautiskierron yhteenveto">
+				description = <"*Summary information about an individual's history of menstruation, from before first menstruation to after final menstruation. (en)">
+				comment = <"*In this archetype, \"bleeding\" refers to uterine bleeding. (en)">
+			>
+			["at0002"] = <
+				text = <"*First menstruation (en)">
+				description = <"*The date of, or the individual's age at, the first menstrual bleed. (en)">
+				comment = <"*Also known as menarche. A withdrawal bleed induced by hormone treatment, for example, during pubertal induction, is not first menstruation, and the treatment may mask identification of a spontaneous first menstruation. Use the DV_DATE data type to represent the date, or a partial date, of first menstruation, or the DV_DURATION data type to represent the age at first menstruation. (en)">
+			>
+			["at0009"] = <
+				text = <"*Extension (en)">
+				description = <"*">
+				comment = <"*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents. (en)">
+			>
+			["at0010"] = <
+				text = <"*Per menstrual pattern (en)">
+				description = <"*Details about the typical bleeding pattern during a distinct period of time. (en)">
+				comment = <"*A new pattern can be recorded when the menstrual pattern changes significantly, for example, after a pregnancy, during breastfeeding or after starting or changing contraception. (en)">
+			>
+			["at0011"] = <
+				text = <"*Label (en)">
+				description = <"*A word or short phrase to distinguish this menstrual pattern from others (en)">
+				comment = <"*For example, 'Adolescence', 'During breastfeeding', 'After second pregnancy' or 'After starting POP'. (en)">
+			>
+			["at0012"] = <
+				text = <"*Start date (en)">
+				description = <"*Date when this pattern commenced. (en)">
+				comment = <"*Partial dates are permitted, for example, only a year. (en)">
+			>
+			["at0013"] = <
+				text = <"*Description (en)">
+				description = <"*Narrative description about this menstrual pattern. (en)">
+			>
+			["at0017"] = <
+				text = <"*Cycle length (en)">
+				description = <"*The typical number of days from the first day of bleeding in one cycle to the first day of bleeding in the next. (en)">
+				comment = <"*The typical length across cycles, not the length of a single cycle. A range, from the shortest to the longest cycle, can be recorded and supports assessment of 'Regularity'. FIGO frequency categories, such as frequent, normal or infrequent, are derived from this data element. With withdrawal bleeding, cycle length reflects the treatment regimen and FIGO frequency categories do not apply. (en)">
+			>
+			["at0018"] = <
+				text = <"*Bleeding duration (en)">
+				description = <"*The typical number of consecutive days of bleeding in each cycle, including light bleeding or spotting. (en)">
+				comment = <"*Bleeding between periods is recorded in 'Intermenstrual bleeding' or, during gonadal steroid treatment, 'Unscheduled bleeding'. (en)">
+			>
+			["at0020"] = <
+				text = <"*Additional details (en)">
+				description = <"*Additional structured details about this menstrual pattern. (en)">
+			>
+			["at0021"] = <
+				text = <"*End date (en)">
+				description = <"*Date when this pattern ceased. (en)">
+				comment = <"*Partial dates are permitted, for example, only a year. This data field will be empty if the pattern is current and ongoing. (en)">
+			>
+			["at0022"] = <
+				text = <"*Comment (en)">
+				description = <"*Additional narrative about this menstrual pattern not captured in other fields. (en)">
+			>
+			["at0023"] = <
+				text = <"*Overall comment (en)">
+				description = <"*Additional narrative about this Menstruation summary not captured in other fields. (en)">
+			>
+			["at0024"] = <
+				text = <"*Last updated (en)">
+				description = <"*Date when this Menstruation summary was updated. (en)">
+			>
+			["at0025"] = <
+				text = <"*Overall description (en)">
+				description = <"*Narrative description about the individual's history of menstruation. (en)">
+			>
+			["at0027"] = <
+				text = <"*Overall status (en)">
+				description = <"*The individual's current status in relation to first menstruation and the permanent cessation of menstruation. (en)">
+				comment = <"*'Not started' applies, for example, to a child before puberty or where first menstruation is delayed. Temporary absence of bleeding does not change the status from 'Started'. 'Ceased' applies when menstruation has stopped and is not expected to resume, for example, after menopause, hysterectomy or endometrial ablation. If spontaneous menstruation unexpectedly resumes, for example, in primary ovarian insufficiency or with endometrial regrowth after ablation, the status can be revised to 'Started'. 'Not applicable' applies when a uterus has never been present or there is no functioning ovarian tissue. Withdrawal bleeds during hormone treatment do not change this status. (en)">
+			>
+			["at0028"] = <
+				text = <"*Not started (en)">
+				description = <"*Spontaneous first menstruation has not occurred. (en)">
+			>
+			["at0029"] = <
+				text = <"*Started (en)">
+				description = <"*Spontaneous first menstruation has occurred, and menstruation has not permanently ceased. (en)">
+			>
+			["at0030"] = <
+				text = <"*Ceased (en)">
+				description = <"*Spontaneous menstruation has permanently ceased. (en)">
+			>
+			["at0031"] = <
+				text = <"*Not applicable (en)">
+				description = <"*Spontaneous menstruation is physiologically not possible. (en)">
+			>
+			["at0032"] = <
+				text = <"*Final menstruation (en)">
+				description = <"*The date of, or the individual's age at, the final menstrual bleed. (en)">
+				comment = <"*Also known as the final menstrual period. A withdrawal bleed during hormone treatment is not final menstruation, and the treatment may mask identification of final menstruation. In spontaneous menopause, identified retrospectively after 12 months without menstruation. After hysterectomy or endometrial ablation, the final menstruation before the procedure. Independent of 'Menopause onset' in the EVALUATION.menopause_summary archetype; the two are expected to agree only in spontaneous menopause. Use the DV_DATE data type to represent the date, or a partial date, of final menstruation, or the DV_DURATION data type to represent the age at final menstruation. (en)">
+			>
+			["at0033"] = <
+				text = <"*Status (en)">
+				description = <"*The type of cyclical uterine bleeding, if any, that occurs during this pattern. (en)">
+				comment = <"*If 'No bleeding' is recorded, the data elements describing cyclical bleeding do not apply. If the type of bleeding changes, for example, on starting or stopping hormonal treatment, a new 'Per menstrual pattern' is recorded. (en)">
+			>
+			["at0034"] = <
+				text = <"*Menstruating (en)">
+				description = <"*Spontaneous menstrual bleeding occurs during this pattern. (en)">
+			>
+			["at0035"] = <
+				text = <"*No bleeding (en)">
+				description = <"*No cyclical uterine bleeding occurs during this pattern. (en)">
+			>
+			["at0036"] = <
+				text = <"*Flow volume (en)">
+				description = <"*The typical volume of bleeding in each cycle, as perceived by the individual. (en)">
+				comment = <"*The values in this data element reference the FIGO System 1 definitions. Quantitative measures, such as pad counts or pictorial blood loss scores, are recorded per cycle or per day using the OBSERVATION.menstruation or OBSERVATION.menstrual_diary archetypes. (en)">
+			>
+			["at0037"] = <
+				text = <"*Light (en)">
+				description = <"*Bleeding perceived by the individual as light in volume. (en)">
+			>
+			["at0038"] = <
+				text = <"*Normal (en)">
+				description = <"*Bleeding perceived by the individual as normal in volume. (en)">
+			>
+			["at0039"] = <
+				text = <"*Heavy (en)">
+				description = <"*Excessive bleeding which interferes with the individual's physical, emotional, social or material quality of life. (en)">
+			>
+			["at0040"] = <
+				text = <"*Flow description (en)">
+				description = <"*Narrative description of the typical pattern, progression and physical characteristics of bleeding within each cycle. (en)">
+				comment = <"*For example, 'Heavy for the first 2 days with occasional clots, then gradually lighter'. (en)">
+			>
+			["at0041"] = <
+				text = <"*Intermenstrual bleeding (en)">
+				description = <"*Bleeding that typically occurs between menstrual periods during this pattern. (en)">
+				comment = <"*The values in this data element reference the FIGO System 1 definitions. Applies when 'Status' is 'Menstruating'. During gonadal steroid treatment, bleeding outside the expected pattern is recorded in 'Unscheduled bleeding'. (en)">
+			>
+			["at0042"] = <
+				text = <"*None (en)">
+				description = <"*No bleeding occurs between menstrual periods. (en)">
+			>
+			["at0043"] = <
+				text = <"*Random (en)">
+				description = <"*Bleeding occurs between menstrual periods with no predictable timing in the cycle. (en)">
+			>
+			["at0044"] = <
+				text = <"*Cyclic – early cycle (en)">
+				description = <"*Bleeding occurs predictably in the early part of the cycle. (en)">
+			>
+			["at0045"] = <
+				text = <"*Cyclic – mid cycle (en)">
+				description = <"*Bleeding occurs predictably in the middle of the cycle. (en)">
+			>
+			["at0046"] = <
+				text = <"*Cyclic – late cycle (en)">
+				description = <"*Bleeding occurs predictably in the late part of the cycle. (en)">
+			>
+			["at0047"] = <
+				text = <"*Unscheduled bleeding (en)">
+				description = <"*Bleeding that typically occurs outside the expected bleeding pattern during gonadal steroid treatment, such as hormonal contraception or menopausal hormone therapy. (en)">
+				comment = <"*Also known as breakthrough bleeding. Unscheduled bleeding is the FIGO System 1 term. Depending on the regimen, the expected pattern may be regular withdrawal bleeds or no bleeding. Withdrawal bleeds are part of the expected pattern and are not unscheduled bleeding. (en)">
+			>
+			["at0048"] = <
+				text = <"*Not applicable (en)">
+				description = <"*The individual is not using gonadal steroid treatment. (en)">
+			>
+			["at0049"] = <
+				text = <"*None (en)">
+				description = <"*No bleeding occurs outside the expected bleeding pattern. (en)">
+			>
+			["at0050"] = <
+				text = <"*Present (en)">
+				description = <"*Bleeding occurs outside the expected bleeding pattern. (en)">
+			>
+			["at0051"] = <
+				text = <"*Regularity (en)">
+				description = <"*The typical consistency of cycle length across multiple cycles. (en)">
+				comment = <"*A summary judgement across multiple cycles, made against the expected range for the type of bleeding. For menstruation, the expected range references the FIGO System 1 definitions of regular and irregular, which vary by age and are not well defined below 18 or above 45 years of age. For withdrawal bleeding, the expected range is set by the treatment regimen. (en)">
+			>
+			["at0052"] = <
+				text = <"*Regular (en)">
+				description = <"*The variation between the shortest and longest cycle is within the expected range. (en)">
+			>
+			["at0053"] = <
+				text = <"*Irregular (en)">
+				description = <"*The variation between the shortest and longest cycle exceeds the expected range. (en)">
+			>
+			["at0054"] = <
+				text = <"*Withdrawal bleeding (en)">
+				description = <"*Scheduled withdrawal bleeding occurs during gonadal steroid treatment. (en)">
+			>
+			["ac9000"] = <
+				text = <"*Overall status (en) (synthesised)">
+				description = <"*The individual's current status in relation to first menstruation and the permanent cessation of menstruation. (en) (synthesised)">
+			>
+			["ac9001"] = <
+				text = <"*Status (en) (synthesised)">
+				description = <"*The type of cyclical uterine bleeding, if any, that occurs during this pattern. (en) (synthesised)">
+			>
+			["ac9002"] = <
+				text = <"*Regularity (en) (synthesised)">
+				description = <"*The typical consistency of cycle length across multiple cycles. (en) (synthesised)">
+			>
+			["ac9003"] = <
+				text = <"*Flow volume (en) (synthesised)">
+				description = <"*The typical volume of bleeding in each cycle, as perceived by the individual. (en) (synthesised)">
+			>
+			["ac9004"] = <
+				text = <"*Intermenstrual bleeding (en) (synthesised)">
+				description = <"*Bleeding that typically occurs between menstrual periods during this pattern. (en) (synthesised)">
+			>
+			["ac9005"] = <
+				text = <"*Unscheduled bleeding (en) (synthesised)">
+				description = <"*Bleeding that typically occurs outside the expected bleeding pattern during gonadal steroid treatment, such as hormonal contraception or menopausal hormone therapy. (en) (synthesised)">
+			>
+		>
+		["sv"] = <
+			["at0000"] = <
+				text = <"Menstruationsöversikt">
+				description = <"*Summary information about an individual's history of menstruation, from before first menstruation to after final menstruation. (en)">
+				comment = <"*In this archetype, \"bleeding\" refers to uterine bleeding. (en)">
+			>
+			["at0002"] = <
+				text = <"*First menstruation (en)">
+				description = <"*The date of, or the individual's age at, the first menstrual bleed. (en)">
+				comment = <"*Also known as menarche. A withdrawal bleed induced by hormone treatment, for example, during pubertal induction, is not first menstruation, and the treatment may mask identification of a spontaneous first menstruation. Use the DV_DATE data type to represent the date, or a partial date, of first menstruation, or the DV_DURATION data type to represent the age at first menstruation. (en)">
+			>
+			["at0009"] = <
+				text = <"Extension">
+				description = <"Ytterligare information krävs för att fånga lokalt innehåll eller anpassa sig till andra referensmodeller/formalismer.">
+				comment = <"Till exempel: lokala informationskrav eller ytterligare metadata för att anpassas till FHIR- eller CIMI-ekvivalenter.">
+			>
+			["at0010"] = <
+				text = <"*Per menstrual pattern (en)">
+				description = <"*Details about the typical bleeding pattern during a distinct period of time. (en)">
+				comment = <"*A new pattern can be recorded when the menstrual pattern changes significantly, for example, after a pregnancy, during breastfeeding or after starting or changing contraception. (en)">
+			>
+			["at0011"] = <
+				text = <"*Label (en)">
+				description = <"*A word or short phrase to distinguish this menstrual pattern from others (en)">
+				comment = <"*For example, 'Adolescence', 'During breastfeeding', 'After second pregnancy' or 'After starting POP'. (en)">
+			>
+			["at0012"] = <
+				text = <"*Start date (en)">
+				description = <"*Date when this pattern commenced. (en)">
+				comment = <"*Partial dates are permitted, for example, only a year. (en)">
+			>
+			["at0013"] = <
+				text = <"Beskrivning">
+				description = <"*Narrative description about this menstrual pattern. (en)">
+			>
+			["at0017"] = <
+				text = <"*Cycle length (en)">
+				description = <"*The typical number of days from the first day of bleeding in one cycle to the first day of bleeding in the next. (en)">
+				comment = <"*The typical length across cycles, not the length of a single cycle. A range, from the shortest to the longest cycle, can be recorded and supports assessment of 'Regularity'. FIGO frequency categories, such as frequent, normal or infrequent, are derived from this data element. With withdrawal bleeding, cycle length reflects the treatment regimen and FIGO frequency categories do not apply. (en)">
+			>
+			["at0018"] = <
+				text = <"*Bleeding duration (en)">
+				description = <"*The typical number of consecutive days of bleeding in each cycle, including light bleeding or spotting. (en)">
+				comment = <"*Bleeding between periods is recorded in 'Intermenstrual bleeding' or, during gonadal steroid treatment, 'Unscheduled bleeding'. (en)">
+			>
+			["at0020"] = <
+				text = <"Ytterligare detaljer">
+				description = <"*Additional structured details about this menstrual pattern. (en)">
+			>
+			["at0021"] = <
+				text = <"*End date (en)">
+				description = <"*Date when this pattern ceased. (en)">
+				comment = <"*Partial dates are permitted, for example, only a year. This data field will be empty if the pattern is current and ongoing. (en)">
+			>
+			["at0022"] = <
+				text = <"*Comment (en)">
+				description = <"*Additional narrative about this menstrual pattern not captured in other fields. (en)">
+			>
+			["at0023"] = <
+				text = <"*Overall comment (en)">
+				description = <"*Additional narrative about this Menstruation summary not captured in other fields. (en)">
+			>
+			["at0024"] = <
+				text = <"*Last updated (en)">
+				description = <"*Date when this Menstruation summary was updated. (en)">
+			>
+			["at0025"] = <
+				text = <"Övergripande beskrivning">
+				description = <"*Narrative description about the individual's history of menstruation. (en)">
+			>
+			["at0027"] = <
+				text = <"*Overall status (en)">
+				description = <"*The individual's current status in relation to first menstruation and the permanent cessation of menstruation. (en)">
+				comment = <"*'Not started' applies, for example, to a child before puberty or where first menstruation is delayed. Temporary absence of bleeding does not change the status from 'Started'. 'Ceased' applies when menstruation has stopped and is not expected to resume, for example, after menopause, hysterectomy or endometrial ablation. If spontaneous menstruation unexpectedly resumes, for example, in primary ovarian insufficiency or with endometrial regrowth after ablation, the status can be revised to 'Started'. 'Not applicable' applies when a uterus has never been present or there is no functioning ovarian tissue. Withdrawal bleeds during hormone treatment do not change this status. (en)">
+			>
+			["at0028"] = <
+				text = <"*Not started (en)">
+				description = <"*Spontaneous first menstruation has not occurred. (en)">
+			>
+			["at0029"] = <
+				text = <"*Started (en)">
+				description = <"*Spontaneous first menstruation has occurred, and menstruation has not permanently ceased. (en)">
+			>
+			["at0030"] = <
+				text = <"*Ceased (en)">
+				description = <"*Spontaneous menstruation has permanently ceased. (en)">
+			>
+			["at0031"] = <
+				text = <"*Not applicable (en)">
+				description = <"*Spontaneous menstruation is physiologically not possible. (en)">
+			>
+			["at0032"] = <
+				text = <"*Final menstruation (en)">
+				description = <"*The date of, or the individual's age at, the final menstrual bleed. (en)">
+				comment = <"*Also known as the final menstrual period. A withdrawal bleed during hormone treatment is not final menstruation, and the treatment may mask identification of final menstruation. In spontaneous menopause, identified retrospectively after 12 months without menstruation. After hysterectomy or endometrial ablation, the final menstruation before the procedure. Independent of 'Menopause onset' in the EVALUATION.menopause_summary archetype; the two are expected to agree only in spontaneous menopause. Use the DV_DATE data type to represent the date, or a partial date, of final menstruation, or the DV_DURATION data type to represent the age at final menstruation. (en)">
+			>
+			["at0033"] = <
+				text = <"*Status (en)">
+				description = <"*The type of cyclical uterine bleeding, if any, that occurs during this pattern. (en)">
+				comment = <"*If 'No bleeding' is recorded, the data elements describing cyclical bleeding do not apply. If the type of bleeding changes, for example, on starting or stopping hormonal treatment, a new 'Per menstrual pattern' is recorded. (en)">
+			>
+			["at0034"] = <
+				text = <"*Menstruating (en)">
+				description = <"*Spontaneous menstrual bleeding occurs during this pattern. (en)">
+			>
+			["at0035"] = <
+				text = <"*No bleeding (en)">
+				description = <"*No cyclical uterine bleeding occurs during this pattern. (en)">
+			>
+			["at0036"] = <
+				text = <"*Flow volume (en)">
+				description = <"*The typical volume of bleeding in each cycle, as perceived by the individual. (en)">
+				comment = <"*The values in this data element reference the FIGO System 1 definitions. Quantitative measures, such as pad counts or pictorial blood loss scores, are recorded per cycle or per day using the OBSERVATION.menstruation or OBSERVATION.menstrual_diary archetypes. (en)">
+			>
+			["at0037"] = <
+				text = <"*Light (en)">
+				description = <"*Bleeding perceived by the individual as light in volume. (en)">
+			>
+			["at0038"] = <
+				text = <"*Normal (en)">
+				description = <"*Bleeding perceived by the individual as normal in volume. (en)">
+			>
+			["at0039"] = <
+				text = <"*Heavy (en)">
+				description = <"*Excessive bleeding which interferes with the individual's physical, emotional, social or material quality of life. (en)">
+			>
+			["at0040"] = <
+				text = <"*Flow description (en)">
+				description = <"*Narrative description of the typical pattern, progression and physical characteristics of bleeding within each cycle. (en)">
+				comment = <"*For example, 'Heavy for the first 2 days with occasional clots, then gradually lighter'. (en)">
+			>
+			["at0041"] = <
+				text = <"*Intermenstrual bleeding (en)">
+				description = <"*Bleeding that typically occurs between menstrual periods during this pattern. (en)">
+				comment = <"*The values in this data element reference the FIGO System 1 definitions. Applies when 'Status' is 'Menstruating'. During gonadal steroid treatment, bleeding outside the expected pattern is recorded in 'Unscheduled bleeding'. (en)">
+			>
+			["at0042"] = <
+				text = <"*None (en)">
+				description = <"*No bleeding occurs between menstrual periods. (en)">
+			>
+			["at0043"] = <
+				text = <"*Random (en)">
+				description = <"*Bleeding occurs between menstrual periods with no predictable timing in the cycle. (en)">
+			>
+			["at0044"] = <
+				text = <"*Cyclic – early cycle (en)">
+				description = <"*Bleeding occurs predictably in the early part of the cycle. (en)">
+			>
+			["at0045"] = <
+				text = <"*Cyclic – mid cycle (en)">
+				description = <"*Bleeding occurs predictably in the middle of the cycle. (en)">
+			>
+			["at0046"] = <
+				text = <"*Cyclic – late cycle (en)">
+				description = <"*Bleeding occurs predictably in the late part of the cycle. (en)">
+			>
+			["at0047"] = <
+				text = <"*Unscheduled bleeding (en)">
+				description = <"*Bleeding that typically occurs outside the expected bleeding pattern during gonadal steroid treatment, such as hormonal contraception or menopausal hormone therapy. (en)">
+				comment = <"*Also known as breakthrough bleeding. Unscheduled bleeding is the FIGO System 1 term. Depending on the regimen, the expected pattern may be regular withdrawal bleeds or no bleeding. Withdrawal bleeds are part of the expected pattern and are not unscheduled bleeding. (en)">
+			>
+			["at0048"] = <
+				text = <"*Not applicable (en)">
+				description = <"*The individual is not using gonadal steroid treatment. (en)">
+			>
+			["at0049"] = <
+				text = <"*None (en)">
+				description = <"*No bleeding occurs outside the expected bleeding pattern. (en)">
+			>
+			["at0050"] = <
+				text = <"*Present (en)">
+				description = <"*Bleeding occurs outside the expected bleeding pattern. (en)">
+			>
+			["at0051"] = <
+				text = <"*Regularity (en)">
+				description = <"*The typical consistency of cycle length across multiple cycles. (en)">
+				comment = <"*A summary judgement across multiple cycles, made against the expected range for the type of bleeding. For menstruation, the expected range references the FIGO System 1 definitions of regular and irregular, which vary by age and are not well defined below 18 or above 45 years of age. For withdrawal bleeding, the expected range is set by the treatment regimen. (en)">
+			>
+			["at0052"] = <
+				text = <"*Regular (en)">
+				description = <"*The variation between the shortest and longest cycle is within the expected range. (en)">
+			>
+			["at0053"] = <
+				text = <"*Irregular (en)">
+				description = <"*The variation between the shortest and longest cycle exceeds the expected range. (en)">
+			>
+			["at0054"] = <
+				text = <"*Withdrawal bleeding (en)">
+				description = <"*Scheduled withdrawal bleeding occurs during gonadal steroid treatment. (en)">
+			>
+			["ac9000"] = <
+				text = <"*Overall status (en) (synthesised)">
+				description = <"*The individual's current status in relation to first menstruation and the permanent cessation of menstruation. (en) (synthesised)">
+			>
+			["ac9001"] = <
+				text = <"*Status (en) (synthesised)">
+				description = <"*The type of cyclical uterine bleeding, if any, that occurs during this pattern. (en) (synthesised)">
+			>
+			["ac9002"] = <
+				text = <"*Regularity (en) (synthesised)">
+				description = <"*The typical consistency of cycle length across multiple cycles. (en) (synthesised)">
+			>
+			["ac9003"] = <
+				text = <"*Flow volume (en) (synthesised)">
+				description = <"*The typical volume of bleeding in each cycle, as perceived by the individual. (en) (synthesised)">
+			>
+			["ac9004"] = <
+				text = <"*Intermenstrual bleeding (en) (synthesised)">
+				description = <"*Bleeding that typically occurs between menstrual periods during this pattern. (en) (synthesised)">
+			>
+			["ac9005"] = <
+				text = <"*Unscheduled bleeding (en) (synthesised)">
+				description = <"*Bleeding that typically occurs outside the expected bleeding pattern during gonadal steroid treatment, such as hormonal contraception or menopausal hormone therapy. (en) (synthesised)">
+			>
+		>
+		["de"] = <
+			["at0000"] = <
+				text = <"Zusammenfassung der Menstruation">
+				description = <"*Summary information about an individual's history of menstruation, from before first menstruation to after final menstruation. (en)">
+				comment = <"*In this archetype, \"bleeding\" refers to uterine bleeding. (en)">
+			>
+			["at0002"] = <
+				text = <"*First menstruation (en)">
+				description = <"*The date of, or the individual's age at, the first menstrual bleed. (en)">
+				comment = <"*Also known as menarche. A withdrawal bleed induced by hormone treatment, for example, during pubertal induction, is not first menstruation, and the treatment may mask identification of a spontaneous first menstruation. Use the DV_DATE data type to represent the date, or a partial date, of first menstruation, or the DV_DURATION data type to represent the age at first menstruation. (en)">
+			>
+			["at0009"] = <
+				text = <"Erweiterung">
+				description = <"Zusätzliche Informationen sind erforderlich, um lokale Inhalte zu erfassen oder mit anderen Referenzmodellen/Formalismen in Einklang zu bringen.">
+				comment = <"Zum Beispiel: lokale Informationsanforderungen oder zusätzliche Metadaten zur Angleichung an FHIR oder CIMI-Äquivalente.">
+			>
+			["at0010"] = <
+				text = <"*Per menstrual pattern (en)">
+				description = <"*Details about the typical bleeding pattern during a distinct period of time. (en)">
+				comment = <"*A new pattern can be recorded when the menstrual pattern changes significantly, for example, after a pregnancy, during breastfeeding or after starting or changing contraception. (en)">
+			>
+			["at0011"] = <
+				text = <"*Label (en)">
+				description = <"*A word or short phrase to distinguish this menstrual pattern from others (en)">
+				comment = <"*For example, 'Adolescence', 'During breastfeeding', 'After second pregnancy' or 'After starting POP'. (en)">
+			>
+			["at0012"] = <
+				text = <"*Start date (en)">
+				description = <"*Date when this pattern commenced. (en)">
+				comment = <"*Partial dates are permitted, for example, only a year. (en)">
+			>
+			["at0013"] = <
+				text = <"Beschreibung">
+				description = <"*Narrative description about this menstrual pattern. (en)">
+			>
+			["at0017"] = <
+				text = <"*Cycle length (en)">
+				description = <"*The typical number of days from the first day of bleeding in one cycle to the first day of bleeding in the next. (en)">
+				comment = <"*The typical length across cycles, not the length of a single cycle. A range, from the shortest to the longest cycle, can be recorded and supports assessment of 'Regularity'. FIGO frequency categories, such as frequent, normal or infrequent, are derived from this data element. With withdrawal bleeding, cycle length reflects the treatment regimen and FIGO frequency categories do not apply. (en)">
+			>
+			["at0018"] = <
+				text = <"*Bleeding duration (en)">
+				description = <"*The typical number of consecutive days of bleeding in each cycle, including light bleeding or spotting. (en)">
+				comment = <"*Bleeding between periods is recorded in 'Intermenstrual bleeding' or, during gonadal steroid treatment, 'Unscheduled bleeding'. (en)">
+			>
+			["at0020"] = <
+				text = <"Zusätzliche Details">
+				description = <"*Additional structured details about this menstrual pattern. (en)">
+			>
+			["at0021"] = <
+				text = <"*End date (en)">
+				description = <"*Date when this pattern ceased. (en)">
+				comment = <"*Partial dates are permitted, for example, only a year. This data field will be empty if the pattern is current and ongoing. (en)">
+			>
+			["at0022"] = <
+				text = <"*Comment (en)">
+				description = <"*Additional narrative about this menstrual pattern not captured in other fields. (en)">
+			>
+			["at0023"] = <
+				text = <"*Overall comment (en)">
+				description = <"*Additional narrative about this Menstruation summary not captured in other fields. (en)">
+			>
+			["at0024"] = <
+				text = <"*Last updated (en)">
+				description = <"*Date when this Menstruation summary was updated. (en)">
+			>
+			["at0025"] = <
+				text = <"Allgemeine Beschreibung">
+				description = <"*Narrative description about the individual's history of menstruation. (en)">
+			>
+			["at0027"] = <
+				text = <"*Overall status (en)">
+				description = <"*The individual's current status in relation to first menstruation and the permanent cessation of menstruation. (en)">
+				comment = <"*'Not started' applies, for example, to a child before puberty or where first menstruation is delayed. Temporary absence of bleeding does not change the status from 'Started'. 'Ceased' applies when menstruation has stopped and is not expected to resume, for example, after menopause, hysterectomy or endometrial ablation. If spontaneous menstruation unexpectedly resumes, for example, in primary ovarian insufficiency or with endometrial regrowth after ablation, the status can be revised to 'Started'. 'Not applicable' applies when a uterus has never been present or there is no functioning ovarian tissue. Withdrawal bleeds during hormone treatment do not change this status. (en)">
+			>
+			["at0028"] = <
+				text = <"*Not started (en)">
+				description = <"*Spontaneous first menstruation has not occurred. (en)">
+			>
+			["at0029"] = <
+				text = <"*Started (en)">
+				description = <"*Spontaneous first menstruation has occurred, and menstruation has not permanently ceased. (en)">
+			>
+			["at0030"] = <
+				text = <"*Ceased (en)">
+				description = <"*Spontaneous menstruation has permanently ceased. (en)">
+			>
+			["at0031"] = <
+				text = <"*Not applicable (en)">
+				description = <"*Spontaneous menstruation is physiologically not possible. (en)">
+			>
+			["at0032"] = <
+				text = <"*Final menstruation (en)">
+				description = <"*The date of, or the individual's age at, the final menstrual bleed. (en)">
+				comment = <"*Also known as the final menstrual period. A withdrawal bleed during hormone treatment is not final menstruation, and the treatment may mask identification of final menstruation. In spontaneous menopause, identified retrospectively after 12 months without menstruation. After hysterectomy or endometrial ablation, the final menstruation before the procedure. Independent of 'Menopause onset' in the EVALUATION.menopause_summary archetype; the two are expected to agree only in spontaneous menopause. Use the DV_DATE data type to represent the date, or a partial date, of final menstruation, or the DV_DURATION data type to represent the age at final menstruation. (en)">
+			>
+			["at0033"] = <
+				text = <"*Status (en)">
+				description = <"*The type of cyclical uterine bleeding, if any, that occurs during this pattern. (en)">
+				comment = <"*If 'No bleeding' is recorded, the data elements describing cyclical bleeding do not apply. If the type of bleeding changes, for example, on starting or stopping hormonal treatment, a new 'Per menstrual pattern' is recorded. (en)">
+			>
+			["at0034"] = <
+				text = <"*Menstruating (en)">
+				description = <"*Spontaneous menstrual bleeding occurs during this pattern. (en)">
+			>
+			["at0035"] = <
+				text = <"*No bleeding (en)">
+				description = <"*No cyclical uterine bleeding occurs during this pattern. (en)">
+			>
+			["at0036"] = <
+				text = <"*Flow volume (en)">
+				description = <"*The typical volume of bleeding in each cycle, as perceived by the individual. (en)">
+				comment = <"*The values in this data element reference the FIGO System 1 definitions. Quantitative measures, such as pad counts or pictorial blood loss scores, are recorded per cycle or per day using the OBSERVATION.menstruation or OBSERVATION.menstrual_diary archetypes. (en)">
+			>
+			["at0037"] = <
+				text = <"*Light (en)">
+				description = <"*Bleeding perceived by the individual as light in volume. (en)">
+			>
+			["at0038"] = <
+				text = <"*Normal (en)">
+				description = <"*Bleeding perceived by the individual as normal in volume. (en)">
+			>
+			["at0039"] = <
+				text = <"*Heavy (en)">
+				description = <"*Excessive bleeding which interferes with the individual's physical, emotional, social or material quality of life. (en)">
+			>
+			["at0040"] = <
+				text = <"*Flow description (en)">
+				description = <"*Narrative description of the typical pattern, progression and physical characteristics of bleeding within each cycle. (en)">
+				comment = <"*For example, 'Heavy for the first 2 days with occasional clots, then gradually lighter'. (en)">
+			>
+			["at0041"] = <
+				text = <"*Intermenstrual bleeding (en)">
+				description = <"*Bleeding that typically occurs between menstrual periods during this pattern. (en)">
+				comment = <"*The values in this data element reference the FIGO System 1 definitions. Applies when 'Status' is 'Menstruating'. During gonadal steroid treatment, bleeding outside the expected pattern is recorded in 'Unscheduled bleeding'. (en)">
+			>
+			["at0042"] = <
+				text = <"*None (en)">
+				description = <"*No bleeding occurs between menstrual periods. (en)">
+			>
+			["at0043"] = <
+				text = <"*Random (en)">
+				description = <"*Bleeding occurs between menstrual periods with no predictable timing in the cycle. (en)">
+			>
+			["at0044"] = <
+				text = <"*Cyclic – early cycle (en)">
+				description = <"*Bleeding occurs predictably in the early part of the cycle. (en)">
+			>
+			["at0045"] = <
+				text = <"*Cyclic – mid cycle (en)">
+				description = <"*Bleeding occurs predictably in the middle of the cycle. (en)">
+			>
+			["at0046"] = <
+				text = <"*Cyclic – late cycle (en)">
+				description = <"*Bleeding occurs predictably in the late part of the cycle. (en)">
+			>
+			["at0047"] = <
+				text = <"*Unscheduled bleeding (en)">
+				description = <"*Bleeding that typically occurs outside the expected bleeding pattern during gonadal steroid treatment, such as hormonal contraception or menopausal hormone therapy. (en)">
+				comment = <"*Also known as breakthrough bleeding. Unscheduled bleeding is the FIGO System 1 term. Depending on the regimen, the expected pattern may be regular withdrawal bleeds or no bleeding. Withdrawal bleeds are part of the expected pattern and are not unscheduled bleeding. (en)">
+			>
+			["at0048"] = <
+				text = <"*Not applicable (en)">
+				description = <"*The individual is not using gonadal steroid treatment. (en)">
+			>
+			["at0049"] = <
+				text = <"*None (en)">
+				description = <"*No bleeding occurs outside the expected bleeding pattern. (en)">
+			>
+			["at0050"] = <
+				text = <"*Present (en)">
+				description = <"*Bleeding occurs outside the expected bleeding pattern. (en)">
+			>
+			["at0051"] = <
+				text = <"*Regularity (en)">
+				description = <"*The typical consistency of cycle length across multiple cycles. (en)">
+				comment = <"*A summary judgement across multiple cycles, made against the expected range for the type of bleeding. For menstruation, the expected range references the FIGO System 1 definitions of regular and irregular, which vary by age and are not well defined below 18 or above 45 years of age. For withdrawal bleeding, the expected range is set by the treatment regimen. (en)">
+			>
+			["at0052"] = <
+				text = <"*Regular (en)">
+				description = <"*The variation between the shortest and longest cycle is within the expected range. (en)">
+			>
+			["at0053"] = <
+				text = <"*Irregular (en)">
+				description = <"*The variation between the shortest and longest cycle exceeds the expected range. (en)">
+			>
+			["at0054"] = <
+				text = <"*Withdrawal bleeding (en)">
+				description = <"*Scheduled withdrawal bleeding occurs during gonadal steroid treatment. (en)">
+			>
+			["ac9000"] = <
+				text = <"*Overall status (en) (synthesised)">
+				description = <"*The individual's current status in relation to first menstruation and the permanent cessation of menstruation. (en) (synthesised)">
+			>
+			["ac9001"] = <
+				text = <"*Status (en) (synthesised)">
+				description = <"*The type of cyclical uterine bleeding, if any, that occurs during this pattern. (en) (synthesised)">
+			>
+			["ac9002"] = <
+				text = <"*Regularity (en) (synthesised)">
+				description = <"*The typical consistency of cycle length across multiple cycles. (en) (synthesised)">
+			>
+			["ac9003"] = <
+				text = <"*Flow volume (en) (synthesised)">
+				description = <"*The typical volume of bleeding in each cycle, as perceived by the individual. (en) (synthesised)">
+			>
+			["ac9004"] = <
+				text = <"*Intermenstrual bleeding (en) (synthesised)">
+				description = <"*Bleeding that typically occurs between menstrual periods during this pattern. (en) (synthesised)">
+			>
+			["ac9005"] = <
+				text = <"*Unscheduled bleeding (en) (synthesised)">
+				description = <"*Bleeding that typically occurs outside the expected bleeding pattern during gonadal steroid treatment, such as hormonal contraception or menopausal hormone therapy. (en) (synthesised)">
+			>
+		>
+	>
+	value_sets = <
+		["ac9000"] = <
+			id = <"ac9000">
+			members = <"at0028", "at0029", "at0030", "at0031">
+		>
+		["ac9001"] = <
+			id = <"ac9001">
+			members = <"at0034", "at0054", "at0035">
+		>
+		["ac9002"] = <
+			id = <"ac9002">
+			members = <"at0052", "at0053">
+		>
+		["ac9003"] = <
+			id = <"ac9003">
+			members = <"at0037", "at0038", "at0039">
+		>
+		["ac9004"] = <
+			id = <"ac9004">
+			members = <"at0042", "at0043", "at0044", "at0045", "at0046">
+		>
+		["ac9005"] = <
+			id = <"ac9005">
+			members = <"at0048", "at0049", "at0050">
+		>
+	>
+

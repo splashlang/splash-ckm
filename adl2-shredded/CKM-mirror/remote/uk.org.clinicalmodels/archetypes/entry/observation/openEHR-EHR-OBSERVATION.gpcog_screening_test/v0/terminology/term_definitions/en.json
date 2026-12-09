@@ -1,0 +1,343 @@
+{
+    "id1": {
+        "text": "GPCOG screening test",
+        "description": "The General Practitioner Assessment of Cognition (GPCOG) screening test.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Point in time",
+        "description": "A specific date and/or time which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Confounding factors",
+        "description": "Narrative record of factors that may have contributed to the score.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Time orientation",
+        "description": "Statement whether the patient gives a correct or incorrect answer when asked to give the exact date today.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Incorrect",
+        "description": "The patient gives an incorrect answer.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Correct",
+        "description": "The patient gives the correct answer.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Clock drawing - all numbers",
+        "description": "Statement whether or not the patient marks all the correct numbers to indicate the hours of the clock with the correct spacing.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Incorrect",
+        "description": "The patient does not mark all the correct numbers to indicate the hours of the clock with the correct spacing.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Correct",
+        "description": "The patient marks all the correct number to indicate the hours of the clock with the correct spacing.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Clock drawing - specific time",
+        "description": "Statement whether the patient correctly marks in hands a specified time (i.e. 10 minutes past 11 o'clock) on a clock face.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Incorrect",
+        "description": "The patient does not correctly mark in hands a specified time (11.10) on a clock face.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Correct",
+        "description": "The patient correctly marks in hands a specified time (11.10) on a clock face.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Information",
+        "description": "Statement whether the patient gives a correct and specific answer when asked to say something that happened in the news recently. Recently = in the last week. If a general answer is given, e.g. \"lot of rain\", \"war\", further details should be asked for.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Incorrect",
+        "description": "Patient does not give specific and correct answer when asked to say something that happened in the news recently.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Correct",
+        "description": "Patient gives specific and correct answer when asked to say something that happened in the news recently.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Recall first name",
+        "description": "Statement whether patient correctly recalls first name of name and address phrase given at the start of the test.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Incorrect",
+        "description": "Patient does not correctly recall first name of name and address phrase given at the start of the test.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Correct",
+        "description": "Patient correctly recalls first name of name and address phrase given at the start of the test.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Recall surname",
+        "description": "Statement whether patient correctly recalls surname of name and address phrase given at the start of the test.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Incorrect",
+        "description": "Patient does not correctly recall surname of name and address phrase given at the start of the test.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Correct",
+        "description": "Patient correctly recalls surname of name and address phrase given at the start of the test.",
+        "adl14_code": "at0025"
+    },
+    "id28": {
+        "text": "Recall house number",
+        "description": "Statement whether patient correctly recalls house number of name and address phrase given at the start of the test.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Incorrect",
+        "description": "Patient does not correctly recall house number of name and address phrase given at the start of the test.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Correct",
+        "description": "Patient correctly recalls house number of name and address phrase given at the start of the test.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Recall street name",
+        "description": "Statement whether patient correctly recalls street name of name and address phrase given at the start of the test.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Incorrect",
+        "description": "Patient does not correctly recall street name of name and address phrase given at the start of the test.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Correct",
+        "description": "Patient correctly recalls street name of name and address phrase given at the start of the test.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Recall locality or town",
+        "description": "Statement whether patient correctly recalls locality or town of name and address phrase given at the start of the test.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Incorrect",
+        "description": "Patient does not correctly recall locality or town of name and address phrase given at the start of the test.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Correct",
+        "description": "Patient correctly recalls locality or town of name and address phrase given at the start of the test.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Total score",
+        "description": "The total score from all nine individual scores. If patient scores 9, no significant cognitive impairment and further testing not necessary. If patient scores 5-8, more information required. Proceed with Step 2, informant section. If patient scores 5-8, more information required. Proceed with Step 2, informant section.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Trouble remembering",
+        "description": "Statement whether, compared to a few years ago, the patient has more trouble remembering things that have happened recently than he/she used to.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Step 1: patient examination",
+        "description": "Step 1 of the GPCOG screening test, relating to the patient examination.",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Step 2: informant interview",
+        "description": "Step 2 of the GPCOG screening test, relating to the informant interview. This section is required if the total score from Step 1 is between 5 and 8.",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Yes",
+        "description": "The patient has more trouble remembering things that have happened recently than he/she used to.",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "No",
+        "description": "The patient does not have more trouble remembering things that have recently happened than he/she used to.",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Don't know",
+        "description": "The informant doesn't know whether the patient has more trouble remembering thigns tha thave happened recently than he/she used to.",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "Trouble recalling conversations",
+        "description": "Statement whether, compared to a few years ago, the patient has more trouble recalling conversations a few days later.",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "Yes",
+        "description": "The patient has trouble recalling conversations a few days later.",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "No",
+        "description": "The patient does not have trouble recalling conversations a few days later.",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "Don't know",
+        "description": "The informant doesn't know whether the patient has trouble recalling conversations a few days later.",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "Difficulty finding right words or using wrong words",
+        "description": "Statement whether, compared to a few years ago, the patient, when speaking, has more difficulty in finding the right words or tends to use the wrong words more often.",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Yes",
+        "description": "When speaking, the patient has difficulty in finding the right words or tends to use the wrong words more often.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "No",
+        "description": "When speaking, the patient does not have difficulty in finding the right words and does not tend to use the wrong words more often.",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "Don't know",
+        "description": "The informant doesn't know whether the patient, when speaking, has more difficulty in finding the right words or tends to use the wrong words more often.",
+        "adl14_code": "at0050"
+    },
+    "id52": {
+        "text": "Less able to manage money",
+        "description": "Statement whether, compared to a few years ago, the patient is less able to manage money and financial affairs (e.g. paying bills, budgeting).",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "Yes",
+        "description": "The patient is less able to manage money and financial affairs.",
+        "adl14_code": "at0052"
+    },
+    "at53": {
+        "text": "No",
+        "description": "The patient is not less able to manage money and financial affairs.",
+        "adl14_code": "at0053"
+    },
+    "at54": {
+        "text": "Don't know",
+        "description": "The informant doesn't know whether the patient is less able to manage money and financial affairs.",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Not applicable",
+        "description": "The question of whether the patient is less able to manage money or financial affairs is not applicable to this patient.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "Less able to manage medication",
+        "description": "Statement whether, compared to a few years ago, the patient is less able to manage his/her medication independently.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Yes",
+        "description": "The patient is less able to manage his/her medication independently.",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "No",
+        "description": "The patient is not less able to manage his/her medication independently.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Don't know",
+        "description": "The informant doesn't know whether the patient is less able to manage his/her medication independently.",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Not applicable",
+        "description": "The question whether the patient is less able to manage his/her medication independently is not relevant to this patient.",
+        "adl14_code": "at0060"
+    },
+    "id62": {
+        "text": "Needs more assistance with transport",
+        "description": "Statement whether, compared to a few years ago, the patient needs more assistance with transport (either private or public). If patient has difficulties only due to physical problems, e.g. bad leg, 'No' should be selected.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Yes",
+        "description": "The patient needs more assistance with transport.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "No",
+        "description": "The patient does not need more assistance with transport.",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Don't know",
+        "description": "The informant doesn't know whether the patient needs more assistance with transport.",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Not applicable",
+        "description": "The question whether the patient needs more assistance with transport is not applicable to this patient.",
+        "adl14_code": "at0065"
+    },
+    "id67": {
+        "text": "Total score",
+        "description": "To get the total score, add the number of items answered 'No', 'Don't know' or 'Not applicable'. A total score of 0-3 indicates cognitive impairment, and standard investigations should be conducted.",
+        "adl14_code": "at0066"
+    },
+    "ac9000": {
+        "text": "Trouble remembering (synthesised)",
+        "description": "Statement whether, compared to a few years ago, the patient has more trouble remembering things that have happened recently than he/she used to. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Trouble recalling conversations (synthesised)",
+        "description": "Statement whether, compared to a few years ago, the patient has more trouble recalling conversations a few days later. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Difficulty finding right words or using wrong words (synthesised)",
+        "description": "Statement whether, compared to a few years ago, the patient, when speaking, has more difficulty in finding the right words or tends to use the wrong words more often. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Less able to manage money (synthesised)",
+        "description": "Statement whether, compared to a few years ago, the patient is less able to manage money and financial affairs (e.g. paying bills, budgeting). (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Less able to manage medication (synthesised)",
+        "description": "Statement whether, compared to a few years ago, the patient is less able to manage his/her medication independently. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "Needs more assistance with transport (synthesised)",
+        "description": "Statement whether, compared to a few years ago, the patient needs more assistance with transport (either private or public). If patient has difficulties only due to physical problems, e.g. bad leg, 'No' should be selected. (synthesised)",
+        "adl14_code": "ac9005"
+    }
+}

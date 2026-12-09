@@ -1,0 +1,29 @@
+{
+    "id1": {
+        "text": "Erzählung/Vorgeschichte",
+        "description": "Die subjektive klinische Vorgeschichte der betreuten Person, wie sie direkt von der Person aufgezeichnet oder einem Kliniker von der Person oder einem Betreuer berichtet wird.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beliebiges Ereignis",
+        "description": "Standardwert, ein undefinierter/s Zeitpunkt oder Intervallereignis, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Geschichte",
+        "description": "Beschreibung der Geschichte oder der klinischen Vorgeschichte für die betreute Person.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Strukturierte Angabe",
+        "description": "Strukturierte Angaben über die Vorgeschichte der Person oder des Patienten.",
+        "comment": "Zum Beispiel: ein spezifisches Symptom wie Übelkeit oder Schmerzen; ein Ereignis wie ein Sturz vom Fahrrad; oder ein Anliegen wie der Wunsch, mit dem Tabakkonsum aufzuhören.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen, die zur Erfassung lokaler Inhalte oder zur Anpassung an andere Referenzmodelle/Formalismen erforderlich sind.",
+        "comment": "Zum Beispiel: Lokale Informationsanforderungen oder zusätzliche Metadaten, um Verknüpfungen mit FHIR Äquivalenten herzustellen.",
+        "adl14_code": "at0008"
+    }
+}

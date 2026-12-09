@@ -1,0 +1,31 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere et sammendrag om et individs nåværende og tidligere utdanning eller opplæring, som gir en oversikt over utdanningsbakgrunn.",
+    "use": "Brukes for å registrere et sammendrag om et individs nåværende og tidligere utdanning eller opplæring for å få oversikt over utdanningsbakgrunn. Med utdanning menes i denne arketypen all formell opplæring som er basert på et definert pensum og gitt i en profesjonell setting.\r\n\r\nArketypen er laget for å være en frittstående arketype, og kan benyttes i et templat som en del av individets sosialanamnese. Arketypen er ment å gi et sammendrag over all utdanning eller opplæring i den videste forstand. For hver enkelt utdanning eller opplæring brukes én instans av arketypen CLUSTER.education_record (Utdanning) i SLOTet \"Utdanningsdetaljer\".",
+    "misuse": "Brukes ikke for å registrere strukturerte detaljer om en spesifikk utdanning eller opplæring. Bruk arketypen CLUSTER.education_record (Utdanning) i SLOTet \"Utdanningsdetaljer\" for dette formålet.\r\n\r\nBrukes ikke for å registrere detaljer om undervisning som har til hensikt å øke evne til å forstå og anvende helseinformasjon, og å mestre praktiske ferdigheter eller livet relatert til helsetilstanden, bruk arketypen ACTION.health_education (Helseinformasjon/undervisning) for dette formålet.",
+    "keywords": [
+        "utdanning",
+        "skole",
+        "universitet",
+        "videregående",
+        "ungdomsskole",
+        "barneskole",
+        "lærling",
+        "læretid",
+        "kurs",
+        "fagbrev",
+        "diplom",
+        "studie",
+        "bachelor",
+        "master",
+        "PhD",
+        "realkompetanse",
+        "formalkompetanse",
+        "høyskole",
+        "opplæring",
+        "skolegang",
+        "videreutdanning",
+        "spesialkompetanse",
+        "studium"
+    ]
+}

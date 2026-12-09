@@ -1,0 +1,16 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere om et et individ bor alene eller sammen med andre.",
+    "use": "For å registrere om et individ bor alene eller sammen med andre.\r\n\r\nDenne arketypen er en del av en arketypefamilie som beskriver den sosiale tilknytningen til et individs hjemmemiljø.\r\n\r\nI denne arketypen er intensjonen med begrepet 'boarrangement' å fange opp informasjon om en gruppe individer (en eller flere) som bor i samme bolig, inkludert å dele måltider, økonomiske ressurser og/eller boareal. En husholdning kan inkludere varianter av blandede familier, delt husholdning, bokollektiv, og et enkeltrom. Samtidig kan en enkelt bolig anses å inneholde flere husholdninger hvis de som bor der verken deler måltider eller økonomiske ressurser, eller har separat boareal.",
+    "misuse": "Skal ikke brukes til å registrere overordnet informasjon om et individs nåværende og tidligere bolig- eller bosituasjon. Bruk EVALUATION.housing_summary (Boligsammendrag) til dette formålet.\r\n\r\nSkal ikke brukes til å registrere detaljer om selve boligen der den enkelte bor - bruk CLUSTER.dwelling (Boligegenskaper) til dette formålet.\r\n\r\nSkal ikke brukes til å beskrive individets sosiale forbindelser, inkludert identifikasjon av husstandsmedlemmer - bruk EVALUATION.social_network (Sosialt nettverk) til dette formålet.\r\n\r\nSkal ikke brukes til å registrere detaljer om et individs bolig eller boform for en bestemt tidsperiode. Bruk CLUSTER.housing_record (Bolig) til dette formålet.",
+    "keywords": [
+        "bor alene",
+        "familie",
+        "bokollektiv",
+        "bofellesskap",
+        "husholdning",
+        "kollektiv",
+        "hushold",
+        "husstand"
+    ]
+}

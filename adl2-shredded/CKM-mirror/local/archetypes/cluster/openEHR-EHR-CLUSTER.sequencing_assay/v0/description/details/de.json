@@ -1,0 +1,17 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur detaillierten Darstellung der Sequenzierungsanalyse an einer Probe inklusive der Aufzählung aller untersuchten Gene bei einer Panelsequenzierung.",
+    "use": "Zur detaillierten Darstellung der Sequenzierungsanalyse an einer Probe inklusive der Aufzählung aller untersuchten Gene bei einer Panelsequenzierung.\r\n\r\nEine oder mehrere Instanzen dieses Archetyps können im SLOT \"Testdaten\" in \"OBSERVATION.laboratory_test_result\" verschachtelt sein.",
+    "misuse": "*Used only to document the analysis protocol but not to document the results of the sequence analysis. The results are documented with the archetype 'CLUSTER.genomic_variant_result'. (en)",
+    "keywords": [
+        "Sequenzierung",
+        "Genomics",
+        "Assay",
+        "Panel",
+        "Pathologie",
+        "Sequenzierungsanalyse",
+        "Panelsequenzierung",
+        "Gene",
+        "Probe"
+    ]
+}

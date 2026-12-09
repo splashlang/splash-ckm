@@ -1,0 +1,58 @@
+{
+    "id1": {
+        "text": "الظروف البيئية",
+        "description": "تسجيل الظروف البيئية التي يتعرض إليها المريض",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "الحرارة المحيطة",
+        "description": "درجة حرارة البيئة التي يكون فيها المريض.\r\nإذا كان قد تم استخدام النموذج في نموذج (حالة), فإن القيمةالمفترضة هي 21 درجة مئوية أو 69.8 درجة فيهرينهايت",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "الرطوبة النسبية",
+        "description": "رطوبة البيئة التي يتم وضع المريض فيها",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "سرعة الريح",
+        "description": "قياس سرعة الريح",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "درجة الحرارة المصحوبة بارتعاد عند التعرض للريح",
+        "description": "درجة الحرارة الظاهرية التي يتم الشعور بها على البشرة المُعَرَّضة, و التي هي دالة من درجة الحرارة و سرعة الريح - عادةً في بيئات درجة الحرارة المنخفضة حيث تكون درجة الحرارة الظاهرية أقل من درجة حرارة الهواء التي يتم قياسها",
+        "adl14_code": "at0005"
+    },
+    "id11": {
+        "text": "درجة حرارة الكُرة البَصَلية المبللة",
+        "description": "درجة حرارة مُرَكَّبة تستخدم لتقدير تأثير الحرارة, الرطوبة, الإشعاع الشمسي على البشر - عادة ما يستخدم في حالات التعرض لدرجات الحرارة المرتفعة",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "*Atmospheric pressure (en)",
+        "description": "*",
+        "comment": "*For example: the pressure when exercising at altitude; or pressure within a hyperbaric chamber. (en)",
+        "adl14_code": "at0011"
+    },
+    "at9000": {
+        "text": "* Temperature (en)",
+        "description": "* Temperature (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* Qualified real (en)",
+        "description": "* Qualified real (en)",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "* Velocity (en)",
+        "description": "* Velocity (en)",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "* Pressure (en)",
+        "description": "* Pressure (en)",
+        "adl14_code": "at9003"
+    }
+}

@@ -1,0 +1,99 @@
+{
+    "id1": {
+        "text": "Interpreter request",
+        "description": "Requirements and preferences for appropriate interpretation to assist with communication.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Comment",
+        "description": "Additional narrative description about the requirements for the interpretation not captured in other fields.",
+        "comment": "For example: reason for gender preference; or requesting an interpreter with specific qualifications, knowledge or skills.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Preferred interpreter",
+        "description": "Identification of the individual interpreter that is preferred for the interpretation.",
+        "adl14_code": "at0004"
+    },
+    "id10": {
+        "text": "Communication channel",
+        "description": "The preferred way of delivery for the interpretation.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Face-to-face meeting",
+        "description": "Physical attendence of the interpreter.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Videoconference",
+        "description": "Remote video and audio interpretation.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Audioconference",
+        "description": "Audio interpretation only.",
+        "adl14_code": "at0012"
+    },
+    "id28": {
+        "text": "Preferred gender",
+        "description": "The preferred gender of the interpreter.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Male",
+        "description": "A male interpreter is preferred.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Female",
+        "description": "A female interpreter is preferred.",
+        "adl14_code": "at0029"
+    },
+    "id32": {
+        "text": "Language",
+        "description": "Language and method of communication for the interpretation.",
+        "adl14_code": "at0031"
+    },
+    "at34": {
+        "text": "No preference",
+        "description": "There is no gender preference for the interpreter.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Comment",
+        "description": "Additional narrative description about the requested language not captured in other fields.",
+        "adl14_code": "at0035"
+    },
+    "id40": {
+        "text": "Per language",
+        "description": "Details about the requested language.",
+        "comment": "The run-time name constraint can be used to specify whether the language is preferred for communication by the individual, or an alternative.",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Preferred language",
+        "description": "Preferred language and/or method of communication for an individual.",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Alternative language",
+        "description": "Other language, and/or method of communication that could be used for an individual.",
+        "adl14_code": "at0041"
+    },
+    "ac9000": {
+        "text": "Communication channel (synthesised)",
+        "description": "The preferred way of delivery for the interpretation. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Per language (synthesised)",
+        "description": "Details about the requested language. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Preferred gender (synthesised)",
+        "description": "The preferred gender of the interpreter. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

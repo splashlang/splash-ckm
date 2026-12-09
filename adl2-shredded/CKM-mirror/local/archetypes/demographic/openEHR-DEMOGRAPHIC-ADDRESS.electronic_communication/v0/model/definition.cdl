@@ -1,0 +1,37 @@
+	ADDRESS[id1] matches {
+		name matches {
+			DV_TEXT[id9003] 
+			DV_CODED_TEXT[id9004] matches {
+				defining_code matches {[ac9000]}
+			}
+		}
+		details matches {
+			ITEM_TREE[id2] occurrences matches {1} matches {
+				items matches {
+					ELEMENT[id4] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9005] 
+							DV_CODED_TEXT[id9006] matches {
+								defining_code matches {[ac9001]}
+							}
+						}
+					}
+					ELEMENT[id5] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9007] 
+							DV_CODED_TEXT[id9008] matches {
+								defining_code matches {[ac9002]}
+							}
+						}
+					}
+					ELEMENT[id8] occurrences matches {1} matches {
+						value matches {
+							DV_TEXT[id13] 
+							DV_URI[id10] 
+						}
+					}
+				}
+			}
+		}
+	}
+

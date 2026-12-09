@@ -1,0 +1,221 @@
+{
+    "id1": {
+        "text": "*Malnutrition Universal Screening Tool (MUST)(en)",
+        "description": "*Screening tool for malnourishment, undernutrition or obesity.(en)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "*Body mass index score(en)",
+        "description": "*Derived from the subject’s body mass index.(en)",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "*>20 (>30 Obese)(en)",
+        "description": "**(en)",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "18.5 -20",
+        "description": "18.5 -20",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "<18.5",
+        "description": "<18.5",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "*Weight loss score(en)",
+        "description": "*To establish the subject’s weight loss score, ask if there has been any weight loss in the last 3 – 6 months, and if so how much (or look in their medical records).(en)",
+        "comment": "*Deduct current weight from previous weight to calculate amount of weight lost and calculate percentage. If the subject has not lost weight (or has gained weight) score 0.(en)",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "<5 %",
+        "description": "<5 %",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "5-10 %",
+        "description": "5-10 %",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": ">10 %",
+        "description": ">10 %",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "*Acute disease effect score(en)",
+        "description": "*If the subject is currently affected by an acute patho-physiological or psychological condition, and there has been no nutritional intake or likelihood of no intake for more than 5 days, they are likely to be at nutritional risk.(en)",
+        "comment": "*Such patients include those who are critically ill, those who have swallowing difficulties (e.g. after stroke), or head injuries or are undergoing gastrointestinal surgery.(en)",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "*Not acutely ill and sufficient nutritional intake for >5 days(en)",
+        "description": "*If patient is not acutely ill and there has not been or is not likely to be no nutritional intake for >5 days.(en)",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "*Acutely ill and there has been or is likely to be no nutritional intake for >5 days(en)",
+        "description": "*If patient is acutely ill and there has been or is likely to be no nutritional intake for >5 days.(en)",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "*Total score(en)",
+        "description": "*The sum of scores for body mass index, weight loss and acute disease effect.(en)",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "*Risk category(en)",
+        "description": "*The overall risk of malnutrition as derived from the total score.(en)",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "*Low risk(en)",
+        "description": "*Total score equal to 0.(en)",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "*Medium risk(en)",
+        "description": "*Total score equal to 1.(en)",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "*High risk(en)",
+        "description": "*Total score equal or greater than 2.(en)",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "*Height determination method for body mass index(en)",
+        "description": "*Method used for determining height as a part of body mass index calculation.(en)",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Método de determinación del peso para el cálculo del índice de masa corporal",
+        "description": "Método utilizado para la determinación del peso para el cálculo del índice de masa corporal.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Medición directa de la altura",
+        "description": "*",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Altura documentada recientemente o referida por el paciente",
+        "description": "Altura documentada recientemente o referida por el paciente (si es confiable y realista).",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Derivada de la longitud del antebrazo (cúbito)",
+        "description": "*",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Derivada de la altura de la rodilla",
+        "description": "*",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Derivada de la semienvergadura",
+        "description": "*",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Medición directa del peso",
+        "description": "*",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Peso documentado recientemente o referido por el paciente",
+        "description": "Peso documentado recientemente o referido por el paciente (si es confiable y realista).",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Método de estimación del índice de masa corporal",
+        "description": "Método utilizado para la estimación del índice de masa corporal",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Calculado a partir de las mediciones de altura y peso",
+        "description": "*",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Derivado de la medición del perímetro braquial",
+        "description": "*",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Método de determinación de la pérdida de peso",
+        "description": "Método utilizado para la determinación de la pérdida de peso",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Medición directa del cambio de peso",
+        "description": "*",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Cambio de peso documentado recientemente o referido por el paciente",
+        "description": "*",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Impresión clínica",
+        "description": "*",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Derivado de la cambios en la medición del perímetro braquial",
+        "description": "*",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "*Confounding factors(en)",
+        "description": "*Some variables used in the calculation of the MUST score may be influenced by confunding factors, specially in the case of weight and BMI determination.(en)",
+        "comment": "*Examples of confunding factors are fluid disturbances, lactation, pregnancy, critical illness and amputations. These and other situations deemed as confunding should be registered here.(en)",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "*Comment(en)",
+        "description": "*Additional narrative about the screening, not captured in other fields.(en)",
+        "adl14_code": "at0039"
+    },
+    "id43": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local context or to align with other reference models/formalisms.(en)",
+        "comment": "*For example: Local hospital departmental infomation or additional metadata to align with FHIR or CIMI equivalents.(en)",
+        "adl14_code": "at0042"
+    },
+    "ac9000": {
+        "text": "*Risk category(en) (synthesised)",
+        "description": "*The overall risk of malnutrition as derived from the total score.(en) (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "*Height determination method for body mass index(en) (synthesised)",
+        "description": "*Method used for determining height as a part of body mass index calculation.(en) (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Método de determinación del peso para el cálculo del índice de masa corporal (synthesised)",
+        "description": "Método utilizado para la determinación del peso para el cálculo del índice de masa corporal. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Método de estimación del índice de masa corporal (synthesised)",
+        "description": "Método utilizado para la estimación del índice de masa corporal (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Método de determinación de la pérdida de peso (synthesised)",
+        "description": "Método utilizado para la determinación de la pérdida de peso (synthesised)",
+        "adl14_code": "ac9004"
+    }
+}

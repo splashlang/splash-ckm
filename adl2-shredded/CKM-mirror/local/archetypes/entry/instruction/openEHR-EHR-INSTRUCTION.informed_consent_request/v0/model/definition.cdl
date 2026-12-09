@@ -1,0 +1,89 @@
+	INSTRUCTION[id1] matches {
+		activities cardinality matches {0..*; unordered} matches {
+			ACTIVITY[id3] occurrences matches {0..1} matches {
+				action_archetype_id matches {/openEHR-EHR-ACTION\.informed_consent\.v1/}
+				description matches {
+					ITEM_TREE[id4] matches {
+						items cardinality matches {0..*; unordered} matches {
+							ELEMENT[id5] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9000] 
+								}
+							}
+							ELEMENT[id17] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9001] 
+								}
+							}
+							ELEMENT[id18] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9002] 
+								}
+							}
+							ELEMENT[id6] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9003] 
+								}
+							}
+							allow_archetype CLUSTER[id9] matches {
+								include
+									archetype_id/value matches {/openEHR-EHR-CLUSTER\.consent_details(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.procedure_details(-[a-zA-Z0-9_]+)*\.v1\..*/}
+							}
+							ELEMENT[id10] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE_TIME[id9004] 
+								}
+							}
+							ELEMENT[id16] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE_TIME[id9005] 
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id13] matches {
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[id19] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9006] 
+						}
+					}
+					allow_archetype CLUSTER[id14] matches {
+						include
+							archetype_id/value matches {/openEHR-EHR-CLUSTER\.organisation(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.individual_professional(-[a-zA-Z0-9_]+)*\.v1\..*/}
+					}
+					allow_archetype CLUSTER[id15] matches {
+						include
+							archetype_id/value matches {/openEHR-EHR-CLUSTER\.individual_personal(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.individual_professional(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.organisation(-[a-zA-Z0-9_]+)*\.v0\..*/}
+					}
+					CLUSTER[id20] matches {
+						items cardinality matches {1..*; unordered} matches {
+							ELEMENT[id21] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9007] 
+								}
+							}
+							ELEMENT[id22] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9008] 
+								}
+							}
+							allow_archetype CLUSTER[id24] matches {
+								include
+									archetype_id/value matches {/openEHR-EHR-CLUSTER\.multimedia(-[a-zA-Z0-9_]+)*\.v0\..*/}
+							}
+						}
+					}
+					allow_archetype CLUSTER[id25] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+

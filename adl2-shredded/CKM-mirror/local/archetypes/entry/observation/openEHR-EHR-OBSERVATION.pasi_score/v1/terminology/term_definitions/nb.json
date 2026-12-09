@@ -1,0 +1,198 @@
+{
+    "id1": {
+        "text": "Psoriasis Area Severity Index (PASI)",
+        "description": "Et verktøy for å måle alvorlighetsgrad av psoriasis basert på affisert areal av hud og plakkenes utseende.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Uspesifisert tidspunkt som kan defineres mer eksplisitt i en templat eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Head region (h)",
+        "description": "",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Erythema (E)",
+        "description": "Assessment of the redness/erythema of the psoriatic plaques.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "None",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Mild",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Moderate",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Severe",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Very severe",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Infiltration (I)",
+        "description": "Assessment of thickening of the psoriatic plaques.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "None",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Mild",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Moderate",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Severe",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Very severe",
+        "description": "",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Desquamation (D)",
+        "description": "Assessment of scaling of the psoriatic plaques.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "None",
+        "description": "",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Mild",
+        "description": "",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Moderate",
+        "description": "",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Severe",
+        "description": "",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Very severe",
+        "description": "",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Body surface area involvement (A)",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "No involvement",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "<10%",
+        "description": "",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "10%-29%",
+        "description": "",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "30%-49%",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "50%-69%",
+        "description": "",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "70%-89%",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "90%-100%",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "id33": {
+        "text": "Trunk region (t)",
+        "description": "",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Upper extremities region (u)",
+        "description": "",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Lower extremities region (l)",
+        "description": "",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Total PASI-score",
+        "description": "The total PASI score.",
+        "adl14_code": "at0035"
+    },
+    "id38": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Score head region",
+        "description": "The total score for the head region.",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Score trunk region",
+        "description": "The total score for the trunk region.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Score upper extremities region",
+        "description": "The total score for the upper extremities region.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Score lower extremities region",
+        "description": "The total score for the lower extremities region.",
+        "adl14_code": "at0041"
+    },
+    "at9000": {
+        "text": "* Qualified real (en)",
+        "description": "* Qualified real (en)",
+        "adl14_code": "at9000"
+    }
+}

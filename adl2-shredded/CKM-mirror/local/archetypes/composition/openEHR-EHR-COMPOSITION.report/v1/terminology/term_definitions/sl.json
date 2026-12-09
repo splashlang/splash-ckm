@@ -1,0 +1,35 @@
+{
+    "id1": {
+        "text": "Poročilo",
+        "description": "*Document to communicate information to others, commonly in response to a request from another party.(en)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "ID Poročila",
+        "description": "*Identification information about the report.(en)",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Status",
+        "description": "*The status of the entire report. Note: This is not the status of any of the report components.(en)",
+        "comment": "*Multiple instances are allowed to represent different aspects or categories of status. (en)",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)",
+        "comment": "*For example: local information requirements; or additional metadata to align with FHIR. (en)",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "*Comment (en)",
+        "description": "*A narrative statement concerning the diagnostic report as a whole. (en)",
+        "comment": "*For example: justification for a change or cancellation, recommended time frame for action, or a recommendation to repeat the investigation. (en)",
+        "adl14_code": "at0007"
+    },
+    "at9000": {
+        "text": "* event (en)",
+        "description": "* event (en)",
+        "adl14_code": "at9000"
+    }
+}

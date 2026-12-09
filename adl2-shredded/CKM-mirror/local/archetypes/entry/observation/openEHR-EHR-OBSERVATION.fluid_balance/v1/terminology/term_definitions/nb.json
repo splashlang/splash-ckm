@@ -1,0 +1,61 @@
+{
+    "id1": {
+        "text": "Væskebalanse",
+        "description": "Forskjellen mellom væskeinntak og væsketap i et spesifisert tidsintervall. \r\n",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i en template eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Perspiratio",
+        "description": "Mengden væsketap ved fordampning fra hud og luftveier.",
+        "comment": "Væsketap ved perspiratio avhenger av blant annet hudoverflate, kroppstemperatur, lengden på åpen kirurgi og eventuell respiratorbehandling.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Totalt væskeinntak",
+        "description": "Den totale mengden væske som er administrert eller drukket i et spesifisert tidsintervall.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Totalt væsketap",
+        "description": "Den totale mengden væske som er tapt eller utsondret i et spesifisert tidsintervall.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Væskebalanse",
+        "description": "Forskjellen mellom væskeinntak og væsketap i et spesifisert tidsintervall.",
+        "comment": "Væskebalanse = Totalt væskeinntak - (Totalt væsketap + perspiratio).",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Væskebalanse døgn",
+        "description": "Væskebalansen over en periode på 24 timer.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Formel for perspiratio",
+        "description": "Formelen som er brukt for å beregne perspiratio.",
+        "comment": "For eksempel \"10ml/kg/døgn når ikke intubert, 5 ml/kg/døgn når intubert og + 10% for hver grad over 37 C\".",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at0011"
+    },
+    "at9000": {
+        "text": "* Volume (en)",
+        "description": "* Volume (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* total (en)",
+        "description": "* total (en)",
+        "adl14_code": "at9001"
+    }
+}

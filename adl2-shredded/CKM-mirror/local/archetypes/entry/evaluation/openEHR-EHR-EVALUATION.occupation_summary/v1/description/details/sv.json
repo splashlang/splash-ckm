@@ -1,0 +1,23 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Att registrera en sammanfattning eller ihållande information om en individs nuvarande och tidigare jobb och/eller roller.",
+    "use": "Används för att spela in en sammanfattning eller ihållande information om en individs nuvarande och tidigare jobb och/eller roller.\r\n\r\nDenna arketyp har utformats för att användas som en fristående arketyp inom ramen för en socialhistorisk (eller liknande) mall. Den är avsedd att ge en sammanfattning av alla yrken, betraktade i vidaste bemärkelse. För varje jobb eller roll använder du en separat instans av CLUSTER.occupation_record inom SLOT för 'Yrkesepisod'.",
+    "misuse": "Inte avsedd att användas för att spela in strukturerade detaljer om ett specifikt jobb eller roll. Använd CLUSTER.occupation_record-arketypen inom 'Yrkesregistrering' SLOT för detta ändamål.\r\n\r\nFår inte användas för detaljerade beskrivningar av hälsorisker eller exponering för farliga ämnen på arbetsplatsen. Använd arketypen EVALUATION.health_risk eller EVALUATION.exposure för dessa ändamål.\r\n\r\nFår inte användas för att registrera information om inkomstkällor eller inkomstuppgifter för individen. Använd arketypen CLUSTER.income_summary för detta ändamål.",
+    "keywords": [
+        "sysselsättning",
+        "studera",
+        "jobb",
+        "arbete",
+        "vårdgivare",
+        "roll",
+        "pensionär",
+        "studerande",
+        "anställd",
+        "arbetsgivare",
+        "yrke",
+        "arbetslöshet",
+        "ockupation",
+        "barn",
+        "inaktiverad"
+    ]
+}

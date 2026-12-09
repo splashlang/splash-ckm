@@ -1,0 +1,83 @@
+{
+    "id1": {
+        "text": "Körpergewicht",
+        "description": "Messung des Körpergewichts eines Individuums.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Beliebiges Ereignis",
+        "description": "Standardwert, ein undefinierter/s Zeitpunkt oder Intervallereignis, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Gewicht",
+        "description": "Das Gewicht eines Individuums.",
+        "adl14_code": "at0004"
+    },
+    "id10": {
+        "text": "Status der Bekleidung",
+        "description": "Beschreibung des Kleidungszustands der Person zum Zeitpunkt des Wiegens.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Voll bekleidet, mit Schuhen",
+        "description": "Bekleidung, die signifikant zum Gewicht beiträgt, mit Schuhen.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Leicht bekleidet / Unterwäsche",
+        "description": "Bekleidung, die nicht signifikant zum Gewicht beiträgt.",
+        "adl14_code": "at0011"
+    },
+    "at13": {
+        "text": "Unbekleidet",
+        "description": "Ohne Kleidung.",
+        "adl14_code": "at0013"
+    },
+    "at17": {
+        "text": "Windel",
+        "description": "Trägt Windel; kann signifikant zum Gewicht beitragen.",
+        "adl14_code": "at0017"
+    },
+    "id21": {
+        "text": "Gerät",
+        "description": "Details über die benutzte Waage.",
+        "adl14_code": "at0020"
+    },
+    "id25": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Darstellung der Messung des Körpergewichts, die in anderen Bereichen nicht erfasst wurde.\r\n\t",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Einflussfaktoren",
+        "description": "Beschreibung aller Probleme oder Faktoren, die sich auf die Messung des Körpergewichts auswirken können, z. B. das Timing im Menstruationszyklus, das Timing des letzten Stuhlgangs oder das Feststellen einer Amputation.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Geburt",
+        "description": "Normalerweise das erste Gewicht, gemessen kurz nach der Geburt. Dieses Ereignis wird nur einmal pro Gesundheitsakte verwendet.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen oder CIMI-Modelle.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Voll bekleidet, ohne Schuhen",
+        "description": "Bekleidung, die signifikant zum Gewicht beiträgt.",
+        "adl14_code": "at0028"
+    },
+    "at9000": {
+        "text": "* Mass (en)",
+        "description": "* Mass (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Status der Bekleidung (synthesised)",
+        "description": "Beschreibung des Kleidungszustands der Person zum Zeitpunkt des Wiegens. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

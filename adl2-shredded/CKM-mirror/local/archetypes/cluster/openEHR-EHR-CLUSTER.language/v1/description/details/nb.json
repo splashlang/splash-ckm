@@ -1,0 +1,22 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere detaljer om muntlig (tale, tegnspråk) eller skriftlig kommunikasjon.",
+    "use": "For å registrere detaljer om muntlig (tale, tegnspråk) eller skriftlig kommunikasjon. Den overordnede arketypen som denne arketypen nøstes i bestemmer konteksten for registreringen av språket. For eksempel:\r\n\r\n- For å registrere et individs primære eller foretrukne språk, bruk denne arketypen i arketypen EVALUATION.communication_capability (Evne til kommunikasjon).\r\n- For å registrere foretrukket eller påkrevd språk som en del av en forespørsel om tolk, bruk denne arketypen i arketypen CLUSTER.interpreter_request (Forespørsel om tolk).\r\n\r\nDersom det er behov for å registrere flere språk - for eksempel norsk og swahili, må arketypen gjentas for hvert språk.",
+    "misuse": "Brukes ikke for å registrere evne og metoder for utveksling av informasjon med et individ. Bruk arketypen EVALUATION.communication_capability (Evne til kommunikasjon) for dette formålet.\r\n\r\nBrukes ikke for å registrere en forespørsel om tolketjenester. Bruk arketypen CLUSTER.interpreter_request (Forespørsel om tolk) sammen med en passende INSTRUCTION-arketype, for eksempel INSTRUCTION.service_request (Helsetjenesteforespørsel).",
+    "keywords": [
+        "tegn",
+        "tegnspråk",
+        "tale",
+        "morsmål",
+        "språk",
+        "språkbruk",
+        "dialekt",
+        "taktil",
+        "blindeskrift",
+        "skrift",
+        "målføre",
+        "målform",
+        "skriftspråk",
+        "skriftlig"
+    ]
+}

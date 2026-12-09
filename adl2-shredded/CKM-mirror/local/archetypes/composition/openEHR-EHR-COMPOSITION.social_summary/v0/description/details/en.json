@@ -1,0 +1,14 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record a  persistent and evolving summary record of information about social circumstances and experiences that may impact an individual's health.",
+    "use": "Use to record a  persistent and evolving summary record of information about social circumstances or experiences that may have a potential impact on an individual's health.\r\n\r\nThis archetype has been designed primarily to hold the EVALUATION.social_summary archetype as the framework to contain nested, detailed CLUSTER archetypes, each of which will describe the various aspects of the specific social circumstances or experiences in detail.\r\n\r\nThe scope of Social summary record/document can include, but is not limited to:\r\n- an overview;\r\n- household details;\r\n- housing details;\r\n- education and training details;\r\n- occupation details; and\r\n- domestic/family violence information.\r\n\r\nThe intent of this COMPOSITION is for use as a persistent summary, however it has been identified that for implementation the archetype also needs additional attributes related to the context of the event. As a result, the COMPOSITION has been temporarily modified as an EVENT COMPOSITION which allows addition of an Items SLOT into which additional context-related archetypes can be included. This new requirement for context-related attributes in the Persistent COMPOSITION has been requested as a future openEHR Reference Model update.\r\n\r\nInitial design of this archetype was funded by the Hearing Health project, Northern Territory, Australia.",
+    "keywords": [
+        "social",
+        "family",
+        "education",
+        "occupation",
+        "environment",
+        "housing",
+        "finances"
+    ]
+}

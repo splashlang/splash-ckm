@@ -1,0 +1,13 @@
+{
+    "language": "[ISO_639-1::nl]",
+    "purpose": "Om samenvattende informatie over het typische alcohol consumptie patroon van een individu vast te leggen.",
+    "use": "Gebruik om samenvattende informatie over het typische alcohol consumptie patroon van een individu vast te leggen.\r\n\r\nDit archetype dient gebruikt te worden voor zowel huidige als voormalig alcohol consumptie.\r\n\r\nDe specifieke scope van dit archetype is het vastleggen van alle typen alcohol geconsumeerd of ingenomen door een individu, in verband met de geassocieerde gezondheidsrisico's.\r\n\r\nDe geschiedenis van het toenemen en afnemen van gebruik van ieder type alcohol door de tijd heen kan vastgelegd worden doormiddel van het herhaalbare 'Per episode' cluster.\r\n\r\nRedenen om een episode te sluiten en een nieuwe te starten hangen af van de lokale voorkeuren, indien het individu:\r\n- gestopt is voor een significante periode (de definitie waarvan waarschijnlijk lokaal gedefinieerd zal zijn); of\r\n- significant verandert in de hoeveelheid of het patroon van alcohol consumptie.\r\n\r\nHet 'Per type' cluster van data elementen staat het vastleggen van specifieke details over consumptie van ieder type alcohol toe. Dit kan herhaald worden voor ieder type alcoholische drank genuttigd in de episode. Het element 'Type' identificeert het type alcohol, als een vrij textveld of een gecodeerde text met een voorgedefinieerde waardenset.\r\n\r\nIn veel situaties zal het individu maar één type alcohol consumeren, zoals bier. Indien andere types alcohol geconsumeerd worden kunnen deze details vastgelegd worden in aanvullende 'Per type' clusters.\r\n\r\nGebruik om een verhalende beschrijving van alcoholgebruik vast te leggen binnen bestaande of legacy klinische systemen in een archetyped formaat het 'Algemene beschrijving' data element.",
+    "misuse": "Niet te gebruiken om gebeurtenissen of periode-gebasserde informatie over alcoholgebruik vast te leggen, zoals bijvoorbeeld de daadwerkelijke dagelijkse / overmatige / gemiddelde consumptie over een bepaalde periode. Gebruik hiervoor het OBSERVATION.alcohol_intake archetype.\r\n\r\nNiet te gebruiken om een beoordeling van afhankelijkheid van alcohol vast te leggen. Gebruik hiervoor specifieke archetypes zoals OBSERVATION.audit.\r\n\r\nNiet te gebruiken voor het vastleggen van toediening van alcohol op andere wijzen, zoals inhaleren.",
+    "keywords": [
+        "drinken",
+        "dronken",
+        "dipsomanie",
+        "alcoholverslaafde",
+        "alcoholisme"
+    ]
+}

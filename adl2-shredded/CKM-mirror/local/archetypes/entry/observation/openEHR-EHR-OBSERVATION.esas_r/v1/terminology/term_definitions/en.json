@@ -1,0 +1,90 @@
+{
+    "id1": {
+        "text": "Edmonton Symptom Assessment System Revised (ESAS-r)",
+        "description": "Self-reporting tool used to assess the intensity of symptoms in palliative care patients.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any point in time event",
+        "description": "Unspecified point in time event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Pain",
+        "description": "Self-rated perception of current pain.",
+        "comment": "0 represents 'No pain' and 10 represents 'Worst possible pain'.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Tiredness",
+        "description": "Self-rated perception of current tiredness or lack of energy.",
+        "comment": "0 represents 'No tiredness' and 10 represents 'Worst possible tiredness'. ",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Drowsiness",
+        "description": "Self-rated perception of current drowsiness or sleepiness.",
+        "comment": "0 represents 'No drowsiness' and 10 represents 'Worst possible drowsiness'.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Nausea",
+        "description": "Self-rated perception of current nausea.",
+        "comment": "0 represents 'No nausea' and 10 represents 'Worst possible nausea'.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Lack of appetite",
+        "description": "Self-rated perception of current appetite.",
+        "comment": "0 represents 'No lack of appetite' and 10 represents 'Worst possible lack of appetite'.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Shortness of breath",
+        "description": "Self-rated perception of current shortness of breath.",
+        "comment": "0 represents 'No shortness of breath' and 10 represents 'Worst possible shortness of breath'.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Depression",
+        "description": "Self-rated perception of current depression.",
+        "comment": "0 represents 'No depression' and 10 represents 'Worst possible depression'.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Anxiety",
+        "description": "Self-rated perception of current anxiety or feeling nervous.",
+        "comment": "0 represents 'No anxiety' and 10 represents 'Worst possible anxiety'.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Well-being",
+        "description": "Self-rated perception of current well-being.",
+        "comment": "0 represents 'Best well-being' and 10 represents 'Worst possible well-being'.",
+        "adl14_code": "at0012"
+    },
+    "id15": {
+        "text": "Other problem",
+        "description": "Other symptom or problem.",
+        "comment": "Name-value pair to allow for ad hoc recording of additional problems.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Problem name",
+        "description": "Name of problem.",
+        "comment": "For example 'Constipation'.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Rating",
+        "description": "Self-rated perception of identified problem.",
+        "comment": "0 represents 'No <Problem>' and 10 represents 'Worst possible <Problem>'.",
+        "adl14_code": "at0017"
+    },
+    "id20": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0019"
+    }
+}

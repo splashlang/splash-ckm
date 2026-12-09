@@ -1,0 +1,91 @@
+{
+    "id1": {
+        "text": "Forholdsregel",
+        "description": "En klinisk tilstand eller status som er unik eller særegen for et individ, og som regnes som viktig informasjon i forbindelse med beslutninger om behandling.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Tilstand",
+        "description": "Navnet på tilstanden eller statusen.",
+        "comment": "Koding av tilstanden med en terminologi er ønskelig, dersom mulig.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Underlag",
+        "description": "Beskrivelse av underlaget som understøtter forholdsregelen.",
+        "comment": "Dette dataelementet kan dersom ønskelig lenkes til en diagnose, testresultat eller legemiddelordinering ved hjelp av en URI (spesifisert i referansemodellen) for å oppgi rasjonalet eller evidensen for forholdsregelen. NB: Siden URI-lenken kan være utilgjengelige fra en melding eller et mottakende system, er det ønskelig at en fritekstbeskrivelse av underlaget registreres eksplisitt.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Sist oppdatert",
+        "description": "Dato da forholdsregelinformasjonen sist ble oppdatert.",
+        "adl14_code": "at0004"
+    },
+    "id9": {
+        "text": "Kommentar",
+        "description": "Ytterligere informasjon om forholdsregelen, som ikke kan registreres i andre felter.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Evalueringsdato",
+        "description": "Dato for neste kliniske evaluering.",
+        "comment": "Ved omstendigheter der forholdsregler ikke er på ubestemt tid eller livslange, kan dette dataelementet brukes til å registrere når forholdsregelen bør evalueres.",
+        "adl14_code": "at0009"
+    },
+    "id14": {
+        "text": "Kategori",
+        "description": "Type \"Tilstand\".",
+        "comment": "Dette dataelementet er inkludert fordi det registreres i flere eksisterende kliniske systemer. Informasjonen kan avledes fra Tilstand dersom hierarkiske kodesystemer er brukt, og vil i slike tilfeller være redundant.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Status",
+        "description": "Forholdsregelens nåværende status.",
+        "comment": "Beslutningsstøtte vil typisk utløse advarsler for \"Aktiv\", og ignorere \"Opphørt\" eller \"Avkreftet\". Kliniske systemer kan velge å ikke vise registreringer med status \"Avkreftet\" i en liste. Likevel kan \"Avkreftet\" være nyttig for sammenstilling av ulike lister eller ved kommunikasjon mellom systemer. Noen systemer kan velge å gjøre dette elementet obligatorisk. \"Opphørt\" kan brukes ulikt i ulike systemer avhengig av klinisk bruk og kontekst. Fritekst-datatypen tillater lokal variasjon ved å gjøre det mulig å bruke andre verdisett for dette dataelementet i en templat. Det er i denne situasjonen anbefalt å kode verdiene med en terminologi.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Aktiv",
+        "description": "Forholdsregelen er aktiv.",
+        "adl14_code": "at0015"
+    },
+    "at18": {
+        "text": "Opphørt",
+        "description": "Den tidligere kjente forholdsregelen er klinisk revurdert ved testing, og regnes ikke lenger for å være en aktiv risiko.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Avkreftet",
+        "description": "Forholdsregelen har blitt klinisk revurdert eller er avkreftet med høy grad av sikkerhet ved testing.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Gyldighetsperiode start",
+        "description": "Forholdsregelen regnes som aktiv etter denne datoen.",
+        "comment": "Dette dataelementet er ment for å brukes når en forholdregel er ment å starte på et tidspunkt i fremtiden, for eksempel startdatoen for en farmakologisk studie.",
+        "adl14_code": "at0022"
+    },
+    "id25": {
+        "text": "Gyldighetsperiode slutt",
+        "description": "Forholdsregelen regnes som inaktiv etter denne datoen.",
+        "comment": "Dette dataelementet er ment for å brukes når en forholdsregel er ment å avsluttes på et tidspunkt i fremtiden, for eksempel sluttdatoen for en farmakologisk studie.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere strukturerte detaljer om forholdsregelen.",
+        "comment": "For eksempel: det kliniske grunnlaget for forholdsregelen.",
+        "adl14_code": "at0025"
+    },
+    "ac9000": {
+        "text": "Status (synthesised)",
+        "description": "Forholdsregelens nåværende status. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

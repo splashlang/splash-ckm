@@ -1,0 +1,24 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere informasjon om risikofaktorer for utvikling av trykksår, samt utregning av totalskår.\r\n",
+    "use": "Brukes for å vurdere risiko for utvikling av trykksår hos voksne eller hos barn som er 5 år eller eldre både i spesialist- og i primærhelsetjenesten. Den publiserte skalaen har to varianter, en for sykehus og en for bruk i hjemmet. Disse har kun små forskjeller i beskrivelsen i dataelementet \"Fuktighet\" hvor foreslått frekvens av sengetøyskift er satt til \"tre ganger per 24 timer\" for hjemmebruk og \"en gang per vakt\" for sykehusbruk. Da de to beskrivelsene har samme meningsinnhold, baseres denne arketypen på varianten for hjemmebruk da denne har den mest generiske ordlyden.\r\n\r\nopenEHR-arketyper er fritt tilgjengelige under en åpen lisens, men det spesifikke innholdet i denne Braden-skala-arketypen er opphavsrettslig beskyttet. All bruk av denne arketypen i implementasjoner må gjøres i henhold til vilkår gitt av innehaverne av opphavsretten.\r\n\r\nErklæring om opphavsrett: Barbara Braden and Nancy Bergstrom, 1988 All rights reserved.\r\n\r\nInformasjon om opphavsretten: http://bradenscale.com/copyright.htm.",
+    "misuse": "Braden-skala skal ikke brukes med mindre opphavsrettsbetingelsene er oppfylt - for detaljer se: \r\nhttp://bradenscale.com/copyright.htm.\r\n\r\nBraden-skala skal ikke benyttes for barn som er mellom 21 dager og 5 år gamle. Bruk egen arketype for Pediatrisk Braden-skala for dette formålet.\r\n\r\nBraden-skala skal ikke benyttes for barn som er yngre enn 21 dager gamle - Bruk egen arketype for Neonatal Braden-skala for dette formålet.",
+    "keywords": [
+        "trykk",
+        "sår",
+        "braden",
+        "skår",
+        "score",
+        "vurdering",
+        "decubitus",
+        "dekubitus",
+        "dekutbitalsår",
+        "ernæring",
+        "mobilitet",
+        "hud",
+        "forflytning",
+        "forebygging",
+        "risikofaktorer",
+        "liggesår"
+    ]
+}

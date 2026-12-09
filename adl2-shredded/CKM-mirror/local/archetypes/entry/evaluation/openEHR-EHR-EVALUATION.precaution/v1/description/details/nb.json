@@ -1,0 +1,16 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere en klinisk tilstand eller status som er unik eller særegen for et individ, og som regnes som viktig informasjon i forbindelse med beslutninger om behandling.",
+    "use": "Brukes for å registrere en klinisk tilstand eller status som er unik eller særegen for et individ, og som regnes som viktig informasjon i forbindelse med beslutning om behandling.\r\n\r\nDenne arketypen bør regnes som en viktig arketype for beslutningsstøttesystemer i forbindelse med forordning av nye kliniske intervensjoner.\r\n\r\nEksempler på tilstander som kan være grunnlag for å registrere forholdsregler kan være:\r\n- Immunhemmende/-modulerende behandling - knyttet til en ordinasjon av kjemoterapi eller steroider, eller en leukemidiagnose\r\n- Nyresvikt - knyttet til nyrefunksjonstester eller en formell nyresviktdiagnose.\r\n- Står i transplantasjonskø\r\n- Pågående regelmessig behandling, som strålebehandling eller dialyse\r\n- Har fått transplantert et organ eller implantert metall i kroppen.\r\n- Pågående utredning/oppfølging av mistenkt eller verifisert malign lidelse.\r\n- Deltagelse i klinisk studie.\r\n- Står på blodfortynnende behandling.",
+    "misuse": "Skal ikke brukes for å registrere en klinisk intervensjon (f.eks. en undersøkelse eller behandling) som ikke må utføres på grunn av sannsynligheten eller muligheten for skade på individet. Bruk EVALUATION.contraindication (Norsk: Kontraindikasjon) for dette formålet.\r\n\r\nSkal ikke brukes for beslutninger om avgrensing av behandling eller fremtidige intervensjoner, eller for å registrere individets preferanser om fremtidig behandling og omsorg. Bruk henholdsvis EVALUATION.advance_intervention_decisions (Behandlingsbegrensning) og EVALUATION.advance_care_directive (Fremtidig behandlingsvalg) for dette formålet.",
+    "keywords": [
+        "forsiktighetshensyn",
+        "forhindre",
+        "unngå",
+        "uønsket hendelse",
+        "forebygging",
+        "forsiktighet",
+        "advarsel",
+        "varsel"
+    ]
+}

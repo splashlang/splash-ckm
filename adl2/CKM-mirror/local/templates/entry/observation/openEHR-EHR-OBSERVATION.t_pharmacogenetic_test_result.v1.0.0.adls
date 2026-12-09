@@ -1,0 +1,107 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=90225e36-20a8-403a-8172-77e53b9990b2; build_uid=f4a7641f-8b09-4a06-b0d8-306eaa56b9af)
+	openEHR-EHR-OBSERVATION.t_pharmacogenetic_test_result.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"unmanaged">
+	original_author = <
+		["name"] = <"????">
+		["date"] = <"2023-04-21">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template b44cfdbd-ba1c-4eae-b45b-f8b022676b53 (Pharmacogenetic test result)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"openEHR Foundation">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"org.openehr">
+		["sem_ver"] = <"1.0.0-alpha.2">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"Pharmacogenetic test result">
+			use = <"See purpose">
+		>
+	>
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events matches {
+			EVENT[at0002.1] 
+			EVENT[at0002] occurrences matches {0} 
+		}
+		/protocol[at0004]/items matches {
+			ELEMENT[at0068] occurrences matches {0} 
+			CLUSTER[at0094] occurrences matches {0} 
+			ELEMENT[at0111] occurrences matches {0} 
+			use_archetype CLUSTER[at0110.1, openEHR-EHR-CLUSTER.t_pharmacogenetic_test-device.v1] occurrences matches {0..1} 
+			allow_archetype CLUSTER[at0110] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Pharmacogenetic test result">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0002.1"] = <
+				text = <"Point in time">
+				description = <"Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.">
+			>
+			["at0110.1"] = <
+				text = <"Testing device">
+				description = <"Testing device">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_pharmacogenetic_test-device.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0022] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Testing device">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+		>
+	>
+

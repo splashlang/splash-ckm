@@ -1,0 +1,61 @@
+{
+    "id1": {
+        "text": "Dosierung",
+        "description": "Kombination von Medikamentendosis und Verabreichungszeit an einem Tag im Kontext einer Medikamentenverordnung oder der Arzneimittelverwaltung.",
+        "comment": "Zum Beispiel: \"2 Tabletten um 18 Uhr\" oder \"20 mg dreimal täglich\". Bitte beachten Sie: Dieser Cluster kann mehrfach vorkommen, um einen vollständigen Satz von Dosismustern für eine einzelne Dosisanweisung darzustellen.",
+        "adl14_code": "at0000"
+    },
+    "id38": {
+        "text": "Tägliche Verabreichungszeiten",
+        "description": "Strukturierte Details des Musters für Verabreichungszeiten innerhalb eines Tages.",
+        "comment": "Zum Beispiel: \"Morgens\", \"Um 06:00, 14:00, 21:00\".",
+        "adl14_code": "at0037"
+    },
+    "id103": {
+        "text": "Verabreichungsdauer",
+        "description": "Der Zeitraum, in dem eine Einzeldosis des Medikaments oder Impfstoffs verabreicht werden soll.",
+        "comment": "Zum Beispiel: \"Über 10 Minuten verabreichen\".",
+        "adl14_code": "at0102"
+    },
+    "id135": {
+        "text": "Verabreichungsrate",
+        "description": "Die Rate, mit der das Medikament, beispielsweise eine Infusion, verabreicht werden soll.",
+        "comment": "Zum Beispiel: \"200 ml/h\". Verwenden Sie den Datentyp Text, um nicht- oder nur teilweise quantifizierbare Anweisungen aufzuzeichnen.",
+        "adl14_code": "at0134"
+    },
+    "id136": {
+        "text": "Dosisformel",
+        "description": "Die Formel zur Berechnung der Dosismenge oder der Verabreichungsrate, wenn dies von einem anderen Faktor abhängt, wie z. B. dem Körpergewicht oder der Hautoberfläche.",
+        "comment": "Zum Beispiel: \"10mg/kg/Tag\". Das Ergebnis der Formel würde üblicherweise in Dosierung oder Verabreichungsrate/-dauer gehalten werden. Wenn klinische Maße, wie das Körpergewicht, bei der Berechnung der Dosis verwendet werden, sollte ein LINK-Attribut genutzt werden, um anzugeben, welche bestimmte Messung verwendet wurde.\r\n",
+        "adl14_code": "at0135"
+    },
+    "id145": {
+        "text": "Dosis",
+        "description": "Die Menge der verabreichten Medikation zu einem Zeitpunkt.",
+        "comment": "Zum Beispiel: 1 mg, 1,5 ml, 0,125 g; oder 1-2 ml, 1,5-20,5 mg.",
+        "adl14_code": "at0144"
+    },
+    "id165": {
+        "text": "Dosierungsreihenfolge",
+        "description": "Beabsichtigte Reihenfolge dieser Dosierung in der Gesamtdosierungsfolge.",
+        "comment": "Zum Beispiel: \"1\", \"2\", \"3\".\r\nWenn mehrere Dosierungen angegeben werden, gibt die \"Dosierungsreihenfolge\" die Reihenfolge an, in der sie ausgeführt werden soll. Zum Beispiel: (1) 1 Tablette am Morgen, (2) 2 Tabletten um 14 Uhr, (3) 1 Tablette am Abend.",
+        "adl14_code": "at0164"
+    },
+    "id177": {
+        "text": "Alternative Dosis",
+        "description": "Eine alternative Darstellung vom Wert der verabreichten Medikation zu einem Zeitpunkt.",
+        "comment": "Kann zum Beispiel verwendet werden, um einen Wert darzustellen, der auf Verpackungseinheit wie \"Tabletten\" basiert, wobei die Dosismenge als SI-Einheit angegeben ist, z. B. \"mg\"; oder wenn sowohl die Gesamtmenge als auch die Dosismenge des Wirkstoffes einer Infusionslösung angegeben werden müssen.",
+        "adl14_code": "at0176"
+    },
+    "id179": {
+        "text": "Dosisbeschreibung",
+        "description": "Textbeschreibung der Dosis.",
+        "comment": "Zum Beispiel: \"Salbe auf die betroffene Stelle auftragen, bis sie glänzt\". Dieses Element soll den Entwicklern ermöglichen, die Strukturen zum Erhöhen / Verringern von Dosierungen zu verwenden, ohne die Dosierungen notwendigerweise auf strukturierte Weise spezifizieren zu müssen.",
+        "adl14_code": "at0178"
+    },
+    "at9000": {
+        "text": "* Flow rate, volume (en)",
+        "description": "* Flow rate, volume (en)",
+        "adl14_code": "at9000"
+    }
+}

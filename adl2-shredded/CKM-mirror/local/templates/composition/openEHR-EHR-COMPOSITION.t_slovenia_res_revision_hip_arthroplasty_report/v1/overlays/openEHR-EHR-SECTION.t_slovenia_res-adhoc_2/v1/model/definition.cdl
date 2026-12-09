@@ -1,0 +1,7 @@
+	SECTION[id1.1] matches {
+		items matches {
+			use_archetype ACTION[id0.9003, openEHR-EHR-ACTION.t_slovenia_res-informed_consent.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9004, openEHR-EHR-SECTION.t_slovenia_res-adhoc_4.v1] occurrences matches {0..1} 
+		}
+	}
+

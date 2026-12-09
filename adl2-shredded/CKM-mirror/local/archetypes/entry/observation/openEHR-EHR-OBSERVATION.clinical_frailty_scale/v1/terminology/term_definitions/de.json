@@ -1,0 +1,69 @@
+{
+    "id1": {
+        "text": "Klinische Frailty-Skala (CFS)",
+        "description": "Eine Bewertungsskala, die zum Screening auf Fragilität und zur allgemeinen Schichtung von Fitness- und Fragilitätsgraden bei einem älteren Erwachsenen verwendet wird.",
+        "comment": "Bekannt auch unter der Bezeichnung Rockwood Klinische Frailty Skala",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beliebige zeitliche Ereignisse",
+        "description": "Standardwert, ein undefinierter/s Zeitpunkt oder Intervallereignis, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Beurteilung",
+        "description": "Beurteilung der Gebrechlichkeitsstufe.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Sehr fit",
+        "description": "Personen in dieser Kategorie sind robust, aktiv, voller Energie und motiviert. Diese Menschen trainieren üblicherweise regelmäßig. Sie sind mit die fittesten innerhalb ihrer Altersgruppe.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Durchschnittlich aktiv",
+        "description": "Personen in dieser Kategorie zeigen keine aktiven Krankheitssymptome, sind aber nicht so fit wie Personen in Kategorie 1. Sie sind durchschnittlich aktiv oder zeitweilig sehr aktiv, z.B. saisonal.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Gut zurechtkommend",
+        "description": "Die Krankheitssymptome dieser Personengruppe sind gut kontrolliert, aber außer Gehen im Rahmen von Alltagsaktivitäten bewegen sie sich nicht regelmäßig.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Vulnerabel",
+        "description": "Auch wenn sie nicht auf externe Hilfen im Alltag angewiesen sind, sind Personen in dieser Kategorie aufgrund ihrer Krankheitssymptome oft in ihren Aktivitäten eingeschränkt. Häufig klagen sie über Tagesmüdigkeit und/oder berichten, dass Alltagsaktivitäten mehr Zeit benötigen.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Geringgradig frail",
+        "description": "Personen in dieser Kategorie sind offensichtlich in ihren Aktivitäten verlangsamt und benötigen Hilfe bei anspruchsvollen Alltagsaktivitäten, wie finanziellen Angelegenheiten, Transport, schwerer Hausarbeit und im Umgang mit Medikamenten. Geringgradige Frailty beeinträchtigt das selbständige Einkaufen, Spazierengehen sowie die Essenszubereitung und Haushaltstätigkeiten.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Mittelgradig frail",
+        "description": "Personen in dieser Kategorie benötigen Hilfe bei allen außerhäuslichen Tätigkeiten und bei der Haushaltsführung. Im Haus haben sie oft Schwierigkeiten mit Treppen, benötigen Hilfe beim Baden/Duschen und eventuell Anleitung oder minimale Unterstützung beim Ankleiden.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Ausgeprägt frail",
+        "description": "Personen in dieser Kategorie sind aufgrund körperlicher oder kognitiver Einschränkungen bei der Körperpflege komplett auf externe Hilfe angewiesen. Dennoch sind sie gesundheitlich stabil. Die Wahrscheinlichkeit, dass sie innerhalb der nächsten 6 Monate sterben, ist gering.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Extrem frail",
+        "description": "Komplett von Unterstützung abhängig und sich ihrem Lebensende nähernd. Oft erholen sich Personen in dieser Kategorie auch von leichten Erkrankungen nicht.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Terminal erkrankt",
+        "description": "Personen in dieser Kategorie haben eine kleine Lebenserwartung. Die Kategorie bezieht sich auf Personen, die anderweitig keine Zeichen von Frailty aufweisen.",
+        "adl14_code": "at0013"
+    },
+    "id16": {
+        "text": "Erweiterungen",
+        "description": "Zusätzliche Informationen, die zur Erfassung lokaler Inhalte oder zur Anpassung an andere Referenzmodelle/Formalismen erforderlich sind.",
+        "comment": "Zum Beispiel: Lokale Informationsanforderungen oder zusätzliche Metadaten, um Verknüpfungen mit FHIR herzustellen.",
+        "adl14_code": "at0015"
+    }
+}

@@ -1,0 +1,104 @@
+{
+    "id1": {
+        "text": "FNCLCC grading system",
+        "description": "The histological grading of soft tissue sarcoma using the FNCLCC grading system.",
+        "comment": "FNCLCC - Fédération Nationale des Centres de Lutte Contre le Cancer.",
+        "adl14_code": "at0000"
+    },
+    "id6": {
+        "text": "Tumour differentiation",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Mitotic count",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Tumour necrosis",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Sarcoma closely resembling normal adult mesenchymal tissue (e.g., low-grade liposarcoma).",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Sarcomas for which histological typing is certain (e.g., myxoid/round cell liposarcoma).",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Embryonal and undifferentiated sarcomas, sarcomas of doubtful type, synovial sarcomas, soft tissue osteosarcoma, Ewing sarcoma/primitive neuroectodermal tumor (PNET) of soft tissue.",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "0-9 mitoses per 1,7 mm2",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "10-19 mitoses per 1.7 mm2",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "≥20 mitoses per 1.7 mm2",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "No necrosis",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "<50% tumor necrosis",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "≥50% tumor necrosis",
+        "description": "",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Histological grade",
+        "description": "Assessment of histological grade based on the total score in the FNCLCC grading system.",
+        "comment": "In clinical practice for soft tissue sarcomas, the 'Histological grade' result from this archetype is commonly reused to populate the 'Histopathological grade (G)' data element within the CLUSTER.tnm and CLUSTER.tnm-pathological archetypes. In that situation, this grading may be recorded within this archetype and also copied to the TNM archetypes.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Grade 1",
+        "description": "Total score 2 or 3.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Grade 2",
+        "description": "Total score 4 or 5.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Grade 3",
+        "description": "Total score 6, 7 or 8.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Total score",
+        "description": "The total sum of each component parameter for the FNCLCC grading system.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "GX",
+        "description": "Grade cannot be assessed.",
+        "adl14_code": "at0022"
+    },
+    "ac9000": {
+        "text": "Histological grade (synthesised)",
+        "description": "Assessment of histological grade based on the total score in the FNCLCC grading system. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

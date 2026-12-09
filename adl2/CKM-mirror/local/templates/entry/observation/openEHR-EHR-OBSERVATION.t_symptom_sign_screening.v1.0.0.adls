@@ -1,0 +1,73 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=dcae10b9-634e-4fa7-b695-1995af5c89dd; build_uid=abca21d3-cc51-4e81-aada-e302d958a4a2)
+	openEHR-EHR-OBSERVATION.t_symptom_sign_screening.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"unmanaged">
+	original_author = <
+		["name"] = <"????">
+		["date"] = <"2020-03-24">
+	>
+	conversion_details = <
+		["source"] = <"OET template d7287e5e-1d11-4154-af53-3cdc3ca6e447 (Symptom/sign screening)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"openEHR Foundation">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"org.openehr">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"Symptom/sign screening">
+			use = <"See purpose">
+		>
+	>
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0034]/value matches {
+			DV_CODED_TEXT[at9002.1] matches {
+				defining_code matches {[at0.9000]}
+			}
+		}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0028] occurrences matches {0} 
+			ELEMENT[at0029] occurrences matches {0} 
+			ELEMENT[at0036] occurrences matches {0} 
+			CLUSTER[at0022] occurrences matches {0..1} 
+			CLUSTER[at0022.1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Symptom/sign screening">
+				description = <"Series of questions and associated answers used to screen for symptoms or signs.">
+			>
+			["at0022.1"] = <
+				text = <"Other symptom/sign">
+				description = <"Details about a specific symptom or sign or grouping of symptoms or signs relatevant for the screening purpose.">
+			>
+			["at0.9000"] = <
+				text = <"Suspected disease caused by severe acute respiratory coronavirus 2 (situation)">
+				description = <"Suspected disease caused by severe acute respiratory coronavirus 2 (situation)">
+			>
+		>
+	>
+	term_bindings = <
+		["snomed"] = <
+			["at0.9000"] = <http://snomed.info/id/840544004>
+		>
+	>
+

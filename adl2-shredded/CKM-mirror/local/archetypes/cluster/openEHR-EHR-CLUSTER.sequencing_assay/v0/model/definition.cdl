@@ -1,0 +1,83 @@
+	CLUSTER[id1] occurrences matches {0..*} matches {
+		items cardinality matches {1..*; unordered} matches {
+			ELEMENT[id2] occurrences matches {1} matches {
+				value matches {
+					DV_TEXT[id9002] 
+				}
+			}
+			allow_archetype CLUSTER[id37] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+			allow_archetype CLUSTER[id40] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.knowledge_base_reference(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+			allow_archetype CLUSTER[id39] occurrences matches {0..1} matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.reference_sequence(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+			ELEMENT[id3] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9003] 
+				}
+			}
+			ELEMENT[id4] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9004] 
+					DV_CODED_TEXT[id9005] matches {
+						defining_code matches {[ac9000]}
+					}
+				}
+			}
+			CLUSTER[id7] matches {
+				items cardinality matches {1..*; unordered} matches {
+					ELEMENT[id8] occurrences matches {1} matches {
+						value matches {
+							DV_CODED_TEXT[id9006] 
+						}
+					}
+					allow_archetype CLUSTER[id26] matches {
+						include
+							archetype_id/value matches {/openEHR-EHR-CLUSTER\.reference_sequence(-[a-zA-Z0-9_]+)*\.v1\..*/}
+					}
+				}
+			}
+			CLUSTER[id31] matches {
+				items cardinality matches {1..*; unordered} matches {
+					ELEMENT[id32] occurrences matches {1} matches {
+						value matches {
+							DV_TEXT[id9007] 
+							DV_CODED_TEXT[id9008] matches {
+								defining_code matches {[ac9001]}
+							}
+						}
+					}
+					ELEMENT[id33] occurrences matches {0..1} matches {
+						value matches {
+							DV_COUNT[id9009] 
+						}
+					}
+					ELEMENT[id34] occurrences matches {0..1} matches {
+						value matches {
+							DV_COUNT[id9010] 
+						}
+					}
+					allow_archetype CLUSTER[id36] matches {
+						include
+							archetype_id/value matches {/openEHR-EHR-CLUSTER\.reference_sequence(-[a-zA-Z0-9_]+)*\.v1\..*/}
+					}
+				}
+			}
+			allow_archetype CLUSTER[id27] matches {
+				include
+					archetype_id/value matches {/.*/}
+			}
+			ELEMENT[id38] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9011] 
+				}
+			}
+		}
+	}
+

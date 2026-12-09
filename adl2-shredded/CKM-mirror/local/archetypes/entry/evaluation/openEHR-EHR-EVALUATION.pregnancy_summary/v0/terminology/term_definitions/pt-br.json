@@ -1,0 +1,456 @@
+{
+    "id1": {
+        "text": "*Pregnancy summary(en)",
+        "description": "*Overview or summary record of a pregnancy and outcome, including the antenatal period, labour, birth and the immediate postnatal period. (en)",
+        "adl14_code": "at0000"
+    },
+    "id8": {
+        "text": "*Number of fetuses (en)",
+        "description": "*Quantidade de fetos identificados no útero.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "*Onset of labour(en)",
+        "description": "*Maneira em que o trabalho de parto começou.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Espontâneo",
+        "description": "Início sem intervenção.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Induzido",
+        "description": "Início através da indução.",
+        "adl14_code": "at0010"
+    },
+    "id17": {
+        "text": "*Total duration of labor(en)",
+        "description": "*Duração total dos três estágios do trabalho de parto.",
+        "adl14_code": "at0016"
+    },
+    "id23": {
+        "text": "*Augmentation method(en)",
+        "description": "*Condução do trabalho de parto.",
+        "comment": "Codificação do \"Condução do trabalho de parto\" com uma terminologia é desejável, sempre que possível.",
+        "adl14_code": "at0022"
+    },
+    "id29": {
+        "text": "*Per infant (en)",
+        "description": "*Information about a single fetus or newborn infant. (en)",
+        "comment": "*These data elements may be used to record details about live births or stillborn infants. (en)",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "*Date/time of delivery (en)",
+        "description": "*Date and time of delivery for the infant. (en)",
+        "comment": "*This data element may be used to populate the newborn's health record using the 'Date of birth' data element within the EVALUATION.birth_details archetype. (en)",
+        "adl14_code": "at0029"
+    },
+    "id37": {
+        "text": "*Label/name (en)",
+        "description": "*Identification of the infant. (en)",
+        "comment": "*Identification might be by the name of the neonate or a label given to a non-viable fetus. (en)",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "*Assigned sex (en)",
+        "description": "*Sex of the infant  by direct observation of external genitalia. (en)",
+        "comment": "*Coding with a terminology is preferred, where possible. For example: Male; female; intersex; indeterminate. Indeterminate is to be used in the situation where the infant has ambiguous external genitalia. This data element may be used to populate the newborn health record using the 'Sex assigned at birth' data element within the EVALUATION.gender archetype. (en)",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "*Birthweight (en)",
+        "description": "*Weight of the infant at delivery. (en)",
+        "comment": "*This data element may be used to populate the newborn health record using both the 'Weight' data element and 'Birth' EVENT within the OBSERVATION.body_weight archetype. (en)",
+        "adl14_code": "at0038"
+    },
+    "id46": {
+        "text": "*Presenting part(en)",
+        "description": "*Presenting part of the infant at delivery. (en)",
+        "comment": "*The clinical context for recording this data element is only presentation at delivery, not at any other phase of labour. (en)",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "Vértice",
+        "description": "*The vertex was the presenting part. (en)",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Nádegas",
+        "description": "*The breech was the presenting part. (en)",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Face",
+        "description": "*The face was the presenting part. (en)",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Testa",
+        "description": "*The brow was the presenting part. (en)",
+        "adl14_code": "at0049"
+    },
+    "id62": {
+        "text": "*Newborn complication (en)",
+        "description": "*Details about any complications affecting the newborn. (en)",
+        "comment": "*Newborn complications recorded within this maternal 'Pregnancy summary' archetype may be used to populate EVALUATION.problem_diagnosis or ACTION.procedure archetypes to initiate a Problem list, or similar, within a newborn health record. (en)",
+        "adl14_code": "at0061"
+    },
+    "id63": {
+        "text": "*Complication(en)",
+        "description": "*Identificação da complicação após o nascimento .",
+        "comment": "Codificação das \"complicação\" com uma terminologia é desejável , sempre que possível . Por exemplo, hipoglicemia neonatal ou hipotermia .",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "*Date/time of onset (en)",
+        "description": "*Data/Hora do início da complicação.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "Descrição",
+        "description": "Descrição narrativa da complicação.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "*Maternal complication(en)",
+        "description": "*Detalhes sobre complicações na gravidez ou complicações no parto que afetam a mãe.",
+        "comment": "*Maternal complications recorded within this maternal 'Pregnancy summary' archetype may be used to populate EVALUATION.problem_diagnosis or ACTION.procedure archetypes as part of a maternal Problem list, or similar. Alternatively these complications may be derived from relevant entries previously documented in the maternal health record using EVALUATION.problem_diagnosis or ACTION.procedure archetypes. (en)",
+        "adl14_code": "at0065"
+    },
+    "id67": {
+        "text": "Complicação",
+        "description": "Identificação da complicação.",
+        "comment": "A codificação de \"complicação\" com uma terminologia é desejável , sempre que possível . Por exemplo, hemorragia pós-parto ou pré -eclampsia.",
+        "adl14_code": "at0066"
+    },
+    "id68": {
+        "text": "*Date/Time of onset(en)",
+        "description": "*Data de início da complicação, como avaliada por um clínico.",
+        "comment": "Se apenas uma data parcial estiver disponível, isto é aceitável.",
+        "adl14_code": "at0067"
+    },
+    "id69": {
+        "text": "Descrição",
+        "description": "Descrição narrativa da complicação materna.",
+        "adl14_code": "at0068"
+    },
+    "id83": {
+        "text": "*Last updated(en)",
+        "description": "*The date/time the pregnancy summary was last updated. (en)",
+        "adl14_code": "at0082"
+    },
+    "id84": {
+        "text": "*Pregnancy synopsis(en)",
+        "description": "*Narrative description about the entire pregnancy, labour and delivery, including complications. (en)",
+        "comment": "*This data element may be used to populate the 'Pregnancy/birth synopsis' data element within the EVALUATION.birth_details archetype in an infant health record. (en)",
+        "adl14_code": "at0083"
+    },
+    "id95": {
+        "text": "*Early pregnancy outcome (en)",
+        "description": "*Outcome of the pregnancy as a whole. (en)",
+        "comment": "*This data element is only used to record the outcome of a pregnancy, before it is useful to record an outcome on a per fetus basis. For example: a 'miscarriage' or a 'missed abortion'. Coding of the 'Early pregnancy outcome' with an external terminology is recommended. If it is necessary to record outcome information per infant or fetus use the 'Infant outcome' data element instead.  This data element is redundant if 'Infant outcome' has been recorded.  (en)",
+        "adl14_code": "at0094"
+    },
+    "id97": {
+        "text": "*Induction method(en)",
+        "description": "*Método de indução do trabalho de parto.",
+        "comment": "A codificação do \"método de indução\" com uma terminologia é desejável , sempre que possível .",
+        "adl14_code": "at0096"
+    },
+    "id98": {
+        "text": "*Reason for induction(en)",
+        "description": "*Motivo para a indução do parto.",
+        "adl14_code": "at0097"
+    },
+    "id105": {
+        "text": "*Assisted reproduction?(en)",
+        "description": "*A gravidez foi resultado do uso de tecnologia de reprodução assistida?",
+        "comment": "Verdade, se para alcançar a gravidez foi necessário reprodução assistida.",
+        "adl14_code": "at0104"
+    },
+    "id106": {
+        "text": "*Assisted reproduction type(en)",
+        "description": "*Tipo de tecnologia de reprodução assistida utilizada para conseguir a gravidez.",
+        "comment": "Codificação com uma terminologia é preferível, quando possível.",
+        "adl14_code": "at0105"
+    },
+    "at106": {
+        "text": "Pé",
+        "description": "*A foot was the presenting part. (en)",
+        "adl14_code": "at0106"
+    },
+    "at107": {
+        "text": "Braço",
+        "description": "*An arm was the presenting part. (en)",
+        "adl14_code": "at0107"
+    },
+    "id110": {
+        "text": "Alimentação",
+        "description": "*Narrative description about feeding of the infant. (en)",
+        "adl14_code": "at0109"
+    },
+    "at112": {
+        "text": "Não há trabalho de parto",
+        "description": "Trabalho de parto não iniciado.",
+        "adl14_code": "at0112"
+    },
+    "at113": {
+        "text": "Masculino",
+        "description": "Aparencia do recém-nascido parece fisicamente masculina.",
+        "adl14_code": "at0113"
+    },
+    "at114": {
+        "text": "Feminina",
+        "description": "Aparência do recém-nascido parece fisicamente feminina.",
+        "adl14_code": "at0114"
+    },
+    "at115": {
+        "text": "Indeterminada",
+        "description": "Não possível ainda determinar o sexo do recém-nascido a partir da observação das características físicas.",
+        "adl14_code": "at0115"
+    },
+    "id119": {
+        "text": "Períneo",
+        "description": "*Coded or narrative description about the condition of the perineum after birth, including injuries and repairs. (en)",
+        "adl14_code": "at0118"
+    },
+    "id120": {
+        "text": "*Estimated blood loss (en)",
+        "description": "*Estimation of total maternal blood loss during birth and immediately postpartum. (en)",
+        "adl14_code": "at0119"
+    },
+    "at133": {
+        "text": "Ombro",
+        "description": "*A shoulder was the presenting part. (en)",
+        "adl14_code": "at0133"
+    },
+    "id147": {
+        "text": "*Pregnancy label (en)",
+        "description": "*An informal identifier assigned to the pregnancy, used to distinguish it from other pregnancies. (en)",
+        "comment": "*For example: '1', 'Triplet', or 'Sam'.\" (en)",
+        "adl14_code": "at0146"
+    },
+    "id150": {
+        "text": "*Position (en)",
+        "description": "*Position of the infant at delivery. (en)",
+        "adl14_code": "at0149"
+    },
+    "at150": {
+        "text": "*Left occiput anterior/transverse (en)",
+        "description": "*The baby's back was toward the left side of the uterus at onset of labour. (en)",
+        "adl14_code": "at0150"
+    },
+    "at151": {
+        "text": "*Right occiput anterior/transverse (en)",
+        "description": "*The baby's back was toward the right side of the uterus at onset of labour. (en)",
+        "adl14_code": "at0151"
+    },
+    "at152": {
+        "text": "*Unknown (en)",
+        "description": "*It is not known which side the baby's back was positioned by onset of labour. (en)",
+        "adl14_code": "at0152"
+    },
+    "at153": {
+        "text": "*First degree vaginal tear (en)",
+        "description": "*Involve just the skin of the vaginal opening and perineum. (en)",
+        "adl14_code": "at0153"
+    },
+    "at154": {
+        "text": "*Second degree vaginal tear (en)",
+        "description": "*Involve the skin and muscle of the perineum and might extend deep into the vagina. (en)",
+        "adl14_code": "at0154"
+    },
+    "at155": {
+        "text": "*Third degree vaginal tear (en)",
+        "description": "*Tear in the vaginal tissue, perineal skin, and perineal muscles that extends into the anal sphincter. (en)",
+        "adl14_code": "at0155"
+    },
+    "at156": {
+        "text": "*Fourth degree vaginal tear (en)",
+        "description": "*Extend through the anal sphincter and into the mucous membrane that lines the rectum. (en)",
+        "adl14_code": "at0156"
+    },
+    "id158": {
+        "text": "*Episiotomy (en)",
+        "description": "*Was an episiotomy performed? (en)",
+        "adl14_code": "at0157"
+    },
+    "id159": {
+        "text": "*Pregnancy confirmed (en)",
+        "description": "*Confirmation of the pregnancy. (en)",
+        "comment": "*Confirmation may be documented either by date, boolean selection or a link to a confirmatory test result within the health record. This data element may be used to trigger a 'Current' 'Pregnancy status' within the EVALUATION.pregnancy_status archetype. (en)",
+        "adl14_code": "at0158"
+    },
+    "id160": {
+        "text": "*Pregnancy duration (en)",
+        "description": "*The gestation when the pregnancy has ended. (en)",
+        "comment": "*Also known as 'Gestation at birth' for pregnancies resulting in viable outcomes. (en)",
+        "adl14_code": "at0159"
+    },
+    "id161": {
+        "text": "*Birth detail (en)",
+        "description": "*A subset of persistent or summary information about the pregnancy and birth of an infant, selected for utility of use within both the maternal and infant health records. (en)",
+        "adl14_code": "at0160"
+    },
+    "id162": {
+        "text": "*Additional details (en)",
+        "description": "*Structured details about additional information related to the pregnancy summary. (en)",
+        "comment": "*For example: findings from examination of the placenta. (en)",
+        "adl14_code": "at0161"
+    },
+    "id164": {
+        "text": "*Infant outcome (en)",
+        "description": "*Outcome of the pregnancy for the identified infant or fetus. (en)",
+        "comment": "*This data element is only used to record the outcome of a pregnancy for a single infant or fetus. For example: 'Live birth'; or 'Stillbirth'. Coding of the 'Infant outcome' with an external terminology is recommended.  If it is necessary to record outcome information for the pregnancy as a whole use the 'Early pregnancy outcome' data element instead. This data element is redundant if 'Early pregnancy outcome' has been recorded. (en)",
+        "adl14_code": "at0163"
+    },
+    "id165": {
+        "text": "*Extension (en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms. (en)",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR.  (en)",
+        "adl14_code": "at0164"
+    },
+    "id166": {
+        "text": "*Neonatal outcome (en)",
+        "description": "*Description of the outcome at the end of the neonatal period per newborn infant. (en)",
+        "adl14_code": "at0165"
+    },
+    "id167": {
+        "text": "*Age at neonatal death (en)",
+        "description": "*The age of the infant if they died during the neonatal  period. (en)",
+        "adl14_code": "at0166"
+    },
+    "id168": {
+        "text": "*Date/time of neonatal death (en)",
+        "description": "",
+        "adl14_code": "at0167"
+    },
+    "at168": {
+        "text": "*Live (en)",
+        "description": "*The infant survived the neonatal period. (en)",
+        "adl14_code": "at0168"
+    },
+    "at169": {
+        "text": "*Deceased (en)",
+        "description": "*The infant did not survive the neonatal period. (en)",
+        "adl14_code": "at0169"
+    },
+    "id171": {
+        "text": "*Neonatal summary (en)",
+        "description": "*Narrative description about issues, concerns about the infant or events occurring during the neonatal period. (en)",
+        "adl14_code": "at0170"
+    },
+    "id173": {
+        "text": "*Structured place of outcome (en)",
+        "description": "*Structured details about the  location where the pregnancy was delivered or an alternative outcome of the pregnancy was treated or managed. (en)",
+        "comment": "*For example: this data element will be renamed to 'Place of delivery' for a pregnancy that ends in the delivery of one or more newborns. (en)",
+        "adl14_code": "at0172"
+    },
+    "id174": {
+        "text": "*Place category (en)",
+        "description": "*Category of the place where the pregnancy was delivered or an alternative outcome of the pregnancy was treated or managed. (en)",
+        "comment": "*It is strongly recommended that 'Place category' be coded with an external terminology. For example: hospital; birthing clinic; or home. (en)",
+        "adl14_code": "at0173"
+    },
+    "id175": {
+        "text": "*Pregnancy end date (en)",
+        "description": "*The date and/or time marking the end of the pregnancy. (en)",
+        "comment": "*This data element may be renamed in a template, depending on the pregnancy outcome. For example: date of delivery for a live birth or stillbirth; date of miscarriage; or date of termination. (en)",
+        "adl14_code": "at0174"
+    },
+    "id176": {
+        "text": "*Place of outcome (en)",
+        "description": "*Simple details about the  location where the pregnancy was delivered or an alternative outcome of the pregnancy was treated or managed. (en)",
+        "comment": "*For example: the name of the hospital or clinic. (en)",
+        "adl14_code": "at0175"
+    },
+    "at176": {
+        "text": "*Intersex (en)",
+        "description": "",
+        "adl14_code": "at0176"
+    },
+    "at177": {
+        "text": "*Unknown (en)",
+        "description": "",
+        "adl14_code": "at0177"
+    },
+    "id179": {
+        "text": "*Multiple pregnancy? (en)",
+        "description": "*Assertion about whether the pregnancy is cateogrised as 'multiple pregnancy'. (en)",
+        "comment": "*This categorial data element is commonly required within registries or used in risk assessment, rather than recording the actual 'Number of fetuses'. (en)",
+        "adl14_code": "at0178"
+    },
+    "at179": {
+        "text": "*Present (en)",
+        "description": "*The pregnancy has more than one fetus. (en)",
+        "adl14_code": "at0179"
+    },
+    "at180": {
+        "text": "*Absent (en)",
+        "description": "*The pregnancy has only one fetus. (en)",
+        "adl14_code": "at0180"
+    },
+    "id182": {
+        "text": "*Pregnancy status (en)",
+        "description": "*Statement about the current status of a single pregnancy. (en)",
+        "comment": "*For example: pre-pregnant, such as intending to get pregnant, not taking contraception, actively undertaking IVF treatment; pregnant; post-partum.\r\nThis status could be designated as 'pre-pregnant' to initiate care pathways for a woman actively attempting to conceive, to ensure that clinical management carefully avoids treatment that could harm a mother or fetus in an unrecognised pregnancy.\r\n (en)",
+        "adl14_code": "at0181"
+    },
+    "id183": {
+        "text": "*Comment (en)",
+        "description": "*Additional narrative about the infant, not captured in other fields. (en)",
+        "adl14_code": "at0182"
+    },
+    "id184": {
+        "text": "*Comment (en)",
+        "description": "*Additional narrative about the pregnancy, not captured in other fields. (en)",
+        "adl14_code": "at0183"
+    },
+    "ac9000": {
+        "text": "*Multiple pregnancy? (en) (synthesised)",
+        "description": "*Assertion about whether the pregnancy is cateogrised as 'multiple pregnancy'. (en) (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "*Onset of labour(en) (synthesised)",
+        "description": "*Maneira em que o trabalho de parto começou. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Períneo (synthesised)",
+        "description": "*Coded or narrative description about the condition of the perineum after birth, including injuries and repairs. (en) (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "at9003": {
+        "text": "* Volume (en)",
+        "description": "* Volume (en)",
+        "adl14_code": "at9003"
+    },
+    "ac9004": {
+        "text": "*Assigned sex (en) (synthesised)",
+        "description": "*Sex of the infant  by direct observation of external genitalia. (en) (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "*Presenting part(en) (synthesised)",
+        "description": "*Presenting part of the infant at delivery. (en) (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "*Position (en) (synthesised)",
+        "description": "*Position of the infant at delivery. (en) (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "at9007": {
+        "text": "* Mass (en)",
+        "description": "* Mass (en)",
+        "adl14_code": "at9007"
+    },
+    "ac9008": {
+        "text": "*Neonatal outcome (en) (synthesised)",
+        "description": "*Description of the outcome at the end of the neonatal period per newborn infant. (en) (synthesised)",
+        "adl14_code": "ac9008"
+    }
+}

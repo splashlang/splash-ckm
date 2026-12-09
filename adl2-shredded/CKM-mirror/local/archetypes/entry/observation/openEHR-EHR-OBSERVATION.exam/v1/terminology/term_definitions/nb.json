@@ -1,0 +1,56 @@
+{
+    "id1": {
+        "text": "Funn ved fysisk undersøkelse",
+        "description": "Funn ved fysisk undersøkelse av en helsetjenestemottaker.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i en template eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse av funn ved en klinisk undersøkelse av et individ.",
+        "comment": "Kan anvendes til å registrere en tekstlig sammenfatning av en komplett klinisk undersøkelse eller nøkkelfunn ved den kliniske undersøkelsen, som vil bli understøttet av strukturerte data. Dette dataelementet kan brukes for å fange opp \"legacy data\" som ikke er tilgjengelig i et strukturert format. Detaljer om spesifikt strukturert funn inkluderes ved å bruke CLUSTER-arketyper i \"Examination Detail\" SLOT.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Undersøkelsesdetaljer",
+        "description": "Strukturerte detaljer fra den kliniske undersøkelsen.",
+        "comment": "Detaljerte kliniske funn vil bli registrert som CLUSTER-arketyper som kan nøstes i dette SLOT'et for å representere den fraktale tilnærmingen som brukes i kliniske undersøkelser og dermed tillater variasjoner i klinikerens behov for dokumentasjon. For eksempel kan CLUSTER.palpation_of_uterus, CLUSTER.palpation_of_cervix, CLUSTER.palpation_of_fetus, settes inn i dette elementet eller i hverandre, for å representere de spesifikke kravene en kliniker som arbeider innenfor obstetrikken har. Innhold, prioritet og detaljeringsnivå til CLUSTER-arketypene vil variere med klinisk kontekst, og klinikerens bakgrunn og spesialitet.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Fortolkning",
+        "description": "Enkelt ord, setning, frase eller kort beskrivelse som representerer den kliniske betydning og viktigheten av funnene ved den kliniske undersøkelsen.",
+        "comment": "Koding med terminologi foretrekkes når mulig. For eksempel \"normal undersøkelse\" eller \"tympanisk membran perforasjon\".",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Konfunderende faktorer",
+        "description": "Kommentar til og registrering av faktorer som kan ha betydning for funn ved den kliniske undersøkelsen.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Detaljer om medisinsk utstyr",
+        "description": "Detaljer vedrørende medisinsk utstyr benyttet ved den kliniske undersøkelsen.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Kommentar",
+        "description": "Tekstlig beskrivelse av de fysiske funn som ikke dekkes av andre felt.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som er nødvendig for å registrere lokalt innhold/kontekst, eller for å sammenstille med andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Stilling",
+        "description": "Individets kroppsstilling under undersøkelsen.",
+        "adl14_code": "at0013"
+    }
+}

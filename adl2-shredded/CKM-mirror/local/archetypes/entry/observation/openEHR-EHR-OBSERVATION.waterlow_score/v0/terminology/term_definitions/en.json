@@ -1,0 +1,502 @@
+{
+    "id1": {
+        "text": "Waterlow score",
+        "description": "The Waterlow Score, Pressure Ulcer Risk Assessment Tool.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any point in time event",
+        "description": "Unspecified point in time event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Build/weight for height",
+        "description": "Risk conferred by the subject's build, based on a BMI calculation.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Continence",
+        "description": "Risk conferred by the subject's degree of continence.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Mobility",
+        "description": "Risk conferred by the mobility level of the subject.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Sex",
+        "description": "Risk conferred by the sex of the subject.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Age group",
+        "description": "Risk conferred by the age range of the subject.",
+        "adl14_code": "at0009"
+    },
+    "id15": {
+        "text": "Waterlow score",
+        "description": "The total summed score of all recorded individual risks.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Overall risk grade",
+        "description": "Overall Waterlow Score.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "10+ At risk",
+        "description": "The subject is at risk of developing a pressure ulcer.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "15+ High risk",
+        "description": "The subject is at high risk of developing a pressure ulcer.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "20+ Very high risk",
+        "description": "The subject is at very high risk of developing a pressure ulcer.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Comment",
+        "description": "Additional narrative comment about the Score.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Average",
+        "description": "The subject's build is average : BMI 20-24.9 .",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Above average",
+        "description": "The subject's build is above average : BMI 25-29.9 .",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Obese",
+        "description": "The subject is obese : BMI over 30 .",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Below average",
+        "description": "The subject's build is below average : BMI below 20 .",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Complete / catheterised",
+        "description": "The subject is completely continent or catheterised.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Urinary incontinence",
+        "description": "The subject is incontinent of urine.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Faecal incontinence",
+        "description": "The subject is incontinent of faeces.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Urinary and faecal incontinence",
+        "description": "The subject is incontinent of urine and faeces.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Male",
+        "description": "The subject is male.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Female",
+        "description": "The subject is female.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "14-49",
+        "description": "The subject is aged between 14-49.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "50-64",
+        "description": "The subject is aged between 50-64.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "65-74",
+        "description": "The subject is aged between 65-74.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "75-80",
+        "description": "The subject is aged between 75-80.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "80+",
+        "description": "The subject is aged over 80.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Fully mobile",
+        "description": "The subject is fully mobile.",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Restless/ fidgety",
+        "description": "The subject is restless and fidgety.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Apathetic",
+        "description": "The subject is apathetic.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Restricted",
+        "description": "The subject's mobility is restricted.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "Bedbound",
+        "description": "The subject is confined to bed e.g by traction.",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Chairbound",
+        "description": "The subject is confined to a chair or wheelchair.",
+        "adl14_code": "at0040"
+    },
+    "id45": {
+        "text": "Appetite",
+        "description": "Risk conferred by the subject's appetite and eating habit.",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "Average",
+        "description": "The subject is eating normally and has a normal appetite.",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "Poor",
+        "description": "The subject is eating poorly or has a poor appetite.",
+        "adl14_code": "at0046"
+    },
+    "id55": {
+        "text": "Weight loss",
+        "description": "Risk conferred by recent weight loss.",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "0.5-5kg",
+        "description": "The subject has recently lost 0.5-5kg in weight.",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "5-10kg (or Amount unsure)",
+        "description": "The subject has recently lost 5-10kg in weight.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "10-15kg",
+        "description": "The subject has recently lost 10-15kg in weight or the amount of weight loss is unknown.",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Over 15kg",
+        "description": "The subject has recently lost  over 15kg in weight.",
+        "adl14_code": "at0058"
+    },
+    "id67": {
+        "text": "Skin type visual risk areas",
+        "description": "Category of risks assessed by skin inspection.",
+        "adl14_code": "at0066"
+    },
+    "id68": {
+        "text": "Medication",
+        "description": "Risk associated with medication.  Each medication can be scored between 0-4 but a total of 4 only can be given by all risks in the Medication category.",
+        "adl14_code": "at0067"
+    },
+    "id69": {
+        "text": "Major surgery or trauma",
+        "description": "Risk associated with major surgery or trauma.",
+        "adl14_code": "at0068"
+    },
+    "id71": {
+        "text": "Tissue malnutrition",
+        "description": "Category of risks conferred by tissue malnutrition.",
+        "adl14_code": "at0070"
+    },
+    "id73": {
+        "text": "Confounding factors",
+        "description": "Issues that may affect interpretation of the score.",
+        "adl14_code": "at0072"
+    },
+    "id74": {
+        "text": "Neurological deficit",
+        "description": "Risk conferred by neurological deficit. Each identified risk can be scored between 4-6 but a maximum of 6 only can be given for the whole neurological deficit category.",
+        "adl14_code": "at0073"
+    },
+    "id107": {
+        "text": "Cytotoxics",
+        "description": "The subject is receiving cytotoxic medication.",
+        "adl14_code": "at0106"
+    },
+    "id108": {
+        "text": "Steroids",
+        "description": "The subject is receiving high-dose or long-term steroid medication.",
+        "adl14_code": "at0107"
+    },
+    "id109": {
+        "text": "Anti-inflammatories",
+        "description": "The subject is receiving anti-inflammatory medication.",
+        "adl14_code": "at0108"
+    },
+    "id115": {
+        "text": "Orthopaedic /spinal",
+        "description": "Risks related to orthopaedic or spinal surgery.",
+        "adl14_code": "at0114"
+    },
+    "id117": {
+        "text": "Healthy",
+        "description": "The skin appears healthy.",
+        "adl14_code": "at0116"
+    },
+    "at116": {
+        "text": "Healthy",
+        "description": "The skin appears healthy.",
+        "adl14_code": "at0116"
+    },
+    "id118": {
+        "text": "Tissue-paper",
+        "description": "The skin has a tissue-paper quality.",
+        "adl14_code": "at0117"
+    },
+    "at117": {
+        "text": "Tissue-paper",
+        "description": "The skin has a tissue-paper quality.",
+        "adl14_code": "at0117"
+    },
+    "id119": {
+        "text": "Dry",
+        "description": "The skin is dry.",
+        "adl14_code": "at0118"
+    },
+    "at118": {
+        "text": "Dry",
+        "description": "The skin is dry.",
+        "adl14_code": "at0118"
+    },
+    "id120": {
+        "text": "Oedematous",
+        "description": "The skin is oedematous.",
+        "adl14_code": "at0119"
+    },
+    "at119": {
+        "text": "Oedematous",
+        "description": "The skin is oedematous.",
+        "adl14_code": "at0119"
+    },
+    "id121": {
+        "text": "Clammy, pyrexia",
+        "description": "The aptient appears clammy or pyrexic.",
+        "adl14_code": "at0120"
+    },
+    "at120": {
+        "text": "Clammy, pyrexia",
+        "description": "The aptient appears clammy or pyrexic.",
+        "adl14_code": "at0120"
+    },
+    "id122": {
+        "text": "Discoloured - Stage 1",
+        "description": "The skin is dicoloured - Pressure sore - Grade 1.",
+        "adl14_code": "at0121"
+    },
+    "at121": {
+        "text": "Discoloured - Stage 1",
+        "description": "The skin is dicoloured - Pressure sore - Grade 1.",
+        "adl14_code": "at0121"
+    },
+    "id123": {
+        "text": "Pressure ulcer - Stage 2-4",
+        "description": "The skin has a frank pressure sore - Stage 2-4.",
+        "adl14_code": "at0122"
+    },
+    "at122": {
+        "text": "Pressure ulcer - Stage 2-4",
+        "description": "The skin has a frank pressure sore - Stage 2-4.",
+        "adl14_code": "at0122"
+    },
+    "id124": {
+        "text": "Terminal cachexia",
+        "description": "The subject is terminally-ill and shows significant weight-loss.",
+        "adl14_code": "at0123"
+    },
+    "at123": {
+        "text": "Terminal cachexia",
+        "description": "The subject is terminally-ill and shows significant weight-loss.",
+        "adl14_code": "at0123"
+    },
+    "id125": {
+        "text": "Single organ failure",
+        "description": "The patent has single organ/system failure e.g. respiratory, cardiac, liver, renal.",
+        "adl14_code": "at0124"
+    },
+    "at124": {
+        "text": "Single organ failure",
+        "description": "The patent has single organ/system failure e.g. respiratory, cardiac, liver, renal.",
+        "adl14_code": "at0124"
+    },
+    "id126": {
+        "text": "Multiple organ failure",
+        "description": "The subject has multiple organ/system failure.",
+        "adl14_code": "at0125"
+    },
+    "at125": {
+        "text": "Multiple organ failure",
+        "description": "The subject has multiple organ/system failure.",
+        "adl14_code": "at0125"
+    },
+    "id127": {
+        "text": "Peripheral vascular disease",
+        "description": "The subject has peripheral vascular disease.",
+        "adl14_code": "at0126"
+    },
+    "at126": {
+        "text": "Peripheral vascular disease",
+        "description": "The subject has peripheral vascular disease.",
+        "adl14_code": "at0126"
+    },
+    "id128": {
+        "text": "Anaemia (Hb < 8 g/dl)",
+        "description": "The subject is significantly anaemic. Hb less than 8 mg/dl.",
+        "adl14_code": "at0127"
+    },
+    "at127": {
+        "text": "Anaemia (Hb < 8 g/dl)",
+        "description": "The subject is significantly anaemic. Hb less than 8 mg/dl.",
+        "adl14_code": "at0127"
+    },
+    "id129": {
+        "text": "Smoking",
+        "description": "The subject is a smoker.",
+        "adl14_code": "at0128"
+    },
+    "at128": {
+        "text": "Smoking",
+        "description": "The subject is a smoker.",
+        "adl14_code": "at0128"
+    },
+    "id130": {
+        "text": "Nutritional risk",
+        "description": "An estimate of nutritional risk based on the MST nutritional score but can make use of another compatible nutritional score.",
+        "adl14_code": "at0129"
+    },
+    "id131": {
+        "text": "Nutritional score",
+        "description": "The nutritional score total, derived from Appetite and Weight loss scores or recorded directly from another compatible nutritional scoring system.",
+        "adl14_code": "at0130"
+    },
+    "at131": {
+        "text": "No recent weight loss",
+        "description": "The subject has not recently lost weight.",
+        "adl14_code": "at0131"
+    },
+    "id134": {
+        "text": "Score version",
+        "description": "The version of the score used, normally recorded as the year.",
+        "adl14_code": "at0133"
+    },
+    "at134": {
+        "text": "Less than 14 years",
+        "description": "The subject is under 14 years old.",
+        "adl14_code": "at0134"
+    },
+    "id136": {
+        "text": "Combined neurological deficit",
+        "description": "An overall estimate of neurological deficit. Should not be used if individual neurological deficit risks are recorded.",
+        "adl14_code": "at0135"
+    },
+    "at136": {
+        "text": "No neurological deficit",
+        "description": "The subject has no overall neurological deficit.",
+        "adl14_code": "at0136"
+    },
+    "at137": {
+        "text": "Mild neurological deficit",
+        "description": "The subject has a mild overall neurological deficit.",
+        "adl14_code": "at0137"
+    },
+    "at138": {
+        "text": "Moderate neurological deficit",
+        "description": "The subject has a moderate overall neurological deficit.",
+        "adl14_code": "at0138"
+    },
+    "at139": {
+        "text": "Severe neurological deficit",
+        "description": "The subject has a severe overall neurological deficit.",
+        "adl14_code": "at0139"
+    },
+    "id141": {
+        "text": "Combined medication risk",
+        "description": "Overall pressure ulcer risk related to medication. Should not be recorded if individual medication risks are used.",
+        "adl14_code": "at0140"
+    },
+    "at141": {
+        "text": "No medication risk",
+        "description": "The subject has no risk related to medication.",
+        "adl14_code": "at0141"
+    },
+    "at142": {
+        "text": "Significant medication risk",
+        "description": "The subject has significant risk related to medication.",
+        "adl14_code": "at0142"
+    },
+    "at143": {
+        "text": "Orthopaedic /spinal surgery",
+        "description": "The subject has undergone orthopaedic or spinal surgery.",
+        "adl14_code": "at0143"
+    },
+    "id145": {
+        "text": "Duration of surgery",
+        "description": "Risks imparted by length of surgery.",
+        "adl14_code": "at0144"
+    },
+    "at145": {
+        "text": "On table > 2 hrs (Past 48 hrs)",
+        "description": "The subject has had surgery within the past 48 hours lasting over 2 hours.",
+        "adl14_code": "at0145"
+    },
+    "at146": {
+        "text": "On table > 6 hrs (Past 48 hrs)",
+        "description": "The subject has had surgery within the past 48 hours lasting over 6 hours.",
+        "adl14_code": "at0146"
+    },
+    "id151": {
+        "text": "Diabetes, MS, CVA",
+        "description": "The subject has diabetes, multiple sclerosis or has had a stroke.",
+        "adl14_code": "at0150"
+    },
+    "id152": {
+        "text": "Motor / sensory deficit",
+        "description": "The subject has a motor or sensory deficit.",
+        "adl14_code": "at0151"
+    },
+    "id153": {
+        "text": "Paraplegia",
+        "description": "The subject has a paraplegia.",
+        "adl14_code": "at0152"
+    },
+    "at153": {
+        "text": "No orthopaedic / spinal surgery",
+        "description": "The subject has no risk related to spinal / orthopaedic surgery.",
+        "adl14_code": "at0153"
+    },
+    "at154": {
+        "text": "On table < 2 hrs or not in past 48 hrs",
+        "description": "The subject has had surgery more than 48 hrs ago or lasting for less than 2 hours.",
+        "adl14_code": "at0154"
+    }
+}

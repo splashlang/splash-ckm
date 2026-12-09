@@ -1,0 +1,238 @@
+	ACTION[id1] matches {
+		ism_transition matches {
+			ISM_TRANSITION[id14] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9009] matches {
+						defining_code matches {[at9000]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9010] matches {
+						defining_code matches {[at13]}
+					}
+				}
+			}
+			ISM_TRANSITION[id20] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9011] matches {
+						defining_code matches {[at9001]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9012] matches {
+						defining_code matches {[at19]}
+					}
+				}
+			}
+			ISM_TRANSITION[id19] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9013] matches {
+						defining_code matches {[at9002]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9014] matches {
+						defining_code matches {[at18]}
+					}
+				}
+			}
+			ISM_TRANSITION[id28] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9015] matches {
+						defining_code matches {[at9003]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9016] matches {
+						defining_code matches {[at27]}
+					}
+				}
+			}
+			ISM_TRANSITION[id15] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9017] matches {
+						defining_code matches {[ac9005]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9018] matches {
+						defining_code matches {[at14]}
+					}
+				}
+			}
+			ISM_TRANSITION[id16] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9019] matches {
+						defining_code matches {[at9004]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9020] matches {
+						defining_code matches {[at15]}
+					}
+				}
+			}
+			ISM_TRANSITION[id22] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9021] matches {
+						defining_code matches {[at9004]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9022] matches {
+						defining_code matches {[at21]}
+					}
+				}
+			}
+			ISM_TRANSITION[id17] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9023] matches {
+						defining_code matches {[at9006]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9024] matches {
+						defining_code matches {[at16]}
+					}
+				}
+			}
+			ISM_TRANSITION[id18] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9025] matches {
+						defining_code matches {[at9006]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9026] matches {
+						defining_code matches {[at17]}
+					}
+				}
+			}
+			ISM_TRANSITION[id23] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9027] matches {
+						defining_code matches {[at9007]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9028] matches {
+						defining_code matches {[at22]}
+					}
+				}
+			}
+		}
+		description matches {
+			ITEM_TREE[id2] matches {
+				items cardinality matches {1..*; unordered} matches {
+					ELEMENT[id3] occurrences matches {1..*} matches {
+						value matches {
+							DV_TEXT[id9029] 
+						}
+					}
+					ELEMENT[id31] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9030] 
+						}
+					}
+					ELEMENT[id32] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9031] 
+						}
+					}
+					ELEMENT[id12] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9032] 
+						}
+					}
+					allow_archetype CLUSTER[id4] matches {
+						include
+							archetype_id/value matches {/openEHR-EHR-CLUSTER\.consent_details(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.procedure_details(-[a-zA-Z0-9_]+)*\.v1\..*/}
+					}
+					ELEMENT[id5] occurrences matches {0..1} matches {
+						value matches {
+							DV_CODED_TEXT[id9033] matches {
+								defining_code matches {[ac9008]}
+							}
+						}
+					}
+					ELEMENT[id8] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9034] 
+						}
+					}
+					ELEMENT[id9] occurrences matches {0..1} matches {
+						value matches {
+							DV_DATE_TIME[id9035] 
+						}
+					}
+					ELEMENT[id10] occurrences matches {0..1} matches {
+						value matches {
+							DV_DATE_TIME[id9036] 
+						}
+					}
+					ELEMENT[id11] matches {
+						value matches {
+							DV_TEXT[id9037] 
+						}
+					}
+					ELEMENT[id13] occurrences matches {0..1} matches {
+						value matches {
+							DV_URI[id9038] 
+						}
+					}
+					ELEMENT[id37] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9039] 
+						}
+					}
+					allow_archetype CLUSTER[id38] matches {
+						include
+							archetype_id/value matches {/openEHR-EHR-CLUSTER\.multimedia\.v0\..*/}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id25] matches {
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[id26] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9040] 
+						}
+					}
+					ELEMENT[id27] occurrences matches {0..1} matches {
+						value matches {
+							DV_DATE_TIME[id9041] 
+						}
+					}
+					allow_archetype CLUSTER[id29] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+					allow_archetype CLUSTER[id30] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+					CLUSTER[id34] matches {
+						items cardinality matches {1..*; unordered} matches {
+							ELEMENT[id33] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9042] 
+								}
+							}
+							ELEMENT[id36] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9043] 
+								}
+							}
+							allow_archetype CLUSTER[id39] matches {
+								include
+									archetype_id/value matches {/.*/}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+

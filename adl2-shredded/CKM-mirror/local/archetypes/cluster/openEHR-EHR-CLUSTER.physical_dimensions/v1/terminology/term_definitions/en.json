@@ -1,0 +1,75 @@
+{
+    "id1": {
+        "text": "Physical dimensions",
+        "description": "The spatial measurements of an anatomical structure, an object or a fluid that is part of, found in or originates from the body of an individual.",
+        "adl14_code": "at0000"
+    },
+    "id47": {
+        "text": "Volume",
+        "description": "The amount of three-dimensional space occupied by a structure/object.",
+        "adl14_code": "at0046"
+    },
+    "id50": {
+        "text": "Length",
+        "description": "The longest dimension of an anatomical structure or object, usually aligned with its primary anatomical or longitudinal axis.",
+        "comment": "This data element has multiple occurrences to allow recording of more than one length.\r\n\r\nIf the orientation of an anatomical structure or object is unclear, each dimension may be recorded using the same data element repeatedly, for example, 'length × length × length'.",
+        "adl14_code": "at0049"
+    },
+    "id51": {
+        "text": "Width",
+        "description": "The dimension perpendicular to the length, measured in the coronal (left-to-right) or transverse (side-to-side) direction — often representing the second longest axis.",
+        "comment": "This data element has multiple occurrences to allow recording of more than one width. For example, the widest and narrowest part of an abnormal mass.",
+        "adl14_code": "at0050"
+    },
+    "id53": {
+        "text": "Diameter",
+        "description": "The length of a straight line passing through the centre of an object from one side to the opposite side, typically measured across its widest part.",
+        "comment": "This data element has multiple occurrences to allow recording of multiple measurements.\r\n\r\nIf the orientation of an anatomical structure or object is unclear, use multiple occurrences of the same data element to record the diameter along two or more axes without a specific orientation. For example, a lesion with diameters recorded as 3 mm × 4 mm indicating measurements along two perpendicular axes without defining which is length or width.",
+        "adl14_code": "at0052"
+    },
+    "id54": {
+        "text": "Depth",
+        "description": "The vertical distance from a neutral base or reference surface to a lower point on an anatomical structure or object.",
+        "comment": "For example: the depth of a wound from the normal surface of the skin.\r\n\r\nThis data element has multiple occurrences to allow recording the deepest and shallowest part of a skin lesion, or the maximum and minimum depth of an internal tumor in soft tissue.",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "Height",
+        "description": "The vertical distance from a neutral base or reference surface to a higher point on an anatomical structure or object.",
+        "comment": "For example: the height of a lesion from the normal surface of the skin; or the height of a specimen from a tabletop.\r\n\r\nThis data element has multiple occurrences to allow recording of more than one height. For example, the maximum and minimum height of a tumor above the skin surface.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Circumference/perimeter",
+        "description": "The linear distance around the outer edge or boundary of an object.",
+        "comment": "For irregular or polygonal shapes, this is referred to as the perimeter. For circular or nearly circular shapes, it is commonly referred to as the circumference.\r\n\r\nThis data element has multiple occurrences to allow recording of multiple measurements. For example, the inner and outer perimeter of a scar or uneven skin change or the inner and outer circumference of a cyst or nodule measured at different locations.",
+        "adl14_code": "at0055"
+    },
+    "id81": {
+        "text": "Radius",
+        "description": "The length of a straight line from the centre of an object to its surface or boundary, typically representing half the diameter.",
+        "comment": "This data element has multiple occurrences to allow recording of multiple measurements. For example, the maximum and minimum radius of a cyst or nodule.",
+        "adl14_code": "at0080"
+    },
+    "id82": {
+        "text": "Area",
+        "description": "The calculated space of a structure/object in two dimensions.",
+        "adl14_code": "at0081"
+    },
+    "id83": {
+        "text": "Thickness",
+        "description": "The distance between two opposite surfaces or boundaries of an anatomical structure or object.",
+        "comment": "For example, the thickness of a tissue layer, organ wall, or biopsy slice. \r\n\r\nThis data element has multiple occurrences to allow recording of multiple measurements. For example, the maximum and minimum thickness of a cyst wall.",
+        "adl14_code": "at0082"
+    },
+    "at9000": {
+        "text": "Length",
+        "description": "Length",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "Area",
+        "description": "Area",
+        "adl14_code": "at9001"
+    }
+}

@@ -1,0 +1,26 @@
+	OBSERVATION[id1.1] matches {
+		/data[id3]/events matches {
+			EVENT[id4] occurrences matches {0..1} matches {
+				data matches {
+					ITEM_TREE[id2] matches {
+						items matches {
+							ELEMENT[id64] occurrences matches {0} 
+						}
+					}
+				}
+				state matches {
+					ITEM_TREE[id30] matches {
+						items matches {
+							ELEMENT[id31] occurrences matches {0} 
+							ELEMENT[id42] occurrences matches {0} 
+							ELEMENT[id66] occurrences matches {0} 
+						}
+					}
+				}
+			}
+		}
+		/protocol[id21]/items matches {
+			ELEMENT[id22] occurrences matches {0} 
+		}
+	}
+

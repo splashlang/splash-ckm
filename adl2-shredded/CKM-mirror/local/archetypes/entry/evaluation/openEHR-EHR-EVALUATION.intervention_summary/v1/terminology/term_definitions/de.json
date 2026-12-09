@@ -1,0 +1,158 @@
+{
+    "id1": {
+        "text": "Interventionszusammenfassung",
+        "description": "Eine Zusammenfassung einer therapeutischen Maßnahme, die der Prävention, Diagnose, Behandlung oder dem Management von Gesundheitszuständen dient, das psychische oder körperliche Wohlbefinden unterstützt oder soziale und umweltbedingte Faktoren adressiert, die die Gesundheitsergebnisse beeinflussen.\r\n",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Name der Intervention",
+        "description": "Der Name der Intervention",
+        "comment": "Zum Beispiel: „Strahlentherapie“, „Kurzintervention zur Raucherentwöhnung“ oder „Appendektomie“. Eine Kodierung mit einer externen Terminologie wird, sofern möglich, bevorzugt.\r\n",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Enddatum",
+        "description": "Das Datum/der Zeitpunkt, an dem die identifizierte Intervention abgeschlossen wurde oder vorzeitig beendet wurde.",
+        "comment": "Zum Beispiel das Datum, an dem die letzte Infusion einer Chemotherapie-Serie verabreicht wurde.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Ergebnis der Durchführung",
+        "description": "Das Ergebnis der Intervention basierend darauf, ob sie wie ursprünglich vorgesehen durchgeführt wurde.\r\n",
+        "comment": "Dieses Element sollte nur verwendet werden, wenn die Intervention abgeschlossen ist. „Wie ursprünglich vorgesehen“, wie in der Beschreibung dieses Elements erwähnt, kann von der unausgesprochenen Absicht eines einzelnen Klinikers, der auf eine akute Situation reagiert, bis hin zu einem formalen, evidenzbasierten klinischen Protokoll oder Behandlungspfad reichen.\r\n",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Grund für das Durchführungsergebnis",
+        "description": "Beschreibung des Grundes für das Durchführungsergebnis.",
+        "comment": "Eine Kodierung mit einer externen Terminologie wird, sofern möglich, bevorzugt.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Therapeutisches Ergebnis",
+        "description": "Das Ergebnis der Intervention basierend auf ihrer therapeutischen Wirksamkeit.\r\n",
+        "comment": "Zum Beispiel: erfolgreich, fehlgeschlagen, nicht eindeutig.\r\nEine Kodierung mit einer externen Terminologie wird, sofern möglich, bevorzugt.\r\n",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Datum der letzten Interaktion",
+        "description": "Datum des zuletzt erfolgten Kontakts zwischen der Person und einem Gesundheitsdienstleister oder einer Einrichtung, klinischer oder nicht-klinischer Art, einschließlich formeller Begegnungen, Beratungen, Außeneinsätze oder anderer Kommunikationsformen.\r\n",
+        "adl14_code": "at0010"
+    },
+    "id17": {
+        "text": "Kommentar",
+        "description": "Narrative Beschreibung der Intervention, die in anderen Feldern nicht erfasst ist.\r\n",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen, die erforderlich sind, um das Modell mit lokalem Inhalt zu erweitern oder es mit anderen Referenzmodellen oder Formalismen in Einklang zu bringen.\r\n",
+        "comment": "Zum Beispiel: lokale Informationsanforderungen oder zusätzliche Metadaten zur Angleichung an FHIR.\r\n",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Zuletzt aktualisiert",
+        "description": "Das Datum, an dem diese Interventionszusammenfassung zuletzt aktualisiert wurde.\r\n",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Zusätzliche Angaben",
+        "description": "Zusätzliche strukturierte Angaben zur Intervention.\r\n",
+        "comment": "Zum Beispiel: Wirkstoffresistenzprofil; klinische Befunde.\r\n",
+        "adl14_code": "at0019"
+    },
+    "at21": {
+        "text": "Wie vorgesehen durchgeführt",
+        "description": "Die Intervention wurde vollständig und wie ursprünglich vorgesehen durchgeführt.\r\n",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Mit Abweichungen durchgeführt",
+        "description": "Die Intervention wurde vollständig durchgeführt, jedoch nicht wie ursprünglich vorgesehen.\r\n",
+        "adl14_code": "at0022"
+    },
+    "id28": {
+        "text": "Grund für das therapeutische Ergebnis",
+        "description": "Beschreibung des Grundes für das therapeutische Ergebnis.\r\n",
+        "comment": "Zum Beispiel: „Medikamentenresistenz“, „Tumor sprach auf die Behandlung an“ und „Tumor sprach nicht auf die Behandlung an“.\r\n",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Beschreibung",
+        "description": "Narrative Beschreibung der Intervention.",
+        "adl14_code": "at0028"
+    },
+    "id33": {
+        "text": "Startdatum",
+        "description": "Das Datum/der Zeitpunkt, an dem die identifizierte Intervention erstmals begonnen wurde.",
+        "comment": "Zum Beispiel das Datum, an dem die erste Infusion einer Chemotherapie-Serie begonnen wurde.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Klinische Indikation",
+        "description": "Das Symptom, das Anzeichen, das Problem oder die Diagnose, das/die die Intervention erforderlich macht.",
+        "comment": "Eine Kodierung der „klinischen Indikation“ mit einer externen Terminologie wird, sofern verfügbar, empfohlen. Dieses Datenelement kann mehrfach erfasst werden, um die Dokumentation von mehr als einer klinischen Indikation pro Intervention zu ermöglichen.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Absicht",
+        "description": "Beschreibung der Absicht der Intervention.",
+        "comment": "Zum Beispiel präventiv, diagnostisch, kurativ oder palliativ. Eine Kodierung der „Absicht“ mit einer externen Terminologie wird, sofern verfügbar, empfohlen. Dieses Datenelement kann mehrfach erfasst werden, um die Dokumentation von mehr als einer Absicht zu ermöglichen.\r\n",
+        "adl14_code": "at0034"
+    },
+    "id52": {
+        "text": "Therapeutische Abfolge",
+        "description": "Die Position dieser „Intervention“ innerhalb einer Abfolge, die durch ein übergeordnetes Behandlungsprotokoll definiert ist.",
+        "comment": "Zum Beispiel: Erstlinien-, Zweitlinien- oder Rettungs-/Salvage-Behandlungen.\r\n",
+        "adl14_code": "at0051"
+    },
+    "id55": {
+        "text": "Klinisches Protokoll",
+        "description": "Identifizierung des klinischen Protokolls, der Leitlinie oder der maßgeblichen Referenz, die die Intervention unterstützt oder rechtfertigt.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Therapeutische Rolle",
+        "description": "Der klinische Zweck einer Intervention im Rahmen eines umfassenderen Behandlungsprotokolls, der den beabsichtigten Zeitpunkt oder die Funktion in Bezug auf die übergeordnete therapeutische Strategie angibt.\r\n",
+        "comment": "Zum Beispiel Hauptbehandlung, neoadjuvant, gleichzeitig, adjuvant, präoperativ oder postoperativ, akut, fortlaufend, Erhaltungsbehandlung.\r\n",
+        "adl14_code": "at0055"
+    },
+    "id58": {
+        "text": "Interventions ID",
+        "description": "Identifizierung der Intervention\r\n",
+        "comment": "Der vom klinischen System, das die Intervention anfordert oder durchführt, vergebene Bezeichner der Intervention. Dieser kann aus dem lokalen EHR in einem INSTRUCTION- oder ACTION-Archetyp stammen oder von einem externen Anforderer bzw. Gesundheitsdienstleister vergeben werden.\r\n",
+        "adl14_code": "at0057"
+    },
+    "id59": {
+        "text": "Interventions Typ",
+        "description": "Eine spezifischere Methode oder ein Verfahren zur Durchführung der unter „Name der Intervention“ identifizierten Intervention.\r\n",
+        "comment": "Zum Beispiel: „Brachytherapie“, „Motivational-Interviewing-Technik“ oder „Laparoskopisch“.",
+        "adl14_code": "at0058"
+    },
+    "id60": {
+        "text": "Interventions Kategorie",
+        "description": "Eine übergeordnete Gruppierung für die unter „Name der Intervention“ identifizierte Intervention.",
+        "comment": "Zum Beispiel: „Krebsbehandlung“, „Psychosozial“ oder „Chirurgisch“.",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Unbekannt",
+        "description": "Es ist unbekannt, ob die Intervention wie ursprünglich vorgesehen durchgeführt wurde.\r\n",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Teilweise durchgeführt",
+        "description": "Die Intervention wurde begonnen, jedoch wurden nicht alle Teile wie ursprünglich vorgesehen durchgeführt.\r\n",
+        "adl14_code": "at0061"
+    },
+    "id63": {
+        "text": "*DV_TEXT (en)",
+        "description": "",
+        "adl14_code": "at0062"
+    },
+    "ac9000": {
+        "text": "Ergebnis der Durchführung (synthesised)",
+        "description": "Das Ergebnis der Intervention basierend darauf, ob sie wie ursprünglich vorgesehen durchgeführt wurde.\r\n (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

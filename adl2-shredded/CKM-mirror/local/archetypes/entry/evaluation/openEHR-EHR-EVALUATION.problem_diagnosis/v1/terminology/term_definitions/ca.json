@@ -1,0 +1,153 @@
+{
+    "id1": {
+        "text": "Problema/Diagnòstic",
+        "description": "Detalls sobre una única condició de salut, lesió, discapacitat o qualsevol altre problema identificat que afecti el benestar físic, mental o social d’una persona. ",
+        "comment": "No és fàcil trobar en la pràctica una delineació clara entre l’abast d’un problema versus un diagnòstic. Per a la finalitat d’aquest arquetip, problema i diagnòstic es veuran com un continu, amb l’increment de nivells de detalls i una evidència d’ajuda normalment que doni pes sobre l’etiqueta «diagnòstic».",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Nom del Problema/Diagnòstic",
+        "description": "Identificació del problema o diagnòstic pel nom.",
+        "comment": "Es recomana programar el nom del problema o diagnòstic amb una terminologia sempre que sigui possible.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Data/hora del diagnòstic clínic",
+        "description": "Data/hora estimada o real en què un professional sanitari va declarar el diagnòstic o problema.",
+        "comment": "Les dades parcials són vàlides. Si la persona de la cura té menys d’un any, doncs la data completa o el mínim de mes i any és necessari per permetre càlculs d’edat correctes; per exemple, si s’utilitza per a desviar el suport. La dada capturada/importada com «Edat en el moment del reconeixement clínic» s’ha de convertir en una dada utilitzant les dades de naixement del pacient.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Severitat",
+        "description": "Una avaluació de la severitat global del problema o diagnòstic.",
+        "comment": "Si la gravetat s’inclou al nom del problema/diagnòstic mitjançant codis preordinats, aquest element de dades serà redundant. Observació: es pot registrar una classificació més específica de la gravetat utilitzant el SLOT Detalls específics.",
+        "adl14_code": "at0005"
+    },
+    "id10": {
+        "text": "Descripció clínica",
+        "description": "Informació addicional del problema o diagnòstic.",
+        "comment": "Utilitzar per a produir un fons i context, inclosos l’evolució, episodis o exacerbacions, progrés i altres detalls rellevants sobre el problema o diagnòstic.",
+        "adl14_code": "at0009"
+    },
+    "id13": {
+        "text": "Zona del cos",
+        "description": "Identificació de la zona del cos per a la localització del problema o diagnòstic.",
+        "comment": "Es recomana programar la zona anatòmica amb una terminologia sempre que sigui possible. \r\nUtilitzar aquest element de dades per registrar zones preordinades anatòmiques. Si els requisits per registrar la localització anatòmica es determinen en temps d’execució per l’aplicació o requereixen un modelatge més complex, com les localitzacions relatives, utilitzar CLUSTER.anatomical_location o CLUSTER.relative_location en el SLOT «Structured anatomical location» d’aquest arquetip. Les ocurrències d’aquest element de dades són il·limitades per a permetre escenaris clínics com la descripció d’una erupció en llocs múltiples, però on tots els altres atributs són idèntics. Si la localització anatòmica s’inclou en el nom de problema/diagnòstic mitjançant codis preordinats aquesta dada serà innecessària.",
+        "adl14_code": "at0012"
+    },
+    "id31": {
+        "text": "Data/hora de resolució",
+        "description": "Data/hora estimada o real de resolució o remissió d'aquest problema o diagnòstic, determinada per un professional sanitari.",
+        "comment": "Les dades parcials són vàlides. Si el pacient de la cura té menys d’un any, doncs la data completa o el mínim de mes i any és necessari per permetre càlculs d’edat acurats. Per exemple, si s’utilitza per desviar el suport. La dada capturada/importada com «Edat en el moment del reconeixement clínic» s’ha de convertir en una dada utilitzant les dades de naixement de la persona.",
+        "adl14_code": "at0030"
+    },
+    "id40": {
+        "text": "Zona del cos estructurada",
+        "description": "Localització anatòmica estructurada per al problema o diagnòstic.",
+        "comment": "Utilitzar aquest SLOT per a inserir els arquetips CLUSTER.anatomical_location o CLUSTER.relative_location si els requisits per a registrar la localització anatòmica estan determinats en el temps d’execució per l’aplicació o requereix un modelatge més complex com unes localitzacions relatives. \r\n\r\nSi la localització anatòmica s’inclou en el problema/diagnòstic via codis preordinats, utilitzar aquest SLOT esdevindria redundant.",
+        "adl14_code": "at0039"
+    },
+    "id44": {
+        "text": "Detalls específics",
+        "description": "Detalls que es requereixen addicionalment per a registrar atributs únics d'aquest problema o diagnòstic.",
+        "comment": "Pot incloure dades sobre la graduació o estat del diagnòstic; criteris de diagnòstic, criteris de classificació o avaluacions formals de la gravetat, com els Criteris Terminològics Comuns per a Reaccions Adverses.",
+        "adl14_code": "at0043"
+    },
+    "id47": {
+        "text": "Estat",
+        "description": "Detalls estructurats per a aspectes específics d'ubicació, domini, episodi o flux de treball del procés diagnòstic.",
+        "comment": "Utilitzar els qualificadors d'estatus o context amb precaució, ja que s’utilitzen de forma variable en la pràctica i la interoperabilitat no es pot garantir almenys que l’ús es trobi clarament definit per la comunitat d’ús. Per exemple: estat actiu – actiu, inactiu, resolt, en remissió; estat d’evolució – inicial, provisional/en curs, final; estat temporal – actual, passat; estat d’episodi – primer, nou, en curs; estat d’admissió – ingrés, alta; o estat de prioritat – primària, secundària.",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Lleu",
+        "description": "El problema o diagnòstic no interfereix amb l'activitat normal ni pot causar danys a la salut si no es tracta.",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Moderat",
+        "description": "El problema o diagnòstic interfereix amb l'activitat normal o pot causar danys a la salut si no es tracta.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Greu",
+        "description": "El problema o diagnòstic impedeix l'activitat normal o causarà danys greus a la salut si no es tracta.",
+        "adl14_code": "at0049"
+    },
+    "id70": {
+        "text": "Comentaris",
+        "description": "Informació descriptiva sobre el problema o diagnòstic no registrada en altres camps.",
+        "adl14_code": "at0069"
+    },
+    "id71": {
+        "text": "Darrera actualització",
+        "description": "La data en què es va actualitzar per última vegada aquest problema o diagnòstic.",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Extensió",
+        "description": "Informació addicional necessària per a recollir el contingut local o per alinear-se amb altres models/formalismes de referència.",
+        "comment": "Per exemple: requisits locals d'informació o metadades addicionals per alinear-se amb equivalents de FHIR o CIMI.",
+        "adl14_code": "at0071"
+    },
+    "id73": {
+        "text": "Descripció del curs",
+        "description": "Informació addicional del curs del problema o diagnòstic des de l'inici.",
+        "adl14_code": "at0072"
+    },
+    "id74": {
+        "text": "Certesa diagnòstica",
+        "description": "El nivell de confiança en la identificació del diagnòstic.",
+        "comment": "Si es necessita un conjunt de valors alternatiu, aquests valors es poden afegir al tipus de dades DV_TEXT en una plantilla.",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "Sospita",
+        "description": "El diagnòstic s'ha identificat amb un nivell baix de certesa.",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "Probable",
+        "description": "El diagnòstic s'ha identificat amb un alt nivell de certesa.",
+        "adl14_code": "at0075"
+    },
+    "at76": {
+        "text": "Confirmat",
+        "description": "El diagnòstic s'ha confirmat d'acord amb criteris reconeguts.",
+        "adl14_code": "at0076"
+    },
+    "id78": {
+        "text": "Data/hora de l’aparició",
+        "description": "Data/hora estimada o real en què es van observar per primera vegada els signes o símptomes del problema/diagnòstic.",
+        "comment": "Data capturada/importada com «edat durant la primera aparició» es pot convertir en una edat utilitzant la deta de naixemnt del pacient.",
+        "adl14_code": "at0077"
+    },
+    "id79": {
+        "text": "Causa",
+        "description": "Una causa, conjunt de causes o el mecanisme causal del problema o diagnòstic.",
+        "comment": "També conegut com a «etiologia». Es recomana programar amb una terminologia si és possible.",
+        "adl14_code": "at0078"
+    },
+    "id80": {
+        "text": "Variant",
+        "description": "Variant o subtipus específic del Diagnòstic, si escau.",
+        "comment": "Per exemple: «neuropatia axonal motora aguda», com a variant de la síndrome de Guillain-Barré. Es recomana programar el nom de la variant amb una terminologia sempre que sigui possible.",
+        "adl14_code": "at0079"
+    },
+    "id81": {
+        "text": "Impacte",
+        "description": "Avaluació global de l'impacte o rellevància d'un problema de salut per a un pacient concret.",
+        "comment": "El mateix diagnòstic, amb la mateixa gravetat, té un impacte diferent en cada pacient. Aquest qualificador de rellevància implica ajustar l'impacte global d'aquest problema de salut segons les característiques del pacient.\r\nPer exemple: Dos pacients tenen el mateix diagnòstic. Cremada de primer grau.\r\nUn és una persona sana, l'altre és un pacient diabètic.\r\nL'impacte d'aquest problema en un pacient diabètic és MÉS ALT (més risc d'infecció..., més temps de curació).\r\nAquest element està pensat per permetre múltiples tipus d'impacte, incloent-hi, entre d'altres: tractament clínic, funcionament a casa, activitats de vida diària o vida laboral.",
+        "adl14_code": "at0080"
+    },
+    "ac9000": {
+        "text": "Severitat (synthesised)",
+        "description": "Una avaluació de la severitat global del problema o diagnòstic. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Certesa diagnòstica (synthesised)",
+        "description": "El nivell de confiança en la identificació del diagnòstic. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

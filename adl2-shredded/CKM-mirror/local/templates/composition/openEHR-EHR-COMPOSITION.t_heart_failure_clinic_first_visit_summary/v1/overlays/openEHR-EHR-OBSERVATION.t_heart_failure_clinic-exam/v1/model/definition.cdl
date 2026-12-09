@@ -1,0 +1,12 @@
+	OBSERVATION[id1.1] matches {
+		/data[id2]/events[id3]/data[id4]/items matches {
+			ELEMENT[id5] occurrences matches {0} 
+			use_archetype CLUSTER[id6.1, openEHR-EHR-CLUSTER.t_heart_failure_clinic-oedema.v1] 
+			ELEMENT[id7] occurrences matches {0} 
+			ELEMENT[id12] occurrences matches {0} 
+		}
+		/data[id2]/events[id3]/state[id10]/items matches {
+			ELEMENT[id9] occurrences matches {0} 
+		}
+	}
+

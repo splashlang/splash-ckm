@@ -1,0 +1,17 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Darstellung der in einer genomischen Sequenz beobachteten \"Conversion Variant\" menschlicher DNA.",
+    "use": "Verwenden Sie diesen Archetyp, um die Informationen zu einer \"Conversion Variant\" menschlicher DNA darzustellen, die in einer genomischen Sequenz beobachtet wurden.\r\n\r\nDieser Archetyp wurde speziell für die Verwendung im SLOT \"Structured variant\" innerhalb des Archetyps CLUSTER.genomic_variant_result entwickelt, kann aber gegebenenfalls auch in anderen ENTRY- oder CLUSTER-Archetypen verwendet werden.\r\n\r\nAlle Definitionen und Beispiele in diesem Archetyp folgen dem HGVS-Standard.",
+    "misuse": "Nicht zur Darstellung von Informationen über Varianten nicht-menschlicher DNA, oder jeglicher Art von RNA oder Protein.",
+    "keywords": [
+        "Conversion",
+        "Variation",
+        "genetisch",
+        "genomisch",
+        "Variante",
+        "DNA",
+        "Chromosom",
+        "Mutation",
+        "Nukleotid"
+    ]
+}

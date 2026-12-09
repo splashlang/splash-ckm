@@ -1,0 +1,9 @@
+	SECTION[id1] matches {
+		items cardinality matches {1..*; unordered} matches {
+			allow_archetype OBSERVATION[id2] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-OBSERVATION\.pulse_oximetry(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-OBSERVATION\.respiration(-[a-zA-Z0-9_]+)*\.v2\..*|openEHR-EHR-OBSERVATION\.pulse(-[a-zA-Z0-9_]+)*\.v2\..*|openEHR-EHR-OBSERVATION\.blood_pressure(-[a-zA-Z0-9_]+)*\.v2\..*|openEHR-EHR-OBSERVATION\.body_temperature(-[a-zA-Z0-9_]+)*\.v2\..*/}
+			}
+		}
+	}
+

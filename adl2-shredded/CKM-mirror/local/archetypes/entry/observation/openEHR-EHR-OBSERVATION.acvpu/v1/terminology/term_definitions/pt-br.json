@@ -1,0 +1,54 @@
+{
+    "id1": {
+        "text": "*ACVPU scale (en)",
+        "description": "*Simple scale used as part of an assessment to measure and record an individual's level of consciousness.(en)",
+        "comment": "*ACVPU is an acronym for 'Alert', 'Confusion', 'Voice', 'Pain', 'Unresponsive'. (en)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Qualquer evento",
+        "description": "Padrão, evento ponto no tempo ou intervalo não especificado que pode ser definido explicitamente num template ou no tempo corrente.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "*ACVPU (en)",
+        "description": "*The observation of the patient's level of consciousness.(en)",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Alerta",
+        "description": "O paciente está completamente acordado e alerta.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Voz",
+        "description": "O paciente responde de alguma forma a um estímulo vocal.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Dor",
+        "description": "O paciente responde de alguma forma a um estímulo doloroso.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Arresponsivo",
+        "description": "O paciente não responde de forma alguma a um estímulo vocal ou doloroso.",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms.(en)",
+        "comment": "*e.g. Local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)",
+        "adl14_code": "at0011"
+    },
+    "at15": {
+        "text": "*Confusion(en)",
+        "description": "*New onset of confusion, disorientation and/or agitation, where previously their mental state was normal.(en)",
+        "adl14_code": "at0015"
+    },
+    "ac9000": {
+        "text": "*ACVPU (en) (synthesised)",
+        "description": "*The observation of the patient's level of consciousness.(en) (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

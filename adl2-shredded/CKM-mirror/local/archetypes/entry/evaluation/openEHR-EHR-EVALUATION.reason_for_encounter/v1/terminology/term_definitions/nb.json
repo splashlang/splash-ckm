@@ -1,0 +1,19 @@
+{
+    "id1": {
+        "text": "Kontaktårsak",
+        "description": "For å registrere årsaken til kontakt mellom helsepersonell og individet.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Administrativ kontaktårsak",
+        "description": "Type eller administrativ kategori av helsetjenester som er årsak til at individet oppsøker eller behøver helsetjenester.",
+        "comment": "Koding av \"kontaktårsak\" med en terminologi foretrekkes når mulig. Eksempler: Helsesjekk før ansettelse, svangerskapskontroll, gynekologisk undersøkelse, preoperativ undersøkelse eller årlig medisinsk kontroll.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Klinisk kontaktårsak",
+        "description": "Klinisk eller sosial årsak til at individet oppsøker helsevesenet.",
+        "comment": "Koding av \"Klinisk problemstilling\" med en terminologi foretrekkes når mulig. Kliniske årsaker kan omfatte helseproblemer, symptomer, eller fysiske sykdomstegn. Eksempler: Helseproblemer - ønske om å slutte å røyke eller vold i hjemmet, symptomer - magesmerter eller kortpusthet, fysiske sykdomstegn - endret bevissthetsnivå. \"Hovedproblemstilling\" kan bli benyttet som et synonym for \"Klinisk kontaktårsak\" i templater.",
+        "adl14_code": "at0004"
+    }
+}

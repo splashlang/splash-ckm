@@ -1,0 +1,125 @@
+{
+    "id1": {
+        "text": "Contraindication",
+        "description": "A clinical intervention (including, but not limited to, use of a treatment or performance of a test or procedure) that should not be carried out due to the likelihood, or possibility, of harm being caused to an individual.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Contraindicated intervention",
+        "description": "Identification, by name, of a clinical intervention or class of intervention including, but not limited to, a treatment, test or procedure that should not be performed.",
+        "comment": "Coding of the identified 'Contraindicated intervention' with a terminology is desirable, where possible.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Rationale",
+        "description": "Narrative description explaining the relationship between the 'Indication' and the 'Contraindicated intervention'.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Last updated",
+        "description": "Date when the contraindication information was last updated.",
+        "adl14_code": "at0004"
+    },
+    "id8": {
+        "text": "Criticality",
+        "description": "An indication of the potential for critical system organ damage or life threatening consequence.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Comment",
+        "description": "Additional narrative about the contraindication, not captured in other fields.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Review date",
+        "description": "Date when next due for review by a clinician.",
+        "comment": "In circumstances where contraindications are not indefinite or life-long, use this data element to record when this contraindication should be reassessed in the context of the clinical circumstances at the time. For example: schedule a review date that matches when it is expected that the family member will cease taking immunosuppressive therapy, such that live vaccines could safely be administered to the individual again and the contraindication is effectively resolved.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Low",
+        "description": "Carrying out of the 'Contraindicated intervention' is unlikely to result in critical system organ damage or life threatening consequences for the individual or family member. Future exposure to the identified intervention should be considered a relative contraindication in normal clinical circumstances.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "High",
+        "description": "Carrying out of the 'Contraindicated intervention' may result in critical organ system damage or life threatening consequences for the individual or family member. Future exposure to the identified intervention should be considered an absolute contraindication in normal clinical circumstances.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Indeterminate",
+        "description": "Unable to assess with information available.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Category",
+        "description": "Category of the identified 'Contraindicated intervention'.",
+        "comment": "This data element has been included because it is currently being captured in some clinical systems. This information could be derived from the Intervention where coding systems are used, and is effectively redundant in that situation.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Status",
+        "description": "Assertion about the certainty or potential future risk, of the identified 'Contraindicated intervention'.",
+        "comment": "Decision support would typically raise alerts for 'Suspected', 'Likely', 'Confirmed', and ignore a 'Refuted' reaction. Clinical systems may choose not to display Contraindication entries with a 'Refuted' status in the Contraindication list. However, 'Refuted' may be useful for reconciliation of the Contraindication list or when communicating between systems . Some implementations may choose to make this field mandatory. 'Resolved' may be used variably across systems, depending on clinical use and context. The free text data type will allow for local variation by enabling other value sets to be applied to this data element in a template - in this situation it is recommended that values should be coded using a terminology.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Suspected",
+        "description": "A low level of clinical certainty that carrying out the 'Contraindicated intervention' will cause harm to the individual or family member.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Likely",
+        "description": "A reasonable level of clinical certainty that carrying out the 'Contraindicated intervention' will cause harm to the individual or family member.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Confirmed",
+        "description": "A high level of clinical certainty that carrying out the 'Contraindicated intervention' will cause harm to the individual or family member.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Resolved",
+        "description": "The previous assertion that the subject should not be exposed to the 'Contraindicated intervention' has been clinically reassessed and considered no longer to be an active risk.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Refuted",
+        "description": "The previous assertion that the subject should not be exposed to the 'Contraindicated intervention' has been clinically reassessed or has been disproved with a high level of clinical certainty by testing.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Clinical indication",
+        "description": "Identification of the clinical reason why the identified 'Contraindicated intervention' should not be used or performed.",
+        "comment": "In the context of this contraindication archetype, this 'Indication' data element represents the clinical reason why the identified Intervention should not be used or performed. Example: 'Pacemaker inserted' as indication to avoid performing an MRI Intervention. Coding of the 'Indication' with a terminology is desirable, where possible. Please note: an optional URI link to evidence within the health record is also permitted using Reference Model attributes. As this URI link may not be accessible from a message or by receiving clinical system it is desirable that a narrative description of the rationale should be explicitly recorded.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Valid period start",
+        "description": "Date/time when the contraindication becomes active.",
+        "comment": "This data element is intended for use when a contraindication is identified to start at some time in the future. For example: the contraindication for MRI would only be relevant after the date of the procedure for insertion of the pacemaker.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Valid period end",
+        "description": "Date/time when the contraindication becomes inactive.",
+        "comment": "This data element is intended for use when a contraindication is identified to end at some time in the future. For example: if a medication, which is a contraindication for a specific procedure, is to be taken for a limited period only, the date in this element can be equal to the last day of the planned medication.",
+        "adl14_code": "at0023"
+    },
+    "ac9000": {
+        "text": "Status (synthesised)",
+        "description": "Assertion about the certainty or potential future risk, of the identified 'Contraindicated intervention'. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Criticality (synthesised)",
+        "description": "An indication of the potential for critical system organ damage or life threatening consequence. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

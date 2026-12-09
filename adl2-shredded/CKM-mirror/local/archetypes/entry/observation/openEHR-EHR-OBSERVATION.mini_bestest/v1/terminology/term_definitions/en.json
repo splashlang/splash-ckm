@@ -1,0 +1,457 @@
+{
+    "id1": {
+        "text": "Mini-Balance Evaluation Systems Test (Mini-BESTest)",
+        "description": "A quantitative balance assessment tool.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Anticipatory",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "1. Sit to stand",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Normal",
+        "description": "Comes to stand without use of hands and stabilizes independently.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Moderate",
+        "description": "Comes to stand WITH use of hands on first attempt.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Severe",
+        "description": "Unable to stand up from chair without assistance, OR needs several attempts with use of hands.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "2. Rise to toes",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Normal",
+        "description": "Stable for 3 s with maximum height.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Moderate",
+        "description": "Heels up, but not full range (smaller than when holding hands), OR noticeable instability for 3 s.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Severe",
+        "description": "≤ 3 s.",
+        "adl14_code": "at0013"
+    },
+    "id16": {
+        "text": "3. Stand on one leg",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Left stand on one leg",
+        "description": "",
+        "comment": "Use the trial with the longest time.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Normal",
+        "description": "20 s.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Moderate",
+        "description": "< 20 s.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Severe",
+        "description": "Unable.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Right stand on one leg",
+        "description": "",
+        "comment": "Use the trial with the longest time.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Normal",
+        "description": "20 s.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Moderate",
+        "description": "< 20 s.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Severe",
+        "description": "Unable.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Time left leg trial 1",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Time left leg trial 2",
+        "description": "",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Time right leg trial 1",
+        "description": "",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Time right leg trial 2",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Sub score",
+        "description": "The sum of all items in the anticipatory section.",
+        "comment": "To calculate the sub-score use the side (left or right) with the lowest numerical score (i.e. the worse side).",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Reactive postural control",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "4. Compensatory stepping correction - forward",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Normal",
+        "description": "Recovers independently with a single, large step (second realignment step is allowed).",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Moderate",
+        "description": "More than one step used to recover equilibrium.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Severe",
+        "description": "No step, OR would fall if not caught, OR falls spontaneously.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "5. Compensatory stepping correction - backward",
+        "description": "",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Normal",
+        "description": "Recovers independently with a single, large step.",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Moderate",
+        "description": "More than one step used to recover equilibrium.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Severe",
+        "description": "No step, OR would fall if not caught, OR falls spontaneously.",
+        "adl14_code": "at0037"
+    },
+    "id40": {
+        "text": "6. Compensatory stepping correction - lateral",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Left",
+        "description": "",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Normal",
+        "description": "Recovers independently with 1 step  (crossover or lateral OK).",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Moderate",
+        "description": "Several steps to recover equilibrium.",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "Severe",
+        "description": "Falls, or cannot step.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Right",
+        "description": "",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "Normal",
+        "description": "Recovers independently with 1 step (crossover or lateral OK).",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "Moderate",
+        "description": "Several steps to recover equilibrium.",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Severe",
+        "description": "Falls, or cannot step.",
+        "adl14_code": "at0047"
+    },
+    "id53": {
+        "text": "Sub score",
+        "description": "The sum of all items in the reactive postural control section.",
+        "comment": "Use the side with the lowest score to calculate sub-score and total score.",
+        "adl14_code": "at0052"
+    },
+    "id56": {
+        "text": "Sensory orientation",
+        "description": "",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "7. Stance (feet together); eyes open, firm surface",
+        "description": "",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Normal",
+        "description": "30 s.",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Moderate",
+        "description": "< 30 s.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Severe",
+        "description": "Unable.",
+        "adl14_code": "at0059"
+    },
+    "id61": {
+        "text": "8. Stance (feet together); eyes closed, foam surface",
+        "description": "",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Normal",
+        "description": "30 s.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Moderate",
+        "description": "< 30 s.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Severe",
+        "description": "Unable.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "9. Incline - eyes closed",
+        "description": "",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Normal",
+        "description": "Stands independently 30 s and aligns with gravity.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Moderate",
+        "description": "Stands independently <30 s OR aligns with surface.",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "Severe",
+        "description": "Unable.",
+        "adl14_code": "at0067"
+    },
+    "id69": {
+        "text": "Sub score",
+        "description": "The sum of all items in the sensory orientation section.",
+        "adl14_code": "at0068"
+    },
+    "id70": {
+        "text": "Dynamic gait",
+        "description": "",
+        "adl14_code": "at0069"
+    },
+    "id71": {
+        "text": "10. Change in gait speed",
+        "description": "",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "Normal",
+        "description": "Significantly changes walking speed without imbalance.",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "Moderate",
+        "description": "Unable to change walking speed or signs of imbalance.",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "Severe",
+        "description": "Unable to achieve significant change in walking speed AND signs of imbalance.",
+        "adl14_code": "at0073"
+    },
+    "id75": {
+        "text": "12. Walk with pivot turns",
+        "description": "",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "Normal",
+        "description": "Turns with feet close FAST (< 3 steps) with good balance.",
+        "adl14_code": "at0075"
+    },
+    "at76": {
+        "text": "Moderate",
+        "description": "Turns with feet close SLOW (>4 steps) with good balance.",
+        "adl14_code": "at0076"
+    },
+    "at77": {
+        "text": "Severe",
+        "description": "Cannot turn with feet close at any speed without imbalance.",
+        "adl14_code": "at0077"
+    },
+    "id80": {
+        "text": "11. Walk with head turns - horizontal",
+        "description": "",
+        "adl14_code": "at0079"
+    },
+    "at80": {
+        "text": "Normal",
+        "description": "performs head turns with no change in gait speed and good balance.",
+        "adl14_code": "at0080"
+    },
+    "at81": {
+        "text": "Moderate",
+        "description": "performs head turns with reduction in gait speed.",
+        "adl14_code": "at0081"
+    },
+    "at82": {
+        "text": "Severe",
+        "description": "performs head turns with imbalance.",
+        "adl14_code": "at0082"
+    },
+    "id84": {
+        "text": "13. Step over obstacles",
+        "description": "",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Normal",
+        "description": "Able to step over box with minimal change of gait speed and with good balance.",
+        "adl14_code": "at0084"
+    },
+    "at85": {
+        "text": "Moderate",
+        "description": "Steps over box but touches box OR displays cautious behavior by slowing gait.",
+        "adl14_code": "at0085"
+    },
+    "at86": {
+        "text": "Severe",
+        "description": "Unable to step over box OR steps around box.",
+        "adl14_code": "at0086"
+    },
+    "id89": {
+        "text": "14. Timed up & go with dual task [3 meter walk]",
+        "description": "",
+        "comment": "Timed up & go (TUG)",
+        "adl14_code": "at0088"
+    },
+    "id94": {
+        "text": "Dual Task TUG",
+        "description": "",
+        "adl14_code": "at0093"
+    },
+    "at94": {
+        "text": "Normal",
+        "description": "No noticeable change in sitting, standing or walking while backward counting when compared to TUG without Dual Task.",
+        "adl14_code": "at0094"
+    },
+    "at95": {
+        "text": "Moderate",
+        "description": "Dual Task affects either counting OR walking (>10%) when compared to the TUG without Dual Task.",
+        "adl14_code": "at0095"
+    },
+    "at96": {
+        "text": "Severe",
+        "description": "Stops counting while walking OR stops walking while counting.",
+        "adl14_code": "at0096"
+    },
+    "id98": {
+        "text": "Time TUG",
+        "description": "",
+        "adl14_code": "at0097"
+    },
+    "id99": {
+        "text": "Time Dual Task TUG",
+        "description": "",
+        "adl14_code": "at0098"
+    },
+    "id100": {
+        "text": "Sub score",
+        "description": "The sum of all items in the dynamic gait section.",
+        "adl14_code": "at0099"
+    },
+    "id101": {
+        "text": "Total score",
+        "description": "The total sum of all sub scores.",
+        "adl14_code": "at0100"
+    },
+    "id103": {
+        "text": "Stance time - eyes open",
+        "description": "Length of time, in seconds, can maintain a stance with feet together and eyes open on a firm surface.",
+        "adl14_code": "at0102"
+    },
+    "id104": {
+        "text": "Stance time - eyes closed",
+        "description": "Length of time, in seconds, can maintain a stance with feet together and eyes closed on a foam surface.",
+        "adl14_code": "at0103"
+    },
+    "id105": {
+        "text": "Incline time",
+        "description": "Length of time, in seconds, can maintain a stance with feet together and eyes closed on an incline ramp.",
+        "adl14_code": "at0104"
+    },
+    "id106": {
+        "text": "Speed change",
+        "description": "The relative reduction in speed between TUG and dual task TUG.",
+        "adl14_code": "at0105"
+    },
+    "at9000": {
+        "text": "Time",
+        "description": "Time",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "Qualified real",
+        "description": "Qualified real",
+        "adl14_code": "at9001"
+    }
+}

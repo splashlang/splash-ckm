@@ -1,0 +1,102 @@
+{
+    "id1": {
+        "text": "Ordinering av medisinsk utstyr",
+        "description": "En ordinasjon av medisinsk utstyr for et spesifikt individ.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Ordinering",
+        "description": "Detaljer knyttet til ordineringen.",
+        "adl14_code": "at0001"
+    },
+    "id5": {
+        "text": "Ordineringsidentifikator",
+        "description": "Unik identifikator for ordineringen.",
+        "comment": "Dette dataelementet tillater flere forekomster, som ved behov kan defineres mer spesifikt i applikasjonen.",
+        "adl14_code": "at0004"
+    },
+    "id9": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som er nødvendig for å registrere lokalt innhold/kontekst, eller for å sammenstille med andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Anvisningsbeskrivelse",
+        "description": "Fritekstbeskrivelse av hvordan utstyret skal brukes.",
+        "adl14_code": "at0009"
+    },
+    "id12": {
+        "text": "Startkriterium",
+        "description": "Et vilkår for at utstyret kan tas i bruk.",
+        "comment": "For eksempel \"Start dersom bevegelse gir smerte\". Dette er ment som et generelt kriterium som setter i gang hele ordineringen, og ikke for behovsadministrering i en pågående ordinering.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Startdato/tid",
+        "description": "Dato og eventuell tidsangivelse for oppstart av utstyret.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Stoppdatotid",
+        "description": "Dato og eventuell tidsangivelse for seponering av utstyret.",
+        "adl14_code": "at0013"
+    },
+    "id17": {
+        "text": "Stoppkriterium",
+        "description": "Et vilkår for at utstyret skal seponeres.",
+        "comment": "For eksempel \"Seponer når bevegelsen er smertefri\".",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Klinisk indikasjon",
+        "description": "Den kliniske begrunnelsen for bruk av utstyret.",
+        "comment": "For eksempel \"Forstuet ankel\". Koding av klinisk indikasjon med en terminologi foretrekkes, der det er mulig. Dette dataelementet kan repeteres. Elementet er ikke ment for administrativ autorisering.",
+        "adl14_code": "at0018"
+    },
+    "id71": {
+        "text": "Utstyrsnavn",
+        "description": "Navn på utstyret som er ordinert.",
+        "comment": "Koding av navnet på det medisinske utstyret med en terminologi foretrekkes, der det er mulig",
+        "adl14_code": "at0070"
+    },
+    "id93": {
+        "text": "Anatomisk lokalisering",
+        "description": "Navn på kroppstedet hvor utstyret skal brukes.",
+        "comment": "For eksempel \"venstre overarm\", \"venstre ankel\". Det bør benyttes terminologi, der det er mulig.",
+        "adl14_code": "at0092"
+    },
+    "id94": {
+        "text": "Strukturert anatomisk lokalisering",
+        "description": "Strukturert beskrivelse av kroppstedet hvor utstyret skal brukes.",
+        "adl14_code": "at0093"
+    },
+    "id108": {
+        "text": "Overvåkningsinstruksjon",
+        "description": "Beskrivelse av monitorering ved bruk av utstyret.",
+        "comment": "For eksempel: Anbefal sjekk av distal hudstatus ved ordinering av kompresjonsbandasje; eller følg med på hud rundt innstikksted ved bruk av insulinpumpe.",
+        "adl14_code": "at0107"
+    },
+    "id144": {
+        "text": "Utstyrsdetaljer",
+        "description": "Strukturerte detaljer om utstyret.",
+        "comment": "For eksempel: størrelse og/eller modell.",
+        "adl14_code": "at0143"
+    },
+    "id149": {
+        "text": "Terapeutisk hensikt",
+        "description": "Den terapeutiske hensikten med bruk av utstyret.",
+        "comment": "For eksempel: \"smertelindring\". Koding av terapeutisk hensikt med en terminologi foretrekkes, der det er mulig. Datalementet kan repeteres.",
+        "adl14_code": "at0148"
+    },
+    "id167": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere detaljer om utstyret som ikke er fanget i andre felt.",
+        "adl14_code": "at0166"
+    },
+    "id168": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om ordinering av utstyret som ikke er fanget i andre felt.",
+        "adl14_code": "at0167"
+    }
+}

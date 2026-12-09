@@ -1,0 +1,55 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=c4ed12e0-471f-40ec-b70d-be07ef3c5932; build_uid=c0fcf800-6ae8-43ce-8a94-5db288969b74)
+	openEHR-EHR-CLUSTER.t_middle_name_and_nickname.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.structured_name.v1.0.3
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"unmanaged">
+	original_author = <
+		["name"] = <"Heather Leslie">
+		["organisation"] = <"Atomica Informatics">
+		["email"] = <"heather.leslie@atomicainformatics.com">
+		["date"] = <"2022-03-18">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template 8aba720d-7f58-4d29-b72d-46287b2121c7 (Middle name and nickname)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["sem_ver"] = <"0.1.0">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"Middle name and nickname">
+			use = <"See purpose">
+		>
+	>
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0002.1] 
+			ELEMENT[at0002] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Middle name and nickname">
+				description = <"Discrete components of an individual's name.">
+			>
+			["at0002.1"] = <
+				text = <"First name">
+				description = <"One or more unique name(s) used to identify an individual within a family group.">
+			>
+		>
+	>
+

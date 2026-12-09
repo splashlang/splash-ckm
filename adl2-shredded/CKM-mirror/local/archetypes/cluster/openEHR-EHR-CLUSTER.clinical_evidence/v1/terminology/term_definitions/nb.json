@@ -1,0 +1,71 @@
+{
+    "id1": {
+        "text": "Klinisk grunnlag",
+        "description": "Detaljer om funn som underbygger et klinisk utsagn.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Metodebeskrivelse",
+        "description": "Fritekstlig beskrivelse av typen undersøkelse eller utredning som er utført for å komme fram til grunnlaget.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Grunnlag",
+        "description": "Identifisering av en forekomst av et klinisk grunnlag, enten ved navn eller type, som et enkelt resultat eller en gruppe av resultater.",
+        "comment": "Det anbefales å kode \"Funn\" med en terminologi, der det er mulig. For eksempel \"Mantoux test\", \"AFP nivå\", \"Tumorstørrelse\", \"Genetisk test\", \"BRCA1 test\", \"Histopatologisvar\", \"Fysisk funn\", \"Funn ved operasjon\", \"FIGO stadium\", \"Symptom\", \"Tumorgradering\", \"Klinisk inntrykk\". Dersom grunnlaget er tilstrekkelig identifisert i \"Resultat\" eller \"Strukturert resultat\" kan dette elementet være overflødig, og har derfor blitt satt som valgfritt.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Oppsummering",
+        "description": "Fritekstbeskrivelse av denne forekomsten av klinisk grunnlag.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Resultat",
+        "description": "Resultatet eller funnet som støtter utsagnet.",
+        "comment": "For eksempel \"11 mm\", \"13 µg/L\", \"2.5 ml\" or \"BRCA1 positiv\". \"Resultat\" kan bli kodet med en terminologi der det er passende.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Dato",
+        "description": "Dato/tid til resultatet eller funnet.",
+        "comment": "For eksempel når en klinisk undersøkelse ble gjort. For laboratorieanalyser eller bildediagnostikk er dette dato/tid for når prøven eller bildet ble tatt.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Referanse",
+        "description": "Detaljerte data om funnet i andre deler av journalen.",
+        "adl14_code": "at0007"
+    },
+    "id19": {
+        "text": "Multimediarepresentasjon",
+        "description": "Digitalt bilde, video eller diagram som representerer det kliniske grunnlaget.",
+        "adl14_code": "at0018"
+    },
+    "id23": {
+        "text": "Metode",
+        "description": "Typen undersøkelse eller utredning som er utført for å komme fram til funnet.",
+        "comment": "Metoden bør vurderes kodet med en terminologi der dette er mulig. For eksempel fysisk undersøkelse, røntgen thorax, patologisvar, koloskopi.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Kommentar",
+        "description": "Ytterligere informasjon om funnet, som ikke kan registreres i andre felter.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere strukturerte detaljer om funnet.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Strukturert resultat",
+        "description": "Strukturerte detaljer om resultatet.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Dato/tid for klinisk relevans",
+        "description": "Dato/tid når resultatet ble tatt inn som grunnlag for utsagnet.",
+        "adl14_code": "at0026"
+    }
+}

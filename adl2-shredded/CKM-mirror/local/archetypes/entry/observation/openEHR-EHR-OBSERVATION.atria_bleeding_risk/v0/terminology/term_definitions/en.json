@@ -1,0 +1,98 @@
+{
+    "id1": {
+        "text": "ATRIA bleeding risk score",
+        "description": "An assessment score used to predict the risk of warfarin-associated haemorrhage and guide physician decision-making regarding warfarin use in atrial fibrillation.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any point in time event",
+        "description": "Default, unspecified point in time event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Anemia",
+        "description": "Presence of hemoglobin concentration <13 g/dl (male) or <12 g/dl (female).",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Severe renal disease",
+        "description": "Presence of estimated glomerular filtration rate (eGFR) <30 ml/min or dialysis-dependent.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Age ≥75 years",
+        "description": "Individual is 75 years or older.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Prior hemorrhage diagnosis",
+        "description": "Any prior hemorrhage diagnosis (internal or external hemorrhage).",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "History of hypertension",
+        "description": "History of diagnosed hypertension.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Total score",
+        "description": "Sum of points assigned for each of the component parameters.",
+        "adl14_code": "at0009"
+    },
+    "at11": {
+        "text": "No",
+        "description": "*",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Yes",
+        "description": "*",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "No",
+        "description": "*",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Yes",
+        "description": "*",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "No",
+        "description": "*",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Yes",
+        "description": "*",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "No",
+        "description": "*",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Yes",
+        "description": "*",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "No",
+        "description": "*",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Yes",
+        "description": "*",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0022"
+    }
+}

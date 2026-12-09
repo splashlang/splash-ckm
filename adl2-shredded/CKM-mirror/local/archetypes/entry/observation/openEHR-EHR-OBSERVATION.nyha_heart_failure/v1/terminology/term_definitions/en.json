@@ -1,0 +1,94 @@
+{
+    "id1": {
+        "text": "New York Heart Association functional classification",
+        "description": "A simple method of classifying the extent of heart failure, as defined by the New York Heart Association.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Functional capacity",
+        "description": "Assessment of heart failure based on how a patient with cardiac disease feels during physical activity.",
+        "comment": "Class III and the Class III subtypes, IIIa and IIIb, are intended to be mutually exclusive but are included in this internal code set for completeness. Within a template either the Class III alone or both of the subtypes, IIIa and IIIb, should be set to inactive.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Class I",
+        "description": "No limitation of physical activity. Ordinary physical activity does not cause undue fatigue, palpitation, dyspnea (shortness of breath).",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Class II",
+        "description": "Slight limitation of physical activity. Comfortable at rest. Ordinary physical activity results in fatigue, palpitation, dyspnea (shortness of breath).",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Class III",
+        "description": "Marked limitation of physical activity. Comfortable at rest. Less than ordinary activity causes fatigue, palpitation, or dyspnea.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Class IIIa",
+        "description": "As per Class III; no dyspnoea at rest.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Class IIIb",
+        "description": "As per Class III; recent dyspnoea at rest.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Class IV",
+        "description": "Unable to carry on any physical activity without discomfort. Symptoms of heart failure at rest. If any physical activity is undertaken, discomfort increases.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Objective assessment",
+        "description": "Assessment of heart failure based on evidence of cardiovascular disease and symptoms.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Class A",
+        "description": "No objective evidence of cardiovascular disease. No symptoms and no limitation in ordinary physical activity.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Class B",
+        "description": "Objective evidence of minimal cardiovascular disease. Mild symptoms and slight limitation during ordinary activity. Comfortable at rest.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Class C",
+        "description": "Objective evidence of moderately severe cardiovascular disease. Marked limitation in activity due to symptoms, even during less-than-ordinary activity. Comfortable only at rest.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Class D",
+        "description": "Objective evidence of severe cardiovascular disease. Severe limitations. Experiences symptoms even while at rest.",
+        "adl14_code": "at0015"
+    },
+    "id18": {
+        "text": "Confounding factors",
+        "description": "Narrative description of any issues or factors that may impact on the assessment.",
+        "adl14_code": "at0017"
+    },
+    "id20": {
+        "text": "Extension",
+        "description": "Additional information required to capture local context or to align with other reference models/formalisms.",
+        "comment": "For example: Local hospital departmental infomation or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0019"
+    },
+    "ac9000": {
+        "text": "Functional capacity (synthesised)",
+        "description": "Assessment of heart failure based on how a patient with cardiac disease feels during physical activity. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Objective assessment (synthesised)",
+        "description": "Assessment of heart failure based on evidence of cardiovascular disease and symptoms. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

@@ -1,0 +1,20 @@
+	EVALUATION[id1.1] matches {
+		/data[id2]/items[id3]/value matches {
+			DV_CODED_TEXT[id9002.1] matches {
+				defining_code matches {[ac0.9019]}
+			}
+		}
+		/data[id2]/items matches {
+			ELEMENT[id10] occurrences matches {0} 
+			ELEMENT[id13] occurrences matches {0} 
+			ELEMENT[id78] occurrences matches {0} 
+			ELEMENT[id4] occurrences matches {0} 
+			ELEMENT[id6] occurrences matches {0} 
+			ELEMENT[id73] occurrences matches {0} 
+			ELEMENT[id31] occurrences matches {0} 
+			use_archetype CLUSTER[id47.1, openEHR-EHR-CLUSTER.t_openehr_suspected-problem_qualifier.v1] 
+			ELEMENT[id74] occurrences matches {0} 
+			ELEMENT[id70] occurrences matches {0} 
+		}
+	}
+

@@ -1,0 +1,6 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Att registrera en berättande beskrivning och klinisk tolkning av de fynd som observerats under fysisk bröstundersökning.",
+    "use": "Används för registrera en berättande beskrivning och klinisk tolkning av resultaten som observerats under en fysisk bröstundersökning.\r\n\r\nDen här arketypen har utformats speciellt för att användas i \"Undersökningsdetaljer\" -SLOT i OBSERVATION.exam eller ACTION.procedure-arketyp, men kan även användas inom andra ENTRY- eller CLUSTER-arketyper, där det är kliniskt lämpligt.\r\n\r\nAnvänds för att skapa ett ramverk där CLUSTER-arketyper kan kapslas i SLOT för undersökningsresultat för att registrera ytterligare strukturerade fysiska undersökningsresultat.\r\n\r\nCLUSTER.exclusion_exam-arketypen kan kapslas i SLOT-undersökningen för att eventuellt spela in explicita detaljer om att undersökningen inte utförs.\r\n\r\nAnvänds för att införliva de berättande beskrivningarna av kliniska fynd i befintliga eller äldre kliniska system i ett arketypiskt format med hjälp av dataelementet 'Klinisk beskrivning'.",
+    "misuse": "Inte utformad för att användas som registrering av klinisk historia - använd specifika OBSERVATION- och CLUSTER-arketyper. Till exempel OBSERVATION.story och CLUSTER.symptom_sign."
+}

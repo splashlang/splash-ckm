@@ -1,0 +1,108 @@
+{
+    "id1": {
+        "text": "CRB-65 score",
+        "description": "An assessment score used within a community or primary care setting to estimate the severity of community-acquired pneumonia.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any point in time event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Confusion",
+        "description": "Does the patient have recent onset confusion?",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Yes",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Respiratory rate",
+        "description": "Does the patient have a respiratory rate equal to or greater than 30 /min?",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Yes",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Blood pressure",
+        "description": "Does the patient have a systolic blood pressure <90 OR a diastolic blood pressure ≤60 mmHg?",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Yes",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "id15": {
+        "text": "Age",
+        "description": "Is the patient 65 years or older?",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Yes",
+        "description": "",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Total score",
+        "description": "The total sum of each component variable for the CRB-65 score.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Grade",
+        "description": "Assessment of severity based on the CRB-65 score.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Low severity",
+        "description": "CRB-65 score 0: Low risk of death.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Moderate severity",
+        "description": "CRB-65 score 1-2: Moderate risk of death.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "High severity",
+        "description": "CRB-65 score 3-4: High risk of death.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Extension SLOT",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR. ",
+        "adl14_code": "at0022"
+    },
+    "ac9000": {
+        "text": "Grade (synthesised)",
+        "description": "Assessment of severity based on the CRB-65 score. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

@@ -1,0 +1,35 @@
+{
+    "id1": {
+        "text": "Informe",
+        "description": "Documento para comunicar información con otros, generalmente en respuesta a una solicitud de otra parte.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Identificación del informe",
+        "description": "Información identificativa sobre el informe.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Estado",
+        "description": "Estado del informe completo. Nota: Este no es el estado de cualquiera de los componentes del informe.",
+        "comment": "*Multiple instances are allowed to represent different aspects or categories of status. (en)",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Extensión",
+        "description": "*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)",
+        "comment": "*For example: local information requirements; or additional metadata to align with FHIR. (en)",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "*Comment (en)",
+        "description": "*A narrative statement concerning the diagnostic report as a whole. (en)",
+        "comment": "*For example: justification for a change or cancellation, recommended time frame for action, or a recommendation to repeat the investigation. (en)",
+        "adl14_code": "at0007"
+    },
+    "at9000": {
+        "text": "evento",
+        "description": "evento",
+        "adl14_code": "at9000"
+    }
+}

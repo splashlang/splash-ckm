@@ -1,0 +1,125 @@
+{
+    "id1": {
+        "text": "Sondeig de detecció d'un problema/diagnòstic",
+        "description": "Sèrie de preguntes i respostes relacionades, utilitzades per a detectar qüestions, problemes o diagnòstics.",
+        "comment": "Les respostes poden ser autodiagnosticades.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Qualsevol esdeveniment",
+        "description": "Esdeveniment predeterminat i no especificat d’un moment específic o interval que es pot definir clarament en una plantilla o en temps d’execució.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Nom del problema/diagnòstic",
+        "description": "Identificació d'una qüestió, problema o diagnòstic, o grup de qüestions, problemes o diagnòstics, pel seu nom.",
+        "comment": "Es recomana programar el \"Nom del problema/diagnòstic\" amb una terminologia, sempre que sigui possible.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Presència?",
+        "description": "Existeix un historial de la qüestió, problema o diagnòstic específic?",
+        "comment": "En una plantilla, l'element de dades normalment es tornaria a nomenar a la pregunta específica formulada. El conjunt de valors proposats es poden adaptar per a l'ús local utilitzant l'elecció del tipus de dades DV_TEXT o DV_BOOLEAN per ajustar-se a cada cas d'ús específic.",
+        "adl14_code": "at0005"
+    },
+    "id22": {
+        "text": "Extensió",
+        "description": "Informació addicional necessària per a expandir el model amb el contingut local o per alinear-se amb altres models/formalismes de referència.",
+        "comment": "Per exemple: requisits locals d'informació o metadades addicionals per alinear-se amb equivalents de FHIR.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Problema o diagnòstic específic",
+        "description": "Dades sobre una qüestió, problema o diagnòstic específic, o grup de problemes o diagnòstics rellevants per a un objectiu de detecció.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Sí",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Observacions",
+        "description": "Informació addicional sobre una qüestió específica, problema o pregunta de diagnòstic, no recollida en altres caselles.",
+        "adl14_code": "at0025"
+    },
+    "at27": {
+        "text": "Desconegut",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Cap problema o diagnòstic?",
+        "description": "Hi ha un historial amb qualsevol qüestió, problema o diagnòstic rellevant per a un objectiu de detecció?",
+        "comment": "En una plantilla, l'element de dades normalment es tornaria a nomenar a la pregunta específica formulada. El conjunt de valors proposats es poden adaptar per a l'ús local utilitzant l'elecció del tipus de dades DV_TEXT o DV_BOOLEAN per ajustar-se a cada cas d'ús específic.",
+        "adl14_code": "at0028"
+    },
+    "at31": {
+        "text": "Sí",
+        "description": "",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Desconegut",
+        "description": "",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Propòsit de la detecció",
+        "description": "Context o raó de la detecció.",
+        "comment": "Aquest element de dades està destinat a aportar un context per als grups de preguntes/respostes quan es consulti posteriorment. No s'espera que aquest element de dades es mostri al pacient, sinó que es guardi en dades. \r\nPer exemple: detecció de preadmissió o el nom del sondeig actual.",
+        "adl14_code": "at0034"
+    },
+    "id40": {
+        "text": "Dades addicionals",
+        "description": "Dades estructurades o preguntes sobre la qüestió, problema o diagnòstic específic.",
+        "comment": "Per exemple, l'hospital on es va tractar.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Data/hora",
+        "description": "Indicació de la data/hora relacionada amb la qüestió, problema o diagnòstic.",
+        "comment": "L'element de dades \"Moment\" s'ha modelat deliberadament de manera imprecisa per donar suport a diverses formes en què els sondejos poden utilitzar-se per a registrar quan va ocórrer una qüestió, problema o diagnòstic. La semàntica específica i prevista es pot aclarir en una plantilla. Per exemple: la data/hora actual; la data d'inici i fi de quan va ocórrer la qüestió, problema o diagnòstic; la duració de la qüestió, problema o diagnòstic; l'interval de temps durant el qual es va produir la qüestió, problema o diagnòstic; l'edat de la persona en el moment de la qüestió, problema o diagnòstic; o la duració de temps des que va ocórrer. Una dada parcial és vàlida, utilitzant el tipus de dada DV_DATA_TIME per registrar només un any.",
+        "adl14_code": "at0040"
+    },
+    "id43": {
+        "text": "Dades addicionals",
+        "description": "Dades estructurades o preguntes sobre la detecció de qüestions, problemes o diagnòstics.",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "Descripció",
+        "description": "Informació addicional sobre l'historial de qualsevol qüestió, problema o diagnòstic revelant per a un objectiu de detecció.",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "*Unsure (en)",
+        "description": "",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "*Unsure (en)",
+        "description": "",
+        "adl14_code": "at0045"
+    },
+    "ac9000": {
+        "text": "Cap problema o diagnòstic? (synthesised)",
+        "description": "Hi ha un historial amb qualsevol qüestió, problema o diagnòstic rellevant per a un objectiu de detecció? (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Presència? (synthesised)",
+        "description": "Existeix un historial de la qüestió, problema o diagnòstic específic? (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

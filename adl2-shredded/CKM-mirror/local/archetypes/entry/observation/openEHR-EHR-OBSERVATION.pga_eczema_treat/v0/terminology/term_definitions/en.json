@@ -1,0 +1,53 @@
+{
+    "id1": {
+        "text": "PGA eczema (TREAT)",
+        "description": "Patient global assessment (PGA) to describe the severity of their eczema for the treatment of severe atopic eczema trial (TREAT).",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Assessment",
+        "description": "The patient's assessment of their eczema.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Clear",
+        "description": "Clear.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Almost clear",
+        "description": "Almost clear.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Mild disease",
+        "description": "Mild disease.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Moderate disease",
+        "description": "Moderate disease.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Severe disease",
+        "description": "Severe disease.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Very severe disease",
+        "description": "Very severe disease.",
+        "adl14_code": "at0010"
+    },
+    "id13": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0012"
+    }
+}

@@ -1,0 +1,83 @@
+{
+    "id1": {
+        "text": "Medication use statement",
+        "description": "An assertion about the current use of a single medication by an individual.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Medication name",
+        "description": "Name of the medication.",
+        "comment": "It is strongly recommended that the 'Medication name' be coded with a terminology capable of triggering decision support, where possible. Free text entry should only be used if there is no appropriate terminology available or for customised extemporaneous preparations. The extent of coding may vary from the simple generic or product name of the medication item through to structured details about the actual medication pack to be used. Free text entry should only be used if there is no appropriate terminology available. For example: 'Plaquenil'; 'Ibrutinib 420 mg tablet'; 'Rectinol ointment, 50 g, tube'; or 'Hydrofibre dressing with silver'.\r\n",
+        "adl14_code": "at0006"
+    },
+    "id24": {
+        "text": "Clinical indication",
+        "description": "The clinical symptom, sign or diagnosis that necessitates the use of the medication.",
+        "comment": "For example: 'Angina' or 'Migraine'. Coding of the clinical indication with a terminology is preferred, where possible. This data element has multiple occurrences to allow recording of more than one clinical indication per medication.",
+        "adl14_code": "at0023"
+    },
+    "id27": {
+        "text": "Last administered",
+        "description": "The date and time when the medication was last taken by, or administered to, the individual.",
+        "comment": "For example: the time warfarin was last taken at home prior to admission to hospital; or when the last dose was administered before a transfer from hospital to aged care.",
+        "adl14_code": "at0026"
+    },
+    "id30": {
+        "text": "Comment",
+        "description": "Additional narrative about the medication statement not captured in other fields.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Route of administration",
+        "description": "The route by which the medication is administrated into the body.",
+        "comment": "For example: 'oral', 'intravenous', or 'topical'. Coding of the route with a terminology is preferred, where possible.",
+        "adl14_code": "at0030"
+    },
+    "id33": {
+        "text": "Description",
+        "description": "Narrative description of the use of the medication.",
+        "adl14_code": "at0032"
+    },
+    "id38": {
+        "text": "Endpoint",
+        "description": "The intended absolute end date for the use of the medication or a textual indication that the medication will be used indefinitely.",
+        "comment": "The DV_DATE_TIME datatype can indicate a precise, absolute date and optional time for the intended end of a limited course of medication - for example, the endpoint of a course of antibiotics the sender has just initiated. The DV_CODED_TEXT option can also be used to record that the medication is intended for indefinite use, for example, potentially lifelong use of an antihypertensive medication.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Indefinite",
+        "description": "There is no proposed end date for this medication.",
+        "adl14_code": "at0038"
+    },
+    "id46": {
+        "text": "Structured dose and timing",
+        "description": "Details of structured dose and timing directions.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Medication details",
+        "description": "Structured details about the overall medication including strength, form and constituent substances.",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "Overall directions description",
+        "description": "Complete narrative description about how the ordered item is to be used.",
+        "adl14_code": "at0047"
+    },
+    "id49": {
+        "text": "Addtional details",
+        "description": "Structured details about the medication use.",
+        "adl14_code": "at0048"
+    }
+}

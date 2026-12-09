@@ -1,0 +1,21 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Andel administrerad eller ordinerad syrgas i inandningsluft.",
+    "use": "Kan användas i INSTRUCTION-arketyper för att specificera ordination av syrgas, i ACTION-arketyper för att registrera syrgasbehandling. \r\nKan även användas i OBSERVATION-arketyper (exempelvis Andning) som del av patientens tillstånd (state) när kunskap om syrgaskoncentration är viktig för att kunna tolka observationen.\r\n\r\nFältet \"Detaljer om administrationssätt\" kan användas för att ange strukturerad information om syretillförseln, exempelvis befuktning eller assisterad ventilation. Detta är relevant om det finns en OBSERVATION-arketyp på toppnivå där den här arketypen är inkapslad, exempelvis Pulsoximetri (OBSERVATION.pulse_oximetry). I andra användningsfall, där själva syretillförseln är begreppet i fokus, till exempel en arketyp om mekanisk ventilation, kan denna arketyp att vara användbar för att registrera mängden syre som individen får.\r\n\r\nKan även användas vid beräkning av förhållandet FiO₂/PaO₂, i tillägg till andra algoritmer inom intensivvård, exempelvis syreextraktionskvot.\r\n\r\nAtmosfärstrycket antas motsvara trycket vid havsnivån, om inget annat anges.\r\n\r\nOm inget annat anges så antas värden på 21% O₂, FiO₂ på 0,21 och syrgasflöde på noll liter per minut antas.\r\n\r\n\"Inandad syrekoncentration\" innebär mängden syre som har ordinerats eller administrerats som normalt registreras i patientjournal t.ex. \"patienten är på 30% syre\" och är inte avsedd att fånga den faktiska \"fysiologiska\" mängden syre som patienten får, vilket kan variera beroende på administrationssätt och andra yttre förhållanden, till exempel om personen andas ytligt eller är tar ofta bort näsgrimman.",
+    "misuse": "Använd ej för andra gaser, exempelvis lustgas.",
+    "keywords": [
+        "andning",
+        "oxygen",
+        "syre",
+        "syrgas",
+        "luft",
+        "respiration",
+        "flöde",
+        "flödeshastighet",
+        "syrgastillförsel",
+        "syrgasbehandling",
+        "O2",
+        "O₂",
+        "FiO2"
+    ]
+}

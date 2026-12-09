@@ -1,0 +1,13 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record the results for each component parameter and their total sum for the SOFA score.",
+    "use": "Use to record the results for each component parameter and their total sum for the SOFA score.\r\n\r\nSOFA score is usually used in intensive care units and in acute settings, but can be used in all patients where organ dysfunction is suspected or identified, for example in sepsis patients.\r\n\r\nSOFA score is used in adults over the age of 16.",
+    "misuse": "Not to be used to record actual measurements for each component. Use specific OBSERVATION archetypes for this purpose:\r\n- OBSERVATION.pf_ratio;\r\n- OBSERVATION.blood_pressure;\r\n- OBSERVATION.glasgow_coma_scale; and\r\n- OBSERVATION.laboratory_test.\r\n\r\nNot to be used to record SOFA score in children younger than 16 years of age.\r\n\r\nNot to be used to record qSOFA (quick SOFA). Use the archetype OBSERVATION.qsofa_score for this purpose.",
+    "keywords": [
+        "sepsis",
+        "organ failure",
+        "organ dysfunction",
+        "septic shock",
+        "infection"
+    ]
+}

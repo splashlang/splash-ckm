@@ -1,0 +1,58 @@
+{
+    "id1": {
+        "text": "واقعة صحية",
+        "description": "*Details about a specific health-related event. (en)",
+        "comment": "*For example: a poisoning, overdose or trauma. (en)",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "*Event name(en)",
+        "description": "*Identification of the event that occurred.(en)",
+        "adl14_code": "at0001"
+    },
+    "id8": {
+        "text": "*Circumstances(en)",
+        "description": "*Narrative description the context and circumstances surrounding the event.(en)",
+        "adl14_code": "at0007"
+    },
+    "id3": {
+        "text": "*Clinical description (en)",
+        "description": "*A narrative description of the event.(en)",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "*Time elapsed(en)",
+        "description": "*The time between the event and the time of clinical assessment.(en)",
+        "adl14_code": "at0005"
+    },
+    "id9": {
+        "text": "*Contributing factor(en)",
+        "description": "*Identification of factors contributing to the occurrence of the event.(en)",
+        "adl14_code": "at0008"
+    },
+    "id4": {
+        "text": "*Preceding symptoms and events(en)",
+        "description": "*Symptoms and events which preceded the index event.(en)",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "*Associated symptoms and events(en)",
+        "description": "*Symptoms and events which occurred at the time of the index event.(en)",
+        "adl14_code": "at0004"
+    },
+    "id10": {
+        "text": "*Additional details (en)",
+        "description": "*Structured details about specific aspects of the event. (en)",
+        "adl14_code": "at0009"
+    },
+    "id7": {
+        "text": "*Witness (en)",
+        "description": "*Identification of an individual who witnessed the event. (en)",
+        "adl14_code": "at0006"
+    },
+    "id11": {
+        "text": "*Comment (en)",
+        "description": "*Additional narrative about the health event, not captured in other fields. (en)",
+        "adl14_code": "at0010"
+    }
+}

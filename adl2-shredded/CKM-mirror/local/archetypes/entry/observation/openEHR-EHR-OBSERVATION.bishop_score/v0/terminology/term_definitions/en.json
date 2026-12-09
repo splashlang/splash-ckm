@@ -1,0 +1,146 @@
+{
+    "id1": {
+        "text": "Bishop score",
+        "description": "Assessment of readiness of the cervix in anticipation of induction of labour.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Fetal station",
+        "description": "The position of the fetal head in relation to the ischial spines.",
+        "comment": "Negative numbers indicate that the head is further inside than the ischial spines and positive numbers show that the head is below the level of the ischial spines.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "- 3",
+        "description": "Fetal station is 3cm above the level of the ischial spines.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "- 2",
+        "description": "Fetal station is 2cm above the level of the ischial spines.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "-1, 0",
+        "description": "Fetal station is 1cm above the level of the ischial spines or leveled with the ischial spines; 0cm.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "+1, +2",
+        "description": "Fetal station is 1 or 2cm below the level of the ischial spines.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Dilation",
+        "description": "Diameter of the cervical os.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Closed",
+        "description": "The cervical os is closed.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "1-2 cm",
+        "description": "The cervical os is 1-2 cm dilated.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "3-4 cm",
+        "description": "The cervical os is 3-4 cm dilated.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "5+ cm",
+        "description": "The cervical os is 5+ cm dilated.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Effacement",
+        "description": "Thinning of the cervix.",
+        "comment": "A fully effaced cervix (80+%) is described as paper-thin.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "0 - 30%",
+        "description": "Cervical effacement is estimated to 0 - 30%.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "40 - 50%",
+        "description": "Cervical effacement is estimated to 40 - 50%.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "60 - 70%",
+        "description": "Cervical effacement is estimated to 60 - 70%.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "80+ %",
+        "description": "Cervical effacement is estimated to 80+ %.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Consistency",
+        "description": "The amount of softening of the cervix, indicating a decline in the tissue tensile strength.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Firm",
+        "description": "The cervix feels firm.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Medium",
+        "description": "The cervix feels neither firm nor soft, but in between.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Soft",
+        "description": "The cervix feels soft.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Position",
+        "description": "Position of the cervix.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Posterior",
+        "description": "The cervix is located posteriorly, towards the sacrum.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Middle",
+        "description": "The cervix is located centrally, in the typical anatomical position.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Anterior",
+        "description": "The cervix is located anteriorly, towards the pubis.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Total score",
+        "description": "Sum of the individual scores assigned for each of the contributing variables.",
+        "comment": "Total score may be generated at run-time. ",
+        "adl14_code": "at0027"
+    },
+    "id31": {
+        "text": "Comment",
+        "description": "Additional narrative about the overall Bishop score not captured in other fields.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0031"
+    }
+}

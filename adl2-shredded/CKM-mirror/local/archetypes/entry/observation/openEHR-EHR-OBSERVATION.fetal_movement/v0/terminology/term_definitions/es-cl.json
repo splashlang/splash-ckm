@@ -1,0 +1,89 @@
+{
+    "id1": {
+        "text": "Movimiento del feto",
+        "description": "*Spontaneous movements of the fetus in utero, as perceived by the mother. (en)",
+        "comment": "*Movements include kicks, jabs, rolls, twists, and turns. (en)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Cualquier evento",
+        "description": "*",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Presencia",
+        "description": "La presencia de  movimientos espontáneos",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Número de ocurrencias",
+        "description": "El número  de ocurrencias  en un tiempo determinado",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Movimientos fetal sentidos",
+        "description": "Movimientos fetales sentidos",
+        "adl14_code": "at0007"
+    },
+    "at11": {
+        "text": "Movimientos Fetal no sentidos",
+        "description": "No se sienten los movimientos fetales",
+        "adl14_code": "at0011"
+    },
+    "id20": {
+        "text": "Patrón",
+        "description": "Patrón de movimientos fetales",
+        "adl14_code": "at0019"
+    },
+    "at21": {
+        "text": "Aumentados",
+        "description": "Los movimientos fetales ocurren más frecuentemente que lo esperado",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Normales",
+        "description": "El feto se mueve y patea normalmente",
+        "adl14_code": "at0022"
+    },
+    "at24": {
+        "text": "Disminuidos",
+        "description": "Se reducen los movimientos fetales",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "*Elapsed time (en)",
+        "description": "*Duration since last spontaneous fetal movement was noticed by mother. (en)",
+        "adl14_code": "at0025"
+    },
+    "id28": {
+        "text": "*Monitored period (en)",
+        "description": "*Period of time during which the number of spontaneous fetal movements are counted or observed. (en)",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "*Description(en)",
+        "description": "*Narrative description of the fetal movements as noted by the mother.(en)",
+        "adl14_code": "at0028"
+    },
+    "id31": {
+        "text": "*Extension (en)",
+        "description": "*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)",
+        "comment": "*For example: local information requirements; or additional metadata to align with FHIR. (en)",
+        "adl14_code": "at0030"
+    },
+    "ac9000": {
+        "text": "Presencia (synthesised)",
+        "description": "La presencia de  movimientos espontáneos (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Patrón (synthesised)",
+        "description": "Patrón de movimientos fetales (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "at9002": {
+        "text": "* total (en)",
+        "description": "* total (en)",
+        "adl14_code": "at9002"
+    }
+}

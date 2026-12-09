@@ -1,0 +1,75 @@
+{
+    "id1": {
+        "text": "Fysiska dimensioner",
+        "description": "Spatiala (rumsliga) mått på en anatomisk struktur, ett föremål eller en vätska som är en del av, finns i eller kommer från en individs kropp.",
+        "adl14_code": "at0000"
+    },
+    "id47": {
+        "text": "Volym",
+        "description": "Den mängd tredimensionellt utrymme som upptas av en struktur eller ett föremål.",
+        "adl14_code": "at0046"
+    },
+    "id50": {
+        "text": "Längd",
+        "description": "Den längsta dimensionen av en anatomisk struktur eller ett föremål, vanligtvis i linje med dess primära anatomiska eller longitudinella axel.",
+        "comment": "Detta datafält har flera förekomster för att möjliggöra registrering av mer än en längd.\r\n\r\nOm orienteringen av en anatomisk struktur eller ett objekt är oklar kan varje dimension registreras med hjälp av samma fält upprepade gånger, t.ex. ”längd × längd × längd”.",
+        "adl14_code": "at0049"
+    },
+    "id51": {
+        "text": "Bredd",
+        "description": "Dimensionen vinkelrätt mot längden, mätt i koronal (vänster till höger) eller transversal (sida till sida) riktning, representerar ofta den näst längsta axeln.",
+        "comment": "Detta datafält har flera förekomster för att möjliggöra registrering av mer än en bredd. Till exempel den bredaste och smalaste delen av en onormal massa.",
+        "adl14_code": "at0050"
+    },
+    "id53": {
+        "text": "Diameter",
+        "description": "Längden på en rak linje som går genom ett föremåls centrum från ena sidan till den motsatta sidan, vanligtvis mätt över dess bredaste del.",
+        "comment": "Detta datafält har flera förekomster för att möjliggöra registrering av flera diametrar.\r\n\r\nOm orienteringen av en anatomisk struktur eller ett objekt är oklar, använd flera förekomster av samma datafält för att registrera diametern längs två eller flera axlar utan en specifik orientering. Exempelvis en lesion med diametrar som registrerats som 3 × 4 mm avser mätningar längs två vinkelräta axlar utan att definiera vilken som är längd eller bredd.",
+        "adl14_code": "at0052"
+    },
+    "id54": {
+        "text": "Djup",
+        "description": "Det vertikala avståndet från en neutral bas eller referensyta till en lägre punkt på en anatomisk struktur eller ett föremål.",
+        "comment": "Exempelvis djupet på ett sår från den normala hudytan.\r\n\r\nDetta datafält har flera förekomster för att möjliggöra registrering av den djupaste och grundaste delen av en hudlesion, eller det maximala och minimala djupet av en intern tumör i mjukvävnad.",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "Höjd",
+        "description": "Det vertikala avståndet från en neutral bas eller referensyta till en högre punkt på en anatomisk struktur eller ett föremål.",
+        "comment": "Exempelvis en lesions höjd från den normala hudytan eller ett provmaterials höjd från ytan av ett bord.\r\n\r\nDetta datafält har flera förekomster för att möjliggöra registrering av mer än en höjd. Exempelvis en tumörs maximala och minimala höjd över hudytan.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Omkrets/perimeter",
+        "description": "Det linjära avståndet runt ett föremåls ytterkant eller gräns.",
+        "comment": "Vanligtvis används omkrets på svenska och då för samtliga former, dvs. oregelbundna, månghörniga, cirkulära eller nästan cirkulära.\r\n\r\nDetta datafält har flera förekomster för att möjliggöra registrering av flera omkretsar. Till exempel den inre och yttre omkretsen av ett ärr eller en ojämn hudförändring eller den inre och yttre omkretsen av en cysta eller knöl som uppmätts på olika platser.",
+        "adl14_code": "at0055"
+    },
+    "id81": {
+        "text": "Radie",
+        "description": "Längden på en rak linje från ett föremåls centrum till dess yta eller avgränsning, vilket normalt motsvarar halva diametern.",
+        "comment": "Detta datafält har flera förekomster för att möjliggöra registrering av flera radier. Exempelvis den maximala och minimala radien för en cysta eller knuta.",
+        "adl14_code": "at0080"
+    },
+    "id82": {
+        "text": "Yta",
+        "description": "Det beräknade utrymmet för en struktur eller ett föremål i två dimensioner.",
+        "adl14_code": "at0081"
+    },
+    "id83": {
+        "text": "Tjocklek",
+        "description": "Avståndet mellan två motsatta ytor eller gränser i en anatomisk struktur eller ett föremål.",
+        "comment": "Exempelvis, tjockleken på ett vävnadsskikt, en organvägg eller ett snitt av en biopsi.\r\n\r\nDetta datafält har flera förekomster för att möjliggöra registrering av flera tjocklekar. Exempelvis den maximala och minimala tjockleken på en cystvägg.",
+        "adl14_code": "at0082"
+    },
+    "at9000": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* Area (en)",
+        "description": "* Area (en)",
+        "adl14_code": "at9001"
+    }
+}

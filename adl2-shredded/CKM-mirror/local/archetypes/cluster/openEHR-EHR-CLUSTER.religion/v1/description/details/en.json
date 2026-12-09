@@ -1,0 +1,23 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record the identification of the individual's religious or non-religious beliefs and/or practices which may be used for purposes related to provision of healthcare or other services.",
+    "use": "Use to record the identification of the individual's religious or non-religious beliefs and/or practices and a general description about the impact of the individual's identified religious affiliation on the delivery of health services.\r\n\r\nIf this archetype is being used within a health record context where a demographic server is deployed, then the relevant demographic data may be used to populate the data elements in this archetype.\r\n\r\nThis archetype has been designed to be used within the EVALUATION.social_summary or other archetypes where clinically relevant.\r\n\r\nIf the religion of someone other than the subject of care, such as their parents, needs to be recorded, restrict the \"Subject\" reference model element to specify the role.",
+    "misuse": "Not to be used to record the specific preferences for care that may be related to a religious affiliation, especially those that might drive decision support. For example, record a dietary preference within archetypes recording diet requirements or a treatment preference within archetypes recording patient preferences.",
+    "keywords": [
+        "religion",
+        "spiritual",
+        "belief",
+        "religious",
+        "atheism",
+        "agnosticism",
+        "attitude",
+        "sacred",
+        "profane",
+        "secular",
+        "atheist",
+        "agnostic",
+        "faith",
+        "creed",
+        "practice"
+    ]
+}

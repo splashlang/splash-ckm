@@ -1,0 +1,12 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Identifizierung von Personen mit gefährlichen und schädlichen Alkoholkonsum, Anzeichen für Alkoholabhängigkeit und schädlichen Folgen von Alkoholkonsum.",
+    "use": "Zur Darstellung der Ergebnisse des AUDIT-Screening-Tests (oder des AUDIT-C-Tests) als Mittel zur Identifizierung von Personen mit gefährlichen und schädlichen Alkoholkonsum, Anzeichen für Alkoholabhängigkeit und schädlichen Folgen von Alkoholkonsum. Der Test kann im Rahmen eines mündlichen Gesprächs oder in Form eines Selbsttests durchgeführt werden.\r\n\r\nJede Frage des AUDIT-Tests wird als separates Datenelement erfasst. Aus praktischen Gründen wird in diesem Archetyp jedes Datenelement nicht als vollständige Frage, sondern als Zusammenfassung des Themas der Frage gekennzeichnet. Die vollständige Frage, auf die sich jedes Datenelement bezieht, wird in der \"Beschreibung\" für jedes Datenelement angegeben. Zum Beispiel: \"Wie oft haben Sie im vergangenen Jahr mindestens 6 Getränke bei einer Gelegenheit getrunken?\" wird als Datenelement \"Rauschtrinken\" dargestellt.\r\n\r\nDer AUDIT-C Test ist eine verkürzte Version des AUDIT-Tests und enthält lediglich die ersten drei Fragen zum Konsumverhalten.",
+    "misuse": "Nicht zur Aufzeichnung eines Tagebuchs über den Alkoholkonsum zu verwenden - Verwenden Sie hierzu den Archetyp OBSERVATION.alcohol_use.\r\n\r\nNicht zur Darstellung zusammenfassender Informationen über das typische Muster des Alkoholkonsums einer Person - Verwenden Sie hierzu den Archetyp EVALUATION.alcohol_consumption_summary.",
+    "keywords": [
+        "AUDIT",
+        "AUDIT-C",
+        "Alkohol",
+        "Rausch"
+    ]
+}

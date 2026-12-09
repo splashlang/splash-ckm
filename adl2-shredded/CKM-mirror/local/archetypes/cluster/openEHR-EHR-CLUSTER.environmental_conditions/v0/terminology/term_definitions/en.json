@@ -1,0 +1,59 @@
+{
+    "id1": {
+        "text": "Environmental conditions",
+        "description": "The physical environment surrounding an individual.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Ambient temperature",
+        "description": "The temperature of the environment in which the individual is situated.",
+        "comment": "If this archetype is used within a state model, the assumed value is 21 degrees Celsius or 69.8 degrees Fahrenheit.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Relative humidity",
+        "description": "Humidity of the environment in which the individual is situated.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Wind velocity",
+        "description": "Measure of wind velocity.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Wind chill temperature",
+        "description": "The apparent temperature felt on exposed skin, which is a function of the air temperature and wind speed.",
+        "adl14_code": "at0005"
+    },
+    "id11": {
+        "text": "Wet bulb globe temperature",
+        "description": "A composite temperature used to estimate the effect of temperature, humidity, and solar radiation on humans.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Atmospheric pressure",
+        "description": "The pressure of the atmosphere surrounding an individual.",
+        "comment": "For example: the pressure when exercising at altitude; or pressure within a hyperbaric chamber.",
+        "adl14_code": "at0011"
+    },
+    "at9000": {
+        "text": "Temperature",
+        "description": "Temperature",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "Qualified real",
+        "description": "Qualified real",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "Velocity",
+        "description": "Velocity",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "Pressure",
+        "description": "Pressure",
+        "adl14_code": "at9003"
+    }
+}

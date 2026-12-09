@@ -1,0 +1,234 @@
+{
+    "id1": {
+        "text": "Familienanamnese",
+        "description": "Zusammenfassende Angaben zu den klinisch signifikanten, gesundheitlichen Problemen von Familienmitgliedern.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Zusammenfassung",
+        "description": "Übersicht der Probleme, Diagnosen, psychosoziale, ökologische und genetische Marker, die bei Familienmitgliedern festgestellt wurden.",
+        "comment": "Dieses Feld kann verwendet werden, um eine Zusammenfassung oder Schlussfolgerung aus allen Befunden zu erfassen. Es ist auch für die klinischen Aufzeichnungen von unstrukturierten Informationen zur Familienanamnese geeignet oder um Textdaten aus bestehenden/älteren klinischen Systemen zu importieren.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Pro Familienmitglied",
+        "description": "Angaben zu einem bestimmten Familienmitglied.",
+        "comment": "Die Datenelemente in diesem Cluster beziehen sich auf die Person, die entweder durch ihren Namen oder durch ihren Alias identifiziert wird. Wiederholen Sie die Verwendung des Clusters für andere Familienmitglieder.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Name des Familienmitglieds",
+        "description": "Name des Familienmitglieds.",
+        "comment": "Zum Beispiel: \"Tante Susan\" oder \"Susan Smith\". Aus Datenschutzgründen ist dies jedoch möglicherweise nicht für die Aufzeichnung, gemeinsame Nutzung oder öffentliche Darstellung geeignet und in dieser Situation sollte das Item \"Alias\" verwendet werden.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Geburtsdatum",
+        "description": "Vollständiges oder unvollständiges Geburtsdatum des Familienmitglieds.",
+        "adl14_code": "at0005"
+    },
+    "id9": {
+        "text": "Klinische Anamnese",
+        "description": "Angabe über Probleme oder Diagnosen des Familienmitglieds.",
+        "comment": "Wenn mehrere Angaben erforderlich sind, empfiehlt es sich, der Archetyp EVALUATION.Problem/Diagnose oder ACTION.Prozedur zu verwenden. Die Pflegeperson identifziert das \"Subject of Care\" als das Familienmitglied und nicht den Patienten laut Krankenakten.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Name des Problems/der Diagnose",
+        "description": "Benennung des Problems oder Diagnose bei einem bestimmten Familienmitglied.",
+        "comment": "Die Kodierung des Problems oder der Diagnose des Familienmitglieds mit einer Terminologie wird nach Möglichkeit bevorzugt. Kann eine Verknüpfung von diesem Datenelement zu einem ausführlichen Datensatz eines Problems/einer Diagnose mit Hilfe des Archetyps EVALUATION.problem_diagnosis herstellen, wobei die Pflegeperson \"Subject of Care\" das Familienmitglied und nicht der Patient ist.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Erkrankungsalter",
+        "description": "Geschätztes oder tatsächliches Alter des Familienmitglieds, als das Problem/die Diagnose klinisch erkannt wurde.",
+        "comment": "Bei mehrfach vorkommenden gesundheitlichen Problemen, beschreibt dies das erstmalige Auftreten des Problems.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Todesalter",
+        "description": "Genaues oder geschätztes Alter des Familienmitglieds beim Tod.",
+        "comment": "Das erfasste Todesalter kann nützlich sein, wenn das Problem oder die Diagnose, welche den Tod des Familienmietglieds verursachte, als Risikofaktor in der Patientenakte des Patienten angesehen wird. Zum Beispiel: Der Tod der Mutter an Brustkrebs im jungen Alter erhöht das Risiko von Brustkrebs bei einer Tochter erheblich.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Klinische Beschreibung",
+        "description": "Beschreibung oder Kommentare zu klinischen Aspekten des Problems/der Diagnose eines Familienmitglieds.",
+        "adl14_code": "at0012"
+    },
+    "id15": {
+        "text": "Todesursache?",
+        "description": "Zusammenhang des Problems/der Diagnose mit dem Tod dieses Familienmitglieds.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Verwandtschaftsverhältnis",
+        "description": "Das Verhältnis des Familienmitglieds zur betreuten Person \"Subject of care\".",
+        "comment": "Zum Beispiel: Mutter, Stiefvater, Großmutter mütterlicherseits oder Onkel väterlicherseits. Wenn es möglich ist, sollte das Verhältnis nach einer Terminologie kodiert werden. Sofern erforderlich sollte die Angabe von mütter-/väterlicherseits miterfasst werden.",
+        "adl14_code": "at0016"
+    },
+    "id21": {
+        "text": "Alias/Pseudonym",
+        "description": "Ein alternativer Name oder eine alternative Bezeichnung zur eindeutigen Identifizierung eines Familienmitglieds, ohne einen persönlichen Namen zu verwenden, der die Person öffentlich identifizieren könnte.",
+        "comment": "Dient zur Differenzierung einer Person von mehreren Familienmitgliedern mit identischen Beziehungen. So könnte beispielsweise die Bezeichnung zur Abgrenzung einer bestimmten Schwester von drei bekannten Schwestern \"älteste Schwester\", \"Schwester mit den roten Haaren\" oder \"Schwester #1\" sein.",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Beschreibung des Biomarkers",
+        "description": "Beschreibung der in diesem Familienmitglied ermittelten risikobasierten biologischen Marker.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Verstorben?",
+        "description": "Ist das Familienmitglied verstorben?",
+        "comment": "Erfassen sie dies als \"Wahr\", wenn ein Familienmitglied verstorben ist.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Biomarker",
+        "description": "Ausführliche Information über messbare Indikatoren für einen gesundheitlichen Zustand oder körperliche Verfassung des Familienmitglieds.",
+        "comment": "Zum Beispiel: Ausführliche Informationen über BRCA-Mutationen bei Familienmitgliedern. \r\nHinweis: Künftig werden weitere Datenelemente benötigt, um detaillierte genetische Markerinformationen zu erheben.",
+        "adl14_code": "at0024"
+    },
+    "id27": {
+        "text": "Letzte Aktualisierung",
+        "description": "Das Datum, an dem diese Zusammenfassung der Familienanamnese zuletzt aktualisiert wurde.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Angaben zum Biomarker",
+        "description": "Strukturierte Angaben zu biologischen Markern.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Pro Problem",
+        "description": "Einzelheiten über das Vorliegen eines bestimmten Problems oder einer bestimmten Diagnose bei den Familienmitgliedern.",
+        "comment": "Wenn das Problem eine genetische Veranlagung innerhalb der Familie hat, dann sollten nur genetische Verwandte als Teil dieser Daten berücksichtigt werden. Wenn das Problem psychosoziale oder ökologische Auswirkungen hat, können auch nicht-genetische Familienmitglieder einbezogen werden.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Name des Problems/der Diagnose",
+        "description": "Benennung des Problems/der Diagnose (Name) oder Problem-/Diagnosebezeichnung in der Familie allgemein.",
+        "comment": "Das Problem, für welches die Daten zu allen Familienmitglieder zusammengefasst werden. Die Kodierung der Problemliste mit einer Terminologie wird nach Möglichkeit empfohlen.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Beschreibung",
+        "description": "Beschreibung des Auftretens des Problems oder einer Diagnose bei Familienmitgliedern.",
+        "adl14_code": "at0030"
+    },
+    "id46": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen, die erforderlich sind, um lokale Inhalte zu erfassen oder mit anderen Referenzmodellen/Formalismen abzugleichen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR- oder CIMI-Äquivalente.\r\n",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Anmerkung",
+        "description": "Zusätzliche Informationen über das Familienmitglied, welche nicht bereits an anderen Stellen dokumentiert wurden.\r\n",
+        "adl14_code": "at0046"
+    },
+    "id49": {
+        "text": "Angaben zum Familienmitglied",
+        "description": "Strukturierte Angaben zum bekannten Familienmitglied.",
+        "comment": "Kann strukturierte Angaben enthalten, die das Familienmitglied genauer identifizieren oder andere Angaben, die für die Familienanamnese des Familienmitglieds relevant sind.",
+        "adl14_code": "at0048"
+    },
+    "id54": {
+        "text": "Multimedia",
+        "description": "Multimediale Darstellung der Familienanamnese.",
+        "comment": "Zum Beispiel: ein Stammbaum-Diagramm.",
+        "adl14_code": "at0053"
+    },
+    "id59": {
+        "text": "Todesdatum",
+        "description": "Das vollständige oder unvollständige Todesdatum des Familienmitglieds.",
+        "comment": "Das erfasste Todesdatum kann in Situationen sinnvoll sein, wenn der Monat des Todes einen Hinweis darstellen oder eine Gruppe von Erkrankungen identifizieren kann. Zum Beispiel: Allergene aus der Umwelt, die Atemwegsbeschwerden auslösen; oder Ereignisse wie Weihnachten.",
+        "adl14_code": "at0058"
+    },
+    "id60": {
+        "text": "Angaben zum Problem",
+        "description": "Strukturierte Angaben zum benannten Problem/zur bekannten Diagnose.",
+        "comment": "Zum Beispiel: Prävalenz des Problems/ der Diagnose in der Familie.",
+        "adl14_code": "at0059"
+    },
+    "id61": {
+        "text": "Biologisches Geschlecht",
+        "description": "Das biologische Geschlecht des Familienmitglieds.",
+        "comment": "Wenn es möglich ist, sollte das Geschlecht nach einer Terminologie kodiert werden.",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Direkte Ursache oder enger Zusammenhang",
+        "description": "Das Problem oder die Diagnose war eine unmittelbare Todesursache oder stand in engem Zusammenhang mit dem Tod.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Unabhängig",
+        "description": "Das Problem oder die Diagnose stand mit der Todesursache in keinem Zusammenhang.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Unbestimmt",
+        "description": "Es ist nicht möglich festzustellen, ob das Problem oder die Diagnose in engem Zusammenhang mit der tatsächlichen Todesursache gestanden hat.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "Grad der Verwandtschaft",
+        "description": "Der Grad der Verwandtschaft zwischen der betreuten Person \"Subject of care\" und dem Familienmitglied.",
+        "comment": "Wenn das Datenelement \"Verwandtschaftsverhältnis\" vorkoordinierte Begriffe verwendet, die den Grad der Verwandtschaft enthalten, ist dieses Datenelement redundant.",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Verwandte ersten Grades",
+        "description": "50% genetischer Anteil mit dem Patienten - zum Beispiel Elternteil, Geschwister oder Kind.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Verwandte zweiten Grades",
+        "description": "25% genetischer Anteil mit dem Patienten - zum Beispiel Großeltern, Tanten, Onkel, Nichten, Neffen, Enkelkinder und Halbgeschwister.",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "Verwandte dritten Grades",
+        "description": "12,5% genetischer Anteil mit dem Patienten - zum Beispiel Urgroßeltern, Großtante, Großonkel, erster Cousin, Kinder von Nichten und Neffen und Urenkelkinder.",
+        "adl14_code": "at0067"
+    },
+    "id69": {
+        "text": "Familiäre Linie",
+        "description": "Bestimmung der mütterlichen oder väterlichen Familienlinie in der Verwandtschaft.",
+        "comment": "Wenn das Datenelement \"Verwandtschaftsverhältnis\" vorkoordinierte Begriffe verwendet, die die Familiäre Linie enthalten, ist dieses Datenelement redundant.",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Mutterlinie",
+        "description": "Verwandt durch die Mutter des Patienten.",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "Vaterlinie",
+        "description": "Verwandt durch den Vater des Patienten.",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Auswirkungen",
+        "description": "Gesamtbeurteilung der Auswirkungen eines bei Familienmitgliedern vorhandenen Gesundheitsproblems auf die betreffende Person in ihrer Krankenakte.",
+        "comment": "Dasselbe Problem oder dieselbe Diagnose kann bei Familienmitgliedern, selbst bei gleichem Schweregrad, unterschiedliche Auswirkungen auf die einzelnen Personen in deren Krankenakte haben. Dieser Relevanzfaktor bedeutet, dass die Gesamtauswirkungen des Gesundheitsproblems an die Merkmale der jeweiligen Person in der Krankenakte angepasst werden müssen.",
+        "adl14_code": "at0071"
+    },
+    "ac9000": {
+        "text": "Grad der Verwandtschaft (synthesised)",
+        "description": "Der Grad der Verwandtschaft zwischen der betreuten Person \"Subject of care\" und dem Familienmitglied. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Familiäre Linie (synthesised)",
+        "description": "Bestimmung der mütterlichen oder väterlichen Familienlinie in der Verwandtschaft. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Todesursache? (synthesised)",
+        "description": "Zusammenhang des Problems/der Diagnose mit dem Tod dieses Familienmitglieds. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

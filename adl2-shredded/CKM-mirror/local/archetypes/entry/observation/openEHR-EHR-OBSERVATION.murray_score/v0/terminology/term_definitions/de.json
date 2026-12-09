@@ -1,0 +1,175 @@
+{
+    "id1": {
+        "text": "Murray-Score",
+        "description": "Ein klinisches Instrument zur Abschätzung des Schweregrads eines akuten Lungenschadens.",
+        "comment": "Auch bekannt als der \"Lung injury score\".",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beliebiges Ereignis",
+        "description": "Ein undefiniertes Zeitpunktereignis, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Röntgenbefund der Lunge",
+        "description": "Röntgenergebnisse auf dem Röntgenbild der Lunge.",
+        "adl14_code": "at0004"
+    },
+    "at6": {
+        "text": "Keine",
+        "description": "keine alveolären Verschattungen.",
+        "adl14_code": "at0006"
+    },
+    "at8": {
+        "text": "1 Quadrant",
+        "description": "Alveoläre Verschattungen in 1 Quadranten.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "2 Quadranten",
+        "description": "Alveoläre Verschattungen in 2 Quadranten.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "3 Quadranten",
+        "description": "Alveoläre Verschattungen in 3 Quadranten.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "4 Quadranten",
+        "description": "Alveoläre Verschattungen in allen Quadranten.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Oxygenierungsindex (PaO₂/FiO₂)",
+        "description": "Index der Sauerstoffanreicherung (PaO2/FIO2).",
+        "adl14_code": "at0012"
+    },
+    "at14": {
+        "text": "≥300 mmHg",
+        "description": "Ratio ist größer oder gleich 300.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "225-299 mmHg",
+        "description": "Ratio liegt zwischen 225 und 299.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "175-224 mmHg",
+        "description": "Ratio liegt zwischen 175 und 225.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "100-174 mmHg",
+        "description": "Ratio liegt zwischen 100 und 174.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "<100 mmHg",
+        "description": "Ratio ist weniger als 100.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "PEEP",
+        "description": "Der Positive Endexspiratorische Druck (PEEP), gemessen in cm H₂O.",
+        "adl14_code": "at0019"
+    },
+    "at21": {
+        "text": "≤5 cmH₂O",
+        "description": "PEEP ist kleiner oder gleich 5 cmH₂O.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "6–8 cmH₂O",
+        "description": "PEEP liegt zwischen 6 und 8 cmH₂O.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "9–11 cmH₂O",
+        "description": "PEEP liegt zwischen 9 und 11 cmH₂O",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "12–14 cmH₂O",
+        "description": "PEEP liegt zwischen 12 und 14 cmH₂O.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "≥15 cmH₂O",
+        "description": "PEEP ist größer oder gleich 15 cmH₂O.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Effektive Compliance",
+        "description": "Die Lungen-Compliance, berechnet in ml/cm H₂O.",
+        "comment": "Berechneter Wert, aus VT / ( PIP - PEEP).",
+        "adl14_code": "at0026"
+    },
+    "at28": {
+        "text": "≥80 ml/cmH₂O",
+        "description": "Die Compliance ist größer oder gleich 80 ml/cmH₂O.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "60–79 ml/cmH₂O",
+        "description": "Die Compliance liegt zwischen 60 und 79 ml/cmH₂O.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "40–59 ml/cmH₂O",
+        "description": "Die Compliance liegt zwischen 40 und 59 ml/cmH₂O.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "20–39 ml/cmH₂O",
+        "description": "Die Compliance liegt zwischen 20 und 39 ml/cmH₂O.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "≤19 ml/cmH₂O",
+        "description": "Die Compliance ist kleiner oder gleich 19 ml/cmH₂O.",
+        "adl14_code": "at0032"
+    },
+    "id40": {
+        "text": "Score",
+        "description": "Der Scorewert ergibt sich aus der Summe der Punktwerte \r\ngeteilt durch die Anzahl der erhobenen Untersuchungsparameter.",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "0",
+        "description": "Keine Lungenverletzung.",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "1–2.5",
+        "description": "Leichte bis mittelschwere Lungenverletzung.",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": ">2.5",
+        "description": "Schwere Lungenverletzung (ARDS).",
+        "adl14_code": "at0042"
+    },
+    "id46": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen oder CIMI-Modelle.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Beurteilung des Schweregrades",
+        "description": "Die Beurteilung des Schweregrades der Lungenschädigung, basierend auf dem Murray-Score.\r\n",
+        "adl14_code": "at0046"
+    },
+    "at9000": {
+        "text": "* Qualified real (en)",
+        "description": "* Qualified real (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Beurteilung des Schweregrades (synthesised)",
+        "description": "Die Beurteilung des Schweregrades der Lungenschädigung, basierend auf dem Murray-Score.\r\n (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

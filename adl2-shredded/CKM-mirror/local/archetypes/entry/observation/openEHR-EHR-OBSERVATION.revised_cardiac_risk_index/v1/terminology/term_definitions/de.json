@@ -1,0 +1,143 @@
+{
+    "id1": {
+        "text": "Revised cardiac risk index",
+        "description": "Der Revised Cardiac Risk Index (RCRI) ist ein präoperatives Prognoseinstrument zur Abschätzung des perioperativen Risikos schwerer Herzkomplikationen bei nichtkardialen Eingriffen.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time. (en)",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Erhöhtes Serumkreatinin",
+        "description": "Präoperatives Serumkreatinin ≥2 mg/dl oder ≥177 μmol/L.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Präoperatives Serumkreatinin <2 mg/dl oder <177 μmol/L",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Präoperatives Serumkreatinin ≥2 mg/dl oder ≥177 μmol/L",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Koronare Herzkrankheit",
+        "description": "Vorgeschichte eines wahrscheinlichen oder bestätigten Myokardinfarkts (EKG-Veränderungen oder Enzymveränderungen); positive Ergometrie; aktuelle Angina Pectoris Symptomatik, welche auf myokardiale Ischämie zurückgeführt werden kann; Einsatz von Nitraten; EKG mit pathologicher Q-Zacke.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Nicht vorhanden",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Vorhanden",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Dekompensierte Herzkrankheit",
+        "description": "Vorgeschichte einer dekompensierten Herzkrankheit; Lungenödem; paroxysmale nächtliche Dyspnoe; körperliche Untersuchung mit beidseitigen Rasselgeräuschen oder S3 Galopp; Röntgenthorax mit kardial bedingter pulmonalvenöser Umverteilung; Symptomatisches oder objektivierbares Ansprechen auf Digitalis, Diuretika oder Nachlast-reduzierende Medikamente.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Nicht vorhanden",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Vorhanden",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Zerebrovaskuläre Verschlusskrankheit",
+        "description": "Vorgeschichte eines Schlaganfalls, zerebrovaskulären Insults (CVI) mit geringen oder ohne Residuen oder transitorischen ischämischen Attacken (TIA).",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Nicht vorhanden",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Vorhanden",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Insulinabhängiger Diabetes mellitus",
+        "description": "Insulinabhängiger Diabetes mellitus.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Nicht vorhanden",
+        "description": "",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Vorhanden",
+        "description": "",
+        "adl14_code": "at0018"
+    },
+    "id23": {
+        "text": "Hoch-Risiko Chirurgie",
+        "description": "Chirurgische Eingriffe, die ein erhebliches Risiko für Komplikationen oder unerwünschte Ereignisse bergen, z. intraperitoneale, intrathorakale oder suprainguinale Gefäßeingriffe.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Nicht vorhanden",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Vorhanden",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "id27": {
+        "text": "Summe",
+        "description": "Die Gesamtsumme der im Score gewählten Variablen.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Risikoabschätzung",
+        "description": "Schätzung des Risikos für kardiale Ereignisse (Myokardinfarkt, Lungenödem, Kammerflimmern, Herzstillstand, AV-Block) nach nicht-kardiochirurgischen Eingriffen:\r\n- 0 Punkte= Sehr niedriges Risiko; \r\n- 1 Punkt= Niedriges Risiko; \r\n- 2 Punkte= Moderates Risiko; \r\n- ≥3 Punkte= Hohes Risiko.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Sehr niedriges Risiko",
+        "description": "Gemäss Lee et al. äquivalent zu 0.4%",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Niedriges Risiko",
+        "description": "Gemäss Lee et al. äquivalent zu 0.9%",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Moderates Risiko",
+        "description": "Gemäss Lee et al. äquivalent zu 6.6%",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Hohes Risiko",
+        "description": "Gemäss Lee et al. ≥11%",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "*Extension (en)",
+        "description": "Zusätzliche Informationen, die erforderlich sind, um das Modell um lokale Inhalte zu erweitern oder mit anderen Referenzmodellen oder Formalismen abzugleichen.",
+        "comment": "Zum Beispiel: lokale Informationsanforderungen; oder zusätzliche Metadaten zur Anpassung an FHIR.",
+        "adl14_code": "at0032"
+    },
+    "ac9000": {
+        "text": "Risikoabschätzung (synthesised)",
+        "description": "Schätzung des Risikos für kardiale Ereignisse (Myokardinfarkt, Lungenödem, Kammerflimmern, Herzstillstand, AV-Block) nach nicht-kardiochirurgischen Eingriffen:\r\n- 0 Punkte= Sehr niedriges Risiko; \r\n- 1 Punkt= Niedriges Risiko; \r\n- 2 Punkte= Moderates Risiko; \r\n- ≥3 Punkte= Hohes Risiko. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

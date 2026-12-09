@@ -1,0 +1,22 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere et individs selvopplevde og vanligvis selvrapporterte tilknytning, likhet eller forbindelse med en eller flere grupperinger av mennesker.",
+    "use": "Bruk for å registrere et individs selvopplevde og vanligvis selvrapporterte tilknytning, likhet eller forbindelse med en eller flere grupperinger av mennesker.\r\n\r\nEtnisitet er et konsept som ofte brukes inkonsekvent, som gjør at eksisterende eller historiske data kan variere voldsomt i innhold. Dette inkluderer, men er ikke begrenset til:\r\n\r\n- Langvarig og delt historie (muntlig eller skriftlig)\r\n- Kulturelle tradisjoner, inkludert familiære, sosiale og religiøse skikker\r\n- Delt geografisk opphav\r\n- Felles språk\r\n- En minoritet eller særskilt gruppe innenfor lokalsamfunnet\r\n\r\nI utarbeidelsen av denne arketypen har strukturen bevisst blitt laget enkel, for å kunne støtte hvilket som helst krav for å representere etnisitet. Når det er en allmenn og omforent forståelse av etnisitet og tilhørende verdisett, kan denne arketypen utvides for å dekke de kravene som utkrystalliserer seg. Dataelementet \"Etnisitet\" er åpen for å kunne repeteres, slik at mer enn én etnisk og kulturell identitet kan lagres, enten i form av et flervalg i et verdisett, eller ved at flere forekomster av \"Etnisitet\" blir registrert. For eksempel hvis man skal registrere eksplisitt tilhørighet til en urbefolkningsgruppe.\r\n\r\nDataelementet \"Opphav\" er også lagt til, for å legge til rette for å registrere tilhørighet til grupper som kan ha familiær og arvelig sykdom, slik som genetiske variasjoner som øker sannsynligheten for Crohns sykdom hos askenasiske jøder.\r\n\r\nAndel av overlapp mellom \"Etnisitet\" og \"Opphav\" kan variere veldig mellom individer, men å separere disse to til distinkte dataelementer vil øke muligheten til å bruke dem til beslutningsstøtte og tilpasning av helsetjenester på en god måte.\r\n\r\nArketypen er utformet for å kunne fungere som en enkeltstående forekomst i en pasientjournal og som blir oppdatert som en ny versjon når den blir revidert.\r\n\r\nEtnisitet er ofte ansett som en del av de demografiske oppføringene i en journal. Likevel er etnisitet tatt inn som del av denne kliniske arketypen i de tilfellene en trenger å samle data som kan støtte kulturelt tilpasset og hensiktsmessige helsetjenester, for eksempel for urbefolkningsgrupper.\r\n\r\nKonseptet med kategorisering etter rase eller hudfarge er kontroversielt. Noen steder kan begrepet \"rase\" være akseptabelt og anses å være synonymt med \"etnisitet\", mens det er ulovlig andre steder. Noe som øker forvirring er at mange verdisett for etnisitet også inneholder verdier som beskriver fysiske karaktertrekk som hudfarge eller geografisk opprinnelse. \"Rase\" også er i noen myndighetsområder brukt som et klossete stedfortredende begrep for sosiale determinanter for helse. Vi anbefaler imidlertid sterkt å bruke arketyper som er laget spesielt for sosiale determinanter for helse for å få mer presis datafangst.",
+    "misuse": "Skal ikke brukes for å registrere fødeland til et individ. Bruk elementet \"Country of birth\" i arketypen EVALUATION.birth_details til dette.\r\n\r\nSkal ikke brukes for å registrere religiøs tilknytning. Bruk arketypen CLUSTER.religion (Livssyn) til dette.\r\n\r\nSkal ikke brukes for å registrere den selvopplevde kjønnsidentiteten til et individ. Bruk elementet \"Kjønnsidentitet\" i arketypen EVALUATION.gender til dette.\r\n\r\nSkal ikke brukes for å registrere individets språk i forbindelse med behov for tolking. Bruk arketypen CLUSTER.language til dette.\r\n\r\nSkal ikke brukes for å representere eller erstatte formelle registreringer av etnisk bakgrunn eller for å vedlikeholde et offisielt demografisk register eller indeks. Bruk en formell Master Pasient Indeks for dette, eller arketyper som er basert på openEHR Demographic Information Model.",
+    "keywords": [
+        "etnisitet",
+        "kultur",
+        "språk",
+        "nasjon",
+        "stamme",
+        "rase",
+        "tilknytning",
+        "tro",
+        "slektskap",
+        "nasjonalitet",
+        "statsborgerskap",
+        "identitet",
+        "klan",
+        "gruppe"
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "id1": {
+        "text": "Grund für den Kontakt",
+        "description": "Der Grund für die Initiierung eines Arztbesuchs durch den Patienten.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Kontakt Typ",
+        "description": "Identifizierung des Typs oder der Verwaltungskategorie des Gesundheitswesens, der von dem Pflegebedürftigen gesucht oder benötigt wird.",
+        "comment": "Die Kodierung des \"Kontakttyps\" sollte, wenn möglich, mit einer Terminologie erfolgen. Beispiele hierfür sind: vorbereitende Untersuchungen, routinemäßiger vorgeburtlicher Vorsorgetermin, Gesundheitscheck für Frauen.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Hauptbeschwerde",
+        "description": "Identifikation des klinischen oder sozialen Problems, welches den Patienten motiviert die medizinische Versorgung aufzusuchen.",
+        "comment": "Die Kodierung der \"Problemdarstellung\" sollte, wenn möglich, mit einer Terminologie erfolgen. Klinische oder soziale Gründe für das Aufsuchen der Gesundheitsversorgung können u.a. Gesundheitsprobleme, Symptome oder andere körperliche Anzeichen sein. \r\nBeispiele: Gesundheitsfragen - Wunsch, mit dem Rauchen aufzuhören, häusliche Gewalt; Symptome - Bauchschmerzen, Kurzatmigkeit; körperliche Zeichen - ein veränderter Bewusstseinszustand. \"Hauptbeschwerde\" kann als gültiges Synonym für \"Problemdarstellung\" in den Vorlagen verwendet werden.",
+        "adl14_code": "at0004"
+    }
+}

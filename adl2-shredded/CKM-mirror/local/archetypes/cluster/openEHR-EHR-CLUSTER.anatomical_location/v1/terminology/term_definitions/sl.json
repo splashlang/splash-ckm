@@ -1,0 +1,199 @@
+{
+    "id1": {
+        "text": "*Anatomical location(en)",
+        "description": "*A physical site on or within the human body.(en)",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "*Body site name(en)",
+        "description": "*Identification of a single physical site either on, or within, the human body.(en)",
+        "comment": "*This data element is the only mandated data point in this archetype and should be used as the primary data point to record an anatomical location with a commonly used name. It is strongly recommended that 'Body site name' be recorded as specifically as is anatomically possible. For example: record 'upper eyelid' rather than recording 'eyelid' with 'upper' as a qualifier; 'fifth rib' rather than 'rib' with a numeric qualifier. Use the other data elements for laterality, aspect, region and anatomical line to provide more detail.\r\n\r\nThis data element should be coded with a terminology capable of triggering decision support, where possible - an appropriate termset for use here could comprise individual concepts or a list of precoordinated terms. Free text should be used only if there is no appropriate terminology available.\r\n\r\nIf 'Body site name' is already identified in an archetype in which this Anatomical location archetype has been nested, then this data element may be redundant. However, it might be reasonable to duplicate 'Body site name' in this archetype to support semantic querying using this archetype, instead of the archetype in which it has been nested. (en)",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "*Laterality(en)",
+        "description": "*The side of the body on which the identified  body site is located.(en)",
+        "comment": "*If the 'Body site name' includes a pre-coordinated term that already specifies laterality, this data element may be redundant. If the findings require documentation of a body site on both the left and right sides of the body, or involving both sides of a paired structure or region, use 'Left and right' only when the same anatomical site is affected on both sides and side-specific detail is not required. If the findings differ significantly between sides, each should be recorded as a separate instance of this archetype with the appropriate laterality. (en)",
+        "adl14_code": "at0002"
+    },
+    "at3": {
+        "text": "*Left(en)",
+        "description": "*Left side of the body.(en)",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "*Right(en)",
+        "description": "*Right side of the body.(en)",
+        "adl14_code": "at0004"
+    },
+    "id24": {
+        "text": "*Description(en)",
+        "description": "*Narrative description that can be used to further refine and support the 'Body site name'.(en)",
+        "comment": "*For example: adjacent to the vermilion border; a tattoo covers the bottom half of this area.(en)",
+        "adl14_code": "at0023"
+    },
+    "id54": {
+        "text": "*Alternative structure(en)",
+        "description": "*Additional detail about the anatomical site using alternative approaches to describe the same body site.(en)",
+        "comment": "*For example, relative location or precise locations using coordinates. (en)",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "*Multimedia representation(en)",
+        "description": "*Image or other media used to support identification of the body site.(en)",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "*Anatomical Line(en)",
+        "description": "*Additional detail using theoretical lines drawn through anatomical structures used to provide a consistent reference point on the human body.(en)",
+        "comment": "*Common anatomical lines have been included as a value set, which can be extended over time, plus a free text option. The additional use of this data element allows for recording of the typical position of the heart's apex beat at 5th intercostal space, left side, and mid-clavicular line. If the 'Body site name' data element uses pre-coordinated terms that include anatomical line, then this data element is redundant.(en)",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "*Midaxillary line(en)",
+        "description": "*Line running vertically down the surface of the body, passing through the apex of the axilla.(en)",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "*Anterior axillary line(en)",
+        "description": "*Line running vertically down the surface of the body, passing through the anterior axillary skinfold.(en)",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "*Posterior axillary line(en)",
+        "description": "*Line running vertically down the surface of the body, passing through the posterior axillary skinfold.(en)",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "*Mid-clavicular line(en)",
+        "description": "*Line running vertically down the surface of the body, parallel to the midline and passing through the midpoint of the clavicle.(en)",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "*Mid-pupillary line(en)",
+        "description": "*Line running vertically down the face through the midpoint of the pupil when looking directly forward.(en)",
+        "adl14_code": "at0060"
+    },
+    "at62": {
+        "text": "*Midline(en)",
+        "description": "*Line running vertically which divides the body into left and right portions, passing through the head, spinal cord, and umbilicus. Alternatively it can refer to a line dividing a body part into two equal portions, for example a digit.(en)",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "*Mid-scapular line(en)",
+        "description": "*Line running vertically down the posterior surface of the body, parallel to the midline and passing through the inferior point of the scapula.(en)",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "*Aspect(en)",
+        "description": "*Qualifying detail about the specific aspect of the identified body site.(en)",
+        "comment": "*Use to increase precision of identification of the body site, if required. Common aspects have been included as a value set, which can be extended over time, plus a free text option. Assumes that the body is being described while in the anatomical position. For example: proximal urethra; plantar aspect of the left thumb. Multiple aspects can also be described, if required, by allowing for 0..2 occurrences. For example: a lesion may be on the left anterior/lateral (ie anterolateral) chest wall. If the 'Body site name' data element uses pre-coordinated terms that include the aspect, then this data element is redundant.(en)",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "*Specific site(en)",
+        "description": "*Additional detail using a specific region or a point on, or within, the identified body site.(en)",
+        "comment": "*Use to increase precision of identification of the body site, if required. For example, the upper right quadrant or McBurney's point on the abdominal wall or interphalangeal joint of the great toe. If the 'Body site name' data element uses pre-coordinated terms that include the specific site, then this data element is redundant.\r\nIn most situations this will be a single specific site. This data element has multiple occurrences to support less common use cases which need to identify a single anatomical location involving two or more adjacent and continuous specific sites. For example, to describe the specific site of a single tumour extending across the 2nd, 3rd and 4th ribs. (en)",
+        "adl14_code": "at0065"
+    },
+    "at67": {
+        "text": "*Medial(en)",
+        "description": "*Towards the midline of the body site.(en)",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "*Lateral(en)",
+        "description": "*Towards the side, or edge, of the body site.(en)",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "*Superior(en)",
+        "description": "*Above the body site, often meaning towards the head.(en)",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "*Inferior(en)",
+        "description": "*Below the body site, often meaning towards the feet.(en)",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "*Anterior(en)",
+        "description": "*Towards the front, or ventral surface, of  the body site.(en)",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "*Posterior(en)",
+        "description": "*Towards the back, or dorsal surface, of the body site.(en)",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "*Proximal(en)",
+        "description": "*More central or closer to the point of attachment, and usually describing part of a limb, digit or appendage.(en)",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "*Distal(en)",
+        "description": "*More peripheral, or further from the point of attachment, and usually describing part of a limb, digit or appendage.(en)",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "*Palmar(en)",
+        "description": "*Towards the palm of the hand.(en)",
+        "adl14_code": "at0075"
+    },
+    "at76": {
+        "text": "*Plantar(en)",
+        "description": "*Towards the sole of the foot.(en)",
+        "adl14_code": "at0076"
+    },
+    "at77": {
+        "text": "*Mid(en)",
+        "description": "*In the middle of the body site.(en)",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "*Oral(en)",
+        "description": "*Towards the mouth. Usually used to describe locations within the digestive system.(en)",
+        "adl14_code": "at0078"
+    },
+    "at79": {
+        "text": "*Anal(en)",
+        "description": "*Towards the anus. Usually used to describe locations within the digestive system.(en)",
+        "adl14_code": "at0079"
+    },
+    "at80": {
+        "text": "*Deep(en)",
+        "description": "*Away from the surface of the body site.(en)",
+        "adl14_code": "at0080"
+    },
+    "at81": {
+        "text": "*Superficial(en)",
+        "description": "*Towards the surface of the body site.(en)",
+        "adl14_code": "at0081"
+    },
+    "at82": {
+        "text": "*Dorsal(en)",
+        "description": "*Towards the back of the hand or top of the foot. To be used as opposites of palmar or plantar, not as a synonym of posterior.(en)",
+        "adl14_code": "at0082"
+    },
+    "at83": {
+        "text": "*Right and left (en)",
+        "description": "*Both the right and sides of the body, or involving both sides of a paired organ, body structure, or anatomical region. (en)",
+        "adl14_code": "at0083"
+    },
+    "ac9000": {
+        "text": "*Laterality(en) (synthesised)",
+        "description": "*The side of the body on which the identified  body site is located.(en) (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "*Aspect(en) (synthesised)",
+        "description": "*Qualifying detail about the specific aspect of the identified body site.(en) (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "*Anatomical Line(en) (synthesised)",
+        "description": "*Additional detail using theoretical lines drawn through anatomical structures used to provide a consistent reference point on the human body.(en) (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

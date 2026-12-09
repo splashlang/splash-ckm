@@ -1,0 +1,14 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Repräsentation der gemessenen oder berechneten Oberfläche des menschlichen Körpers.",
+    "use": "Zur Repräsentation der gemessenen oder berechneten Oberfläche des menschlichen Körpers.\r\n\r\nKOF bzw. BSA kann zur Unterstützung der klinischen Entscheidungsfindung verwendet werden, einschließlich, aber nicht beschränkt auf:\r\n- die Bestimmung der Dosierung der Chemotherapie und anderer Medikamente mit einem engen therapeutischen Index;\r\n- der Berechnung des Herzindex; und\r\n- der Berechnung des intravenösen Flüssigkeitsbedarfs.",
+    "misuse": "Nicht zur Repräsentation des prozentualen Anteils der Körperoberfläche, der an Verbrennungen oder anderen Hautschäden usw. beteiligt ist. Diese Informationen sollten in separaten spezifischen Archetypen zur Beurteilung von Verbrennungen erfasst werden.\r\n\r\nNicht zu verwenden, um die angepasste Körperoberflächenfläche aufzuzeichnen, z.B. eine Berechnung der KOF/BSA einer Person mit Gliedmaßenamputation, basierend auf anderen Körperteilmessungen und einem Algorithmus - verwenden Sie OBSERVATION.body_surface_area-adjusted.",
+    "keywords": [
+        "Körper",
+        "Oberfläche",
+        "Fläche",
+        "Körperoberfläche",
+        "KOF",
+        "BSA"
+    ]
+}

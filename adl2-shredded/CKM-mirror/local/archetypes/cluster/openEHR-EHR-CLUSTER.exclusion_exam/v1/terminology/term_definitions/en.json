@@ -1,0 +1,19 @@
+{
+    "id1": {
+        "text": "Exclusion of examination",
+        "description": "Positive statement to record that a physical examination or clinical test was not performed.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Examination not done",
+        "description": "Statement to explicity record that the examination was not performed.",
+        "comment": "Record as True if the examination was not performed.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Reason",
+        "description": "Reason for the 'not done' statement.",
+        "comment": "For example: patient factors, equipment factors, time constraints.",
+        "adl14_code": "at0002"
+    }
+}

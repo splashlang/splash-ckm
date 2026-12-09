@@ -1,0 +1,13 @@
+	COMPOSITION[id1.1] matches {
+		content matches {
+			use_archetype SECTION[id0.9000, openEHR-EHR-SECTION.t_openehr_confirmed-adhoc.v1] 
+			use_archetype SECTION[id0.9001, openEHR-EHR-SECTION.t_openehr_confirmed-adhoc_2.v1] 
+			use_archetype SECTION[id0.9002, openEHR-EHR-SECTION.t_openehr_confirmed-adhoc_3.v1] 
+			use_archetype SECTION[id0.9003, openEHR-EHR-SECTION.t_openehr_confirmed-adhoc_4.v1] 
+		}
+		/context[id9002]/other_context[id2]/items matches {
+			ELEMENT[id3.1] 
+		}
+		/context[id9002]/other_context[id2]/items[id6]/value[id9004]/value matches {"STATUS-NO", "PARTIAL", "YES"}
+	}
+

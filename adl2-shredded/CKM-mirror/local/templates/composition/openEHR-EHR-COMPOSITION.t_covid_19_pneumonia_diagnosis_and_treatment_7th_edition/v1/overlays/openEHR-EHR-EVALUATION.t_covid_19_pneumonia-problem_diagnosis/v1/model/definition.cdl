@@ -1,0 +1,19 @@
+	EVALUATION[id1.1] matches {
+		/data[id2]/items[id3]/value matches {
+			DV_CODED_TEXT[id9002.1] matches {
+				defining_code matches {[ac0.9141]}
+			}
+		}
+		/data[id2]/items matches {
+			ELEMENT[id10] occurrences matches {0} 
+			ELEMENT[id13] occurrences matches {0} 
+			ELEMENT[id78] occurrences matches {0} 
+			ELEMENT[id4] occurrences matches {0} 
+			ELEMENT[id73] occurrences matches {0} 
+			ELEMENT[id31] occurrences matches {0} 
+			ELEMENT[id74] occurrences matches {0} 
+			ELEMENT[id70] occurrences matches {0} 
+		}
+		/data[id2]/items[id6]/value[id9010]/value matches {"Mild", "Moderate", "Severe", "Critical"}
+	}
+

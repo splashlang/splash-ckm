@@ -1,0 +1,145 @@
+{
+    "id1": {
+        "text": "Body segment discrepancy",
+        "description": "The difference in length or circumference between paired body segments.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Body segment measurement",
+        "description": "Name of the body segment measurement, which is used to calculate the discrepancy.",
+        "comment": "For example: Leg length, shoulder height or calf circumference.\r\nUse the 'Measurement method' element and/or recording the 'Measurement origin' and/or 'Measurement endpoint' to record how the body segment is measured.",
+        "adl14_code": "at0004"
+    },
+    "id9": {
+        "text": "Discrepancy",
+        "description": "Measured or calculated discrepancy between paired body segments.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Comment",
+        "description": "Additional narrative about the discrepancy, not captured in other fields.",
+        "adl14_code": "at0009"
+    },
+    "id16": {
+        "text": "Measuring device",
+        "description": "Details of the device used for measuring the body segment.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0016"
+    },
+    "id28": {
+        "text": "Measurement method",
+        "description": "Narrative description of the method used for measurement.",
+        "comment": "Specify in order to ensure that a sequence of measurements are taken at the same point and in the same way. For example: 'Sitting with knee bent at 90 degrees'.",
+        "adl14_code": "at0027"
+    },
+    "id30": {
+        "text": "Measurement origin",
+        "description": "Identification of a simple body site for the location of the starting point of the measurement.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Structured origin",
+        "description": "A structured anatomical location for the starting point of the measurement.",
+        "adl14_code": "at0030"
+    },
+    "id34": {
+        "text": "Measurement endpoint",
+        "description": "Identification of a simple body site for the location of the ending point of the measurement.",
+        "adl14_code": "at0033"
+    },
+    "id36": {
+        "text": "Structured endpoint",
+        "description": "A structured anatomical location for the endpoint of the measurement.",
+        "adl14_code": "at0035"
+    },
+    "id47": {
+        "text": "Longest side",
+        "description": "The laterality of the longest paired segment.",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Left",
+        "description": "",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Right",
+        "description": "",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Upper arm length",
+        "description": "",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "Leg length",
+        "description": "",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "Upper leg length",
+        "description": "",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "Foot length",
+        "description": "",
+        "adl14_code": "at0052"
+    },
+    "at53": {
+        "text": "Knee height",
+        "description": "",
+        "adl14_code": "at0053"
+    },
+    "at54": {
+        "text": "Forearm length",
+        "description": "",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Lower leg length",
+        "description": "",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Shoulder height",
+        "description": "",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Sitting shoulder height",
+        "description": "",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Calf circumference",
+        "description": "",
+        "adl14_code": "at0058"
+    },
+    "ac9000": {
+        "text": "Body segment measurement (synthesised)",
+        "description": "Name of the body segment measurement, which is used to calculate the discrepancy. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "Length",
+        "description": "Length",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Longest side (synthesised)",
+        "description": "The laterality of the longest paired segment. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

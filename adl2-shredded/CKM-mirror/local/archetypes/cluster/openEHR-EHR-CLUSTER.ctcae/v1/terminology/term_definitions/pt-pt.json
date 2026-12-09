@@ -1,0 +1,67 @@
+{
+    "id1": {
+        "text": "Critérios de Terminologia Comuns para Eventos Adversos (CTCAE)",
+        "description": "Uma estrutura para registar a classificação CTCAE de um sinal desfavorável ou não intencional, sintoma ou doença.",
+        "comment": "Anteriormente conhecida como Critérios Comuns de Toxicidade (CTC).",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Categoria",
+        "description": "A categoria do Grupo Sistémico MedDRA (SOC) correspondente ao 'Termo' CTCAE (LLT).",
+        "comment": "Este elemento identifica o sistema anatómico ou fisiológico, etiologia ou propósito.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Termo",
+        "description": "O nome do sinal, sintoma ou doença observada, registado como um Termo MedDRA do Nível Mais Baixo (LLT).",
+        "comment": "O elemento pode ser mapeado para o código MedDRA correspondente.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Categoria do grau",
+        "description": "A categoria que representa a severidade do evento adverso.",
+        "comment": "As descrições clínicas para cada 'Categoria do grau' estão documentadas na especificação CTCAE v5.0 publicada. O Grau 0 não se encontra em uso desde a CTCAE v2 mas permite o uso de todas as versões CTCAE.",
+        "adl14_code": "at0003"
+    },
+    "id10": {
+        "text": "Versão CTCAE",
+        "description": "A versão da terminologia CTCAE utilizada.",
+        "adl14_code": "at0009"
+    },
+    "at15": {
+        "text": "Grau 1",
+        "description": "Ligeiro; OU sintomas assintomáticos ou leves; OU apenas observações clínicas ou diagnosticadas; OU intervenção não indicada.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Grau 2",
+        "description": "Moderado; OU indicação de intervenção mínima, local ou não invasiva; OU limitação de ADL instrumentais e apropriadas para a idade.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Grau 3",
+        "description": "Grave ou clinicamente significativo, mas não com risco de vida imediato; OU indicação de internamento hospitalar ou prolongamento do mesmo OU desabilitação; limitação de ADL de auto-cuidado.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Grau 4",
+        "description": "Consequências com risco de vida OU intervenção urgente indicada.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Grau 5",
+        "description": "Morte relacionada com o EA.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Descrição do grau",
+        "description": "O termo ou frase que representa a severidade do evento adverso.",
+        "comment": "O elemento é um campo para o termo ou frase associados ao grau identificado. Na maioria das implementações terá como fonte uma base de dados externa CTCAE ou um recurso utilizado no momento.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Grau 0",
+        "description": "Ausência de um evento adverso ou dentro dos limites normais; verifica-se apenas nas versões 1 e 2 dos CTC.",
+        "adl14_code": "at0021"
+    }
+}

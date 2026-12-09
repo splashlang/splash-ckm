@@ -1,0 +1,195 @@
+{
+    "id1": {
+        "text": "Pedido de serviço",
+        "description": "Pedido de um serviço ou atividade relacionada com a saúde a prestar por um médico, organização ou agência.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Atividade atual",
+        "description": "Atividade atual.",
+        "adl14_code": "at0001"
+    },
+    "id11": {
+        "text": "Identificador do requerente do pedido",
+        "description": "O identificador local atribuído pelo sistema clínico requerente.",
+        "comment": "Geralmente equivalente ao HL7 Placer Order Identifier.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Identificador do recetor do pedido",
+        "description": "O identificador local atribuído ao pedido pelo médico ou organização que recebe o pedido de serviço.",
+        "comment": "Geralmente equivalente ao HL7 Filler Order Identifier.",
+        "adl14_code": "at0011"
+    },
+    "id41": {
+        "text": "Momento do serviço",
+        "description": "A data/hora ou descrição sobre o momento da prestação do(s) serviço(s) solicitado(s).",
+        "comment": "Este elemento de dados permite o registo do momento do(s) serviço(s), seja como data e hora, um intervalo de data e hora ou um descritor de texto. Na prática, os médicos pensarão muitas vezes em termos de pedidos de serviços como um momento relativo ou aproximado, por exemplo: ‘próximo disponível’, ou em ‘3 meses’. Uma vez que os sistemas clínicos necessitam de parâmetros mais exatos para funcionar, estes “3 meses” serão geralmente convertidos para uma data exata de 3 meses a partir da data do registo e armazenados utilizando este elemento de dados. Se forem necessárias temporizações complexas ou sequências de temporizações, utilize o arquétipo CLUSTER.service_direction dentro do SLOT 'Temporização complexa' e este elemento de dados tornar-se-á redundante.",
+        "adl14_code": "at0040"
+    },
+    "id63": {
+        "text": "Motivo do pedido",
+        "description": "O problema específico que requer atenção ou a questão clínica que requer investigação.",
+        "comment": "É desejável a codificação do 'Motivo do pedido' com uma terminologia externa, se disponível. Este elemento de dados permite múltiplas ocorrências para permitir ao utilizador registar múltiplas respostas, se necessário.",
+        "adl14_code": "at0062"
+    },
+    "id65": {
+        "text": "Descrição do motivo",
+        "description": "Descrição narrativa sobre o problema ou dúvida clínica que necessita de ser resolvida.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Intenção",
+        "description": "Descrição do resultado pretendido do pedido.",
+        "comment": "Recomenda-se a codificação da 'Intenção' com uma terminologia externa, se disponível. Este elemento de dados permite múltiplas ocorrências para permitir ao utilizador registar múltiplas respostas, se necessário.",
+        "adl14_code": "at0065"
+    },
+    "id69": {
+        "text": "Urgência",
+        "description": "Urgência da solicitação de atendimento.",
+        "comment": "As definições específicas de emergência e urgência variam entre contextos clínicos, sistemas clínicos e a natureza do pedido em si, pelo que não foram definidas neste arquétipo. Os requisitos de temporização mais precisos devem ser especificados utilizando o elemento de dados 'Serviço até' ou o arquétipo CLUSTER.service_direction dentro do SLOT 'Tempo complexo'.",
+        "adl14_code": "at0068"
+    },
+    "id77": {
+        "text": "Informação suplementar",
+        "description": "Informações complementares estarão disponíveis mediante pedido.",
+        "comment": "Registe como VERDADEIRO se foram identificadas informações adicionais e serão encaminhadas quando disponíveis. Por exemplo: resultados de testes pendentes.",
+        "adl14_code": "at0076"
+    },
+    "id79": {
+        "text": "Descrição da informação",
+        "description": "Descrição das informações complementares.",
+        "adl14_code": "at0078"
+    },
+    "id113": {
+        "text": "Extensão",
+        "description": "Informação adicional necessária para ampliar o modelo com conteúdo local ou para o alinhar com outros modelos de referência ou formalismos.",
+        "comment": "Por exemplo: requisitos de informação local; ou metadados adicionais para alinhar com o FHIR.",
+        "adl14_code": "at0112"
+    },
+    "id117": {
+        "text": "Requisitos do paciente",
+        "description": "Língua, transporte ou outros requisitos pessoais para apoiar a comparência ou participação do doente na prestação do serviço.",
+        "adl14_code": "at0116"
+    },
+    "id122": {
+        "text": "Nome do serviço",
+        "description": "O(s) nome(s) do(s) serviço(s) solicitado(s).",
+        "comment": "É altamente recomendável codificar o 'Nome do serviço' com uma terminologia externa, se disponível. Este elemento de dados permite múltiplas ocorrências para permitir ao utilizador registar vários serviços como parte de um único pedido, se necessário.",
+        "adl14_code": "at0121"
+    },
+    "id128": {
+        "text": "Estado do pedido",
+        "description": "O estado do pedido de serviço conforme indicado pelo requerente.",
+        "comment": "O estado é utilizado para indicar se esta é a solicitação inicial ou uma solicitação de acompanhamento para alterar ou fornecer informações complementares. É preferível codificar com uma terminologia, sempre que possível.",
+        "adl14_code": "at0127"
+    },
+    "id129": {
+        "text": "Lista de distribuição",
+        "description": "Detalhes de médicos, organizações ou agências adicionais que exijam cópias de qualquer comunicação.",
+        "adl14_code": "at0128"
+    },
+    "id133": {
+        "text": "Detalhes específicos",
+        "description": "Detalhes adicionais sobre o serviço solicitado.",
+        "adl14_code": "at0132"
+    },
+    "id136": {
+        "text": "Descrição",
+        "description": "Descrição narrativa sobre o serviço solicitado.",
+        "comment": "Este ponto de dados deve ser utilizado para descrever o serviço nomeado com mais detalhe, incluindo a forma como deve ser prestado, as preocupações do doente e os problemas que podem ser encontrados na prestação do serviço.",
+        "adl14_code": "at0135"
+    },
+    "at136": {
+        "text": "Emergência",
+        "description": "O pedido requer atenção imediata.",
+        "adl14_code": "at0136"
+    },
+    "at137": {
+        "text": "O pedido requer atenção imediata.",
+        "description": "O pedido requer atenção prioritária.",
+        "adl14_code": "at0137"
+    },
+    "at138": {
+        "text": "Rotina",
+        "description": "O pedido não requer agendamento prioritário.",
+        "adl14_code": "at0138"
+    },
+    "id142": {
+        "text": "Requerente",
+        "description": "Detalhes sobre o médico ou organização que solicita o serviço.",
+        "adl14_code": "at0141"
+    },
+    "id143": {
+        "text": "Recetor",
+        "description": "Detalhes sobre o médico ou organização que recebe o pedido de serviço.",
+        "adl14_code": "at0142"
+    },
+    "id149": {
+        "text": "Tipo de serviço",
+        "description": "Categoria do serviço solicitado.",
+        "comment": "É desejável a codificação do 'Tipo de serviço' com uma terminologia externa, se disponível. Se o 'Nome do serviço' tiver sido codificado, é possível que este ponto de dados seja derivado do código.",
+        "adl14_code": "at0148"
+    },
+    "id150": {
+        "text": "Informações de apoio",
+        "description": "Documento digital, imagem, vídeo ou diagrama fornecido como informação adicional para apoiar ou informar o pedido.",
+        "adl14_code": "at0149"
+    },
+    "id151": {
+        "text": "Comentário",
+        "description": "Narrativa adicional sobre o pedido de serviço não capturada noutros campos.",
+        "adl14_code": "at0150"
+    },
+    "id152": {
+        "text": "Tempo complexo",
+        "description": "Detalhes sobre um pedido de serviço complexo que exige uma sequência de horários.",
+        "comment": "Por exemplo: 'observações dos sinais vitais de hora a hora durante 4 horas, depois de 4 em 4 horas durante 20 horas' ou 'todas quartas-feiras de três em três semanas até completar 3 consultas' ou 'Dia 14-16 do ciclo menstrual'. Se forem necessárias temporizações complexas ou sequências de temporizações utilizando o arquétipo CLUSTER.service_direction neste SLOT, o elemento de dados 'Momento do serviço' tornar-se-á redundante.",
+        "adl14_code": "at0151"
+    },
+    "id153": {
+        "text": "Indicação clínica",
+        "description": "O sintoma, sinal ou diagnóstico que necessita do serviço solicitado.",
+        "comment": "Recomenda-se a codificação da 'Indicação clínica' com uma terminologia externa, se disponível. Este elemento de dados permite múltiplas ocorrências para permitir ao utilizador registar múltiplas respostas, se necessário.",
+        "adl14_code": "at0152"
+    },
+    "id154": {
+        "text": "Detalhe do pedido",
+        "description": "Detalhes e instruções adicionais sobre como os serviços serão prestados.",
+        "comment": "É desejável a codificação dos “Detalhes da encomenda” com uma terminologia externa, se disponível. Este elemento de dados permite múltiplas ocorrências para permitir ao utilizador registar múltiplas respostas, se necessário.",
+        "adl14_code": "at0153"
+    },
+    "id155": {
+        "text": "Contexto clínico",
+        "description": "Informação narrativa sobre o indivíduo e a sua situação, fornecendo contexto relevante para a solicitação.",
+        "adl14_code": "at0154"
+    },
+    "id156": {
+        "text": "Contacto urgente",
+        "description": "Detalhes sobre a pessoa ou organização de contacto designada e modo de contacto preferencial para notificações urgentes ou de emergência relacionadas com este pedido.",
+        "comment": "Por exemplo: se o resultado do pedido exigir uma resposta urgente ou de emergência por parte do requerente.",
+        "adl14_code": "at0155"
+    },
+    "id157": {
+        "text": "Orientação de faturação",
+        "description": "Uma recomendação do requerente ao destinatário sobre a forma de pagamento do serviço.",
+        "comment": "Por exemplo: 'Privado'; 'Regime de seguro governamental'; ou 'Seguro privado'.",
+        "adl14_code": "at0156"
+    },
+    "id158": {
+        "text": "Responsável pelo pagamento",
+        "description": "Detalhes sobre o indivíduo ou organização que assumirá a responsabilidade pelo pagamento do serviço.",
+        "comment": "Este elemento de dados só será utilizado se tiver sido identificado um ordenante conhecido. Por exemplo: um indivíduo, como um progenitor, em nome de uma criança; ou uma organização, como um local de trabalho ou um plano de seguro governamental.",
+        "adl14_code": "at0157"
+    },
+    "id159": {
+        "text": "Orientação de elegibilidade",
+        "description": "Aconselhamento do requerente ao destinatário sobre a elegibilidade do indivíduo para o serviço solicitado.",
+        "adl14_code": "at0158"
+    },
+    "ac9000": {
+        "text": "Urgência (synthesised)",
+        "description": "Urgência da solicitação de atendimento. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

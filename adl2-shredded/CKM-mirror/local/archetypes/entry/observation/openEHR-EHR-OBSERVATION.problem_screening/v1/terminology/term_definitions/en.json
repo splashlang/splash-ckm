@@ -1,0 +1,125 @@
+{
+    "id1": {
+        "text": "Problem/Diagnosis screening questionnaire",
+        "description": "Series of questions and associated answers used to screen for issues, problems or diagnoses.",
+        "comment": "The answers may be self-reported.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Problem/diagnosis name",
+        "description": "Identification of an issue, problem or diagnosis, or grouping of issues, problems or diagnoses, by name.",
+        "comment": "Coding of the 'Problem/diagnosis name' with a terminology is preferred, where possible.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Presence?",
+        "description": "Is there a history of the specific issue, problem or diagnosis?",
+        "comment": "In a template, the data element would usually be renamed to the specific question asked. The proposed value set can be adapted for local use by using the DV_TEXT or the DV_BOOLEAN datatypes choice to match each specific use case.",
+        "adl14_code": "at0005"
+    },
+    "id22": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Specific problem or diagnosis",
+        "description": "Details about a specific issue, problem or diagnosis or grouping of problems or diagnoses relevant for the screening purpose.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Yes",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Comment",
+        "description": "Additional narrative about the specific issue, problem or diagnosis question, not captured in other fields.",
+        "adl14_code": "at0025"
+    },
+    "at27": {
+        "text": "Unknown",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Any problems or diagnoses?",
+        "description": "Is there a history of any issues, problems or diagnoses relevant for the screening purpose?",
+        "comment": "In a template, the data element would usually be renamed to the specific question asked. The proposed value set can be adapted for local use by using the DV_TEXT or the DV_BOOLEAN datatypes choice to match each specific use case.",
+        "adl14_code": "at0028"
+    },
+    "at31": {
+        "text": "Yes",
+        "description": "",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Unknown",
+        "description": "",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Screening purpose",
+        "description": "The context or reason for screening.",
+        "comment": "This data element is intended to provide collection context for the question/answer groups when queried at a later date. It is not expected that this data element will be exposed to the individual, but only stored in data.\r\nFor example: pre-admission screening or the name of the actual questionnaire.",
+        "adl14_code": "at0034"
+    },
+    "id40": {
+        "text": "Additional details",
+        "description": "Structured details or questions about the specific issue, problem or diagnosis.",
+        "comment": "For example; hospital where treated.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Timing",
+        "description": "Indication of timing related to the issue, problem or diagnosis.",
+        "comment": "The 'Timing' data element has deliberately been loosely modelled to support the myriad of ways that it can be used in questionnaires to capture when an issue, problem or diagnosis occured. The specific and intended semantics can be further clarified in a template. For example: the actual date and/or time; the start and stop time for when the issue, problem or diagnosis occured; the interval of time during which the issue, problem or diagnosis occured; the duration of the issue, problem or diagnosis; the age of the individual at the time of the issue, problem or diagnosis; or the duration of time since it occurred. A partial date is valid, using the DV_DATE_TIME data type, to record only a year.",
+        "adl14_code": "at0040"
+    },
+    "id43": {
+        "text": "Additional details",
+        "description": "Structured details or questions about screening for issues, problems or diagnoses.",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "Description",
+        "description": "Narrative description about the history of any issues, problems or diagnoses relevant for the screening purpose.",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "Unsure",
+        "description": "",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "Unsure",
+        "description": "",
+        "adl14_code": "at0045"
+    },
+    "ac9000": {
+        "text": "Any problems or diagnoses? (synthesised)",
+        "description": "Is there a history of any issues, problems or diagnoses relevant for the screening purpose? (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Presence? (synthesised)",
+        "description": "Is there a history of the specific issue, problem or diagnosis? (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

@@ -1,0 +1,43 @@
+	INSTRUCTION[id1.1] matches {
+		/activities[id2]/description[id3]/items matches {
+			ELEMENT[id71.1] 
+			ELEMENT[id92.1] 
+			ELEMENT[id10] occurrences matches {0} 
+			ELEMENT[id48] occurrences matches {0} 
+			CLUSTER[id63] occurrences matches {0} 
+			ELEMENT[id45] occurrences matches {0} 
+			ELEMENT[id106.1] 
+			ELEMENT[id108] occurrences matches {0} 
+			ELEMENT[id19] occurrences matches {0} 
+			ELEMENT[id149] occurrences matches {0} 
+			ELEMENT[id92] occurrences matches {0} 
+			ELEMENT[id106] occurrences matches {0} 
+		}
+		/activities[id2]/description[id3]/items[id114]/items matches {
+			ELEMENT[id13.1] 
+			ELEMENT[id14.1] 
+			ELEMENT[id12] occurrences matches {0} 
+			ELEMENT[id17] occurrences matches {0} 
+			ELEMENT[id61] occurrences matches {0} 
+			ELEMENT[id51] occurrences matches {0} 
+		}
+		/activities[id2]/description[id3]/items[id130]/items matches {
+			ELEMENT[id107.1] 
+			use_archetype CLUSTER[id66.1, openEHR-EHR-CLUSTER.t_eprescription_epsos-medication_supply.v1] occurrences matches {0..1} 
+			ELEMENT[id133.1] 
+			ELEMENT[id155] occurrences matches {0} 
+			ELEMENT[id140] occurrences matches {0} 
+			ELEMENT[id156] occurrences matches {0} 
+			ELEMENT[id162] occurrences matches {0} 
+			ELEMENT[id107] occurrences matches {0} 
+			allow_archetype CLUSTER[id66] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.medication_supply_amount(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.medication_supply_amount(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+		/protocol[id6]/items matches {
+			ELEMENT[id5.1] 
+			ELEMENT[id5] occurrences matches {0} 
+		}
+	}
+

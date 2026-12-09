@@ -1,0 +1,198 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=b4a88b6a-33f1-45df-b961-75c3e7eca950; build_uid=f8729e5d-1312-43ef-9b96-217471876bed)
+	openEHR-EHR-OBSERVATION.t_folliculometry.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"unmanaged">
+	original_author = <
+		["name"] = <"Peter Fedorcsak">
+		["date"] = <"2022-01-31">
+		["organisation"] = <"Oslo University Hospital">
+		["email"] = <"p.z.fedorcsak@medisin.uio.no">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template a48bf825-0ba4-40d8-b48e-104e9387c9ad (Folliculometry)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["sem_ver"] = <"2.0.0">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"To represent observations recorded during pelvic ultrasound scan performed during assisted reproduction treatment, including relevant measurements of uterus, ovaries, adnexal mass, and the rectouterine pouch.">
+			use = <"Use for representing a folliculometry during assister reproduction treatment.
+
+The element 'Modality' may be linked to DICOM CID 29 Acquisition Modality value set or other appropriate value set.">
+			misuse = <"Not to be used during pelvic ultrasound scan in other clinical settings or during pregnancy. Use the 'Pelvic ultrasound, early pregnancy', the 'Pelvic ultrasound, gynecology simple' or other appropriate templates.">
+			keywords = <"pelvic", "ultrasound", "follicle", "ovarian", "reproduction", "gynecology", "ART", "IVF">
+		>
+	>
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items[at0004]/value[at9002]/value matches {"Pelvic ultrasound"}
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0055] occurrences matches {0} 
+			ELEMENT[at0061] occurrences matches {0} 
+			ELEMENT[at0014] occurrences matches {0} 
+			use_archetype CLUSTER[at0044.1, openEHR-EHR-CLUSTER.t_folliculometry-imaging_exam-ovary.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0044.2, openEHR-EHR-CLUSTER.t_folliculometry-imaging_exam-ovary_2.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0044.3, openEHR-EHR-CLUSTER.t_folliculometry-imaging_exam.v1] occurrences matches {0..1} 
+			ELEMENT[at0056] occurrences matches {0} 
+			ELEMENT[at0057] occurrences matches {0} 
+			ELEMENT[at0058] occurrences matches {0} 
+		}
+		/protocol[at0025]/items matches {
+			use_archetype CLUSTER[at0026.1, openEHR-EHR-CLUSTER.organisation.v1] occurrences matches {0..1} 
+			ELEMENT[at0087] occurrences matches {0} 
+			ELEMENT[at0049] occurrences matches {0} 
+			ELEMENT[at0088] occurrences matches {0} 
+			ELEMENT[at0062] occurrences matches {0} 
+			CLUSTER[at0027] occurrences matches {0} 
+			allow_archetype CLUSTER[at0026] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.organisation(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.organisation(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Folliculometry">
+				description = <"The result of an imaging examination performed on an individual, using radiological techniques.">
+			>
+			["at0044.1"] = <
+				text = <"Left ovary">
+				description = <"Left ovary">
+			>
+			["at0044.2"] = <
+				text = <"Right ovary">
+				description = <"Right ovary">
+			>
+			["at0044.3"] = <
+				text = <"Rectouterine pouch">
+				description = <"Rectouterine pouch">
+			>
+			["at0026.1"] = <
+				text = <"Organisation">
+				description = <"Organisation">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_folliculometry-imaging_exam-ovary.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.imaging_exam-ovary.v1.0.1
+
+definition
+	CLUSTER[at0000.1.1] matches {
+		items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0.3] occurrences matches {0} 
+			ELEMENT[at0.4] occurrences matches {0} 
+		}
+		/items[at0001.1]/value[at9000.1]/defining_code matches {[ac0.9000.1]}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1.1"] = <
+				text = <"Left ovary">
+				description = <"Findings on radiological examination of a single ovary.">
+			>
+			["ac0.9000.1"] = <
+				text = <"Body structure (synthesised)">
+				description = <"Identification of the body structure or region examined. (synthesised)">
+			>
+		>
+	>
+	value_sets = <
+		["ac0.9000.1"] = <
+			id = <"ac0.9000.1">
+			members = <"at0.1", ...>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_folliculometry-imaging_exam-ovary_2.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.imaging_exam-ovary.v1.0.1
+
+definition
+	CLUSTER[at0000.1.1] matches {
+		items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0.3] occurrences matches {0} 
+			ELEMENT[at0.4] occurrences matches {0} 
+		}
+		/items[at0001.1]/value[at9000.1]/defining_code matches {[ac0.9000.1]}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1.1"] = <
+				text = <"Right ovary">
+				description = <"Findings on radiological examination of a single ovary.">
+			>
+			["ac0.9000.1"] = <
+				text = <"Body structure (synthesised)">
+				description = <"Identification of the body structure or region examined. (synthesised)">
+			>
+		>
+	>
+	value_sets = <
+		["ac0.9000.1"] = <
+			id = <"ac0.9000.1">
+			members = <"at0.2", ...>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_folliculometry-imaging_exam.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.imaging_exam-rectouterine_pouch.v1.0.0
+
+definition
+	CLUSTER[at0000.1.1] matches {
+		items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1.1"] = <
+				text = <"Rectouterine pouch">
+				description = <"Findings on radiological examination of the rectouterine pouch.">
+			>
+		>
+	>
+

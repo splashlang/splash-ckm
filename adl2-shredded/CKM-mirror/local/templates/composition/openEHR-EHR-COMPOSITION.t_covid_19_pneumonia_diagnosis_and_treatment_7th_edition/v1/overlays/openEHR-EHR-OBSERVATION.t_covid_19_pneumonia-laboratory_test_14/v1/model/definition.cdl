@@ -1,0 +1,28 @@
+	OBSERVATION[id1.1] matches {
+		/data[id2]/events[id3]/data[id4]/items[id6]/value matches {
+			DV_CODED_TEXT[id9001.1] matches {
+				defining_code matches {[at0.9106]}
+			}
+		}
+		/data[id2]/events[id3]/data[id4]/items matches {
+			use_archetype CLUSTER[id66.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-specimen_14.v1] 
+			ELEMENT[id74] occurrences matches {0} 
+			ELEMENT[id76] occurrences matches {0} 
+			ELEMENT[id78] occurrences matches {0} 
+			ELEMENT[id101] occurrences matches {0} 
+			use_archetype CLUSTER[id98.1, openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_14.v1] 
+			ELEMENT[id58] occurrences matches {0} 
+			ELEMENT[id99] occurrences matches {0} 
+			ELEMENT[id102] occurrences matches {0} 
+		}
+		/data[id2]/events[id3]/state[id113]/items matches {
+			ELEMENT[id114] occurrences matches {0} 
+		}
+		/protocol[id5]/items matches {
+			ELEMENT[id69] occurrences matches {0} 
+			CLUSTER[id95] occurrences matches {0} 
+			ELEMENT[id112] occurrences matches {0} 
+			ELEMENT[id122] occurrences matches {0} 
+		}
+	}
+

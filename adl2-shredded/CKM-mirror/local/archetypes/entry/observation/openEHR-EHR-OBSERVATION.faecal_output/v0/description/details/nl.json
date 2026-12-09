@@ -1,0 +1,20 @@
+{
+    "language": "[ISO_639-1::nl]",
+    "purpose": "Voor het vastleggen van details van de faecale uitscheiding.",
+    "use": "Gebruik voor het vastleggen van detaills over de faecale uitscheiding.\r\n\r\nDit archetype kan gebruikt worden voor het vastleggen van detaills over:\r\n-elke individuele stoelgang, inclusief episodes van diarree; of\r\n-de totale faecale uitscheiding over een specifieke tijdsperiode, bijvoorbeeld de hoeveelheid diarree als onderdeel van een vochtbalans over een 8 uur durende verpleegkundige dienst.\r\n\r\nElke meting dient vastgelegd te worden met een aparte 'instances' van dit archetype.\r\n\r\nAls een individu diarree heeft, kan het nodig zijn dit archetype op te nemen in een vochtbalans naast meerdere 'instance' van OBSERVATION.fluid_output en OBSERVATION.fluid_input archetypes om de verschillende inputs en uitputs te vatten, plus een enkele 'instance' van de OBSERVATION.fluid_balance voor het vastleggen van de gehele vochtbalans.",
+    "misuse": "Niet te gebruiken voor het vastleggen van vocht inname. Gebruik hiervoor OBSERVATION.fluid_input. \r\nNiet te gebruiken voor het vastleggen van vocht uitscheiding. Gebruik hiervoor OBSERVATION.fluid_output.\r\nNiet te gebruiken voor het vastleggen van een vocht balans of het berekenen van onlogisch vocht verlies. Gebruik hiervoor OBSERVATION.fluid_balance.",
+    "keywords": [
+        "vocht",
+        "balans",
+        "uitscheiding",
+        "output",
+        "urine",
+        "braaksel",
+        "vomitus",
+        "drain",
+        "drainage",
+        "aspiratie",
+        "exudaat",
+        "verlies"
+    ]
+}

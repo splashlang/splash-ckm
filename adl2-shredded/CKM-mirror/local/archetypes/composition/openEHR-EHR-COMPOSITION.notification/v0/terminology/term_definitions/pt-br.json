@@ -1,0 +1,23 @@
+{
+    "id1": {
+        "text": "Notificação",
+        "description": "Esta é uma composição genérica usada para todos os tipos de notificações, como em um evento de infecção ou de vigilância de eventos cirúrgicos.\r\nDocumento para comunicar notificações a provedores de saúde para para ser usado como gatilhos para regras de negócio automáticas.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Extensão",
+        "description": "Informação adicional requerida para capturar contexto local ou para alinhar a outros modelos de referência/formalismos.",
+        "comment": "Por exemplo: requisitos de informação locais ou metadados adicionais para alinhar a equivalentes de FHIR ou CIMI.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Identificador da notificação",
+        "description": "Informação de identificação da notificação.",
+        "adl14_code": "at0003"
+    },
+    "at9000": {
+        "text": "* event (en)",
+        "description": "* event (en)",
+        "adl14_code": "at9000"
+    }
+}

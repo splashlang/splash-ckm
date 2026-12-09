@@ -1,0 +1,12 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "For recording a description and clinical interpretation of the findings observed during the physical examination of deep tendon reflexes in the limbs.",
+    "use": "Use to record a description of the overall findings observed during the physical examination of deep tendon reflexes. This initial draft archetype consists only of the core examination pattern data elements (as per CLUSTER.exam_pattern) and will likely be expanded further over time as specific clinical requirements are identified.\r\n\r\nThis archetype has been specifically designed to be used in the 'Examination findings' SLOT within the CLUSTER.exam_nervous_system archetype, but can also be used within the OBSERVATION.exam and other OBSERVATION or CLUSTER archetypes, where clinically appropriate.\r\n\r\nThe CLUSTER.exclusion_exam archetype can be nested within the 'Examination not done' SLOT to optionally record explicit details about the examination not being performed.\r\n\r\nUse to incorporate the narrative descriptions of clinical findings within existing or legacy clinical systems into an archetyped format, using the 'Clinical Description' data element.",
+    "misuse": "Not to be used for recording the clinical history about deep tendon reflexes - use specific OBSERVATION and CLUSTER archetypes. For example OBSERVATION.story and CLUSTER.symptom.\r\n\r\nNot to be used to record the response to Masseter reflex (Jaw jerk). Use CLUSTER.exam_cranial_nerves for this purpose.\r\n\r\nNot to be used to record the respons to the Plantar reflex (Babinski response/sign). Use CLUSTER.exam.foot for this purpose.",
+    "keywords": [
+        "examination",
+        "nervous system",
+        "reflexes",
+        "tendon"
+    ]
+}

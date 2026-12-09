@@ -1,0 +1,35 @@
+{
+    "id1": {
+        "text": "Rapportage",
+        "description": "Document om informatie met anderen te communiceren, vaak op verzoek van een andere partij.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Rapportage ID",
+        "description": "Identificerende informatie over deze rapportage.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Status",
+        "description": "De status van de rapportage. Let op, dit is niet de status van een van de onderdelen van de rapportage.",
+        "comment": "*Multiple instances are allowed to represent different aspects or categories of status. (en)",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Uitbreiding",
+        "description": "*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)",
+        "comment": "*For example: local information requirements; or additional metadata to align with FHIR. (en)",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "*Comment (en)",
+        "description": "*A narrative statement concerning the diagnostic report as a whole. (en)",
+        "comment": "*For example: justification for a change or cancellation, recommended time frame for action, or a recommendation to repeat the investigation. (en)",
+        "adl14_code": "at0007"
+    },
+    "at9000": {
+        "text": "* event (en)",
+        "description": "* event (en)",
+        "adl14_code": "at9000"
+    }
+}

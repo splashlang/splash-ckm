@@ -1,0 +1,14 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Att registrera detaljer om en individs praktiska förmåga att kommunicera, inklusive försämringar och behov av kommunikationshjälpmedel.",
+    "use": "Används för att registrera detaljer om en individs praktiska förmåga att kommunicera, inklusive försämringar och behov av kommunikationshjälpmedel.\r\n\r\nDenna arketyp är avsedd att uppfånga hur en individ kommunicerar med andra och hur vårdgivare bäst kan kommunicera med en individ.",
+    "misuse": "*Not to be used to record details about a language - use CLUSTER.language for this purpose.\r\n\r\nNot to be used to record details about a request for interpreter services - use CLUSTER.Interpreter_request with a suitable INSTRUCTION archetype, for example INSTRUCTION.service_request.\r\n\r\nNot to be used to record details about an interpretation that was performed - use the proposed ACTION.interpretation. (en)",
+    "keywords": [
+        "språk",
+        "tolk",
+        "översättning",
+        "översättare",
+        "translator",
+        "kommunicera"
+    ]
+}

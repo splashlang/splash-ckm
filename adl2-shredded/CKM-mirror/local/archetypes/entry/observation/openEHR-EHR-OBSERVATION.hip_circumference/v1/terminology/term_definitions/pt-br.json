@@ -1,0 +1,45 @@
+{
+    "id1": {
+        "text": "*Hip circumference(en)",
+        "description": "*The measurement of the distance around the hip, at the widest point.(en)",
+        "adl14_code": "at0000"
+    },
+    "id5": {
+        "text": "*Hip circumference(en)",
+        "description": "*The measurement of the distance around the widest point of the hip and buttocks.(en)",
+        "comment": "*The measurement is usually taken at the widest point of the hips/buttocks.(en)",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "*Device(en)",
+        "description": "*Details about the device used for the measurement.(en)",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "*Comment(en)",
+        "description": "*Additional narrative about the waist circumference not captured in other fields.(en)",
+        "adl14_code": "at0007"
+    },
+    "id10": {
+        "text": "*Confounding factors(en)",
+        "description": "*Narrative descripiton of any issues or factors that may impact on the measurement.(en)",
+        "comment": "*For example: uncooperative child.(en)",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0010"
+    },
+    "id13": {
+        "text": "Extensão",
+        "description": "Informações adicionais, necessárias para capturar o contexto local ou para alinhar com outros modelos de referência / formalismos.",
+        "comment": "Por exemplo: departamento de informações do hospital local ou metadados adicionais para alinhar ao FHIR ou CIMI equivalentes.",
+        "adl14_code": "at0012"
+    },
+    "at9000": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9000"
+    }
+}

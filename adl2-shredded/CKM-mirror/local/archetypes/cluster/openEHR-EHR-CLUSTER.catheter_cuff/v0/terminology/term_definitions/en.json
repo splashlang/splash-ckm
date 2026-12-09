@@ -1,0 +1,63 @@
+{
+    "id1": {
+        "text": "Catheter cuff/balloon",
+        "description": "Details about an inflatable cuff or balloon on a catheter or tubular medical device.",
+        "adl14_code": "at0000"
+    },
+    "id31": {
+        "text": "Cuff type",
+        "description": "The classification of the cuff based on pressure and volume characteristics.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "High pressure/low volume (HPLV)",
+        "description": "A high-pressure, low-volume cuff design.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Low pressure/high volume (LPHV)",
+        "description": "A low-pressure, high-volume cuff design.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Cuff position",
+        "description": "The anatomical position of the cuff on the device.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Proximal",
+        "description": "The cuff is located near the insertion end of the device.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Distal",
+        "description": "The cuff is located away from the insertion end of the device.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Cuff capacity",
+        "description": "The volume of air or fluid required to fully inflate the cuff.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Inflation pressure range",
+        "description": "The recommended pressure range for cuff inflation.",
+        "comment": "For example: '20-30 cmH₂O'.",
+        "adl14_code": "at0037"
+    },
+    "ac9000": {
+        "text": "Cuff type (synthesised)",
+        "description": "The classification of the cuff based on pressure and volume characteristics. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Cuff position (synthesised)",
+        "description": "The anatomical position of the cuff on the device. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "at9002": {
+        "text": "Volume",
+        "description": "Volume",
+        "adl14_code": "at9002"
+    }
+}

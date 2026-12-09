@@ -1,0 +1,54 @@
+{
+    "id1": {
+        "text": "Genomic copy number variant",
+        "description": "A human genetic sequence change where, compared to a genomic reference sequence, a DNA segment, usually larger than 1 kilobase (kb), was deleted or duplicated.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Start",
+        "description": "Position or range of possible positions of the first nucleotide of the CNV.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "End",
+        "description": "Position or range of possible positions of the last nucleotide of the CNV.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Total copy number",
+        "description": "Number of appearance of the allele.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Reference sequence",
+        "description": "The sequence file used as a reference to describe this variant.",
+        "comment": "Should be a specific chromosome most of the time.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Copy number change type",
+        "description": "Type of sequence alteration.",
+        "comment": "Different types of impact, such as low-level amplification or whole gene deletion, should be recorded using the 'Functional impact' Cluster within the CLUSTER.genomic_variant_result archetype.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Gain",
+        "description": "A sequence alteration whereby the copy number of a given region is greater than the reference sequence.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Loss",
+        "description": "A sequence alteration whereby the copy number of a given region is less than the reference sequence.",
+        "adl14_code": "at0007"
+    },
+    "at9000": {
+        "text": "Qualified real",
+        "description": "Qualified real",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Copy number change type (synthesised)",
+        "description": "Type of sequence alteration. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

@@ -1,0 +1,338 @@
+{
+    "id1": {
+        "text": "Tobacco smoking summary",
+        "description": "Summary or persistent information about the tobacco smoking habits of an individual.",
+        "adl14_code": "at0000"
+    },
+    "at3": {
+        "text": "Current smoker",
+        "description": "Individual is a current smoker of tobacco.",
+        "adl14_code": "at0003"
+    },
+    "at5": {
+        "text": "Former smoker",
+        "description": "Individual has previously smoked tobacco but is not a current smoker.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Never smoked",
+        "description": "Individual has never smoked any type of tobacco.",
+        "adl14_code": "at0006"
+    },
+    "id14": {
+        "text": "Episode start date",
+        "description": "Date when this episode commenced.",
+        "comment": "Can be a partial date, for example, only a year.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Quit date",
+        "description": "Date when the individual last smoked the specified type of tobacco.",
+        "comment": "Can be a partial date, for example, only a year. Definitions for a 'Quit date' vary enormously and can be defined using the 'Quit data definition' data element in the Protocol section of this archetype. This date will be identical to the 'Episode end date' for the most recent episode. This date could be used by decision support guidance to determine if the  individual is at risk of relapse, for example in the first 12 months since quitting.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Regular smoking commenced",
+        "description": "The date or partial date when the individual first started frequent or regular, but usually non-daily, smoking of tobacco of any type.",
+        "comment": "Can be a partial date, for example, only a year. For example, this date could represent when the individual commenced smoking every Friday night or at parties. ",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Overall quit date",
+        "description": "The date when the individual last ceased using tobacco of any type.",
+        "comment": "Can be a partial date, for example, only a year. This date could be used by decision support guidance to determine if the  individual is at risk of relapse, for example in the first 12 months since quitting.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Pack years",
+        "description": "Estimate of the cumulative amount of tobacco smoked using the specified type of tobacco.",
+        "comment": "Commonly used in assessment of cigarette use. It is calculated by multiplying the number of packs of cigarettes smoked per day by the number of years the individual has smoked. One pack year equals 365 packs of cigarettes. Details about how to calculate pack years for other types of tobacco can be found at http://smokingpackyears.com. The definition of a pack can be recorded in the protocol of this archetype using the 'Pack definition' data element.",
+        "adl14_code": "at0017"
+    },
+    "id20": {
+        "text": "Overall comment",
+        "description": "Additional narrative about all tobacco smoking that has not been captured in other fields.",
+        "comment": "For example: stopped smoking or reduced amount on becoming pregnant.",
+        "adl14_code": "at0019"
+    },
+    "id23": {
+        "text": "Last updated",
+        "description": "The date this tobacco smoking summary was last updated.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Typical use (units)",
+        "description": "Estimate of number of units of the specified type of tobacco consumed.",
+        "comment": "For example: the number of 'sticks' or 'full pipes' per day or per week. This data element is redundant if a value is recorded for 'Typical use(mass)'.",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Number of quit attempts",
+        "description": "Total number of times the individual has attempted to stop smoking the specified type of tobacco within this episode.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Episode details",
+        "description": "Additional structured details about the specified episode of tobacco smoking.",
+        "adl14_code": "at0026"
+    },
+    "id30": {
+        "text": "Per type",
+        "description": "Details about smoking activity for a specified type of smoked tobacco.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Pattern",
+        "description": "The typical pattern of smoking for the specified type of tobacco.",
+        "adl14_code": "at0030"
+    },
+    "id44": {
+        "text": "Overall description",
+        "description": "Narrative summary about the individual's overall tobacco smoking pattern and history.",
+        "comment": "Use this data element to record a narrative description of the tobacco smoking habits for this individual or to incorporate unstructured tobacco smoking information from existing or legacy clinical systems into an archetyped format.",
+        "adl14_code": "at0043"
+    },
+    "id53": {
+        "text": "Status",
+        "description": "Statement about current smoking behaviour for the specified type of tobacco.",
+        "adl14_code": "at0052"
+    },
+    "id54": {
+        "text": "Description",
+        "description": "Narrative summary about smoking behaviour for the specified type of tobacco.",
+        "adl14_code": "at0053"
+    },
+    "at54": {
+        "text": "Cigarettes",
+        "description": "Also known as manufactured cigarettes, 'factory made' cigarettes or 'tailor made' cigarettes. Processed tobacco, manufactured into cylinder made of paper or a substance that does not contain tobacco.",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Hand-rolled cigarettes",
+        "description": "Also known as \"rollies\" or \"roll-ups\". Loose tobacco, hand rolled into a cylinder using cigarette papers.",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Cigars",
+        "description": "Also known as \"large cigar\". Roll of tobacco wrapped within a leaf tobacco or in a substance that contains tobacco.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Pipe",
+        "description": "Loose tobacco placed inside a pipe bowl.",
+        "adl14_code": "at0057"
+    },
+    "at59": {
+        "text": "Former smoker",
+        "description": "Individual has previously smoked the specified type of tobacco but is not a current smoker.",
+        "adl14_code": "at0059"
+    },
+    "at61": {
+        "text": "Current smoker",
+        "description": "Individual is a current smoker of the specified type of tobacco.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Waterpipe",
+        "description": "Also known as \"hookah\", \"shisha\", \"narguileh\" and \"hubble-bubble\". Tobacco, often flavoured, is burned then cooled through a basin of water and consumed through a hose and mouthpiece.",
+        "adl14_code": "at0062"
+    },
+    "id65": {
+        "text": "Per episode",
+        "description": "Details about a discrete period of smoking activity for the specified type of tobacco.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Typical use (mass)",
+        "description": "Estimate of the weight of loose leaf tobacco smoked.",
+        "comment": "This data element will typically be used for pipes and hand-rolled cigarettes and is redundant if a value is recorded for 'Typical use (units)'.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Cigarillos",
+        "description": "Also known as mini cigars. Short and narrow cigar.",
+        "adl14_code": "at0066"
+    },
+    "id70": {
+        "text": "Comment",
+        "description": "Additional narrative about smoking of the specified type of tobacco, not captured in other fields.",
+        "adl14_code": "at0069"
+    },
+    "id72": {
+        "text": "Quit date definition",
+        "description": "The applied definition for the 'Quit date' data elements used in this archetype.",
+        "adl14_code": "at0071"
+    },
+    "id73": {
+        "text": "Pack definition",
+        "description": "The definition of the size of pack used as part of the algorithm for calculating 'Pack years' data elements used in this archetype.",
+        "comment": "Definition may need to be specified per type. For example, the number of units in a pack used for cigarettes may be different to cigars; the mass of loose tobacco in a pack used for hand-rolled cigarettes or pipes.",
+        "adl14_code": "at0072"
+    },
+    "id74": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0073"
+    },
+    "id75": {
+        "text": "Overall pack years",
+        "description": "Estimate of the cumulative amount for all types of tobacco smoked.",
+        "comment": "The definition of a pack can be recorded in the protocol of this archetype using the 'Pack definition' data element.",
+        "adl14_code": "at0074"
+    },
+    "id76": {
+        "text": "Current smoker definition",
+        "description": "The applied definition for the 'Current smoker' value in each of the 'Status' data elements used in this archetype.",
+        "comment": "Definition may need to be specified per type. Current smoker definitions vary in different jurisdictions. For example: USA Centre for Disease Control refers to smoking during the past one month and New Zealand Ministry of Health uses 28 days.\r\n",
+        "adl14_code": "at0075"
+    },
+    "id77": {
+        "text": "Former smoker definition",
+        "description": "The applied definition for the 'Former smoker' value in each of the 'Status' data elements used in this archetype.",
+        "comment": "Definition may need to be specified per type of tobacco. Former smoker definitions vary in different jurisdictions. For example: New Zealand Ministry of Health refers to not having smoked during the past 28 days.",
+        "adl14_code": "at0076"
+    },
+    "id78": {
+        "text": "Type details",
+        "description": "Additional structured details about the specified type of tobacco smoking.",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "Bidis",
+        "description": "Also known as Beedis. Thin hand-rolled cigarettes filled with tobacco and wrapped in a leaf, often tied with colorful string at one or both ends. They can be flavoured or unflavoured.",
+        "adl14_code": "at0078"
+    },
+    "id80": {
+        "text": "Never smoked definition",
+        "description": "The applied definition for the 'Never smoked' value in each of the 'Status' data elements used in this archetype.",
+        "comment": "Definition may need to be specified per type. For example, the definition may not be zero, but less than a specified amount (as units or mass) smoked during a specified time interval.",
+        "adl14_code": "at0079"
+    },
+    "id81": {
+        "text": "Daily smoking commenced",
+        "description": "The date or partial date when the individual first started daily smoking of tobacco of any type.",
+        "comment": "Can be a partial date, for example, only a year.",
+        "adl14_code": "at0080"
+    },
+    "id82": {
+        "text": "Episode label",
+        "description": "Identification of an episode of smoking activity - either as a number in a sequence and/or a named event.",
+        "comment": "For example: '2' as the second episode within a sequence of episodes; or 'Pregnancy with twins' if describing the smoking activity during a health event such as during a specific pregnancy.",
+        "adl14_code": "at0081"
+    },
+    "id83": {
+        "text": "Episode end date",
+        "description": "Date when this episode ceased.",
+        "comment": "Can be a partial date, for example, only a year. This data field will be empty if the episode is current and ongoing.",
+        "adl14_code": "at0082"
+    },
+    "at83": {
+        "text": "Daily",
+        "description": "Smoking the specified type of tobacco at least once every day.",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Non-daily",
+        "description": "Not smoking the specified type of tobacco every day.",
+        "adl14_code": "at0084"
+    },
+    "id86": {
+        "text": "Quit attempt definition",
+        "description": "The applied definition for a Quit attempt used to determine value for the 'Number of quit attempts' data element used in this archetype.",
+        "comment": "For example: 'stopped smoking for one day or longer with the intention of quitting'.",
+        "adl14_code": "at0085"
+    },
+    "id87": {
+        "text": "Overall details",
+        "description": "Additional structured details about the overall tobacco smoking behaviour.",
+        "adl14_code": "at0086"
+    },
+    "id88": {
+        "text": "Episode comment",
+        "description": "Additional narrative about tobacco smoking during the specified episode, not captured in other fields.",
+        "adl14_code": "at0087"
+    },
+    "at88": {
+        "text": "Kreteks",
+        "description": "Also known as clove cigarettes. Cigarettes that contain a mixture of tobacco, cloves and other additives.",
+        "adl14_code": "at0088"
+    },
+    "id90": {
+        "text": "Overall status",
+        "description": "Statement about current smoking behaviour for all types of tobacco.",
+        "adl14_code": "at0089"
+    },
+    "at91": {
+        "text": "Never smoked",
+        "description": "Individual has never smoked the specified type of tobacco.",
+        "adl14_code": "at0091"
+    },
+    "id94": {
+        "text": "Overall years of smoking",
+        "description": "The cumulative number of years that the individual has smoked tobacco.",
+        "comment": "This data element does not take into account the amount of tobacco smoked. It may be used to calculate the 'Smoking index'.",
+        "adl14_code": "at0093"
+    },
+    "id95": {
+        "text": "Smoking index",
+        "description": "An indication of the cumulative amount of tobacco smoking exposure.",
+        "comment": "This parameter is similar to Pack Years but based on units of cigarettes, bidis etc smoked per day, rather than packs.",
+        "adl14_code": "at0094"
+    },
+    "id96": {
+        "text": "Type",
+        "description": "The type of tobacco smoked by the individual.",
+        "adl14_code": "at0095"
+    },
+    "id97": {
+        "text": "Status",
+        "description": "",
+        "adl14_code": "at0096"
+    },
+    "at97": {
+        "text": "Smoker",
+        "description": "The individual smoked during this episode.",
+        "adl14_code": "at0097"
+    },
+    "at98": {
+        "text": "Non-smoker",
+        "description": "The individual did not smoke during this episode.",
+        "adl14_code": "at0098"
+    },
+    "ac9000": {
+        "text": "Overall status (synthesised)",
+        "description": "Statement about current smoking behaviour for all types of tobacco. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Type (synthesised)",
+        "description": "The type of tobacco smoked by the individual. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Status (synthesised)",
+        "description": "Statement about current smoking behaviour for the specified type of tobacco. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Status (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Pattern (synthesised)",
+        "description": "The typical pattern of smoking for the specified type of tobacco. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "at9005": {
+        "text": "Flow rate, mass",
+        "description": "Flow rate, mass",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "Mass",
+        "description": "Mass",
+        "adl14_code": "at9006"
+    }
+}

@@ -1,0 +1,159 @@
+{
+    "id1": {
+        "text": "Examination of a zygote",
+        "description": "Morphological findings obtained by microscopy of the human zygote.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Pronuclear symmetry",
+        "description": "Size symmetry of pronuclei in a zygote.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Pronuclear morphology",
+        "description": "Morphology of pronuclei in a zygote.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Polar body morphology",
+        "description": "Morphology of polar bodies in a zygote.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Cytoplasmic morphology",
+        "description": "Morphology of the cytoplasm in a zygote.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Number of pronuclei",
+        "description": "Number of visible pronuclei in a zygote.",
+        "adl14_code": "at0005"
+    },
+    "at11": {
+        "text": "Symmetrical",
+        "description": "Evenly sized pronuclei.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Non-symmetrical",
+        "description": "Difference between pronuclear size.",
+        "adl14_code": "at0012"
+    },
+    "at14": {
+        "text": "Centrally juxtaposed",
+        "description": "Centrally located, juxtaposed pronuclei.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Separated",
+        "description": "Separated pronuclei.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Peripherally positioned",
+        "description": "Peripherally located pronuclei.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Normal",
+        "description": "Juxtaposed polar bodies.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Separated",
+        "description": "Large angle between polar bodies.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Nucleolar precursor bodies",
+        "description": "Distribution of nuclear precursor bodies in a zygote.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Normal",
+        "description": "Several nuclear precursor bodies.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Absent",
+        "description": "Absent nuclear precursor body.",
+        "adl14_code": "at0021"
+    },
+    "at23": {
+        "text": "Bull's eye",
+        "description": "Pronuclei with 1 nuclear precursor body.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Homogeneous",
+        "description": "Homogeneous cytoplasm.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Granular",
+        "description": "Granular cytoplasm.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Vacuolated",
+        "description": "Vacuolated cytoplasm, including small and large vacuoles.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Dysmorphic",
+        "description": "Dysmorphic cytoplasm, including clustered organelles.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Other morphological features",
+        "description": "Additional morphological features not captured by specific parameters.",
+        "comment": "The occurrences for this data element is set to 0..* to allow for more than one morphological attribute to be added as a coded value.",
+        "adl14_code": "at0028"
+    },
+    "at30": {
+        "text": "Fragmented",
+        "description": "Fragmented polar bodies.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Degenerated",
+        "description": "Degenerated or atretic polar bodies.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Morphology grade",
+        "description": "Overall grading or score based on recorded morphological features the zygote.",
+        "comment": "Use of an established morphology assessment classification is preferred.",
+        "adl14_code": "at0032"
+    },
+    "id35": {
+        "text": "Number of polar bodies",
+        "description": "Number of visible polar bodies in a zygote.",
+        "adl14_code": "at0034"
+    },
+    "ac9000": {
+        "text": "Pronuclear symmetry (synthesised)",
+        "description": "Size symmetry of pronuclei in a zygote. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Pronuclear morphology (synthesised)",
+        "description": "Morphology of pronuclei in a zygote. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Polar body morphology (synthesised)",
+        "description": "Morphology of polar bodies in a zygote. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Cytoplasmic morphology (synthesised)",
+        "description": "Morphology of the cytoplasm in a zygote. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Nucleolar precursor bodies (synthesised)",
+        "description": "Distribution of nuclear precursor bodies in a zygote. (synthesised)",
+        "adl14_code": "ac9004"
+    }
+}

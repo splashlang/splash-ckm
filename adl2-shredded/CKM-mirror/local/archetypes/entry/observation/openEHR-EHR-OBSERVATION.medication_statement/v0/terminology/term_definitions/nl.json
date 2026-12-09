@@ -1,0 +1,83 @@
+{
+    "id1": {
+        "text": "*Medication use statement (en)",
+        "description": "*An assertion about the current use of a single medication by an individual. (en)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Elke gebeurtenis",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time. (en)",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Uitbreiding",
+        "description": "*Additional information required to extend the model with local content or to align with other reference models or formalisms.\r\n(en)",
+        "comment": "*For example: local information requirements; or additional metadata to align with FHIR.(en)",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "*Medication name (en)",
+        "description": "Naam van het medicament, vaccin of ander een anderszins therapeutisch of voorschrijfbaar product.",
+        "comment": "*It is strongly recommended that the 'Medication name' be coded with a terminology capable of triggering decision support, where possible. Free text entry should only be used if there is no appropriate terminology available or for customised extemporaneous preparations. The extent of coding may vary from the simple generic or product name of the medication item through to structured details about the actual medication pack to be used. Free text entry should only be used if there is no appropriate terminology available. For example: 'Plaquenil'; 'Ibrutinib 420 mg tablet'; 'Rectinol ointment, 50 g, tube'; or 'Hydrofibre dressing with silver'.\r\n (en)",
+        "adl14_code": "at0006"
+    },
+    "id24": {
+        "text": "Medische indicatie",
+        "description": "De medische reden voor gebruik van het medicatie product.",
+        "comment": "*For example: 'Angina' or 'Migraine'. Coding of the clinical indication with a terminology is preferred, where possible. This data element has multiple occurrences to allow recording of more than one clinical indication per medication. (en)",
+        "adl14_code": "at0023"
+    },
+    "id27": {
+        "text": "Recents toegediend",
+        "description": "*The date and time when the medication was last taken by, or administered to, the individual. (en)",
+        "comment": "*For example: the time warfarin was last taken at home prior to admission to hospital; or when the last dose was administered before a transfer from hospital to aged care. (en)",
+        "adl14_code": "at0026"
+    },
+    "id30": {
+        "text": "Opmerking",
+        "description": "Extra beschrijving over het medicatie gebruik dat niet past binnen andere velden.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "*Route of administration (en)",
+        "description": "*The route by which the medication is administrated into the body. (en)",
+        "comment": "*For example: 'oral', 'intravenous', or 'topical'. Coding of the route with a terminology is preferred, where possible. (en)",
+        "adl14_code": "at0030"
+    },
+    "id33": {
+        "text": "*Description (en)",
+        "description": "*Narrative description about the use of the identified medication item. (en)",
+        "adl14_code": "at0032"
+    },
+    "id38": {
+        "text": "*Endpoint (en)",
+        "description": "*The intended absolute end date for the use of the medication or a textual indication that the medication will be used indefinitely. (en)",
+        "comment": "*The DV_DATE_TIME datatype can indicate a precise, absolute date and optional time for the intended end of a limited course of medication - for example, the endpoint of a course of antibiotics the sender has just initiated. The DV_CODED_TEXT option can also be used to record that the medication is intended for indefinite use, for example, potentially lifelong use of an antihypertensive medication.  (en)",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "*Indefinite (en)",
+        "description": "*There is no proposed end date for this medication. (en)",
+        "adl14_code": "at0038"
+    },
+    "id46": {
+        "text": "*Structured dose and timing (en)",
+        "description": "*Details of structured dose and timing directions. (en)",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "*Medication details (en)",
+        "description": "*Structured details about the overall medication including strength, form and constituent substances. (en)",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "*Overall directions description (en)",
+        "description": "*Complete narrative description about how the ordered item is to be used. (en)",
+        "adl14_code": "at0047"
+    },
+    "id49": {
+        "text": "*Addtional details (en)",
+        "description": "*Structured details about the medication use. (en)",
+        "adl14_code": "at0048"
+    }
+}

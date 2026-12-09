@@ -1,0 +1,26 @@
+	CLUSTER[id1] matches {
+		items cardinality matches {1..*; unordered} matches {
+			ELEMENT[id2] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9003] matches {
+						defining_code matches {[ac9000]}
+					}
+				}
+			}
+			ELEMENT[id5] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9004] matches {
+						defining_code matches {[ac9001]}
+					}
+				}
+			}
+			ELEMENT[id8] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9005] matches {
+						defining_code matches {[ac9002]}
+					}
+				}
+			}
+		}
+	}
+

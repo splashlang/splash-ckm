@@ -1,0 +1,162 @@
+{
+    "id1": {
+        "text": "Examination of a cleavage-stage embryo",
+        "description": "Morphological findings obtained by microscopy of the human cleavage-stage embryo.",
+        "adl14_code": "at0000"
+    },
+    "id29": {
+        "text": "Number of cells",
+        "description": "Number of cells in a cleavage-stage embryo.",
+        "adl14_code": "at0028"
+    },
+    "id31": {
+        "text": "Fragmentation",
+        "description": "Cytoplasmic fragmentation in a cleavage-stage embryo.",
+        "comment": "The proportion data type can be used to record a more precise assessment.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "None",
+        "description": "Absence of cytoplasmic fragments.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Mild fragmentation",
+        "description": "Cytoplasmic fragments cover < 10% of the total cytoplasmic volume.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Moderate fragmentation",
+        "description": "Cytoplasmic fragments cover 10 - 25% of the total cytoplasmic volume.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Severe fragmentation",
+        "description": "Cytoplasmic fragments cover > 25% of the total cytoplasmic volume.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Blastomere size",
+        "description": "Relative blastomere size.",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Equal, stage specific",
+        "description": "Equally sized blastomeres, stage specific cell size.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Unequal, stage specific",
+        "description": "Unequally sized blastomeres, stage specific cell size.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Nucleation",
+        "description": "Presence or absence of nuclei in the blastomeres of the cleavage-stage embryo.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "No visible nuclei",
+        "description": "Nuclei are not visible.",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Mononucleation",
+        "description": "Only a single visible nucleus in all blastomeres.",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Binucleation",
+        "description": "Two visible nuclei in one blastomere.",
+        "adl14_code": "at0041"
+    },
+    "id43": {
+        "text": "Cytoplasmic morphology",
+        "description": "Morphology of the cytoplasm of cells in cleavage-stage embryo.",
+        "comment": "May contain description of anomalies, such as granularity, pitting, and presence of vacuoles.",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "Spatial distribution of cells",
+        "description": "Spatial distribution of cells in a cleavage-stage embryo.",
+        "comment": "A candidate value cannot be identified as the time of publication. If consensus can be achieved in the future, it can be added to the archetype. In the meantime, a use case-appropriate value set can be added in the template.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Compaction",
+        "description": "Degree of compaction in a cleavage-stage embryo.",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "None",
+        "description": "Absence of compaction.",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "Minimal",
+        "description": "Less than 50% of the total embryonic volume is compacted.",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Moderate",
+        "description": "Over 50% of the total embryonic volume is compacted.",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Complete",
+        "description": "The complete volume of the embryo is compacted.",
+        "adl14_code": "at0048"
+    },
+    "id50": {
+        "text": "Other morphological features",
+        "description": "Additional morphological features not captured by specific parameters.",
+        "comment": "The occurrences for this data element is set to 0..* to allow for more than one morphological attribute to be added as a coded value.",
+        "adl14_code": "at0049"
+    },
+    "at51": {
+        "text": "Multinucleation",
+        "description": "Multiple visible nuclei in one blastomere.",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "Broad multinucleation",
+        "description": "Two or more visible nuclei in two or more blastomeres.",
+        "adl14_code": "at0052"
+    },
+    "at53": {
+        "text": "Equal, non-stage specific",
+        "description": "Equally sized blastomeres, non-stage specific cell size.",
+        "adl14_code": "at0053"
+    },
+    "at54": {
+        "text": "Unequal, non-stage specific",
+        "description": "Unequally sized blastomeres, non-stage specific cell size.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Morphology grade",
+        "description": "Overall grading or score based on recorded morphological features of the cleavage-stage embryo.",
+        "comment": "Use of an established morphology assessment classification is preferred.",
+        "adl14_code": "at0055"
+    },
+    "ac9000": {
+        "text": "Fragmentation (synthesised)",
+        "description": "Cytoplasmic fragmentation in a cleavage-stage embryo. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Blastomere size (synthesised)",
+        "description": "Relative blastomere size. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Nucleation (synthesised)",
+        "description": "Presence or absence of nuclei in the blastomeres of the cleavage-stage embryo. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Compaction (synthesised)",
+        "description": "Degree of compaction in a cleavage-stage embryo. (synthesised)",
+        "adl14_code": "ac9003"
+    }
+}

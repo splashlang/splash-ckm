@@ -1,0 +1,49 @@
+{
+    "id1": {
+        "text": "Perímetro cefálico",
+        "description": "La medición de la distancia mas larga alrededor de la cabeza.",
+        "adl14_code": "at0000"
+    },
+    "id5": {
+        "text": "Perímetro cefálico",
+        "description": "La medición de la distancia mas larga alrededor de la cabeza.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Dispositivo",
+        "description": "Detalles del dispositivo utilizado para la medición.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Comentario",
+        "description": "Narrativa adicional acerca del perímetro cefálico no representada en otros campos.",
+        "adl14_code": "at0007"
+    },
+    "id10": {
+        "text": "Factores de confusión",
+        "description": "Descripción de cualquier situación que pueda impactar sobre la medición.",
+        "comment": "Por ejemplo: 'niño no coprativo', 'caput succedaneum y amoldamiento postnatal' y 'hematoma'.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Cualquier evento",
+        "description": "Punto en el tiempo o intervalo que puede ser explícitamente definido en una plantilla o en tiempo de ejecución, por defecto.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Nacimiento",
+        "description": "La primera medición del perímetro cefálico registrar en forma inmediata al nacimiento. Este evento debe ser utilizado solo una vez por registro.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Extensión",
+        "description": "Información adicional requerida para la captura del contexto local o para el alineamiento con otros modelos o formalismos de referencia.",
+        "comment": "Por ejemplo: Información local del departamento hospitalario o metadatos adicionales para el alineamiento con FHIR, CIMI o equivalentes.",
+        "adl14_code": "at0012"
+    },
+    "at9000": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9000"
+    }
+}

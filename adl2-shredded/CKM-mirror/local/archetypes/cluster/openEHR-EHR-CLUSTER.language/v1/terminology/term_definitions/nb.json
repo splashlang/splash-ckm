@@ -1,0 +1,59 @@
+{
+    "id1": {
+        "text": "Språk",
+        "description": "Språk er evnen til å produsere og forstå ytringer som formidler informasjon fra ett individ til et annet, ytringene kan være enten hørbare (tale) eller synlige (tegn, skrift).",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Navn på språket",
+        "description": "Navnet på språket.",
+        "comment": "For eksempel Mandarin, swahili, fransk eller norsk tegnspråk. Koding av \"Språknavn\" med en terminologi er ønskelig om mulig. For eksempel ISO 639-3 eller Glottolog. Kodene i ISO 639-3 inneholder både navn på språket men kan også representere navn og modalitet, for eksempel norsk tegnspråk. Verdisettet kan variere med modalitet.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Variant",
+        "description": "Navnet på dialekten eller sosiolekten.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekstbeskrivelse om språket og eller varianten som ikke er registrert i andre felt.",
+        "comment": "For eksempel: Braille brukes for taktil lesing/skriving eller munnavlesning brukes for å gi støtte ved nedsatt hørsel.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Modalitet",
+        "description": "Metoden for kommunikasjon av språket.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Tale",
+        "description": "Språket som benyttes ved tale.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Tegnspråk",
+        "description": "Fysiske handlinger eller bevegelser blir brukt. Denne verdien er ikke relevant om modalitet er definert i elementet \"Navn på språket\". For eksempel norsk tegnspråk.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Lesing",
+        "description": "Skriftlige eller trykte bokstaver, ord, bilder eller symboler brukes.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Skriving",
+        "description": "En sammensetning av bokstaver, ord, bilder eller symboler brukes.",
+        "adl14_code": "at0010"
+    },
+    "at12": {
+        "text": "Taktil lesing",
+        "description": "Tolkning av skriftlig materiale ved hjelp av berøring brukes.",
+        "adl14_code": "at0012"
+    },
+    "ac9000": {
+        "text": "Modalitet (synthesised)",
+        "description": "Metoden for kommunikasjon av språket. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

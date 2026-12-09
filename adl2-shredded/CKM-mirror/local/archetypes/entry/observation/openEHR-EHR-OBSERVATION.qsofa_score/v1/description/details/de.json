@@ -1,0 +1,15 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Repräsentation von qSOFA Antworten und Score.",
+    "use": "Zur Repräsentation von qSOFA Antworten und Score.",
+    "misuse": "Nicht zur Darstellung des üblichen SOFA-Score zu verwenden. Verwenden Sie dazu den Archetyp SOFA-Score.\r\n\r\nNicht zur Darstellung der tatsächlichen Werte der Atemfrequenz, des Blutdrucks oder der Glasgow-Koma-Skala verwenden. Verwenden Sie für diese Fälle die Archetypen Atmung, Blutdruck oder Glasgow-Koma-Skala.\r\n\r\nNicht zur Darstellung von SOFA-Score für Personen die unter 18 Jahren sind.",
+    "keywords": [
+        "Sepsis",
+        "Organversagen",
+        "Organdysfunktion",
+        "septischer Schock",
+        "Infektion",
+        "Bewertung",
+        "Multiorganversagen"
+    ]
+}

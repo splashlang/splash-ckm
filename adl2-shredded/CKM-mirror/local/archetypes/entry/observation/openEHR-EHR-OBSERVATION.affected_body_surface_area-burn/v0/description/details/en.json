@@ -1,0 +1,22 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record details about the estimated proportion of body surface area affected by a burn injury.",
+    "use": "Use to record details about the estimated proportion of body surface area affected by a burn injury, including the total body surface area affected, the body surface area affected per body site and the body surface area affected per severity.\r\n\r\nThis archetype has been designed as a component of a templated full burn assessment which may comprise a range of ENTRY archetypes and nested CLUSTERs, describing the history, physical examination findings, and other measurements.",
+    "misuse": "Not to be used to record the measured or calculated body surface area of an individual - use the OBSERVATION.body_surface_area for this purpose.\r\n\r\nNot to be used to record the estimated proportion of body surface area affected by other conditions of the skin - use the parent archetype OBSERVATION.affected_body_surface_area for this purpose.",
+    "keywords": [
+        "TBSA",
+        "BSA",
+        "burn",
+        "surface",
+        "area",
+        "burns",
+        "assessment",
+        "Lund-Browder",
+        "skin",
+        "rule",
+        "nines",
+        "palmar",
+        "method",
+        "TBSA%"
+    ]
+}

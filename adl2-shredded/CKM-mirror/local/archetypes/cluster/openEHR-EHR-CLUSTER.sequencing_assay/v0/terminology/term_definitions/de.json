@@ -1,0 +1,234 @@
+{
+    "id1": {
+        "text": "*Sequencing assay(en)",
+        "description": "*An assay that uses sequencing technology to infer the sequence of a nucleic acid (DNA, RNA). (en)",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "*Sequencing type (en)",
+        "description": "Technologie, die zur Sequenzierung benutzt wurde.",
+        "comment": "*For example: WES, WGS, Gene panel, RNA sequencing, Fusion panel.\r\n\r\nCoding with an external terminology is preferred, where possible. (en)",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Kit Name",
+        "description": "Name des Kits, das für das Experiment benutzt wurde.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Nukleinsäure",
+        "description": "Der Nukleinsäuretyp, z.B. DNA, RNA oder cf-DNA, der zur Sequenzierung verwendet wird.",
+        "adl14_code": "at0003"
+    },
+    "id7": {
+        "text": "Getestete Gene",
+        "description": "Liste aller getesteten Gene, wenn eine Panel-Sequenzierung durchgeführt wurde.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Gensymbol",
+        "description": "Das offizielle Gensymbol, das von der HGNC genehmigt wurde und eine Kurzform des Gennamens ist.",
+        "adl14_code": "at0007"
+    },
+    "at22": {
+        "text": "DNA",
+        "description": "",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "RNA",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "cf-DNA",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Referenzsequenz des Gens",
+        "description": "Strukturierte Details zur Referenzsequenz des Gens.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Erweiterungen",
+        "description": "Zusätzliche Details, die aufgezeichnet werden sollen.",
+        "adl14_code": "at0026"
+    },
+    "id31": {
+        "text": "Getestete Region",
+        "description": "Liste aller getesteten Regionen, wenn eine Panel-Sequenzierung durchgeführt wurde.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Chromosomale Lokalisation",
+        "description": "Chromosomale Lokalisation der getesteten Region.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Start",
+        "description": "Startposition der getesteten Region.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Ende",
+        "description": "Endposition der getesteten Region.",
+        "adl14_code": "at0033"
+    },
+    "id36": {
+        "text": "Referenzsequenz der Region",
+        "description": "Strukturierte Details zur Referenzsequenz der Region.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "*Sequencing device (en)",
+        "description": "*The technology platform used to perform nucleic acid sequencing. (en)",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Kommentar",
+        "description": "Kommentar zum Sequenzierungsassay, der nicht in anderen Feldern erfasst wurde.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Referenzgenom",
+        "description": "Strukturierte Details zur spezifischen Version der human sequence assembly, die für die Annotation verwendet wird.",
+        "comment": "Beispiel: 'GCF_000001405.38'.\r\n\r\nSource name: 'NCBI'.\r\nAccession number: 'GCF_000001405'.\r\nVersion number: 'GCF_000001405.38'.\r\nURL: 'https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.38/'.",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Bioinformatic analysis workflow",
+        "description": "Strukturierte Details zum bioinformatischen Analyseworkflow oder zum verwendeten Protokoll.",
+        "adl14_code": "at0039"
+    },
+    "at64": {
+        "text": "*Chromosome 1 (en)",
+        "description": "*Chromosome 1. (en)",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "*Chromosome 2 (en)",
+        "description": "*Chromosome 2. (en)",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "*Chromosome 3 (en)",
+        "description": "*Chromosome 3. (en)",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "*Chromosome 4 (en)",
+        "description": "*Chromosome 4. (en)",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "*Chromosome 5 (en)",
+        "description": "*Chromosome 5. (en)",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "*Chromosome 6 (en)",
+        "description": "*Chromosome 6. (en)",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "*Chromosome 7 (en)",
+        "description": "*Chromosome 7. (en)",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "*Chromosome 8 (en)",
+        "description": "*Chromosome 8. (en)",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "*Chromosome 9 (en)",
+        "description": "*Chromosome 9. (en)",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "*Chromosome 10 (en)",
+        "description": "*Chromosome 10. (en)",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "*Chromosome 11 (en)",
+        "description": "*Chromosome 11. (en)",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "*Chromosome 12 (en)",
+        "description": "*Chromosome 12. (en)",
+        "adl14_code": "at0075"
+    },
+    "at76": {
+        "text": "*Chromosome 13 (en)",
+        "description": "*Chromosome 13. (en)",
+        "adl14_code": "at0076"
+    },
+    "at77": {
+        "text": "*Chromosome 14 (en)",
+        "description": "*Chromosome 14. (en)",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "*Chromosome 15 (en)",
+        "description": "*Chromosome 15. (en)",
+        "adl14_code": "at0078"
+    },
+    "at79": {
+        "text": "*Chromosome 16 (en)",
+        "description": "*Chromosome 16. (en)",
+        "adl14_code": "at0079"
+    },
+    "at80": {
+        "text": "*Chromosome 17 (en)",
+        "description": "*Chromosome 17. (en)",
+        "adl14_code": "at0080"
+    },
+    "at81": {
+        "text": "*Chromosome 18 (en)",
+        "description": "*Chromosome 18. (en)",
+        "adl14_code": "at0081"
+    },
+    "at82": {
+        "text": "*Chromosome 19 (en)",
+        "description": "*Chromosome 19. (en)",
+        "adl14_code": "at0082"
+    },
+    "at83": {
+        "text": "*Chromosome 20 (en)",
+        "description": "*Chromosome 20. (en)",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "*Chromosome 21 (en)",
+        "description": "*Chromosome 21. (en)",
+        "adl14_code": "at0084"
+    },
+    "at85": {
+        "text": "*Chromosome 22 (en)",
+        "description": "*Chromosome 22. (en)",
+        "adl14_code": "at0085"
+    },
+    "at86": {
+        "text": "*Chromosome X (en)",
+        "description": "*Chromosome X. (en)",
+        "adl14_code": "at0086"
+    },
+    "at87": {
+        "text": "*Chromosome Y (en)",
+        "description": "*Chromosome Y. (en)",
+        "adl14_code": "at0087"
+    },
+    "ac9000": {
+        "text": "Nukleinsäure (synthesised)",
+        "description": "Der Nukleinsäuretyp, z.B. DNA, RNA oder cf-DNA, der zur Sequenzierung verwendet wird. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Chromosomale Lokalisation (synthesised)",
+        "description": "Chromosomale Lokalisation der getesteten Region. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

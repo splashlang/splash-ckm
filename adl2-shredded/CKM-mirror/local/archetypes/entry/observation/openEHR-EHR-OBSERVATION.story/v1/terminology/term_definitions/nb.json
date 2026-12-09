@@ -1,0 +1,29 @@
+{
+    "id1": {
+        "text": "Anamnese",
+        "description": "Et individs sykehistorie/anamnese, som fortalt til kliniker eller dokumentert direkte av individet.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i en templat eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Anamnese",
+        "description": "Narrativ beskrivelse av sykehistorie/anamnese for et individ.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Strukturerte detaljer",
+        "description": "Ytterligere detaljer i strukturert form, knyttet til individets sykehistorie/anamnese.",
+        "comment": "Eksempel: et spesifikt symptom som kvalme eller smerte, en hendelse som en sykkelvelt, eller en problemstilling som et ønske om å slutte med tobakk.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0008"
+    }
+}

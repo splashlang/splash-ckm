@@ -1,0 +1,61 @@
+{
+    "id1": {
+        "text": "Dosage",
+        "description": "The combination of a medication amount and administration timing for a single day, in the context of a medication order or medication management.",
+        "comment": "For example: '2 tablets at 6pm' or '20 mg three times per day'. Please note: this cluster allows multiple occurrences to enable representation of a complete set of dose patterns for a single dose direction.",
+        "adl14_code": "at0000"
+    },
+    "id38": {
+        "text": "Daily timing",
+        "description": "Structured details about the timing pattern for a single day.",
+        "comment": "For example: 'in the morning', 'at 0600, 1400, 2100'.",
+        "adl14_code": "at0037"
+    },
+    "id103": {
+        "text": "Administration duration",
+        "description": "The period of time over which a single dose of the medication or vaccine should be administered.",
+        "comment": "For example: 'Administer over 10 minutes'.",
+        "adl14_code": "at0102"
+    },
+    "id135": {
+        "text": "Administration rate",
+        "description": "The rate at which the medication, such as an infusion, is to be administered.",
+        "comment": "For example: '200 ml/h'. Use the text data type to record non- or semi-quantifiable instructions.",
+        "adl14_code": "at0134"
+    },
+    "id136": {
+        "text": "Dose formula",
+        "description": "The formula used to calculate the dose amount or administration rate where this is dependent on some other factor, such as body weight or surface area.",
+        "comment": "For example: '10 mg/kg/day'. The result of this formula would normally be held in Dose or Administration rate/duration. Where clinical measurements such as body weight is used in the dose calculation, a LINK attribute should used to specify which particular measurement has been used.",
+        "adl14_code": "at0135"
+    },
+    "id145": {
+        "text": "Dose",
+        "description": "The amount of medication administered at one time.",
+        "comment": "For example: 1 mg, 1.5 ml, 0.125 g; or 1-2 ml, 12.5-20.5 mg.",
+        "adl14_code": "at0144"
+    },
+    "id165": {
+        "text": "Dosage sequence",
+        "description": "The intended position of this dosage within the overall sequence of dosages.",
+        "comment": "For example: '1', '2', '3'. \r\nWhere multiple dosages are expressed, the 'Pattern sequence' makes the order in which they should be executed explicit. For example: (1) 1 tab in the morning, (2) 2 tab at 2pm, (3) 1 tab at night.",
+        "adl14_code": "at0164"
+    },
+    "id177": {
+        "text": "Alternate dose",
+        "description": "An alternate representation of the amount of medication administered at one time.",
+        "comment": "For example, can be used to represent a unit-dose based value such as 'tabs', when the Dose amount is expressed as an SI unit such as 'mg', or where it is required to express the total volume of an infusion as well as the amount of the active ingredient.",
+        "adl14_code": "at0176"
+    },
+    "id179": {
+        "text": "Dose description",
+        "description": "Text description of the dose.",
+        "comment": "For example: \"Apply ointment to affected area until it glistens\". This element is intended to allow implementers to use the structures for increasing/tapering dosages without necessarily specifying the doses in a structured way.",
+        "adl14_code": "at0178"
+    },
+    "at9000": {
+        "text": "Flow rate, volume",
+        "description": "Flow rate, volume",
+        "adl14_code": "at9000"
+    }
+}

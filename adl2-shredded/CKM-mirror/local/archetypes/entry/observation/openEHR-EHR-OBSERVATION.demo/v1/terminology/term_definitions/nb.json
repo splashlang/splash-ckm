@@ -1,0 +1,493 @@
+{
+    "id1": {
+        "text": "Demonstrasjon",
+        "description": "Demonstrasjonsarketype med beskrivelser og forklaringer.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Tidfestet hendelse",
+        "description": "Alle arketyper av OBSERVATION-klassen inneholder en HISTORY eller EVENT-modell som inneholder informasjon om tidfesting av observasjonen og \"bredden\" av informasjonen, enten et tidspunkt eller et intervall. Standardverdi er \"Tidfestet hendelse\", og det er ikke spesifisert om dette er et tidspunkt eller et intervall.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Overskrift1",
+        "description": "Dette er et symbol for et \"cluster\" som kan inneholde andre elementer.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Fri eller kodet tekst",
+        "description": "Tekstdatatype som kan inneholde fritekst eller kodet tekst. Kodingen kan legges inn enten i template eller i applikasjonen.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Tekst med interne koder",
+        "description": "Tekstdatatype som bruker et internt vokabular. Hver av disse \"interne kodene\" kan bindes til en terminologikode.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Liggende",
+        "description": "Pasienten ligger på ryggen.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Tilbakelent",
+        "description": "Pasienten ligger tilbakelent, støttet av en mellomstor pute.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Sittende",
+        "description": "Pasienten sitter i en stol.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Stående",
+        "description": "Pasienten står oppreist.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Tekst hentet fra en ekstern terminologi",
+        "description": "Tekstdata som bruker koder fra en ekstern terminologikilde, f.eks. SNOMED CT, LOINC eller ICD.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Kvantitet",
+        "description": "En kvantitetsdatatype som brukes til å registrere målinger tilknyttet passende enheter. Disse hentes fra ISO-standarder, og referansemodellen tillater konvertering mellom enhetene. Eksempelet vist er her lengde.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Antall",
+        "description": "Antall-datatypen består av et heltall uten enheter, f.eks. for å registrere antall barn. I dette eksempelet er minimum satt til 0 og maksimum er uspesifisert.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Dato/tid",
+        "description": "Dato/tidsdatatypen brukes til å registrere en dato og/eller tid, inklusiv deldatoer som f.eks. kun år eller kun måned og år. Standardverdi er at alle former er tillatt.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Ordinal",
+        "description": "Ordinaldatatyper setter sammen et tall og en tekststreng. Dette gjør det mulig å regne ut scoringer, eller vurdere progresjon dersom den brukes f.eks. i en smerteskala.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Boolsk verdi",
+        "description": "Boolsk verdi-datatypen brukes for å registrere verdier som sann/usann.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Hvilken som helst",
+        "description": "Datatypen \"hvilken som helst\" kan spesifiseres eller begrenses i template eller i applikasjonen, men modelleres ikke eksplisitt i arketypen.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Overskrift 2",
+        "description": "Dette er et symbol for et \"cluster\" med andre elementer inni seg.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Utvidelsesspor som kan inneholde andre Cluster-arketyper",
+        "description": "Listen over CLUSTER-arketyper som kan inkluderes eller ekskluderes i denne OBSERVATION-arketypen.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Utvidelsesspor som kan inneholde andre Element-arketyper",
+        "description": "Liste over ELEMENT-arketyper som kan inkluderes eller ekskluderes i denne OBSERVATION-arketypen.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Varighet",
+        "description": "Varighet-datatypen brukes til å registrere varigheten til kliniske konsepter. \"Tillat alle tidsenheter\" er standardverdi, selv om spesifikke tidsenheter kan modelleres eksplisitt. Maksimums- og minimumsverdier kan settes for hver tidsenhet.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Antallsintervall",
+        "description": "Antallsintervall-datatypen brukes for å registrere et intervall av antall, f.eks. 1-2 tabletter foreskrevet. Maksimums- og minimumsverdier kan settes for laveste og høyeste antall.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Kvantitetsintervall",
+        "description": "Kvantitetsintervaller tillater registreing av et intervall av målinger tilknyttet aktuelle enheter, f.eks. 1-2cm (foreskrevet mengde krem mot et utslett).",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Datointervall",
+        "description": "Datointervall-datatypen brukes til å registrere et intervall av datoer, f.eks. mellom 1. september 2008 og 8. september 2008.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Valg",
+        "description": "Valg-datatypen tillater at man gir flere valgmuligheter for hvilken datatype et element kan tilhøre. Dette kan velges eller begrenses i template eller i applikasjonen. I dette eksempelet er valget mellom en tekstdatatype satt til fri eller kodet tekst, eller en som er begrenset til å bruke kodeverdier fra en terminologi.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Multimedia",
+        "description": "Multimedia-datatyper brukes for å registrere en av flere mulige typer multimediafiler. I dette eksempelet er alle mulige typer eksplisitt valgte.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "URI-ressursidentifikator",
+        "description": "URI-datatyper tillater registrering av sammenhenger mellom disse dataene og data som er registrert andre steder. Lenkene kan være innenfor samme system, eller eksterne f.eks. en URL.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Forhold",
+        "description": "Forholdsdatatyper brukes til proporsjoner, prosent og brøker.",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "State-definision",
+        "description": "Alle arketyper av OBSERVATION-klassen kan inneholde en STATE-modell som inneholder informasjon om subjektet for datainnsamlingen på tidspunktet informasjonen ble innhentet, og denne informasjonen er nødvendig for trygg klinisk tolkning av kjerneinformasjonen. Et eksempel er stillingen pasienten befinner seg i under en blodtrykksmåling. Mulige datatyper er de samme som i DATA-modellen.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Data - definisjon",
+        "description": "Alle arketyper i OBSERVATION-klassen inneholder en DATA-modell som inneholder kjerneinformasjonen, f.eks. systolisk og diastolisk trykk for en blodtrykksmåling.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Navngitt tidspunkt",
+        "description": "En hendelse som er både navngitt (f.eks. fødsel) og begrenset til et tidspunkt, og brukes til å registrere dataelementer i sammenheng med et spesifikt tidspunkt, f.eks. fødselsvekt.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Navngitt intervall",
+        "description": "En hendelse som er både navngitt og begrenset til et intervall, og brukes til å registrere dataelementer i forbindelse med et tidsintervall, f.eks. vekttap over tid. Intervallet kan være fastsatt eller uspesifisert. I tillegg kan det spesifiseres matematiske funksjoner for å håndtere konsepter som endring, minking, økning, maksimum, minimum, gjennomsnitt, etc.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Forskjøvet tidspunkt",
+        "description": "Forskjøvet tidspunkt brukes til å registrere data på et tidspunkt med en fastsatt forskyvning fra en annen spesifisert hendelse, f.eks. 2-minutters Apgar-score ved 2 minutter forskyvning fra fødselen.",
+        "adl14_code": "at0035"
+    },
+    "id38": {
+        "text": "Protocol-definisjon",
+        "description": "Alle arketyper av OBSERVATION-klassen kan inneholde en PROTOCOL-modell som registrerer informasjon om hvordan informasjonen ble samlet eller målt, og eventuell annen informasjon som ikke er nødvendig for trygg klinisk tolkning av kjernedataene. Datatypene er de samme som for DATA-modellen.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Ingen smerte",
+        "description": "Overhodet ingen smerte.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "Svak smerte",
+        "description": "Smertenivå vurdert som 1 av maksimalt 10.",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Mild smerte",
+        "description": "Smertenivå vurdert som 2 av maksimalt 10.",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Moderat smerte",
+        "description": "Smertenivå vurdert som 5 av maksimalt 10.",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Sterk smerte",
+        "description": "Smertenivå vurdert som 9 av maksimalt 10.",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "Sterkeste mulige smerte",
+        "description": "Smertenivå vurdert som 10 av maksimalt 10.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Identifikator",
+        "description": "Identifikator-datatyper tillater registrering av formelle dataidentifikatorer.",
+        "adl14_code": "at0044"
+    },
+    "id46": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local context or to align with other reference models/formalisms.(en)",
+        "comment": "*For example: Local hospital departmental infomation or additional metadata to align with FHIR or CIMI equivalents.(en)",
+        "adl14_code": "at0045"
+    },
+    "ac1": {
+        "text": "Subsett A",
+        "description": "Terminologi-subsett fra XXX",
+        "adl14_code": "ac0001"
+    },
+    "ac3": {
+        "text": "Subsett B",
+        "description": "XYZ koder fra Terminologi 123",
+        "adl14_code": "ac0003"
+    },
+    "ac9000": {
+        "text": "Tekst med interne koder (synthesised)",
+        "description": "Tekstdatatype som bruker et internt vokabular. Hver av disse \"interne kodene\" kan bindes til en terminologikode. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "* no information (en)",
+        "description": "* no information (en)",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "* masked (en)",
+        "description": "* masked (en)",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "* not applicable (en)",
+        "description": "* not applicable (en)",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "* unknown (en)",
+        "description": "* unknown (en)",
+        "adl14_code": "at9005"
+    },
+    "ac9006": {
+        "text": "Boolsk verdi (synthesised)",
+        "description": "Boolsk verdi-datatypen brukes for å registrere verdier som sann/usann. (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "at9007": {
+        "text": "* Mass (en)",
+        "description": "* Mass (en)",
+        "adl14_code": "at9007"
+    },
+    "at9008": {
+        "text": "Term binding for openEHR::387, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::387, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9008"
+    },
+    "at9009": {
+        "text": "Term binding for openEHR::388, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::388, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9009"
+    },
+    "at9010": {
+        "text": "Term binding for openEHR::389, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::389, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9010"
+    },
+    "at9011": {
+        "text": "Term binding for openEHR::390, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::390, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9011"
+    },
+    "at9012": {
+        "text": "Term binding for openEHR::391, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::391, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9012"
+    },
+    "at9013": {
+        "text": "Term binding for openEHR::392, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::392, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9013"
+    },
+    "at9014": {
+        "text": "Term binding for openEHR::393, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::393, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9014"
+    },
+    "at9015": {
+        "text": "Term binding for openEHR::394, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::394, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9015"
+    },
+    "at9016": {
+        "text": "Term binding for openEHR::395, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::395, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9016"
+    },
+    "at9017": {
+        "text": "Term binding for openEHR::396, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::396, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9017"
+    },
+    "at9018": {
+        "text": "Term binding for openEHR::397, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::397, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9018"
+    },
+    "at9019": {
+        "text": "Term binding for openEHR::398, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::398, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9019"
+    },
+    "at9020": {
+        "text": "Term binding for openEHR::399, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::399, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9020"
+    },
+    "at9021": {
+        "text": "Term binding for openEHR::400, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::400, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9021"
+    },
+    "at9022": {
+        "text": "Term binding for openEHR::409, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::409, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9022"
+    },
+    "at9023": {
+        "text": "Term binding for openEHR::410, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::410, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9023"
+    },
+    "at9024": {
+        "text": "Term binding for openEHR::411, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::411, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9024"
+    },
+    "at9025": {
+        "text": "Term binding for openEHR::412, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::412, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9025"
+    },
+    "at9026": {
+        "text": "Term binding for openEHR::413, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::413, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9026"
+    },
+    "at9027": {
+        "text": "Term binding for openEHR::425, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::425, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9027"
+    },
+    "at9028": {
+        "text": "Term binding for openEHR::426, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::426, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9028"
+    },
+    "at9029": {
+        "text": "Term binding for openEHR::427, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::427, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9029"
+    },
+    "at9030": {
+        "text": "Term binding for openEHR::428, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::428, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9030"
+    },
+    "at9031": {
+        "text": "Term binding for openEHR::429, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::429, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9031"
+    },
+    "at9032": {
+        "text": "Term binding for openEHR::415, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::415, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9032"
+    },
+    "at9033": {
+        "text": "Term binding for openEHR::416, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::416, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9033"
+    },
+    "at9034": {
+        "text": "Term binding for openEHR::417, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::417, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9034"
+    },
+    "at9035": {
+        "text": "Term binding for openEHR::418, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::418, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9035"
+    },
+    "at9036": {
+        "text": "Term binding for openEHR::419, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::419, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9036"
+    },
+    "at9037": {
+        "text": "Term binding for openEHR::420, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::420, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9037"
+    },
+    "at9038": {
+        "text": "Term binding for openEHR::421, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::421, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9038"
+    },
+    "at9039": {
+        "text": "Term binding for openEHR::422, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::422, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9039"
+    },
+    "at9040": {
+        "text": "Term binding for openEHR::423, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::423, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9040"
+    },
+    "at9041": {
+        "text": "Term binding for openEHR::424, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::424, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9041"
+    },
+    "at9042": {
+        "text": "Term binding for openEHR::401, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::401, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9042"
+    },
+    "at9043": {
+        "text": "Term binding for openEHR::402, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::402, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9043"
+    },
+    "at9044": {
+        "text": "Term binding for openEHR::404, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::404, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9044"
+    },
+    "at9045": {
+        "text": "Term binding for openEHR::405, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::405, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9045"
+    },
+    "at9046": {
+        "text": "Term binding for openEHR::406, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::406, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9046"
+    },
+    "at9047": {
+        "text": "Term binding for openEHR::407, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::407, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9047"
+    },
+    "at9048": {
+        "text": "Term binding for openEHR::414, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::414, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9048"
+    },
+    "at9049": {
+        "text": "Term binding for openEHR::517, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::517, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9049"
+    },
+    "at9050": {
+        "text": "Term binding for openEHR::518, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::518, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9050"
+    },
+    "at9051": {
+        "text": "Term binding for openEHR::519, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::519, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9051"
+    },
+    "at9052": {
+        "text": "Term binding for openEHR::637, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::637, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9052"
+    },
+    "ac9053": {
+        "text": "Multimedia (synthesised)",
+        "description": "Multimedia-datatyper brukes for å registrere en av flere mulige typer multimediafiler. I dette eksempelet er alle mulige typer eksplisitt valgte. (synthesised)",
+        "adl14_code": "ac9053"
+    },
+    "at9054": {
+        "text": "* change (en)",
+        "description": "* change (en)",
+        "adl14_code": "at9054"
+    }
+}

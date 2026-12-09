@@ -1,0 +1,71 @@
+{
+    "id1": {
+        "text": "Kjønn",
+        "description": "Detaljert beskrivelse av et individs kjønn.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Kjønnsidentitet",
+        "description": "Individets oppfatning av eget kjønn.",
+        "comment": "For eksempel 'kvinne', 'mann', eller 'ikke-binær'.",
+        "adl14_code": "at0001"
+    },
+    "id5": {
+        "text": "Sist oppdatert",
+        "description": "Datoen da opplysninger om individets kjønn sist ble oppdatert.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0005"
+    },
+    "id15": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om kjønn som ikke er dekket av andre felt.",
+        "adl14_code": "at0014"
+    },
+    "id20": {
+        "text": "Kjønn tildelt ved fødsel",
+        "description": "Kjønnet til et individ, bestemt på bakgrunn av anatomiske karakteristika og registrert ved fødsel.",
+        "comment": "For eksempel: 'Mann', 'Kvinne', 'Intersex'. Koding med en terminologi er anbefalt, der det er mulig. Bruk elementet \"Kommentar\" eller SLOT'et \"Ytterligere detaljer\" dersom det er nødvendig å registrere mer spesifikke detaljer om individets kjønn.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Foretrukket pronomen",
+        "description": "Pronomenet som individet ønsker å identifiseres med og brukt når andre snakker om individet.",
+        "comment": "For eksempel \"hun/henne\", \"han/ham\" eller \"hen/hen\".",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Administrativt kjønn",
+        "description": "Et individs kjønn til administrativt bruk.",
+        "comment": "Dette elementet tilsvarer det systemer flest bruker for å beskrive 'Kjønn' per i dag. For eksempel 'Mann', 'Kvinne', 'Annet'. I Norge vil det være \"Juridisk kjønn\" som skal brukes, siden det som regel er samsvar mellom personnummerts kjønn og administrativt kjønn. Begge de to kan bli brukt til praktiske formål, så som rapportering eller tildele sengeplass på en sengepost. \"Administrativt kjønn\" sammenfaller med HL7 FHIRs 'Person.gender'. Det bør om mulig benyttes terminologi for å angi administrativt kjønn.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Ytterligere detaljer",
+        "description": "Tilleggsinformasjon om et individs kjønn.",
+        "comment": "Flere detaljer om kjønn.",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Kjønnsuttrykk",
+        "description": "Individets kjønnsmessige fremtoning og kjønnsuttrykk, basert på oppførsel, tale, i klesveien eller andre ytre karakteristika.",
+        "comment": "For eksempel 'Maskulin', 'Feminin' eller 'Androgyn'. Eller en fritekstbeskrivelse.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Juridisk kjønn",
+        "description": "Et individs kjønn brukt til offentlige eller rettslige formål. I Norge vil det normalt også bli brukt til administrative formål.",
+        "comment": "For eksempel identifikasjonspapirer som fødselsattest eller pass.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Kjønnskategori",
+        "description": "Kategori som beskriver sammenhengen mellom et individs kjønnsidentitet med deres kjønn tildelt ved fødsel.",
+        "comment": "For eksempel \"ciskjønnet\" eller \"transkjønnet\".",
+        "adl14_code": "at0027"
+    }
+}

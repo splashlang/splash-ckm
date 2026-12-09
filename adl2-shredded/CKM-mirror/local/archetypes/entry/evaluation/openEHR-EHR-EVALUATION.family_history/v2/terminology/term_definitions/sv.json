@@ -1,0 +1,233 @@
+{
+    "id1": {
+        "text": "*Family history summary (en)",
+        "description": "*Summary information about the significant health-related problems found in genetic and non-genetic family members. (en)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Sammanfattning",
+        "description": "Översikt av hälsoproblem, diagnoser, psykosociala, miljömässiga och genetiska markörer som har identifierats hos familjemedlemmar.",
+        "comment": "För att strukturera familjeanamnes registrerad i kliniskjournal, eller för att importera data från befintlig/äldre klinisk journal, kan detta fält användas för att sammanfatta eller tolka alla fynd.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Per familjemedlem",
+        "description": "Information om en specifik familjemedlem.",
+        "comment": "Dataelementen i detta kluster kommer att hänvisa till individen med antingen ett namn eller med alias. Upprepa sedan användningen av detta kluster för andra familjemedlemmar.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Familjemedlemmens namn",
+        "description": "Familjemedlemmens namn.",
+        "comment": "Till exempel: \"Moster Susan\" eller \"Susan Smith\". Av sekretesskäl kan det dock vara lämpligt att i stället använda ett alias för registrering, delning och offentliggöranden av information.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Födelsedatum",
+        "description": "Fullständigt eller delvis fullständigt födelsedatum för familjemedlemmen.",
+        "adl14_code": "at0005"
+    },
+    "id9": {
+        "text": "Klinisk anamnes",
+        "description": "Information om familjemedlemmens hälsoproblem eller diagnoser.",
+        "comment": "Om mer information krävs kan EVALUATION.problem_diagnosis eller ACTION.procedure-arketypen användas. Specificera ''Vårdtagare'' som familjemedlem.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Hälsoproblem/diagnos",
+        "description": "Identifiering av hälsoproblem eller diagnos för familjemedlemmen.",
+        "comment": "Om möjligt, benämn hälsoproblemet eller diagnosen med en terminologi. Detta dataelement kan kopplas till en mer detaljerad beskrivning av hälsoproblemet eller diagnosen i arketypen EVALUATION.problem_diagnosis. Ange då familjemedlemmen som vårdtagare.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Ålder vid start",
+        "description": "Uppskattad eller exakt ålder för familjemedlemmen när hälsoproblemet/diagnosen kliniskt påträffades.",
+        "comment": "För hälsoproblem med flera förekomster, beskriver den första av dem.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Ålder vid dödsfall",
+        "description": "Familjemedlemmens exakta eller uppskattade ålder vid dödsfallet.",
+        "comment": "Ålder vid dödsfall kan vara till nytta om det bakomliggande hälsoproblemet/diagnosen till bortgången betraktas som en riskfaktor i patientjournalen. Exempelvis ökar risken markant för bröstcancer hos en dotter om dennes moder avled i ung ålder av samma sjukdom.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Klinisk beskrivning",
+        "description": "Beskrivning eller kommentarer om kliniska aspekter av familjemedlemmens hälsoproblem/diagnos.",
+        "adl14_code": "at0012"
+    },
+    "id15": {
+        "text": "Dödsorsak?",
+        "description": "Förhållandet mellan hälsoproblemet och diagnosen till familjemedlems död.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Relation",
+        "description": "Familjemedlemmens relation till vårdtagaren.",
+        "comment": "Till exempel: mor, styvfar, mormor eller farbror. Om möjligt, benämn relationen med en terminologi inklusive specifikation av moder och fader efter behov.",
+        "adl14_code": "at0016"
+    },
+    "id21": {
+        "text": "Alias",
+        "description": "Ett alternativt namn eller beteckning för identifiering av en specifik familjemedlem. Detta alias ersätter det personliga namnet som kan identifiera individen offentligt.",
+        "comment": "Används för att underlätta urskiljning mellan familjemedlemmar med samma släktskapsrelation gentemot vårdtagaren. Exempelvis kan alias användas för att särskilja en specifik syster från 3 systrar genom benämna denne som \"äldsta syster\", \"syster med rött hår\" eller \"syster #1\".",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Beskrivning av biomarkör",
+        "description": "Beskrivning av riskrelaterade biologiska markörer som identifierats i familjemedlemmen.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Avliden?",
+        "description": "Är familjemedlem avliden?",
+        "comment": "Registrera som \"Sant\" om familjemedlemmen är avliden.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Biomarkörer",
+        "description": "Information om mätbara indikatorer för familjemedlemmens biologiska tillstånd.",
+        "comment": "Exempelvis detaljerad information om BRCA-mutationer hos familjemedlemmar. Obs! Fler dataelement kommer att behövas i framtiden för att registrera detaljerad genetisk markörinformation.",
+        "adl14_code": "at0024"
+    },
+    "id27": {
+        "text": "Senast uppdaterat",
+        "description": "Datumet då familjeanamnesen senast uppdaterades.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Detaljer om biomarkör",
+        "description": "Strukturerade detaljer om biologiska markörer.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Per problem",
+        "description": "Information om ett specifikt hälsoproblem eller en diagnos närvarande hos familjemedlemmarna.",
+        "comment": "Om hälsoproblemet har en genetisk predisposition inom familjen, bör endast genetiska besläktade personer betraktas som en del av denna information. Om hälsoproblemet har psykosociala eller miljömässiga faktorer kan även icke-genetiska familjemedlemmar inkluderas.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Hälsoproblem/typ av diagnos",
+        "description": "Identifiering av det hälsoproblem eller diagnos som innehas av familjen.",
+        "comment": "Detta är det hälsoproblem för vilket aggregerad data som involverar alla familjemedlemmar kommer att registreras. Om möjligt, benämn hälsoproblemet med en terminologi.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Beskrivning",
+        "description": "Beskrivning om förekomsten av hälsoproblemet eller diagnosen hos familjemedlemmarna.",
+        "adl14_code": "at0030"
+    },
+    "id46": {
+        "text": "Tilläggsinformation",
+        "description": "Plats för att infoga tilläggsinformation som krävs för lokala anpassningar eller anpassning till andra referensmodeller eller formella krav.",
+        "comment": "Exempelvis lokala informationskrav eller metadata för anpassning till FHIR- eller CIMI-motsvarigheter.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Kommentar",
+        "description": "Kommentarer avseende familjemedlemmen som inte beskrivs i övriga fält.",
+        "adl14_code": "at0046"
+    },
+    "id49": {
+        "text": "Uppgifter om familjemedlem",
+        "description": "Information om den identifierade familjemedlemmen.",
+        "comment": "Kan inkludera information som identifierar familjemedlemmen mer specifikt eller andra detaljer som är relevanta för familjemedlemmens familjehistoria.",
+        "adl14_code": "at0048"
+    },
+    "id54": {
+        "text": "Multimedia",
+        "description": "Multimedial representation av familjeanamnes.",
+        "comment": "Exempelvis en stamtavla.",
+        "adl14_code": "at0053"
+    },
+    "id59": {
+        "text": "Datum för dödsfall",
+        "description": "Fullständigt eller delvis fullständigt datum för dödsfall för familjemedlemmen.",
+        "comment": "Datum för dödsfall kan vara användbart i vissa situationer där månaden för dödsfallet kan utlösa beslutsstöd eller identifiera sjukdomsgrupper. Exempelvis allergener som utlöser andningsförvärringar; eller tillställningar som jul.",
+        "adl14_code": "at0058"
+    },
+    "id60": {
+        "text": "Problemedtaljer",
+        "description": "Detaljerad information om det identifierade hälsoproblemet eller diagnos.",
+        "comment": "Exempelvis förekomsten av hälsoproblemet/diagnosen inom familjen.",
+        "adl14_code": "at0059"
+    },
+    "id61": {
+        "text": "Biologiskt kön",
+        "description": "Familjemedlemmens biologiska kön.",
+        "comment": "Om möjligt, benämn könet med en terminologi.",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Direkt orsakad",
+        "description": "Hälsoproblemet eller diagnosen var en direkt orsak eller nära relaterat till den direkta dödsorsaken.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Orelaterad",
+        "description": "Hälsoproblemet eller diagnosen var orelaterad till dödsorsaken.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Obestämbart",
+        "description": "Det är omöjligt att avgöra om hälsoproblemet eller diagnosen var nära relaterad till den direkta dödsorsaken.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "Grad av släktskap",
+        "description": "Grad av släktskap mellan familjemedlemmen och vårdtagaren.",
+        "comment": "Om dataelementet \"Relation\" redan innehåller termer som inkluderar graden av släktskap, är detta dataelement överflödigt.",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "1:a generation",
+        "description": "50% genetisk anknuten. Exempelvis en förälder, syskon eller barn.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "2:a generation",
+        "description": "25% genetisk anknuten. Exempelvis en farförälder, moster, farbror, systerdotter, brorson, barnbarn och halvsyskon.",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "3:e generation",
+        "description": "12.5% genetisk anknuten. Exempelvis fars eller mors far- eller morförälder, fars eller mors faster eller moster, fars eller mors farbror eller morbror, kusin, syskonbarn eller barnbarnsbarn.",
+        "adl14_code": "at0067"
+    },
+    "id69": {
+        "text": "Släktlinje",
+        "description": "Identifiering av moderns eller faderns släktlinje.",
+        "comment": "Om dataelementet \"Relation\" redan innehåller termer som inkluderar släktlinjen, är detta dataelement överflödigt.",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Släktlinje på moderns sida",
+        "description": "Besläktad genom vårdtagarens mor.",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "Släktlinje på faderns sida",
+        "description": "Besläktad genom vårdtagarens far.",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "*DV_TEXT (en)",
+        "description": "",
+        "adl14_code": "at0071"
+    },
+    "ac9000": {
+        "text": "Grad av släktskap (synthesised)",
+        "description": "Grad av släktskap mellan familjemedlemmen och vårdtagaren. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Släktlinje (synthesised)",
+        "description": "Identifiering av moderns eller faderns släktlinje. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Dödsorsak? (synthesised)",
+        "description": "Förhållandet mellan hälsoproblemet och diagnosen till familjemedlems död. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

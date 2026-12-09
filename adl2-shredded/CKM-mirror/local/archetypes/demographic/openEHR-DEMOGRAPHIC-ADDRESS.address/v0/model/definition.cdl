@@ -1,0 +1,136 @@
+	ADDRESS[id1] matches {
+		name matches {
+			DV_TEXT[id9001] 
+			DV_CODED_TEXT[id9002] matches {
+				defining_code matches {[ac9000]}
+			}
+		}
+		details matches {
+			ITEM_TREE[id2] matches {
+				items matches {
+					CLUSTER[id3] matches {
+						items cardinality matches {1..*; ordered} matches {
+							ELEMENT[id22] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9003] 
+									DV_CODED_TEXT[id9004] matches {
+										defining_code matches {[ac0]}
+									}
+								}
+							}
+							ELEMENT[id23] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9005] 
+								}
+							}
+							ELEMENT[id24] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9006] 
+								}
+							}
+							ELEMENT[id25] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9007] 
+								}
+							}
+							ELEMENT[id26] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9008] 
+								}
+							}
+							ELEMENT[id27] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9009] 
+								}
+							}
+							ELEMENT[id28] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9010] 
+									DV_CODED_TEXT[id9011] matches {
+										defining_code matches {[ac1]}
+									}
+								}
+							}
+							ELEMENT[id29] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9012] 
+								}
+							}
+							ELEMENT[id30] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9013] 
+								}
+							}
+							ELEMENT[id31] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9014] 
+									DV_CODED_TEXT[id9015] matches {
+										defining_code matches {[ac2]}
+									}
+								}
+							}
+							ELEMENT[id32] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9016] 
+								}
+							}
+						}
+					}
+					ELEMENT[id4] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9017] 
+						}
+					}
+					ELEMENT[id5] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9018] 
+						}
+					}
+					ELEMENT[id6] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9019] 
+						}
+					}
+					ELEMENT[id7] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9020] 
+						}
+					}
+					ELEMENT[id8] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9021] 
+						}
+					}
+					ELEMENT[id9] occurrences matches {0..1} matches {
+						value matches {
+							DV_CODED_TEXT[id9022] matches {
+								defining_code matches {[ac3]}
+							}
+						}
+					}
+					ELEMENT[id10] occurrences matches {0..1} matches {
+						value matches {
+							DV_CODED_TEXT[id9023] matches {
+								defining_code matches {[ac4]}
+							}
+						}
+					}
+					ELEMENT[id11] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9024] matches {
+								value matches {/[AEU][AEU][AEU]/}
+							}
+						}
+					}
+					ELEMENT[id12] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9025] matches {
+								value matches {/[AEU][AEU][AEU]/}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+

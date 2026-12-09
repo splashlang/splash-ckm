@@ -1,0 +1,152 @@
+{
+    "id1": {
+        "text": "Problema/Diagnosi",
+        "description": "Dettagli su una specifica condizione di salute, una lesione, una disabilità o un qualsiasi altro problema individuato su un individuo che abbia un impatto sul benessere fisico, mentale e/o sociale.",
+        "comment": "Nella pratica, non è facile fare una distinzione netta tra gli ambiti dei concetti 'problema' e 'diagnosi'. Ai fini della documentazione clinica con questo archetipo, problema e diagnosi sono considerati un continuum, con livelli crescenti di dettagli ed evidenze a supporto a supporto dell'etichetta 'diagnosi'.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Nome del problema/diagnosi",
+        "description": "Nome/identificativo del problema o della diagnosi.",
+        "comment": "Si preferisce, ove possibile, la codifica del problema o diagnosi con una terminologia.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Data/ora di riconoscimento clinico",
+        "description": "Data/ora, stimate o effettive, in cui la diagnosi o il problema sono stati riconosciuti da un operatore sanitario.",
+        "comment": "Sono accettabili le date parziali. Se il soggetto ha età inferiore ad un anno, sono necessari la data completa o almeno il mese e l'anno per permettere un calcolo accurato dell'età - ad esempio, se utilizzato per guidare il supporto decisionale. I dati acquisiti/importati come 'Età al momento del riconoscimento clinico' dovrebbero essere convertiti in una data usando la data di nascita del soggetto.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Severità",
+        "description": "Una valutazione generale della severità del problema o della diagnosi.",
+        "comment": "Se la severità è inclusa nel campo 'Nome del problema/diagnosi' attraverso una codifica prestabilita, questo elemento risulta ridondante. Nota: una classificazione più specifica della severità può essere memorizzata usando lo SLOT 'Dettagli specifici'.",
+        "adl14_code": "at0005"
+    },
+    "id10": {
+        "text": "Descrizione clinica",
+        "description": "Descrizione narrativa del problema o della diagnosi.",
+        "comment": "Utilizzare questo campo per fornire il background e il contesto, compresa l'evoluzione, gli episodi o le esacerbazioni, i progressi e qualsiasi altro dettaglio rilevante circa il problema o la diagnosi.",
+        "adl14_code": "at0009"
+    },
+    "id13": {
+        "text": "Sito corporeo",
+        "description": "Identificativo di un semplice sito corporeo per per la localizzazione del problema o della diagnosi.",
+        "comment": "Si preferisce, ove possibile, la codifica del sito anatomico con una terminologia.  Utilizzare questo campo per memorizzare posizioni anatomiche precoordinate. Se i requisiti per la registrazione della localizzazione sono determinati in fase di esecuzione dell'applicazione  (run-time) o se richiedono una modellazione più complessa, come ad esempio le posizioni relative, allora utilizzare gli archetipi CLUSTER.anatomical_location o CLUSTER.relative_location all'interno dello SLOT di questo archetipo 'Dettagli strutturati del sito corporeo'.  Questo campo non ha limite sulle occorrenze per essere adattabile a scenari clinici come la descrizione di un'eruzione cutanea che coinvolge più siti corporei, ma dove tutti gli altri attributi sono identici. Se la posizione anatomica è inclusa nel campo 'Nome del problema/diagnosi attraverso una codifica prestabilita, questo elemento risulta ridondante.",
+        "adl14_code": "at0012"
+    },
+    "id31": {
+        "text": "Data/ora di risoluzione",
+        "description": "Data/ora, stimate o effettive, della risoluzione o remissione del problema o della diagnosi come determinato da un operatore sanitario.",
+        "comment": "Sono accettabili le date parziali. Se il soggetto ha età inferiore ad un anno, sono necessari la data completa o almeno il mese e l'anno per permettere un calcolo accurato dell'età - ad esempio, se utilizzato per guidare il supporto decisionale. I dati acquisiti/importati come 'Età al momento della risoluzione' dovrebbero essere convertiti in una data usando la data di nascita del soggetto.",
+        "adl14_code": "at0030"
+    },
+    "id40": {
+        "text": "Dettagli strutturati del sito corporeo",
+        "description": "Una descrizione strutturata della localizzazione anatomica a cui il problema o la diagnosi si riferiscono.",
+        "comment": "Usare questo SLOT per inserire gli archetipi CLUSTER.anatomical_location o CLUSTER.relative_location se i requisiti per la registrazione della localizzazione sono determinati in fase di esecuzione dell'applicazione  (run-time) o se richiedono una modellazione più complessa, come ad esempio per le posizioni relative. Se la posizione anatomica è inclusa nel campo 'Nome del problema/diagnosi attraverso una codifica prestabilita, questo elemento risulta ridondante.",
+        "adl14_code": "at0039"
+    },
+    "id44": {
+        "text": "Ulteriori dettagli",
+        "description": "Ulteriori dettagli richiesti per memorizzare attributi specifici del problema o della diagnosi.",
+        "comment": "Può includere dettagli strutturati sulla classificazione o la stadiazione della diagnosi; criteri diagnostici, criteri di classificazione o valutazioni formali della severità, come ad esempio CTCAE - Common Terminology Criteria for Adverse Events.",
+        "adl14_code": "at0043"
+    },
+    "id47": {
+        "text": "Stato",
+        "description": "Dettagli strutturati per descrivere aspetti del processo diagnostico specifici in relazione alla localizzazione, dominio, episodio o workflow.",
+        "comment": "L'uso di qualificatori per indicare lo stato o il contesto dovrebbe essere fatto con attenzione, in quanto il loro utilizzo varia nella pratica e l'interoperabilità non può essere garantita a meno che l'utilizzo di quei codici non sia universalmente accettato dalla comunità. Ad esempio: stato attivo - attivo, inattivo, risolto, in remissione; stato evolutivo - iniziale, intermedio/in progressione, finale; stato temporale - attuale, passato; stato di episodicità - primo, nuovo, in corso; stato di ammissione - ammissione, dimissione; o stato di priorità - primario, secondario.",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Lieve",
+        "description": "Il problema o la diagnosi non interferiscono con la normale attività o potrebbero causare problemi di salute salute se non trattati.",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Moderato",
+        "description": "Il problema o la diagnosi interferiscono con la normale attività o causerebbero problemi di salute se non trattati.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Severo",
+        "description": "Il problema o la diagnosi impediscono la normale attività o causerebbero problemi di salute importanti se non trattati.",
+        "adl14_code": "at0049"
+    },
+    "id70": {
+        "text": "Commento",
+        "description": "Informazioni aggiuntive sul problema o diagnosi non catturate in altri campi.",
+        "adl14_code": "at0069"
+    },
+    "id71": {
+        "text": "Ultimo aggiornamento",
+        "description": "La data in cui questo record di Problema/Diagnosi è stato aggiornato l'ultima volta.",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Estensione",
+        "description": "Informazioni aggiuntive necessarie per registrare specifici contenuti locali o per allinearsi con altri modelli/formalismi di riferimento.",
+        "comment": "Ad esempio: requisiti informativi locali o metadati addizionali per l'allineamento ai corrispondenti modelli FHIR o CIMI.",
+        "adl14_code": "at0071"
+    },
+    "id73": {
+        "text": "Decorso",
+        "description": "Descrizione testuale del decorso del problema o della diagnosi a partire dall'insorgenza.",
+        "adl14_code": "at0072"
+    },
+    "id74": {
+        "text": "Certezza diagnostica",
+        "description": "Grado di certezza nell'identificazione della diagnosi.",
+        "comment": "*If an alternative valueset is required, these values can be added to the DV_TEXT data type in a template.(en)",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "Sospetto",
+        "description": "La diagnosi è identificata con un basso livello di certezza.",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "Probabile",
+        "description": "La diagnosi è identificata con un alto livello di certezza.",
+        "adl14_code": "at0075"
+    },
+    "at76": {
+        "text": "Confermato",
+        "description": "La diagnosi è stata confermata in base a criteri riconosciuti.",
+        "adl14_code": "at0076"
+    },
+    "id78": {
+        "text": "Data/ora di insorgenza",
+        "description": "Data/ora, stimate o effettive, in cui sono stati per la prima volta osservati i sintomi del problema/diagnosi.",
+        "comment": "I dati acquisiti/importati come 'Età al momento dell'insorgenza' dovrebbero essere convertiti in una data usando la data di nascita del soggetto.",
+        "adl14_code": "at0077"
+    },
+    "id79": {
+        "text": "*Cause (en)",
+        "description": "*A cause, set of causes, or manner of causation of the problem or diagnosis.(en)",
+        "comment": "*Also known as 'aetiology' or 'etiology'. Coding with an external terminology is preferred, where possible.(en)",
+        "adl14_code": "at0078"
+    },
+    "id80": {
+        "text": "*Variant (en)",
+        "description": "*Specific variant or subtype of the Diagnosis, if relevant. (en)",
+        "comment": "*For example: 'acute motor axonal neuropathy' as a variant of Guillain-Barre Syndrome. Coding of the name of the variant with a terminology is preferred, where possible.  (en)",
+        "adl14_code": "at0079"
+    },
+    "id81": {
+        "text": "*DV_TEXT (en)",
+        "description": "",
+        "adl14_code": "at0080"
+    },
+    "ac9000": {
+        "text": "Severità (synthesised)",
+        "description": "Una valutazione generale della severità del problema o della diagnosi. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Certezza diagnostica (synthesised)",
+        "description": "Grado di certezza nell'identificazione della diagnosi. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

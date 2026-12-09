@@ -1,0 +1,17 @@
+{
+    "language": "[ISO_639-1::fr]",
+    "purpose": "Information sommaire ou persistante sur l'éducation ou la formation actuelle et passée d'une personne.",
+    "use": "*Use to record summary information about an individual's current and past formal education or training, which provides an overview of their educational background. In the context of this archetype, formal education includes all education that is based on a structured curriculum and delivered by trained professionals.\r\n\r\nThis archetype has been designed to be used as a standalone archetype within the context of a Social History (or similar) template. It is intended to provide a summary of all education or training, considered in the broadest sense. For each education or training, use a separate instance of the CLUSTER.education_record within the SLOT for 'Education record'.(en)",
+    "misuse": "*Not to be used for recording structured details about a specific education or training. Use the CLUSTER.education_record archetype within 'Education record' SLOT for this purpose.\r\n\r\nNot to be used to record details about the teaching provided to individuals to improve their health literacy and life skills. Use ACTION.health_education for this purpose.(en)",
+    "keywords": [
+        "éducation",
+        "école",
+        "Université",
+        "secondaire",
+        "tertiaire",
+        "apprentissage",
+        "entraînement",
+        "Besoins",
+        "primaire"
+    ]
+}

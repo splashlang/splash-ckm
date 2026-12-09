@@ -1,0 +1,83 @@
+{
+    "id1": {
+        "text": "Peso corporal",
+        "description": "Medición del peso corporal de un individuo.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Peso",
+        "description": "Peso del individuo.",
+        "adl14_code": "at0004"
+    },
+    "id10": {
+        "text": "*State of dress(en)",
+        "description": "*Description of the state of dress of the person at the time of weighing.(en)",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Totalmente vestido incluyendo calzado",
+        "description": "La indumentaria, incluyendo calzado, puede incrementar el peso de forma significativa.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Indumentaria ligera/Ropa interior",
+        "description": "La indumentaria no genera un incremento significativo del peso.",
+        "adl14_code": "at0011"
+    },
+    "at13": {
+        "text": "Desnudo",
+        "description": "Sin ropa.",
+        "adl14_code": "at0013"
+    },
+    "at17": {
+        "text": "Pañales",
+        "description": "Únicamente con un pañal. Puede incrementar el peso de forma significativa.",
+        "adl14_code": "at0017"
+    },
+    "id21": {
+        "text": "Dispositivo",
+        "description": "Detalles acerca del dispositivo de pesada.",
+        "adl14_code": "at0020"
+    },
+    "id25": {
+        "text": "*Comment(en)",
+        "description": "*Additional narrative about the measurement of Body weight, not captured in other fields.(en)",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "*Confounding factors(en)",
+        "description": "*Record any issues or factors that may impact on the measurement of body weight eg timing in menstrual cycle, timing of recent bowel motion or noting of amputation.(en)",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "*Birth(en)",
+        "description": "*Usually the first weight, measured soon after birth. This event will only be used once per health record\r\n.(en)",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms.(en)",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "*Fully clothed, without shoes (en)",
+        "description": "*Clothing which may add significantly to weight. (en)",
+        "adl14_code": "at0028"
+    },
+    "at9000": {
+        "text": "Masa",
+        "description": "Masa",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "*State of dress(en) (synthesised)",
+        "description": "*Description of the state of dress of the person at the time of weighing.(en) (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

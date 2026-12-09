@@ -1,0 +1,130 @@
+{
+    "id1": {
+        "text": "Frågeformulär för symptom och andra tecken",
+        "description": "Lista av frågor och tillhörande svarsalternativ, används för att screena efter symtom eller tecken.",
+        "comment": "Svaren kan vara självrapporterade.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Ospecificerad händelse",
+        "description": "Ospecificerad standardhändelse vid en tidpunkt eller inom ett tidsintervall som explicit kan definieras i en mall eller genereras automatiskt av vissa IT-system.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Symptom/tecken-benämning",
+        "description": "Benämning på det symptom eller annat tecken (eller grupp av dessa) som screenas.\r\n\r\n",
+        "comment": "Kodning av 'Symtom/teckennamn' med en terminologi är att föredra, om möjligt.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Närvarande?",
+        "description": "*Is there a history of the specific symptom or sign being present? (en)",
+        "comment": "I en mall skulle dataelementet vanligtvis döpas om till den specifika fråga som ställdes till användaren. De föreslagna svarsalternativen kan anpassas för lokal användning genom att välja DV_TEXT eller DV_BOOLEAN datatyper för att matcha varje specifikt användningsfall.",
+        "adl14_code": "at0005"
+    },
+    "id22": {
+        "text": "Tilläggsinformation",
+        "description": "Plats för att infoga tilläggsinformation som krävs för lokala anpassningar eller anpassning till andra referensmodeller eller formella krav.",
+        "comment": "Exempelvis lokala informationskrav eller metadata för anpassning till FHIR- eller CIMI-motsvarigheter.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Specifika symptom/tecken",
+        "description": "Detaljer om ett specifikt symptom eller tecken eller gruppering av symtom eller tecken som är relevanta för screeningändamålet.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Ja",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Nej",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "id27": {
+        "text": "Ytterligare detaljer",
+        "description": "Ytterligare detaljer relaterade till det specifika symptomet eller tecknet.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Okänt",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Förekommer några symptom eller andra tecken?",
+        "description": "Har det förekommit några symtom eller tecken som är relevanta för screeningändamålet?",
+        "comment": "I en mall skulle dataelementet vanligtvis döpas om till den specifika fråga som ställdes. Den föreslagna svarsalternativen kan anpassas för lokal användning genom att använda datatyperna DV_TEXT eller DV_BOOLEAN för att matcha varje specifikt användningsfall",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Debut",
+        "description": "Datum/tid då symptom eller andra tecken relevanta för screeningändamålet först upptäcktes.",
+        "comment": "\"Debut\"-dataelementet har medvetet modellerats flexibelt för att stödja de otaliga sätt som det kan användas i frågeformulär för att fånga uppkomsten av symtom eller tecken. Den specifika och avsedda semantiken kan ytterligare förtydligas i en mall.\r\n\r\nTill exempel:\r\nDatum/tid för när symtomet började. Intervall för datum/tid under en tidsperiod, t.ex. mellan 1940 och 1942. Text för beskrivningar som 'Omedelbart efter operationen' eller 'Upp till en vecka sedan', 'Upp till två veckor sedan', 'Tre veckor sedan'. Varaktighet (duration) för individens ålder vid debut. Intervall av Varaktighet (duration) för individens ungefärliga ålder vid tidpunkten för debut.",
+        "adl14_code": "at0029"
+    },
+    "at31": {
+        "text": "Ja",
+        "description": "",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Nej",
+        "description": "",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Okänt",
+        "description": "",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Screeningssyfte",
+        "description": "Sammanhang eller orsak till screening.",
+        "comment": "Detta dataelement är avsett att ange sammanhanget för frågor/svar-grupperna när formuläret efterfrågas vid ett senare tillfälle. Det förväntas inte att detta dataelement kommer att visas för användarna som fyller i formuläret, utan endast lagras i data.\r\n\r\nExempel: \"screening inför inskrivning\" eller namnet på själva frågeformuläret.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Kommentar",
+        "description": "Kommentarer avseende det specifika symptomet eller tecknrt som inte beskrivs i övriga fält.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Beskrivning",
+        "description": "Beskrivning om alla symptom eller andra tecken relevanta för screeningändamålet",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "*Timing (en)",
+        "description": "*Indication of timing related to the specific symptom or sign. (en)",
+        "comment": "*The 'Timing' data element has deliberately been loosely modelled to support the myriad of ways that it can be used in questionnaires to capture when the specific symptom or sign occured. The specific and intended semantics can be further clarified in a template. For example: the actual date and/or time; the start and stop time for when the specific symptom or sign; the interval of time during which the specific symptom or sign occured; the duration of the specific symptom or sign; the age of the individual at the time of the specific symptom or sign occured; or the duration of time since it occurred. A partial date is valid, using the DV_DATE_TIME data type, to record only a year. (en)",
+        "adl14_code": "at0037"
+    },
+    "id40": {
+        "text": "Screening-detaljer eller frågor",
+        "description": "Strukturerade detaljer eller frågor relaterade till screening av symptom och tecken",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "*Unsure (en)",
+        "description": "",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "*Unsure (en)",
+        "description": "",
+        "adl14_code": "at0041"
+    },
+    "ac9000": {
+        "text": "Förekommer några symptom eller andra tecken? (synthesised)",
+        "description": "Har det förekommit några symtom eller tecken som är relevanta för screeningändamålet? (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Närvarande? (synthesised)",
+        "description": "*Is there a history of the specific symptom or sign being present? (en) (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

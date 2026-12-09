@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::it]",
+    "purpose": "Un contenitore di informazioni fornite da un individuo, per supportare una chiara separazione tra i dati sanitari generati dal paziente e quelli generati dal clinico.",
+    "use": "Usare come contenitore generico per registrare informazioni fornite da un individuo, per supportare una chiara separazione tra i dati sanitari generati dal paziente e quelli generati dal clinico.\r\n\r\nL’ambito dei contenuti per questo archetipo può essere molto ampio e includere molti contesti. L’ambito previsto dei contenuti include, ma non è limitato a:\r\n- risposte auto-generate a questionari, inclusi PREM o PROM\r\n- diario del dolore o dell’umore\r\n- diario sul fumo di tabacco\r\n- resoconto sanitario auto-generato da condividere con altri\r\n- automonitoraggio di misurazioni e osservazioni\r\n\r\nL’uso previsto di questo archetipo include, ma non è limitato a:\r\n- invio di un questionario auto-riportato a un clinico in anticipo rispetto a un contatto programmato\r\n- invio di un modulo di richiesta di contatto\r\n- misurazioni quotidiane all’interno di registro personale sanitario\r\n- dati inseriti dal paziente in un portale clinico condiviso\r\n- registrazioni generate dal paziente di informazioni provenienti da dispositivi personali o medici\r\n\r\nIl componente principale Sezioni/Contenuto è stato volutamente lasciato non vincolato. Ciò consentirà di compilarlo con qualsiasi archetipo SECTION o ENTRY appropriato per lo scopo clinico all’interno di un template.",
+    "misuse": "Non deve essere utilizzato per rappresentare registrazioni generate dal clinico.",
+    "keywords": [
+        "questionario, auto-segnalazione, modulo, indagine, PROM, PREM, PRO, diario, taccuino"
+    ]
+}

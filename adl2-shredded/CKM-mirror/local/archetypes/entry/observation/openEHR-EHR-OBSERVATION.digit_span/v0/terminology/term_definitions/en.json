@@ -1,0 +1,105 @@
+{
+    "id1": {
+        "text": "Digit span (DS)",
+        "description": "Digit span is a cognitive assessment tool used to measure working memory, attention, and short-term auditory memory.",
+        "comment": "Test is preforming before two errors occurred at the same list length (maximal span) and prior to making two successive errors at the same list length (total score). ",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Forward digit span (FS)",
+        "description": "Digit span forward is is a neuropsychological test to assess a subjects simple attention.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Result of first digit span",
+        "description": "The result of the first digit span answer.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Error",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Pass",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "id12": {
+        "text": "Total score",
+        "description": "The number of correctly answered digit spans.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "First digit span",
+        "description": "The first of two digit spans the subject has to repeat.",
+        "comment": "Record in reverse order for BS.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Second digit span",
+        "description": "The second of two digit spans the subject has to repeat.",
+        "comment": "Record in reverse order for BS.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Result of second digit span",
+        "description": "The result of the second digit span answer.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Error",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Pass",
+        "description": "",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Max round (span)",
+        "description": "Maximum number of rounds the subject passed.",
+        "adl14_code": "at0017"
+    },
+    "id20": {
+        "text": "Trial not completed",
+        "description": "Could the trial not be completed or was the trial terminated prematurely?",
+        "comment": "Record as True if the trial was not able to be completed as per the standard methodology. Please specify reasons for this separately. A successful trial needs not to be specifically marked.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Reasons for non-completion",
+        "description": "Record the reasons if the trial was not completed or the test was terminated prematurely.",
+        "comment": "Example reasons for non-completion include (but are not limited to), if the patient's disease has progressed or physical limitations prohibit him from completing the trial, age-related declines in visual acuity or color vision, low contrast sensitivity, red/green color weakness, , color blindness, testing at nonoptimal times (i.e., evening),  indicate \"Unable to complete trial due to physical limitations\" or . In addition, record any specifics that can be observed (i.e., \"Patient lost the vision and unable to complete the test\"). If the patient did not complete a trial for any other reason, specify this as well (e.g., \"Patient fell and was too fatigued to complete another trial\", or \"Patient refused to complete trial\").",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Confounding factors",
+        "description": "Record any circumstances that you believe may have affected the patient's performance.",
+        "comment": "Example confounding factors include (but are not limited to): \"The patient had a cold\", \"The patient reports not feeling well\", or \"The patient tripped but did not fall\".",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0022"
+    },
+    "id25": {
+        "text": "Round",
+        "description": "An instance of one round of the digit span test. ",
+        "comment": "Consists of two digit spans that have to be repeated (in reverse order for BS) by the subject.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Backward digit span (BS)",
+        "description": "Digit span backwards test is a neuropsychological test to assess a subjects short-term verbal memory.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Reliable digit span (RDS)",
+        "description": "The longest sequence of numbers that the individual can accurately recall without errors across both the forward and backward tasks.",
+        "adl14_code": "at0026"
+    }
+}

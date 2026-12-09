@@ -1,0 +1,958 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=1b7dc82e-55a1-4033-b5ab-67e3194772f9; build_uid=c0d724e8-a2a9-487b-a8b9-57158ea96131)
+	openEHR-EHR-COMPOSITION.t_ear_revision_hip_arthroplasty_report.v1.0.0
+
+specialize
+	openEHR-EHR-COMPOSITION.report.v1.3.1
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"Initial">
+	original_author = <
+		["name"] = <"????">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template 18ac810f-2f7b-48a8-a2b7-26eb9533adb0 (EAR Revision Hip Arthroplasty Report)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["MetaDataSet:Sample Set"] = <"Template metadata sample set">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"To capture Revision Hip Arthroplasty details consistent with the European Arthroplasty Register (EAR).">
+			use = <"See purpose">
+		>
+	>
+
+definition
+	COMPOSITION[at0000.1] matches {
+		content matches {
+			use_archetype SECTION[at0.9000, openEHR-EHR-SECTION.t_ear_revision_hip-adhoc.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9001, openEHR-EHR-SECTION.t_ear_revision_hip-adhoc_2.v1] occurrences matches {0..1} 
+		}
+		/context[at9002]/other_context[at0001]/items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+		}
+	}
+
+rm_overlay
+	rm_visibility = <
+		["/context[at9002]/other_context[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9000]/items[at0.9002]/description[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9000]/items[at0.9002]/protocol[at0053]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9000]/items[at0.9002]/description[at0001]/items[at0.9003]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9004]/description[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9004]/protocol[at0053]"] = <
+			visibility = <"hide">
+		>
+	>
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"EAR Revision Hip Arthroplasty Report">
+				description = <"Document to communicate information to others, commonly in response to a request from another party.">
+			>
+			["at0.9000"] = <
+				text = <"Primary procedure details">
+				description = <"Primary procedure details">
+			>
+			["at0.9001"] = <
+				text = <"Revision procedure details">
+				description = <"Revision procedure details">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ear_revision_hip-hip_arthroplasty.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0.0.1-alpha
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Hip implant details">
+				description = <"Additional details of hip arthropasty component.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ear_revision_hip-hip_arthroplasty_2.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0.0.1-alpha
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Acetabular details">
+				description = <"Additional details of hip arthropasty component.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ear_revision_hip-device_2.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			use_archetype CLUSTER[at0009.1, openEHR-EHR-CLUSTER.t_ear_revision_hip-hip_arthroplasty_2.v1] occurrences matches {0..1} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0022] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			allow_archetype CLUSTER[at0009] matches {
+				include
+					archetype_id/value matches {/.*/}
+			}
+		}
+		/items[at0001]/value matches {
+			DV_TEXT[at9000] matches {}.default matches {
+				value matches {"Acetabular component"}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Acetabular component">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+			["at0009.1"] = <
+				text = <"Acetabular details">
+				description = <"Acetabular details">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ear_revision_hip-hip_arthroplasty_3.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0.0.1-alpha
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Hip arthroplasty component">
+				description = <"Additional details of hip arthropasty component.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ear_revision_hip-device_3.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			use_archetype CLUSTER[at0009.1, openEHR-EHR-CLUSTER.t_ear_revision_hip-hip_arthroplasty_3.v1] 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0022] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+		}
+		/items[at0001]/value matches {
+			DV_TEXT[at9000] matches {}.default matches {
+				value matches {"Femoral component"}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Femoral component">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+			["at0009.1"] = <
+				text = <"Hip arthroplasty component">
+				description = <"Hip arthroplasty component">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ear_revision_hip-device_4.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0022] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+		}
+		/items[at0001]/value matches {
+			DV_TEXT[at9000] matches {}.default matches {
+				value matches {"Acetabular inlay"}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Inlay">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ear_revision_hip-device_5.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0022] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+		}
+		/items[at0001]/value matches {
+			DV_TEXT[at9000] matches {}.default matches {
+				value matches {"Head component"}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Head component">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ear_revision_hip-device.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0002] occurrences matches {0} 
+			use_archetype CLUSTER[at0009.1, openEHR-EHR-CLUSTER.t_ear_revision_hip-hip_arthroplasty.v1] occurrences matches {0..1} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0022] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			use_archetype CLUSTER[at0018.1, openEHR-EHR-CLUSTER.t_ear_revision_hip-device_2.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0018.2, openEHR-EHR-CLUSTER.t_ear_revision_hip-device_3.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0018.3, openEHR-EHR-CLUSTER.t_ear_revision_hip-device_4.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0018.4, openEHR-EHR-CLUSTER.t_ear_revision_hip-device_5.v1] occurrences matches {0..1} 
+			ELEMENT[at0008] occurrences matches {0} 
+			allow_archetype CLUSTER[at0009] matches {
+				include
+					archetype_id/value matches {/.*/}
+			}
+		}
+		/items[at0001]/value matches {
+			DV_CODED_TEXT[at9000.1] matches {}.default matches {
+				value matches {"Hip joint implant"}
+				defining_code matches {
+					CODE_PHRASE matches {
+						terminology_id matches {
+							TERMINOLOGY_ID matches {
+								value matches {"snomed"}
+							}
+						}
+						code_string matches {"303533002"}
+					}
+				}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Hip joint implant">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+			["at0009.1"] = <
+				text = <"Hip implant details">
+				description = <"Hip implant details">
+			>
+			["at0018.1"] = <
+				text = <"Acetabular component">
+				description = <"Acetabular component">
+			>
+			["at0018.2"] = <
+				text = <"Femoral component">
+				description = <"Femoral component">
+			>
+			["at0018.3"] = <
+				text = <"Inlay">
+				description = <"Inlay">
+			>
+			["at0018.4"] = <
+				text = <"Head component">
+				description = <"Head component">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ear_revision_hip-anatomical_location.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.anatomical_location.v1.5.1
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0023] occurrences matches {0} 
+			allow_archetype CLUSTER[at0053] occurrences matches {0} matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.anatomical_location_circle(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.anatomical_location_relative\.v2\..*/}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Anatomical Location">
+				description = <"A physical site on or within the human body.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-ACTION.t_ear_revision_hip-procedure.v1.0.0
+
+specialize
+	openEHR-EHR-ACTION.procedure.v1.5.3
+
+definition
+	ACTION[at0000.1] matches {
+		/description[at0001]/items matches {
+			ELEMENT[at0002.1] 
+			ELEMENT[at0049] occurrences matches {0} 
+			ELEMENT[at0058] occurrences matches {0} 
+			use_archetype CLUSTER[at0003.1, openEHR-EHR-CLUSTER.t_ear_revision_hip-device.v1] occurrences matches {0..1} 
+			ELEMENT[at0048] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			use_archetype CLUSTER[at0.9003, openEHR-EHR-CLUSTER.t_ear_revision_hip-anatomical_location.v1] occurrences matches {0..1} 
+			allow_archetype CLUSTER[at0003] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.anatomical_location(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.anatomical_location_circle(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.anatomical_location_relative(-[a-zA-Z0-9_]+)*\.v2\..*/}
+			}
+		}
+		/description[at0001]/items[at0014]/value[at9050]/value matches {preferred "Primary Osteoarthritis", "Dysplasia", "Post-Traumatic", "Aseptic Necrosis of Femoral Head", "Post epipholysis / post Perthes", "Rheumatoid Arthritis"}
+		/protocol[at0053]/items matches {
+			ELEMENT[at0054] occurrences matches {0} 
+			ELEMENT[at0056] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Procedure undertaken">
+				description = <"A clinical activity carried out for screening, investigative, diagnostic, curative, therapeutic, evaluative or palliative purposes.">
+			>
+			["at0002.1"] = <
+				text = <"Primary procedure">
+				description = <"Identification of the procedure by name.">
+			>
+			["at0003.1"] = <
+				text = <"Hip joint implant">
+				description = <"Hip joint implant">
+			>
+			["at0.9003"] = <
+				text = <"Anatomical Location">
+				description = <"Anatomical Location">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_ear_revision_hip-adhoc.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype ACTION[at0.9002, openEHR-EHR-ACTION.t_ear_revision_hip-procedure.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Primary procedure details">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9002"] = <
+				text = <"Procedure undertaken">
+				description = <"Procedure undertaken">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ear_revision_hip-hip_arthroplasty_4.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0.0.1-alpha
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Hip implant details">
+				description = <"Additional details of hip arthropasty component.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ear_revision_hip-hip_arthroplasty_5.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0.0.1-alpha
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Acetabular details">
+				description = <"Additional details of hip arthropasty component.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ear_revision_hip-device_7.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			use_archetype CLUSTER[at0009.1, openEHR-EHR-CLUSTER.t_ear_revision_hip-hip_arthroplasty_5.v1] occurrences matches {0..1} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0022] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			allow_archetype CLUSTER[at0009] matches {
+				include
+					archetype_id/value matches {/.*/}
+			}
+		}
+		/items[at0001]/value matches {
+			DV_TEXT[at9000] matches {}.default matches {
+				value matches {"Acetabular component"}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Acetabular component">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+			["at0009.1"] = <
+				text = <"Acetabular details">
+				description = <"Acetabular details">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ear_revision_hip-hip_arthroplasty_6.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0.0.1-alpha
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Hip arthroplasty component">
+				description = <"Additional details of hip arthropasty component.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ear_revision_hip-device_8.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			use_archetype CLUSTER[at0009.1, openEHR-EHR-CLUSTER.t_ear_revision_hip-hip_arthroplasty_6.v1] 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0022] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+		}
+		/items[at0001]/value matches {
+			DV_TEXT[at9000] matches {}.default matches {
+				value matches {"Femoral component"}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Femoral component">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+			["at0009.1"] = <
+				text = <"Hip arthroplasty component">
+				description = <"Hip arthroplasty component">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ear_revision_hip-device_9.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0022] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+		}
+		/items[at0001]/value matches {
+			DV_TEXT[at9000] matches {}.default matches {
+				value matches {"Acetabular inlay"}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Inlay">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ear_revision_hip-device_10.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0022] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+		}
+		/items[at0001]/value matches {
+			DV_TEXT[at9000] matches {}.default matches {
+				value matches {"Head component"}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Head component">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ear_revision_hip-device_6.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0002] occurrences matches {0} 
+			use_archetype CLUSTER[at0009.1, openEHR-EHR-CLUSTER.t_ear_revision_hip-hip_arthroplasty_4.v1] occurrences matches {0..1} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0022] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			use_archetype CLUSTER[at0018.1, openEHR-EHR-CLUSTER.t_ear_revision_hip-device_7.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0018.2, openEHR-EHR-CLUSTER.t_ear_revision_hip-device_8.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0018.3, openEHR-EHR-CLUSTER.t_ear_revision_hip-device_9.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0018.4, openEHR-EHR-CLUSTER.t_ear_revision_hip-device_10.v1] occurrences matches {0..1} 
+			ELEMENT[at0008] occurrences matches {0} 
+			allow_archetype CLUSTER[at0009] matches {
+				include
+					archetype_id/value matches {/.*/}
+			}
+		}
+		/items[at0001]/value matches {
+			DV_CODED_TEXT[at9000.1] matches {}.default matches {
+				value matches {"Hip joint implant"}
+				defining_code matches {
+					CODE_PHRASE matches {
+						terminology_id matches {
+							TERMINOLOGY_ID matches {
+								value matches {"snomed"}
+							}
+						}
+						code_string matches {"303533002"}
+					}
+				}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Hip implant">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+			["at0009.1"] = <
+				text = <"Hip implant details">
+				description = <"Hip implant details">
+			>
+			["at0018.1"] = <
+				text = <"Acetabular component">
+				description = <"Acetabular component">
+			>
+			["at0018.2"] = <
+				text = <"Femoral component">
+				description = <"Femoral component">
+			>
+			["at0018.3"] = <
+				text = <"Inlay">
+				description = <"Inlay">
+			>
+			["at0018.4"] = <
+				text = <"Head component">
+				description = <"Head component">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ear_revision_hip-anatomical_location_2.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.anatomical_location.v1.5.1
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0023] occurrences matches {0} 
+			allow_archetype CLUSTER[at0053] occurrences matches {0} matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.anatomical_location_circle(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.anatomical_location_relative\.v2\..*/}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Anatomical Location">
+				description = <"A physical site on or within the human body.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-ACTION.t_ear_revision_hip-procedure_2.v1.0.0
+
+specialize
+	openEHR-EHR-ACTION.procedure.v1.5.3
+
+definition
+	ACTION[at0000.1] matches {
+		/description[at0001]/items matches {
+			ELEMENT[at0002.1] 
+			ELEMENT[at0049] occurrences matches {0} 
+			ELEMENT[at0058] occurrences matches {0} 
+			use_archetype CLUSTER[at0003.1, openEHR-EHR-CLUSTER.t_ear_revision_hip-device_6.v1] occurrences matches {0..1} 
+			ELEMENT[at0048] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			use_archetype CLUSTER[at0.9005, openEHR-EHR-CLUSTER.t_ear_revision_hip-anatomical_location_2.v1] 
+			allow_archetype CLUSTER[at0003] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.anatomical_location(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.anatomical_location_circle(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.anatomical_location_relative(-[a-zA-Z0-9_]+)*\.v2\..*/}
+			}
+		}
+		/description[at0001]/items[at0014]/value[at9050]/value matches {preferred "Para-articular ossification", "Luxation", "Wear", "Early infection", "Chronic infection", "Metal/taper related pathology", "Loosening acetabular component", "Loosening femoral component", "Osteolysis acetabulum", "Osteolysis femur", "Large bone defect acetabulum", "Large bone defect femur (distal minor trochanter)", "Periprosthetic fracture", "Implant broken"}
+		/protocol[at0053]/items matches {
+			ELEMENT[at0054] occurrences matches {0} 
+			ELEMENT[at0056] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Procedure undertaken">
+				description = <"A clinical activity carried out for screening, investigative, diagnostic, curative, therapeutic, evaluative or palliative purposes.">
+			>
+			["at0002.1"] = <
+				text = <"Revision Procedure">
+				description = <"Identification of the procedure by name.">
+			>
+			["at0003.1"] = <
+				text = <"Hip implant">
+				description = <"Hip implant">
+			>
+			["at0.9005"] = <
+				text = <"Anatomical Location">
+				description = <"Anatomical Location">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_ear_revision_hip-adhoc_2.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype ACTION[at0.9004, openEHR-EHR-ACTION.t_ear_revision_hip-procedure_2.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Revision procedure details">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9004"] = <
+				text = <"Procedure undertaken">
+				description = <"Procedure undertaken">
+			>
+		>
+	>
+

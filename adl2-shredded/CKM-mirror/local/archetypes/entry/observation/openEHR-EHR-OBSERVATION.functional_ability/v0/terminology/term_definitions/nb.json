@@ -1,0 +1,123 @@
+{
+    "id1": {
+        "text": "Selvstendig funksjonsevne",
+        "description": "En vurdering av et individs evne til å utføre en aktivitet trygt, pålitelig og med samme resultat over tid, uten hjelp fra en annen person.",
+        "comment": "I denne arketypen viser uttrykket \"utføre en aktivitet\" eller lignende, til å gjennomføre en enkelt aktivitet eller en gruppe av relaterte aktiviteter, eller å delta i en hverdagslig livssituasjon.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard uspesifisert tidspunkt- eller intervallhendelse som kan defineres mer eksplisitt i et templat eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Aktivitetsnavn",
+        "description": "Navn på aktiviteten som vurderes.",
+        "comment": "Koding med ekstern terminologi anbefales. Fritekst bør bare tillates der ingen passende kodet verdi er tilgjengelig. For eksempel: aktiviteter knyttet til mobilitet (snu seg i sengen, forflytte seg fra seng til stol, gå i trapper, gå), egenomsorg (pusse tenner, ta på sko, personlig hygiene), kommunikasjon (lese, skrive, snakke), husholdningsaktiviteter (tilberede måltider, gjøre husarbeid), samfunnsliv (bruke offentlig transport, ta ut penger i minibank, betale i nettbank) samt utdanning, arbeid og fritidsaktiviteter (gå på skole, søke jobb, drive med sport, gå på teater eller delta i en klubb).",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Funksjonsevne",
+        "description": "Den vurderte evnen til å selvstendig utføre aktiviteten.",
+        "comment": "Koding med ekstern terminologi anbefales. Fritekst bør bare tillates der ingen passende kodet verdi er tilgjengelig.\r\nEt individ kan være i stand til å utføre aktiviteten selvstendig, men likevel oppleve betydelige vansker. Graden av vansker ved selvstendig utførelse av aktiviteten registreres separat i 'Vansker'. \r\nMerk: Funksjonsevne og vansker representerer komplementære deler av individets utførelse av aktiviteten. Det skal ikke registreres en verdi for \"Vansker\" når \"Funksjonsevne\" er registrert som \"Ikke i stand til\".",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Klinisk beskrivelse",
+        "description": "Fritekstbeskrivelse av individets evne til å utføre aktiviteten selvstendig.",
+        "comment": "For eksempel: problemer med å fullføre en aktivitet, bekymring angående sikkerhet eller problemer med å utføre aktiviteten på en pålitelig og reproduserbar måte.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Vansker",
+        "description": "Graden av vansker individet opplever ved selvstendig utførelse av aktiviteten.",
+        "comment": "Koding med ekstern terminologi anbefales. Fritekst bør bare tillates dersom ingen passende kodet verdi er tilgjengelig.\r\nVansker kan være selvrapportert og/eller observert klinisk under vurderingen. \r\nØkt tidsbruk eller større innsats enn det som vanligvis kreves for å utføre aktiviteten selvstendig, kan tyde på at personen har vansker, selv når hjelpemidler brukes.\r\nEnhver grad av vansker kan påvirke hvor fullstendig, trygt eller pålitelig aktiviteten utføres, og om resultatet er reproduserbart.\r\nRegistrering av graden av vansker kan understøtte vurdering av hjelpebehov eller behov for tilrettelegging.\r\nFunksjonsevne og vansker representerer komplementære deler av vurdering av funksjonsevne. Det skal ikke registreres en verdi for \"Vansker\" når \"Funksjonsevne\" allerede er registrert som \"Ikke i stand til\".",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Årsak til vanskene",
+        "description": "Fritekstbeskrivelse av faktorene som bidrar til vanskene ved utførelse av aktiviteten.",
+        "comment": "For eksempel: funksjonsnedsettelse, symptomer, hindringer i omgivelsene, tilgang til utstyr eller hjelpemidler, kommunikasjonsutfordringer, opplæring eller andre relevante forhold.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om individets utførelse av aktiviteten som ikke er fanget opp i andre felt.",
+        "adl14_code": "at0010"
+    },
+    "id15": {
+        "text": "Vurderingsbetingelser",
+        "description": "Fritekstbeskrivelse av omstendighetene vurderingen er utført under, for å støtte tolkning av vurderingsresultatene.",
+        "comment": "For eksempel: Beskrivelse av miljøet, metoden eller situasjonen der vurderingen ble gjennomført. Dette kan omfatte om vurderingen ble gjennomført på klinikk, sykehus eller hjemme, om personen var i vante eller uvante omgivelser, og om det var forhold som kunne påvirke utførelsen, som støy, belysning eller tidspunkt på dagen. Det kan også omfatte bruk av et uvant hjelpemiddel under vurderingen, samt om vurderingen ble gjennomført i tråd med eller avvek fra en fastsatt vurderingsmetode.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Detaljer om hjelpemiddel",
+        "description": "Strukturerte detaljer om ett eller flere hjelpemidler individet brukte under utførelse av aktiviteten.",
+        "comment": "For eksempel: velferdsteknologi og andre digitale støtteverktøy (herunder også digitale påminnelser), tilpasset spisebestikk, lesebriller, høreapparat, mobilitetshjelpemidler, proteser, hjelpemidler til egenomsorg, kommunikasjonshjelpemidler eller service- og assistansedyr.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller eller formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "I stand til",
+        "description": "Individet kan utføre aktiviteten selvstendig.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Delvis i stand til",
+        "description": "Individet kan selvstendig utføre deler av, men ikke hele aktiviteten.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Ikke i stand til",
+        "description": "Individet kan ikke utføre aktiviteten selvstendig.",
+        "adl14_code": "at0019"
+    },
+    "at22": {
+        "text": "Ingen vansker",
+        "description": "Individet opplever ingen vansker ved utførelse av aktiviteten.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Lette vansker",
+        "description": "Individet opplever lav grad av vansker ved utførelse av aktiviteten.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Moderate vansker",
+        "description": "Individet opplever en betydelig grad av vansker ved utførelse av aktiviteten.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Store vansker",
+        "description": " Individet opplever en høy grad av vansker ved utførelse av aktiviteten.",
+        "adl14_code": "at0025"
+    },
+    "id30": {
+        "text": "Beskrivelse av hjelpemidlene",
+        "description": "Fritekstbeskrivelse av hjelpemidlene individet brukte under utførelsen av aktiviteten.\r\n",
+        "comment": "For eksempel: velferdsteknologi og andre digitale støtteverktøy (herunder også digitale påminnelser), tilpasset spisebestikk, lesebriller, høreapparat, mobilitetshjelpemidler, proteser, hjelpemidler til egenomsorg, kommunikasjonshjelpemidler eller service- og assistansedyr.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Konfunderende faktorer",
+        "description": "Forhold eller kontekstuelle faktorer som kan påvirke funksjonsevne, som ikke er fanget opp i andre felt.",
+        "comment": "For eksempel: fatigue, døgnvariasjoner, nylig anstrengelse, legemiddelpåvirkning, søvnstatus, humør, motivasjon, situasjonsbetinget angst.",
+        "adl14_code": "at0030"
+    },
+    "ac9000": {
+        "text": "Funksjonsevne (synthesised)",
+        "description": "Den vurderte evnen til å selvstendig utføre aktiviteten. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Vansker (synthesised)",
+        "description": "Graden av vansker individet opplever ved selvstendig utførelse av aktiviteten. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

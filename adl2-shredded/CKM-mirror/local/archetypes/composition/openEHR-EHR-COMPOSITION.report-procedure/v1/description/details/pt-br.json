@@ -1,0 +1,12 @@
+{
+    "language": "[ISO_639-1::pt-br]",
+    "purpose": "Arquétipo genérico para carregar informações sobre procedimentos isolados ou cirurgia realizada.",
+    "use": "*Use as a generic procedure-related archetype to carry information about any stand-alone procedure or operation performed. \r\n\r\nIt is anticipated that each COMPOSITION.report-procedure archetype will contain at least one ACTION.procedure (or related archetype) but depending on the complexity of the procedure it may contain a variety of other archetypes depending on the nature and complexity of the procedure performed. For example, archetypes to describe the associated anaesthetic or imaging activities carried out during the procedure.\r\n\r\nCommon use cases are: \r\n- any procedure that is not recorded as part of a consultation but needs to be carried out recorded as a stand-alone activity; \r\n- Endoscopy Report; through to a \r\n- complete Operation Report for an laparotomy or joint replacement.\r\n\r\nRecord of the anaesthetic used to cover the procedure will be recorded using purpose-specific archetypes. They can be committed to the health record at the same time as the Procedure report, most likely in one of two ways:\r\n- in a separate Anaesthetic report. This is most likely if the anaesthetic is administered by a separate clinician to the one performing the procedure; or\r\n- in the same Procedure report as the procedure is recorded. This is most likely if the anaesthetic was administered by the same clinician who performed the procedure.\r\n\r\nThe main Sections/Content component has been deliberately left unconstrained. This will allow it to be populated with any SECTION or ENTRY archetypes appropriate for the clinical purpose within a template. (en)",
+    "misuse": "Não deve ser usado para relatórios que não estão relacionados a um procedimento. Use o arquétipo genérico COMPOSITION.report ou composições específicas de uso, conforme apropriado.\r\n\r\nNão deve ser utilizado para procedimentos que são gravadas como parte de uma nota de consulta, por exemplo, a remoção de uma lesão de pele em uma consulta na assistência básica - usar um arquétipo ACTION.procedure dentro do COMPOSITION.encouter para esta finalidade.\r\n\r\nNão deve ser utilizado para procedimentos que são gravadas como parte de uma nota progresso de enfermagem, por exemplo a inserção de um catéter - usar um arquétipo ACTION.procedure dentro do COMPOSITION.progress_note.",
+    "keywords": [
+        "relatório",
+        "procedimento",
+        "cirurgia",
+        "operação"
+    ]
+}

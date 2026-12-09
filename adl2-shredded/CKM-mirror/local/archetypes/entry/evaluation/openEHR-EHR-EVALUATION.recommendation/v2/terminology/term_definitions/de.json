@@ -1,0 +1,35 @@
+{
+    "id1": {
+        "text": "Empfehlung",
+        "description": "Eine Empfehlung, eine Beratung oder ein Vorschlag für die klinische Versorgung.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Empfehlung",
+        "description": "Beschreibung der Empfehlung.",
+        "comment": "Kann bei Bedarf mit einer Terminologie kodiert werden.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Begründung",
+        "description": "Begründung für die Empfehlung.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Modelle.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Gegenstand",
+        "description": "Das Thema oder der Gegenstand der Empfehlung.",
+        "comment": "Hilfreich, wenn mehrere Arten von Empfehlungen gleichzeitig und innerhalb desselben Datensatzes abgegeben werden.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Zuletzt aktualisiert",
+        "description": "Das Datum, an dem diese Empfehlung zuletzt aktualisiert wurde.",
+        "adl14_code": "at0007"
+    }
+}

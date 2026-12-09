@@ -1,0 +1,25 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere strukturert informasjon om planlagt timing av en terapeutisk eller diagnostisk aktivitet innenfor ett døgn.",
+    "use": "Strukturert informasjon om planlagt timing av en terapeutisk eller diagnostisk aktivitet innenfor ett døgn.\r\n\r\nArketypen er laget for å brukes i SLOTet \"Administreringstidspunkt\" i arketypen CLUSTER.dosage (Dosering), men kan også brukes i andre CLUSTER- og ENTRY-arketyper der det er klinisk passende.",
+    "misuse": "Skal ikke brukes til å registrere detaljer om timing over lengre tidsperioder enn et døgn. Bruk arketypen CLUSTER.timing_repetition for dette formålet.",
+    "keywords": [
+        "timing",
+        "administrering",
+        "dosering",
+        "frekvens",
+        "intervall",
+        "ordinering",
+        "anbefaling",
+        "plan",
+        "per dag",
+        "dssn",
+        "tidspunkt",
+        "tidsskjema",
+        "tidsplan",
+        "tidfesting",
+        "tidsberegning",
+        "tidsplanlegging",
+        "planlegging"
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "id1": {
+        "text": "Klinisk sammendrag",
+        "description": "Fritekstsammendrag eller oversikt om en pasient fra helsepersonellets perspektiv, med eller uten tilhørende fortolkninger.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Sammendrag",
+        "description": "Oppsummering, vurdering, konklusjoner eller evaluering av de kliniske funnene.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at0004"
+    }
+}

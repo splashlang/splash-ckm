@@ -1,0 +1,292 @@
+{
+    "id1": {
+        "text": "Oocyte and embryo assessment",
+        "description": "Assessment of morphological features and development of a single oocyte or embryo.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Device",
+        "description": "Details of the device used to assess morphology and development of the oocyte or embryo.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Culture dish ID",
+        "description": "The unique identifier for the culture dish containing the oocyte or embryo.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Method",
+        "description": "Method for assessment of morphology and development of the oocyte or embryo.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Manual",
+        "description": "Morphology and development were assessed by manual microscopy.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Time-lapse",
+        "description": "Morphology and development were assessed by automated device.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Label",
+        "description": "Label or name identifying an oocyte or embryo.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "ID",
+        "description": "The unique identifier for the oocyte or embryo.",
+        "comment": "For example: the entire or applicable part of the \"Single European Code” or “SEC” identifier.",
+        "adl14_code": "at0011"
+    },
+    "id14": {
+        "text": "Morphological findings",
+        "description": "Structured morphological findings appropriate for the developmental stage of the oocyte or embryo.",
+        "adl14_code": "at0013"
+    },
+    "id23": {
+        "text": "Image representation",
+        "description": "Digital image, video or diagram representing morphology and development of the oocyte or embryo.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Time post-insemination",
+        "description": "The duration since insemination.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Interpretation",
+        "description": "Clinical interpretation of the morphological and developmental assessment of the oocyte or embryo.",
+        "comment": "For example: 'Suitable for clinical use'; or 'Unsuitable for clinical use'.\r\n",
+        "adl14_code": "at0024"
+    },
+    "id28": {
+        "text": "Fertilisation assessment",
+        "description": "Observation of the inseminated oocyte to assess fertilization.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Syngamy assessment",
+        "description": "Observation of the inseminated oocyte to assess syngamy.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Early cleavage assessment",
+        "description": "Observation of the embryo to assess early first cell cleavage.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Day-2 embryo assessment",
+        "description": "Embryo observation on Day 2 post insemination.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Day-3 embryo assessment",
+        "description": "Embryo observation on Day 3 post insemination.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Day-4 embryo assessment",
+        "description": "Embryo observation on Day 4 post insemination.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Day-5 embryo assessment",
+        "description": "Embryo observation on Day 5 post insemination.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Description",
+        "description": "General description of the oocyte or embryo.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Comment",
+        "description": "Additional narrative about the oocyte or embryo assessment, not captured in other fields.",
+        "comment": "For example: difficulties in visualisation.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Developmental stage",
+        "description": "Developmental stage of the oocyte or embryo.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Pronuclear stage",
+        "description": "Pronuclear zygote stage.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "2-cell stage",
+        "description": "2-cell stage.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "4-cell stage",
+        "description": "4-cell stage.",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "8-cell stage",
+        "description": "8-cell stage.",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Morula",
+        "description": "Morula stage.",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Blastocyst",
+        "description": "Blastocyst stage.",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "Oocyte",
+        "description": "Oocyte stage.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Developmental event",
+        "description": "Recording of a developmental event observed during time-lapse microscopy.",
+        "comment": "Value set drawn from the Eshre Working Group's 'Nomenclature of morphokinetic parameters'. For example: extrusion of second polar body, appearance and fading of pronuclei, cell divisions, or compaction. ",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "tPB2 extrusion",
+        "description": "The second polar body is completely detached from the oolemma.",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "tPNa",
+        "description": "Appearance of individual pronuclei.",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "tPNf",
+        "description": "Fading of pronuclei.",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "t2",
+        "description": "The embryo reaches 2 blastomeres.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "t3",
+        "description": "The embryo reaches 3 blastomeres.",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "t4",
+        "description": "The embryo reaches 4 blastomeres.",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "t5",
+        "description": "The embryo reaches 5 blastomeres.",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "t6",
+        "description": "The embryo reaches 6 blastomeres.",
+        "adl14_code": "at0052"
+    },
+    "at53": {
+        "text": "t7",
+        "description": "The embryo reaches 7 blastomeres.",
+        "adl14_code": "at0053"
+    },
+    "at54": {
+        "text": "t8",
+        "description": "The embryo reaches 8 blastomeres.",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "tSC",
+        "description": "Evidence of compaction.",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "tM",
+        "description": "Completion of compaction process.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "tSB",
+        "description": "Initiation of blastulation.",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "tB",
+        "description": "Full blastocyst.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "tE",
+        "description": "Initiation of expansion.",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "tHN",
+        "description": "Herniation.",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "tHB",
+        "description": "Fully hatched blastocyst.",
+        "adl14_code": "at0061"
+    },
+    "id63": {
+        "text": "Freezing assessment",
+        "description": "Oocyte or embryo observation at cryopreservation.",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "Thawing assessment",
+        "description": "Oocyte or embryo observation at thawing.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "Embryo transfer assessment",
+        "description": "Embryo observation at embryo transfer.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Day-6 embryo assessment",
+        "description": "Embryo observation on Day 6 post insemination.",
+        "adl14_code": "at0065"
+    },
+    "id67": {
+        "text": "Oocyte collection assessment",
+        "description": "Observation of the oocyte at oocyte collection.",
+        "adl14_code": "at0066"
+    },
+    "id68": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0067"
+    },
+    "ac9000": {
+        "text": "Developmental stage (synthesised)",
+        "description": "Developmental stage of the oocyte or embryo. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Developmental event (synthesised)",
+        "description": "Recording of a developmental event observed during time-lapse microscopy. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Method (synthesised)",
+        "description": "Method for assessment of morphology and development of the oocyte or embryo. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

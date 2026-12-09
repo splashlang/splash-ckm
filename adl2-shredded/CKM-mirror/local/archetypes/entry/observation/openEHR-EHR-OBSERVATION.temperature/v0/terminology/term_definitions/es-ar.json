@@ -1,0 +1,33 @@
+{
+    "id1": {
+        "text": "Temperatura",
+        "description": "La medición de la temperatura de un objeto especificado.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Cualquier evento",
+        "description": "*",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Temperatura",
+        "description": "La temperatura medida del objeto.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Objeto",
+        "description": "Identificar el objeto al cual se le ha medido la temperatura.",
+        "adl14_code": "at0006"
+    },
+    "id10": {
+        "text": "Instrumento",
+        "description": "Detalles del instrumento usado para medir la temperatura.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "*Extension (en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms. (en)",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR or equivalents. (en)",
+        "adl14_code": "at0010"
+    }
+}

@@ -1,0 +1,113 @@
+{
+    "id1": {
+        "text": "Obstetric summary",
+        "description": "Summary or persistent information about the numbers of key obstetric events.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Gravidity",
+        "description": "Number of times a woman has been pregnant, current and past, regardless of the pregnancy outcome.",
+        "comment": "Clinical systems might represent this data element by the term 'Gravida' on a clinical form.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Parity",
+        "description": "Number of times a woman has given birth to a viable baby, regardless of the pregnancy outcome.",
+        "comment": "Parity includes all pregnancies that are carried after the fetus is considered viable, as defined in the 'Definition of viability data' element. Stillbirths, late abortions, and all live births are included in the assessment of Parity. In cases of multiple pregnancies, parity is only increased with birth of the last fetus.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Miscarriages",
+        "description": "Number of times a woman has had a miscarriage.",
+        "comment": "The definition of viability can be recorded in the Protocol.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Terminations",
+        "description": "Number of times a woman has had an induced pregnancy termination, regardless of gestation.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Live births",
+        "description": "Number of infants born alive.",
+        "adl14_code": "at0006"
+    },
+    "id10": {
+        "text": "Last updated",
+        "description": "The date this summary was last updated.",
+        "adl14_code": "at0009"
+    },
+    "id12": {
+        "text": "Ectopic pregnancies",
+        "description": "Number of ectopic pregnancies.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Stillbirths",
+        "description": "Number of stillbirths.",
+        "comment": "The definition of viability can be recorded in the Protocol.",
+        "adl14_code": "at0012"
+    },
+    "id16": {
+        "text": "Term births",
+        "description": "Number of births at or after term.",
+        "comment": "The definition of a term birth is a viable birth at or after 37 weeks and 0 days of gestation. ",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Preterm births",
+        "description": "Number of births before term.",
+        "comment": "The definition of a preterm birth is a viable birth before 37 weeks of gestation.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Abortions",
+        "description": "Number of pregnancies that do not reach viability from all causes, including spontaneous miscarriages, induced terminations and ectopic pregnancies.",
+        "comment": "The value recorded for 'Abortions' should be equal to the sum of 'Miscarriages', 'Terminations' and 'Ectopic pregnancies', if these additional fields are recorded.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Multiple births",
+        "description": "Number of birth events in which more than one fetus has been born.",
+        "adl14_code": "at0018"
+    },
+    "id22": {
+        "text": "Definition of viability",
+        "description": "The number of weeks of gestation that differentiates between a miscarriage and a viable birth, that is used in the data collection.",
+        "comment": "If the baby is born before the defined gestation or less than the defined weight, it is recorded using the 'Miscarriage' data element. If the baby is born after the defined gestation or greater than the defined weight it is recorded using the 'Parity' data element. If the baby is born dead after the defined gestation or greater than the defined weight it may also recorded using the 'Stillbirth' data element.\r\n\r\nDepending on local definitions, missed abortions may be captured in this data element. Maybe useful to record when comparing data from different regions as definitions of a miscarriage may vary.",
+        "adl14_code": "at0021"
+    },
+    "id25": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Description",
+        "description": "Narrative description about the overall obstetric history.",
+        "comment": "The content of this description is intended to provide a narrative context that will complement the numbers of key obstetric events captured using this archetype.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Comment",
+        "description": "Additional narrative about the obstetric summary, not captured in other fields.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Caesarean sections",
+        "description": "Number of caesarean sections.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Neonatal deaths",
+        "description": "The number of neonatal deaths.",
+        "comment": "The neonatal period begins at birth and ends at 28 completed days of life ",
+        "adl14_code": "at0028"
+    },
+    "at9000": {
+        "text": "Mass",
+        "description": "Mass",
+        "adl14_code": "at9000"
+    }
+}

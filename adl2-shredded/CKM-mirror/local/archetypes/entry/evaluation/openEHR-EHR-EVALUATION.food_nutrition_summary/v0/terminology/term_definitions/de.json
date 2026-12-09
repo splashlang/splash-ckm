@@ -1,0 +1,125 @@
+{
+    "id1": {
+        "text": "Zusammenfassung der Ernährung und Ernährungsweise",
+        "description": "Zusammenfassung der Nahrungs- und Ernährungssituation einer Person.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Ernährungsstatus",
+        "description": "Eine Beschreibung des Ernährungszustandes eines Individuums, wie zum Beispiel \"unterernährt\" oder \"gut ernährt\", welche durch einen Kliniker festgehalten wurde. Wenn möglich, ist das Codieren mit einer Terminologie zu bevorzugen.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Gewichtsstatus",
+        "description": "Beurteilung des Gewichtsstatus des Individuums.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Untergewicht",
+        "description": "Untergewichtig in Bezug auf Alter und Geschlecht gemäß BMI oder anderen Messungen.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Übergewicht",
+        "description": "Übergewichtig in Bezug auf Alter und Geschlecht gemäß BMI oder anderen Messungen.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Fettleibig",
+        "description": "Fettleibig in Bezug auf Alter und Geschlecht gemäß BMI oder anderen Messungen.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Normal",
+        "description": "Normalgewichtig in Bezug auf Alter und Geschlecht gemäß BMI oder anderen Messungen.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Ernährungspräferenz",
+        "description": "Eine Beschreibung der Ernährungspräferenz des Individuums.",
+        "comment": "Zum Beispiel: Omnivore; vegetarisch oder vegan. Wenn möglich, ist das Codieren mit einer Terminologie zu bevorzugen.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Ernährungseinschränkungen",
+        "description": "Beschreibung von speziellen Ernährungsanforderungen oder -einschränkungen.",
+        "comment": "Zum Beispiel: Laktose- oder glutenfrei; natriumarm. Wenn möglich, ist das Codieren mit einer Terminologie zu bevorzugen.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Kommentar",
+        "description": "Kommentar zu der Ernährung des Individuums.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Beschreibung",
+        "description": "Eine Beschreibung der Essgewohnheiten des Individuums.",
+        "adl14_code": "at0011"
+    },
+    "id14": {
+        "text": "Status der Ernährungssicherheit",
+        "description": "Kategorie, die die Wahrnehmung des Individuums über einen sicheren und zuverlässigen Zugang zu Nahrungsmitteln beschreibt, der in Bezug auf Quantität und Ernährungsqualität angemessen, kulturell akzeptabel, sicher und auf sozial verträgliche Weise erworben ist.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Sicher",
+        "description": "Die Person hat ein Gefühl von Sicherheit und Unbesorgtheit über den Zugang zu angemessener Nahrung.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Wechselhaft",
+        "description": "Die Person hat ein Gefühl von Unsicherheit über den zuverlässigen und konsistenten Zugang zu angemessener Nahrung.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Unsicher",
+        "description": "Die Person hat ein Gefühl von Angst und Sorge über sein Zugang zu angemessener Nahrung.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Letzte Aktualisierung",
+        "description": "Das Datum, an dem diese Zusammenfassung das letzte Mal aktualisiert wurde.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen oder CIMI-Modelle.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Beschreibung der Ernährungssicherheit",
+        "description": "Beschreibung der Fähigkeit der Person, auf geeignete Nahrung zuzugreifen.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Milchversorgung",
+        "description": "Die Art von Milch, die zum Verzehr verfügbar ist.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Pasteurisiert",
+        "description": "Verfügbare Milch wird pasteurisiert.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Nicht pasteurisiert.",
+        "description": "Die verfügbare Milch ist nicht pasteurisiert.",
+        "adl14_code": "at0023"
+    },
+    "ac9000": {
+        "text": "Status der Ernährungssicherheit (synthesised)",
+        "description": "Kategorie, die die Wahrnehmung des Individuums über einen sicheren und zuverlässigen Zugang zu Nahrungsmitteln beschreibt, der in Bezug auf Quantität und Ernährungsqualität angemessen, kulturell akzeptabel, sicher und auf sozial verträgliche Weise erworben ist. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Gewichtsstatus (synthesised)",
+        "description": "Beurteilung des Gewichtsstatus des Individuums. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Milchversorgung (synthesised)",
+        "description": "Die Art von Milch, die zum Verzehr verfügbar ist. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

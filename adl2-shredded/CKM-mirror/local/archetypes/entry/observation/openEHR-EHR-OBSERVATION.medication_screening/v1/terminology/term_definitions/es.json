@@ -1,0 +1,121 @@
+{
+    "id1": {
+        "text": "Cuestionario de cribado de medicamentos",
+        "description": "Serie de preguntas y respuestas asociadas utilizadas para detectar el uso de medicamentos.",
+        "comment": "Las respuestas pueden ser autoinformadas.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Tiempo",
+        "description": "Indicación del momento relacionado con el uso del medicamento o agrupación de medicamentos.",
+        "comment": "El elemento de datos \"Tiempo\" se ha modelado deliberadamente de manera flexible para respaldar la infinidad de formas en que se puede usar en cuestionarios para capturar cuándo se usó el medicamento o el grupo de medicamentos. La semántica específica y prevista se puede aclarar aún más en una plantilla. Por ejemplo: la fecha y/u hora real; la hora de inicio y finalización del uso del medicamento o grupo de medicamentos; el intervalo de tiempo durante el cual se utilizó el medicamento o grupo de medicamentos; se utilizó la duración de la medicación o el grupo de medicamentos; la edad del individuo en el momento en que se usó el medicamento o grupo de medicamentos; o el tiempo transcurrido desde que se utilizó. Una fecha parcial es válida, utilizando el tipo de datos DV_DATE_TIME, para registrar solo un año.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Última dosis",
+        "description": "La fecha y/u hora de administración de la dosis más reciente del medicamento o grupo de medicamentos.",
+        "comment": "Puede ser una fecha parcial, por ejemplo, solo un año.",
+        "adl14_code": "at0003"
+    },
+    "id20": {
+        "text": "Extensión",
+        "description": "Se requiere información adicional para ampliar el modelo con contenido local o para alinearlo con otros modelos o formalismos de referencia.",
+        "comment": "Por ejemplo: requisitos de información local; o metadatos adicionales para alinearse con FHIR.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Nombre del medicamento",
+        "description": "Nombre del medicamento o grupo de medicamentos.",
+        "comment": "Por ejemplo: \"ácido alendrónico\", \"medicamentos contra la osteoporosis\" o \"bifosfonatos\".\r\nSiempre que sea posible, es preferible codificar el \"Nombre de la medicación\" con una terminología.",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "Cualquier evento",
+        "description": "Evento de intervalo o momento predeterminado, no especificado, que puede definirse explícitamente en una plantilla o en tiempo de ejecución.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Usado",
+        "description": "¿Existe un historial de uso de un medicamento o grupo de medicamentos específico?",
+        "comment": "En una plantilla, el nombre del elemento de datos normalmente se cambiaría según la pregunta específica formulada. El conjunto de valores propuesto se puede adaptar para uso local utilizando la opción de tipos de datos DV_TEXT o DV_BOOLEAN para que coincida con cada caso de uso específico.\r\nPor ejemplo, un conjunto de valores alternativo que utiliza el tipo de datos DV_TEXT puede ser:\r\nActualmente se usa [El individuo usa actualmente el medicamento específico, ya sea de manera regular o según sea necesario.]\r\nNunca usado [El individuo nunca ha usado el medicamento específico.]\r\nUsado en el pasado [La persona ha usado el medicamento específico en el pasado, pero no lo está usando actualmente].\r\nDesconocido [No se sabe si el individuo usa o ha usado el medicamento específico.]",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Comentario",
+        "description": "Narración adicional sobre la cuestión de la medicación específica, no capturada en otros campos.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Medicamento específico",
+        "description": "Detalles sobre un medicamento específico o grupo de medicamentos relevantes para el propósito de detección.",
+        "comment": "Utilizar instancias separadas de este CLUSTER para diferenciar entre medicamentos específicos o grupos de medicamentos.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "¿Se utiliza algún medicamento?",
+        "description": "¿Existe un historial de uso de algún medicamento relacionado con el propósito del examen?",
+        "comment": "En una plantilla, el nombre del elemento de datos normalmente se cambiaría según la pregunta específica formulada. El conjunto de valores propuesto se puede adaptar para uso local utilizando la opción de tipos de datos DV_TEXT o DV_BOOLEAN para que coincida con cada caso de uso específico.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Si",
+        "description": "",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Desconocido",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "at36": {
+        "text": "Si",
+        "description": "",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0037"
+    },
+    "at39": {
+        "text": "Desconocido",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Propósito del cribado",
+        "description": "El contexto o motivo del cribado.",
+        "comment": "Este elemento de datos tiene como objetivo proporcionar un contexto de recopilación para los grupos de preguntas/respuestas cuando se realicen consultas en una fecha posterior. No se espera que este elemento de datos sea expuesto al individuo, sino que solo se almacene en datos. Por ejemplo: evaluación previa a la admisión, el nombre del cuestionario real o evaluación del uso previo de una clase de medicamentos, como los bifosfonatos.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Detalles adicionales",
+        "description": "Detalles estructurados o preguntas sobre el medicamento específico o grupo de medicamentos.",
+        "adl14_code": "at0041"
+    },
+    "id43": {
+        "text": "Detalles adicionales",
+        "description": "Detalles estructurados o preguntas sobre el cribado de medicamentos.",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "Descripción",
+        "description": "Descripción narrativa sobre el historial de uso de cualquier medicamento relevante para el propósito de evaluación.",
+        "adl14_code": "at0043"
+    },
+    "ac9000": {
+        "text": "¿Se utiliza algún medicamento? (synthesised)",
+        "description": "¿Existe un historial de uso de algún medicamento relacionado con el propósito del examen? (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Usado (synthesised)",
+        "description": "¿Existe un historial de uso de un medicamento o grupo de medicamentos específico? (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

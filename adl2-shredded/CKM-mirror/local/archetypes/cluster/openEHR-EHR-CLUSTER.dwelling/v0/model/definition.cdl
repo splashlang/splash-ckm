@@ -1,0 +1,236 @@
+	CLUSTER[id1] matches {
+		items cardinality matches {1..*; unordered} matches {
+			ELEMENT[id3] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9001] 
+				}
+			}
+			ELEMENT[id2] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9002] 
+				}
+			}
+			ELEMENT[id55] occurrences matches {0..1} matches {
+				value matches {
+					DV_COUNT[id9003] matches {
+						magnitude matches {|>=0|}
+					}
+				}
+			}
+			ELEMENT[id56] occurrences matches {0..1} matches {
+				value matches {
+					DV_COUNT[id9004] matches {
+						magnitude matches {|>=0|}
+					}
+				}
+			}
+			ELEMENT[id37] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9005] 
+				}
+			}
+			ELEMENT[id6] matches {
+				value matches {
+					DV_TEXT[id9006] 
+				}
+			}
+			ELEMENT[id7] matches {
+				value matches {
+					DV_TEXT[id9007] 
+				}
+			}
+			ELEMENT[id9] matches {
+				value matches {
+					DV_TEXT[id9008] 
+				}
+			}
+			ELEMENT[id42] occurrences matches {0..1} matches {
+				value matches {
+					DV_COUNT[id9009] 
+				}
+			}
+			ELEMENT[id10] matches {
+				value matches {
+					DV_TEXT[id9010] 
+				}
+			}
+			ELEMENT[id11] matches {
+				value matches {
+					DV_TEXT[id9011] 
+				}
+			}
+			ELEMENT[id12] matches {
+				value matches {
+					DV_TEXT[id9012] 
+				}
+			}
+			ELEMENT[id13] matches {
+				value matches {
+					DV_TEXT[id9013] 
+				}
+			}
+			ELEMENT[id29] occurrences matches {0..1} matches {
+				value matches {
+					DV_COUNT[id9014] 
+				}
+			}
+			ELEMENT[id58] matches {
+				value matches {
+					DV_COUNT[id9015] matches {
+						magnitude matches {|>=0|}
+					}
+				}
+			}
+			ELEMENT[id14] matches {
+				value matches {
+					DV_TEXT[id9016] 
+				}
+			}
+			ELEMENT[id27] matches {
+				value matches {
+					DV_TEXT[id9017] 
+				}
+			}
+			ELEMENT[id36] occurrences matches {0..1} matches {
+				value matches {
+					DV_COUNT[id9018] 
+				}
+			}
+			ELEMENT[id15] matches {
+				value matches {
+					DV_TEXT[id9019] 
+				}
+			}
+			ELEMENT[id30] occurrences matches {0..1} matches {
+				value matches {
+					DV_COUNT[id9020] 
+				}
+			}
+			ELEMENT[id16] matches {
+				value matches {
+					DV_TEXT[id9021] 
+				}
+			}
+			ELEMENT[id17] matches {
+				value matches {
+					DV_TEXT[id9022] 
+				}
+			}
+			ELEMENT[id8] matches {
+				value matches {
+					DV_TEXT[id9023] 
+				}
+			}
+			ELEMENT[id38] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9024] 
+				}
+			}
+			ELEMENT[id47] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9025] 
+				}
+			}
+			ELEMENT[id39] matches {
+				value matches {
+					DV_TEXT[id9026] 
+				}
+			}
+			ELEMENT[id18] matches {
+				value matches {
+					DV_TEXT[id9027] 
+				}
+			}
+			ELEMENT[id41] matches {
+				value matches {
+					DV_TEXT[id9028] 
+				}
+			}
+			ELEMENT[id19] matches {
+				value matches {
+					DV_TEXT[id9029] 
+				}
+			}
+			ELEMENT[id40] matches {
+				value matches {
+					DV_TEXT[id9030] 
+				}
+			}
+			ELEMENT[id21] matches {
+				value matches {
+					DV_TEXT[id9031] 
+				}
+			}
+			ELEMENT[id23] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9032] 
+				}
+			}
+			ELEMENT[id22] matches {
+				value matches {
+					DV_TEXT[id9033] 
+				}
+			}
+			ELEMENT[id35] matches {
+				value matches {
+					DV_TEXT[id9034] 
+				}
+			}
+			ELEMENT[id34] matches {
+				value matches {
+					DV_TEXT[id9035] 
+				}
+			}
+			ELEMENT[id24] matches {
+				value matches {
+					DV_TEXT[id9036] 
+				}
+			}
+			ELEMENT[id26] matches {
+				value matches {
+					DV_TEXT[id9037] 
+				}
+			}
+			ELEMENT[id57] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9038] 
+				}
+			}
+			ELEMENT[id59] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9039] 
+				}
+			}
+			CLUSTER[id49] occurrences matches {0..1} matches {
+				items cardinality matches {1..*; unordered} matches {
+					ELEMENT[id50] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9040] 
+						}
+					}
+					ELEMENT[id51] occurrences matches {0..1} matches {
+						value matches {
+							DV_CODED_TEXT[id9041] matches {
+								defining_code matches {[ac9000]}
+							}
+						}
+					}
+				}
+			}
+			ELEMENT[id44] matches {
+				value matches {
+					DV_TEXT[id9042] 
+				}
+			}
+			allow_archetype CLUSTER[id4] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.multimedia\.v0\..*|openEHR-EHR-CLUSTER\.multimedia\.v1\..*/}
+			}
+			ELEMENT[id5] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9043] 
+				}
+			}
+		}
+	}
+

@@ -1,0 +1,313 @@
+{
+    "id1": {
+        "text": "Gestión de transfusión sanguínea",
+        "description": "Procedimiento para transferir sangre o sus componentes de un donante a un receptor para reponer los elementos sanguíneos necesarios.",
+        "adl14_code": "at0000"
+    },
+    "id62": {
+        "text": "Transfusión solicitada",
+        "description": "Se ha solicitado la transfusión.",
+        "adl14_code": "at0061"
+    },
+    "at61": {
+        "text": "Transfusión solicitada",
+        "description": "Se ha solicitado la transfusión.",
+        "adl14_code": "at0061"
+    },
+    "id64": {
+        "text": "Productos sanguíneos entregados",
+        "description": "Los productos sanguíneos se han entregado en el lugar físico donde se realizará la transfusión.",
+        "adl14_code": "at0063"
+    },
+    "at63": {
+        "text": "Productos sanguíneos entregados",
+        "description": "Los productos sanguíneos se han entregado en el lugar físico donde se realizará la transfusión.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "Transfusión agendada",
+        "description": "Transfusión agendada para ser llevada a cabo.",
+        "adl14_code": "at0064"
+    },
+    "at64": {
+        "text": "Transfusión agendada",
+        "description": "Transfusión agendada para ser llevada a cabo.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Transfusión pospuesta",
+        "description": "La transfusión ha sido pospuesta.",
+        "adl14_code": "at0065"
+    },
+    "at65": {
+        "text": "Transfusión pospuesta",
+        "description": "La transfusión ha sido pospuesta.",
+        "adl14_code": "at0065"
+    },
+    "id67": {
+        "text": "Transfusión cancelada",
+        "description": "*The transfusion has been cancelled as no longer appropriate or required. (en)",
+        "adl14_code": "at0066"
+    },
+    "at66": {
+        "text": "Transfusión cancelada",
+        "description": "*The transfusion has been cancelled as no longer appropriate or required. (en)",
+        "adl14_code": "at0066"
+    },
+    "id68": {
+        "text": "Transfusión suspendida",
+        "description": "La transfusión se ha interrumpido y puede reiniciarse.",
+        "adl14_code": "at0067"
+    },
+    "at67": {
+        "text": "Transfusión suspendida",
+        "description": "La transfusión se ha interrumpido y puede reiniciarse.",
+        "adl14_code": "at0067"
+    },
+    "id71": {
+        "text": "Administración de unidad completada",
+        "description": "Se ha completado la transfusión de la unidad de prodcuto sanguíneo.",
+        "adl14_code": "at0070"
+    },
+    "at70": {
+        "text": "Administración de unidad completada",
+        "description": "Se ha completado la transfusión de la unidad de prodcuto sanguíneo.",
+        "adl14_code": "at0070"
+    },
+    "id73": {
+        "text": "Transfusión parada",
+        "description": "La transfusión que se estaba llevando a cabo se ha detenido antes de ser completada.",
+        "adl14_code": "at0072"
+    },
+    "at72": {
+        "text": "Transfusión parada",
+        "description": "La transfusión que se estaba llevando a cabo se ha detenido antes de ser completada.",
+        "adl14_code": "at0072"
+    },
+    "id69": {
+        "text": "Transfusión completada",
+        "description": "Todos los productos sanguíneos han sido administrados.",
+        "adl14_code": "at0068"
+    },
+    "at68": {
+        "text": "Transfusión completada",
+        "description": "Todos los productos sanguíneos han sido administrados.",
+        "adl14_code": "at0068"
+    },
+    "id74": {
+        "text": "Transfusión caducada",
+        "description": "La transfusión de sangre planificada no se produce dentro del plazo válido.",
+        "adl14_code": "at0073"
+    },
+    "at73": {
+        "text": "Transfusión caducada",
+        "description": "La transfusión de sangre planificada no se produce dentro del plazo válido.",
+        "adl14_code": "at0073"
+    },
+    "id44": {
+        "text": "Nombre del producto sanguíneo",
+        "description": "Producto sanguíneo transfundido.",
+        "comment": "Ejemplos: glóbulos rojos, plaquetas, plasma...",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Identificador del producto sanguíneo",
+        "description": "Identificador único del producto sanguíneo transfundido.",
+        "adl14_code": "at0044"
+    },
+    "id57": {
+        "text": "Identificador de la transfusión",
+        "description": "Identificador único de la transfusión.",
+        "adl14_code": "at0056"
+    },
+    "id59": {
+        "text": "Fecha/hora solicitada",
+        "description": "Fecha y/o hora de cuando se solicitó el producto sanguíneo.",
+        "adl14_code": "at0058"
+    },
+    "id60": {
+        "text": "Fecha/hora entregada",
+        "description": "La fecha en la que se ha entregado el producto sanguíneo en el lugar donde se realizará la transfusión.",
+        "adl14_code": "at0059"
+    },
+    "id49": {
+        "text": "Ubicación del producto",
+        "description": "La ubicación física del producto después de la entrega y antes de la administración.",
+        "adl14_code": "at0048"
+    },
+    "id50": {
+        "text": "Descripción",
+        "description": "Descripción narrativa sobre la transfusión.",
+        "adl14_code": "at0049"
+    },
+    "id46": {
+        "text": "Fecha de caducidad",
+        "description": "La fecha efectiva después de la cual no debe transfundirse el producto sanguíneo.",
+        "adl14_code": "at0045"
+    },
+    "id51": {
+        "text": "Fecha/hora de inicio",
+        "description": "La fecha y hora en que comienza la transfusión de la unidad.",
+        "adl14_code": "at0050"
+    },
+    "id52": {
+        "text": "Fecha/hora de fin",
+        "description": "La fecha y hora en que acaba la transfusión de la unidad.",
+        "adl14_code": "at0051"
+    },
+    "id47": {
+        "text": "Volumen de la unidad",
+        "description": "Cantidad de producto sanguíneo contenido en cada unidad.",
+        "adl14_code": "at0046"
+    },
+    "id54": {
+        "text": "Comentario",
+        "description": "Comentarios adicionales sobre la actividad o estado de la acción no capturados en otros campos, incluyendo detalles de cualquier varianza entre la acción prevista y la acción realmente realizada.",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "Detalles adicionales",
+        "description": "Más detalles estructurados de la acción, posiblemente específicos de un estado de esa acción.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Reacciones adversas",
+        "description": "Información adicional sobre un evento de reacción adversa específico causado por la exposición a una sustancia específica.",
+        "adl14_code": "at0055"
+    },
+    "id48": {
+        "text": "Número secuencial de la unidad",
+        "description": "La secuencia de unidad transfundida durante los estados de la acción 'Administración de unidad empezada' o 'Administración unidad completada'.",
+        "adl14_code": "at0047"
+    },
+    "id53": {
+        "text": "Volumen administrado",
+        "description": "El volumen total acumulado del producto sanguíneo administrado.",
+        "adl14_code": "at0052"
+    },
+    "id58": {
+        "text": "Fecha/hora agendada",
+        "description": "La fecha y/o hora en la que se pretende realizar la transfusión.",
+        "adl14_code": "at0057"
+    },
+    "id61": {
+        "text": "Extensión",
+        "description": "Información adicional requerida para capturar contenido local o para alinearse con otros modelos de referencia/formalismos.",
+        "adl14_code": "at0060"
+    },
+    "id75": {
+        "text": "Transfusión planeada",
+        "description": "La transfusión está planeada.",
+        "adl14_code": "at0074"
+    },
+    "at74": {
+        "text": "Transfusión planeada",
+        "description": "La transfusión está planeada.",
+        "adl14_code": "at0074"
+    },
+    "id70": {
+        "text": "Administración de unidad empezada",
+        "description": "Se ha empezado a transfundir la unidad de prodcuto sanguíneo.",
+        "adl14_code": "at0069"
+    },
+    "at69": {
+        "text": "Administración de unidad empezada",
+        "description": "Se ha empezado a transfundir la unidad de prodcuto sanguíneo.",
+        "adl14_code": "at0069"
+    },
+    "id76": {
+        "text": "Identificación de sangre y paciente comprobada",
+        "description": "La identificación del producto de transfusión y la identificación del paciente se han comprobado.",
+        "adl14_code": "at0075"
+    },
+    "at75": {
+        "text": "Identificación de sangre y paciente comprobada",
+        "description": "La identificación del producto de transfusión y la identificación del paciente se han comprobado.",
+        "adl14_code": "at0075"
+    },
+    "id77": {
+        "text": "Consentimiento obtenido",
+        "description": "Se ha obtenido el consentimiento para la realización de la transfusión.",
+        "adl14_code": "at0076"
+    },
+    "at76": {
+        "text": "Consentimiento obtenido",
+        "description": "Se ha obtenido el consentimiento para la realización de la transfusión.",
+        "adl14_code": "at0076"
+    },
+    "id63": {
+        "text": "Productos sanguíneos solicitados",
+        "description": "Los productos sanguíneos están solicitados.",
+        "adl14_code": "at0062"
+    },
+    "at62": {
+        "text": "Productos sanguíneos solicitados",
+        "description": "Los productos sanguíneos están solicitados.",
+        "adl14_code": "at0062"
+    },
+    "id72": {
+        "text": "Transfusión empezada",
+        "description": "La administración de la primera unidad de producto ha empezado.",
+        "adl14_code": "at0071"
+    },
+    "at42": {
+        "text": "Transfusión completada",
+        "description": "Todos los productos sanguíneos han sido administrados.",
+        "adl14_code": "at0042"
+    },
+    "at9000": {
+        "text": "Volumen",
+        "description": "Volumen",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "inicial",
+        "description": "inicial",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "planificado",
+        "description": "planificado",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "coordinado",
+        "description": "coordinado",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "postpuesto",
+        "description": "postpuesto",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "cancelado",
+        "description": "cancelado",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "suspendido",
+        "description": "suspendido",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "completo",
+        "description": "completo",
+        "adl14_code": "at9007"
+    },
+    "at9008": {
+        "text": "activo",
+        "description": "activo",
+        "adl14_code": "at9008"
+    },
+    "at9009": {
+        "text": "abortado",
+        "description": "abortado",
+        "adl14_code": "at9009"
+    },
+    "at9010": {
+        "text": "expirado",
+        "description": "expirado",
+        "adl14_code": "at9010"
+    }
+}

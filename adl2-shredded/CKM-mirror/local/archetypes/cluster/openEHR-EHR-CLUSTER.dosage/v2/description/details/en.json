@@ -1,0 +1,24 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record the combination of a medication amount and the administration timing within a single day, as part of a medication order or medication management or for other appropriate therapeutic/prescribable items.",
+    "use": "Use to record the combination of a medication amount and the administration timing for a single day, as part of a medication order or medication management or for other appropriate therapeutic/prescribable items. \r\nThe timing pattern for a single day can be as simple as a single administration time, or multiple administration times with varying levels of complexity.\r\n\r\nTiming details which are not within a single day, for example, weekly or monthly timings, are carried in the CLUSTER 'Timing - non-daily' archetype carried within the CLUSTER 'Therapeutic direction' archetype.\r\n\r\nIn the context of a therapeutic INSTRUCTION, this archetype may be inserted into the 'Structured dose and timing directions' SLOT in the 'Therapeutic direction' CLUSTER to record the dose and timing details of the pattern of single intended administrations of a therapeutic item. \r\n\r\nIn the context of an ACTION archetype insert this archetype directly into the 'Amount' SLOT to record the dose and timing of the actual administration of a therapeutic item.\r\n\r\nSpecific administration start/stop times should be specified within a contained CLUSTER 'Timing - daily' archetype.",
+    "keywords": [
+        "medication",
+        "order",
+        "prescribe",
+        "therapy",
+        "substance",
+        "drug",
+        "therapeutic",
+        "therapeutic good",
+        "pharmaceutical",
+        "product",
+        "posology",
+        "treatment",
+        "fluid",
+        "nutrition",
+        "timing",
+        "administration",
+        "dose"
+    ]
+}

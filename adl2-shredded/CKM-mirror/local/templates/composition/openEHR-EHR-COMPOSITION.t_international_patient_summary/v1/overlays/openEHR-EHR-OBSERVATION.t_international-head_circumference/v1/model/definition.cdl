@@ -1,0 +1,12 @@
+	OBSERVATION[id1.1] matches {
+		/data[id2]/events[id11]/data[id4]/items matches {
+			ELEMENT[id8] occurrences matches {0} 
+		}
+		/data[id2]/events[id11]/state[id9]/items matches {
+			ELEMENT[id10] occurrences matches {0} 
+		}
+		/data[id2]/events matches {
+			POINT_EVENT[id12] occurrences matches {0} 
+		}
+	}
+

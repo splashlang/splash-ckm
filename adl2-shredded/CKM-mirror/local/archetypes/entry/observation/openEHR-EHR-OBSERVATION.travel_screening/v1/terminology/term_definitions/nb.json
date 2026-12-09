@@ -1,0 +1,139 @@
+{
+    "id1": {
+        "text": "Kartleggingsspørsmål om reiseaktivitet",
+        "description": "Spørsmål og tilhørende svar som brukes til å kartlegge reiseaktivitet til eller fra ett eller flere geografiske steder utenfor personens vanlige bosted.\r\n\r\n",
+        "comment": "Svarene kan være selvrapportert.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Tidsangivelse",
+        "description": "Tidsinformasjon relatert til den identifiserte reiseaktiviteten.",
+        "comment": "Dataelementet \"Tidsangivelse\" er med overlegg løst definert for å kunne støtte alle mulige måter det kan brukes i spørreskjema for å fastslå når en undersøkelse er gjennomført. Den spesifikke eller tiltenkte semantikken kan beskrives mer detaljert i et templat. \r\nFor eksempel: faktisk dato og/eller tid for reise, tidspunkt for utreise og hjemkomst, tidsintervallet personen var på reise, lengde på reisen, personens alder på tidspunktet for reisen, hvor lenge det er siden reisen ble gjennomført. Ved å bruke datatypen DV_DATE_TIME er datofragment gyldig verdi for å registrere kun årstall.",
+        "adl14_code": "at0003"
+    },
+    "id20": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Reiseaktivitet",
+        "description": "Navn på reisetype.",
+        "comment": "For eksempel: \"Lokal\", \"Innenlands\", \"Utland\", \"Cruiseskip\" eller \"Krigssone\".\r\nDet er foretrukket å kode \"Navn på reisetype\" med terminologi der hvor det er mulig.",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard uspesifisert tidspunkt- eller intervallhendelse som kan defineres mer eksplisitt i et templat eller i en applikasjon.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Gjennomført?",
+        "description": "Finnes det en historikk for den identifiserte \"reiseaktiviteten\"?",
+        "comment": "I et templat vil dataelementet vanligvis bli omdøpt til det spesifikke spørsmålet som stilles. Det foreslåtte verdisettet kan tilpasses til lokal bruk ved å velge mellom DV_TEXT eller DV_BOOLEAN datatypene for å tilrettelegge for hvert enkelt bruksområde.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om den spesifikke reisen som ikke er fanget opp i andre felt.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Spesifikk reise",
+        "description": "Detaljer om én spesifikk reiseaktivitet som er relevant for kartleggingsformålet.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Noen reise?",
+        "description": "Finnes det historikk for reiseaktivitet relatert til kartleggingsformålet?",
+        "comment": "I et templat vil dataelementet vanligvis omformuleres til det spesifikke spørsmålet som stilles. Det foreslåtte verdisettet kan tilpasses til lokal bruk ved å velge mellom DV_TEXT eller DV_BOOLEAN datatypene for å tilrettelegge for hvert enkelt bruksområde.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Ja",
+        "description": "",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Nei",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Ukjent",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "at36": {
+        "text": "Ja",
+        "description": "",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Nei",
+        "description": "",
+        "adl14_code": "at0037"
+    },
+    "at39": {
+        "text": "Ukjent",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Kartleggingsformål",
+        "description": "Konteksten eller årsaken for kartleggingen.",
+        "comment": "Dette dataelementet er ment for å sette en kontekst for spørsmålene om man senere ønsker å gjøre spørringer på dataene. Det er ikke forventet at dette dataelementet skal være synlig for en bruker av skjemaet, men kun tilgjengelig i de lagrede dataene. For eksempel: \"Kartlegging av reise siste 12 måneder\" eller navnet på det faktiske spørreskjemaet.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere strukturerte detaljer angående den spesifikke reiseaktiviteten.",
+        "adl14_code": "at0041"
+    },
+    "id44": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse av relevant reiseaktivitet for kartleggingsformålet.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Ytterligere detaljer",
+        "description": "Strukturerte detaljer eller spørsmål om all reiseaktivitet.",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "Innenlandsreise",
+        "description": "Reisen gikk til et sted eller en region i bostedslandet.",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "Utenlandsreise",
+        "description": "Reisen gikk til et sted eller en region utenfor bostedslandet.",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Usikker",
+        "description": "",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Usikker",
+        "description": "",
+        "adl14_code": "at0048"
+    },
+    "ac9000": {
+        "text": "Noen reise? (synthesised)",
+        "description": "Finnes det historikk for reiseaktivitet relatert til kartleggingsformålet? (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Reiseaktivitet (synthesised)",
+        "description": "Navn på reisetype. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Gjennomført? (synthesised)",
+        "description": "Finnes det en historikk for den identifiserte \"reiseaktiviteten\"? (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

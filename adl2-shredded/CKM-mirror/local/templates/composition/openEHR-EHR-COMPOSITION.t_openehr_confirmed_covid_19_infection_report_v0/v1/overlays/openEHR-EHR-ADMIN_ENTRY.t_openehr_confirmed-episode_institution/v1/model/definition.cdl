@@ -1,0 +1,14 @@
+	ADMIN_ENTRY[id1.1] matches {
+		/data[id2]/items matches {
+			ELEMENT[id3.1] 
+			ELEMENT[id7] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9018] matches {
+						value matches {"Recovered/healthy", "Not recovered", "Death"}
+					}
+				}
+			}
+			ELEMENT[id4] occurrences matches {0} 
+		}
+	}
+

@@ -1,0 +1,187 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=52fa2b9c-ed55-4821-a300-1150fb382c05; build_uid=820ff293-1e51-478b-9694-a8fb43480cfe)
+	openEHR-EHR-COMPOSITION.t_au_covid_19_likelihood_assessment.v1.0.0
+
+specialize
+	openEHR-EHR-COMPOSITION.encounter.v1.0.12
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"unmanaged">
+	original_author = <
+		["name"] = <"Heather Leslie">
+		["organisation"] = <"Atomica Informatics">
+		["email"] = <"heather.leslie@atomicainformatics.com">
+		["date"] = <"2020-03-13">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template 2864a632-4716-475e-9bd5-a95ba69f74df (AU COVID-19 Likelihood Assessment)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"openEHR Foundation">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"org.openehr">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"To represent a screening assessment data set for COVID-19 used with the Northern Territory, Australia - available from https://discourse.openehr.org/t/openehr-covid-19-project/448/3.">
+			use = <"Use to represent a screening assessment data set for COVID-19 used with the Northern Territory, Australia">
+		>
+	>
+
+definition
+	COMPOSITION[at0000.1] matches {
+		content matches {
+			use_archetype OBSERVATION[at0.9000, openEHR-EHR-OBSERVATION.t_au_covid_19-symptom_sign.v1] 
+			use_archetype EVALUATION[at0.9001, openEHR-EHR-EVALUATION.t_au_covid_19-living_arrangement.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"AU COVID-19 Likelihood Assessment">
+				description = <"Interaction, contact or care event between a subject of care and healthcare provider(s).">
+			>
+			["at0.9000"] = <
+				text = <"Symptom screening">
+				description = <"Symptom screening">
+			>
+			["at0.9001"] = <
+				text = <"Living arrangement">
+				description = <"Living arrangement">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_au_covid_19-symptom_sign.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0029] occurrences matches {0} 
+			CLUSTER[at0022.1] 
+			CLUSTER[at0022] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Symptom screening">
+				description = <"Series of questions and associated answers used to screen for symptoms or signs.">
+			>
+			["at0022.1"] = <
+				text = <"Symptoms">
+				description = <"Details about a specific symptom or sign or grouping of symptoms or signs relatevant for the screening purpose.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_au_covid_19-dwelling.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.dwelling.v0.0.1-alpha
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0001] occurrences matches {0} 
+			ELEMENT[at0036] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0010] occurrences matches {0} 
+			ELEMENT[at0011] occurrences matches {0} 
+			ELEMENT[at0012] occurrences matches {0} 
+			ELEMENT[at0013] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0035] occurrences matches {0} 
+			ELEMENT[at0014] occurrences matches {0} 
+			ELEMENT[at0029] occurrences matches {0} 
+			ELEMENT[at0015] occurrences matches {0} 
+			ELEMENT[at0016] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0037] occurrences matches {0} 
+			ELEMENT[at0038] occurrences matches {0} 
+			ELEMENT[at0017] occurrences matches {0} 
+			ELEMENT[at0040] occurrences matches {0} 
+			ELEMENT[at0018] occurrences matches {0} 
+			ELEMENT[at0039] occurrences matches {0} 
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0022] occurrences matches {0} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0034] occurrences matches {0} 
+			ELEMENT[at0033] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0043] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Dwelling">
+				description = <"An overview about the properties of a single structure, or a discrete space within a structure, and associated spaces in which an individual lives.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_au_covid_19-living_arrangement.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.living_arrangement.v0.0.1-alpha
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			use_archetype CLUSTER[at0008.1, openEHR-EHR-CLUSTER.t_au_covid_19-dwelling.v1] 
+			ELEMENT[at0010] occurrences matches {0} 
+		}
+		/protocol[at0002]/items matches {
+			ELEMENT[at0012] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Living arrangement">
+				description = <"The circumstances about an individual living alone or with others.">
+			>
+			["at0008.1"] = <
+				text = <"Dwelling">
+				description = <"Dwelling">
+			>
+		>
+	>
+

@@ -1,0 +1,78 @@
+{
+    "id1": {
+        "text": "Karnofsky Performance Status (KPS) scale",
+        "description": "An assessment scale used to quantify functional capacity in an individual.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any point in time event",
+        "description": "Default, unspecified point in time event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Karnofsky performance status",
+        "description": "",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Dead",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Moribund; fatal processes progressing rapidly.",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Very sick; hospital admission necessary; active supportive treatment necessary",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Severely disabled; hospital admission is indicated although death not imminent",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Disabled; requires special care and assistance",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Requires considerable assistance and frequent medical care",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Requires occasional assistance, but is able to care for most of his personal needs",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Cares for self; unable to carry on normal activity or to do active work",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Normal activity with effort; some signs or symptoms of disease",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Able to carry on normal activity; minor signs or symptoms of disease",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Normal; no complaints; no evidence of disease",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "id18": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0017"
+    }
+}

@@ -1,0 +1,102 @@
+{
+    "id1": {
+        "text": "Therapeutic item order",
+        "description": "An order for a therapeutic item, including a medical device, used by the individual or a carer as part of direct provision of healthcare or to mitigate a healthcare risk.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Order",
+        "description": "Details of the requested order.",
+        "adl14_code": "at0001"
+    },
+    "id5": {
+        "text": "Order identifier",
+        "description": "Unique identifier for the order.",
+        "comment": "This data element allows for multiple occurrences to be defined more explicitly at run-time, if required.",
+        "adl14_code": "at0004"
+    },
+    "id9": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR equivalents",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Directions",
+        "description": "Narrative description about the intended use of the item.",
+        "adl14_code": "at0009"
+    },
+    "id12": {
+        "text": "Start criterion",
+        "description": "Criteria which triggers commencement of use.",
+        "comment": "For example: 'Start if a movement triggers pain'. This is intended for a general pre-condition which should trigger the whole treatment course to be started, and not for 'as required' administrations of an ongoing order.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Start date/time",
+        "description": "Date/time when use of the item should commence.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Stop date/time",
+        "description": "Date/time when use of the item should stop.",
+        "adl14_code": "at0013"
+    },
+    "id17": {
+        "text": "Stop criterion",
+        "description": "Criteria which triggers cessation of use.",
+        "comment": "For example: 'Stop when a movement is painless''.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Clinical indication",
+        "description": "The clinical reason for use of the ordered item.",
+        "comment": "For example: 'Ankle sprain'. Coding of the clinical indication with a terminology is preferred, where possible. This data element allows multiple occurrences. It is not intended to carry an indication for administrative authorisation purposes.",
+        "adl14_code": "at0018"
+    },
+    "id71": {
+        "text": "Item name",
+        "description": "Name of the item ordered.",
+        "comment": "Coding of the therapeutic item name with a terminology is preferred, where possible.",
+        "adl14_code": "at0070"
+    },
+    "id93": {
+        "text": "Body site",
+        "description": "Name of the body site where the item is intended to be used.",
+        "comment": "For example: 'left upper arm', 'left ankle'.\r\nCoding of the body site with a terminology is preferred, where possible.",
+        "adl14_code": "at0092"
+    },
+    "id94": {
+        "text": "Structured body site",
+        "description": "Structured description of the body site where the item is intended to be used.",
+        "adl14_code": "at0093"
+    },
+    "id108": {
+        "text": "Monitoring instruction",
+        "description": "Description about monitoring required for use of the item.",
+        "comment": "For example: In ordering a compression bandage, recommend monitoring distal skin status; or for an insulin pump to monitor skin around insertion.",
+        "adl14_code": "at0107"
+    },
+    "id144": {
+        "text": "Item details",
+        "description": "Structured details about the item.",
+        "comment": "For example: Size and/or model.",
+        "adl14_code": "at0143"
+    },
+    "id149": {
+        "text": "Therapeutic intent",
+        "description": "The therapeutic intent of the item.",
+        "comment": "For example: 'pain relief'. Coding of the therapeutic intent with a terminology is preferred, where possible. This data element allows multiple occurrences.",
+        "adl14_code": "at0148"
+    },
+    "id167": {
+        "text": "Additional details",
+        "description": "Additional structured details about the order not captured in other fields.",
+        "adl14_code": "at0166"
+    },
+    "id168": {
+        "text": "Comment",
+        "description": "Additional narrative about the order not captured in other fields.",
+        "adl14_code": "at0167"
+    }
+}

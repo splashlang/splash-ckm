@@ -1,0 +1,150 @@
+{
+    "id1": {
+        "text": "Détails du médicament",
+        "description": "Informations détaillées concernant un médicament ou un composant d'un médicament, notamment son dosage, sa forme et les détails relatifs à ses composants spécifiques.",
+        "adl14_code": "at0000"
+    },
+    "at1": {
+        "text": "Produit combiné",
+        "description": "Le médicament ou le composant d'un médicament se compose d’un certain nombre de produits distincts préemballés par le fabricant, par exemple Canesten Combi.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Date de péremption",
+        "description": "La date et/ou l'heure de péremption du médicament ou d'un composant de médicament, telles qu'indiquées par le fabricant ou la personne chargée de la préparation de la solution.",
+        "comment": "Toute autre forme de date de péremption, telle que la durée depuis la fabrication ou en fonction des conditions de stockage, peut être saisie à l’aide d’un archétype CLUSTER spécifique dans le champ « Détails de la substance » ou ajoutée dans la « Description ».\r\n Par exemple : « 23/05/2017 ».",
+        "adl14_code": "at0003"
+    },
+    "id72": {
+        "text": "Forme",
+        "description": "La formulation ou la présentation du médicament ou d'un composant de médicament.",
+        "comment": "Par exemple : « comprimé », « gélule », « crème », « solution pour perfusion » ou « poudre pour inhalation ». Dans la mesure du possible, il est préférable de coder la forme à l’aide d’une terminologie. Les catalogues de médicaments peuvent établir une distinction entre la forme d’administration « solution injectable » et la forme du produit « poudre pour solution injectable ». La forme enregistrée dépendra du contexte d’utilisation précis, mais la forme d’administration sera probablement utilisée dans la plupart des cas.",
+        "adl14_code": "at0071"
+    },
+    "at80": {
+        "text": "Thérapeutique",
+        "description": "Composant qui, seul ou en association avec un ou plusieurs autres ingrédients, est considéré comme permettant d’exercer l’action visée d’un médicament.",
+        "adl14_code": "at0080"
+    },
+    "at83": {
+        "text": "Adjuvant",
+        "description": "Composant dont la fonction principale est de modifier l'activité d'un principe actif. Un composant adjuvant peut lui-même être ou non thérapeutiquement actif.",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Excipient",
+        "description": "Composant inerte par rapport à l'action visée du médicament.",
+        "adl14_code": "at0084"
+    },
+    "id116": {
+        "text": "Dosage (concentration)",
+        "description": "Le dosage du médicament ou de d'un de composant de médicament, exprimé en concentration.",
+        "comment": "Cet élément est utilisé pour les médicaments liquides ou semi-solides, ou pour les médicaments destinés à être dilués dans un liquide avant leur administration. Par exemple : « 10 mg/ml », « 20 mg/g », « 5 % », « 10 000 SQ-U/ml ». Si le groupe « Concentration (présentation) » est utilisé, cet élément devient redondant.",
+        "adl14_code": "at0115"
+    },
+    "id128": {
+        "text": "Rôle",
+        "description": "Le rôle du médicament ou du composant de médicament au sein d’une préparation.",
+        "adl14_code": "at0127"
+    },
+    "id133": {
+        "text": "Nom",
+        "description": "Le nom du médicament ou du composant de médicament.",
+        "comment": "Par exemple : « Zinacef 750 mg en poudre » ou « céfuroxime ». Cet élément doit être codé si possible, en utilisant par exemple RxNorm, DM+D, la terminologie australienne des médicaments ou FEST. L’utilisation de cet élément varie en fonction du contexte. Cet élément peut être omis lorsque le nom du médicament est consigné dans l’archétype parent INSTRUCTION ou ACTION, et que cet archétype est à utiliser uniquement pour enregistrer que la forme doit être ou était « liquide ».",
+        "adl14_code": "at0132"
+    },
+    "id134": {
+        "text": "Description",
+        "description": "Description narrative du médicament ou d’un composant de médicament lorsqu’il n’est pas possible de le décrire de manière exhaustive à l’aide d’éléments structurés.",
+        "adl14_code": "at0133"
+    },
+    "id139": {
+        "text": "Constituant",
+        "description": "Informations détaillées sur un ingrédient ou un produit utilisé pour composer un conditionnement mixte, une préparation ou une perfusion.",
+        "comment": "Cet emplacement est destiné à être utilisé pour ajouter des détails sur les constituants du médicament ou d’un composant de médicament, à l’aide d’instances imbriquées de cet archétype. Cela n’est généralement pas nécessaire, sauf lorsqu’il s’agit de décrire un mélange.",
+        "adl14_code": "at0138"
+    },
+    "id140": {
+        "text": "Quantité",
+        "description": "La quantité de médicament ou de composant de médicament.",
+        "comment": "Par exemple : « 1 ml », « 1,5 mg », « 1 000 ml ».",
+        "adl14_code": "at0139"
+    },
+    "id142": {
+        "text": "Informations structurées",
+        "description": "Détails supplémentaires sur le médicament ou sur un composant de médicament.",
+        "comment": "Par exemple : des informations détaillées sur la classe de médicaments ou les voies d'administration prévues, ou encore des informations supplémentaires concernant la date de péremption.",
+        "adl14_code": "at0141"
+    },
+    "id143": {
+        "text": "Catégorie",
+        "description": "La catégorie du médicament ou du composant de médicament, en ce qui concerne sa fabrication ou sa préparation, ainsi que le nombre d'ingrédients.",
+        "comment": "Par exemple : « Paracétamol/codéine » est un produit à plusieurs ingrédients, tandis que « Morphine 60 mg + Halopéridol 2 mg + Midazolam 5 mg » est un mélange ad hoc, dont la composition est entièrement précisée dans la prescription.",
+        "adl14_code": "at0142"
+    },
+    "at143": {
+        "text": "Mélange ad hoc",
+        "description": "Le médicament ou le composant de médicament est constitué d’un mélange d’ingrédients spécifiés dans la prescription. Ceux-ci sont généralement préparés par le personnel de la pharmacie ou du service afin d’être adaptés à chaque patient.",
+        "adl14_code": "at0143"
+    },
+    "at144": {
+        "text": "Produit à plusieurs ingrédients",
+        "description": "Le médicament ou le composant de médicament se compose d’un certain nombre de principes actifs qui sont pré-associés par le fabricant sous une forme unique, telle qu’un comprimé, une crème ou une poudre, par exemple le paracétamol/codéine.",
+        "adl14_code": "at0144"
+    },
+    "at145": {
+        "text": "Produit à ingrédient unique",
+        "description": "Le médicament ou le composant de médicament est un produit manufacturé contenant un seul principe actif.",
+        "adl14_code": "at0145"
+    },
+    "at146": {
+        "text": "Ingrédient",
+        "description": "Le médicament ou le composant de médicament est un ingrédient individuel de ce médicament. Ce terme est utilisé lorsque l’archétype est imbriqué dans une instance parente de lui-même, afin de décrire les ingrédients individuels d’un médicament.",
+        "adl14_code": "at0146"
+    },
+    "id149": {
+        "text": "Autre dosage",
+        "description": "Une représentation équivalente de la quantité du médicament ou du composant de médicament.",
+        "comment": "Par exemple : pour un médicament dont le dosage est de « 5 mg/ml » et dont la quantité est de « 1 ml », la valeur enregistrée dans cet élément de données serait « 5 mg ».",
+        "adl14_code": "at0148"
+    },
+    "id151": {
+        "text": "Numéro de lot",
+        "description": "Identifiant attribué au lot de fabrication par le fabricant au cours du processus de fabrication.",
+        "adl14_code": "at0150"
+    },
+    "id152": {
+        "text": "Fabricant",
+        "description": "Le fabricant du médicament ou du composant de médicament.",
+        "comment": "Par exemple : « Abbott ».",
+        "adl14_code": "at0151"
+    },
+    "id153": {
+        "text": "Dosage (présentation)",
+        "description": "La concentration du médicament ou de du composant de médicament, exprimée sous forme de rapport.",
+        "comment": "Dans certains cas, comme pour les médicaments liquides ou semi-solides, le dénominateur du rapport de dosage est une grandeur physique, par exemple 2 mg/5 ml. Dans certains de ces cas, le dénominateur reflète également le volume réel du composant : 5 ml dans l’exemple précédent. Dans ce cas, le « dosage (concentration) » serait de 0,4 mg/ml. Dans d’autres cas, lorsque la concentration comporte un dénominateur qui n’est pas une grandeur physique, par exemple 4 mg/comprimé, le dénominateur est exprimé sous la forme d’une valeur unitaire « 1 » avec l’unité « comprimé ». Ce choix a été fait afin de s’aligner sur l’approche adoptée par la norme ISO IDMP pour les catalogues de médicaments. Si l’élément « Concentration » est utilisé, ce groupe d’éléments devient redondant.",
+        "adl14_code": "at0152"
+    },
+    "id154": {
+        "text": "Numérateur de la concentration",
+        "description": "Le numérateur de la fraction indiquant la concentration.",
+        "comment": "Par exemple : pour une concentration de « 300 µg/0,3 ml », le numérateur de la concentration est « 300 µg ». Pour une concentration de « 100 mg/comprimé », la valeur du numérateur de la concentration est « 100 mg ».",
+        "adl14_code": "at0153"
+    },
+    "id158": {
+        "text": "Dénominateur de la concentration",
+        "description": "Le dénominateur de la fraction de concentration.",
+        "comment": "Par exemple : pour un dosage de « 300 µg/0,3 ml », la valeur du dénominateur du dosage est « 0,3 ml ». Pour un dosage de « 100 mg/comprimé », la valeur du dénominateur du dosage est « 1 comprimé ».",
+        "adl14_code": "at0157"
+    },
+    "ac9000": {
+        "text": "Catégorie (synthesised)",
+        "description": "La catégorie du médicament ou du composant de médicament, en ce qui concerne sa fabrication ou sa préparation, ainsi que le nombre d'ingrédients. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Rôle (synthesised)",
+        "description": "Le rôle du médicament ou du composant de médicament au sein d’une préparation. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

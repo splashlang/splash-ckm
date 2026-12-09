@@ -1,0 +1,85 @@
+{
+    "id1": {
+        "text": "Physical activity summary",
+        "description": "A summary of the typical level of physical activity undertaken by the individual.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Physical activity level (PAL) status",
+        "description": "The category of the typical, or usual, physical activity level of an individual.",
+        "comment": "Coding with a terminology is desirable, where possible.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Description",
+        "description": "A narrative description about the individual's typical level of physical activity.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Barrier",
+        "description": "Identified factor that prevents the individual to become more physically active.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Enabler",
+        "description": "Identified factor that may support the individual to become more physically active.",
+        "comment": "For example: lives close to a swimming pool; or previously an elite athlete.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Typical vigorous exercise",
+        "description": "Typical number of minutes of vigorous exercise.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Typical moderate exercise",
+        "description": "Typical number of minutes of moderate exercise.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Extremely inactive",
+        "description": "The individual is extremely inactive, for example a bedridden patient.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Sedentary",
+        "description": "The individual spends most of their time sitting, for example an office worker getting little or no exercise.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Moderately active",
+        "description": "The individual is moerately active, for example a construction worker or a person running one hour daily.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Vigorously active",
+        "description": "The individual is very active, for example a manual labourer or a person swimming two hours daily.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Extremely active",
+        "description": "The individual is extremely active, for example a competitive cyclist.",
+        "adl14_code": "at0013"
+    },
+    "id16": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Last updated",
+        "description": "The date when the physical activity summary was last updated.",
+        "adl14_code": "at0016"
+    },
+    "ac9000": {
+        "text": "Physical activity level (PAL) status (synthesised)",
+        "description": "The category of the typical, or usual, physical activity level of an individual. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "Frequency",
+        "description": "Frequency",
+        "adl14_code": "at9001"
+    }
+}

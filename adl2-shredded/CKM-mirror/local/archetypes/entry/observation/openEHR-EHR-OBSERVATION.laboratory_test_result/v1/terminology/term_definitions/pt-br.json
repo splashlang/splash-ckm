@@ -1,0 +1,215 @@
+{
+    "id1": {
+        "text": "Resultado de exame de laboratório",
+        "description": "O resultado, incluindo achados e a interpretação do laboratório, de uma investigação realizada em amostras coletadas de um indivíduo ou relacionadas a esse indivíduo.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "*Test name(en)",
+        "description": "*Name of the laboratory investigation performed on the specimen(s).(en)",
+        "comment": "*A test result may be for a single analyte, or a group of items, including panel tests. It is strongly recommended that 'Test name' be coded with a terminology, for example LOINC or SNOMED CT. For example: 'Glucose', 'Urea and Electrolytes', 'Swab', 'Cortisol (am)', 'Potassium in perspiration' or 'Melanoma histopathology'. The name may sometimes include specimen type and patient state, for example 'Fasting blood glucose' or include other information, as 'Potassium (PNA blood gas)'.(en)",
+        "adl14_code": "at0005"
+    },
+    "id18": {
+        "text": "*Receiving laboratory(en)",
+        "description": "*Details of the laboratory which received the request and has overall responsibility to manage reporting of the test, even if other labs perform specific aspects.(en)",
+        "comment": "*This slot is intended to carry details of the laboratory which received the request and has overall responsibility to manage reporting of the test, even if other labs perform specific aspects.\r\n\r\nThe receiving laboratory may either perform the test or refer it to another laboratory. Where a different laboratory is responsible for performing the testing on specific analytes, it would be expected that these details would be carried in the 'Analyte result detail' SLOT within the CLUSTER.laboratory_test_analyte archetype.\r\n\r\n(en)",
+        "adl14_code": "at0017"
+    },
+    "id36": {
+        "text": "*Distribution list(en)",
+        "description": "*Details of additional clinicians or organisations who require a copy of the test result.(en)",
+        "comment": "*The 'Distribution list' is for information-only, and that the primary recipient of the report is the person intended to act on the information.(en)",
+        "adl14_code": "at0035"
+    },
+    "at37": {
+        "text": "*Partial(en)",
+        "description": "*This is a partial (e.g. initial, interim or preliminary) Test Result: data in the Test Result may be incomplete or unverified.(en)",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "*Final(en)",
+        "description": "*The Test result is complete and verified by an authorised person.(en)",
+        "adl14_code": "at0038"
+    },
+    "at40": {
+        "text": "*Amended(en)",
+        "description": "*The result has been modified subsequent to being Final, and is complete and verified by the responsible pathologist, and result data has been changed.(en)",
+        "adl14_code": "at0040"
+    },
+    "id58": {
+        "text": "*Conclusion(en)",
+        "description": "*Narrative description of the key findings.(en)",
+        "comment": "*For example: 'Pattern suggests significant renal impairment'. The content of the conclusion will vary, depending on the investigation performed. This conclusion should be aligned with the coded 'Test diagnosis'.(en)",
+        "adl14_code": "at0057"
+    },
+    "id63": {
+        "text": "*Requester order identifier(en)",
+        "description": "*The local identifier assigned by the requesting clinical system.(en)",
+        "comment": "*Equivalent to the HL7 Placer Order Identifier.(en)",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "*Receiver order identifier(en)",
+        "description": "*The local identifier assigned to the test order by the order filler, usually by the Laboratory Information System (LIS).(en)",
+        "comment": "*Assigning an identifier to a request by the Laboratory lnformation System (LIS) enables tracking progress of the request and enables linking results to requests. It also provides a reference to assist with enquiries and it is usually equivalent to the HL7 Filler Order Identifier.(en)",
+        "adl14_code": "at0063"
+    },
+    "id66": {
+        "text": "*Specimen detail(en)",
+        "description": "*Details about the physical substance that has been analysed.(en)",
+        "comment": "*If the specimen type is sufficiently specified with a code in the Test name, then this additional data is not required. Linking results to specific specimens may be recorded using 'Specimen identifier' elements in both the CLUSTER.specimen and the various results CLUSTER archetypes.(en)",
+        "adl14_code": "at0065"
+    },
+    "id69": {
+        "text": "*Laboratory internal identifier(en)",
+        "description": "*A local identifier assigned by the receiving Laboratory Information System (LIS) to track the test process.(en)",
+        "comment": "*This identifier is an internal tracking number assigned by the LIS, and it not intended to be the name of the test.(en)",
+        "adl14_code": "at0068"
+    },
+    "id74": {
+        "text": "*Overall test status(en)",
+        "description": "*The status of the laboratory test result as a whole.(en)",
+        "comment": "*The values have been specifically chosen to match those in the HL7 FHIR Diagnostic report, historically derived from HL7v2 practice. Other local codes/terms can be used via the Text 'choice'.\r\n\r\nThis element is multiple occurrence to cater for the use cases where statuses for different aspects of the result have been split into several elements.(en)",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "*Cancelled(en)",
+        "description": "*The result is unavailable because the test was not started or not completed (also sometimes called 'aborted').(en)",
+        "adl14_code": "at0074"
+    },
+    "id76": {
+        "text": "*Overall test status timestamp(en)",
+        "description": "*The date and/or time that ‘Overall test status’ was issued.(en)",
+        "adl14_code": "at0075"
+    },
+    "id78": {
+        "text": "*Diagnostic service category(en)",
+        "description": "*The diagnostic service or discipline that is responsible for the laboratory test result.(en)",
+        "comment": "*This is intended to be a general categorisation and not to capture the organisational name of the laboratory. For example: anatomical pathology, immunology and transfusion medicine, medical microbiology, clinical pharmacology, medical genetics, medical biochemistry. Alternatively more granular sub categories or sub disciplines, such as endocrinology, haematology, and allergology services, may be used. This may assist clinicians in filtering between categories of results. Coding with a terminology is desirable, where possible.(en)",
+        "adl14_code": "at0077"
+    },
+    "id91": {
+        "text": "*Requester(en)",
+        "description": "*Details of the clinician or organisation requesting the laboratory test result.(en)",
+        "adl14_code": "at0090"
+    },
+    "id95": {
+        "text": "*Test request details(en)",
+        "description": "*Details about the test request.(en)",
+        "comment": "*In most situations there is one test request and a single corresponding test result, however this repeating cluster allows for the situation where there may be multiple test requests reported using a single test result.\r\n\r\nAs an example: 'a clinician asks for blood glucose in one request and Urea/electrolytes in a second request, but the lab analyser does both and the lab wishes to report these together'.(en)",
+        "adl14_code": "at0094"
+    },
+    "id98": {
+        "text": "*Test result(en)",
+        "description": "*Results of the test performed on the specimen(s).(en)",
+        "comment": "*This SLOT may carry an individual analyte, a group, panel or battery of multiple analytes, or a more complex and specific structure.(en)",
+        "adl14_code": "at0097"
+    },
+    "id99": {
+        "text": "*Test diagnosis(en)",
+        "description": "*Single word, phrase or brief description that represents the clinical meaning and significance of the laboratory test result.(en)",
+        "comment": "*For example: 'Severe hepatic impairment', 'Salmonella contamination'. Coding of the diagnosis with a terminology is strongly recommended, where possible. This diagnosis should be aligned with the narrative in the 'Conclusion'.(en)",
+        "adl14_code": "at0098"
+    },
+    "id101": {
+        "text": "*Clinical information provided(en)",
+        "description": "*Description of clinical information available at the time of interpretation of results.(en)",
+        "comment": "*This data element may include a link to the original clinical information provided in the test request.(en)",
+        "adl14_code": "at0100"
+    },
+    "id102": {
+        "text": "*Comment(en)",
+        "description": "*Additional narrative about the test result not captured in other fields.(en)",
+        "adl14_code": "at0101"
+    },
+    "id107": {
+        "text": "*Original test requested name(en)",
+        "description": "*Name of the original laboratory test requested.(en)",
+        "comment": "*This data element is to be used when the test requested differs from the test actually performed by the laboratory.(en)",
+        "adl14_code": "at0106"
+    },
+    "at107": {
+        "text": "*Registered(en)",
+        "description": "*The existence of the test is registered in the Laboratory Information System, but there is nothing yet available.(en)",
+        "adl14_code": "at0107"
+    },
+    "id111": {
+        "text": "*Testing details(en)",
+        "description": "*Structured details about the method of analysis, device or interpretation used.(en)",
+        "comment": "*For example: 'details of ELISA/nephelometry'.(en)",
+        "adl14_code": "at0110"
+    },
+    "id112": {
+        "text": "*Point-of-care test(en)",
+        "description": "*This indicates whether the test was performed directly at Point-of-Care (POCT) as opposed to a formal result from a laboratory or other service delivery organisation.(en)",
+        "comment": "*True if the test was performed directly at Point-of-Care (POCT).(en)",
+        "adl14_code": "at0111"
+    },
+    "id114": {
+        "text": "*Confounding factors(en)",
+        "description": "*Issues or circumstances that impact on the accurate interpretation of the measurement or test result.(en)",
+        "comment": "*'Confounding factors' should be reserved for uncontrolled/unplanned issues of patient state/physiology that might affect interpretation, for example 'recent exercise' or 'recent tobacco smoking'.\r\n\r\nKnown or required preconditions, such as 'fasting' should be carried in the 'Sampling conditions' element within the CLUSTER.specimen archetype . In some cases preconditions are captured as part of the test name, for example 'Fasting blood glucose'.\r\n\r\nKnown issues with specimen collection or handling, such as 'prolonged use of tourniquet' or 'sample haemolysed', should be carried in the 'Specimen quality' elements within CLUSTER.specimen archetype.\r\n\r\nCoding with a terminology is desirable, where possible.(en)",
+        "adl14_code": "at0113"
+    },
+    "id115": {
+        "text": "*Structured confounding factors(en)",
+        "description": "*Details of issues or circumstances that impact on the accurate interpretation of the measurement or test result.(en)",
+        "comment": "*For example: Last Normal Menstrual Period (LNMP).(en)",
+        "adl14_code": "at0114"
+    },
+    "at115": {
+        "text": "*Corrected(en)",
+        "description": "*The result has been modified subsequent to being Final, and is complete and verified by the responsible pathologist. This is a sub-category of 'Amended'.(en)",
+        "adl14_code": "at0115"
+    },
+    "at116": {
+        "text": "*Entered in error(en)",
+        "description": "*The Test Result has been withdrawn following previous Final release.(en)",
+        "adl14_code": "at0116"
+    },
+    "id118": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms.(en)",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)",
+        "adl14_code": "at0117"
+    },
+    "id119": {
+        "text": "*Multimedia representation(en)",
+        "description": "*Digital image, video or diagram representing the test result.(en)",
+        "comment": "*Multiple formats are allowed but they should represent equivalent clinical content.(en)",
+        "adl14_code": "at0118"
+    },
+    "at119": {
+        "text": "*Appended(en)",
+        "description": "*Subsequent to being final, the report has been modified by adding new content. The existing content is unchanged. This is a sub-category of 'Amended'.(en)",
+        "adl14_code": "at0119"
+    },
+    "at120": {
+        "text": "*Preliminary(en)",
+        "description": "*Verified early results are available, but not all results are final. This is a sub-category of 'Partial'.(en)",
+        "adl14_code": "at0120"
+    },
+    "id122": {
+        "text": "*Test method(en)",
+        "description": "*Description about the method used to perform the test.(en)",
+        "comment": "*Coding with a terminology is desirable, where possible.(en)",
+        "adl14_code": "at0121"
+    },
+    "id123": {
+        "text": "*Structured test diagnosis(en)",
+        "description": "*A structured or complex diagnosis for the laboratory test.(en)",
+        "comment": "*For example: Anatomical pathology diagnoses consisting of several different axes such as morphology, etiology and function.(en)",
+        "adl14_code": "at0122"
+    },
+    "ac9000": {
+        "text": "*Overall test status(en) (synthesised)",
+        "description": "*The status of the laboratory test result as a whole.(en) (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

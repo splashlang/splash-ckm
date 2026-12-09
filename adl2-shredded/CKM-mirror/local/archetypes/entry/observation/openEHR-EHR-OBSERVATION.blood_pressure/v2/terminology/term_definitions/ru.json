@@ -1,0 +1,341 @@
+{
+    "id1": {
+        "text": "АД",
+        "description": "Локальное измерение артериального давления, которое является суррогатом артериального давления в системном кровотоке. Как правило, термин относится к давления плечевой артерии на предплечье.\r\n",
+        "comment": "*Most commonly, use of the term 'blood pressure' refers to measurement of brachial artery pressure in the upper arm.(en)",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "*History(en)",
+        "description": "*History Structural node.(en)",
+        "adl14_code": "at0001"
+    },
+    "id5": {
+        "text": "Систолическое",
+        "description": "Пик системного артериального давления - измеряется в систолиу или в фазу сокращения сердца",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Диастолическое",
+        "description": "Минимальное системное артериальное давление - измеряется в диастолу или в фазу релаксации сердца.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Поза",
+        "description": "Поза пациента во время измерения давления.",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "*Tree(en)",
+        "description": "*List structure.(en)",
+        "adl14_code": "at0011"
+    },
+    "id14": {
+        "text": "Размер манжеты(ru)",
+        "description": "Размер манжеты для измерения кровяного давления.",
+        "comment": "*Perloff D, Grim C, Flack J, Frohlich ED, Hill M, McDonald M, Morgenstern BZ. Human blood pressure determination by sphygmomanometry. Circulation 1993;88;2460-2470. (en)",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "*Location of measurement(en)",
+        "description": "*Simple body site where blood pressure was measured.(en)",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Взрослая для бедра",
+        "description": "Манжеты для бедра  взрослого- пузырь приблизительно 20см х 42см.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Взрослая большая",
+        "description": "Манжета для руки взрослого, увеличенного объёма -  пузырь приблизительно 16cm x 38cm.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Взрослая",
+        "description": "Манжета стандартная для взрослого - пузырь приблизительно 13 х 30cm.",
+        "adl14_code": "at0017"
+    },
+    "at25": {
+        "text": "Правая рука",
+        "description": "Правая рука пациента.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Левая рука",
+        "description": "Левая рука пациента.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Правое бедро",
+        "description": "Правое бедро пациента.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Левое бедро",
+        "description": "Левое бедро пациента.",
+        "adl14_code": "at0028"
+    },
+    "id34": {
+        "text": "*Comment(en)",
+        "description": "*Additional narrative about the measurement, not captured in other fields.(en)",
+        "adl14_code": "at0033"
+    },
+    "at1000": {
+        "text": "Стоя",
+        "description": "Пациент стоит во время измерения АД.",
+        "adl14_code": "at1000"
+    },
+    "at1001": {
+        "text": "Сидя",
+        "description": "Пациент сидит во время измерения АД (на стуле, кровати или кресле).",
+        "adl14_code": "at1001"
+    },
+    "at1002": {
+        "text": "Реклинация",
+        "description": "Пациент лежит в вынужденной неизменной позе (на реклинации)во время измерения АД.",
+        "adl14_code": "at1002"
+    },
+    "at1003": {
+        "text": "Лёжа",
+        "description": "Пациент лежит во время измерения АД.",
+        "adl14_code": "at1003"
+    },
+    "id1005": {
+        "text": "*Tilt(en)",
+        "description": "*The craniocaudal tilt of the surface on which the person is lying at the time of measurement.(en)",
+        "comment": "*PLEASE NOTE: '°' is a valid UCUM unit. Please use 'deg' as the correct unit.(en)",
+        "adl14_code": "at1005"
+    },
+    "id1006": {
+        "text": "Среднего артериального давления крови",
+        "description": "Среднее артериальное давление на всём протяжении цикла сокращения и релаксации сердца.",
+        "adl14_code": "at1006"
+    },
+    "id1007": {
+        "text": "Пульсовое давление",
+        "description": "Разница между систолическим и диастолическим давлением.",
+        "adl14_code": "at1007"
+    },
+    "at1008": {
+        "text": "Взрослая малая",
+        "description": "Манжета взрослая малая - пузырь приблизительно 10 x 24cm.",
+        "adl14_code": "at1008"
+    },
+    "at1009": {
+        "text": "Педиатрическая(детская)",
+        "description": "Манжета для детей или взрослых с тонкой рукой - пузырь примерно 8см x 21cm.",
+        "adl14_code": "at1009"
+    },
+    "id1010": {
+        "text": "Диастолическая конечная точка",
+        "description": "Запись звука Короткова который используют для определения диастолического давления с помощью метода аускультации.",
+        "adl14_code": "at1010"
+    },
+    "at1011": {
+        "text": "Фаза 4",
+        "description": "Четвёртый звук Короткова, определяющийся как резкое приглушение звуков.",
+        "adl14_code": "at1011"
+    },
+    "at1012": {
+        "text": "Фаза 5",
+        "description": "Пятый звук Короткова определяется отсутствием звуков, так как давление в манжете падает ниже диастолического артериального давления.",
+        "adl14_code": "at1012"
+    },
+    "at1014": {
+        "text": "Лёжа с наклоном влево",
+        "description": "Лёжа на плоской поверхности с боковым наклоном, как правило, под углом по направлению с левой стороны. Обычно требуется в последнем триместре беременности, чтобы облегчить сдавление нижней полой вены.",
+        "adl14_code": "at1014"
+    },
+    "at1018": {
+        "text": "Для младенцев",
+        "description": "Манжета для младенцев - пузырь приблизительно 5см x 15cm.",
+        "adl14_code": "at1018"
+    },
+    "at1019": {
+        "text": "Для новорожденных",
+        "description": "Манжета для новорожденных, используется в соответствии с весом новорожденного.",
+        "adl14_code": "at1019"
+    },
+    "at1020": {
+        "text": "Правое запястье",
+        "description": "Правое запястье пациента.",
+        "adl14_code": "at1020"
+    },
+    "at1021": {
+        "text": "Левое запястье",
+        "description": "Левое запястье пациента.",
+        "adl14_code": "at1021"
+    },
+    "id1025": {
+        "text": "Устройство",
+        "description": "Информация о сфигмоманометре или другом устройстве, используемом для измерения АД.",
+        "adl14_code": "at1025"
+    },
+    "at1026": {
+        "text": "Правая лодыжка",
+        "description": "Правая лодыжка пациента.",
+        "adl14_code": "at1026"
+    },
+    "id1030": {
+        "text": "Нагрузка",
+        "description": "Подробная информация о физической деятельности, осуществляемой во время измерения АД.",
+        "adl14_code": "at1030"
+    },
+    "at1031": {
+        "text": "Левая лодыжка",
+        "description": "Левая лодыжка пациента",
+        "adl14_code": "at1031"
+    },
+    "at1032": {
+        "text": "*Finger(en)",
+        "description": "*A finger of the individual.(en)",
+        "adl14_code": "at1032"
+    },
+    "id1035": {
+        "text": "Метод",
+        "description": "Метод измерения кровяного давления.",
+        "adl14_code": "at1035"
+    },
+    "at1036": {
+        "text": "Аускультация",
+        "description": "Неинвазивный метод измерения АД с использованием стетоскопа и звуков Короткова.",
+        "adl14_code": "at1036"
+    },
+    "at1037": {
+        "text": "Пальпация",
+        "description": "Неинвазивный метод измерения АД с использованием пальпации (обычно плечевой или лучевой артерии).",
+        "adl14_code": "at1037"
+    },
+    "id1038": {
+        "text": "Формула среднего артериального давления",
+        "description": "Формула, используемая для вычисления СрАД (если требуется записывать).",
+        "adl14_code": "at1038"
+    },
+    "at1039": {
+        "text": "Автоматический тонометр",
+        "description": "Неинвазивный метод измерения АД с помощью автоматического тонометра.",
+        "adl14_code": "at1039"
+    },
+    "at1040": {
+        "text": "Инвазивный",
+        "description": "Инвазивный метод измерения АД, с помещением датчика внутри кровеносного сосуда.",
+        "adl14_code": "at1040"
+    },
+    "id1042": {
+        "text": "Среднее за 24 часа",
+        "description": "Оценка среднего АД за период в 24 часа.",
+        "adl14_code": "at1042"
+    },
+    "id1043": {
+        "text": "Стадия сна(ru)",
+        "description": "Стадия сна - для интерпретации записи амбулаторного измерения АД в течение 42 часов.",
+        "adl14_code": "at1043"
+    },
+    "at1044": {
+        "text": "Пробуждение и подъём",
+        "description": "Пациент полностью в сознании.",
+        "adl14_code": "at1044"
+    },
+    "at1045": {
+        "text": "Сон",
+        "description": "Пациент находится в состоянии естественного покоя, тело расслаблено.",
+        "adl14_code": "at1045"
+    },
+    "at1051": {
+        "text": "*Toe(en)",
+        "description": "*A toe of the individual.(en)",
+        "adl14_code": "at1051"
+    },
+    "id1052": {
+        "text": "Стохастические факторы(ru)",
+        "description": "Комментарий и записи других случайных факторов, которые могут способствовать измерению артериального давления. Например,\"боязнь белого халата\" или боль и жар, изменения атмосферного давления т.д.",
+        "adl14_code": "at1052"
+    },
+    "at1053": {
+        "text": "*Intra-arterial(en)",
+        "description": "*Invasive measurement via transducer access line within an artery.(en)",
+        "adl14_code": "at1053"
+    },
+    "id1054": {
+        "text": "*Systolic pressure formula(en)",
+        "description": "*Formula used to calculate the systolic pressure from from mean arterial pressure (if recorded in data).(en)",
+        "adl14_code": "at1054"
+    },
+    "id1055": {
+        "text": "*Diastolic pressure formula(en)",
+        "description": "*Formula used to calculate the diastolic pressure from mean arterial pressure (if recorded in data).(en)",
+        "adl14_code": "at1055"
+    },
+    "id1057": {
+        "text": "*Structured measurement location(en)",
+        "description": "*Structured anatomical location of where the measurement was taken.(en)",
+        "adl14_code": "at1057"
+    },
+    "id1058": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local context or to align with other reference models/formalisms.(en)",
+        "comment": "*For example: Local hospital departmental infomation or additional metadata to align with FHIR or CIMI equivalents.(en)",
+        "adl14_code": "at1058"
+    },
+    "id1059": {
+        "text": "*Clinical interpretation(en)",
+        "description": "*Single word, phrase or brief description that represents the clinical meaning and significance of the blood pressure measurement.(en)",
+        "adl14_code": "at1059"
+    },
+    "at1056": {
+        "text": "*Dorsum of foot(en)",
+        "description": "*The individual's dorsum of the foot.(en)",
+        "adl14_code": "at1056"
+    },
+    "at9000": {
+        "text": "* Pressure (en)",
+        "description": "* Pressure (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Поза (synthesised)",
+        "description": "Поза пациента во время измерения давления. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Стадия сна(ru) (synthesised)",
+        "description": "Стадия сна - для интерпретации записи амбулаторного измерения АД в течение 42 часов. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "at9003": {
+        "text": "* Angle, plane (en)",
+        "description": "* Angle, plane (en)",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "* mean (en)",
+        "description": "* mean (en)",
+        "adl14_code": "at9004"
+    },
+    "ac9005": {
+        "text": "Размер манжеты(ru) (synthesised)",
+        "description": "Размер манжеты для измерения кровяного давления. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "*Location of measurement(en) (synthesised)",
+        "description": "*Simple body site where blood pressure was measured.(en) (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "ac9007": {
+        "text": "Метод (synthesised)",
+        "description": "Метод измерения кровяного давления. (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "Диастолическая конечная точка (synthesised)",
+        "description": "Запись звука Короткова который используют для определения диастолического давления с помощью метода аускультации. (synthesised)",
+        "adl14_code": "ac9008"
+    }
+}

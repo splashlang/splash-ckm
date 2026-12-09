@@ -1,0 +1,405 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=52fa2b9c-ed55-4821-a300-1150fb382c05; build_uid=820ff293-1e51-478b-9694-a8fb43480cfe)
+	openEHR-EHR-COMPOSITION.t_vital_signs.v1.0.0
+
+specialize
+	openEHR-EHR-COMPOSITION.encounter.v1.0.12
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"unmanaged">
+	original_author = <
+		["name"] = <"????">
+		["date"] = <"2021-03-07">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template 74b50979-ab22-4351-bfdc-cc5191ea0ac5 (Vital signs)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"A simple template containing only the most commonly used main data elements of Body temperature, Blood pressure, Body mass index, Height/Length, Body weight, Pulse/Heart beat, Respiration, and Pulse oximetry. Non-metric unit alternatives have been constrained out.">
+			use = <"See purpose">
+		>
+	>
+
+definition
+	COMPOSITION[at0000.1] matches {
+		content matches {
+			use_archetype OBSERVATION[at0.9000, openEHR-EHR-OBSERVATION.t_vital_signs-body_temperature.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9001, openEHR-EHR-OBSERVATION.t_vital_signs-blood_pressure.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9002, openEHR-EHR-OBSERVATION.t_vital_signs-body_mass_index.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9003, openEHR-EHR-OBSERVATION.t_vital_signs-height.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9004, openEHR-EHR-OBSERVATION.t_vital_signs-body_weight.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9005, openEHR-EHR-OBSERVATION.t_vital_signs-pulse.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9006, openEHR-EHR-OBSERVATION.t_vital_signs-respiration.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9007, openEHR-EHR-OBSERVATION.t_vital_signs-pulse_oximetry.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Vital signs">
+				description = <"Interaction, contact or care event between a subject of care and healthcare provider(s).">
+			>
+			["at0.9000"] = <
+				text = <"Body temperature">
+				description = <"Body temperature">
+			>
+			["at0.9001"] = <
+				text = <"Blood pressure">
+				description = <"Blood pressure">
+			>
+			["at0.9002"] = <
+				text = <"Body Mass Index (BMI)">
+				description = <"Body Mass Index (BMI)">
+			>
+			["at0.9003"] = <
+				text = <"Height/Length">
+				description = <"Height/Length">
+			>
+			["at0.9004"] = <
+				text = <"Body weight">
+				description = <"Body weight">
+			>
+			["at0.9005"] = <
+				text = <"Pulse/Heart beat">
+				description = <"Pulse/Heart beat">
+			>
+			["at0.9006"] = <
+				text = <"Respiration">
+				description = <"Respiration">
+			>
+			["at0.9007"] = <
+				text = <"Pulse oximetry">
+				description = <"Pulse oximetry">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_vital_signs-body_temperature.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.body_temperature.v2.1.11
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0002]/events[at0003]/data[at0001]/items matches {
+			ELEMENT[at0063] occurrences matches {0} 
+		}
+		/data[at0002]/events[at0003]/state[at0029]/items matches {
+			ELEMENT[at0030] occurrences matches {0} 
+			ELEMENT[at0041] occurrences matches {0} 
+			ELEMENT[at0065] occurrences matches {0} 
+			ELEMENT[at0066] occurrences matches {0} 
+		}
+		/protocol[at0020]/items matches {
+			ELEMENT[at0021] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Body temperature">
+				description = <"A measurement of the body temperature, which is a surrogate for the core body temperature of the individual.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_vital_signs-blood_pressure.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0006]/data[at0003]/items matches {
+			ELEMENT[at1006] occurrences matches {0} 
+			ELEMENT[at1007] occurrences matches {0} 
+			ELEMENT[at1059] occurrences matches {0} 
+			ELEMENT[at0033] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0006]/state[at0007]/items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at1052] occurrences matches {0} 
+			ELEMENT[at1043] occurrences matches {0} 
+			ELEMENT[at1005] occurrences matches {0} 
+		}
+		/data[at0001]/events matches {
+			INTERVAL_EVENT[at1042] occurrences matches {0} 
+		}
+		/protocol[at0011]/items matches {
+			ELEMENT[at0013] occurrences matches {0} 
+			ELEMENT[at0014] occurrences matches {0} 
+			ELEMENT[at1035] occurrences matches {0} 
+			ELEMENT[at1038] occurrences matches {0} 
+			ELEMENT[at1054] occurrences matches {0} 
+			ELEMENT[at1055] occurrences matches {0} 
+			ELEMENT[at1010] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Blood pressure">
+				description = <"The local measurement of arterial blood pressure which is a surrogate for arterial pressure in the systemic circulation.">
+			>
+			["at9021.1"] = <
+				text = <"blood pressure">
+				description = <"blood pressure">
+			>
+			["at9022.1"] = <
+				text = <"state structure">
+				description = <"state structure">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_vital_signs-body_mass_index.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.body_mass_index.v2.1.0
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0013] occurrences matches {0} 
+			ELEMENT[at0012] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0014]/items matches {
+			ELEMENT[at0011] occurrences matches {0} 
+		}
+		/protocol[at0005]/items matches {
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0010] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Body Mass Index (BMI)">
+				description = <"Calculated measurement which compares a person's weight and height.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_vital_signs-height.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.height.v2.1.1
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0018] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0013]/items matches {
+			ELEMENT[at0014] occurrences matches {0} 
+			ELEMENT[at0019] occurrences matches {0} 
+		}
+		/data[at0001]/events matches {
+			POINT_EVENT[at0021] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Height/Length">
+				description = <"Height, or body length, is measured from crown of head to sole of foot.">
+			>
+			["at9006.1"] = <
+				text = <"Simple">
+				description = <"Simple">
+			>
+			["at9007.1"] = <
+				text = <"Tree">
+				description = <"Tree">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_vital_signs-body_weight.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.body_weight.v2.1.12
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0002]/events[at0003]/data[at0001]/items[at0004]/value matches {
+			DV_QUANTITY[at9002] matches {
+				[magnitude, units] matches {
+					[{|0.0..1000000.0|}, {"g"}],
+					[{|0.0..1000.0|}, {"kg"}]
+				}
+			}
+		}
+		/data[at0002]/events[at0003]/data[at0001]/items matches {
+			ELEMENT[at0024] occurrences matches {0} 
+		}
+		/data[at0002]/events[at0003]/state[at0008]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+		}
+		/data[at0002]/events matches {
+			POINT_EVENT[at0026] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Body weight">
+				description = <"Measurement of the body weight of an individual.">
+			>
+			["at9006.1"] = <
+				text = <"Simple">
+				description = <"Simple">
+			>
+			["at9007.1"] = <
+				text = <"state structure">
+				description = <"state structure">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_vital_signs-pulse.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.pulse.v2.0.9
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0002]/events[at0003]/data[at0001]/items matches {
+			ELEMENT[at1005] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at1055] occurrences matches {0} 
+			ELEMENT[at1030] occurrences matches {0} 
+			ELEMENT[at1022] occurrences matches {0} 
+			ELEMENT[at1023] occurrences matches {0} 
+			ELEMENT[at1059] occurrences matches {0} 
+		}
+		/data[at0002]/events[at0003]/state[at0012]/items matches {
+			ELEMENT[at0013] occurrences matches {0} 
+			ELEMENT[at1018] occurrences matches {0} 
+		}
+		/data[at0002]/events matches {
+			INTERVAL_EVENT[at1036] occurrences matches {0} 
+		}
+		/protocol[at0010]/items matches {
+			ELEMENT[at1019] occurrences matches {0} 
+			ELEMENT[at1037] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Pulse/Heart beat">
+				description = <"The rate and associated attributes for a pulse or heart beat.">
+			>
+			["at9021.1"] = <
+				text = <"structure">
+				description = <"structure">
+			>
+			["at9022.1"] = <
+				text = <"List">
+				description = <"List">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_vital_signs-respiration.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.respiration.v2.0.12
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0062] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0016] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0070] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0022]/items matches {
+			ELEMENT[at0065] occurrences matches {0} 
+			ELEMENT[at0056] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Respiration">
+				description = <"The characteristics of spontaneous breathing by an individual.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_vital_signs-pulse_oximetry.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.pulse_oximetry.v1.1.6
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0044] occurrences matches {0} 
+			ELEMENT[at0045] occurrences matches {0} 
+			ELEMENT[at0046] occurrences matches {0} 
+			ELEMENT[at0058] occurrences matches {0} 
+			ELEMENT[at0036] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0014]/items matches {
+			ELEMENT[at0016] occurrences matches {0} 
+		}
+		/protocol[at0007]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0061] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Pulse oximetry">
+				description = <"Blood oxygen and related measurements, measured by pulse oximetry or pulse CO-oximetry.">
+			>
+		>
+	>
+

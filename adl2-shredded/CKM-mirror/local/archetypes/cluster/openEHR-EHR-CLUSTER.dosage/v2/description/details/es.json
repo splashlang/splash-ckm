@@ -1,0 +1,24 @@
+{
+    "language": "[ISO_639-1::es]",
+    "purpose": "Registrar la combinación de una cantidad de medicación y el momento de administración en un mismo día, como parte de una prescripción o gestión de medicación, o para otros elementos terapéuticos/prescribibles apropiados.",
+    "use": "Se utiliza para registrar la combinación de una cantidad de medicación y el momento de administración para un solo día, como parte de una prescripción o gestión de medicación, o para otros elementos terapéuticos/prescribibles apropiados. \r\n\r\nLa pauta temporal de un único día puede ser tan simple como una sola hora de administración, o varias horas de administración con distintos niveles de complejidad.\r\n\r\nLos detalles de temporización que no correspondan a un único día, por ejemplo, temporizaciones semanales o mensuales, han de llevarse a cabo en el arquetipo de tipo CLUSTER 'Temporización - no diaria', dentro del arquetipo CLUSTER 'Dirección terapéutica'.\r\n\r\nEn el contexto de una INSTRUCTION terapéutica, este arquetipo puede insertarse en el SLOT \"Direcciones estructuradas de dosis y timing\", dentro del CLUSTER \"Dirección terapéutica\", para registrar los detalles de dosis y timing del patrón de administraciones únicas previstas de un elemento terapéutico. \r\n\r\nEn el contexto de un arquetipo de tipo ACTION, inserte este arquetipo directamente en el SLOT \"Cantidad\" para registrar la dosis y el momento de la administración real de un elemento terapéutico.\r\n\r\nLas horas específicas de inicio y finalización de la administración deben especificarse dentro de un arquetipo CLUSTER \"Timing - diario\".\r\n",
+    "keywords": [
+        "medicación",
+        "orden",
+        "prescribir",
+        "terapia",
+        "sustancia",
+        "medicamento",
+        "terapéutico",
+        "bien terapéutico",
+        "farmacéutico",
+        "producto",
+        "posología",
+        "tratamiento",
+        "fluido",
+        "nutrición",
+        "timing",
+        "administración",
+        "dosis"
+    ]
+}

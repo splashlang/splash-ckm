@@ -1,0 +1,178 @@
+{
+    "id1": {
+        "text": "NRS 2002",
+        "description": "Verktøyet Nutritional Risk Screening (NRS) 2002 for screening for ernæringsmessig risiko.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i en template eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Er BMI < 20,5?",
+        "description": "Er pasientens BMI under 20,5?",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Har pasienten tapt vekt i løpet av de 3 siste månedene?",
+        "description": "Vekttap de siste 3 månedene?",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Har pasienten hatt redusert næringsinntak i den siste uken?",
+        "description": "Redusert næringsinntak siste uken?",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Er pasienten alvorlig / kritisk syk?",
+        "description": "Har pasienten en økt stressmetabolisme i forbindelse med aktuell sykdom (traume, intensivpasient).",
+        "adl14_code": "at0007"
+    },
+    "id17": {
+        "text": "Ernæringsstatus",
+        "description": "Ernæringsstatus (≈ grad av svekkelse).",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Sykdommens alvorlighetsgrad",
+        "description": "Sykdommens alvorlighetsgrad (≈ økt\r\nbehov).",
+        "comment": "* indikerer at en studie direkte underbygger inndelingen av sykdommens alvorlighetsgrad i mild, moderat og alvorlig sykdom til pasienter med den diagnosen.\r\n\r\n# indikerer at diagnosen er basert på prototypene gitt nedenfor:\r\n\r\nSkår=1: en pasient med kronisk sykdom innlagt på sykehus på grunn av komplikasjoner. Pasienten er avkreftet, men er oppegående. Proteinbehovet er økt, men kan dekkes med mat og/eller næringstilskudd i de fleste tilfeller.\r\n\r\nSkår=2: en pasient som er sengeliggende på grunn av sykdom, f.eks etter stor abdominal kirurgi. Proteinbehov er vesentlig økt, men kan dekkes, selv om sondeernæring og/eller intravenøs ernæringstilførsel er nødvendig i mange tilfeller.\r\n\r\nSkår=3: en intensivpasient med behov for respiratorstøtte etc. Proteinbehovet er økt og kan ikke dekkes, selv med sondeernæring og/eller intravenøs ernæringstilførsel. Nedbrytning av proteiner og\r\nnitrogentap kan bli betydelig hemmet.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Fraværende",
+        "description": "Normal ernæringsstatus.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Mild",
+        "description": "Vekttap > 5 % i løpet av 3 måneder, eller matinntak 50-75 % av normalt behov i siste uke.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Moderat",
+        "description": "Vekttap > 5 % i løpet av 2 måneder, eller BMI 18.5-20.5 + nedsatt almenntilstand, eller matinntak 25-50 % av normalt behov i siste uke.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Alvorlig",
+        "description": "Vekttap > 5 % i løpet av 1 måned (>15 % siste 3 måneder), eller BMI<18.5 + nedsatt almenntilstand, eller matinntak 0-25 % av normalt behov siste uke.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Fraværende",
+        "description": "Normale ernæringsbehov.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Mild",
+        "description": "Lårhalsbrudd*, kronisk syke pasienter* spesielt de med akutte komplikasjoner, levercirrose*, KOLS*, kronisk hemodialyse#, diabetes#, kreftsykdommer#.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Moderat",
+        "description": "Omfattende abdominal kirurgi*, slag*, alvorlig lungebetennelse#, maligne blodsykdommer#.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Alvorlig",
+        "description": "Hodeskade*, benmargstransplantasjon*, intensivpasienter (APACHE skår>10).",
+        "adl14_code": "at0025"
+    },
+    "id28": {
+        "text": "Er pasientens alder ≥ 70 år?",
+        "description": "Er pasienten 70 år eller eldre?",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Nei",
+        "description": "Pasienten er yngre enn 70 år.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Ja",
+        "description": "Pasienten er 70 år eller eldre.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Total score",
+        "description": "Summen av score fra ernæringsstatus, sykdommens alvorlighetsgrad og alder.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Innledende screening",
+        "description": "Dersom svaret er \"Ja\" på noen av de innledende spørsmålene, gjennomføres hovedscreeningen.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Hovedscreening",
+        "description": "Den avsluttende screeningen gjennomføres kun dersom det svares \"Ja\" på noen av spørsmålene i den innledende screeningen.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Ja",
+        "description": "Pasientens BMI er under 20,5.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Nei",
+        "description": "Pasientens BMI er over eller lik 20,5.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Ja",
+        "description": "Pasienten har tapt vekt i løpet av de 3 siste månedene.",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Nei",
+        "description": "Pasienten har ikke tapt vekt i løpet av de 3 siste månedene.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Ja",
+        "description": "Pasienten har hatt redusert næringsinntak i den siste uken.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Nei",
+        "description": "Pasienten har ikke hatt redusert næringsinntak i den siste uken.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "Ja",
+        "description": "Pasienten er alvorlig/kritisk syk.",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Nei",
+        "description": "Pasienten er ikke alvorlig/kritisk syk.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Kommentar",
+        "description": "Fritekstkommentar om bruk av NRS 2002 som ikke fanges opp i de strukturerte elementene.",
+        "adl14_code": "at0041"
+    },
+    "ac9000": {
+        "text": "Er BMI < 20,5? (synthesised)",
+        "description": "Er pasientens BMI under 20,5? (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Har pasienten tapt vekt i løpet av de 3 siste månedene? (synthesised)",
+        "description": "Vekttap de siste 3 månedene? (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Har pasienten hatt redusert næringsinntak i den siste uken? (synthesised)",
+        "description": "Redusert næringsinntak siste uken? (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Er pasienten alvorlig / kritisk syk? (synthesised)",
+        "description": "Har pasienten en økt stressmetabolisme i forbindelse med aktuell sykdom (traume, intensivpasient). (synthesised)",
+        "adl14_code": "ac9003"
+    }
+}

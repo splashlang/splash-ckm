@@ -1,0 +1,157 @@
+{
+    "id1": {
+        "text": "Relativ anatomisk lokalisering",
+        "description": "Ett enkelt identifisert fysisk sted på eller i menneskekroppen, i forhold til andre kroppsdeler og overflatemarkeringer.",
+        "adl14_code": "at0000"
+    },
+    "id7": {
+        "text": "Retning",
+        "description": "Detalj om den relative retningen fra kroppsstedet til landemerket.",
+        "comment": "Vanlige aspekter er tatt med som verdisett som kan utvides over tid, og fritekstbeskrivelse er også en mulighet. Det antas at kroppen beskrives når den er i den anatomiske posisjonen. Det tillates maksimalt registrering av 6 retninger. Med dette verdisettet er det 8 gjensidige parvise utelukkelser - for eksempel kan et kroppssted ikke både være \"medialt for\" og \"lateralt for\" et identifisert landemerke. Andre parvise gjensidige utelukkelser er \"ovenfor\" og \"nedenfor\", \"anteriort\" og \"posteriort\", \"proksimalt\" og \"distalt\", \"overfladisk\" og \"dypt\", \"kranialt\" og \"kaudalt\", \"rostralt og kaudalt\", og \"inni\" og \"utenfor\".\r\nKombinasjoner valgt innenfor hvert av de 8 parene er i prinsippet gyldige, selv om det i praksis er usannsynlig at det er behov for registrering av mer enn to retninger samtidig for å beskrive retningen til et kroppssted.\r\n",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Medialt for",
+        "description": "Mot midten, fra landemerket.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Lateralt for",
+        "description": "Mot siden, fra landemerket.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Ovenfor",
+        "description": "Ovenfor landemerket.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Nedenfor",
+        "description": "Nedenfor landemerket.",
+        "adl14_code": "at0010"
+    },
+    "at12": {
+        "text": "Anteriort for",
+        "description": "Mot framsiden, eller ventralt aspekt, fra landemerket.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Posteriort for",
+        "description": "Mot baksiden, eller dorsalt aspekt, fra landemerket.",
+        "adl14_code": "at0013"
+    },
+    "id21": {
+        "text": "Relativ lokalisering",
+        "description": "Detalj for identifisering av et enkelt identifisert fysisk sted, enten på eller i menneskekroppen, som beskrives i forhold til dets relasjon til andre makroskopiske anatomiske landemerker.",
+        "comment": "Mer enn en relativ lokalisering kan bli nødvendig for å gi en nøyaktig kryssreferanse.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Navn på landemerke",
+        "description": "Identifisert kroppssted som benyttes som referansepunkt for det aktuelle kroppsstedet.",
+        "comment": "\"Navn på landemerke\" kan identifisere en anatomisk struktur (som umbilicus), en anatomisk linje (som midt-claviculær linjen) og et veldefinert anatomisk punkt (som MacBurney's punkt). Dette dataelementet bør kodes i en terminologi som understøtter beslutningsstøtte når mulig. En passende terminologi for dette kunne omfatte individuelle konsepter eller en liste av prekoordinerte termer. Fritekst bør bare brukes når det ikke finnes en passende terminologi. Det anbefales sterkt at \"Navn på landemerke\" registreres så spesifikt som det er anatomisk mulig. For eksempel registrer øvre øyelokk fremfor øyelokk med øvre som kvalifikator, eller femte ribbein frem for ribbein med femte som numerisk kvalifikator.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Avstand fra landemerke",
+        "description": "Avstanden til lokaliseringen fra det identifiserte landemerket.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse for å ytterligere definere å støtte den relative lokaliseringens strukturerte data.",
+        "comment": "For eksempel: En tatovering dekker den nederste halvdel av dette området.",
+        "adl14_code": "at0023"
+    },
+    "id55": {
+        "text": "Multimedia representasjon",
+        "description": "Bilder eller annen multimedia som brukes for å støtte identifiseringen av kroppsstedet.",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Proksimalt for",
+        "description": "Nærmere kroppen relativt til landemerket.",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Distalt for",
+        "description": "Lengre vekk fra kroppen til forhold til landemerket.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Overfladisk for",
+        "description": "Nærmere overflaten i forhold til landemerket.",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Dypt for",
+        "description": "Lengre vekk fra overflaten relativt til landemerket.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Inni",
+        "description": "Innover fra fra den ytre åpningen til et kroppshulrom, f.eks. øregang, fistel eller sår, i forhold til landemerket.",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Utenfor",
+        "description": "Utover fra den indre åpningen til et kroppshulrom, f.eks. analfistel, i forhold til landemerket.",
+        "adl14_code": "at0060"
+    },
+    "id63": {
+        "text": "Kroppsside",
+        "description": "Siden av kroppen hvor det identifiserte landemerket er lokalisert.",
+        "comment": "Om ikke det identifiserte landemerket har lateralitet har dette dataelementet ingen verdi. Bruker dataelementet \"Navn på landemerke\" prekoordinerte termer som inneholder lateralitet er dette dataelementet overflødig.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Oralt for",
+        "description": "Mot munnen, i forhold til landemerket. Vanligvis brukt for å beskrive lokaliseringer i fordøyelsessystemet.",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Analt for",
+        "description": "Mot anus, i forhold til landemerket. Vanligvis brukt for å beskrive lokaliseringer i fordøyelsessystemet.",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Kaudalt for",
+        "description": "Mot halen, i forhold til landemerket.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Kranialt for",
+        "description": "Mot hodet, i forhold til landemerket.",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "Rostralt for",
+        "description": "Mot forsiden av hodet, i forhold til landemerket.",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "Venstre",
+        "description": "Venstre side av kroppen.",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Høyre",
+        "description": "Høyre side av kroppen.",
+        "adl14_code": "at0069"
+    },
+    "ac9000": {
+        "text": "Kroppsside (synthesised)",
+        "description": "Siden av kroppen hvor det identifiserte landemerket er lokalisert. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Retning (synthesised)",
+        "description": "Detalj om den relative retningen fra kroppsstedet til landemerket. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

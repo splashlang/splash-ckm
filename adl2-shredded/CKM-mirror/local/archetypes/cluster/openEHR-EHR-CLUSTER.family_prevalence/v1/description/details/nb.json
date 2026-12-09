@@ -1,0 +1,13 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "Å registrere informasjon om prevalensen av en bestemt risikofaktor, problem eller diagnose i beslektede eller ikke-beslektede familiemedlemmer.",
+    "use": "Brukes for å registrere informasjon om prevalensen av en bestemt risikofaktor, problem eller diagnose i beslektede eller ikke-beslektede familiemedlemmer.\r\n\r\nDenne arketypen er spesielt utviklet for \"Detaljer\"-utvidelsen i arketypen EVALUATION.health_risk for å støtte vurdering av den aktuelle risikofaktoren hos individet, og \"Familieforekomst\"-utvidelsen i arketypen EVALUATION.family_history. Den kan også brukes i \"Spesifikke detaljer\"-utvidelsen i arketypen EVALUATION.problem_diagnosis, eller andre EVALUATION eller CLUSTER-arketyper, der det egner seg klinisk.",
+    "misuse": "Må ikke brukes til å registrere informasjon om faktiske problemer eller diagnoser hos individets familiemedlemmer - bruk heller arketype EVALUATION.family_history til dette.",
+    "keywords": [
+        "familieanamnese",
+        "prevalens",
+        "affisert",
+        "genetisk",
+        "risikofaktor"
+    ]
+}

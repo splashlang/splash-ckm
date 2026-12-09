@@ -1,0 +1,157 @@
+{
+    "id1": {
+        "text": "*Medication order summary(en)",
+        "description": "*Overall summary of the medication order.(en)",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "*Order status(en)",
+        "description": "*The overall status of this order.(en)",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "*Key order dates(en)",
+        "description": "*Key medication event dates.(en)",
+        "adl14_code": "at0002"
+    },
+    "at3": {
+        "text": "Data da prescrição",
+        "description": "Data da primeira prescrição deste tratamento.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Data de liberação da prescrição",
+        "description": "Data de liberação da prescrição, quer eletrônica ou em papel, iniciando processo de fornecimento do medicamento.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Data da última liberação prescrição",
+        "description": "Data da última liberação da prescrição, quer eletrônica ou em papel.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Data da primeira autorização",
+        "description": "Data da primeira autorização do medicamento. Para uma prescrição de uso contínuo, a autorização refere-se à criação da receita \"mestre\", seguida de uma ou mais prescrições. A autorização geralmente é dada apenas por um período limitado ou número limitado de ítens, após o que é necessária uma nova autorização.\r\n\r\n",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Data da última autorização",
+        "description": "Os dados em que a medicação foi autorizada pela última vez. Para uma prescrição de uso contínuo, a autorização refere-se à criação da receita \"mestre\", seguida de uma ou mais prescrições. A autorização geralmente é dada apenas por um período limitado ou número limitado de ítens, após o que é necessária uma nova autorização.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Data da primeira dispensação",
+        "description": "Data da primeira vez que o medicamento foi dispensado fisicamente.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Data da última dispensação",
+        "description": "Data da última dispensação do medicamento.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Data da primeira administração",
+        "description": "Data da primeira administração do medicamento ao paciente.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Data da última administração",
+        "description": "Data da última administração do medicamento.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Data de interrupção",
+        "description": "Data em que o medicamento foi descontinuado.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Data da autorização",
+        "description": "Data da autorização ou re-autorização do medicamento.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Data de liberação da prescrição",
+        "description": "Data de liberação da prescrição, quer eletrônica ou em papel.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Data de dispensarão",
+        "description": "Data de dispensarão do medicamento.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Data de administração",
+        "description": "Data de administração do medicamento.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Data de suspensão do medicamento",
+        "description": "Data de suspensão do medicamento.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Data de revisão",
+        "description": "Data de revisão da prescrição do medicamento.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Data da última revisão",
+        "description": "Data da última revisão da prescrição do medicamento.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Data de modificação",
+        "description": "Data de modificação da prescrição do medicamento.\r\n",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Em uso",
+        "description": "Medicamento em uso.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Descontinuado",
+        "description": "Medicamento que foi prescrito, dispensado ou administrado mas foi descontinuado.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Nunca foi utilizado",
+        "description": "Medicamento que foi prescrito e autorizado mas foi cancelado antes de ser dispensado ou administrado.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "*Completed(en)",
+        "description": "*The medication order has been completed.(en)",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Obsoleto",
+        "description": "Este ítem da prescrição foi substituído por outro.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "*Suspended(en)",
+        "description": "*Actions resulting from the order are to be temporarily halted, but are expected to continue later. May also be called 'on-hold'.(en)",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Aguardando validação",
+        "description": "Prescrição que necessita validação adicional, p. ex. assinatura para se tornar executável.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "*Date reported(en)",
+        "description": "*The date at which this medication summary was reported to be correct.(en)",
+        "adl14_code": "at0028"
+    },
+    "ac9000": {
+        "text": "*Order status(en) (synthesised)",
+        "description": "*The overall status of this order.(en) (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "*Key order dates(en) (synthesised)",
+        "description": "*Key medication event dates.(en) (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

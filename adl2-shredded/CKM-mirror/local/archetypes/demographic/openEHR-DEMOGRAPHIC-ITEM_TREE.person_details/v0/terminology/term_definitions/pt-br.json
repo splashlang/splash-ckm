@@ -1,0 +1,352 @@
+{
+    "id1": {
+        "text": "Dados da pessoa",
+        "description": "Dados demográficos da pessoa tais como dados sobre o nascimento, do óbito, sexo, estado civil, grupo étnico e identificador biométrico",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Dados do nascimento",
+        "description": "Dados demográficos do nascimento",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Dados do óbito",
+        "description": "Dados demográficos do óbito",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Identificador biométrico",
+        "description": "Identificador biométrico de uma pessoa",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Identificadores da pessoa",
+        "description": "Outros documentos de identificação usados pela pessoa: documento de identidade, carteira de motorista, etc",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Dados específicos de nascimento de um país",
+        "description": "Dados adicionais da certidão de nascimento que são específicos de cada país",
+        "adl14_code": "at0006"
+    },
+    "id11": {
+        "text": "Data do nascimento",
+        "description": "A data do nascimento da pessoa",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Indicador de seguimento da data de nascimento",
+        "description": "Indicador que informa quando a data de nascimento corrente precisa de ser acompanhada para obter uma data mais acurada.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "país de nascimento",
+        "description": "O país onde a pessoa nasceu",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Estado/território/província",
+        "description": "O estado/território/província onde a pessoa nasceu",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Cidade/localidade",
+        "description": "A cidade/localidade onde a pessoa nasceu",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Nascimento multiplo",
+        "description": "Um indicador de nascimento múltiplo, mostrando o número total de nascimentos resultantes de uma única gestação",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Ordem de Nascimento",
+        "description": "A ordem seqüencial desta pessoa em um nascimento múltiplo, não importando se foi um nascido vivo ou morto",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "sexo",
+        "description": "sexo da pessoa",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Cartório",
+        "description": "Nome do cartório que emitiu a certidão de nascimento",
+        "adl14_code": "at0018"
+    },
+    "id22": {
+        "text": "Data do óbito",
+        "description": "A data do óbito da pessoa",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Fonte da notificação",
+        "description": "Um código que informa sobre a fonte de notificação do óbito. Este campo fornece uma indicação da confiabilidade da informação",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "País",
+        "description": "O país onde a pessoa faleceu",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Estado/território/província",
+        "description": "O estado/território/província onde a pessoa faleceu",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Cidade/localidade",
+        "description": "A cidade/localidade onde a pessoa faleceu",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Número do certificado",
+        "description": "Informa o número do certificado de óbito",
+        "adl14_code": "at0026"
+    },
+    "id32": {
+        "text": "Gênero",
+        "description": "O gênero da pessoa",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Sobrenome da Mãe",
+        "description": "Sobrenome da mãe",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Estado Civil",
+        "description": "Estado Civil",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Etnia",
+        "description": "Grupo étnico ao qual a pessoa pertence",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Comentários de identificação",
+        "description": "Comentários registrados para uma pessoa para distinguir entre duas ou mais pessoas com a mesma informação demográfica ou similar.",
+        "adl14_code": "at0035"
+    },
+    "id42": {
+        "text": "Tipo",
+        "description": "Tipo do identificador biométrico",
+        "adl14_code": "at0041"
+    },
+    "id43": {
+        "text": "Template do identificador",
+        "description": "O formato para um BIR que é completamente definido por um patrono do CBEFF",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "Qualidade do registro biométrico",
+        "description": "Um número que indica a qualidade do registro biométrico",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Autoridade criadora",
+        "description": "Indica a organização que criou o objeto biométrico",
+        "adl14_code": "at0044"
+    },
+    "id46": {
+        "text": "Localização do identificador",
+        "description": "Quando o objeto biométrico puder representar um conjunto de opções alternativas, as localizações específicas devem ser identificadas. Se o objeto biométrico representa mais de uma, múltiplas localizações devem ser indicadas",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Identificação do equipamento biométrico",
+        "description": "Um identificador atribuído a um produto biométrico que o identifica de maneira não ambígua dentre os produtos biométricos que receberam um identificador de um proprietário de produtos biométricos",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "Versão do processo",
+        "description": "Versão do processo usado para produzir o objeto biométrico. Está relacionada ao software usado, e não à especificação do equipamento. Valor(es) abstrato(s) definido(s) pela especificação do formato do patrono que identifica(m) uma versão do formato",
+        "adl14_code": "at0047"
+    },
+    "id49": {
+        "text": "Data de criação",
+        "description": "A data na qual o identificador biométrico foi criado",
+        "adl14_code": "at0048"
+    },
+    "at220": {
+        "text": "Cartório",
+        "description": "Indica que este óbito foi comunicado por um cartório",
+        "adl14_code": "at0220"
+    },
+    "at221": {
+        "text": "Prestador de assistência à saúde",
+        "description": "Indica que este óbito foi comunicado por um prestador de assistência à saúde",
+        "adl14_code": "at0221"
+    },
+    "at222": {
+        "text": "Parente",
+        "description": "Indica que este óbito foi comunicado por um parente",
+        "adl14_code": "at0222"
+    },
+    "at223": {
+        "text": "Outra fonte",
+        "description": "Indica que este óbito foi comunicado por uma outra fonte",
+        "adl14_code": "at0223"
+    },
+    "at224": {
+        "text": "Desconhecida",
+        "description": "Indica que a fonte de notificação deste óbito é desconhecida",
+        "adl14_code": "at0224"
+    },
+    "at310": {
+        "text": "Masculino",
+        "description": "Sexo masculino",
+        "adl14_code": "at0310"
+    },
+    "at311": {
+        "text": "Feminino",
+        "description": "Sexo feminino",
+        "adl14_code": "at0311"
+    },
+    "at312": {
+        "text": "Intersexo ou indeterminado",
+        "description": "Usado normalmente para bebês para os quais o sexo não foi determinado por qualquer razão. Não deve ser usado em formulários de coleta de dados completados pelo respondente e deve ser usado somente se a pessoa ou respondente voluntariamente afirma que a pessoa é intersexo ou onde fica claro durante o processo de coleta que o indivíduo não é nem do sexo masculino nem feminino",
+        "adl14_code": "at0312"
+    },
+    "at313": {
+        "text": "Não declarado/inadequadamente descrito",
+        "description": "Não é para ser usado em formulários de coleta primária. É primariamente usado em coleções administrativas, ao transferir conjuntos de dados onde o item não foi coletado",
+        "adl14_code": "at0313"
+    },
+    "at410": {
+        "text": "Impressão digital - rolada",
+        "description": "Impressão digital - rolada",
+        "adl14_code": "at0410"
+    },
+    "at411": {
+        "text": "Impressão digital - plana",
+        "description": "Impressão digital - plana",
+        "adl14_code": "at0411"
+    },
+    "at412": {
+        "text": "Características faciais",
+        "description": "Características faciais",
+        "adl14_code": "at0412"
+    },
+    "at413": {
+        "text": "Voz",
+        "description": "Voz",
+        "adl14_code": "at0413"
+    },
+    "at414": {
+        "text": "Íris",
+        "description": "Íris",
+        "adl14_code": "at0414"
+    },
+    "at415": {
+        "text": "Retina",
+        "description": "Retina",
+        "adl14_code": "at0415"
+    },
+    "at416": {
+        "text": "Geometria da mão",
+        "description": "Geometria da mão",
+        "adl14_code": "at0416"
+    },
+    "at417": {
+        "text": "Dinâmica da assinatura",
+        "description": "Dinâmica da assinatura",
+        "adl14_code": "at0417"
+    },
+    "at418": {
+        "text": "Dinâmica da digitação",
+        "description": "Dinâmica da digitação",
+        "adl14_code": "at0418"
+    },
+    "at419": {
+        "text": "Movimento dos lábios",
+        "description": "Movimento dos lábios",
+        "adl14_code": "at0419"
+    },
+    "at420": {
+        "text": "Imagem térmica da face",
+        "description": "Imagem térmica da face",
+        "adl14_code": "at0420"
+    },
+    "at421": {
+        "text": "Imagem térmica da mão",
+        "description": "Imagem térmica da mão",
+        "adl14_code": "at0421"
+    },
+    "at422": {
+        "text": "Andar",
+        "description": "Andar",
+        "adl14_code": "at0422"
+    },
+    "at423": {
+        "text": "Tipo sanguíneo (incluindo fator RH)",
+        "description": "Tipo sanguíneo (incluindo fator RH)",
+        "adl14_code": "at0423"
+    },
+    "at424": {
+        "text": "DNA",
+        "description": "DNA",
+        "adl14_code": "at0424"
+    },
+    "at425": {
+        "text": "Desconhecido",
+        "description": "Desconhecido",
+        "adl14_code": "at0425"
+    },
+    "ac1": {
+        "text": "Códigos de países",
+        "description": "códigos válidos para paises",
+        "adl14_code": "ac0001"
+    },
+    "ac2": {
+        "text": "Códigos de estados",
+        "description": "códigos válidos para estados",
+        "adl14_code": "ac0002"
+    },
+    "ac3": {
+        "text": "Códigos de cidades",
+        "description": "códigos válidos para cidade",
+        "adl14_code": "ac0003"
+    },
+    "ac4": {
+        "text": "Códigos para nascimento múltiplo",
+        "description": "códigos válidos para nascimento múltiplo",
+        "adl14_code": "ac0004"
+    },
+    "ac5": {
+        "text": "Códigos para ordem de nascimento",
+        "description": "códigos válidos para  ordem de nascimento",
+        "adl14_code": "ac0005"
+    },
+    "ac6": {
+        "text": "Códigos para Estado Civil",
+        "description": "Códigos válidos para Estado Civil",
+        "adl14_code": "ac0006"
+    },
+    "ac7": {
+        "text": "Códigos para grupos étnicos",
+        "description": "códigos válidos para grupos étnicos",
+        "adl14_code": "ac0007"
+    },
+    "ac8": {
+        "text": "Localização do objeto biométrico",
+        "description": "código válido para a localização do identificador biométrico",
+        "adl14_code": "ac0008"
+    },
+    "ac9000": {
+        "text": "sexo (synthesised)",
+        "description": "sexo da pessoa (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Fonte da notificação (synthesised)",
+        "description": "Um código que informa sobre a fonte de notificação do óbito. Este campo fornece uma indicação da confiabilidade da informação (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Tipo (synthesised)",
+        "description": "Tipo do identificador biométrico (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

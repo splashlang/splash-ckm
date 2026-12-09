@@ -1,0 +1,110 @@
+{
+    "id1": {
+        "text": "Medical device summary",
+        "description": "An ongoing and persistent overview about medical devices that have been fitted or implanted.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Status",
+        "description": "Assertion about the fitting or implanting of devices, as at the date 'Last updated'.",
+        "adl14_code": "at0002"
+    },
+    "at3": {
+        "text": "Never",
+        "description": "The device type has never been fitted or implanted.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Current",
+        "description": "The device type is currently fitted or implanted.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Previous",
+        "description": "The device type has been fitted or implanted in the past.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Device name",
+        "description": "Identification of the specific device, by name.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Start date",
+        "description": "Date of fitting or implant of the device.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "End date",
+        "description": "Date when the device stopped being used or was removed.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Structured detail",
+        "description": "Additional structured detail about the device.",
+        "adl14_code": "at0010"
+    },
+    "id13": {
+        "text": "Body site",
+        "description": "Identification of the body site where the device is fitted/implanted.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Structured body site",
+        "description": "A structured anatomical location of the body site where the device is fitted/implanted.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Description",
+        "description": "Narrative description about the device.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Description",
+        "description": "Narrative description about the use of the fitted device type.",
+        "adl14_code": "at0015"
+    },
+    "id18": {
+        "text": "Last updated",
+        "description": "The date this summary was last updated.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Next review due",
+        "description": "Date on which this device should be reviewed.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Device type",
+        "description": "Name of the type of medical device.",
+        "comment": "For example: Assisted hearing devices, eyeglasses, contact lens, dental braces, dentures, orthotics or artificial limbs.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Multimedia",
+        "description": "Digital image, video or diagram about the device.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Device details",
+        "description": "Details about each device.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "URI to original data",
+        "description": "Link to the original data about the fitting or insertion.",
+        "comment": "Commonly, this will be an ACTION archetype that contains the details about the fitting or insertion of the device.",
+        "adl14_code": "at0023"
+    },
+    "ac9000": {
+        "text": "Status (synthesised)",
+        "description": "Assertion about the fitting or implanting of devices, as at the date 'Last updated'. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

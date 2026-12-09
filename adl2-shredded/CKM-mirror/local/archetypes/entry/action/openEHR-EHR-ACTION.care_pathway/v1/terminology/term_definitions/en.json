@@ -1,0 +1,182 @@
+{
+    "id1": {
+        "text": "Care pathway management",
+        "description": "Information about the initiation and overall management of a standardised care pathway for a specific condition or treatment.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Care pathway active",
+        "description": "The care pathway has been initiated and is currently in progress.",
+        "adl14_code": "at0003"
+    },
+    "at3": {
+        "text": "Care pathway active",
+        "description": "The care pathway has been initiated and is currently in progress.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Care pathway abandoned",
+        "description": "The care pathway has been stopped before completion, with no intention to resume.",
+        "adl14_code": "at0005"
+    },
+    "at5": {
+        "text": "Care pathway abandoned",
+        "description": "The care pathway has been stopped before completion, with no intention to resume.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Care pathway cancelled",
+        "description": "The care pathway has been stopped before it started, with no intention to reschedule.",
+        "adl14_code": "at0006"
+    },
+    "at6": {
+        "text": "Care pathway cancelled",
+        "description": "The care pathway has been stopped before it started, with no intention to reschedule.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Care pathway completed",
+        "description": "The care pathway has been carried out in full and all planned activities have been finalised.",
+        "adl14_code": "at0007"
+    },
+    "at7": {
+        "text": "Care pathway completed",
+        "description": "The care pathway has been carried out in full and all planned activities have been finalised.",
+        "adl14_code": "at0007"
+    },
+    "id10": {
+        "text": "Care pathway planned",
+        "description": "The care pathway has been decided upon but no specific start date has been set.",
+        "adl14_code": "at0009"
+    },
+    "at9": {
+        "text": "Care pathway planned",
+        "description": "The care pathway has been decided upon but no specific start date has been set.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Description",
+        "description": "Narrative description about the care pathway.",
+        "adl14_code": "at0010"
+    },
+    "id17": {
+        "text": "Care pathway suspended",
+        "description": "The care pathway has been temporarily paused, with the intention to resume at a later date.",
+        "adl14_code": "at0016"
+    },
+    "at16": {
+        "text": "Care pathway suspended",
+        "description": "The care pathway has been temporarily paused, with the intention to resume at a later date.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Care pathway postponed",
+        "description": "The start of the care pathway has been deferred to a later date, with the intention to reschedule.",
+        "adl14_code": "at0017"
+    },
+    "at17": {
+        "text": "Care pathway postponed",
+        "description": "The start of the care pathway has been deferred to a later date, with the intention to reschedule.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Additional details",
+        "description": "Additional structured details about the care pathway.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Care pathway name",
+        "description": "The name of the care pathway.",
+        "comment": "For example: 'Breast cancer pathway' or 'STEMI pathway'. Coding of the care pathway name with a terminology is preferred, where possible.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Reason",
+        "description": "Reason that the care flow step for the care pathway was carried out.",
+        "comment": "This data element is intended to capture the reason for any divergence from the ordered care pathway, such as 'Postponed' due to 'Patient was too unwell', or 'Cancelled' due to 'Patient changed their mind'. It is not necessary to record the reason for every care flow step that is carried out as ordered. Note: The clinical indication for triggering the care pathway should be recorded using the INSTRUCTION.care_pathway_order archetype.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Comment",
+        "description": "Additional narrative about the care pathway management not captured in other fields.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Care pathway scheduled",
+        "description": "The care pathway has been assigned a specific start date and is awaiting initiation.",
+        "adl14_code": "at0023"
+    },
+    "at23": {
+        "text": "Care pathway scheduled",
+        "description": "The care pathway has been assigned a specific start date and is awaiting initiation.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Order identifier",
+        "description": "Unique identifier for this specific care pathway order for the individual.",
+        "comment": "This element identifies this specific care pathway order, not the pathway template or protocol itself. It may be used to group all related ACTION and INSTRUCTION compositions belonging to the same patient's care pathway order. The identifier may be issued externally, for example by a national pathway registry or a referring organisation. Multiple occurrences allow more than one identifier to be recorded simultaneously if required.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Parent order identifier",
+        "description": "Unique identifier of the parent of this pathway order, where an overarching pathway contains distinct predefined phases.",
+        "comment": "For example: an oncology protocol pathway may be the parent of a neoadjuvant therapy pathway.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Care pathway reviewed",
+        "description": "The care pathway has been reviewed, resulting in the order being continued.",
+        "adl14_code": "at0026"
+    },
+    "at26": {
+        "text": "Care pathway reviewed",
+        "description": "The care pathway has been reviewed, resulting in the order being continued.",
+        "adl14_code": "at0026"
+    },
+    "at9000": {
+        "text": "planned",
+        "description": "planned",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "scheduled",
+        "description": "scheduled",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "postponed",
+        "description": "postponed",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "cancelled",
+        "description": "cancelled",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "active",
+        "description": "active",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "suspended",
+        "description": "suspended",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "aborted",
+        "description": "aborted",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "complete",
+        "description": "complete",
+        "adl14_code": "at9007"
+    }
+}

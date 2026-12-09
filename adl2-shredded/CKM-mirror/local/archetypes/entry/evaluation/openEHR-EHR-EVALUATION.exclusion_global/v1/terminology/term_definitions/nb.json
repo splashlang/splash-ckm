@@ -1,0 +1,54 @@
+{
+    "id1": {
+        "text": "Eksklusjonsutsagn - overordnet",
+        "description": "Et overordnet eksklusjonsutsagn om alle problemer/diagnoser, familiære sykdommer, legemidler, prosedyrer, overfølsomheter eller andre kliniske konsepter som ikke er tilstede hos et individ, enten i nåtid eller fortid.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Overordnet eksklusjonsutsagn",
+        "description": "Et overordnet eksklusjonsutsagn om alle problemer/diagnoser, familiære sykdommer, legemidler, prosedyrer, overfølsomheter eller andre kliniske konsepter.",
+        "comment": "For eksempel \"Ingen tidligere diagnoser\", \"Ingen kjente familiære sykdommer\", \"Ingen kjente overfølsomhetsreaksjoner\", \"Aldri tatt noen legemidler\", eller \"Ingen kjente operasjoner eller betydningsfulle prosedyrer\".",
+        "adl14_code": "at0002"
+    },
+    "at3": {
+        "text": "Overordnet eksklusjon av problemer/diagnoser",
+        "description": "Overordnet eksklusjonsutsagn om alle problemer eller diagnoser ved registreringstidspunktet.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Overordnet eksklusjon av familiære sykdommer",
+        "description": "Overordnet eksklusjonsutsagn om alle betydningsfulle helserelaterte problemer hos familiemedlemmer eller slektninger av individet ved registreringstidspunktet.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Overordnet eksklusjon av legemiddelbruk",
+        "description": "Overordnet eksklusjonsutsagn om all bruk av legemidler ved registreringstidspunktet.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Overordnet eksklusjon av prosedyrer",
+        "description": "Overordnet eksklusjonsutsagn om alle prosedyrer ved registreringstidspunktet.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Overordnet eksklusjon av overfølsomhetsreaksjoner",
+        "description": "Overordnet eksklusjonsutsagn om alle overfølsomhetsreaksjoner ved registreringstidspunktet.",
+        "adl14_code": "at0007"
+    },
+    "id11": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Kommentar",
+        "description": "Ytterligere kommentar som ikke dekkes av andre felt.",
+        "adl14_code": "at0011"
+    },
+    "ac9000": {
+        "text": "Overordnet eksklusjonsutsagn (synthesised)",
+        "description": "Et overordnet eksklusjonsutsagn om alle problemer/diagnoser, familiære sykdommer, legemidler, prosedyrer, overfølsomheter eller andre kliniske konsepter. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

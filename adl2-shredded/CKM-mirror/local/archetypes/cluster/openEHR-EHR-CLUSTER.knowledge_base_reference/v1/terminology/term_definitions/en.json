@@ -1,0 +1,50 @@
+{
+    "id1": {
+        "text": "Knowledge base reference",
+        "description": "A citation of a digital resource used as an source of authoritative or expert information, and/or to items contained within the resource.",
+        "comment": "For example: a genomics pipeline history, a database of genomic variants, or a database of healthcare procedure guidelines.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Knowledge base name",
+        "description": "The name of the knowledge base.",
+        "comment": "For example: Galaxy/Snakemake; dbSNP; or CADD.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Item version",
+        "description": "The version of the referenced item within the knowledge base.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Item URI",
+        "description": "The hyperlink to the referenced item within the knowledge base.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Comment",
+        "description": "Additional narrative about the knowledge base, not captured in other fields.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Item name",
+        "description": "The name of the referenced item within the knowledge base.",
+        "comment": "For example: rs139581412.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Knowledge base version",
+        "description": "The version of the referenced knowledge base.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Item publication",
+        "description": "Date and/or time when the item within the database was published.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Knowledge base URI",
+        "description": "The hyperlink to the referenced knowledge base.",
+        "adl14_code": "at0008"
+    }
+}

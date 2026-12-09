@@ -1,0 +1,25 @@
+{
+    "id1": {
+        "text": "Triage",
+        "description": "Die Zuweisung eines Dringlichkeitsgrades bei Wunden oder Erkrankungen, um die Reihenfolge der Behandlung einer großen Anzahl von Patienten oder Verletzten festzulegen.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Prioritätszuweisung",
+        "description": "Klinische Beurteilung des für die Behandlung einer Verletzung oder Erkrankung angemessenen Dringlichkeitsgrades",
+        "comment": "Es gibt viele Beispiele für Triage-Kategorien in Gebrauch. Dieses Archetyp ermöglicht es, beliebige Kategorien zu modellieren, indem spezifische Werte in diesem Datenelement innerhalb einer Vorlage für ein bestimmtes klinisches Szenario eingeschlossen werden. Zum Beispiel: Hoch oder Niedrig; Jetzt (sofort/lebensbedrohlich), Bald (dringend, bis zu 1 Stunde), Gehen (verzögert; bis zu 3 Stunden), Tot (keine Behandlung erforderlich); oder andere definierte Kategorien.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Begründung",
+        "description": "Die Begründung für die durchgeführte Beurteilung",
+        "comment": "Die Codierung mit einer externen Terminologie wird, wo möglich, bevorzugt.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Disposition",
+        "description": "Der unmittelbare Plan zur weiteren Versorgung eines Patienten, nachdem die Triage durchgeführt wurde.",
+        "comment": "Zum Beispiel: Zu sehen/zu registrieren; Überweisung an eine andere Einrichtung; oder Überweisung an eine andere Abteilung.\r\nDie Codierung mit einer externen Terminologie wird, wo möglich, bevorzugt.",
+        "adl14_code": "at0004"
+    }
+}

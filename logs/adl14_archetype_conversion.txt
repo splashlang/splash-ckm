@@ -1,0 +1,299 @@
+2026-12-08T22:05:47 ADL 1.4 archetype conversion: 684 of 691 archetypes converted (88 specialised), 0 with errors, 7 not converted
+
+---------- not converted ----------
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-lesion-adnexal_mass.v0.adl
+    ERROR: parent openEHR-EHR-CLUSTER.imaging_exam-lesion.v0 not found
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-lymph_node.v0.adl
+    ERROR: parent openEHR-EHR-CLUSTER.imaging_exam.v0 not found
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-lymph_node_group.v0.adl
+    ERROR: parent openEHR-EHR-CLUSTER.imaging_exam.v0 not found
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.reference_sequence.v1.adl
+    ERROR: root node code at0018 and concept code at0018 must be at0000
+CKM-mirror/local/archetypes/composition/openEHR-EHR-COMPOSITION.report-clinical_investigation.v0.adl
+    ERROR: object node /context[at9002 (id9002)]/other_context[at0001 (id2)]/items[at0007 (id8)] of the flat parent is not in the child, nor redefined there (removed after the child was forked from the parent) [compare_e1]
+CKM-mirror/local/archetypes/composition/openEHR-EHR-COMPOSITION.report-post_mortem.v0.adl
+    ERROR: object node /context[at9002 (id9002)]/other_context[at0001 (id2)]/items[at0007 (id8)] of the flat parent is not in the child, nor redefined there (removed after the child was forked from the parent) [compare_e1]
+CKM-mirror/local/archetypes/demographic/openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name-individual_provider.v0.adl
+    ERROR: attribute /name of the flat parent is not in the child (removed after the child was forked from the parent) [compare_e2]
+    ERROR: object node /details[at0001 (id2)]/items[at0019 (id20)] of the flat parent is not in the child, nor redefined there (removed after the child was forked from the parent) [compare_e1]
+    ERROR: object node /details[at0001 (id2)]/items[at0020 (id21)] of the flat parent is not in the child, nor redefined there (removed after the child was forked from the parent) [compare_e1]
+    ERROR: object node /details[at0001 (id2)]/items[at0010 (id11)] of the flat parent is not in the child, nor redefined there (removed after the child was forked from the parent) [compare_e1]
+    ERROR: attribute /details[at0001 (id2)]/items[at0002 (id3)]/value of the flat parent is not in the child (removed after the child was forked from the parent) [compare_e2]
+    ERROR: attribute /details[at0001 (id2)]/items[at0003 (id4)]/value of the flat parent is not in the child (removed after the child was forked from the parent) [compare_e2]
+    ERROR: attribute /details[at0001 (id2)]/items[at0004 (id5)]/value of the flat parent is not in the child (removed after the child was forked from the parent) [compare_e2]
+    ERROR: attribute /details[at0001 (id2)]/items[at0005 (id6)]/value of the flat parent is not in the child (removed after the child was forked from the parent) [compare_e2]
+    ERROR: object node /details[at0001 (id2)]/items[at0009 (id10)]/value[at9013 (id9013)] of the flat parent is not in the child, nor redefined there (removed after the child was forked from the parent) [compare_e1]
+
+---------- warnings ----------
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.conditional_medication_rules.v0.adl
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-abdomen.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0006 (id7), at0007 (id8), at0008 (id9), at0011 (id12), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-anterior_chamber_eye.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-anus.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0012 (id13), at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-aqueous_humour.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0012 (id13), at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-breast.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0011 (id12), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-breasts.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0000 (id1), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-cardiovascular_system.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0012 (id13), at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-chest.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0012 (id13), at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-conjunctiva.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-cornea.v0.adl
+    WARNING: terms of codes not used in the child nor in the parent dropped: at0002 (at2)
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-cranial_nerves.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0006 (id7), at0007 (id8), at0008 (id9), at0011 (id12), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-ear.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0000 (id1), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-ears.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0000 (id1), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-external_auditory_canal.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0000 (id1), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-eye.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0000 (id1), at0001 (id2), at0011 (id12), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-eyelid.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0000 (id1), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-eyes.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0000 (id1), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-face.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0012 (id13), at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-finger.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-fingernail.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-foot.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-fundus_eye.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-hand.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0000 (id1), at0003 (id4), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-heart.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-hip_joint.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-iris.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0000 (id1), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-lens.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0012 (id13), at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-lower_limb.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0000 (id1), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-lung.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0007 (id8), at0008 (id9), at0011 (id12), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-middle_ear.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-mouth.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-muscle_group.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-neck.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0012 (id13), at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-nervous_system.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0012 (id13), at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-optic_disc.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-penis.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0012 (id13), at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-peripheral_nervous_system.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0012 (id13), at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-placenta.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-posterior_chamber_eye.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0006 (id7), at0007 (id8), at0008 (id9), at0011 (id12), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-prostate.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0006 (id7), at0007 (id8), at0008 (id9), at0011 (id12), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-pupil.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-respiratory_system.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0012 (id13), at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-sclera.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-scrotum.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0012 (id13), at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-skin.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-testicle.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0000 (id1), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-throat.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0012 (id13), at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-thyroid.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0012 (id13), at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-toe.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-toenail.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0000 (id1), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-tongue.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0012 (id13), at0000 (id1), at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0007 (id8), at0008 (id9), at0011 (id12)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-tooth.v0.adl
+    WARNING: terms of codes not used in the child nor in the parent dropped: at0002 (at2)
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-tympanic_membrane.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-upper_limb.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0006 (id7), at0000 (id1), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exam-vulva.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0006 (id7), at0012 (id13)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.exclusion_symptom_sign.v0.adl
+    WARNING: empty term constraint [local::] dropped
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-bladder.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2), at0003 (id4)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-cervix.v1.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-fallopian_tube.v1.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-foetus.v1.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-gestational_sac.v1.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-hip_joint.v1.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-liver.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2), at0003 (id4)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-ovary.v1.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-pelvis.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-rectouterine_pouch.v1.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-sacrum.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-scrotum.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2), at0003 (id4)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-spine.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-testicle.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-umbilical_cord.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.imaging_exam-uterus.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.inspection_body_fluid-sputum.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0006 (id7), at0017 (id18), at0018 (id19), at0021 (id22), at0022 (id23), at0023 (at23), at0024 (at24), at0025 (at25), at0026 (at26), at0027 (at27), at0028 (at28)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.inspection_body_fluid-urine.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2), at0003 (id4), at0004 (id5), at0005 (id6), at0006 (id7), at0017 (id18), at0018 (id19), at0021 (id22), at0022 (id23), at0023 (at23), at0024 (at24), at0025 (at25), at0026 (at26), at0027 (at27), at0028 (at28)
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.microscopy_melanoma.v0.adl
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.microscopy_prostate_carcinoma.v0.adl
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+CKM-mirror/local/archetypes/cluster/openEHR-EHR-CLUSTER.waveform.v0.adl
+    WARNING: empty term constraint [openEHR::] dropped
+CKM-mirror/local/archetypes/composition/openEHR-EHR-COMPOSITION.report-procedure.v1.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0005 (id6), at0006 (id7), at0007 (id8)
+CKM-mirror/local/archetypes/demographic/openEHR-DEMOGRAPHIC-ADDRESS.address-provider.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0002 (id3), at0003 (id4), at0004 (id5), at0005 (id6), at0006 (id7), at0007 (id8), at0008 (id9), at0009 (id10), at0023 (id24), at0024 (id25), at0026 (id27), at0027 (id28), at0028 (id29), at0029 (id30), at0030 (id31), at0031 (id32), at0466 (at466), ac0000 (ac0), ac0001 (ac1), ac0002 (ac2), ac0003 (ac3), ac0004 (ac4)
+CKM-mirror/local/archetypes/demographic/openEHR-DEMOGRAPHIC-ADDRESS.electronic_communication-provider.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0000 (id1), at0001 (id2), at0004 (id5), at0007 (id8), at0009 (id10), at0012 (id13), at0020 (at20), at0021 (at21), at0022 (at22), at0025 (at25), at0030 (at30), at0031 (at31), at0033 (at33), at0040 (at40), at0041 (at41), at0042 (at42), at0044 (at44)
+CKM-mirror/local/archetypes/demographic/openEHR-DEMOGRAPHIC-PERSON.person-patient.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0001 (id2), at0002 (id3), at0003 (id4), at0004 (id5), at0040 (id41), ac0000 (ac0)
+CKM-mirror/local/archetypes/entry/evaluation/openEHR-EHR-EVALUATION.goal.v1.adl
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/items[at0005 (id6)]/items[at0007 (id8)]/value[at900000013 (id900000013)]/upper: property [openehr::0] not in the units repository
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/items[at0005 (id6)]/items[at0007 (id8)]/value[at900000013 (id900000013)]/lower: property [openehr::0] not in the units repository
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.abc_stroke_risk_score.v0.adl
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.apgar.v2.adl
+    WARNING: constraint on the computed property offset of POINT_EVENT
+    WARNING: constraint on the computed property offset of POINT_EVENT
+    WARNING: constraint on the computed property offset of POINT_EVENT
+    WARNING: constraint on the computed property offset of POINT_EVENT
+    WARNING: constraint on the computed property offset of POINT_EVENT
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.audiogram_result.v0.adl
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.audiology_speech_test_result.v0.adl
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.body_mass_index.v2.adl
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0004 (id5)]/value: units "[lb_av]/[in_i]2" not a unit of Mass per Area ([openehr::349]); not in the units repository
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.categorical_loudness_scaling.v1.adl
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0101 (id102)]/items[at0103 (id104)]/value: units "[arb'U]{CU}/dB[SPL]{HL}" not a unit of Arbitrary ([openehr::755]); not in the units repository
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0101 (id102)]/items[at0149 (id150)]/value: units "[arb'U]{CU}/dB[SPL]{HL}" not a unit of Arbitrary ([openehr::755]); not in the units repository
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.das28-CRP.v0.adl
+    WARNING: prohibited object at0006.1 (id7.1) given the node id at0006 (id7) it specialises
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.demo.v1.adl
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0004 (id5)]/items[at0025 (id26)]/value: units "[foz_us]" not a unit of Mass ([openehr::124]); a unit of Volume
+    WARNING: constraint on the computed property offset of POINT_EVENT
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.ecg_result.v1.adl
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0005 (id6)]/items[at0027 (id28)]/items[at0042 (id43)]/value: units "4.uV.ms{Ashman units}" not a unit of Electric Potential Time ([openehr::655]); not in the units repository
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0005 (id6)]/items[at0027 (id28)]/items[at0046 (id47)]/value: units "4.uV.ms{Ashman units}" not a unit of Electric Potential Time ([openehr::655]); not in the units repository
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0005 (id6)]/items[at0027 (id28)]/items[at0062 (id63)]/value: units "4.uV.ms{Ashman units}" not a unit of Electric Potential Time ([openehr::655]); not in the units repository
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0005 (id6)]/items[at0027 (id28)]/items[at0075 (id76)]/value: units "4.uV.ms{Ashman units}" not a unit of Electric Potential Time ([openehr::655]); not in the units repository
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.estimated_glomerular_filtration_rate.v0.adl
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0004 (id5)]/value: units "mL/min/{1.73_m2}" not a unit of Flow Rate, Volume ([openehr::126]); not in the units repository
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.faecal_output.v0.adl
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0004 (id5)]/value: units "g" not a unit of Volume ([openehr::129]); a unit of Mass
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.fetal_heart-monitoring.v0.adl
+    WARNING: terms of inherited codes different from the parent's replaced by the parent's: at0004 (id5), at0005 (id6), at0020 (id21), at0027 (at27)
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.growth_velocity.v0.adl
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0004 (id5)]/value: units "g/d" not a unit of Arbitrary ([openehr::755]); a unit of Flow Rate, Mass
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0004 (id5)]/value: units "g/wk" not a unit of Arbitrary ([openehr::755]); a unit of Flow Rate, Mass
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0004 (id5)]/value: units "g/mo" not a unit of Arbitrary ([openehr::755]); a unit of Flow Rate, Mass
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0004 (id5)]/value: units "kg/d" not a unit of Arbitrary ([openehr::755]); a unit of Flow Rate, Mass
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0004 (id5)]/value: units "kg/wk" not a unit of Arbitrary ([openehr::755]); a unit of Flow Rate, Mass
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0004 (id5)]/value: units "kg/mo" not a unit of Arbitrary ([openehr::755]); a unit of Flow Rate, Mass
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0005 (id6)]/value: units "mm/d" not a unit of Arbitrary ([openehr::755]); a unit of Velocity
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0005 (id6)]/value: units "mm/wk" not a unit of Arbitrary ([openehr::755]); a unit of Velocity
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0005 (id6)]/value: units "mm/mo" not a unit of Arbitrary ([openehr::755]); a unit of Velocity
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0005 (id6)]/value: units "cm/d" not a unit of Arbitrary ([openehr::755]); a unit of Velocity
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0005 (id6)]/value: units "cm/wk" not a unit of Arbitrary ([openehr::755]); a unit of Velocity
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0005 (id6)]/value: units "cm/mo" not a unit of Arbitrary ([openehr::755]); a unit of Velocity
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0009 (id10)]/value: units "mm/d" not a unit of Arbitrary ([openehr::755]); a unit of Velocity
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0009 (id10)]/value: units "mm/wk" not a unit of Arbitrary ([openehr::755]); a unit of Velocity
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0009 (id10)]/value: units "mm/mo" not a unit of Arbitrary ([openehr::755]); a unit of Velocity
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0009 (id10)]/value: units "cm/d" not a unit of Arbitrary ([openehr::755]); a unit of Velocity
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0009 (id10)]/value: units "cm/wk" not a unit of Arbitrary ([openehr::755]); a unit of Velocity
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0009 (id10)]/value: units "cm/mo" not a unit of Arbitrary ([openehr::755]); a unit of Velocity
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.hearing_screening_result.v0.adl
+    WARNING: assumed value of C_DV_QUANTITY with several items dropped (ELEMENT[at0107 (id108)])
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.infant_feeding.v0.adl
+    WARNING: assumed value of ordinal value dropped
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.pulse_oximetry.v1.adl
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0044 (id45)]/value: units "ml/dl" not a unit of Concentration ([openehr::119]); not in the units repository
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.telecommunication.v0.adl
+    WARNING: empty term constraint [openEHR::] dropped
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.tympanogram_226hz.v0.adl
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0012 (id13)]/items[at0027 (id28)]/items[at0028 (id29)]/items[at0055 (id56)]/value: units "mm[h2O]" not a unit of Pressure ([openehr::125]); not in the units repository
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0012 (id13)]/items[at0027 (id28)]/items[at0028 (id29)]/items[at0069 (id70)]/value: units "cc3" not a unit of Volume ([openehr::129]); not in the units repository
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0012 (id13)]/items[at0027 (id28)]/items[at0013 (id14)]/value: units "mm[h2O]" not a unit of Pressure ([openehr::125]); not in the units repository
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0012 (id13)]/items[at0027 (id28)]/items[at0074 (id75)]/value: units "cc3" not a unit of Volume ([openehr::129]); not in the units repository
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0012 (id13)]/items[at0027 (id28)]/items[at0018 (id19)]/value: units "cc3" not a unit of Volume ([openehr::129]); not in the units repository
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+    WARNING: C_DV_QUANTITY at /protocol[at0040 (id41)]/items[at0046 (id47)]/value: units "mm[h2O]/s" not a unit of Rate of Change, Pressure ([openehr::708]); not in the units repository
+    WARNING: C_DV_QUANTITY at /protocol[at0040 (id41)]/items[at0050 (id51)]/items[at0051 (id52)]/value: units "mm[h2O]" not a unit of Pressure ([openehr::125]); not in the units repository
+    WARNING: C_DV_QUANTITY at /protocol[at0040 (id41)]/items[at0050 (id51)]/items[at0052 (id53)]/value: units "mm[h2O]" not a unit of Pressure ([openehr::125]); not in the units repository
+    WARNING: C_DV_QUANTITY at /protocol[at0040 (id41)]/items[at0041 (id42)]/value: units "cc3" not a unit of Volume ([openehr::129]); not in the units repository
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.tympanogram_hf.v0.adl
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0012 (id13)]/items[at0027 (id28)]/items[at0018 (id19)]/value: units "cc3" not a unit of Volume ([openehr::129]); not in the units repository
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0012 (id13)]/items[at0027 (id28)]/items[at0075 (id76)]/value: units "cc3" not a unit of Volume ([openehr::129]); not in the units repository
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.visual_acuity.v0.adl
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0134 (id135)]/data[at0003 (id4)]/items[at0461 (id462)]/items[at0491 (id492)]/value: units "1/cm" not in the units repository
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0134 (id135)]/data[at0003 (id4)]/items[at0461 (id462)]/items[at0492 (id493)]/value: units "1/deg" not in the units repository
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0134 (id135)]/data[at0003 (id4)]/items[at0461 (id462)]/items[at0193 (id194)]/items[at0493 (id494)]/value: units "1/deg" not in the units repository
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0134 (id135)]/state[at0041 (id42)]/items[at0244 (id245)]/value: units "cd/m2" not in the units repository
+CKM-mirror/local/archetypes/entry/observation/openEHR-EHR-OBSERVATION.waist_height_ratio.v0.adl
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+CKM-mirror/remote/no.nasjonalikt/archetypes/cluster/openEHR-EHR-CLUSTER.microscopy_renal_biopsy_non_neoplastic.v0.adl
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+    WARNING: empty term constraint [openEHR::] dropped
+    WARNING: empty term constraint [openEHR::] dropped
+CKM-mirror/remote/uk.org.clinicalmodels/archetypes/entry/observation/openEHR-EHR-OBSERVATION.briganti_risk_score.v0.adl
+    WARNING: C_DV_QUANTITY at /data[at0001 (id2)]/events[at0002 (id3)]/data[at0003 (id4)]/items[at0005 (id6)]/value: units "nanogm/ml" not a unit of Concentration ([openehr::119]); not in the units repository
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION
+CKM-mirror/remote/uk.org.clinicalmodels/archetypes/entry/observation/openEHR-EHR-OBSERVATION.visaa.v0.adl
+    WARNING: constraint on the computed property is_integral of DV_PROPORTION

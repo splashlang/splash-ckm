@@ -1,0 +1,125 @@
+{
+    "id1": {
+        "text": "Food and nutrition summary",
+        "description": "Summary of the food and nutritional situation for an individual.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Nutrition status",
+        "description": "Description of the individual's nutritional status as assessed by a clinician, for example, malnourished or well nourished. Coding with a terminology is desirable, where possible.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Weight status",
+        "description": "Assessment of the individual's weight status.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Underweight",
+        "description": "Is underweight for age and sex according to BMI or other measure.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Overweight",
+        "description": "Is overweight for age and sex according to BMI or other measure.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Obese",
+        "description": "Is obese for age and sex according to BMI or other measure.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Normal",
+        "description": "Is normal weight for age and sex according to BMI or other measure.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Dietary preference",
+        "description": "A description of an individual's dietary preference.",
+        "comment": "For example: omnivore; vegetarian or vegan. Coding with a terminology is desirable, where possible.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Dietary constraints",
+        "description": "Description of a special dietary requirements or constraints.",
+        "comment": "For example: lactose or gluten free; low sodium. Coding with a terminology is desirable, where possible.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Comment",
+        "description": "Comment about the individual's nutrition.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Description",
+        "description": "Narrative description about the individual's diet and eating patterns.",
+        "adl14_code": "at0011"
+    },
+    "id14": {
+        "text": "Food security status",
+        "description": "Category describing the individual's perception about about secure and reliable access to food that is adequate in quantity and nutritional quality; culturally acceptable; safe; and acquired in socially acceptable ways.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Secure",
+        "description": "The individual has a sense of certainty and peace of mind about their access to appropriate food.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Changeable",
+        "description": "The individual has a sense of uncertainty about reliable and consistent access to appropriate food.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Insecure",
+        "description": "The individual has a sense of worry and concern about their access to appropriate food.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Last updated",
+        "description": "The date this summary was last updated.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Food security description",
+        "description": "Narrative description about the individual's ability to access appropriate food.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Milk supply",
+        "description": "The type of milk available for consumption.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Pasteurised",
+        "description": "Available milk is pasteurised.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Non-pasteurised",
+        "description": "Available milk is non-pasteurised.",
+        "adl14_code": "at0023"
+    },
+    "ac9000": {
+        "text": "Food security status (synthesised)",
+        "description": "Category describing the individual's perception about about secure and reliable access to food that is adequate in quantity and nutritional quality; culturally acceptable; safe; and acquired in socially acceptable ways. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Weight status (synthesised)",
+        "description": "Assessment of the individual's weight status. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Milk supply (synthesised)",
+        "description": "The type of milk available for consumption. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

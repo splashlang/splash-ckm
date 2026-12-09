@@ -1,0 +1,12 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record actual physical activity level of an individual at a specified point in time or over a specified period of time.",
+    "use": "Use to record actual physical activity level of children and adults at a specified point in time or over a specified period of time. \r\n\r\nPlease note: There is some apparent overlap between the 'Physical activity category' data element in this archetype and the 'Physical activity level (PAL) status' data element in EVALUATION.physical_activity_summary archetype - they both use the same value set. Use this archetype when recording the category at a specified point in time or during a specified period of time, however if the intent is to record the typical activity as a summative statement then use the equivalent data point in the EVALUATION.physical_activity_summary.\r\n\r\nIt is anticipated that this archetype will be further enhanced to record activity-specific data.",
+    "misuse": "Not to be used to record typical activity or summative data about physical activity. Use the EVALUATION.physical_activity_summary for this purpose.",
+    "keywords": [
+        "exercise",
+        "activity",
+        "physical",
+        "fitness"
+    ]
+}

@@ -1,0 +1,72 @@
+{
+    "id1": {
+        "text": "Resum del part",
+        "description": "Resum o registre resumit de l'embaràs i el naixement d'una persona.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "País de naixement",
+        "description": "El país de naixement de l'individu.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Dates de naixement alternatives",
+        "description": "Detalls addicionals sobre possibles dates de naixement alternatives.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Data/hora de naixement",
+        "description": "La data/hora de naixement de la persona.",
+        "comment": "També es pot utilitzar per registrar la data/hora de naixement suposada o acordada amb fins operatius, si la data/hora real no es registra formalment. Les possibles alternatives per a la data/hora de naixement de l'individu es poden registrar utilitzant l'arquetip CLUSTER.DOB_alternative 'Date of birth details' SLOT. Es permeten dates parcials.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Lloc de naixement detallat",
+        "description": "Dades detallades sobre el lloc de naixement.",
+        "comment": "Nota: hi ha una possible duplicitat de la dada \"País de naixement\" si utilitzeu CLUSTER.address.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Resum de l'embaràs/part",
+        "description": "Descripció narrativa de l'embaràs, el part i l'enllumenament de l'individu, incloses les complicacions tant maternes com infantils.",
+        "comment": "Aquest element de dades pot derivar de l'element de dades \"Sinopsi de l'embaràs\" dins de l'arquetip EVALUATION.pregnancy_summary al registre de salut materna.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Part múltiple",
+        "description": "Terme que representa el nombre total de nascuts vius i mortinats resultants de l'embaràs.",
+        "comment": "Es recomana codificar el terme 'part múltiple'. Per exemple: fetus únic, bessons, trigèmins o quadrillis. La definició de \"mortinat\" pot variar en funció del lloc.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Detalls del part",
+        "description": "Un subconjunt d'informació persistent o resumida sobre l'embaràs i el naixement d'un nadó, seleccionada per la seva utilitat d'ús dins dels historials mèdics matern i infantil.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Última actualització",
+        "description": "Data de la darrera actualització del resum del part.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Extensió",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Lloc de naixement",
+        "description": "Representació senzilla del lloc de naixement.",
+        "comment": "Aquesta dada ofereix la possibilitat de donar detalls senzills sobre el lloc de naixement, com la ciutat, la regió, el poble o el suburbi dins del “País de naixement” identificat. Per exemple: Kingston (Jamaica); Manhattan (EUA); o Box Hill (Austràlia).",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Detalls addicionals",
+        "description": "Detalls addicionals estructurats relacionats amb el part.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Comentaris",
+        "description": "Informació addicional sobre el part no recollida a altres camps.",
+        "adl14_code": "at0014"
+    }
+}

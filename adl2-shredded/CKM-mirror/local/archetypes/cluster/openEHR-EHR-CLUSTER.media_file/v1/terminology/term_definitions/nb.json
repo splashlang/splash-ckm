@@ -1,0 +1,55 @@
+{
+    "id1": {
+        "text": "Mediafil",
+        "description": "En mediafil, samt tilknyttede metadata, som er ervervet eller brukt forbindelse med en helsetjeneste.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Innhold",
+        "description": "Digital representasjon av mediafilen.",
+        "comment": "Hvis filen lagres lokalt, blir det faktiske innholdet lagret ved hjelp av datatypen Multimedia. For eksempel: RTF eller PDF for et dokument; JPG for et bilde; MP4 for en video; eller WAV for en lydfil. Full liste over tilgjengelige mediatyper: https://specifications.openehr.org/releases/TERM/latest/SupportTerminology.html#_media_types\r\nHvis filen lagres et sted utenfor den elektroniske journalen, kan adressen til filen bli lagret ved hjelp av URI-attributtet i multimediedatatypen. Multimedia-datatypen har mange RM-attributter, for eksempel filstørrelse og URI til en ekstern kilde - se https://specifications.openehr.org/releases/RM/latest/data_types.html#_dv_multimedia_class.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Navn på innhold",
+        "description": "Beskrivende navn eller tittel på mediafilen.",
+        "comment": "En beskrivelse av innholdet i mediafilen. For eksempel: \"Brannsår høyre hånd #1\" eller \"Kardiologisk videokonsultasjon 2. mai\". Bruk avtalt standardisert navnekonvensjon dersom det er mulig.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Opprettet dato",
+        "description": "Dato/klokkeslett, delvis dato eller periode da multimediafilen ble generert eller laget.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Beskrivelse",
+        "description": "Fritekstlig beskrivelse av mediafilen.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om mediafilen som ikke dekkes av andre elementer.",
+        "adl14_code": "at0007"
+    },
+    "id11": {
+        "text": "ID",
+        "description": "Unik identifikator til mediafilen.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Kildeenhet",
+        "description": "Detaljer om enheten som ble brukt til å generere eller skape mediafilen.",
+        "comment": "For eksempel: kamera som ble brukt til å ta bildet.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Forfatter",
+        "description": "Detaljer om personen eller organisasjonen som genererte eller skapte mediafilen.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere strukturerte detaljer om mediafilen.",
+        "adl14_code": "at0013"
+    }
+}

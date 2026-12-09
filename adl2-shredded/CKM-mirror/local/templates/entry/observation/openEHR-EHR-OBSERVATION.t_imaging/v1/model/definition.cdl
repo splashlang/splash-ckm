@@ -1,0 +1,14 @@
+	OBSERVATION[id1.1] matches {
+		/data[id2]/events[id3]/data[id4]/items[id5]/value[id9002]/value matches {"Pelvic ultrasound"}
+		/data[id2]/events[id3]/data[id4]/items matches {
+			ELEMENT[id56] occurrences matches {0} 
+			ELEMENT[id62] occurrences matches {0} 
+			ELEMENT[id15] occurrences matches {0} 
+			use_archetype CLUSTER[id45.1, openEHR-EHR-CLUSTER.t_imaging-imaging_exam.v1] occurrences matches {0..1} 
+			allow_archetype CLUSTER[id45] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.imaging_exam(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+	}
+

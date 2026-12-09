@@ -1,0 +1,11 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record information about a single food item consumed by an individual.",
+    "use": "Use to record information about a single food item consumed by an individual.\r\n\r\nMultiple instances of this archetype could be used to record each food consumed by an individual within a specified timeframe as part of a food diary.\r\n\r\nThis archetype may be extended using specific CLUSTER archetypes that represent further detail about the food item, such as CLUSTER.macronutrient or CLUSTER.micronutrient and other related archetypes.",
+    "misuse": "Not to be used to record planned consumption of a food item.",
+    "keywords": [
+        "nutrition",
+        "diet",
+        "diary"
+    ]
+}

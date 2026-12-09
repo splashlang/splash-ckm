@@ -1,0 +1,110 @@
+{
+    "id1": {
+        "text": "Medical device",
+        "description": "An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Device name",
+        "description": "Identification of the medical device, preferably by a common name, a formal fully descriptive name or, if required, by class or category of device.",
+        "comment": "This data element will capture the term, phrase or category used in clinical practice. For example: <brand name><machine> (XYZ Audiometer); <size> <brand name> <intravenous catheter> (14G Jelco IV catheter); or <brand name/type> <implant>. Coding with a terminology is desirable, where possible, although this may be local and depending on local supplies available.\r\n",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Description",
+        "description": "Narrative description of the medical device.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Type",
+        "description": "The category or kind of device.",
+        "comment": "Not applicable if a category is already recorded in 'Device name'.\r\n Example: if the 'Device' is named as a 'urinary catheter'; the 'Type' may be recorded as 'indwelling' or 'condom'.Coding with a terminology is desirable, where possible. This may include use of GTIN or EAN numbers.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Manufacturer",
+        "description": "Name of manufacturer.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Date of manufacture",
+        "description": "Date the device was manufactured.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Batch/Lot number",
+        "description": "The number assigned by the manufacturer which identifies a group of items manufactured at the same time, usually found on the label or packaging material.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Date of expiry",
+        "description": "Date after which the device/product is no longer fit for use, usually found on the device itself or printed on the accompanying packaging.",
+        "comment": "This date usually applies only to single use or disposable devices.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Comment",
+        "description": "Additional narrative about the device not captured in other fields.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Properties",
+        "description": "Further details about specific properties about the medical device.",
+        "adl14_code": "at0009"
+    },
+    "id19": {
+        "text": "Components",
+        "description": "Additional structured informations about identified components of the device.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Asset management",
+        "description": "Further details about management and maintenance of the device.",
+        "comment": "For example: Owner, Contact details, Location, Network address, Date due for replacement, Calibration details etc.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Serial number",
+        "description": "Number assigned by the manufacturer which can be found on the device, and should be specific to each device., its label, or accompanying packaging.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Unique device identifier (UDI)",
+        "description": "A numeric or alphanumeric string that is associated with this device within a given system.",
+        "comment": "Often fixed to the device as a barcode.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Catalogue number",
+        "description": "The exact number assigned by the manufacturer, as it appears in the manufacturer's catalogue, device labeling, or accompanying packaging.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Model number",
+        "description": "The exact model number assigned by the manufacturer and found on the device label or accompanying packaging.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Other identifier",
+        "description": "Unspecified identifier, which can be further specified in a template or at run time.",
+        "comment": "Coding of the name of the identifier with a coding system is desirable, if available.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Software version",
+        "description": "Identification of the version of software being used in the medical device.",
+        "comment": "When the medical device is an actual software application, record the version of the software using this data element. When the medical device has multiple software applications embedded within it, record each software component in a separate CLUSTER archetype within the Components SLOT - either as a nested instance of another CLUSTER.device archetype or using a CLUSTER archetype designed specifically for recording software details (but not yet available at time of this archetype development).",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Extension",
+        "description": "Additional information required to capture local context or to align with other reference models/formalisms.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Multimedia",
+        "description": "Digital representation of the device.",
+        "comment": "For example: a technical diagram of a device, or a digital image.",
+        "adl14_code": "at0027"
+    }
+}

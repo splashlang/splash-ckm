@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record the pathological classification and stage grouping of malignancies using the TNM system.",
+    "use": "Use to record the pathological classification, designated as pTNM, and stage grouping of malignancies.\r\n\r\nThis archetype has been designed to be nested inside an ENTRY or appropriate CLUSTER archetype which will provide a clinical or pathological context and the tumour type for the TNM record - for example: the 'Specific details' SLOT within the EVALUATION.problem_diagnosis archetype; or nested in an appropriate histopathology-related CLUSTER archetype within the OBSERVATION.laboratory_test_result context.\r\n\r\nEach cancer has a set of unique pTNM classification values. It is expected that this archetype will be further constrained to reflect the unique requirements for each tumour and edition of the TNM classification, using either an archetype specialisation or a template.\r\n\r\nWith certain types of tumours, such as Hodgkin and other non-Hodgkin lymphomas, a different system for designating the extent of disease and prognosis is used. In these circumstances only the stage group is defined.",
+    "misuse": "Not to be used to record the TNM clinical classification - use the CLUSTER.tnm archetype for this purpose.",
+    "keywords": [
+        "TNM, cancer, tumour, pTNM, grading, staging, malignancy, classification, grouping, stage, neoplasia"
+    ]
+}

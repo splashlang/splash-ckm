@@ -1,0 +1,20 @@
+{
+    "language": "[ISO_639-1::pt-pt]",
+    "purpose": "Para registar um ficheiro de media adquirido ou utilizado como parte do processo médico e detalhes sobre os metadados associados.",
+    "use": "Utilize para registar um ficheiro de media adquirido ou utilizado como parte do processo médico e detalhes sobre os metadados associados.\r\n\r\nA intenção deste arquétipo é apenas armazenar o ficheiro de media e os metadados que descrevem a sua captura. Este arquétipo estará aninhado dentro de outro arquétipo, geralmente uma OBSERVATION ou ACTION que conterá o contexto e as circunstâncias relacionadas com a captura do ficheiro de media. Por exemplo, os detalhes sobre a modalidade, visualização ou aspeto de uma imagem radiográfica e detalhes DICOM serão captados no arquétipo OBSERVATION.imaging_exam_result.\r\n\r\nOs exemplos incluem, mas não estão limitados a:\r\n- Uma foto de uma lesão;\r\n- Um diagrama da localização de um achado clínico específico;\r\n- Uma imagem radiológica;\r\n- Uma gravação áudio ou vídeo de uma entrevista;\r\n- Lâmina de patologia digitalizada;\r\n- Saída de dados de um dispositivo clínico, como por exemplo uma máquina de ECG; ou\r\n- Uma imagem digitalizada de documentação em papel ou notas clínicas manuscritas.\r\n\r\nO elemento de dados 'Conteúdo' permite que o ficheiro de media seja capturado e armazenado no registo de saúde utilizando o tipo de dados Multimedia. O tipo de dados Multimedia tem muitos atributos, como o tamanho do ficheiro e URI para uma fonte externa. Consulte https://specifications.openehr.org/releases/RM/latest/data_types.html#_dv_multimedia_class.\r\n\r\nSe tiver sido capturado mais do que um ficheiro de media, como imagens “antes” e “depois” de uma ferida, utilize uma instância separada deste arquétipo para representar cada ficheiro de media.\r\n\r\nSe uma série de ficheiros de media for representada como um único item, como uma tomografia computorizada, uma instância desse arquétipo pode ser utilizada para representar um caminho URI para o grupo.",
+    "misuse": "Não deve ser utilizado para representar informações, materiais instrucionais ou educativos fornecidos a um indivíduo ou ao seu cuidador, por exemplo, folhetos educativos para doentes. Utilize o CLUSTER.information_resource para este fim.\r\n\r\nNão deve ser utilizado para registar uma referência para uma base de conhecimento - utilize CLUSTER.knowledge_base_reference para este fim.",
+    "keywords": [
+        "imagem",
+        "áudio",
+        "texto",
+        "vídeo",
+        "aplicação",
+        "ficheiro",
+        "multimédia",
+        "DICOM",
+        "digital",
+        "documento",
+        "fotografia",
+        "voz"
+    ]
+}

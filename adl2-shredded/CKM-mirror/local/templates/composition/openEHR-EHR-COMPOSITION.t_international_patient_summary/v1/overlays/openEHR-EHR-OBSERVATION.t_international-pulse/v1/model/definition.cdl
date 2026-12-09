@@ -1,0 +1,23 @@
+	OBSERVATION[id1.1] matches {
+		/data[id3]/events[id4]/data[id2]/items matches {
+			ELEMENT[id1005] occurrences matches {0} 
+			ELEMENT[id6] occurrences matches {0} 
+			ELEMENT[id1055] occurrences matches {0} 
+			ELEMENT[id1030] occurrences matches {0} 
+			ELEMENT[id1022] occurrences matches {0} 
+			ELEMENT[id1023] occurrences matches {0} 
+			ELEMENT[id1059] occurrences matches {0} 
+		}
+		/data[id3]/events[id4]/state[id13]/items matches {
+			ELEMENT[id14] occurrences matches {0} 
+			ELEMENT[id1018] occurrences matches {0} 
+		}
+		/data[id3]/events matches {
+			INTERVAL_EVENT[id1036] occurrences matches {0} 
+		}
+		/protocol[id11]/items matches {
+			ELEMENT[id1019] occurrences matches {0} 
+			ELEMENT[id1037] occurrences matches {0} 
+		}
+	}
+

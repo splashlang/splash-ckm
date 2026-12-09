@@ -1,0 +1,18 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record details about measured fluids lost or excreted via any mechanism.",
+    "use": "Use to record details about measured fluids lost or excreted via any mechanism.\r\n\r\nThis archetype will be used to record details about:\r\n- each single fluid output measurement, for example the volume of each vomit; or\r\n- the total fluid output from a single source over a specified period of time, for example the total urine output over an 8 hour nursing shift.\r\n\r\nEach fluid measurement should be recorded using a separate instance of this archetype.\r\n\r\nThe details recorded using this fluid output archetype may inform fluid balance calculations. \r\n\r\nA fluid balance chart will typically require a combination of multiple instances of this archetype and multiple instances of OBSERVATION.fluid_input archetype to capture all of the various inputs and outputs, plus a single instance of the OBSERVATION.fluid_balance to record the overall fluid status.",
+    "misuse": "Not to be used to record fluid input. Use OBSERVATION.fluid_input for this purpose.\r\n\r\nNot to be used to record fluid balance calculations or to record the calculation of insensible fluid loss. Use OBSERVATION.fluid_balance for this purpose.",
+    "keywords": [
+        "fluid",
+        "balance",
+        "output",
+        "urine",
+        "vomit",
+        "drain",
+        "drainage",
+        "aspirate",
+        "exudate",
+        "loss"
+    ]
+}

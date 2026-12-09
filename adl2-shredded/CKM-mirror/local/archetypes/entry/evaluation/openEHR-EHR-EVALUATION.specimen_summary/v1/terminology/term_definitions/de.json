@@ -1,0 +1,136 @@
+{
+    "id1": {
+        "text": "Zusammenfassung zur Probe",
+        "description": "Zusammenfassende oder dauerhafte Informationen über eine Probe.",
+        "comment": "Zum Beispiel: eine entnommene Eizelle, eine Bakterienkultur, Tumorgewebe oder Gewebetransplantat.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Aufbewahrungs-Proben-ID",
+        "description": "Eindeutiger Identifikator für die Probe.",
+        "comment": "Zum Beispiel: SEC-ID (Single European Code) für Gewebe und Zellprodukte oder von Biobank generierte Bioproben-IDs wie „Kit_KFO241_123456789_BLD_01“.",
+        "adl14_code": "at0002"
+    },
+    "id9": {
+        "text": "Probendetails",
+        "description": "Detaillierte Angaben zur Bioprobe.",
+        "comment": "Zum Beispiel: Art der Probe, Datum und Uhrzeit der Entnahme, Verarbeitungsdetails und Aufbewahrung der Probe.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Standort der Biobank",
+        "description": "Angaben zur Biobank/Lagerort der Probe.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Entsorgungsgrund",
+        "description": "Der Grund für die Entsorgung der Probe.",
+        "comment": "Zum Beispiel: Ablaufdatum, gesetzliche Regelung, Widerruf der Einwilligung, Qualitätsprobleme.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Zeitpunkt der Entsorgung",
+        "description": "Datum/Uhrzeit für die endgültige Entsorgung der Probe.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Haltbarkeitsdatum",
+        "description": "Das Datum, nach der die Probe nicht verwendet werden darf.",
+        "comment": "Verfallsdatum, das sich auf die Qualität der Probe bezieht.",
+        "adl14_code": "at0012"
+    },
+    "id15": {
+        "text": "Letzte Aktualisierung",
+        "description": "Das Datum, an dem diese Zusammenfassung zu der Probe zuletzt aktualisiert wurde.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Beschreibung über die Probe, die nicht in anderen Bereichen erfasst wurde.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Zusätzliche Angaben",
+        "description": "Zusätzliche strukturierte Details in Bezug auf die gelagerte Probe.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Zeitpunkt der Einlagerung",
+        "description": "Das Datum und die Uhrzeit der Einlagerung der Bioprobe.",
+        "adl14_code": "at0018"
+    },
+    "id21": {
+        "text": "Probenlagerung",
+        "description": "Der Aufbewahrungsort der Probe innerhalb der Biobank/Organisation.",
+        "comment": "Zum Beispiel; „Tank-1, Behälter-2, Stock-1, Becher-4, Kiste-3“ oder „P1-1-3-4-150“ oder „Fach-1, Koordinaten R3-C2“.\r\n\r\nDieses Datenelement hat das Vorkommen 0..*, um die Darstellung separater Positionen oder Koordinaten in einer Aufbewahrungshierarchie zu ermöglichen.",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Verwendung",
+        "description": "Details über die Verwendung der Probe.",
+        "comment": "Zur Darstellung der Verwendung aller Teile oder eines Teils der Probe.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Verwendungsgrund",
+        "description": "Der Grund für die Verwendung der Probe.",
+        "comment": "Zum Beispiel: Besamung, Untersuchung, Forschung im Projekt-ID 5454.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Zeitpunkt der Verwendung",
+        "description": "Das Datum und die Uhrzeit der Verwendung der Probe.",
+        "adl14_code": "at0024"
+    },
+    "id27": {
+        "text": "Verwendete Menge",
+        "description": "Die Menge der verwendeten Probe.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Kommentar zur Verwendung",
+        "description": "Kommentar zur Verwendung der Probe.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Restmenge",
+        "description": "Die Restmenge der zur Verwendung verfügbaren Probe.",
+        "comment": "Wenn kein Anteil der Proben verwendet wurde, entspricht dies der entnommenen Menge.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Verwendete Anzahl",
+        "description": "Die Anzahl der Einheiten der verwendeten Probe.",
+        "comment": "Zum Beispiel: Anzahl Röhrchen, Embryonen, Objektträger, Kanülen.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Verbleibende Anzahl",
+        "description": "Die verbleibenden Einheiten der Probe, die zur Verwendung verfügbar sind.",
+        "comment": "Zum Beispiel: verbleibende Anzahl an Röhrchen, Embryonen, Objektträgern, Kanülen.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Beschreibung",
+        "description": "Einfache Beschreibung über die Geschichte oder/und den Kontext der Probe.",
+        "comment": "Zum Beispiel, der Grund für die Aufbewahrung der Probe, warum die Probe entnommen wurde.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Probenbezeichnung",
+        "description": "Name, Art oder Bezeichner der Probe.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Rechtliches Ablaufdatum",
+        "description": "Das Datum, nach dem die Probe auf der Grundlage eines gesetzlich festgelegten Ablaufdatums nicht mehr verwendet werden darf.",
+        "comment": "Zum Beispiel, die Zustimmung zur Verwendung der Probe wurde nur bis zu einem bestimmten Datum erteilt.",
+        "adl14_code": "at0033"
+    }
+}

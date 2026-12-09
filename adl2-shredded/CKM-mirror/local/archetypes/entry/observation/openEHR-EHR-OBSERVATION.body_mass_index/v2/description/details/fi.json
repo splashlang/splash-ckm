@@ -1,0 +1,17 @@
+{
+    "language": "[ISO_639-1::fi]",
+    "purpose": "*To record the Body Mass Index (BMI) of an individual.(en)",
+    "use": "*Use to record the Body Mass Index of both adults and children.\r\n\r\nUse to enter the Body Mass Index either manually (ie calculated and directly entered by the clinician), or automatically (ie calculation and entry is done automatically by a software application, based on separate height and weight measurements).\r\n\r\nFormulas: Body Mass Index is commonly calculated as weight (kg) / [height (m) squared]. This is the assumed formula unless otherwise specified in the Formula element within Protocol. Alternatively estimate Body Mass Index using pounds and inches: weight (lb) / [height (in) squared] x 703 (with ounces (oz) and fractions changed to decimal values).\r\n\r\nIn some situations the Body Mass Index formula is corrected eg for use in amputees - this specific formula can be recorded as part of the protocol.  Alternatively the common Body Mass Index calculation can be used with amputees and similar injuries or disabilities if using adjusted height and/or adjusted weight, as appropriate, rather than actual height and weight.   See openEHR-EHR-OBSERVATION.height-adjusted and openEHR-EHR-OBSERVATION.body_weight-adjusted.\r\n\r\nSee WHO reference re adjusting height/length for Body Mass Index in paediatrics. \r\n\r\nIn children and teens, BMI needs to be assessed using age-related reference charts.(en)",
+    "misuse": "*Not intended to record information regarding Body Mass Index percentiles - these will be recorded in separate archetypes.(en)",
+    "keywords": [
+        "*obesity(en)",
+        "*index(en)",
+        "*body mass(en)",
+        "*BMI(en)",
+        "*anorexia(en)",
+        "*Quetelet(en)",
+        "*malnutrition(en)",
+        "*failure to thrive(en)",
+        "*bulimia(en)"
+    ]
+}

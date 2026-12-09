@@ -1,0 +1,177 @@
+{
+    "id1": {
+        "text": "Endereço",
+        "description": "Endereço.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Itens do endereço",
+        "description": "Itens do endereço.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Linhas de endereço",
+        "description": "Uma composição de um ou mais componentes padrões do endereço que fornece uma descrição geográfica/física de uma localização e que, usada em conjunto com outros componentes de nível mais alto do endereço, isto é, 'Subúrbio/cidade/nome da localidade', 'Código Postal', 'Estado/território/província', e 'País', formam um endereço geográfico/físico completo.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Bairro",
+        "description": "Bairro do Logradouro.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Setor censitário",
+        "description": "Código do setor censitário.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Caixa Postal",
+        "description": "Um número único atribuído a um endereço postal conforme designado pelo serviço postal.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "CEP",
+        "description": "O código para uma área de entrega postal, alinhada com a localidade, subúrbio ou local para o endereço, conforme definido pelo serviço postal.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Município",
+        "description": "O nome completo da localidade que contém o endereço específico de uma pessoa/organização.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Estado",
+        "description": "Um identificador da Província, Estado ou Território que contém o endereço.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "País",
+        "description": "Um código que representa o país componente de um endereço.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Indicador de acurácia da data de início de validade do endereço",
+        "description": "Uma indicação da acurácia da data de início de validade do endereço. Ela é expressa por meio de uma sequência de três caracteres com os valores possíveis A (acurada), E (estimada) ou U (desconhecida) cada um. Os caracteres representam a acurácia para o ano, mês e ano respectivamente. Este elemento foi introduzido para permitir a representação da acurácia de acordo com a norma ISO 22220, mas o modelo de referência do openEHR representa a acurácia da data de modo diferente (veja a especificação dos tipos de dados).",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Indicador de acurácia da data final de validade do endereço",
+        "description": "Uma indicação da acurácia da data final de validade do endereço. Ela é expressa por meio de uma sequência de três caracteres com os valores possíveis A (acurada), E (estimada) ou U (desconhecida) cada um. Os caracteres representam a acurácia para o ano, mês e ano respectivamente. Este elemento foi introduzido para permitir a representação da acurácia de acordo com a norma ISO 22220, mas o modelo de referência do openEHR representa a acurácia da data de modo diferente (veja a especificação dos tipos de dados).",
+        "adl14_code": "at0011"
+    },
+    "id22": {
+        "text": "Abreviação do tipo de sub-unidade",
+        "description": "A especificação do tipo de uma parte identificada separadamente em um edifício/complexo, marina, etc, para distinguí-la de outras.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Número da sub-unidade",
+        "description": "A especificação do número do identificador de um edifício/complexo, marina, etc, para distinguí-lo de outros.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Nome do edifício/propriedade",
+        "description": "O nome completo usado para identificar a propriedade física ou o edifício como parte de sua localização.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Número do andar/nível",
+        "description": "Descritor usado para identificar o andar ou nível de um complexo/edifício de múltiplos andares.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Tipo do andar/nível",
+        "description": "Descritor usado para classificar o tipo de andar ou nível de um complexo/edifício de múltiplos andares.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Número do lote",
+        "description": "Seção, Número no Loteamento.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Tipo do Logradouro",
+        "description": "Um código que identifica o tipo de logradouro público.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Logradouro",
+        "description": "O nome que identifica um logradouro público e o diferencia de outros no mesmo subúrbio/cidade/localidade.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Número",
+        "description": "O número de referência (numérico ou string) da residência ou propriedade que é único em um nome de logradouro, subúrbio.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Sufixo do logradouro",
+        "description": "Termo usado para qualificar um nome de logradouro adequado para uma referência direcional.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Visualização da linha de endereço",
+        "description": "Como a linha de endereço é visualizada pelo usuário.",
+        "adl14_code": "at0031"
+    },
+    "at461": {
+        "text": "Comercial",
+        "description": "Usado para indicar um endereço que é a localização física de um escritório ou de um negócio no qual uma entidade pode ser contactada.",
+        "adl14_code": "at0461"
+    },
+    "at462": {
+        "text": "Correio ou postal",
+        "description": "Usado para indicar um endereço que é somente para correspondência e/ou cobrança.",
+        "adl14_code": "at0462"
+    },
+    "at463": {
+        "text": "Acomodação temporária",
+        "description": "Acomodação temporária (tal como um endereço de uma pessoa que usualmente reside no exterior ou onde o fornecedor do endereço está em uma acomodação temporária devido a renovação ou tratamento).",
+        "adl14_code": "at0463"
+    },
+    "at464": {
+        "text": "Residencial",
+        "description": "Usado para indicar onde a pessoa está morando. Observe que este código não é válido para organizações.",
+        "adl14_code": "at0464"
+    },
+    "at465": {
+        "text": "Sem endereço fixo",
+        "description": "Usado onde a pessoa não possui endereço fixo.",
+        "adl14_code": "at0465"
+    },
+    "at466": {
+        "text": "Desconhecido/Não declarado/Descrito inadequadamente",
+        "description": "Desconhecido/Não declarado/Descrito inadequadamente pode também ser usado onde a pessoa não possui endereço fixo ou não deseja ter o seu endereço residencial ou para correspondência registrado.",
+        "adl14_code": "at0466"
+    },
+    "ac0": {
+        "text": "Códigos de tipos de edifício",
+        "description": "Códigos válidos para tipo de edifício.",
+        "adl14_code": "ac0000"
+    },
+    "ac1": {
+        "text": "Códigos de logradouros",
+        "description": "Códigos válidos para tipo de logradouro.",
+        "adl14_code": "ac0001"
+    },
+    "ac2": {
+        "text": "Códigos de sufixos de logradouro",
+        "description": "Códigos válidos para sufixos de logradouro.",
+        "adl14_code": "ac0002"
+    },
+    "ac3": {
+        "text": "Códigos de estados",
+        "description": "Códigos válidos para estados.",
+        "adl14_code": "ac0003"
+    },
+    "ac4": {
+        "text": "Códigos de países",
+        "description": "Códigos válidos para países.",
+        "adl14_code": "ac0004"
+    },
+    "ac9000": {
+        "text": "Endereço (synthesised)",
+        "description": "Endereço. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

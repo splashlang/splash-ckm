@@ -1,0 +1,238 @@
+{
+    "id1": {
+        "text": "Helseinformasjon/undervisning",
+        "description": "Detaljer om kommunikasjon som har til hensikt å øke evne til å forstå og anvende helseinformasjon, og å mestre praktiske ferdigheter eller livet relatert til helsetilstanden.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Emne",
+        "description": "Navn på tema for helseinformasjonen/undervisningen.",
+        "comment": "Emnet kan være et identifisert enkelt tema eller en ferdighet, eller kan være navnet på et kurs som går over flere økter eller konsultasjoner. Navnet kan indikere om helseinformasjonen/undervisningen var rettet mot en gruppe eller et enkelt individ.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Beskrivelse",
+        "description": "Beskrivelse i fritekst om helseinformasjonen/undervisningen.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Metode",
+        "description": "Hvilken metode som ble brukt da helseinformasjon/undervisning ble kommunisert.",
+        "comment": "For eksempel muntlig, skriftlig, demonstrasjon, praktisk øving eller mobilapplikasjon.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Helseinformasjon/undervisning planlagt",
+        "description": "Helseinformasjon/undervisning er planlagt, men ingen aktivitet er gjort for å initiere den.",
+        "adl14_code": "at0006"
+    },
+    "at6": {
+        "text": "Helseinformasjon/undervisning planlagt",
+        "description": "Helseinformasjon/undervisning er planlagt, men ingen aktivitet er gjort for å initiere den.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Helseinformasjon/undervisning tidsfestet",
+        "description": "Det er gjort en avtale for når helseinformasjonen/undervisningen skal gjennomføres.",
+        "adl14_code": "at0007"
+    },
+    "at7": {
+        "text": "Helseinformasjon/undervisning tidsfestet",
+        "description": "Det er gjort en avtale for når helseinformasjonen/undervisningen skal gjennomføres.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Helseinformasjon/undervisning gjennomført",
+        "description": "Helseinformasjon/undervisning er utført eller informasjonsmateriellet er overlevert. Dette kan være når en av flere økter er gjennomført, eller et emne er informert om eller undervist i, uten at man har nådd målet for informasjonen/undervisningen og status kan settes til \"Helseinformasjon/undervisning fullført\".",
+        "adl14_code": "at0008"
+    },
+    "at8": {
+        "text": "Helseinformasjon/undervisning gjennomført",
+        "description": "Helseinformasjon/undervisning er utført eller informasjonsmateriellet er overlevert. Dette kan være når en av flere økter er gjennomført, eller et emne er informert om eller undervist i, uten at man har nådd målet for informasjonen/undervisningen og status kan settes til \"Helseinformasjon/undervisning fullført\".",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Årsak",
+        "description": "Årsak til at det aktuelle prosesstrinnet ble utført.",
+        "comment": "For eksempel: prosesstrinnet \"Helseinformasjon/undervisning midlertidig stanset - Pasient for sliten til å fortsette\" eller prosesstrinnet \"Helseinformasjon/undervisning ikke fullført - Deltok ikke på alle øktene\".",
+        "adl14_code": "at0010"
+    },
+    "id14": {
+        "text": "Helseinformasjon/undervisning fullført",
+        "description": "Alle planlagte aktiviteter for helseinformasjon/undervisning er gjennomført.",
+        "adl14_code": "at0013"
+    },
+    "at13": {
+        "text": "Helseinformasjon/undervisning fullført",
+        "description": "Alle planlagte aktiviteter for helseinformasjon/undervisning er gjennomført.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Helseinformasjon/undervisning utsatt",
+        "description": "Helseinformasjon/undervisning er utsatt før den er påbegynt.",
+        "adl14_code": "at0014"
+    },
+    "at14": {
+        "text": "Helseinformasjon/undervisning utsatt",
+        "description": "Helseinformasjon/undervisning er utsatt før den er påbegynt.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Helseinformasjon/undervisning er kansellert",
+        "description": "Helseinformasjon/undervisning er kansellert før den er påbegynt.",
+        "adl14_code": "at0015"
+    },
+    "at15": {
+        "text": "Helseinformasjon/undervisning er kansellert",
+        "description": "Helseinformasjon/undervisning er kansellert før den er påbegynt.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Helseinformasjon/undervisning ikke fullført",
+        "description": "Helseinformasjon/undervisning ble avbrutt før den ble fullført.",
+        "adl14_code": "at0016"
+    },
+    "at16": {
+        "text": "Helseinformasjon/undervisning ikke fullført",
+        "description": "Helseinformasjon/undervisning ble avbrutt før den ble fullført.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Helseinformasjon/undervisning midlertidig stanset",
+        "description": "Helseinformasjon/undervisning, eller serien av økter er midlertidig stanset etter at den/de ble påbegynt.",
+        "adl14_code": "at0017"
+    },
+    "at17": {
+        "text": "Helseinformasjon/undervisning midlertidig stanset",
+        "description": "Helseinformasjon/undervisning, eller serien av økter er midlertidig stanset etter at den/de ble påbegynt.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Helseinformasjon/undervisning anbefalt",
+        "description": "Helseinformasjon/undervisning er anbefalt, men ingen aktivitet er gjort for å initiere den.",
+        "adl14_code": "at0018"
+    },
+    "at18": {
+        "text": "Helseinformasjon/undervisning anbefalt",
+        "description": "Helseinformasjon/undervisning er anbefalt, men ingen aktivitet er gjort for å initiere den.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Resultat",
+        "description": "Beskrivelse av resultatet av helseinformasjonen/undervisningen.",
+        "comment": "For eksempel: En fritekstbeskrivelse om individets forståelse og kompetanse sett fra den som gir informasjonen/undervisningen sitt synspunkt eller videreformidlet av individet selv, eller \"Bestått\"/\"Ikke bestått\". Koding med ekstern terminologi er mulig.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Sesjonsnummer",
+        "description": "Nummeret på sesjonen dersom det er en serie på et antall økter.",
+        "adl14_code": "at0020"
+    },
+    "id24": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Detaljer om materiell",
+        "description": "Strukturerte detaljer om opplæringsmateriellet som er gitt til individet.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Planlagt dato/tid",
+        "description": "Dato eller dato/tid når undervisningsaktiviteten er planlagt utført.",
+        "comment": "Kun til bruk i forbindelse med prosesstrinnet \"Helseinformasjon/undervisning tidsfestet\".",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om aktiviteten eller prosesstrinnet som ikke representeres i andre elementer.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Rekvirent",
+        "description": "Detaljer om helsepersonellet eller organisasjonen som har rekvirert helseinformasjonen/undervisningen.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Mottaker",
+        "description": "Detaljer om helsepersonellet eller organisasjonen som mottar forespørselen om helseinformasjon/undervisning.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "RekvisisjonsID",
+        "description": "Den lokale IDen tilordnet rekvisisjonen av helsepersonellet eller organisasjonen som har rekvirert helseinformasjonen/undervisningen.",
+        "comment": "Tilsvarer \"Placer Order Number\" i HL7 v2-spesifikasjonene.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Mottakers rekvisisjonsID",
+        "description": "IDen tilordnet rekvisisjonen av helsepersonellet eller organisasjonen som mottar forespørselen.",
+        "comment": "Tilsvarer \"Filler Order Number\" i HL7 v2-spesifikasjonene.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Subjektet",
+        "description": "Mottakeren av helseinformasjon/undervisning.",
+        "comment": "I de fleste tilfeller er dette det samme som helsetjenestemottaker. Dette elementet er mest relevant dersom mottaker av helseinformasjonen/undervisningen mottar denne på vegne av individet det gjelder, for eksempel pårørende, omsorgsperson, barn, forelder, lærer eller helsepersonell.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere strukturerte detaljer om helseinformasjonen/undervisningen.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Detaljer om tolking",
+        "description": "Detaljer om tolking som ble utført.",
+        "comment": "Inkludert språk, metode og identifisering av den som utførte tolkingen.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Klinisk indikasjon",
+        "description": "Den kliniske årsaken for den forespurte helseinformasjon/undervisningsaktiviteten.",
+        "comment": "For eksempel: \"Diabetes\" eller \"Kreftbehandling\". Koding av indikasjonen med et kodeverk er ønskelig, dersom tilgjengelig. Dette dataelementet tillater flere forekomster.",
+        "adl14_code": "at0035"
+    },
+    "at9000": {
+        "text": "* planned (en)",
+        "description": "* planned (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* postponed (en)",
+        "description": "* postponed (en)",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "* cancelled (en)",
+        "description": "* cancelled (en)",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "* scheduled (en)",
+        "description": "* scheduled (en)",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "* active (en)",
+        "description": "* active (en)",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "* suspended (en)",
+        "description": "* suspended (en)",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "* aborted (en)",
+        "description": "* aborted (en)",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "* complete (en)",
+        "description": "* complete (en)",
+        "adl14_code": "at9007"
+    }
+}

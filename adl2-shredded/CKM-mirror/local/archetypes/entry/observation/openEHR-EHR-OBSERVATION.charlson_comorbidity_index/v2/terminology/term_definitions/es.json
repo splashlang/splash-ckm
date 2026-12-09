@@ -1,0 +1,323 @@
+{
+    "id1": {
+        "text": "Índice de Comorbilidad de Charlson (CCI)",
+        "description": "Una herramienta de evaluación utilizada para predecir el riesgo de muerte por enfermedades comórbidas.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Cualquier evento",
+        "description": "Por defecto, punto en el tiempo no especificado o evento de intervalo que puede ser definido explícitamente en una plantilla o durante la ejecución.",
+        "adl14_code": "at0002"
+    },
+    "id7": {
+        "text": "Enfermedad vascular periférica",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Sí",
+        "description": "Claudicación intermitente o bypass previo por insuficiencia arterial crónica, antecedentes de gangrena o insuficiencia arterial aguda, o aneurisma torácico o abdominal no tratado (≥6 cm).",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Insuficiencia cardíaca congestiva",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Sí",
+        "description": "Disnea de esfuerzo o nocturna paroxística que ha respondido sintomáticamente (o en el examen físico) a digitálicos, diuréticos o agentes reductores de la poscarga.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Infarto de miocardio",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Sí",
+        "description": "Antecedentes de infarto de miocardio confirmado o probable (cambios en el ECG y/o cambios enzimáticos).",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Enfermedad cerebrovascular",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Sí",
+        "description": "Antecedentes de accidente cerebrovascular (ACV) con secuelas menores o inexistentes y ataques isquémicos transitorios (AIT).",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Demencia",
+        "description": "",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Sí",
+        "description": "Demencia o déficit cognitivo crónico",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Enfermedad pulmonar crónica",
+        "description": "",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Sí",
+        "description": "Enfermedad pulmonar crónica leve, moderada o severa.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Enfermedad ulcerosa",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Sí",
+        "description": "Antecedentes de tratamiento para enfermedad ulcerosa o de sangrado por úlcera, o antecedente de sangrado gastrointestinal que requirió transfusiones debido a causas distintas a la enfermedad ulcerosa.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Enfermedad hepática",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Ninguna",
+        "description": "",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Leve",
+        "description": "Cirrosis sin hipertensión portal ni hepatitis crónica",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Enfermedad del tejido conectivo",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Sí",
+        "description": "",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Diabetes mellitus",
+        "description": "",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Ausente o controlada con dieta",
+        "description": "",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "No complicada",
+        "description": "Diabetes mellitus tratada con insulina o hipoglucemiantes orales, pero no solo con dieta.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Hemiplejía",
+        "description": "",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Sí",
+        "description": "",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Enfermedad renal moderada o severa",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Sí",
+        "description": "Moderada: creatinina >3 mg/dL (0,27 mmol/L). Severa: en diálisis, trasplante renal previo, uremia.",
+        "adl14_code": "at0041"
+    },
+    "id46": {
+        "text": "Tumor sólido",
+        "description": "",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "Ninguno",
+        "description": "",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "Leucemia",
+        "description": "",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Localizado",
+        "description": "Tumor sólido sin metástasis documentadas.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0049"
+    },
+    "id51": {
+        "text": "Linfoma",
+        "description": "",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "Sí",
+        "description": "",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0052"
+    },
+    "at53": {
+        "text": "Sí",
+        "description": "",
+        "adl14_code": "at0053"
+    },
+    "id61": {
+        "text": "SIDA",
+        "description": "",
+        "adl14_code": "at0060"
+    },
+    "id62": {
+        "text": "Grupo etario",
+        "description": "La categoría de edad del paciente.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "< 50 años",
+        "description": "",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "50-59 años",
+        "description": "",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "60-69 años",
+        "description": "",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "70-79 años",
+        "description": "",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "≥ años",
+        "description": "",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "Moderada a severa",
+        "description": "Moderada: cirrosis con hipertensión portal, pero sin sangrado. Severa: cirrosis con hipertensión portal y antecedentes de sangrado variceal.",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "Daño en órganos diana",
+        "description": "Diabetes con daño en órganos diana",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Metastásico",
+        "description": "Tumor sólido metastásico.",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "Sí",
+        "description": "Pacientes con SIDA confirmado o probable, es decir, complejo relacionado con el SIDA.",
+        "adl14_code": "at0071"
+    },
+    "id73": {
+        "text": "Puntuación CCI total",
+        "description": "La suma total de cada variable componente para el Índice de Comorbilidad de Charlson.",
+        "adl14_code": "at0072"
+    },
+    "id74": {
+        "text": "Supervivencia estimada a 10 años",
+        "description": "La tasa de supervivencia estimada a 10 años.",
+        "adl14_code": "at0073"
+    },
+    "id75": {
+        "text": "Extensión",
+        "description": "Información adicional requerida para ampliar el modelo con contenido local o alinear con otros modelos de referencia o formalismos.",
+        "comment": "Por ejemplo: requisitos de información local; o metadatos adicionales para alinearse con FHIR.",
+        "adl14_code": "at0074"
+    },
+    "id5": {
+        "text": "ITEM_TREE",
+        "description": "",
+        "adl14_code": "at0004"
+    },
+    "at9000": {
+        "text": "Real calificado",
+        "description": "Real calificado",
+        "adl14_code": "at9000"
+    }
+}

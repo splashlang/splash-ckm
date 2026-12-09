@@ -1,0 +1,15 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Att mäta huvudomfånget.",
+    "use": "Används för att mäta den största huvudomkretsen.\r\nDenna arketyp kan även användas för att registrera en uppskattning av huvudomkretsen i ett kliniskt scenario där det inte är möjligt att få ett exakt mätvärde, exempelvis vid mätning av ett icke-samarbetsvilligt barn. Detta har inte modellerats explicit i arketypen. OpenEHRs referensmodell tillåter attribut för approximation till vilken som helst kvantitetsdatatyp. \r\n\r\n\r\nVid användning kan exempelvis applikationens gränssnitt tillåta kliniker att välja en kryssruta som indikerar att det registrerade huvudomfånget är en uppskattning istället för den verkliga. Ett utlåtande som identifierar att mätningen av huvudomfånget inte är exakt kan registreras i fältet \"Påverkande faktorer\".\r\n",
+    "misuse": "Används inte för att mäta omkretsen av en annan kroppsdel. Då ska istället OBSERVATION.body_segment användas, förutsatt att det inte finns en specifik arketyp som är mer lämplig till ändamålet som exempelvis observation. waist_circumference.",
+    "keywords": [
+        "antropometri",
+        "mätning",
+        "uppskattning",
+        "omfång",
+        "-huvud?",
+        "perimeter",
+        "*HC(en)"
+    ]
+}

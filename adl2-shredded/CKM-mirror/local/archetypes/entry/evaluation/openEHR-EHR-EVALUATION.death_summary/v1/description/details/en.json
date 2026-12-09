@@ -1,0 +1,17 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record summary information about the circumstances and context of the death of an individual, excluding the cause(s) of death.",
+    "use": "Use to record summary information about the circumstances and context of the death of an individual, excluding the cause(s) of death.\r\n\r\nThis archetype has been designed to carry the details about the death of an individual that only need to be recorded once within a health record, including, but not limited to:\r\n- the date and time of death;\r\n- the place of death, as a category, named place or an address; \r\n- context about the death of a mother giving birth;\r\n- context about the death of a newborn; and\r\n- manner and circumstances related to the death.\r\n\r\nIt is anticipated that one or more data elements in this archetype may be used in the following use cases:\r\n- Death certificate - date/time of death and location of death;\r\n- Post mortem report - describing known circumstances related to the death, including information related to maternal, fetal or neonatal death.\r\n- Disease registries.",
+    "misuse": "Not to be used to record information about the formal cause(s) of death - use EVALUATION.cause_of_death for this purpose.\r\n\r\nNot to be used to record information about post-mortem examination findings such as lividity or rigor mortis - use appropriate examination-related findings within the COMPOSITION.report-post_mortem container archetype.\r\n\r\nNot to be used to record information about vital status - use OBSERVATION.vital_status for this purpose.",
+    "keywords": [
+        "certificate",
+        "death",
+        "MCCD",
+        "dead",
+        "summary",
+        "note",
+        "killed",
+        "attestation",
+        "fatal accident"
+    ]
+}

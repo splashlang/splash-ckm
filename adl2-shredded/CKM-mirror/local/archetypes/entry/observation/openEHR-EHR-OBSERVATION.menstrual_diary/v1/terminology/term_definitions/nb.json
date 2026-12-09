@@ -1,0 +1,115 @@
+{
+    "id1": {
+        "text": "Menstruasjonsdagbok",
+        "description": "Detaljer om menstruasjonsblødningen og assosierte symptomer ved en spesifikk dag.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i et templat eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Blødningsmengde",
+        "description": "Semikvantitativ estimering av blødningsmengde den aktuelle dagen.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Lekkasje",
+        "description": "For eksempel kraftig menstruasjonsblødning som overskred absorpsjonkapasiteten til sanitærbind og andre menstruasjonsprodukter.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Kraftig menstruasjonsblødning",
+        "description": "Måtte for eksempel bytte tampong eller bind, med høy absorpsjonsevne, hver time til hver fjerde time.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Moderat menstruasjonsblødning",
+        "description": "Måtte for eksempel bytte tampong eller bind, med vanlig absorpsjonsevne, hver tredje til fjerde time.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Lett menstruasjonsblødning",
+        "description": "Måtte for eksempel bytte tampong eller bind, med lav eller vanlig absorpsjonsevne, en til tre ganger per dag.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Spotting",
+        "description": "For eksempel en bloddråpe eller to, behøver ikke bruke menstruasjonsprodukter.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Volum",
+        "description": "Estimert blodtap innenfor en 24 timers periode.",
+        "comment": "For eksempel ved å estimere volumet basert på et piktogram for vurdering av blodtap.",
+        "adl14_code": "at0010"
+    },
+    "id13": {
+        "text": "Per dag",
+        "description": "For å registrere én bestemt dag i en syklus.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Blodkoagler",
+        "description": "Tilstedeværelse av koagler.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Tilstede",
+        "description": "Det forekom blodkoagler i menstruasjonsblødningen.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Fraværende",
+        "description": "Det forekom ikke blodkoagler i menstruasjonsblødningen.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Farge",
+        "description": "Fargen på blodet.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Beskrivelse av spesifikk dag",
+        "description": "Fritekstbeskrivelse av den spesifikke dagen i menstruasjonssyklusen. For eksempel dag 2.",
+        "adl14_code": "at0018"
+    },
+    "id21": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere strukturerte detaljer om den spesifikke dagen i menstruasjonssyklusen.",
+        "comment": "For eksempel symptomer eller piktogram for vurdering av blodtap.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om den spesifikke dagen i menstruasjonssyklusen som ikke er omfattet av andre felt.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Ingen blødning",
+        "description": "Ingen menstruasjonsblødning.",
+        "adl14_code": "at0022"
+    },
+    "ac9000": {
+        "text": "Blødningsmengde (synthesised)",
+        "description": "Semikvantitativ estimering av blødningsmengde den aktuelle dagen. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Volume (en)",
+        "description": "* Volume (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Blodkoagler (synthesised)",
+        "description": "Tilstedeværelse av koagler. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

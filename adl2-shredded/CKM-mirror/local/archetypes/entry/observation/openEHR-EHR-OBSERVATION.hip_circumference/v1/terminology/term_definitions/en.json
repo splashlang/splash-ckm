@@ -1,0 +1,45 @@
+{
+    "id1": {
+        "text": "Hip circumference",
+        "description": "The measurement of the distance around the hips.",
+        "adl14_code": "at0000"
+    },
+    "id5": {
+        "text": "Hip circumference",
+        "description": "The measurement of the distance around the widest point of the hip and buttocks.",
+        "comment": "The measurement is usually taken at the widest point of the hips/buttocks.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Device",
+        "description": "Details about the device used for the measurement.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Comment",
+        "description": "Additional narrative about the hip circumference not captured in other fields.",
+        "adl14_code": "at0007"
+    },
+    "id10": {
+        "text": "Confounding factors",
+        "description": "Narrative description of any issues or factors that may impact on the measurement.",
+        "comment": "For example: uncooperative child.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0010"
+    },
+    "id13": {
+        "text": "Extension",
+        "description": "Additional information required to capture local context or to align with other reference models/formalisms.",
+        "comment": "For example: Local hospital departmental infomation or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0012"
+    },
+    "at9000": {
+        "text": "Length",
+        "description": "Length",
+        "adl14_code": "at9000"
+    }
+}

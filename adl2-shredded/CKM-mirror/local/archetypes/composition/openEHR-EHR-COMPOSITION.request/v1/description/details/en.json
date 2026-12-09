@@ -1,0 +1,11 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To request advice, a specified service or transfer of care from a healthcare provider or organisation about the subject of care.",
+    "use": "Use as basis for a request for advice, a service or transfer of care from a healthcare provider or organisation about the subject of care. This document will typically include details about the scope and duration of validity of the request, as well as relevant clinical information about the subject. Requests can vary from a simple request for a consultation, seeking recommendation about further action, requesting a specific procedure or diagnostic test, through to full handover of care and clinical responsibility to the receiving healthcare provider.\r\n\r\nUse cases include, but are not limited to a request for:\r\n- a consultation, second opinion or management advice from a specialist;\r\n- a diagnostic test;\r\n- home care from visiting nurses;\r\n- transfer of care to a rehabilitation facility;\r\n- for aged care assessment;\r\n- for a medication review by a pharmacist; and\r\n- for provision of physiotherapy or occupational therapy.\r\n\r\nRequests may be targeted (identifying a specific healthcare provider or organisation to carry out the request) or untargeted (identifying only the type of care desired).",
+    "misuse": "Not to be used to represent the document recorded as part of a single clinical encounter or visit. Use COMPOSITION.encounter for this purpose.\r\n\r\nNot to be used to provide a transfer of care summary to another organisation or provider - use COMPOSITION.transfer_summary for this purpose.",
+    "keywords": [
+        "referral",
+        "request",
+        "service"
+    ]
+}

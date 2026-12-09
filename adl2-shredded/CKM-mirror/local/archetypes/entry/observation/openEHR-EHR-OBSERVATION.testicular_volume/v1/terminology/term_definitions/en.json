@@ -1,0 +1,78 @@
+{
+    "id1": {
+        "text": "Testicular volume",
+        "description": "The estimated or calculated volume of a testicle.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Comment",
+        "description": "Additional narrative not covered in other fields.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Device",
+        "description": "Structured details about the device used to measure the testicles.",
+        "comment": "For example: Gima orchidometer.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Formula",
+        "description": "The formula used to calculate the testicular volume.",
+        "comment": "For example: 'L × W × H × 0.71'.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Testicular volume",
+        "description": "Estimated or calculated volume of a testicle.",
+        "adl14_code": "at0010"
+    },
+    "id13": {
+        "text": "Confounding factors",
+        "description": "Issues or factors that may impact on the measurement.",
+        "comment": "For example: Uncooperative child.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Method",
+        "description": "The method used to measure the testicles.",
+        "comment": "For example: By orchidometer, calipers or ultrasound.",
+        "adl14_code": "at0013"
+    },
+    "id20": {
+        "text": "Extension",
+        "description": "Additional information required to capture local context or to align with other reference models/formalisms.",
+        "comment": "For example: Local hospital departmental infomation or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Testicle examined",
+        "description": "Identification of the testicle that was measured.",
+        "comment": "For example: Left or right testicle.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Left testicle",
+        "description": "Measurement of the left testicle.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Right testicle",
+        "description": "Measurement of the right testicle.",
+        "adl14_code": "at0022"
+    },
+    "ac9000": {
+        "text": "Testicle examined (synthesised)",
+        "description": "Identification of the testicle that was measured. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "Volume",
+        "description": "Volume",
+        "adl14_code": "at9001"
+    }
+}

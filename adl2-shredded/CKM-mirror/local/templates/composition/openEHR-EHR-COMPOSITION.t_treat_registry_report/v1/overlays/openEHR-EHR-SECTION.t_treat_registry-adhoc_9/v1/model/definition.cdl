@@ -1,0 +1,7 @@
+	SECTION[id1.1] matches {
+		items matches {
+			use_archetype OBSERVATION[id0.9023, openEHR-EHR-OBSERVATION.t_treat_registry-poem_score.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9024, openEHR-EHR-OBSERVATION.t_treat_registry-easi_score.v1] occurrences matches {0..1} 
+		}
+	}
+

@@ -1,0 +1,215 @@
+{
+    "id1": {
+        "text": "Resultat de proves de laboratori",
+        "description": "El resultat, incloses les conclusions i la interpretació del laboratori, d'una investigació realitzada amb mostres recollides o relacionades amb una persona.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Qualsevol esdeveniment",
+        "description": "Esdeveniment predeterminat, no especificat, en un punt del temps o interval que es pot definir explícitament en una plantilla o en temps d'execució.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Nom de la prova",
+        "description": "Nom de la investigació de laboratori realitzada a la(es) mostra(s).",
+        "comment": "El resultat d'una prova pot correspondre a un únic analit o grup d'elements, incloses les proves de panell. Es recomana que \"Nom de la prova\" es codifiqui amb una terminologia, per exemple LOINC o SNOMED CT. Per exemple: \"Glucosa\", \"Urea i electròlits\", \"Hisop\", \"Cortisol (am)\", \"Potasi en la transpiració\" o \"Histopatologia del melanoma\". El nom pot incloure de vegades el tipus de mostra i l'estat del pacient, per exemple 'Glucosa en sang en dejú' o incloure una altra informació, com 'Potasi (gasometria PNA)'.",
+        "adl14_code": "at0005"
+    },
+    "id18": {
+        "text": "Laboratori receptor",
+        "description": "Dades del laboratori que ha rebut la sol·licitud i té la responsabilitat general de gestionar la notificació de la prova, encara que altres laboratoris facin aspectes específics.",
+        "comment": "Aquest slot està destinat a portar les dades del laboratori que va rebre la sol·licitud i té la responsabilitat general de gestionar la notificació de la prova, encara que altres laboratoris facin aspectes específics.\r\n\r\nEl laboratori receptor pot fer la prova o remetre-la a un altre laboratori. En cas que un laboratori diferent sigui responsable de fer les proves d'analits específics, s'espera que aquestes dades s'incloguin a l'slot \"Detall del resultat de l'analit\" de l'arquetip CLUSTER.laboratory_test_analyte.",
+        "adl14_code": "at0017"
+    },
+    "id36": {
+        "text": "Llista de distribució",
+        "description": "Detalls de metges o organitzacions addicionals que requereixen una còpia del resultat de la prova.",
+        "comment": "La \"Llista de distribució\" és merament informativa i el destinatari principal de l'informe és la persona destinada a actuar en funció de la informació.",
+        "adl14_code": "at0035"
+    },
+    "at37": {
+        "text": "Parcial",
+        "description": "És un resultat parcial (per exemple, inicial, provisional o preliminar): les dades del resultat poden estar incomplets o sense verificar.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Definitiu",
+        "description": "El resultat de la prova és complet i ha estat verificat per una persona autoritzada.",
+        "adl14_code": "at0038"
+    },
+    "at40": {
+        "text": "Modificat",
+        "description": "El resultat ha estat modificat amb posterioritat a ser definitiu, i està complet i verificat pel patòleg responsable, i les dades del resultat han estat modificades.",
+        "adl14_code": "at0040"
+    },
+    "id58": {
+        "text": "Conclusió",
+        "description": "Descripció narrativa de les conclusions principals.",
+        "comment": "Per exemple: “El patró suggereix una insuficiència renal significativa”. El contingut de la conclusió variarà en funció de la investigació realitzada. Aquesta conclusió ha de coincidir amb el “Diagnòstic de la prova” codificat.",
+        "adl14_code": "at0057"
+    },
+    "id63": {
+        "text": "Identificador de la comanda del sol·licitant",
+        "description": "L'identificador local assignat pel sistema clínic sol·licitant.",
+        "comment": "Equivalent al Dipòsit d'identificador d'ordre d'HL7.",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "Identificador de l'ordre del receptor",
+        "description": "L'identificador local assignat a l'ordre de prova per l'emplenador de l'ordre, normalment pel Sistema d'Informació del Laboratori (SIL).",
+        "comment": "L'assignació d'un identificador a una sol·licitud per part del Sistema d'Informació de Laboratori (SIL) permet seguir el progrés de la sol·licitud i relacionar els resultats amb les sol·licituds. També proporciona una referència per ajudar amb les consultes i sol ser equivalent a l'identificador HL7 Filler Order Identifier.",
+        "adl14_code": "at0063"
+    },
+    "id66": {
+        "text": "Detalls de la mostra",
+        "description": "Detalls sobre la substància física analitzada.",
+        "comment": "Si el tipus de mostra està suficientment especificat amb un codi al nom de la prova, aquestes dades addicionals no són necessàries. La vinculació dels resultats a mostres específiques es pot registrar utilitzant elements de \"Identificador de mostra\" tant a CLUSTER.specimen com als diferents arquetips CLUSTER de resultats.",
+        "adl14_code": "at0065"
+    },
+    "id69": {
+        "text": "Identificador intern del laboratori",
+        "description": "Identificador local assignat pel sistema d'informació del laboratori receptor (SIL) per seguir el procés de la prova.",
+        "comment": "Aquest identificador és un número de seguiment intern assignat pel SIL, i no vol ser el nom de la prova.",
+        "adl14_code": "at0068"
+    },
+    "id74": {
+        "text": "Estat general de les proves",
+        "description": "L'estat del resultat de la prova de laboratori en conjunt.",
+        "comment": "Els valors han estat escollits específicament perquè coincideixin amb els de l'informe HL7 FHIR Diagnostic, derivats històricament de la pràctica HL7v2. Poden utilitzar altres codis/termes locals mitjançant el text \"choice\".\r\n\r\nAquest element és de ocurrència múltiple per atendre els casos d'ús en què els estats per a diferents aspectes del resultat s'han dividit en diversos elements.",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "Cancel·lat",
+        "description": "El resultat no està disponible perquè la prova no s'ha iniciat o no s'ha completat (de vegades també s'anomena “avortada”).",
+        "adl14_code": "at0074"
+    },
+    "id76": {
+        "text": "Registre de temps de l'estat general de la prova",
+        "description": "La data i/o hora en què es va emetre l'estat general de les proves.",
+        "adl14_code": "at0075"
+    },
+    "id78": {
+        "text": "Especialitat mèdica/clínica",
+        "description": "El servei o la disciplina de diagnòstic responsable del resultat de la prova de laboratori.",
+        "comment": "És una categorització general i no del nom organitzatiu del laboratori. Per exemple: anatomia patològica, immunologia i medicina transfusional, microbiologia mèdica, farmacologia clínica, genètica mèdica, bioquímica mèdica. També es poden utilitzar subcategories o subdisciplines més granulars, com ara endocrinologia, hematologia i serveis d'al·lergologia. Això pot ajudar els clínics a filtrar entre categories de resultats. Sempre que sigui possible, és desitjable codificar amb una terminologia.",
+        "adl14_code": "at0077"
+    },
+    "id91": {
+        "text": "Sol·licitant",
+        "description": "Detalls del metge o organització que sol·licita el resultat de la prova de laboratori.",
+        "adl14_code": "at0090"
+    },
+    "id95": {
+        "text": "Detalls de la sol·licitud de la prova",
+        "description": "Detalls sobre la sol·licitud de la prova.",
+        "comment": "En la majoria de situacions hi ha una sol·licitud de prova i un únic resultat de prova corresponent, però, aquest grup de repetició permet la situació en què hi pot haver diverses sol·licituds de prova notificades utilitzant un únic resultat de prova.\r\n\r\nPer exemple: \"un clínic sol·licita glucosa en sang en una petició i urea/electròlits en una segona petició, però el tècnic del laboratori realitza totes dues i el laboratori vol notificar-les juntes\".",
+        "adl14_code": "at0094"
+    },
+    "id98": {
+        "text": "Resultat de la prova",
+        "description": "Resultats de la prova realitzada a la(es) mostra(s).",
+        "comment": "Aquest SLOT pot transportar un analit individual, un grup, panell o bateria de múltiples analits, o una estructura més complexa i específica.",
+        "adl14_code": "at0097"
+    },
+    "id99": {
+        "text": "Dignòstic de la prova",
+        "description": "Paraula única, frase o breu descripció que representa el significat clínic i la importància del resultat de la prova de laboratori.",
+        "comment": "Per exemple: 'Insuficiència hepàtica greu', 'Contaminació per Salmonella'. Es recomana encaridament codificar el diagnòstic amb una terminologia, sempre que sigui possible. Aquest diagnòstic ha d'estar alineat amb la informació registrada a la 'Conclusió'.",
+        "adl14_code": "at0098"
+    },
+    "id101": {
+        "text": "Informació clínica facilitada",
+        "description": "Descripció de la informació clínica disponible al moment de la interpretació dels resultats.",
+        "comment": "Aquest element de dades pot incloure un enllaç a la informació clínica original facilitada a la sol·licitud de prova.",
+        "adl14_code": "at0100"
+    },
+    "id102": {
+        "text": "Comentaris",
+        "description": "Informació addicional sobre el resultat de la prova no recollida a altres camps.",
+        "adl14_code": "at0101"
+    },
+    "id107": {
+        "text": "Nom de la prova original sol·licitada",
+        "description": "Nom de la prova de laboratori original sol·licitada.",
+        "comment": "Aquesta dada s'utilitza quan la prova sol·licitada difereixi de la prova realment realitzada pel laboratori.",
+        "adl14_code": "at0106"
+    },
+    "at107": {
+        "text": "Registrat",
+        "description": "L'existència de la prova està registrada al Sistema d'Informació del Laboratori, però encara no hi ha res disponible.",
+        "adl14_code": "at0107"
+    },
+    "id111": {
+        "text": "Detalls de la prova",
+        "description": "Detalls estructurats sobre el mètode danàlisi, dispositiu o interpretació utilitzat.",
+        "comment": "Per exemple: 'detalls d'ELISA/nefelometria'.",
+        "adl14_code": "at0110"
+    },
+    "id112": {
+        "text": "Prova al punt d'atenció sanitària",
+        "description": "Indica si la prova es va fer directament al punt d'atenció (POCT), en contraposició a un resultat formal d'un laboratori o una altra organització de prestació de serveis.",
+        "comment": "'Verdadero' si la prova es va realitzar directament al punt d'atenció.",
+        "adl14_code": "at0111"
+    },
+    "id114": {
+        "text": "Factors de confusió",
+        "description": "Qüestions o circumstàncies que influeixen en la interpretació exacta del mesurament o del resultat de la prova.",
+        "comment": "Els \"factors de confusió\" s'han de reservar per a qüestions no controlades/no planificades de l'estat/fisiologia del pacient que puguin afectar la interpretació, per exemple \"exercici recent\" o \"tabaquisme recent\".\r\n\r\nLes condicions prèvies conegudes o requerides, com \"dejuni\", s'han d'incloure a l'element \"Condicions de mostreig\" de l'arquetip CLUSTER.specimen. En alguns casos, les condicions prèvies formen part del nom de la prova, per exemple \"Glucosa en sang en dejú\".\r\n\r\nEls problemes coneguts de recollida o manipulació de mostres, com \"ús prolongat de torniquet\" o \"mostra hemolitzada\", s'han d'incloure als elements \"Qualitat de la mostra\" de l'arquetip CLUSTER.specimen.\r\n\r\nSempre que sigui possible, és desitjable codificar amb una terminologia.",
+        "adl14_code": "at0113"
+    },
+    "id115": {
+        "text": "Factors de confusió estructurats",
+        "description": "Detalls dels problemes o circumstàncies que influeixen en la interpretació exacta de la mesura o del resultat de l'assaig.",
+        "comment": "Per exemple: Última menstruació normal (LNMP).",
+        "adl14_code": "at0114"
+    },
+    "at115": {
+        "text": "Corregit",
+        "description": "El resultat ha estat modificat amb posterioritat a ser definitiu, i està complet i verificat pel patòleg responsable. Es tracta d'una subcategoria de \"modificat\".",
+        "adl14_code": "at0115"
+    },
+    "at116": {
+        "text": "Afegit per error",
+        "description": "El resultat de la prova ha estat retirat després de la publicació final anterior.",
+        "adl14_code": "at0116"
+    },
+    "id118": {
+        "text": "Ampliació",
+        "description": "Informació addicional necessària per captar el contingut local o per alinear-se amb altres models/formalismes de referència.",
+        "comment": "Per exemple: requisits locals d'informació o metadades addicionals per alinear-se amb els equivalents de FHIR o CIMI.",
+        "adl14_code": "at0117"
+    },
+    "id119": {
+        "text": "Representació multimèdia",
+        "description": "Imatge digital, vídeo o diagrama que representa el resultat de la prova.",
+        "comment": "Es permeten múltiples formats, però han de representar continguts clínics equivalents.",
+        "adl14_code": "at0118"
+    },
+    "at119": {
+        "text": "Annex",
+        "description": "Després de ser definitiu, l'informe s'ha modificat afegint-hi continguts nous. No s'ha modificat el contingut existent. Es tracta d'una subcategoria de \"modificat\".",
+        "adl14_code": "at0119"
+    },
+    "at120": {
+        "text": "Preliminar",
+        "description": "Es disposen de resultats preliminars verificats, però no tots els resultats són definitius. Es tracta d'una subcategoria de “Parcial”.",
+        "adl14_code": "at0120"
+    },
+    "id122": {
+        "text": "Mètode de prova",
+        "description": "Descripció sobre el mètode utilitzat per fer la prova.",
+        "comment": "Sempre que sigui possible, és desitjable codificar amb una terminologia.",
+        "adl14_code": "at0121"
+    },
+    "id123": {
+        "text": "Diagnòstic de prova estructurat",
+        "description": "Un diagnòstic estructurat o complex per a la prova de laboratori.",
+        "comment": "Per exemple: Diagnòstics anatomopatològics que consten de diversos eixos diferents, com ara la morfologia, l'etiologia i la funció.",
+        "adl14_code": "at0122"
+    },
+    "ac9000": {
+        "text": "Estat general de les proves (synthesised)",
+        "description": "L'estat del resultat de la prova de laboratori en conjunt. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

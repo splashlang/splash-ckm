@@ -1,0 +1,47 @@
+{
+    "id1": {
+        "text": "Notifiable condition",
+        "description": "To record details of a notifiable condition as part of a microbiology result.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Specimen surce",
+        "description": "Identifies the specimen source of the condition – patient, food, soil,...",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Status",
+        "description": "A status of completed means the patient has been associated with the given notifiable condition.\r\nA status of aborted means the patient was associated with the notifiable condition in error.",
+        "adl14_code": "at0002"
+    },
+    "at3": {
+        "text": "Completed",
+        "description": "Patient correctly associated with notifiable condition.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Aborted",
+        "description": "Patient associated with notifiable condition in error.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Date of notification",
+        "description": "The data and time that the notification was made.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Notifiable condition",
+        "description": "A description or coded entry for the notifiable condition.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Record of notifiable condition",
+        "description": "A link to the original record identifying the notifiable condition.",
+        "adl14_code": "at0007"
+    },
+    "ac9000": {
+        "text": "Status (synthesised)",
+        "description": "A status of completed means the patient has been associated with the given notifiable condition.\r\nA status of aborted means the patient was associated with the notifiable condition in error. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

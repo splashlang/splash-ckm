@@ -1,0 +1,54 @@
+{
+    "id1": {
+        "text": "Genetisk variant - kopitall",
+        "description": "En endring av gensekvensen til et menneske hvor et DNA-segment, vanligvis større enn 1 kilobaser (kb), blir slettet eller duplisert, sammenliknet med referansesekvensen. Også kalt CNV. Engelsk: copy number.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Start",
+        "description": "Startposisjon eller området til mulige posisjoner til det første nukleotidet av kopitallvarianten (CNV).",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Slutt",
+        "description": "Sluttposisjonen eller området til mulige posisjoner til det siste nukleotidet av kopitallvarianten (CNV).",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Totalt kopitall",
+        "description": "Antall ganger allelet forekommer (antall kopier).",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Referansesekvens",
+        "description": "Sekvensfilen som har blitt brukt som en referanse for å beskrive varianten.",
+        "comment": "Vanligvis vil dette være et spesifikt kromosom.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Kopitall endringstype",
+        "description": "Type sekvensendring.",
+        "comment": "Ulike typer betydning (impact), for eksempel lav-nivå forsterkning eller sletting av hele genet, skal registreres ved hjelp av Clusteret \"Funksjonell betydning\" i arketypen genomic_variant_result (Genetisk variant resultat).",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Tillegg",
+        "description": "En sekvensendring der kopitallet til en gitt region er større enn referansesekvensen.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Tap",
+        "description": "En sekvensendring der kopitallet til en gitt region er mindre enn referansesekvensen.",
+        "adl14_code": "at0007"
+    },
+    "at9000": {
+        "text": "* Qualified real (en)",
+        "description": "* Qualified real (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Kopitall endringstype (synthesised)",
+        "description": "Type sekvensendring. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

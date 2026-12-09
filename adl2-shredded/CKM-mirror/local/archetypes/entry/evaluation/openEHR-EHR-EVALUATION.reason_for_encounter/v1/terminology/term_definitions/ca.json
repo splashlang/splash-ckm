@@ -1,0 +1,19 @@
+{
+    "id1": {
+        "text": "Motiu de la visita",
+        "description": "El motiu d'inici de qualsevol trobada o contacte assistencial per part del pacient que és objecte d'atenció.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Tipus de contacte",
+        "description": "Identificació del tipus, o categoria administrativa, d'assistència sanitària buscada o requerida pel pacient.",
+        "comment": "És desitjable, quan sigui possible, la codificació del \"tipus de contacte\" amb una terminologia. Els exemples inclouen: atenció mèdica prèvia a l'ocupació, visita prenatal rutinària, revisió mèdica de la dona, avaluació preoperatòria o revisió mèdica anual.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "El problema està present",
+        "description": "Identificació del problema clínic o social que motiva el subjecte assistencial a la recerca d'atenció sanitària.",
+        "comment": "És desitjable, en la mesura que sigui possible, la codificació del \"problema de preparació\" amb una terminologia. Les raons clíniques o socials per buscar atenció sanitària poden incloure problemes de salut, símptomes o signes físics. Exemples: problemes de salut - desig de deixar de fumar, violència domèstica; símptomes - dolor abdominal, falta d'alè; signes físics - un estat conscient alterat. «Chief complaint» es pot utilitzar com a sinònim vàlid per a «Presenting problem» a les plantilles.",
+        "adl14_code": "at0004"
+    }
+}

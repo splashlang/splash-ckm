@@ -1,0 +1,70 @@
+{
+    "id1": {
+        "text": "Service direction",
+        "description": "Structured details of a complex direction for an ordered or requested service.",
+        "comment": "For example: a sequence of vital signs obervations over the first 24 hours post-operatively; or a request for home nursing attendance in the morning and evening, gradually reducing over a month.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Direction sequence",
+        "description": "The intended position of this direction within the overall sequence of directions.",
+        "comment": "For example: ''1' '2', '3'.\r\nWhere multiple directions are expressed, the 'Direction sequence' makes the order in which they should be executed explicit. For example: (1) 4 times daily for 3 days, (2) 2 times daily for 4 days, (3) 1 time daily for 7 days.",
+        "adl14_code": "at0001"
+    },
+    "id8": {
+        "text": "Direction duration",
+        "description": "The length of time for which this direction should be applied.",
+        "comment": "For example: 'for 7 days','Indefinite'. An example of a set of multiple directions, with varying durations might be '1 time daily for 3 days, 2 times daily for 4 days, then 3 times Indefinite'.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Indefinite",
+        "description": "The direction should be continued indefinitely.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Repetition timing",
+        "description": "Structured details about pattern of repetition for each set of intraday activities.",
+        "comment": "For example: 'every 3 days', 'on Thursdays and Sundays', '3 days after onset of menstruation'. This SLOT is not for timings within a 24 hour interval.",
+        "adl14_code": "at0010"
+    },
+    "id13": {
+        "text": "Additional details",
+        "description": "Further details about an ordered item direction.",
+        "adl14_code": "at0012"
+    },
+    "id12": {
+        "text": "Total amount",
+        "description": "The total number of services or hours available for all activities in this direction.",
+        "comment": "Example: 'Perform once only' = 1; or '30 hours'.",
+        "adl14_code": "at0011"
+    },
+    "id7": {
+        "text": "Intraday timing",
+        "description": "Structured details about the timing of the service within a single day.",
+        "adl14_code": "at0006"
+    },
+    "id3": {
+        "text": "Direction description",
+        "description": "Narrative description about the whole direction.",
+        "comment": "For example: \"At 07:00 every Monday, 30 minutes duration, for the next three months\".",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Activity",
+        "description": "A grouping of an amount and timing for a part of a service direction.",
+        "comment": "For example: home nursing request for 2 hours in the morning as one activity and 1 hour in the evening as a second activity.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Amount",
+        "description": "The amount of service requested as part of a specified activity.",
+        "comment": "Represented either as the number of services or the duration of service/s.",
+        "adl14_code": "at0005"
+    },
+    "id5": {
+        "text": "Activity sequence",
+        "description": "The intended sequential position of this activity within all activities for the service direction.",
+        "adl14_code": "at0004"
+    }
+}

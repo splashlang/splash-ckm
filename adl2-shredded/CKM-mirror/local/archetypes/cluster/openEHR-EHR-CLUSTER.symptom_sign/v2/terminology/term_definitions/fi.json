@@ -1,0 +1,326 @@
+{
+    "id1": {
+        "text": "Oire",
+        "description": "Reported observation of a physical or mental disturbance in an individual.(en)",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Oireen nimi",
+        "description": "The name of the reported symptom or sign.(en)",
+        "comment": "*Symptom name should be coded with a terminology, where possible.(en)",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Kuvaus",
+        "description": "Narrative description about the reported symptom or sign.(en)",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Malli",
+        "description": "Narrative description about the pattern of the symptom or sign during this episode.(en)",
+        "comment": "*For example: pain could be described as constant or intermittent.(en)",
+        "adl14_code": "at0003"
+    },
+    "id18": {
+        "text": "Vaikutus",
+        "description": "Perceived effect of the modifying factor on the symptom or sign.(en)",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Vaikuttajan kerroin",
+        "description": "Detail about how a specific factor effects the identified symptom or sign during this episode.(en)",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Vaikuttaja",
+        "description": "Name of the modifying factor.(en)",
+        "comment": "*Examples of modifying factor: lying on multiple pillows, eating or administration of a specific medication.(en)",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Vakavuusasteikko",
+        "description": "Category representing the overall severity of the symptom or sign.(en)",
+        "comment": "*Defining values such as mild, moderate or severe in such a way that is applicable to multiple symptoms or signs plus allows multiple users to interpret and record them consistently is not easy. Some organisations extend the value set further with inclusion of additional values such as 'Trivial' and 'Very severe', and/or 'Mild-Moderate' and 'Moderate-Severe', adds to the definitional difficulty and may also worsen inter-recorder reliability issues. Use of 'Life-threatening' and 'Fatal' is also often considered as part of this value set, although from a pure point of view it may actually reflect an outcome rather than a severity. In view of the above, keeping to a well-defined but smaller list is preferred and so the mild/moderate/severe value set is offered, however the choice of other text allows for other value sets to be included at this data element in a template. (en)",
+        "adl14_code": "at0021"
+    },
+    "at23": {
+        "text": "Vähäinen",
+        "description": "The intensity of the symptom or sign does not cause interference with normal activity.(en)",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Kohtuullinen",
+        "description": "The intensity of the symptom or sign causes interference with normal activity.(en)",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Vakava",
+        "description": "The intensity of the symptom or sign causes prevents normal activity.(en)",
+        "adl14_code": "at0025"
+    },
+    "id29": {
+        "text": "*Episode duration (en)",
+        "description": "*The duration of this episode of the symptom or sign since initial onset. (en)",
+        "comment": "*If 'Date/time of onset' and 'Date/time of resolution' are used in systems, this data element may be calculated, or alternatively, be considered redundant in this scenario. The text data type is used for recording preset duration intervals such as '0-7 days, 1-2 weeks, 2 weeks or more'. (en)",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "Aikasempien kohtauksien lukumäärä",
+        "description": "The number of times this symptom or sign has previously occurred.(en)",
+        "adl14_code": "at0031"
+    },
+    "id38": {
+        "text": "Kohtauksen kuvaus",
+        "description": "Narrative description about the course of the symptom or sign during this episode.(en)",
+        "comment": "*For example: a text description of the immediate onset of the symptom, activities that worsened or relieved the symptom, whether it is improving or worsening and how it resolved over weeks.(en)",
+        "adl14_code": "at0037"
+    },
+    "id57": {
+        "text": "Kuvaus",
+        "description": "Narrative description of the effect of the modifying factor on the symptom or sign.(en)",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "Edellisen kohtausten kuvaus",
+        "description": "Narrative description of any or all previous episodes.(en)",
+        "comment": "*For example: frequency/periodicity - per hour, day, week, month, year; and regularity. May include a comparison to this episode.(en)",
+        "adl14_code": "at0057"
+    },
+    "id64": {
+        "text": "Liittyvä oire",
+        "description": "Structured details about any associated symptoms or signs that are concurrent.(en)",
+        "comment": "*In linked clinical systems, it is possible that associated symptoms or signs are already recorded within the EHR. Systems can allow the clinician to LINK to relevant associated symptoms/signs. However in a system or message without LINKs to existing data or with a new patient, additional instances of the symptom archetype could be included here to represent associated symptoms/signs.(en)",
+        "adl14_code": "at0063"
+    },
+    "id147": {
+        "text": "Edelliset kohtaukset",
+        "description": "Structured details of the symptom or sign during a previous episode.(en)",
+        "comment": "*In linked clinical systems, it is possible that previous episodes are already recorded within the EHR. Systems can allow the clinician to LINK to relevant previous episodes. However in a system or message without LINKs to existing data or with a new patient, additional instances of the symptom archetype could be included here to represent previous episodes. It is recommended that new instances of the Symptom archetype inserted in this SLOT represent one or many previous episodes to this Symptom instance only.(en)",
+        "adl14_code": "at0146"
+    },
+    "id148": {
+        "text": "Rakenteellinen kehon alue",
+        "description": "Structured body site where the symptom or sign was reported.(en)",
+        "comment": "*If the anatomical location is included in the Symptom name via precoordinated codes, use of this SLOT becomes redundant. If the anatomical location is recorded using the 'Body site' data element, then use of CLUSTER archetypes in this SLOT is not allowed - record only the simple 'Body site' OR 'Structured body site', but not both.(en)",
+        "adl14_code": "at0147"
+    },
+    "id152": {
+        "text": "Kehon alue",
+        "description": "Simple body site where the symptom or sign was reported.(en)",
+        "comment": "*Occurrences of this data element are set to 0..* to allow multiple body sites to be separated out in a template if desired. This allows for representation of clinical scenarios where a symptom or sign needs to be recorded in multiple locations or identifying both the originating and distal site in pain radiation, but where all of the other attributes such as impact and duration are identical. If the requirements for recording the body site are determined at run-time by the application or require more complex modelling such as relative locations then use the CLUSTER.anatomical_location or CLUSTER.relative_location within the Detailed anatomical location' SLOT in this archetype. \r\nIf the anatomical location is included in the Symptom name via precoordinated codes, this data element becomes redundant.  If the anatomical location is recorded using the 'Structured body site' SLOT, then use of this data element is not allowed - record only the simple 'Body site' OR 'Structured body site', but not both.(en)",
+        "adl14_code": "at0151"
+    },
+    "id153": {
+        "text": "Kohtauksen alku",
+        "description": "The onset for this episode of the symptom or sign.(en)",
+        "comment": "*While partial dates are permitted, the exact date and time of onset can be recorded, if appropriate. If this symptom or sign is experienced for the first time or is a re-occurrence, this date is used to represent the onset of this episode. If this symptom or sign is ongoing, this data element may be redundant if it has been recorded previously.(en)",
+        "adl14_code": "at0152"
+    },
+    "id154": {
+        "text": "Ominaistiedot",
+        "description": "Specific data elements that are additionally required to record as unique attributes of the identified symptom or sign.(en)",
+        "comment": "*For example: CTCAE grading.(en)",
+        "adl14_code": "at0153"
+    },
+    "id155": {
+        "text": "Vaikutustiedot",
+        "description": "Structured detail about the factor associated with the identified symptom or sign.(en)",
+        "adl14_code": "at0154"
+    },
+    "id156": {
+        "text": "Vaikutus",
+        "description": "Description of the impact of this symptom or sign.(en)",
+        "comment": "*Assessment of impact could consider the severity, duration and frequency of the symptom as well as the type of impact including, but not limited to, functional, social and emotional impact. Occurrences of this data element are set to 0..* to allow multiple types of impact to be separated out in a template if desired. Examples for functional impact from hearing loss may include: 'Difficulty Hearing in Quiet Environment'; 'Difficulty Hearing the TV or Radio'; 'Difficulty Hearing Group Conversation'; and 'Difficulty Hearing on Phone'.(en)",
+        "adl14_code": "at0155"
+    },
+    "at156": {
+        "text": "Ei vaikutusta",
+        "description": "The factor has no impact on the symptom or sign.(en)",
+        "adl14_code": "at0156"
+    },
+    "at158": {
+        "text": "Pahentaa",
+        "description": "The factor increases the severity or impact of the symptom or sign.(en)",
+        "adl14_code": "at0158"
+    },
+    "at159": {
+        "text": "Helpottaa",
+        "description": "The factor decreases the severity or impact of the symptom or sign, but does not fully resolve it.(en)",
+        "adl14_code": "at0159"
+    },
+    "id162": {
+        "text": "Päättymisaika",
+        "description": "The timing of the cessation of this episode of the symptom or sign.(en)",
+        "comment": "*If 'Date/time of onset' and 'Duration' are used in systems, this data element may be calculated, or alternatively, considered redundant. While partial dates are permitted, the exact date and time of resolution can be recorded, if appropriate.(en)",
+        "adl14_code": "at0161"
+    },
+    "id164": {
+        "text": "Kommentti",
+        "description": "Additional narrative about the symptom or sign not captured in other fields.(en)",
+        "adl14_code": "at0163"
+    },
+    "id165": {
+        "text": "*Onset timing (en)",
+        "description": "*Timing of the onset and development of the symptom or sign. (en)",
+        "comment": "*The type of the onset can be coded with a terminology, if desired. For example: gradual; or sudden.(en)",
+        "adl14_code": "at0164"
+    },
+    "id166": {
+        "text": "*Precipitating factor (en)",
+        "description": "*Details about specified factors that are associated with the precipitation of the symptom or sign. (en)",
+        "comment": "*For example: lying down leads to heartburn; or walking up a hill leads to claudication. (en)",
+        "adl14_code": "at0165"
+    },
+    "id171": {
+        "text": "Vaikuttaja",
+        "description": "Name of the health event, symptom, reported sign or other factor.(en)",
+        "comment": "*For example: onset of another symptom; lying down; or walking up a hill. (en)",
+        "adl14_code": "at0170"
+    },
+    "id172": {
+        "text": "Aikaväli",
+        "description": "*The interval of time between the occurrence or onset of the factor and onset of the symptom or sign. (en)",
+        "adl14_code": "at0171"
+    },
+    "id176": {
+        "text": "Jaksollisuus",
+        "description": "Category of this episode for the identified symptom or sign.(en)",
+        "adl14_code": "at0175"
+    },
+    "at176": {
+        "text": "Uusi",
+        "description": "A new episode of the symptom or sign - either the first ever occurrence or a reoccurrence where the previous episode had completely resolved.(en)",
+        "adl14_code": "at0176"
+    },
+    "at177": {
+        "text": "Epämääräinen",
+        "description": "It is not possible to determine if this occurrence of the symptom or sign is new or ongoing.(en)",
+        "adl14_code": "at0177"
+    },
+    "at178": {
+        "text": "Meneillään oleva",
+        "description": "This symptom or sign is ongoing, effectively a single, continuous episode.(en)",
+        "adl14_code": "at0178"
+    },
+    "id181": {
+        "text": "Progressio",
+        "description": "Description progression of the symptom or sign at the time of reporting.(en)",
+        "comment": "*Occurrences of this data element are set to 0..* to allow multiple types of progression to be separated out in a template if desired - for example, severity or frequency. The Text data type is added as an option, to support other value sets than the ones included in the archetype. (en)",
+        "adl14_code": "at0180"
+    },
+    "at181": {
+        "text": "Parantuva",
+        "description": "The severity of the symptom or sign has improved overall during this episode.(en)",
+        "adl14_code": "at0181"
+    },
+    "at182": {
+        "text": "Ei muutosta",
+        "description": "The severity of the symptom or sign has not changed overall during this episode.(en)",
+        "adl14_code": "at0182"
+    },
+    "at183": {
+        "text": "Pahentuva",
+        "description": "The severity of the symptom or sign has worsened overall during this episode.(en)",
+        "adl14_code": "at0183"
+    },
+    "at184": {
+        "text": "Ratkaistu",
+        "description": "The severity of the symptom or sign has resolved.(en)",
+        "adl14_code": "at0184"
+    },
+    "id186": {
+        "text": "Kuvaus",
+        "description": "Narrative description about the effect of the factor on the identified symptom or sign.(en)",
+        "adl14_code": "at0185"
+    },
+    "id187": {
+        "text": "*Occurrence (en)",
+        "description": "*Type of occurrence for this symptom or sign? (en)",
+        "adl14_code": "at0186"
+    },
+    "at187": {
+        "text": "*First occurrence (en)",
+        "description": "*This is the first ever occurrence of this symptom or sign. (en)",
+        "adl14_code": "at0187"
+    },
+    "at188": {
+        "text": "*Recurrence (en)",
+        "description": "*This is the first ever occurrence of this symptom or sign. (en)",
+        "adl14_code": "at0188"
+    },
+    "id190": {
+        "text": "*Character (en)",
+        "description": "*Word or short phrase describing the nature of the symptom or sign. (en)",
+        "comment": "*For example: pain could be described as 'gnawing', 'burning', or 'like an electric shock'; a headache could be 'throbbing' or 'constant'. Coding with an external terminology is preferred, where possible. (en)",
+        "adl14_code": "at0189"
+    },
+    "id191": {
+        "text": "*Resolving factor (en)",
+        "description": "*Details about specified factors that are associated with the resolution of the symptom or sign. (en)",
+        "comment": "*For example: upright posture stops heartburn; or resting stops claudication. (en)",
+        "adl14_code": "at0190"
+    },
+    "id194": {
+        "text": "Vaikuttaja",
+        "description": "Name of the health event, symptom, reported sign or other factor.(en)",
+        "comment": "*For example: upright posture; or resting. (en)",
+        "adl14_code": "at0193"
+    },
+    "id195": {
+        "text": "Vaikutustiedot",
+        "description": "Structured detail about the factor associated with the identified symptom or sign.(en)",
+        "adl14_code": "at0194"
+    },
+    "id196": {
+        "text": "Aikaväli",
+        "description": "*The interval of time between the occurrence or onset of the factor and resolution of the symptom or sign. (en)",
+        "adl14_code": "at0195"
+    },
+    "id197": {
+        "text": "Kuvaus",
+        "description": "Narrative description about the effect of the factor on the identified symptom or sign.(en)",
+        "adl14_code": "at0196"
+    },
+    "id198": {
+        "text": "Vaikutustiedot",
+        "description": "Structured detail about the factor associated with the identified symptom or sign.(en)",
+        "adl14_code": "at0197"
+    },
+    "id199": {
+        "text": "*Severity rating (en)",
+        "description": "*Numerical rating scale representing the overall severity of the symptom or sign. (en)",
+        "comment": "*Symptom severity can be rated by the individual by recording a score for example from 0 (ie symptom not present) to 10 (ie symptom is as severe as the individual can imagine). (en)",
+        "adl14_code": "at0198"
+    },
+    "id201": {
+        "text": "*Nadir (en)",
+        "description": "*Date/time when a monophasic, progressive symptom or sign reached its' maximal intensity or functional impact. (en)",
+        "comment": "*For example: the date when neurological signs in Guillain-Barre disease was at its worst. (en)",
+        "adl14_code": "at0200"
+    },
+    "ac9000": {
+        "text": "Jaksollisuus (synthesised)",
+        "description": "Category of this episode for the identified symptom or sign.(en) (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "*Occurrence (en) (synthesised)",
+        "description": "*Type of occurrence for this symptom or sign? (en) (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Vakavuusasteikko (synthesised)",
+        "description": "Category representing the overall severity of the symptom or sign.(en) (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Progressio (synthesised)",
+        "description": "Description progression of the symptom or sign at the time of reporting.(en) (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Vaikutus (synthesised)",
+        "description": "Perceived effect of the modifying factor on the symptom or sign.(en) (synthesised)",
+        "adl14_code": "ac9004"
+    }
+}

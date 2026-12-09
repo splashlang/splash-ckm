@@ -1,0 +1,83 @@
+{
+    "id1": {
+        "text": "Nesteiden saanti",
+        "description": "Henkilön nauttimien tai tälle annettujen nesteiden määrä.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Mikä tahansa tapahtuma",
+        "description": "Oletusarvoinen, määrittämättömänä ajanhetkenä tai ajanjaksolla ilmenevä tapahtuma, joka voi olla määritetty tarkasti jossakin mallissa tai suorituksen aikana.",
+        "adl14_code": "at0002"
+    },
+    "at18": {
+        "text": "Arvio",
+        "description": "Nesteiden tilavuus on arvioitu.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Mitattu",
+        "description": "Nesteiden tilavuus on mitattu suoraan.",
+        "adl14_code": "at0019"
+    },
+    "id29": {
+        "text": "Mittalaite",
+        "description": "Nesteen tilavuuden mittaamiseen käytettävä laite.",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "Menetelmä",
+        "description": "Nesteen tilavuuden mittaamiseen käytettävä menetelmä.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Kommentti",
+        "description": "Nesteiden saantiin liittyvät kertomusmuodossa olevat lisätiedot, joita ei voida ilmoittaa muissa kentissä.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Annostelulaite",
+        "description": "Laite, jolla nesteet annostellaan tai toimitetaan.",
+        "comment": "For examle: A nasogastric tube or jejunal catheter.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Antotapa",
+        "description": "Nesteen antotapa.",
+        "comment": "For example: nasogastric tube; oral; intravenously or intraosseous. The route can be entered manually or derived from the fluid order by the clinical system.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Tilavuus",
+        "description": "Nautitun tai annetun nesteen tilavuus.",
+        "comment": "The volume can be entered manually or derived from the fluid order by the clinical system.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Nesteen nimi",
+        "description": "Nautitun tai annetun nesteen nimi.",
+        "comment": "For example: 0.9% NaCl; tea; or parenteral nutrition. The fluid name can be entered manually or derived from the fluid order by the clinical system.",
+        "adl14_code": "at0036"
+    },
+    "id40": {
+        "text": "Nesteen lisätiedot",
+        "description": "Lisätietoja nesteestä.",
+        "comment": "For example: further details about the fluid, such as nutritional value.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Laajennus",
+        "description": "Lisätiedot, joita tarvitaan paikallisen sisällön kirjaamiseksi tai yhtenäistämiseksi muiden viitemallien tai formalismien kanssa.",
+        "comment": "e.g. Local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0040"
+    },
+    "at9000": {
+        "text": "* Volume (en)",
+        "description": "* Volume (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Menetelmä (synthesised)",
+        "description": "Nesteen tilavuuden mittaamiseen käytettävä menetelmä. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

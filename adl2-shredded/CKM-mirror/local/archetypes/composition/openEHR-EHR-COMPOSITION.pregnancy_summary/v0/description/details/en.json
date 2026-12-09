@@ -1,0 +1,6 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record a collection of summary or persistent details about a single pregnancy.",
+    "use": "Use to record a collection of summary or persistent details about a single pregnancy. \r\n\r\nFor example, this COMPOSITION may contain:\r\n- a single EVALUATION.pregnancy_summary that can evolve in detail and be updated throughout the pregnancy; and\r\n- a single instance of the EVALUATION.estimated_date_delivery that can also be updated throughout the pregnancy as more accurate information is available.\r\n\r\n\r\nThis COMPOSITION has been designed for use as a persistent episode, however event-based information for Antenatal visits, labour and delivery should be recorded using clinically appropriate EVENT-based COMPOSITIONs.",
+    "misuse": "Not to be used to record a summary of all significant pregnancy outcomes or clinical metrics - use the EVALUATION.obstetric_summary for this purpose."
+}

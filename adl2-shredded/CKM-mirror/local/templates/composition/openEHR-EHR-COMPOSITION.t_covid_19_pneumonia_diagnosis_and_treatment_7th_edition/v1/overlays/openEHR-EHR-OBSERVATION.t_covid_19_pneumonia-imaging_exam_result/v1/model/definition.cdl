@@ -1,0 +1,32 @@
+	OBSERVATION[id1.1] matches {
+		/data[id2]/events[id3.1]/data[id4]/items[id5]/value matches {
+			DV_CODED_TEXT[id9002.1] matches {
+				defining_code matches {[at0.9114]}
+			}
+		}
+		/data[id2]/events[id3.1]/data[id4]/items matches {
+			ELEMENT[id56] occurrences matches {0} 
+			ELEMENT[id15] occurrences matches {0} 
+			ELEMENT[id9] occurrences matches {0} 
+			ELEMENT[id57] occurrences matches {0} 
+			ELEMENT[id22] occurrences matches {0} 
+			ELEMENT[id59] occurrences matches {0} 
+			ELEMENT[id21] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9017] matches {
+						value matches {"No obvious signs of pneumonia", "Presenting with pneumonia"}
+					}
+				}
+			}
+			ELEMENT[id60] occurrences matches {0} 
+			ELEMENT[id24] occurrences matches {0} 
+		}
+		/data[id2]/events[id3.1]/state[id48]/items matches {
+			ELEMENT[id49] occurrences matches {0} 
+		}
+		/protocol[id26]/items matches {
+			ELEMENT[id50] occurrences matches {0} 
+			CLUSTER[id28] occurrences matches {0} 
+		}
+	}
+

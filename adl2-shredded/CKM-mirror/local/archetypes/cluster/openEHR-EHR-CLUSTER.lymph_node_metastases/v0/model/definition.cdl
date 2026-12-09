@@ -1,0 +1,112 @@
+	CLUSTER[id1] matches {
+		items cardinality matches {1..*; unordered} matches {
+			ELEMENT[id42] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9007] 
+				}
+			}
+			allow_archetype CLUSTER[id11] occurrences matches {0..1} matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.anatomical_location(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.anatomical_location_relative(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+			ELEMENT[id45] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9008] matches {
+						defining_code matches {[ac9000]}
+					}
+				}
+			}
+			ELEMENT[id26] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9009] matches {
+						defining_code matches {[ac9001]}
+					}
+				}
+			}
+			ELEMENT[id12] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9010] matches {
+						defining_code matches {[ac9002]}
+					}
+				}
+			}
+			ELEMENT[id47] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9011] matches {
+						defining_code matches {[ac9003]}
+					}
+				}
+			}
+			ELEMENT[id2] occurrences matches {0..1} matches {
+				value matches {
+					DV_COUNT[id9012] matches {
+						magnitude matches {|>=0|}
+					}
+				}
+			}
+			ELEMENT[id3] occurrences matches {0..1} matches {
+				value matches {
+					DV_COUNT[id9013] matches {
+						magnitude matches {|>=0|}
+					}
+				}
+			}
+			ELEMENT[id10] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id9014] matches {
+						property matches {[at9004]}
+						magnitude matches {|>=0.0|}
+						units matches {"mm"}
+					}
+				}
+			}
+			CLUSTER[id40] occurrences matches {0..1} matches {
+				items cardinality matches {1..*; unordered} matches {
+					ELEMENT[id35] occurrences matches {0..1} matches {
+						value matches {
+							DV_CODED_TEXT[id9015] matches {
+								defining_code matches {[ac9005]}
+							}
+						}
+					}
+					ELEMENT[id15] occurrences matches {0..1} matches {
+						value matches {
+							DV_QUANTITY[id9016] matches {
+								property matches {[at9004]}
+								magnitude matches {|>=0.0|}
+								units matches {"mm"}
+							}
+						}
+					}
+				}
+			}
+			ELEMENT[id41] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9017] 
+				}
+			}
+			ELEMENT[id52] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9018] 
+				}
+			}
+			allow_archetype CLUSTER[id46] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.lymph_node_metastases(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.lymph_node_metastases(-[a-zA-Z0-9_]+)*\.v1\..*/}
+				exclude
+					archetype_id/value matches {/.*/}
+			}
+			ELEMENT[id53] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id9019] matches {
+						property matches {[at9006]}
+						[magnitude, units, precision] matches {
+							[{|>=0.0|}, {"/s"}, {0}],
+							[{|>=0.0|}, {"/min"}, {0}]
+						}
+					}
+				}
+			}
+		}
+	}
+

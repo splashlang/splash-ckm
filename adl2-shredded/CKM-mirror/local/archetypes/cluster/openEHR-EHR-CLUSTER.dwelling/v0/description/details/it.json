@@ -1,0 +1,12 @@
+{
+    "language": "[ISO_639-1::it]",
+    "purpose": "Registrare una panoramica e una descrizione degli aspetti dell'abitazione in cui vive un individuo.",
+    "use": "Utilizzare per registrare i dettagli dell'abitazione in cui vive un individuo, in particolare quando ciò può avere un impatto sulla sua salute e sicurezza o sulla fornitura di servizi sanitari.\r\n\r\nQuesto archetipo è stato progettato per essere utilizzato per registrare gli attributi dell'abitazione di un individuo che potrebbero essere utilizzati:\r\n- contribuire all'identificazione di aiuti/supporti che potrebbero essere utili nella casa; \r\n- registrare modifiche o miglioramenti a sostegno dell'accesso universale; oppure\r\n- informare le indagini sulle epidemie di salute pubblica.\r\n\r\nQuesto archetipo è stato progettato per essere utilizzato all'interno degli archetipi EVALUATION.housing_summary o CLUSTER.housing_record, ma può essere utilizzato all'interno di qualsiasi altro archetipo ENTRY o CLUSTER appropriato. \r\n\r\nSe sono richieste misurazioni specifiche o dettagli specifici, archetipi aggiuntivi possono essere annidati all'interno dello SLOT \"Dettagli aggiuntivi\".\r\n\r\nLa conformità ai principi di progettazione universali deve essere registrata in un archetipo separato, che può essere annidato nello SLOT \"Dettagli aggiuntivi\".",
+    "misuse": "Da non utilizzare per registrare i dettagli sulle circostanze sociali in cui vive l'individuo - utilizzare a tal fine CLUSTER.living_arrangement.\r\n\r\nDa non utilizzare per registrare l'indirizzo fisico in cui vive l'individuo - utilizzare gli archetipi demografici per questo scopo, o CLUSTER.address se l'indirizzo dell'individuo deve essere registrato all'interno della cartella clinica.\r\n\r\nNon deve essere utilizzato per registrare informazioni sull'abitazione che non hanno un impatto sulla salute o sulle esigenze sanitarie di un individuo. Ad esempio, il codice di accesso di sicurezza per la visita di un'infermiera a domicilio non deve essere registrato utilizzando questo archetipo.\r\n\r\nNon deve essere usato per registrare la conformità ai principi di progettazione universale.",
+    "keywords": [
+        "scale",
+        "camera da letto",
+        "bagno",
+        "accesso"
+    ]
+}

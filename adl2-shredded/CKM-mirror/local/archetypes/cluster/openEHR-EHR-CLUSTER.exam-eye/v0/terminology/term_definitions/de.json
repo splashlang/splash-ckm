@@ -1,0 +1,148 @@
+{
+    "id1.1": {
+        "text": "Untersuchungsergebnisse",
+        "description": "Während der körperlichen Untersuchung eines Körpersystems oder einer anatomischen Struktur beobachtete Befunde.",
+        "adl14_code": "at0000.1"
+    },
+    "id2.1": {
+        "text": "Untersuchtes System oder untersuchte Struktur",
+        "description": "Identifizierung des untersuchten Körpersystems oder der anatomischen Struktur.",
+        "comment": "Wenn möglich wird die Kodierung des untersuchten Systems oder der untersuchten Struktur mit einer Terminologie bevorzugt.",
+        "adl14_code": "at0001.1"
+    },
+    "at0.1": {
+        "text": "Left eye",
+        "description": "The left eye was examined.",
+        "adl14_code": "at0.1"
+    },
+    "at0.2": {
+        "text": "Right eye",
+        "description": "The right eye was examined.",
+        "adl14_code": "at0.2"
+    },
+    "id5.1": {
+        "text": "Untersuchungsergebnisse",
+        "description": "Strukturierte Angaben zu den Ergebnissen der körperlichen Untersuchung.",
+        "adl14_code": "at0004.1"
+    },
+    "id0.3": {
+        "text": "Eye movement description",
+        "description": "Narrative description about the extraocular muscle function.",
+        "adl14_code": "at0.3"
+    },
+    "id0.4": {
+        "text": "Movement detail",
+        "description": "Detailed information about eye movement.",
+        "adl14_code": "at0.4"
+    },
+    "id0.5": {
+        "text": "Direction of gaze",
+        "description": "The direction of single eye movement.",
+        "adl14_code": "at0.5"
+    },
+    "at0.6": {
+        "text": "Elevation",
+        "description": "Upward movement of the eye.",
+        "adl14_code": "at0.6"
+    },
+    "at0.7": {
+        "text": "Depression",
+        "description": "Downward movement of the eye.",
+        "adl14_code": "at0.7"
+    },
+    "at0.8": {
+        "text": "Abduction",
+        "description": "Movement of the eye laterally, towards the same side.",
+        "adl14_code": "at0.8"
+    },
+    "at0.9": {
+        "text": "Abduction and elevation",
+        "description": "Movement of the eye upward and laterally, towards the same side.",
+        "adl14_code": "at0.9"
+    },
+    "at0.10": {
+        "text": "Abduction and depression",
+        "description": "Movement of the eye downward and laterally, towards the same side.",
+        "adl14_code": "at0.10"
+    },
+    "at0.11": {
+        "text": "Adduction",
+        "description": "Movement of the eye medially, towards the opposite side.",
+        "adl14_code": "at0.11"
+    },
+    "at0.12": {
+        "text": "Adduction and elevation",
+        "description": "Movement of the eye upward and medially, towards the opposite side.",
+        "adl14_code": "at0.12"
+    },
+    "at0.13": {
+        "text": "Adduction and depression",
+        "description": "Movement of the eye downward and medially, towards the opposite side.",
+        "adl14_code": "at0.13"
+    },
+    "id0.14": {
+        "text": "Range",
+        "description": "Description of the range of movement in the identified direction of gaze.",
+        "adl14_code": "at0.14"
+    },
+    "id0.15": {
+        "text": "Speed",
+        "description": "Description of the speed of movement in the identified direction of gaze.",
+        "adl14_code": "at0.15"
+    },
+    "id0.16": {
+        "text": "Smoothness",
+        "description": "Description of the smoothness of movement in the identified direction of gaze.",
+        "adl14_code": "at0.16"
+    },
+    "id0.17": {
+        "text": "Red reflex",
+        "description": "Presence of the red reflex.",
+        "adl14_code": "at0.17"
+    },
+    "at0.18": {
+        "text": "Present",
+        "description": "The red reflex is observed.",
+        "adl14_code": "at0.18"
+    },
+    "at0.19": {
+        "text": "Absent",
+        "description": "The red reflex is not present.",
+        "adl14_code": "at0.19"
+    },
+    "id0.20": {
+        "text": "Squint",
+        "description": "Presence of a squint.",
+        "adl14_code": "at0.20"
+    },
+    "at0.21": {
+        "text": "Present",
+        "description": "A squint is observed.",
+        "adl14_code": "at0.21"
+    },
+    "at0.22": {
+        "text": "Absent",
+        "description": "A squint is not present.",
+        "adl14_code": "at0.22"
+    },
+    "ac0.9000": {
+        "text": "Untersuchtes System oder untersuchte Struktur (synthesised)",
+        "description": "Identifizierung des untersuchten Körpersystems oder der anatomischen Struktur. (synthesised)",
+        "adl14_code": "ac0.9000"
+    },
+    "ac0.9001": {
+        "text": "Red reflex (synthesised)",
+        "description": "Presence of the red reflex. (synthesised)",
+        "adl14_code": "ac0.9001"
+    },
+    "ac0.9002": {
+        "text": "Squint (synthesised)",
+        "description": "Presence of a squint. (synthesised)",
+        "adl14_code": "ac0.9002"
+    },
+    "ac0.9003": {
+        "text": "Direction of gaze (synthesised)",
+        "description": "The direction of single eye movement. (synthesised)",
+        "adl14_code": "ac0.9003"
+    }
+}

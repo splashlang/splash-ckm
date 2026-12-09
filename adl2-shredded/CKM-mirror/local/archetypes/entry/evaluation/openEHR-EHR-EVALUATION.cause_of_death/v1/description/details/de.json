@@ -1,0 +1,21 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Darstellung von Details zu bestimmten Krankheiten, Zuständen oder Verletzungen, die den Tod einer Person hervorgerufen oder dazu beigetragen haben.",
+    "use": "Benutzen Sie den Archetyp zur Darstellung von Details zu bestimmten Krankheiten, Zuständen oder Verletzungen, die den Tod einer Person hervorgerufen oder dazu beigetragen haben.\r\n\r\nAusschnitt an Beispielen für Anwendungsfälle:\r\n- Eine Sterbeurkunde oder Todesbescheinigung verschachtelt in dem COMPOSITION.certificate-Archetyp;\r\n- Ein Post-Mortem-Bericht, verschachtelt in dem COMPOSITION.report-post_mortem-Archetyp, als eine mehrerer Komponenten eines Post-Mortem-Berichts;\r\n- Krankheitsregister und epidemiologische Überwachung, verschachtelt in dem COMPOSITION.report-case_investigation-Archetyp als eine mehrerer Komponenten einer Fall-Untersuchung, wie eine Müttersterblichkeits-Untersuchung.\r\n\r\nBeispiel 1:\r\n- Gehirnblutung (als \"Direkte Ursache\", A)\r\n- \"durch\" Metastase im Gehirn (als \"Vorhergehende Ursache B\")\r\n- \"durch\" Brustkrebs (als früheste \"Vorhergehende Ursache C\"). Da Brustkrebs als früheste vorhergehende Ursache aufgeführt ist, könnte sie auch als \"Zugrundeliegende Ursache\" gekennzeichnet sein.\r\n\r\nBeispiel 2:\r\n- Pulmonaler Embolus (als \"Direkte Ursache\", A)\r\n- \"durch\" gebrochener Oberschenkelknochen (als \"Vorhergehende Ursache B\")\r\n- \"durch\" unbeabsichtigter Sturz (als \"Vorhergehende / Zugrundeliegende Ursache C\").",
+    "misuse": "Nicht zur Darstellung von Details zu Krankheiten, Zuständen oder Verletzungen, die keine Beteiligung am Tod der Person hatten. Zu diesem Zweck die Archetypen EVALUATION.problem_diagnosis oder ACTION.procedure benutzen.",
+    "keywords": [
+        "Zertifikat",
+        "Ursache",
+        "Grund",
+        "Tod",
+        "Zustand",
+        "Vorgeschichte",
+        "post mortem",
+        "Überwachung",
+        "Benachrichtigung",
+        "Verletzung",
+        "Krankheit",
+        "Zusammenfassung",
+        "Autopsie"
+    ]
+}

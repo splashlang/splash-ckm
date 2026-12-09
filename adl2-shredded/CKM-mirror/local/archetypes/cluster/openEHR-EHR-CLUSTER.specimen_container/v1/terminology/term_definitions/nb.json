@@ -1,0 +1,64 @@
+{
+    "id1": {
+        "text": "Prøvebeholder",
+        "description": "Detaljer om en prøvebeholder brukt til å oppbevare, transportere og/eller arkivere en laboratorieprøve.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Prøvebeholder ID",
+        "description": "En unik identifikator av beholderen.",
+        "comment": "Dette dataelementet kan gjentas for å gjøre det mulig å registrere flere IDer, for eksempel EUDAMED-nummer, batchnummer, sporingsnummer, suffiksnummer for type beholder eller produsentens strekkode.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Prøvebeholder type",
+        "description": "Typen beholder knyttet til prøven.",
+        "comment": "Det er sterkt anbefalt å kode dette elementet med en terminologi, for eksempel SNOMED CT, LOINC eller lokale terminologier/kodesett.\r\n\r\nFor eksembel: Loinc kode \"LA20376-2\" for hetteglass. SNOMED kode \"702283008\" for prøveglass til blodprøver, uten vakum og med gelseparator (non-evacuated blood collection tube, gel separator), \"22566001\" for cytologibørste enhet eller \"701394007\" for en generell transportboks for prøvebeholderen.",
+        "adl14_code": "at0005"
+    },
+    "id14": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse av prøvebeholderen.",
+        "adl14_code": "at0013"
+    },
+    "id27": {
+        "text": "Tilsetningsstoffer",
+        "description": "Etthvert stoff tilsatt prøvebeholderen for å preservere, fiksere eller forbedre prøvematerialet. \r\n",
+        "comment": "Dataelementet kan gjentas for å gjøre det mulig å registrere mer enn et tilsetningsstoff. \r\n\r\nDet er sterkt anbefalt å kode dette elementet med en terminologi, for eksempel SNOMED CT, IUPAC-navn (PIN), CAS-registernummer.\r\nEksempel: Formalin, Citrat, EDTA.",
+        "adl14_code": "at0026"
+    },
+    "id29": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere strukturerte detaljer relatert til prøvebeholderen.",
+        "comment": "For eksempel: plassering i en biobank eller transportdetaljer.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Innhold",
+        "description": "Innholdet i prøvebeholderen.",
+        "comment": "For eksempel: sub-prøvebeholdere eller prøvemateriale.",
+        "adl14_code": "at0029"
+    },
+    "id36": {
+        "text": "Kapasitet",
+        "description": "Kapasiteten til prøvebeholderen.",
+        "comment": "En fritekstbeskrivelse eller den spesifikke kapasiteten, f.eks. volum. For eksempel: \"125\" (125 mL), eller teksten \"Trekkvolum på 2 mL - 5 mL\", \"Indre mål er 12 cm i diameter og 9 cm høy\".",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om prøvematerialet som ikke dekkes av andre felt.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Komponenter",
+        "description": "Beskrivelse av de fysiske komponentene til prøvebeholderen.",
+        "comment": "For eksempel: fargen på korken.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Minimum volum",
+        "description": "Det minste volumet prøvebeholderen er beregnet til.",
+        "adl14_code": "at0038"
+    }
+}

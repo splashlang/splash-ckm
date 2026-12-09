@@ -1,0 +1,56 @@
+{
+    "id1": {
+        "text": "Resultats de l'examen físic",
+        "description": "Troballes observades durant l'examen físic d'un sistema corporal o estructura anatòmica.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Sistema o estructura examinada",
+        "description": "Identificació del sistema corporal examinat o estructura anatòmica.",
+        "comment": "Preferiblement utilitzar la codificació del sistema o estructura examinada amb una terminologia, sempre que sigui possible.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Descripció clínica",
+        "description": "Descripció narrativa dels resultats globals observats durant l'examen físic.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Resultats de l'examen",
+        "description": "Detalls estructurats sobre els resultats de l'examen físic.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Representació multimèdia",
+        "description": "Imatge digital, vídeo o diagrama que representa els resultats de l'examen físic.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Interpretació clínica",
+        "description": "Paraula única, frase o breu descripció que representa el significat clínic i la significació de les troballes de l'examen físic.",
+        "comment": "Exemple: 'No s'ha detectat cap anormalitat' o 'inflamació present moderada'. Es prefereix la codificació de la \"interpretació clínica\" amb una terminologia, sempre que sigui possible.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Comentari",
+        "description": "Narrativa addicional sobre els resultats de l'examen físic, no capturada en altres camps.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Examen no realitzat",
+        "description": "Detalls per registrar explícitament que aquest examen no es va realitzar.",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "Part del cos estructurada",
+        "description": "Descripció estructurada de l'àrea del cos objecte d'examen.",
+        "comment": "Si el lloc del cos ha estat completament identificat en el \"Sistema o estructura examinada\" o l'element de dades del \"lloc cos\", aquest SLOT es torna redundant.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Part del cos",
+        "description": "Identificació de l'àrea de l'organisme objecte d'examen.",
+        "comment": "Exemple: l'examen d'una àrea específica de la pell. Si el lloc del cos ha estat completament identificat en l'element de dades \"Sistema o estructura examinada\", aquest element de dades esdevé redundant.",
+        "adl14_code": "at0012"
+    }
+}

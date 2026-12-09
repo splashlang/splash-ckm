@@ -1,0 +1,56 @@
+	CLUSTER[id1.1] matches {
+		items matches {
+			after [id8]
+			ELEMENT[id0.2] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id0.9003] matches {
+						defining_code matches {[ac0.9000]}
+					}
+				}
+			}
+			ELEMENT[id0.7] occurrences matches {0..1} matches {
+				value matches {
+					DV_COUNT[id0.9004] 
+				}
+			}
+			allow_archetype CLUSTER[id0.6] occurrences matches {0..1} matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.imaging_exam-gestational_sac(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+			ELEMENT[id0.8] occurrences matches {0..1} matches {
+				value matches {
+					DV_COUNT[id0.9005] 
+				}
+			}
+			ELEMENT[id0.9] occurrences matches {0..1} matches {
+				value matches {
+					DV_COUNT[id0.9006] 
+					DV_CODED_TEXT[id0.9007] matches {
+						defining_code matches {[ac0.9001]}
+					}
+				}
+			}
+			ELEMENT[id0.10] occurrences matches {0..1} matches {
+				value matches {
+					DV_COUNT[id0.9008] 
+					DV_CODED_TEXT[id0.9009] matches {
+						defining_code matches {[ac0.9002]}
+					}
+				}
+			}
+			allow_archetype CLUSTER[id0.11] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.imaging_exam-placenta(-[a-zA-Z0-9_]+)*\.v0\..*/}
+			}
+			allow_archetype CLUSTER[id0.12] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.imaging_exam-foetus(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+		/items[id2.1]/value matches {
+			DV_CODED_TEXT[id9000.1] matches {
+				defining_code matches {[at0.1]}
+			}
+		}
+	}
+

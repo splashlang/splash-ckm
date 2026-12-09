@@ -1,0 +1,19 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record an order for a therapeutic item, including a medical device, used by the individual or a carer as part of direct provision of healthcare or to mitigate a healthcare risk.",
+    "use": "Use to record an order for a therapeutic item, including a medical device, used by the individual or a carer as part of direct provision of healthcare or to mitigate a healthcare risk.\r\n\r\nThe scope of this archetype includes, but is not limited to an order for:\r\n- a wheelchair or crutches \r\n- a walking boot to be used for 6 weeks to treat an ankle sprain\r\n- hearing aids\r\n- non-medicated bandages or dressings\r\n- a positive expiratory pressure device for lung physiotherapy\r\n- a Frejka pillow or a Pavlik harness for treatment for developmental dysplasia of the hip\r\n- an insulin pump\r\n\r\nThis archetype is designed to be used in a number of clinical contexts, including but not limited to:\r\n- a record in a clinical consultation (COMPOSITION.encounter); or\r\n- a written order by a health professional for a therapeutic item to be dispensed, administered and/or applied.",
+    "misuse": "Not to be used to record the activities related to carrying out the order for the therapeutic item, such as details about actual administration or application. Use the appropiate ACTION-archetype for this purpose.\r\n\r\nNot to be used to record the ordering of blood products, which involves a fundamentally different clinical process and is likely to require different supporting information Use the INSTRUCTION.transfusion for this purpose.\r\n\r\nNot to be used to record the order for insertion of implants or medical devices such as pacemakers and defibrillators. Use the INSTRUCTION.procedure for this purpose.\r\n\r\nNot to be used to record an order for a medication, vaccine, or nutritional product for an identified individual. Use the INSTRUCTION.medication_order for this purpose.\r\n\r\nNot to be used to record an order for a therapeutic activity, such as exercise or daily peak flow measurements - use a specific archetype for this purpose.\r\n\r\nNot to be used to record an order for a medical device or therapeutic item that would be ordered as part of a supply chain, for example, an artificial hip joint used in a total hip replacement procedure.",
+    "keywords": [
+        "order",
+        "prescribe",
+        "therapy",
+        "therapeutic",
+        "otc",
+        "therapeutic goods",
+        "pharmaceutical",
+        "product",
+        "treatment",
+        "CPOE",
+        "assistive device"
+    ]
+}

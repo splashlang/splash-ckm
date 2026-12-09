@@ -1,0 +1,243 @@
+{
+    "id1": {
+        "text": "VISA-A",
+        "description": "VISA-A questionnaire: an index of the severity of Achilles tendinopathy.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Point in time",
+        "description": "A specific date and/or time which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "1 Minutes stiffness",
+        "description": "Patient-reported estimation of how many minutes of stiffness in Achilles region is experienced when first getting up.",
+        "comment": "Questionnaire wording: \r\nFor how many minutes do you have stiffness in the Achilles region on first getting up?",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Zero minutes",
+        "description": "The patient experiences zero minutes of stiffness in Achilles region when first getting up.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "10 minutes",
+        "description": "The patient experiences about 10 minutes of stiffness in Achilles region when first getting up.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "20 minutes",
+        "description": "The patient experiences about 20 minutes of stiffness in Achilles region when first getting up.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "30 minutes",
+        "description": "The patient experiences about 30 minutes of stiffness in Achilles region when first getting up.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "100 minutes",
+        "description": "The patient experiences about 100 minutes or more of stiffness in Achilles region when first getting up.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "90 minutes",
+        "description": "The patient experiences about 90 minutes of stiffness in Achilles region when first getting up.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "80 minutes",
+        "description": "The patient experiences about 80 minutes of stiffness in Achilles region when first getting up.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "70 minutes",
+        "description": "The patient experiences about 70 minutes of stiffness in Achilles region when first getting up.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "60 minutes",
+        "description": "The patient experiences 60 minutes of stiffness in Achilles region when first getting up.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "50 minutes",
+        "description": "The patient experiences about 50 minutes of stiffness in Achilles region when first getting up.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "40 minutes",
+        "description": "The patient experiences about 40 minutes of stiffness in Achilles region when first getting up.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "2 Pain when stretching Achilles tendon",
+        "description": "Patient-reported estimation of pain experienced, once warmed up for the day, when stretching Achilles tendon fully over the edge of a step (keeping knee straight), on a scale of 0 to 10, where 0 indicates strong severe pain and 10 indicates no pain.",
+        "comment": "Questionnaire wording: \r\nOnce you are warmed up for the day, do you have pain when stretching the Achilles tendon fully over the edge of a step? (keeping knee straight)?",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "3 Pain when walking on flat ground",
+        "description": "Patient-reported estimation of severity of pain experienced within 2 hours after walking on flat ground for 30 minutes, on a scale of 0 to 10, where 0 indicates strong severe pain or unable to walk for 30 minutes because of pain, and 10 indicates no pain.",
+        "comment": "Questionnaire wording:\r\nAfter walking on flat ground for 30 minutes, do you have pain within the next 2 hours?\r\n(If unable to walk on flat ground for 30 minutes because of pain, score 0 for this question).",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "4 Pain walking downstairs",
+        "description": "Patient-reported estimation of severity of pain experienced when walking downstairs with a normal gait cycle, on a scale of 0 to 10 where 0 indicates strong severe pain and 10 indicates no pain.",
+        "comment": "Questionnaire wording: \r\nDo you have pain walking downstairs with a normal gait cycle?",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "5 Pain after heel raises",
+        "description": "Patient-reported estimation of pain experienced during or immediately after doing 10 single leg heel raises from a flat surface, on a scale of 0 to 10 where 0 indicates strong severe pain and 10 indicates no pain.",
+        "comment": "Questionnaire wording: \r\nDo you have pain during or immediately after doing 10 (single leg) heel raises from a flat surface?",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "6 Single leg hops without pain",
+        "description": "Patient-reported count of ability to do single leg hops without pain.",
+        "comment": "Questionnaire wording: \r\nHow many single leg hops can you do without pain?",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "7 Sport or other physical activity",
+        "description": "Patient-reported extent to which sport or other physical activity is currently being undertaken.",
+        "comment": "Questionnaire wording: \r\nAre you currently undertaking sport or other physical activity?",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Not at all",
+        "description": "The patient does not currently undertake sport or other physical activity.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Modified training and or modified competition",
+        "description": "The patient is currently undertaking sport or other physical activity at a modified training and/or modified competition level.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Full training and or competion but not same level as before",
+        "description": "The patient is currently undertaking sport or other physical activity at full training and/or competion level, but not the same level as when symptoms began.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Competing at same or higher level",
+        "description": "The patient is currently competing in sport or other physical actity at the same or higher level as when symptoms began.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "8a No pain, length of training",
+        "description": "For patients experiencing no pain while undertaking Achilles tendon loading sports, length of time patient can train or practise.",
+        "comment": "Questionnaire wording: \r\nPlease complete EITHER A, B or C in this question.\r\n• If you have no pain while undertaking Achilles tendon loading sports please complete Q8a only.\r\n• If you have pain while undertaking Achilles tendon loading sports but it does not stop you from completing the activity, please complete Q8b only.\r\n• If you have pain that stops you from completing Achilles tendon loading sports, please complete Q8c only.\r\nA. If you have no pain while undertaking Achilles tendon loading sports, for how long can you train/practise?",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Nil",
+        "description": "Patient cannot train or practise.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "1 to 10 minutes",
+        "description": "Patient can train or practise for 1 to 10 minutes.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "11 to 20 minutes",
+        "description": "Patient can train or practise for 11 to 20 minutes.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "21 to 30 minutes",
+        "description": "Patient can train or practise for 21 to 30 minutes.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "More than 30 minutes",
+        "description": "Patient can train or practise for more than 30 minutes.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "8b Some pain, length of training",
+        "description": "For patients experiencing some pain while undertaking Achilles tendon loading sports, but pain does not stop them from completing training or practice, length of time patient can train or practise.",
+        "comment": "Questionnaire wording: \r\nB. If you have some pain while undertaking Achilles tendon loading sport, but it does not stop you from completing your training/practice for how long can you train/practise?",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Nil",
+        "description": "Patient cannot train or practise.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "1 to 10 minutes",
+        "description": "Patient can train or practise for 1 to 10 minutes.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "11 to 20 minutes",
+        "description": "Patient can train or practise for 11 to 20 minutes.",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "21 to 30 minutes",
+        "description": "Patient can train or practise for 21 to 30 minutes.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "More than 30 minutes",
+        "description": "Patient can train or practise for more than 30 minutes.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "8c Pain stopping completion, length of training",
+        "description": "For patients experiencing pain while undertaking Achilles tendon loading sports which stops them from completing training or practice, length of time patient can train or practise.",
+        "comment": "Questionnaire wording:\r\nC. If you have pain that stops you from completing your training/practice in Achilles tendon loading sport, for how long can you train/practise?",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "Nil",
+        "description": "Patient cannot train or practise.",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "1 to 10 minutes",
+        "description": "Patient can train or practise for 1 to 10 minutes.",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "11 to 20 minutes",
+        "description": "Patient can train or practise for 11 to 20 minutes.",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "21 to 30 minutes",
+        "description": "Patient can train or practise for 21 to 30 minutes.",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "More than 30 minutes",
+        "description": "Patient can train or practise for more than 30 minutes.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Total score",
+        "description": "Total score from questions 1 to 8.",
+        "adl14_code": "at0044"
+    },
+    "id46": {
+        "text": "Total score as percentage",
+        "description": "Total score from questions 1 to 8 as a percentage.",
+        "adl14_code": "at0045"
+    },
+    "id48": {
+        "text": "Confounding factors",
+        "description": "Record any issues or factors that may impact on the score or interpretation.",
+        "adl14_code": "at0047"
+    },
+    "id50": {
+        "text": "Extension",
+        "description": "Additional information required to capture local context or to align with other reference models/formalisms.",
+        "comment": "e.g. Local hospital departmental information or additional metadata to align with HL7 or CDISC equivalents.",
+        "adl14_code": "at0049"
+    }
+}

@@ -1,0 +1,13 @@
+	COMPOSITION[id1.1] matches {
+		content matches {
+			use_archetype OBSERVATION[id0.9000, openEHR-EHR-OBSERVATION.t_vital_signs-body_temperature.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9001, openEHR-EHR-OBSERVATION.t_vital_signs-blood_pressure.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9002, openEHR-EHR-OBSERVATION.t_vital_signs-body_mass_index.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9003, openEHR-EHR-OBSERVATION.t_vital_signs-height.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9004, openEHR-EHR-OBSERVATION.t_vital_signs-body_weight.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9005, openEHR-EHR-OBSERVATION.t_vital_signs-pulse.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9006, openEHR-EHR-OBSERVATION.t_vital_signs-respiration.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9007, openEHR-EHR-OBSERVATION.t_vital_signs-pulse_oximetry.v1] occurrences matches {0..1} 
+		}
+	}
+

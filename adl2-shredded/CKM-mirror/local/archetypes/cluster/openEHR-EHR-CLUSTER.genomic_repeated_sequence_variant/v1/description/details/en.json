@@ -1,0 +1,17 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record the details about a repeated sequence variant of human DNA, observed in a genomic sequence.",
+    "use": "Use to record the details about a repeated sequence variant of human DNA, observed in a genomic sequence.\r\n\r\nThis archetype has been specifically designed to be used in the 'Structured variant' SLOT within the CLUSTER.genomic_variant_result archetype, but can also be used within other ENTRY or CLUSTER archetypes, where clinically appropriate.\r\n\r\nIn the examples in this archetype, lower case nucleotides are only intended to highlight the changed positions of the DNA sequence.\r\nAll definitions and examples in this archetype follow the HGVS nomenclature.",
+    "misuse": "Not to be used to record information about variants of non-human DNA, or any kind of RNA or protein.",
+    "keywords": [
+        "repeated sequence",
+        "variation",
+        "genetic",
+        "genomic",
+        "variant",
+        "DNA",
+        "chromosome",
+        "mutation",
+        "nucleotide"
+    ]
+}

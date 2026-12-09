@@ -1,0 +1,52 @@
+{
+    "id1": {
+        "text": "Etnisk identitet",
+        "description": "Tilknytning, likhet eller forbindelse med en eller flere grupperinger av mennesker, i overenstemmelse med felles opphav eller bakgrunn.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beskrivelse",
+        "description": "Fritekstlig beskrivelse av den selvoppgitte tilknytningen eller likheten et individ har med en eller flere grupper av mennesker.",
+        "comment": "For eksempel omstendighetene som har bidratt til at individet identifiserer seg med etnisiteten/-e.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Etnisitet",
+        "description": "Navn på den etnisiteten eller kulturell gruppe som individet angir som tilknytning eller likhet med.",
+        "comment": "For eksempel \"Australsk\", \"Maori\", \"Rom\", \"Sikh\", \"Skandinavisk\". \r\nDet anbefales å kode etnisitet med en terminologi, dersom mulig. For eksempel: ABS 1249.0 - Australian Standard Classification of Cultural and Ethnic Groups (ASCCEG), 2019, eller https://volven.no/produkt.asp?id=456538&catID=3&subID=8. Forekomsten av dette dataelementet er satt til repeterende, for å tillate at flere enn en etnisitet kan bli valgt.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Opphav",
+        "description": "Den arvemessige eller det genetiske opphavet til individet.",
+        "comment": "For eksempel Engelsk, Irsk, Kinesisk, Italiensk, Aboriginer, Maori, Inuitt, Samisk. Det anbefales å kode \"Opphav\" med en terminologi dersom mulig. Forekomsten av dette dataelementet er satt til repeterende, for å tillate at flere enn ett opphav kan bli valgt.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om den identifiserte kulturelle og etniske identiteten og som ikke er fanget i andre felt.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Sist oppdatert",
+        "description": "Datoen detaljer om den kulturelle og etniske identiteten sist ble oppdatert.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere strukturerte detaljer om den kulturelle og etniske identiteten.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Nasjonal identitet",
+        "description": "Selvoppgitt tilhørighet til en etno-nasjonal gruppe.",
+        "comment": "En etno-nasjonal gruppe kan ha en følelse av å dele en kollektiv nasjonal og politisk identitet. For eksempel Australiere, Nordmenn, Flamsk i Belgia.",
+        "adl14_code": "at0010"
+    }
+}

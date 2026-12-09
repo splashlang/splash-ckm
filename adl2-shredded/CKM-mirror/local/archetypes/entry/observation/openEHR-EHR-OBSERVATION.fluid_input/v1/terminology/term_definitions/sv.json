@@ -1,0 +1,83 @@
+{
+    "id1": {
+        "text": "Vätskeintag",
+        "description": "Mängden vätska som individen intagit eller administrerats till.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Ospecificerad händelse",
+        "description": "Standardval, händelse i ospecificerad tidpunkt eller intervall som explicit kan definieras i en mall eller vid körning av program.",
+        "adl14_code": "at0002"
+    },
+    "at18": {
+        "text": "Uppskattad",
+        "description": "Vätskevolymen är uppskattad.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Uppmätt",
+        "description": "Vätskevolymen har uppmätts direkt.",
+        "adl14_code": "at0019"
+    },
+    "id29": {
+        "text": "Mätutrustning",
+        "description": "Utrustning som används för att mäta vätskevolymen.",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "Metod",
+        "description": "Den metod som används för att mäta vätskevolymen.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Kommentar",
+        "description": "Ytterligare beskrivning om vätskeintaget som inte återgetts i andra fält.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Utrustning för vätskeintag",
+        "description": "Utrustning som används för att administrera eller ge vätskan.",
+        "comment": "Exempelvis: En nasogastrisk sond eller en jejunal kateter.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Administreringsväg",
+        "description": "Vätskans administreringsväg",
+        "comment": "Exempelvis: via nasogastrisk sond, oralt, intravenöst eller intraossöst. Administreringsvägen kan matas in manuellt eller hämtas från det kliniska systemets vätskeordination.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Volym",
+        "description": "Mängden vätska som intas eller administreras.",
+        "comment": "Volymen kan matas in manuellt eller hämtas från det kliniska systemets vätskeordination.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Vätskebeteckning",
+        "description": "Identifiering av den vätska som intas eller administreras.",
+        "comment": "Exempelvis: 0,9% NaCl, te, eller parenteral nutrition. Vätskebeteckningen kan matas in manuellt eller hämtas från det kliniska systemets vätskeordination.",
+        "adl14_code": "at0036"
+    },
+    "id40": {
+        "text": "Vätskedetaljer",
+        "description": "Ytterligare detaljer om vätskan.",
+        "comment": "Exempelvis: Mer information om vätskan, såsom näringsvärde.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Extra information",
+        "description": "Ytterligare information som krävs för att fånga lokalt innehåll eller för anpassning till andra referens modeller och formalismer.",
+        "comment": "exempelvis lokala informationskrav eller ytterligare metadata för anpassning till FHIR- eller CIMI-motsvarigheter.",
+        "adl14_code": "at0040"
+    },
+    "at9000": {
+        "text": "* Volume (en)",
+        "description": "* Volume (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Metod (synthesised)",
+        "description": "Den metod som används för att mäta vätskevolymen. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

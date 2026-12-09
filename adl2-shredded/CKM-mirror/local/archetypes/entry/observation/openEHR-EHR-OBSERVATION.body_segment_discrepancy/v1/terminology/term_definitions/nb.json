@@ -1,0 +1,145 @@
+{
+    "id1": {
+        "text": "Kroppssegment - sideforskjell",
+        "description": "Ulikhet i lengde eller omkrets mellom parvise kroppssegmenter.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i et templat eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Navn på kroppssegmentmåling",
+        "description": "Navnet på målingen av kroppssegmentet, som brukes for å regne ut sideforskjellen.",
+        "comment": "For eksempel: \"Benlengde\", \"Skulderhøyde\" eller \"Leggomkrets\".\r\nMåten kroppssegmentene måles på skal registreres ved hjelp av elementet \"Metode\" og/eller av \"Start/Endemålepunkt\".",
+        "adl14_code": "at0004"
+    },
+    "id9": {
+        "text": "Sideforskjell",
+        "description": "Målt eller kalkulert sideforskjell mellom parvise kroppssegmenter.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om sideforskjellen som ikke er registrert i andre felt.",
+        "adl14_code": "at0009"
+    },
+    "id16": {
+        "text": "Måleinstrument",
+        "description": "Detaljer om måleinstrumentet som ble brukt i måling av kroppssegmentet.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0016"
+    },
+    "id28": {
+        "text": "Målemetode",
+        "description": "Fritekstbeskrivelse av metoden som ble benyttet for målingen.",
+        "comment": "Spesifiser for å sikre at en sekvens av målinger blir gjort på de samme punktene og på samme måte. For eksempel \"Sittende med kneet bøyd 90 grader\".",
+        "adl14_code": "at0027"
+    },
+    "id30": {
+        "text": "Startmålepunkt",
+        "description": "En fritekstbeskrivelse som spesifiserer stedet på kroppen som er startpunkt for målingen.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Strukturert startmålepunkt",
+        "description": "En strukturert anatomisk spesifisering av stedet på kroppen som er startpunkt for målingen.",
+        "adl14_code": "at0030"
+    },
+    "id34": {
+        "text": "Sluttmålepunkt",
+        "description": "En fritekstbeskrivelse som spesifiserer stedet på kroppen som er sluttpunkt for målingen.",
+        "adl14_code": "at0033"
+    },
+    "id36": {
+        "text": "Strukturert sluttpunkt",
+        "description": "En strukturert anatomisk spesifisering av stedet på kroppen som er sluttpunkt for målingen.",
+        "adl14_code": "at0035"
+    },
+    "id47": {
+        "text": "Lengste side",
+        "description": "Sideangivelsen for det lengste kroppssegmentet.",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Venstre",
+        "description": "",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Høyre",
+        "description": "",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Overarmslengde",
+        "description": "",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "Benlengde",
+        "description": "",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "Lårlengde",
+        "description": "",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "Fotlengde",
+        "description": "",
+        "adl14_code": "at0052"
+    },
+    "at53": {
+        "text": "Knehøyde",
+        "description": "",
+        "adl14_code": "at0053"
+    },
+    "at54": {
+        "text": "Underarmslengde",
+        "description": "",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Legglengde",
+        "description": "",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Skulderhøyde",
+        "description": "",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Sittende skulderhøyde",
+        "description": "",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Leggomkrets",
+        "description": "",
+        "adl14_code": "at0058"
+    },
+    "ac9000": {
+        "text": "Navn på kroppssegmentmåling (synthesised)",
+        "description": "Navnet på målingen av kroppssegmentet, som brukes for å regne ut sideforskjellen. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Lengste side (synthesised)",
+        "description": "Sideangivelsen for det lengste kroppssegmentet. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

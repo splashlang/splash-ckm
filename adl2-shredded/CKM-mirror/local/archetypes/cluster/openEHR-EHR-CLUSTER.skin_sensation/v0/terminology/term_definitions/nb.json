@@ -1,0 +1,207 @@
+{
+    "id1": {
+        "text": "*Skin sensation (en)",
+        "description": "Funn ved fysisk undersøkelse av et organsystem eller anatomisk struktur.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Undersøkt organsystem eller struktur",
+        "description": "Identifisering av det undersøkte organsystemet eller anatomiske strukturen.",
+        "comment": "*Coding of the system or structure examined with a terminology is preferred, where possible. (en)",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Uten anmerkning",
+        "description": "Utsagn om at ingen avvik var oppdaget ved undersøkelsen (U.a.).",
+        "comment": "*Record as True if no abnormality was detected on examination. Specific statements about the examination can be included in the 'Clinical Interpretation' data element. If 'No abnormality detected' is selected, then recording of other examination data elements becomes redundant, with the exception of only the 'Clinical interpretation' data element, which may be useful if a normal statement is desired for recording, for example 'Normal examination'. (en)",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Klinisk beskrivelse",
+        "description": "*Narrative description of the overall findings observed during the skin sensation examination. (en)",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Spesifikke funn",
+        "description": "Ytterligere strukturerte detaljer om undersøkelsesfunnene.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Multimediarepresentasjon",
+        "description": "Digitale bilder, video eller diagram som representerer undersøkelsesfunnene.",
+        "adl14_code": "at0005"
+    },
+    "id12": {
+        "text": "Strukturert anatomisk lokalisasjon",
+        "description": "*A structured description of the area of the body, nerve or dermatome under examination. (en)",
+        "comment": "Hvis anatomisk lokalisasjon er entydig identifisert i elementet \"Undersøkt organsystem eller struktur\" er dette SLOTet ikke nødvendig å benytte.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Anatomisk lokalisasjon",
+        "description": "*Identification of the area of the body, nerve or dermatome under examination. (en)",
+        "comment": "*If the body site has been fully identified in the parent archetype in which this archetype is nested, this data element becomes redundant. (en)",
+        "adl14_code": "at0012"
+    },
+    "id7": {
+        "text": "Fortolkning",
+        "description": "*Single word, phrase or brief description that represents the clinical meaning and significance of the sensation findings. (en)",
+        "comment": "Koding med terminologi foretrekkes når mulig. For eksempel \"normal undersøkelse\" eller \"tympanisk membran perforasjon\".",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om funn ved undersøkelsen, som ikke dekkes av andre elementer.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Undersøkelse ikke utført",
+        "description": "Detaljer for å eksplisitt registrere at denne undersøkelsen ikke ble utført.",
+        "adl14_code": "at0008"
+    },
+    "at13": {
+        "text": "*Skin (en)",
+        "description": "*The sensation of the skin was examined. (en)",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "*Light touch (en)",
+        "description": "*",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "*Normal (++) (en)",
+        "description": "*The response to light touch is normal. (en)",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "*Diminished (+) (en)",
+        "description": "*The response to light touch is reduced. (en)",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "*Absent (-) (en)",
+        "description": "*The response to light touch is absent. (en)",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "*Vibration (en)",
+        "description": "*",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "*Normal (++) (en)",
+        "description": "*The response to vibration is normal. (en)",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "*Diminished (+) (en)",
+        "description": "*The response to vibration is reduced. (en)",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "*Absent (-) (en)",
+        "description": "*The response to vibration is absent. (en)",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "*Pain (en)",
+        "description": "*",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "*Normal (++) (en)",
+        "description": "*The response to pain is normal. (en)",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "*Diminished (+) (en)",
+        "description": "*The response to pain is reduced. (en)",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "*Absent (-) (en)",
+        "description": "*The response to pain is absent. (en)",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "*Temperature (en)",
+        "description": "*",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "*Normal (++) (en)",
+        "description": "*The response to temperature is normal. (en)",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "*Diminished (+) (en)",
+        "description": "*The response to temperature is reduced. (en)",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "*Absent (-) (en)",
+        "description": "*The response to temperature is absent. (en)",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "*Touch localisation (en)",
+        "description": "*",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "*Normal (++) (en)",
+        "description": "*The response to touch localisation is normal. (en)",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "*Diminished (+) (en)",
+        "description": "*The response to touch localisation is reduced. (en)",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "*Absent (-) (en)",
+        "description": "*The response to touch localisation is absent. (en)",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "*Dermatome (en)",
+        "description": "*The sensation related an identified dermatome was examined. (en)",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "*Cutaneous nerve (en)",
+        "description": "*The sensation related to a cutaneous nerve was examined. (en)",
+        "adl14_code": "at0035"
+    },
+    "ac9000": {
+        "text": "Undersøkt organsystem eller struktur (synthesised)",
+        "description": "Identifisering av det undersøkte organsystemet eller anatomiske strukturen. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "*Light touch (en) (synthesised)",
+        "description": "* (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "*Vibration (en) (synthesised)",
+        "description": "* (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "*Pain (en) (synthesised)",
+        "description": "* (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "*Temperature (en) (synthesised)",
+        "description": "* (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "*Touch localisation (en) (synthesised)",
+        "description": "* (synthesised)",
+        "adl14_code": "ac9005"
+    }
+}

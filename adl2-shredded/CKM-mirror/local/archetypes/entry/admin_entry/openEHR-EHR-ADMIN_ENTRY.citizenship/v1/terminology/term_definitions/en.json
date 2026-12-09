@@ -1,0 +1,126 @@
+{
+    "id1": {
+        "text": "Citizenship",
+        "description": "A record of the individual’s legal citizenship status, identifying the state or states of which the individual is a citizen.",
+        "comment": "While \"citizenship\" and \"nationality\" can differ in some legal contexts, they are often used interchangeably in practice. In this archetype, the term \"citizenship\" is used.",
+        "adl14_code": "at0000"
+    },
+    "id5": {
+        "text": "Valid from",
+        "description": "When the citizenship started.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Valid to",
+        "description": "When the citizenship ended.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Current?",
+        "description": "The status of the citizenship.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Information source",
+        "description": "The source of information of the citizenship.",
+        "comment": "Use free text to describe other sources of information of the citizenship.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Current",
+        "description": "Current citizenship.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Previous",
+        "description": "Previous citizenship.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Self-reported",
+        "description": "Information provided directly by the individual.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Document-based",
+        "description": "For example passport or other official documents.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Registry-based",
+        "description": "For example a national population register.",
+        "adl14_code": "at0012"
+    },
+    "id15": {
+        "text": "Comment",
+        "description": "Additional narrative about the specific citizenship, not captured in other fields.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Specific citizenship",
+        "description": "Details about a specific current or former citizenship held by the individual.",
+        "comment": "Multiple citizenships can be recorded by repeating this cluster.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Status",
+        "description": "The status of the individual's citizenship.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Citizen",
+        "description": "The individual is legally recognized as a citizen by at least one state.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Stateless",
+        "description": "The individual is not legally recognized as a citizen by any state.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Unknown",
+        "description": "The individual’s citizenship is unknown.",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Additional details",
+        "description": "Additional structured details about citizenship status.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Last updated",
+        "description": "The date the citizenship details were last updated.",
+        "adl14_code": "at0023"
+    },
+    "id29": {
+        "text": "Information source details",
+        "description": "Additional structured details about the source of the specific citizenship.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Overall comment",
+        "description": "Additional narrative about citizenship, not captured in other fields.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Country",
+        "description": "The country of the citizenship.",
+        "comment": "Coding with an external terminology is preferred, where possible, for example ISO 3166-1 alpha-2.",
+        "adl14_code": "at0030"
+    },
+    "ac9000": {
+        "text": "Status (synthesised)",
+        "description": "The status of the individual's citizenship. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Current? (synthesised)",
+        "description": "The status of the citizenship. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Information source (synthesised)",
+        "description": "The source of information of the citizenship. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

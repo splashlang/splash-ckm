@@ -1,0 +1,321 @@
+{
+    "id1": {
+        "text": "Examination of an oocyte",
+        "description": "Morphological findings obtained by microscopy of a human oocyte.",
+        "adl14_code": "at0000"
+    },
+    "id29": {
+        "text": "Maturity of cumulus-oocyte complex",
+        "description": "Maturity of the entire intact cumulus-oocyte complex.",
+        "adl14_code": "at0028"
+    },
+    "at31": {
+        "text": "Mature",
+        "description": "Mature, expanded corona cell complex.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Immature",
+        "description": "Immature, unexpanded compact cumulus and corona cells.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Postmature",
+        "description": "Absent corona.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Very immature",
+        "description": "Small oocyte and corona.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Oocyte maturation stage",
+        "description": "Nuclear maturity of oocyte after removal of the cumulus-corona cell mass.",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Metaphase 2",
+        "description": "Ooocyte in the metaphase 2 (M2) of the meiotic cell division.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Meiosis 1",
+        "description": "Ooocyte in meiosis 1.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Germinal vesicle",
+        "description": "Ooocyte still displaying an intact nucleus, the germinal vesicle (GV), in prophase 1 of meiosis.",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Oocyte size",
+        "description": "Size of the oocyte.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Oocyte shape",
+        "description": "Shape of the oocyte.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Cytoplasmic morphology",
+        "description": "Morphology of the oocyte cytoplasm.",
+        "comment": "The occurrences for this data element is set to 0..* to allow for more than one morphological attribute to be selected.",
+        "adl14_code": "at0041"
+    },
+    "id43": {
+        "text": "Zona pellucida thickness",
+        "description": "Thickness of the zona pellucida.",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "Perivitelline space size",
+        "description": "Size of the perivitelline space.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "First polar body morphology",
+        "description": "Morphology of the first polar body.",
+        "comment": "The occurrences for this data element is set to 0..* to allow for more than one morphological attribute to be selected.",
+        "adl14_code": "at0044"
+    },
+    "id46": {
+        "text": "Metaphase spindle size",
+        "description": "Size of the metaphase spindle obtained by polarized light microscopy.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Other morphological features",
+        "description": "Additional morphological features not captured by specific parameters.",
+        "comment": "The occurrences for this data element is set to 0..* to allow for more than one morphological attribute to be added as a coded value.",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Normal",
+        "description": "Normal sized oocyte.",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Small",
+        "description": "Small oocyte.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Giant",
+        "description": "Giant oocyte.",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "Round",
+        "description": "Round oocyte shape.",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "Ovoid or elongated.",
+        "description": "Ovoid-shaped or elongated oocyte.",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "Homogeneous",
+        "description": "Homogeneous normal cytoplasm.",
+        "adl14_code": "at0052"
+    },
+    "at53": {
+        "text": "Granular",
+        "description": "Granulated cytoplasm.",
+        "adl14_code": "at0053"
+    },
+    "at54": {
+        "text": "Vacuolated",
+        "description": "Small or large vacuoles in oocyte cytoplasm.",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Plaques of dilated SER discs",
+        "description": "Plaques of dilated smooth endoplasmatic reticulum discs.",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Normal",
+        "description": "Normal thickness of the zona pellucida.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Thin",
+        "description": "Thin zona pellucida.",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Thick",
+        "description": "Thick zona pellucida.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Normal",
+        "description": "Normal size of perivitelline space.",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Large",
+        "description": "Large perivitelline space.",
+        "adl14_code": "at0060"
+    },
+    "at62": {
+        "text": "Refractile body",
+        "description": "Lipofuscin body in oocyte cytoplasm.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Darkness",
+        "description": "Dark cytoplasm.",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Inclusions",
+        "description": "Cytoplasmic inclusions.",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Small",
+        "description": "Small perivitelline space.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Normal smooth",
+        "description": "Ovoid or round first polar body with smooth surface.",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "Ovoid rough",
+        "description": "Ovoid or round first polar body with rough surface.",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "Fragmented",
+        "description": "Fragmented first polar body.",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Abnormally large",
+        "description": "Abnormally large first polar body.",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "Degenerated",
+        "description": "Degenerated or atretic first polar body.",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "Normal size",
+        "description": "Normal metaphase spindle size 90 - 120 micrometer sq.",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "Small",
+        "description": "Small metaphase spindle < 90 micrometer sq.",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "Large",
+        "description": "Large metaphase spindle > 120 micrometer sq.",
+        "adl14_code": "at0073"
+    },
+    "id78": {
+        "text": "Morphology grade",
+        "description": "Overall grading or score based on recorded morphological features the oocyte.",
+        "comment": "Use of an established morphology assessment classification is preferred.",
+        "adl14_code": "at0077"
+    },
+    "id79": {
+        "text": "Perivitelline space morphology",
+        "description": "Morphology of the perivitelline space.",
+        "adl14_code": "at0078"
+    },
+    "at79": {
+        "text": "Normal",
+        "description": "Normal perivitelline space.",
+        "adl14_code": "at0079"
+    },
+    "at82": {
+        "text": "Debris",
+        "description": "Debris or granules in perivitelline space.",
+        "adl14_code": "at0082"
+    },
+    "id84": {
+        "text": "Metaphase spindle location",
+        "description": "Position of the metaphase spindle obtained by polarized light microscopy.",
+        "adl14_code": "at0083"
+    },
+    "at87": {
+        "text": "Normal location",
+        "description": "Metaphase spindle beneath or close to first polar body (deviation angle < 90 degrees).",
+        "adl14_code": "at0087"
+    },
+    "at88": {
+        "text": "Abnormal location",
+        "description": "Metaphase spindle away from first polar body (deviation angle > 90 degrees).",
+        "adl14_code": "at0088"
+    },
+    "ac9000": {
+        "text": "Maturity of cumulus-oocyte complex (synthesised)",
+        "description": "Maturity of the entire intact cumulus-oocyte complex. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Oocyte maturation stage (synthesised)",
+        "description": "Nuclear maturity of oocyte after removal of the cumulus-corona cell mass. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Oocyte size (synthesised)",
+        "description": "Size of the oocyte. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "at9003": {
+        "text": "Length",
+        "description": "Length",
+        "adl14_code": "at9003"
+    },
+    "ac9004": {
+        "text": "Oocyte shape (synthesised)",
+        "description": "Shape of the oocyte. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "Cytoplasmic morphology (synthesised)",
+        "description": "Morphology of the oocyte cytoplasm. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "Zona pellucida thickness (synthesised)",
+        "description": "Thickness of the zona pellucida. (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "ac9007": {
+        "text": "Perivitelline space size (synthesised)",
+        "description": "Size of the perivitelline space. (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "Perivitelline space morphology (synthesised)",
+        "description": "Morphology of the perivitelline space. (synthesised)",
+        "adl14_code": "ac9008"
+    },
+    "ac9009": {
+        "text": "First polar body morphology (synthesised)",
+        "description": "Morphology of the first polar body. (synthesised)",
+        "adl14_code": "ac9009"
+    },
+    "ac9010": {
+        "text": "Metaphase spindle size (synthesised)",
+        "description": "Size of the metaphase spindle obtained by polarized light microscopy. (synthesised)",
+        "adl14_code": "ac9010"
+    },
+    "ac9011": {
+        "text": "Metaphase spindle location (synthesised)",
+        "description": "Position of the metaphase spindle obtained by polarized light microscopy. (synthesised)",
+        "adl14_code": "ac9011"
+    }
+}

@@ -1,0 +1,20 @@
+	COMPOSITION[id1.1] matches {
+		content matches {
+			use_archetype SECTION[id0.9000, openEHR-EHR-SECTION.t_treat_registry-adhoc.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9001, openEHR-EHR-SECTION.t_treat_registry-adhoc_2.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9002, openEHR-EHR-SECTION.t_treat_registry-adhoc_3.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9003, openEHR-EHR-SECTION.t_treat_registry-adhoc_4.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9004, openEHR-EHR-SECTION.t_treat_registry-adhoc_5.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9005, openEHR-EHR-SECTION.t_treat_registry-adhoc_6.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9006, openEHR-EHR-SECTION.t_treat_registry-adhoc_7.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9007, openEHR-EHR-SECTION.t_treat_registry-adhoc_8.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9008, openEHR-EHR-SECTION.t_treat_registry-adhoc_9.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9009, openEHR-EHR-SECTION.t_treat_registry-adhoc_10.v1] occurrences matches {0..1} 
+			use_archetype SECTION[id0.9010, openEHR-EHR-SECTION.t_treat_registry-adhoc_11.v1] occurrences matches {0..1} 
+		}
+		/context[id9002]/other_context[id2]/items matches {
+			ELEMENT[id3] occurrences matches {0} 
+			ELEMENT[id6] occurrences matches {0} 
+		}
+	}
+

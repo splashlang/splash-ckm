@@ -1,0 +1,110 @@
+{
+    "id1": {
+        "text": "Ubicació anatòmica circular",
+        "description": "Una part dins o del cos que es descriu en termes de la direcció, i opcionalment la distància, del lloc des d'una posició central.",
+        "adl14_code": "at0000"
+    },
+    "id24": {
+        "text": "Descripció",
+        "description": "Descripció narrativa que es pot utilitzar per refinar i donar suport a dades estructurades sobre la ubicació circular.",
+        "adl14_code": "at0023"
+    },
+    "id55": {
+        "text": "Representació multimèdia",
+        "description": "Imatge o altres suports utilitzats per donar suport a la identificació de la ubicació en el cos.",
+        "adl14_code": "at0054"
+    },
+    "id62": {
+        "text": "Direcció circular",
+        "description": "Identificació de l'angle de la direcció cap al lloc físic en relació amb la direcció de referència, ja sigui com la posició d'una mà d'una hora en un rellotge o nombre de graus.",
+        "comment": "Exemple: la posició de les hemorroides en el canal anal es descriu comunament a les 3 en punt, 7 en punt i 11 en punt. En aquesta situació, el perineu està situat a les 12 en punt amb pacient en la posició de litotomia, i considerat com la direcció de referència. Per graus, els valors positius són angles en la direcció en el sentit de les agulles del rellotge, mentre que els valors negatius són en la direcció antihorari.",
+        "adl14_code": "at0061"
+    },
+    "id66": {
+        "text": "Direcció de referència",
+        "description": "Identificació d'una única direcció que representa la posició de les 12 o 0° en un cercle imaginari sobreposat sobre el lloc del cos, com veu l'examinador.",
+        "comment": "Exemple: l'eix de referència és comunament cap al cap si s'examina el pit o el detall en una lesió de la pell; cap al perineu si s'examina l'anus en la posició de litotomia; o cap a la línia humeral anterior si s'examina l'húmer.",
+        "adl14_code": "at0065"
+    },
+    "at67": {
+        "text": "Una en punt",
+        "description": "El lloc del cos es troba a la posició de la una en punt en relació amb el punt de referència identificat.",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "Dos en punt",
+        "description": "El lloc del cos es troba a la posició de les dues en punt en relació amb el punt de referència identificat.",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Tres en punt",
+        "description": "El lloc del cos es troba a la posició de les tres en punt en relació amb el punt de referència identificat.",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "Quatre en punt",
+        "description": "El lloc del cos es troba a la posició de les quatre en punt en relació amb el punt de referència identificat.",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "Cinc en punt",
+        "description": "El lloc del cos es troba a la posició de les cinc en punt en relació amb el punt de referència identificat.",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "Sis en punt",
+        "description": "El lloc del cos es troba a la posició de les sis en punt en relació amb el punt de referència identificat.",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "Set en punt",
+        "description": "El lloc del cos es troba a la posició de les set en punt en relació amb el punt de referència identificat.",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "Vuit en punt",
+        "description": "El lloc del cos es troba a la posició de les vuit en punt en relació amb el punt de referència identificat.",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "Nou en punt",
+        "description": "El lloc del cos es troba a la posició de les nou en punt en relació amb el punt de referència identificat.",
+        "adl14_code": "at0075"
+    },
+    "at76": {
+        "text": "Deu en punt",
+        "description": "El lloc del cos es troba a la posició de les deu en punt en relació amb el punt de referència identificat.",
+        "adl14_code": "at0076"
+    },
+    "at77": {
+        "text": "Onze en punt",
+        "description": "El lloc del cos es troba a la posició de les onze en punt en relació amb el punt de referència identificat.",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "Dotze en punt",
+        "description": "El lloc del cos es troba a la posició de les dotze en punt en relació amb el punt de referència identificat.",
+        "adl14_code": "at0078"
+    },
+    "id80": {
+        "text": "Punt de referència del centre",
+        "description": "Lloc del cos identificat utilitzat com a punt de referència per al centre del cercle imaginari.",
+        "comment": "Exemple: el mugró quan s'examina un pit; o l'anus quan s'examinen hemorroides.",
+        "adl14_code": "at0079"
+    },
+    "id81": {
+        "text": "Distància des de la posició central",
+        "description": "Distància d'ubicació des de la posició central identificada.",
+        "adl14_code": "at0080"
+    },
+    "ac9000": {
+        "text": "Direcció circular (synthesised)",
+        "description": "Identificació de l'angle de la direcció cap al lloc físic en relació amb la direcció de referència, ja sigui com la posició d'una mà d'una hora en un rellotge o nombre de graus. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9001"
+    }
+}

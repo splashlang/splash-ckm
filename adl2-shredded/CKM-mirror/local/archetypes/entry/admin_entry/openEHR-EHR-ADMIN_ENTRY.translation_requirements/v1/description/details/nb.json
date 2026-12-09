@@ -1,0 +1,10 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere behov for tolking for å kunne levere helsetjenester eller helserelaterte tjenester.",
+    "use": "Brukes for å registrere behov for tolking for å kunne levere helsetjenester eller helserelaterte tjenester.\r\n\r\nDenne arketypen er tenkt brukt for å støtte logikken i et klinisk informasjonssystem. Det kan være uhensiktsmessig å utveksle informasjon i denne arketypen til et annet klinisk system.\r\n\r\nHvis det er flere enn ett administrativt språk (i systemet eller ved lokasjonen der systemet brukes), må det gjøres en separat vurdering om tolkebehov for hvert språk. En ny instans av denne arketypen må da lages for hvert administrative språk.",
+    "misuse": "Brukes ikke for å registrere individets praktiske evne til å kommunisere, inkludert funksjonsnedsettelser og behov for kommunikasjonshjelpemidler, bruk arketypen EVALUATION.communication_capability (Evne til kommunikasjon) for dette formålet.\r\n\r\nBrukes ikke for å registrere detaljer om et språk, bruk arketypen CLUSTER.language (Språk) for dette formålet.\r\n\r\nBrukes ikke for å registrere detaljer om en forespørsel om tolketjenester. Nøst arketypen CLUSTER.interpreter_requirements (Tolkebehov) i en egnet INSTRUCTION-arketype, for eksempel INSTRUCTION.service_request (Helsetjenesteforespørsel).\r\n\r\nBrukes ikke for å registrere detaljer om tolking som er gjennomført. Bruk arketypen ACTION.interpretation for dette formålet.",
+    "keywords": [
+        "oversetting",
+        "oversettelse"
+    ]
+}

@@ -1,0 +1,38 @@
+{
+    "id1": {
+        "text": "Translation requirement",
+        "description": "The need for language translation in order to provide delivery of health care or related services.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Administrative language",
+        "description": "The language used for provision of health care or related services.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Translation required?",
+        "description": "Is translation required?",
+        "comment": "For example, an English speaker in Quebec will not require an English interpreter but may require one if the consultation is being conducted in French.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Comment",
+        "description": "Additional narrative about the administrative language not captured in other fields.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Interpreter not needed",
+        "description": "The individual does not normally need an interpreter.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Interpreter needed",
+        "description": "The individual normally needs an interpreter.",
+        "adl14_code": "at0006"
+    },
+    "ac9000": {
+        "text": "Translation required? (synthesised)",
+        "description": "Is translation required? (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

@@ -1,0 +1,271 @@
+{
+    "id1": {
+        "text": "Информированное согласие",
+        "description": "Запись о состоянии и  деталях информированного согласия пациента (доверенного лица) на предлагаемую процедуру, исследование или другую активность (включая лечение или обследование), основанного на полном понимании и принятии фактов, осложнений и возможных последствий. ",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Процедура/дейстиве",
+        "description": "Название процедуры/действия (включая область), на которую записан статус согласия",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Подробности",
+        "description": "Дополнительные структурированные подробности процедуры (или другой деятельности, связанной со здоровьем)",
+        "comment": "например: цели и задачи; подробности анестезии; описание рисков; ожидаемая польза.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Форма согласия",
+        "description": "Форма согласия",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Записанное",
+        "description": "Согласие написано от руки",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "на словах",
+        "description": "Согласие дано устно",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Причина",
+        "description": "Причина задержки получения согласия",
+        "comment": "например, почему согласие не подписано или изъято",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Дата начала",
+        "description": "Дата, при необходимости, время, когда полученное согласие стало активным ",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Конец",
+        "description": "Дата (время), когда согласие утратило свою силу. ",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Особые указания",
+        "description": "Подробности по любым уточнениям информированного согласия",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Описание согласия",
+        "description": "текстовое описание информированного согласия, требующегося для проведения процедуры или других действий",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Доказательства согласия",
+        "description": "Доказательства статуса согласия",
+        "comment": "Например, фотография рукописного согласия или аудиозапись устного согласия",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Запланировано",
+        "description": "Установлена необходимость в информированном согласии",
+        "adl14_code": "at0013"
+    },
+    "at13": {
+        "text": "Запланировано",
+        "description": "Установлена необходимость в информированном согласии",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Запрошено",
+        "description": "Информированное согласие запрошено у пациента или его представителя, но ответ не получен",
+        "adl14_code": "at0014"
+    },
+    "at14": {
+        "text": "Запрошено",
+        "description": "Информированное согласие запрошено у пациента или его представителя, но ответ не получен",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Получено",
+        "description": "Информированное согласие получено от пациента ли его представителя",
+        "adl14_code": "at0015"
+    },
+    "at15": {
+        "text": "Получено",
+        "description": "Информированное согласие получено от пациента ли его представителя",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Отказано",
+        "description": "В получении согласия отказано пациентом или его представиетелм",
+        "adl14_code": "at0016"
+    },
+    "at16": {
+        "text": "Отказано",
+        "description": "В получении согласия отказано пациентом или его представиетелм",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Изъято",
+        "description": "Поле начального получения согласия, оно было изъято пациентом или его представителем",
+        "adl14_code": "at0017"
+    },
+    "at17": {
+        "text": "Изъято",
+        "description": "Поле начального получения согласия, оно было изъято пациентом или его представителем",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Отменено",
+        "description": "Необходмиость в согласии отпала до того, как он было запрошено",
+        "adl14_code": "at0018"
+    },
+    "at18": {
+        "text": "Отменено",
+        "description": "Необходмиость в согласии отпала до того, как он было запрошено",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Отложено",
+        "description": "Запрос на согласие отложен",
+        "adl14_code": "at0019"
+    },
+    "at19": {
+        "text": "Отложено",
+        "description": "Запрос на согласие отложен",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Не получено",
+        "description": "Информированное согласие не получено",
+        "adl14_code": "at0021"
+    },
+    "at21": {
+        "text": "Не получено",
+        "description": "Информированное согласие не получено",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Выполнено",
+        "description": "Информированное согласие было получено, и действие выполнено",
+        "adl14_code": "at0022"
+    },
+    "at22": {
+        "text": "Выполнено",
+        "description": "Информированное согласие было получено, и действие выполнено",
+        "adl14_code": "at0022"
+    },
+    "id26": {
+        "text": "Используемый документ",
+        "description": "Идентификатор формы или документа согласия",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Дата пересмотра",
+        "description": "Дата, когда статус согласия был изменен",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Запланирована встреча",
+        "description": "Запланирована встреча для получения согласия",
+        "adl14_code": "at0027"
+    },
+    "at27": {
+        "text": "Запланирована встреча",
+        "description": "Запланирована встреча для получения согласия",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Заказчик согласия",
+        "description": "*Details about the healthcare provider who is requesting or recording the consent.(en)",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "*Consent Provider(en)",
+        "description": "*Details about the subject (or subject's agent) who is being requested for, or providing, the consent for the procedure, clinical trial or healthcare-related activity.(en)",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Описание действия",
+        "description": "Текстовое описание процедуры, действия или клинического исследования",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Цель",
+        "description": "Описание цели процедуры/исследования или другой деятельности, связанной со здоровьем.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "*Name(en)",
+        "description": "*Identification of the information made available.(en)",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "*Patient Information(en)",
+        "description": "*Details about Patient Information made available to the subject or subject's agent.(en)",
+        "adl14_code": "at0033"
+    },
+    "id36": {
+        "text": "*Description(en)",
+        "description": "*Narrative description of the patient information made available.(en)",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "*Comment (en)",
+        "description": "*Additional narrative about the informed consent activity, not captured in other fields. (en)",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "*Evidence details (en)",
+        "description": "*Digital representation of the evidence of consent. (en)",
+        "comment": "*For example: a PDF of a consent authorisation form; or an audio file. (en)",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "*Multimedia representation (en)",
+        "description": "*Digital representation of the evidence of consent. (en)",
+        "adl14_code": "at0038"
+    },
+    "at9000": {
+        "text": "* planned (en)",
+        "description": "* planned (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* postponed (en)",
+        "description": "* postponed (en)",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "* cancelled (en)",
+        "description": "* cancelled (en)",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "* scheduled (en)",
+        "description": "* scheduled (en)",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "* active (en)",
+        "description": "* active (en)",
+        "adl14_code": "at9004"
+    },
+    "ac9005": {
+        "text": "Запрошено (synthesised)",
+        "description": "Информированное согласие запрошено у пациента или его представителя, но ответ не получен (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "at9006": {
+        "text": "* aborted (en)",
+        "description": "* aborted (en)",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "* complete (en)",
+        "description": "* complete (en)",
+        "adl14_code": "at9007"
+    },
+    "ac9008": {
+        "text": "Форма согласия (synthesised)",
+        "description": "Форма согласия (synthesised)",
+        "adl14_code": "ac9008"
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Att registrera information om uppmätt vätska som förloras eller utsöndras via någon mekanism.",
+    "use": "Används för att registrera information om uppmätt vätska som förloras eller utsöndras via någon mekanism.\r\n\r\nAnvänds för att registrera information om:\r\n-varje mätning av en vätskeutsöndring, exempelvis volymen av varje kräkning.\r\n\r\n-den totala vätskeutsöndringen från en enda källa under en viss tidsperiod, exempelvis den totala urinproduktionen under ett 8-timmars omvårdnadsskift.\r\n\r\nVarje vätskemätning bör registreras separat i denna arketyp.\r\n\r\nDe uppgifter som registreras kan vidarebefordras till vätskebalans-beräkningar.\r\n\r\nEtt vätskebalansdiagram kräver vanligtvis en kombination av flera registreringar av denna arketyp samt flera av OBSERVATION.fluid_input-arketypen för att fånga alla olika intagen och utsöndringar samt en registrering av OBSERVATION.fluid_balance för den totala vätskestatusen.\r\n",
+    "misuse": "Ska inte användas för att registrera vätskeintaget. Använd OBSERVATION.fluid_input för det ändamålet.\r\n\r\nSka inte användas för vätskebalans-beräkningar eller för beräkningar av *perspiratio insensibilis*. Använd observation. fluid_balance för det ändamålet.\r\n\r\nSka inte användas för vätskebalans-beräkningar eller för beräkningar av *perspiratio insensibilis*. Använd OBSERVATION.fluid_balance för det ändamålet.\r\n",
+    "keywords": [
+        "vätska",
+        "balans",
+        "utsöndring",
+        "urin",
+        "kräkning",
+        "drän",
+        "dränageåtgärd",
+        "aspiration",
+        "exsudat",
+        "förlust"
+    ]
+}

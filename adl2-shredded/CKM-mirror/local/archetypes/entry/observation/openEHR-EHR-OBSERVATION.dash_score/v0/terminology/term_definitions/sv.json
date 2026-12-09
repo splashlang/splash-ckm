@@ -1,0 +1,73 @@
+{
+    "id1": {
+        "text": "*DASH prediction score (en)",
+        "description": "*Assessment tool used to predict the risk of recurring venous thromboembolism (VTE). (en)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time. (en)",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Förhöjd D-Dimer",
+        "description": "*Measured ~1 month after stopping anticoagulation. (en)",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Frånvarande",
+        "description": "*",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Föreligger",
+        "description": "*",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Ålder ≤ 50 år",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "*Absent(en)",
+        "description": "**(en)",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "*Present(en)",
+        "description": "**(en)",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "*Male patient (en)",
+        "description": "Är patienten av manligt kön?",
+        "adl14_code": "at0010"
+    },
+    "id14": {
+        "text": "Hormonbehandling vid VTE",
+        "description": "",
+        "comment": "*Female only. If male patient, select 'No'. (en)",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Frånvarande",
+        "description": "*",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Föreligger",
+        "description": "*",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "*Total score (en)",
+        "description": "*The total sum of each component parameter for the  DASH score. (en)",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "*Extension (en)",
+        "description": "",
+        "adl14_code": "at0018"
+    }
+}

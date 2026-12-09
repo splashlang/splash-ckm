@@ -1,0 +1,18 @@
+{
+    "id1": {
+        "text": "Synthèse clinique",
+        "description": "Résumé narratif ou aperçu concernant un patient, spécifiquement du point de vue d'un professionnel de santé, accompagné ou non d'interprétations associées.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Synthèse",
+        "description": "Le résumé, l'appréciation, les conclusions ou l'évaluation des résultats cliniques.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Extension",
+        "description": "Informations supplémentaires nécessaires pour représenter un contenu local ou pour assurer l’alignement avec d’autres modèles de référence ou formalismes.",
+        "comment": "Par exemple: exigences d’information locales ou métadonnées supplémentaires permettant l’alignement avec des équivalents FHIR ou CIMI.",
+        "adl14_code": "at0004"
+    }
+}

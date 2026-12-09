@@ -1,0 +1,56 @@
+{
+    "id1": {
+        "text": "Organisation",
+        "description": "Entité composée d’une ou de plusieurs personnes et ayant un objectif particulier.",
+        "comment": "Par exemple : une entreprise, une institution, une association, un réseau, un service, un groupe communautaire, un groupe de praticiens de santé, un payeur/assureur, une équipe soignante ou un groupe de voisins qui fournissent des soins ou un soutien.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Nom",
+        "description": "Nom ou libellé non structuré de l'organisation.",
+        "comment": "Par exemple : « Royal Children's Hospital » ; « ABC District Nursing Service » ; « YNWA Oslo » ou « JB Smith Lawyers ».",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Personne de contact",
+        "description": "Informations concernant une ou plusieurs personnes au sein de l'organisation.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Identifiant",
+        "description": "Identifiant associé à l'établissement.",
+        "comment": "Le nombre d'occurrences pour cet élément de données est défini à 0..* afin de permettre l'enregistrement de plusieurs identifiants. Il convient de noter que le type de données « ID » contient plusieurs sous-composants permettant d'enregistrer la valeur de l'identifiant, son type, son émetteur et son attributaire.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Rôle",
+        "description": "La relation ou le rôle de l'organisation vis-à-vis de la personne ou du sujet pris en charge.",
+        "comment": "Par exemple : oncologue ; service de soins palliatifs à domicile ; ou réseau de soutien informel.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Adresse",
+        "description": "Informations relatives à l'adresse de l'organisme.",
+        "adl14_code": "at0005"
+    },
+    "id18": {
+        "text": "Détails supplémentaires",
+        "description": "Détails supplémentaires sur l'établissement.",
+        "adl14_code": "at0017"
+    },
+    "id20": {
+        "text": "Commentaire",
+        "description": "Informations supplémentaires sur l'établissement qui ne sont pas reprises dans d'autres champs.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Organisation mère",
+        "description": "Une organisation plus grande dont cette organisation est une filiale ou une entité dépendante.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Communication électronique",
+        "description": "Informations relatives à un ou plusieurs types de communication électronique utilisés par l'établissement.",
+        "adl14_code": "at0022"
+    }
+}

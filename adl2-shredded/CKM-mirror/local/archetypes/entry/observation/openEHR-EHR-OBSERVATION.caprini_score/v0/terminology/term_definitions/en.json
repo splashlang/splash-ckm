@@ -1,0 +1,262 @@
+{
+    "id1": {
+        "text": "Caprini score",
+        "description": "Assessment tool used to stratify risk for venous thromboembolism (VTE).",
+        "comment": "Venous thromboembolism (VTE), a disease which includes deep vein thrombosis (DVT) and pulmonary embolism (PE).",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id8": {
+        "text": "Age",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "≤40 years",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "41-60 years",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "61-74 years",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "≥75 years",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "id5": {
+        "text": "Gender",
+        "description": "",
+        "comment": "Used to drive UI presentation of pregnancy or hormone related risks only.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Female",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Male",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "id13": {
+        "text": "Planned surgery",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Minor (<45 minutes)",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Major surgery (>45 minutes), laparoscopic surgery (>45 minutes) or arthroscopic surgery",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "id29": {
+        "text": "History of major surgery (<1 month)",
+        "description": "",
+        "adl14_code": "at0028"
+    },
+    "id27": {
+        "text": "Congestive heart failure (<1 month)",
+        "description": "",
+        "adl14_code": "at0026"
+    },
+    "id26": {
+        "text": "Serious lung disease, including pneumonia (<1 month)",
+        "description": "",
+        "adl14_code": "at0025"
+    },
+    "id25": {
+        "text": "Sepsis (<1 month)",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "id23": {
+        "text": "Pregnant or postpartum <1 month",
+        "description": "",
+        "adl14_code": "at0022"
+    },
+    "id37": {
+        "text": "Current central venous access",
+        "description": "",
+        "adl14_code": "at0036"
+    },
+    "id48": {
+        "text": "Malignant tumour (current or past)",
+        "description": "",
+        "adl14_code": "at0047"
+    },
+    "id47": {
+        "text": "Stroke (<1 month)",
+        "description": "",
+        "adl14_code": "at0046"
+    },
+    "id49": {
+        "text": "Multiple trauma (<1 month)",
+        "description": "",
+        "comment": "For example: multiple broken bones due to a fall; or car accident.",
+        "adl14_code": "at0048"
+    },
+    "id50": {
+        "text": "Acute spinal cord injury (<1 month)",
+        "description": "",
+        "adl14_code": "at0049"
+    },
+    "id20": {
+        "text": "Varicose veins",
+        "description": "",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Swollen legs",
+        "description": "",
+        "adl14_code": "at0020"
+    },
+    "id38": {
+        "text": "History of VTE",
+        "description": "",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Family history of VTE",
+        "description": "",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Factor V Leiden",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "id32": {
+        "text": "Bed rest or restricted mobility during past month",
+        "description": "",
+        "adl14_code": "at0031"
+    },
+    "id30": {
+        "text": "History of inflammatory bowel disease",
+        "description": "",
+        "comment": "For example: Crohn's disease or ulcerative colitis.",
+        "adl14_code": "at0029"
+    },
+    "id17": {
+        "text": "Overweight or obese (BMI ≥ 25)",
+        "description": "",
+        "adl14_code": "at0016"
+    },
+    "id28": {
+        "text": "Acute myocardial infarction (<1 month)",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "id22": {
+        "text": "Abnormal pulmonary function (COPD)",
+        "description": "",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "Current oral contraceptives or hormone replacement",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at32": {
+        "text": "None",
+        "description": "",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Yes, <3 days",
+        "description": "",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Yes, >3 days",
+        "description": "",
+        "adl14_code": "at0034"
+    },
+    "at17": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Yes",
+        "description": "",
+        "adl14_code": "at0018"
+    },
+    "id51": {
+        "text": "Total score",
+        "description": "The total sum of each component parameter for the Caprini score.",
+        "adl14_code": "at0050"
+    },
+    "at15": {
+        "text": "Elective hip or knee replacement",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "id41": {
+        "text": "Prothrombin 20210A",
+        "description": "",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Lupus anticoagulant",
+        "description": "",
+        "adl14_code": "at0041"
+    },
+    "id43": {
+        "text": "Anticardiolipin antibodies",
+        "description": "",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "Elevated serum homocysteine",
+        "description": "",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Heparin-induced thrombocytopenia",
+        "description": "",
+        "adl14_code": "at0044"
+    },
+    "id46": {
+        "text": "Other congenital or acquired thrombophilia",
+        "description": "",
+        "adl14_code": "at0045"
+    },
+    "id31": {
+        "text": "History of unexplained stillborn infant, recurrent spontaneous abortion (≥3 factors present), premature birth with toxaemia or growth restricted infant.",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "id36": {
+        "text": "Malignant tumour (current or past)",
+        "description": "",
+        "adl14_code": "at0035"
+    },
+    "id53": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0052"
+    },
+    "ac9000": {
+        "text": "Gender (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

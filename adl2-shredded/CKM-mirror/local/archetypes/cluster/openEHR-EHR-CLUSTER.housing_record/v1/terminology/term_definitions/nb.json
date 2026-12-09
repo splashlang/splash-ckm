@@ -1,0 +1,56 @@
+{
+    "id1": {
+        "text": "Bolig",
+        "description": "Detaljer om et individs bolig eller boform i en spesifisert tidsperiode.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Boform",
+        "description": "Kategori som beskriver stedet individet bor.",
+        "comment": "Koding av boform med en terminologi er foretrukket om mulig. Verdisettet vil sannsynligvis variere mellom myndighetsområder, det forventes at det vil defineres i en bruksspesifikk templat. For eksempel: \"Egen bolig\", \"Institusjon\", \"Hospits\", \"Fengsel\", \"Hybelhus\".",
+        "adl14_code": "at0001"
+    },
+    "id5": {
+        "text": "Adressedetaljer",
+        "description": "Adressen til boligen.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Navn/merkelapp",
+        "description": "Et navn eller merkelapp (label) på denne boligen eller boformen, slik at den kan atskilles fra andre registrerte boliger.",
+        "comment": "For eksempel: \"Feriehus\", \"Primærbolig\", \"Uten fast bopæl\" eller navnet på institusjonen individet bor på.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Dato for oppstart",
+        "description": "Datoen da individet begynte å bo i boligen eller boformen.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Dato for opphør",
+        "description": "Datoen da individet sluttet å bo i boligen eller det ble endring i boformen.",
+        "adl14_code": "at0008"
+    },
+    "id14": {
+        "text": "Råderett",
+        "description": "Den juridiske rettigheten individet har for å bo på stedet.",
+        "comment": "Koding av råderett med en terminologi er foretrukket om mulig. Verdisettet vil sannsynligvis variere mellom myndighetsområder, det forventes at det vil defineres i en bruksspesifikk templat. For eksempel: \"Selveier\", \"Leietaker\", \"Fast plass\".",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om bolig eller boformen som ikke er fanget opp i andre felt.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse av boligen eller boformen.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere detaljer om boligen eller boformen.",
+        "comment": "For eksempel: Detaljer om boligkonstruksjon (trapper, heis, elektrisitet eller fuktig kjeller), eller folkene som bor på samme sted (som familie og antall barn i boligen).",
+        "adl14_code": "at0018"
+    }
+}

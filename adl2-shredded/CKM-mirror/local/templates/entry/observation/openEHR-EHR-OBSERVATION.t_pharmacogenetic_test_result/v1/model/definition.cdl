@@ -1,0 +1,17 @@
+	OBSERVATION[id1.1] matches {
+		/data[id2]/events matches {
+			EVENT[id3.1] 
+			EVENT[id3] occurrences matches {0} 
+		}
+		/protocol[id5]/items matches {
+			ELEMENT[id69] occurrences matches {0} 
+			CLUSTER[id95] occurrences matches {0} 
+			ELEMENT[id112] occurrences matches {0} 
+			use_archetype CLUSTER[id111.1, openEHR-EHR-CLUSTER.t_pharmacogenetic_test-device.v1] occurrences matches {0..1} 
+			allow_archetype CLUSTER[id111] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+	}
+

@@ -1,0 +1,16 @@
+	ADDRESS[id1.1] matches {
+		/details[id2]/items matches {
+			after [id8]
+			ELEMENT[id0.2] occurrences matches {0..1} matches {
+				value matches {
+					DV_BOOLEAN[id0.9000] 
+				}
+			}
+			ELEMENT[id0.3] occurrences matches {1} matches {
+				value matches {
+					DV_TEXT[id0.9001] 
+				}
+			}
+		}
+	}
+

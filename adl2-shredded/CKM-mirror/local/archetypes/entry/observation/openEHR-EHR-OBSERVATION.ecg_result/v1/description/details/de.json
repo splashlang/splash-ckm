@@ -1,0 +1,21 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Dokumentation der erzeugten elektrischen Aktivität des Herzens über einen kurzen Zeitraum und der entsprechenden klinischen Interpretation.",
+    "use": "Verwenden Sie diesen Archetyp zur Dokumentation der Ergebnisse eines 3-, 5-, 12-, 15- oder 18-Kanal-Elektrokardiogramms (EKG), sowie der entsprechenden klinischen Interpretation. Jede EKG Variante kann durch ein separates Template weiter eingeschränkt werden um eine einfache Wiederverwendung zu erlauben.\r\n\r\nDas standardmäßig gesetzte 'Beliebiges Ereignis' kann in Templates oder bei Laufzeit eingeschränkt werden, um spezifische EKG Messungen während körperlicher Betätigung oder Belastung aufzuzeichnen.",
+    "misuse": "Nicht zur Aufzeichnung der Ergebnisse von ambulanter Herzüberwachung oder stationärer Telemetrie verwenden.\r\n\r\nNicht zur Aufzeichnung von Ergebnisse der transösophagealen Echokardiografie Untersuchung (TEE) verwenden.",
+    "keywords": [
+        "Elektrokardiograf",
+        "ECG",
+        "EKG",
+        "Electrokardiogramm",
+        "Elektrokardiografie",
+        "3-Kanal",
+        "5-Kanal",
+        "15-Kanal12-Kanal",
+        "Belastungs-EKG",
+        "Ruhe-EKG",
+        "Rhythmusstreifen",
+        "Standard-EKG",
+        "18-Kanal"
+    ]
+}

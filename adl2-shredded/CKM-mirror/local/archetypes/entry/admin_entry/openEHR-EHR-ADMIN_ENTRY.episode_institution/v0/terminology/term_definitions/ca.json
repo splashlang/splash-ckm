@@ -1,0 +1,148 @@
+{
+    "id1": {
+        "text": "episode_institution",
+        "description": "Dades administratives sobre un període d’atenció als pacients ingressats entre un ingrés formal o estadístic i una alta formal o estadística, caracteritzats només per un tipus d’atenció d’un centre sanitari.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Data de l’alta",
+        "description": "La data/hora del final de l’ingrés formal o estadístic al centre.",
+        "comment": "Per exemple: transferir l’atenció a casa o a altre centre; o data de defunció.\r\nL’enregistrament formal de la data de defunció haurà d’utilitzar CLUSTER.death_details.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Categoría de destinació",
+        "description": "El tipus de residència on residí el pacient després de l’episodi d’atenció.",
+        "comment": "Per exemple: casa; hospital; residència d’ancians; o hospital de rehabilitació.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Data d’ingrés",
+        "description": "La data o hora de l’ingrés formal o estadístic al centre.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Resultat",
+        "description": "Resultat per al pacient al final de l’episodi d’atenció.",
+        "comment": "Per exemple: recobrat/no recobrat/mort.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Categoria d’origen",
+        "description": "El tipus de residència on residia el pacient abans de l’ingrés.",
+        "comment": "Per exemple: hospital, comunitat o residència d’ancians. Es recomana programar «Categoria d’origen» amb una terminologia, sempre que sigui possible.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Raó de l’ingrés",
+        "description": "Raó per la qual s'ingressà al pacient per a un episodi d’atenció.",
+        "comment": "Per exemple: respir; rehabilitació; o aïllament per infecció.\r\nEs recomana registrar els diagnòstics utilitzant l’arquetip EVAL.problem_diagnosis conjuntament amb el CLUSTER.problem_qualifier situat, si fos necessari.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Categoria d’ingrés",
+        "description": "El tipus d’ingrés.",
+        "comment": "Per exemple: cirurgia ambulatòria; cirurgia programada o medicina d’urgències.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Observacions",
+        "description": "Informació addicional sobre l'episodi, no recollida en altres caselles.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Dades addicionals",
+        "description": "Dades estructurades addicionals sobre l’episodi d’atenció dins d’un centre.",
+        "comment": "Per exemple:",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Destinació",
+        "description": "L’organisme o adreça on està destinat el pacient després de l’ingrés.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Origen",
+        "description": "L’organisme o adreça on està destinat el pacient abans de l’ingrés.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Identificació de l’episodi",
+        "description": "Un identificador per a l’episodi d’atenció.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Metges responsables",
+        "description": "Dades sobre l’especialista i els metges responsables encarregats de l’atenció durant l’episodi.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Nombre de la història clínica",
+        "description": "Identificació del nombre de la història clínica.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Ubicació",
+        "description": "Un organisme, adreça física o adreça estructurada que descrigui el lloc on el pacient estava ubicat durant l’episodi d’atenció.",
+        "comment": "Per exemple: 2n pis de l’ala Moorhouse de l’edifici Turnbull de l’Hospital General.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Ubicació física",
+        "description": "La ubicació física del pacient dins del centre durant l’episodi d’atenció.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Arribada a la ubicació",
+        "description": "La data en què el pacient es va traslladar a la ubicació interna del centre.",
+        "comment": "Per exemple: la data en què es traslladà a un nou pavelló o llit.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Final d'ubicació",
+        "description": "La data en què el pacient es va traslladar fora de la ubicació interna del centre.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Unitat responsable",
+        "description": "La unitat de serveis clínics assignada per atendre al pacient.",
+        "comment": "Per exemple: Unitat ortopèdica A.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Pavelló",
+        "description": "El nom del Pavelló dins del centre on es va ubicar al pacient.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Sala",
+        "description": "El nom de la Sala dins del centre on es va ubicar al pacient.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Llit",
+        "description": "El nom del Llit dins del centre on es va ubicar al pacient.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Categoria d'ubicació",
+        "description": "El tipus d'ubicació.",
+        "comment": "Per exemple: unitat de cures intensives; unitat d’alta dependència.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Categoria d’assegurança de salut",
+        "description": "El tipus d’assegurança de salut que es pot aplicar a l’episodi.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Metge del trasllat",
+        "description": "Dades sobre els metges encarregats de traslladar el pacient des de l’Origen.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "*DV_IDENTIFIER (en)",
+        "description": "",
+        "adl14_code": "at0028"
+    }
+}

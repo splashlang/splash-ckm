@@ -1,0 +1,190 @@
+{
+    "id1.1": {
+        "text": "Fetal heart monitoring",
+        "description": "Observations about the fetal heart rate, usually using a cardiotocograph or similar device over a period of time.",
+        "adl14_code": "at0000.1"
+    },
+    "id0.1": {
+        "text": "Variability",
+        "description": "Variability in the fetal heart rate observed during the monitoring interval.",
+        "adl14_code": "at0.1"
+    },
+    "id0.2": {
+        "text": "Variability category",
+        "description": "Variability in the fetal heart rate observed during the monitoring interval.",
+        "adl14_code": "at0.2"
+    },
+    "id0.3": {
+        "text": "Variability description",
+        "description": "Narrative description of the pattern of variability observed during the monitoring interval.",
+        "comment": "For example: a sinusoidal pattern.",
+        "adl14_code": "at0.3"
+    },
+    "id0.4": {
+        "text": "Accelerations",
+        "description": "Presence of accelerations observed during the monitoring interval.",
+        "adl14_code": "at0.4"
+    },
+    "id0.5": {
+        "text": "Early decelerations",
+        "description": "Frequency of early accelerations observed during the monitoring interval.",
+        "adl14_code": "at0.5"
+    },
+    "id0.6": {
+        "text": "Uncomplicated variable decelerations",
+        "description": "Frequency of uncomplicated variable decelerations observed during the monitoring interval.",
+        "adl14_code": "at0.6"
+    },
+    "id0.7": {
+        "text": "Complicated variable decelerations",
+        "description": "Frequency of complicated variable decelerations observed during the monitoring interval.",
+        "adl14_code": "at0.7"
+    },
+    "id0.8": {
+        "text": "Late decelerations",
+        "description": "Frequency of late decelerations observed during the monitoring interval.",
+        "adl14_code": "at0.8"
+    },
+    "id0.9": {
+        "text": "Prolonged decelerations",
+        "description": "Duration of a single, prolonged deceleration observed during the monitoring interval.",
+        "comment": "Can be recorded multiple times during the period of observation - one duration recorded for each discrete deceleration.",
+        "adl14_code": "at0.9"
+    },
+    "id0.10": {
+        "text": "Multimedia representation",
+        "description": "Digital representation of the monitoring findings.",
+        "comment": "For example: video or recording of the CTG.",
+        "adl14_code": "at0.10"
+    },
+    "at0.11": {
+        "text": "Absent",
+        "description": "Heart rate variability is undetectable.",
+        "adl14_code": "at0.11"
+    },
+    "at0.12": {
+        "text": "Minimal",
+        "description": "Heart rate variability is greater than undetectable, but less than or equal to 5 beats per minute.",
+        "adl14_code": "at0.12"
+    },
+    "at0.13": {
+        "text": "Moderate",
+        "description": "Heart rate variability is between 6-25 beats per minute.",
+        "adl14_code": "at0.13"
+    },
+    "at0.14": {
+        "text": "Marked",
+        "description": "Heart rate variability is greater than 25 beats per minute.",
+        "adl14_code": "at0.14"
+    },
+    "at0.15": {
+        "text": "Absent",
+        "description": "Heart rate accelerations are undetectable.",
+        "adl14_code": "at0.15"
+    },
+    "at0.16": {
+        "text": "Spontaneously present",
+        "description": "Heart rate accelerations are present and occurring spontaneously.",
+        "adl14_code": "at0.16"
+    },
+    "at0.17": {
+        "text": "Present with fetal scalp stimulation",
+        "description": "Fetal heart accelerations are detected as a result of fetal scalp stimulation.",
+        "adl14_code": "at0.17"
+    },
+    "at0.18": {
+        "text": "Absent with fetal scalp stimulation",
+        "description": "Fetal heart rate accelerations are not detected with fetal scalp stimulation.",
+        "adl14_code": "at0.18"
+    },
+    "at0.19": {
+        "text": "None",
+        "description": "No decelerations detected.",
+        "adl14_code": "at0.19"
+    },
+    "at0.20": {
+        "text": "Occasional",
+        "description": "Occasional decelerations detected but occur in association with less than 50% of uterine contractions.",
+        "adl14_code": "at0.20"
+    },
+    "at0.21": {
+        "text": "Repetitive",
+        "description": "Decelerations detected in association with over 50% of uterine contractions.",
+        "adl14_code": "at0.21"
+    },
+    "at0.22": {
+        "text": "None",
+        "description": "No decelerations detected.",
+        "adl14_code": "at0.22"
+    },
+    "at0.23": {
+        "text": "Occasional",
+        "description": "Occasional decelerations detected but occur in association with less than 50% of uterine contractions.",
+        "adl14_code": "at0.23"
+    },
+    "at0.24": {
+        "text": "Repetitive",
+        "description": "Decelerations detected in association with over 50% of uterine contractions.",
+        "adl14_code": "at0.24"
+    },
+    "at0.25": {
+        "text": "None",
+        "description": "No decelerations detected.",
+        "adl14_code": "at0.25"
+    },
+    "at0.26": {
+        "text": "Occasional",
+        "description": "Occasional decelerations detected but occur in association with less than 50% of uterine contractions.",
+        "adl14_code": "at0.26"
+    },
+    "at0.27": {
+        "text": "Repetitive",
+        "description": "Decelerations detected in association with over 50% of uterine contractions.",
+        "adl14_code": "at0.27"
+    },
+    "at0.28": {
+        "text": "None",
+        "description": "No decelerations detected.",
+        "adl14_code": "at0.28"
+    },
+    "at0.29": {
+        "text": "Occasional",
+        "description": "Occasional decelerations detected but occur in association with less than 50% of uterine contractions.",
+        "adl14_code": "at0.29"
+    },
+    "at0.30": {
+        "text": "Repetitive",
+        "description": "Decelerations detected in association with over 50% of uterine contractions.",
+        "adl14_code": "at0.30"
+    },
+    "ac0.9000": {
+        "text": "Variability category (synthesised)",
+        "description": "Variability in the fetal heart rate observed during the monitoring interval. (synthesised)",
+        "adl14_code": "ac0.9000"
+    },
+    "ac0.9001": {
+        "text": "Accelerations (synthesised)",
+        "description": "Presence of accelerations observed during the monitoring interval. (synthesised)",
+        "adl14_code": "ac0.9001"
+    },
+    "ac0.9002": {
+        "text": "Early decelerations (synthesised)",
+        "description": "Frequency of early accelerations observed during the monitoring interval. (synthesised)",
+        "adl14_code": "ac0.9002"
+    },
+    "ac0.9003": {
+        "text": "Uncomplicated variable decelerations (synthesised)",
+        "description": "Frequency of uncomplicated variable decelerations observed during the monitoring interval. (synthesised)",
+        "adl14_code": "ac0.9003"
+    },
+    "ac0.9004": {
+        "text": "Complicated variable decelerations (synthesised)",
+        "description": "Frequency of complicated variable decelerations observed during the monitoring interval. (synthesised)",
+        "adl14_code": "ac0.9004"
+    },
+    "ac0.9005": {
+        "text": "Late decelerations (synthesised)",
+        "description": "Frequency of late decelerations observed during the monitoring interval. (synthesised)",
+        "adl14_code": "ac0.9005"
+    }
+}

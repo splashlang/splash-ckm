@@ -1,0 +1,10 @@
+	CLUSTER[id1.1] matches {
+		items matches {
+			ELEMENT[id13] occurrences matches {0} 
+			allow_archetype CLUSTER[id6] occurrences matches {0} matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.media_file\.v1\..*/}
+			}
+		}
+	}
+

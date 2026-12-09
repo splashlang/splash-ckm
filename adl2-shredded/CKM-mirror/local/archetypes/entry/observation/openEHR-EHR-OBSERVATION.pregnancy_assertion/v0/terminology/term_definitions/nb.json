@@ -1,0 +1,55 @@
+{
+    "id1": {
+        "text": "Utsagn om graviditet",
+        "description": "En erklæring fra en kliniker som bekrefter om individet er gravid eller ikke på et bestemt tidspunkt, og som kun anses som gyldig på det tidspunktet den er avgitt.",
+        "adl14_code": "at0000"
+    },
+    "id5": {
+        "text": "Utsagn om graviditet",
+        "description": "Et utsagn eller erklæring om individets graviditetsstatus på et bestemt tidspunkt.",
+        "comment": "Dette utsagnet anses som korrekt kun på det tidspunktet det avgis, og er vanligvis ment å støtte trygg klinisk beslutningstaking. Antatte verdier og uttrykk for usikkerhet er bevisst utelatt.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Gravid",
+        "description": "Graviditet er bekreftet.",
+        "adl14_code": "at0005"
+    },
+    "at7": {
+        "text": "Ikke gravid",
+        "description": "Graviditet er utelukket, så godt det kan fastslås.",
+        "adl14_code": "at0007"
+    },
+    "id10": {
+        "text": "Begrunnelse",
+        "description": "Fritekstbeskrivelse av det kliniske grunnlaget som støtter utsagnet.",
+        "adl14_code": "at0009"
+    },
+    "id16": {
+        "text": "Kommentar",
+        "description": "Ytterligere beskrivelse angående utsagnet om graviditetsstatus som ikke fanges i andre felt.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Uspesifisert tidspunkthendelse",
+        "description": "Standard uspesifisert tidspunkthendelse som kan defineres mer eksplisitt i et templat eller i en applikasjon.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller eller formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Klinisk dokumentasjon",
+        "description": "Strukturert klinisk dokumentasjon som støtter utsagnet.",
+        "comment": "For eksempel relevante laboratoriesvar eller tidligere diagnoser og kirurgiske prosedyrer.",
+        "adl14_code": "at0019"
+    },
+    "ac9000": {
+        "text": "Utsagn om graviditet (synthesised)",
+        "description": "Et utsagn eller erklæring om individets graviditetsstatus på et bestemt tidspunkt. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "id1": {
+        "text": "Inspired oxygen",
+        "description": "The amount of oxygen being delivered, or to be delivered, to the patient given as a fraction, percentage or indirectly as a flow rate.",
+        "adl14_code": "at0000"
+    },
+    "id52": {
+        "text": "Flow rate",
+        "description": "Oxygen flow rate given to an individual.",
+        "comment": "For example '5 l/min'.",
+        "adl14_code": "at0051"
+    },
+    "id53": {
+        "text": "FiO₂",
+        "description": "Fraction of oxygen in inspired air.",
+        "comment": "For example: '0.28'.",
+        "adl14_code": "at0052"
+    },
+    "id54": {
+        "text": "Percent O₂",
+        "description": "Percentage of oxygen in inspired air.",
+        "comment": "For example: '24 %'",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "Method of oxygen delivery",
+        "description": "The method used to deliver the oxygen.",
+        "comment": "Intended to capture only simple description / terms, for example: 'nasal prongs'. The 'Oxygen delivery detail' slot may be used for more detailed or complex recording.",
+        "adl14_code": "at0054"
+    },
+    "id58": {
+        "text": "On air",
+        "description": "The patient is receiving air, equivalent to 21% O₂ or 0.21 FiO₂ and an oxygen flow rate of 0 litres per minute.",
+        "comment": "Where 'On air' is set to true, Flow rate, FiO₂ and Percent O₂ should not be recorded. Conversely 'On air' should be omitted if Flow rate, FiO₂ or Percent O₂ are recorded.",
+        "adl14_code": "at0057"
+    },
+    "id59": {
+        "text": "Oxygen delivery detail",
+        "description": "Further details of the method of oxygen delivery.",
+        "comment": "For example details of humidification or assisted ventilation.",
+        "adl14_code": "at0058"
+    },
+    "at9000": {
+        "text": "Flow rate, volume",
+        "description": "Flow rate, volume",
+        "adl14_code": "at9000"
+    }
+}

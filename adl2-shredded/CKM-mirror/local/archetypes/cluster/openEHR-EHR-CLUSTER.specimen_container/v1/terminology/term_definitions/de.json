@@ -1,0 +1,64 @@
+{
+    "id1": {
+        "text": "Probenbehälter",
+        "description": "Informationen zu einem Behälter, der zum Halten, Transportieren und/oder zur Aufbewahrung einer Probe für Laboruntersuchungen verwendet wird.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Behälter-ID",
+        "description": "Die eindeutige Kennung des Behälters.",
+        "comment": "Dieses Element kann mehrfach vorkommen, um mehrere IDs erfassen zu können, z. B. EUDAMED-Nummer, Chargennummer, Trace-Nummer, Suffix-Nummer für Behälterart oder Barcode des Herstellers.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Behältertyp",
+        "description": "Der Probe zugeordnete Behälterart.",
+        "comment": "Die Codierung mit einer externen Terminologie wird dringend empfohlen, z. B. mit SNOMED CT, LOINC oder lokalen Laborterminologien.\r\n\r\nZum Beispiel: Loinc-Code \"LA20376-2\" für Vial. SNOMED-Code \"702283008\" für evakuierte Blutentnahmeröhrchen mit Trenngel, \"22566001\" für Zytologiebürste, Gerät oder \"701394007\" für Haupttransportbehälter für Probenbehälter.\r\n\r\nBeispiel: Loinc-Code „LA20376-2“ für Vial.\r\nSNOMED-Code „702283008“ für nicht evakuiertes Blutentnahmeröhrchen, Gelseparator, „22566001“ für Zytologiebürste, Gerät oder „701394007“ für Haupttransportbehälter für Probenbehälter.",
+        "adl14_code": "at0005"
+    },
+    "id14": {
+        "text": "Beschreibung",
+        "description": "Eine Beschreibung des Behälters.",
+        "adl14_code": "at0013"
+    },
+    "id27": {
+        "text": "Additive",
+        "description": "Zugeführte Substanz zur Konservierung, zum Aufrechterhalten oder zur Verbesserung der Probe.",
+        "comment": "Dieses Element kommt mehrfach vor, um die Registrierung von Additiven in mehreren Behältern zu ermöglichen.\r\nDie Codierung mit einer externen Terminologie wird dringend empfohlen, wie z. B. SNOMED CT, bevorzugter IUPAC-Name (PIN), CAS-Registrierungsnummer.\r\nBeispiele: Formalin, Citrat, EDTA.",
+        "adl14_code": "at0026"
+    },
+    "id29": {
+        "text": "Zusätzliche Angaben",
+        "description": "Zusätzliche strukturierte Details zum Probenbehälter.",
+        "comment": "Zum Beispiel: der Aufbewahrungsort in einer Biobank, Angaben zum Transportieren.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Inhalt",
+        "description": "Inhalt des Behälters.",
+        "comment": "Zum Beispiel: Sub-Behälter oder eine Probe.",
+        "adl14_code": "at0029"
+    },
+    "id36": {
+        "text": "Fassungsvermögen",
+        "description": "Das Fassungsvermögen des Behälters.",
+        "comment": "Eine Beschreibung oder die Spezifizierung des Fassungsvermögens, z.B. Volumen. \r\nZum Beispiel: \"125\" (125 ml), oder der Text \"Entnahmevolumen von 2 ml - 5 ml\", \"Innenmaße sind 12 cm Durchmesser x 9 cm Höhe\".",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Beschreibung über den Transportprozess, die in anderen Bereichen nicht erfasst wird.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Bestandteile",
+        "description": "Beschreibung der physischen Bestandteile des Behälters.",
+        "comment": "Zum Beispiel: Farbdeckel.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Mindestvolumen",
+        "description": "Das zu konditionierende Mindestvolumen im Behälter.",
+        "adl14_code": "at0038"
+    }
+}

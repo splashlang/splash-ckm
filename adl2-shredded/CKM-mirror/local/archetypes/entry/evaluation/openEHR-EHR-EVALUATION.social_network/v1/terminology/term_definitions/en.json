@@ -1,0 +1,45 @@
+{
+    "id1": {
+        "text": "Social network",
+        "description": "Group of individuals connected by social interactions and personal relationships.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Partnership status",
+        "description": "Single word or phrase that describes an individual's current relationship with a life partner.",
+        "comment": "Coding of the partnership status with a terminology is preferred, where possible. There is a huge variation in the value sets used across jurisdictions. Many have local, government-mandated value sets rather than using SNOMED CT or similar. For example: a 'marital status' value set including 'never married' or 'single'; 'married'; 'divorced'; or 'widowed'. Also known as 'civil status', 'union status', or 'relationship status'.",
+        "adl14_code": "at0002"
+    },
+    "id12": {
+        "text": "Last updated",
+        "description": "Date when the social network was updated.",
+        "comment": "At implementation, it is assumed that if an associated person or organisation archetype is added or updated then this date will also be updated.\r\n",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0012"
+    },
+    "id16": {
+        "text": "Description",
+        "description": "Narrative description about the social network and connections for the individual.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Network",
+        "description": "Structured details about people or community organisations who are connected to the individual.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Additional details",
+        "description": "Additional structured details about the social network.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Comment",
+        "description": "Additional narrative about the social network, not captured in other fields.",
+        "adl14_code": "at0018"
+    }
+}

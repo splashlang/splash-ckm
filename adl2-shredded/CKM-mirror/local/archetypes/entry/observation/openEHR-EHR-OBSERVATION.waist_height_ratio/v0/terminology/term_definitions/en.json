@@ -1,0 +1,28 @@
+{
+    "id1": {
+        "text": "Waist-height ratio",
+        "description": "The ratio of the circumference of the waist to the height.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any point in time event",
+        "description": "Default, unspecified point in the time may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id8": {
+        "text": "Waist-height ratio",
+        "description": "Ratio of waist circumference to height.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Comment",
+        "description": "Additional narrative about the ratio not captured in other fields.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Extension",
+        "description": "Additional information required to capture local context or to align with other reference models/formalisms.",
+        "comment": "For example: Local hospital departmental infomation or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0010"
+    }
+}

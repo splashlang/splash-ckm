@@ -1,0 +1,157 @@
+{
+    "id1": {
+        "text": "Localização anatômica relativa",
+        "description": "Loca físico fora ou dentro do corpo humano que pode ser descrito em termos de seus relacionamentos com outras partes do corpo.",
+        "adl14_code": "at0000"
+    },
+    "id7": {
+        "text": "*Direction(en)",
+        "description": "*Detail about the relative direction of the body site to the landmark.(en)",
+        "comment": "*Common aspects have been included as a value set, which can be extended over time, plus a free text option. Assumes that the body is being described while in the anatomical position. Occurrences are set to allow for a maximum of six directions to be recorded. Within this value set, clinicians will recognise that there are eight mutually exclusive directional pairs - for example, a body site cannot be simultaneously 'medial to' and 'lateral to' an identical landmark. Other mutually exclusive pairs are 'Superior to' and 'Inferior to'; 'Anterior to' and 'Posterior to'; 'Proximal to' and 'Distal to'; 'Superficial to' and 'Deep to'; 'Cranial to' and 'Caudal to'; 'Rostral to' and Caudal to'; and 'Within' and 'External to'. Combinations made from one selection from within each of the eight pair sets is potentially valid, although in clinical practice it will be very unlikely to need to simultaneously record more than two directions to describe a specified body site.(en)",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Medial a(ao)",
+        "description": "Em direção ao meio do ponto de referência",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Lateral a (ao)",
+        "description": "Lateral ao ponto de referência.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "*Superior to(en)",
+        "description": "*Above the landmark.(en)",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "*Inferior to(en)",
+        "description": "*Below the landmark.(en)",
+        "adl14_code": "at0010"
+    },
+    "at12": {
+        "text": "Anterior a (ao)",
+        "description": "Na frente, ou ventralmente, em relação ao ponto de referência.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Posterior a (ao)",
+        "description": "Para trás, ou dorsalmente, em relação ao ponto de referência.",
+        "adl14_code": "at0013"
+    },
+    "id21": {
+        "text": "Localização relativa",
+        "description": "Detalhe para identificar um único local físico, seja dentro ou dentro do corpo humano em termos de sua relação com outros marcos anatômicos macroscópicos.",
+        "comment": "Mais de uma localização relativa pode ser necessária para fornecer uma referência cruzada precisa.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Nome do ponto de referência",
+        "description": "Site do corpo identificado usado como ponto de referência para o local em questão do corpo.",
+        "comment": "O \"nome do ponto de referência\" pode ser uma estrutura anatômica (como o umbigo), uma linha anatômica (como a linha médio clavicular), um ponto anatômico bem definido (como o ponto de McBurney). Sempre que possível, este elemento deve ser codificado com uma terminologia capaz de desencadear o suporte à decisão - um termo apropriado para uso aqui pode incluir conceitos individuais ou uma lista de termos pré-coordenados. O texto livre deve ser usado somente se não houver uma terminologia apropriada disponível. É altamente recomendável que o \"nome do ponto de referência\" seja registrado tão especificamente como for anatomicamente possível. Por exemplo: registre a \"pálpebra superior\" ao invés de registrar 'pálpebra' com 'superior' como qualificador; \"Quinta costela\" em vez de \"costela\" com um qualificador numérico.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Distância do ponto de referência",
+        "description": "Distância da localização ao ponto de referência identificado.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Descrição",
+        "description": "Descrição narrativa que pode ser utilizada para refinar e apoiar os dados estruturados da localização relativa.",
+        "comment": "Por exemplo: uma tatuagem cobre a metade inferior desta área.",
+        "adl14_code": "at0023"
+    },
+    "id55": {
+        "text": "Representação mulimídia",
+        "description": "Imagem ou outra mídia usada para suportar a identificação da localização no corpo.",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Proximal a",
+        "description": "Proximal em relação ao ponto de referência",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Distal a (ao),",
+        "description": "Distal em relação ao ponto de referência.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Superficial a(ao)",
+        "description": "Próximo a superfície externa com relação ao ponto de referência.",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Em profundidade a",
+        "description": "Distante da superfície externa com relação ao ponto de referência.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "*Within(en)",
+        "description": "*Inwards from the outer opening of a body cavity, for example outer ear canal, fistula or wound, relative to the landmark.(en)",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "*External to(en)",
+        "description": "*Outwards from the inner opening of a body cavity, for example anal fistula or nasal cavity, relative to the landmark.(en)",
+        "adl14_code": "at0060"
+    },
+    "id63": {
+        "text": "Lateralidade",
+        "description": "O lado do corpo no qual o ponto de referência está localizado.",
+        "comment": "Se o ponto de referência identificado não tiver lateralidade, este elemento de dados não deve ser preenchido. Se o elemento 'nome do ponto de referência' usar termos pré-coordenados que incluam lateralidade, esse elemento de dados é redundante.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "*Oral to(en)",
+        "description": "*Towards the mouth, relative to the landmark. Usually used to describe locations within the digestive system.(en)",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "*Anal to(en)",
+        "description": "*Towards the anus, relative to the landmark. Usually used to describe locations within the digestive system.(en)",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "*Caudal to(en)",
+        "description": "*Towards the tail, relative to the landmark.(en)",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "*Cranial to(en)",
+        "description": "*Towards the head, relative to the landmark.(en)",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "*Rostral to(en)",
+        "description": "*Towards the front of the head, relative to the landmark.(en)",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "*Left(en)",
+        "description": "*Left side of the body.(en)",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "*Right(en)",
+        "description": "*Right side of the body.(en)",
+        "adl14_code": "at0069"
+    },
+    "ac9000": {
+        "text": "Lateralidade (synthesised)",
+        "description": "O lado do corpo no qual o ponto de referência está localizado. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "*Direction(en) (synthesised)",
+        "description": "*Detail about the relative direction of the body site to the landmark.(en) (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

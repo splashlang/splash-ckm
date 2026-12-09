@@ -1,0 +1,59 @@
+{
+    "id1": {
+        "text": "Idioma",
+        "description": "Uma coleção de palavras, a sua pronúncia e métodos de combinação, compreendidas por uma comunidade específica e utilizadas como forma de comunicação.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Nome do idioma",
+        "description": "O nome do idioma.",
+        "comment": "Por exemplo: mandarim, suaíli, francês ou norueguês. É preferível codificar 'Linguagem' com uma terminologia, sempre que possível. Os códigos ISO 639-3 incluem o nome simples da língua, mas podem representar o nome e a modalidade combinados - por exemplo, a língua gestual norueguesa. O valor definido para os códigos apropriados pode depender do modo.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Variante",
+        "description": "O nome do dialecto ou sociolecto, se apropriado.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Comentário",
+        "description": "Narrativa adicional sobre a linguagem/idioma não capturada noutros campos.",
+        "comment": "Por exemplo: O Braille é utilizado para leitura/escrita tátil ou a leitura labial é utilizada para complementar uma deficiência auditiva.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Modo",
+        "description": "O método de comunicação para o idioma especificado.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Fala",
+        "description": "A voz é utilizada.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Sinais",
+        "description": "Ações físicas ou gestos são utilizados. Este valor é redundante se a identificação do modo for um componente do 'Nome do idioma', como por exemplo 'Linguagem de sinais norueguesa'.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Leitura",
+        "description": "Letras escritas ou impressas, palavras, imagens ou símbolos são utilizados.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Escrita",
+        "description": "Composição de letras, palavras, imagens ou símbolos são utilizados.",
+        "adl14_code": "at0010"
+    },
+    "at12": {
+        "text": "Leitura tátil",
+        "description": "A interpretação de material escrito através do toque é utilizada.",
+        "adl14_code": "at0012"
+    },
+    "ac9000": {
+        "text": "Modo (synthesised)",
+        "description": "O método de comunicação para o idioma especificado. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

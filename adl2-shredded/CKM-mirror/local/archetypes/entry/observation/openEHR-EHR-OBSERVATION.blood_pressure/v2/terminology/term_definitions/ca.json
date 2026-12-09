@@ -1,0 +1,340 @@
+{
+    "id1": {
+        "text": "Pressió arterial",
+        "description": "La mesura local de la pressió arterial, que és una substituta de la pressió arterial a la circulació sistèmica.",
+        "comment": "Majoritàriament, l'ús del terme «pressió arterial» fa referència a la mesura de la pressió de l'artèria braquial a la part superior del braç.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Antecedents",
+        "description": "Node estructural dels antecedents.",
+        "adl14_code": "at0001"
+    },
+    "id5": {
+        "text": "Sistòlica",
+        "description": "Pressió arterial sistemàtica màxima - mesurada en la fase sistòlica o de contracció del cicle cardíac.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Diastòlica",
+        "description": "Pressió arterial sistemàtica mínima - mesurada en la fase diastòlica o de relaxació del cicle cardíac.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Qualsevol esdeveniment",
+        "description": "Esdeveniment predeterminat i no especificat d’un moment específic o interval que es pot definir clarament en una plantilla o en temps d’execució.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Posició",
+        "description": "Posició del pacient al moment de la mesura.",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "Esquema",
+        "description": "Llistat.",
+        "adl14_code": "at0011"
+    },
+    "id14": {
+        "text": "Grandària del maneguet",
+        "description": "Grandària del maneguet utilitzat per a mesurar la pressió arterial.",
+        "comment": "Perloff D, Grim C, Flack J, Frohlich ED, Hill M, McDonald M, Morgenstern BZ. Human blood pressure determination by sphygmomanometry. Circulation 1993;88;2460-2470.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Zona del mesurament",
+        "description": "Zona del cos on es va mesurar la pressió arterial.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Cuixa d'un adult",
+        "description": "Maneguet utilitzat per a una cuixa adulta (20 cm x 42 cm aprox.).",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Adult gran",
+        "description": "Maneguet utilitzat per a un adult amb braços grans (16 cm x 38 cm aprox.).",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Adult",
+        "description": "Maneguet estàndard per a un adult (13 cm x 30 cm aprox.).",
+        "adl14_code": "at0017"
+    },
+    "at25": {
+        "text": "Braç dret",
+        "description": "Braç dret del pacient.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Braç esquerre",
+        "description": "Braç esquerre del pacient.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Cuixa dreta",
+        "description": "Cuixa dreta del pacient.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Cuixa esquerra",
+        "description": "Cuixa esquerra del pacient.",
+        "adl14_code": "at0028"
+    },
+    "id34": {
+        "text": "Observacions",
+        "description": "Informació addicional sobre la mesura, no recollida en altres caselles.",
+        "adl14_code": "at0033"
+    },
+    "at1000": {
+        "text": "Dret",
+        "description": "Persona de peu al moment de la mesura de la pressió arterial.",
+        "adl14_code": "at1000"
+    },
+    "at1001": {
+        "text": "Assegut",
+        "description": "Persona asseguda (per exemple, al llit o en una cadira) al moment de la mesura de la pressió arterial.",
+        "adl14_code": "at1001"
+    },
+    "at1002": {
+        "text": "Reclinat",
+        "description": "Persona reclinada al moment de la mesura de la pressió arterial.",
+        "adl14_code": "at1002"
+    },
+    "at1003": {
+        "text": "Ajagut",
+        "description": "Persona ajaguda en posició horitzontal al moment de la mesura de la pressió arterial.",
+        "adl14_code": "at1003"
+    },
+    "id1005": {
+        "text": "Inclinació",
+        "description": "La inclinació craniocaudal de la superfície on la persona es ajeu al moment de la mesura.",
+        "adl14_code": "at1005"
+    },
+    "id1006": {
+        "text": "Pressió arterial mitjana",
+        "description": "La mitjana de la pressió arterial que ocorre durant el cicle complet de contracció i relaxació del cor.",
+        "adl14_code": "at1006"
+    },
+    "id1007": {
+        "text": "Pressió de pols",
+        "description": "Diferència entre la pressió sistòlica i la diastòlica.",
+        "adl14_code": "at1007"
+    },
+    "at1008": {
+        "text": "Adult petit",
+        "description": "Maneguet utilitzat per a un adult petit (10 cm x 24 cm aprox.).",
+        "adl14_code": "at1008"
+    },
+    "at1009": {
+        "text": "Pediàtric/Infants",
+        "description": "Maneguet apropiat per a un infant o adult amb un braç petit (8 cm x 21 cm aprox.).",
+        "adl14_code": "at1009"
+    },
+    "id1010": {
+        "text": "Punt final diastòlic",
+        "description": "Registra quin so de Korotkoff s'utilitza per a determinar la pressió diastòlica mitjançant el mètode d'auscultació.",
+        "adl14_code": "at1010"
+    },
+    "at1011": {
+        "text": "Fase IV",
+        "description": "El quart so Korotkoff s'identifica com un amortiment abrupte de sons.",
+        "adl14_code": "at1011"
+    },
+    "at1012": {
+        "text": "Fase V",
+        "description": "El cinquè so de Korotkoff s'identifica per l'absència de sons quan la pressió del maneguet cau per sota de la pressió arterial diastòlica.",
+        "adl14_code": "at1012"
+    },
+    "at1014": {
+        "text": "Ajagut cap a l'esquerra",
+        "description": "Persona ajaguda amb una certa inclinació lateral, generalment en angle cap al costat esquerre. Es requereix normalment durant l'últim trimestre d'embaràs per alleujar la compressió aortocava.",
+        "adl14_code": "at1014"
+    },
+    "at1018": {
+        "text": "Nadó",
+        "description": "Maneguet utilitzat per a nadons (5 cm x 15 cm aprox.).",
+        "adl14_code": "at1018"
+    },
+    "at1019": {
+        "text": "Nounat",
+        "description": "Maneguet utilitzat per nounats, suposant que el maneguet sigui de la mida adequada per a la maduresa i pes del nounat.",
+        "adl14_code": "at1019"
+    },
+    "at1020": {
+        "text": "Canell dret",
+        "description": "Canell dret del pacient.",
+        "adl14_code": "at1020"
+    },
+    "at1021": {
+        "text": "Canell esquerre",
+        "description": "Canell esquerre del pacient.",
+        "adl14_code": "at1021"
+    },
+    "id1025": {
+        "text": "Dispositiu",
+        "description": "Dades sobre el tensiòmetre o altre dispositiu utilitzat per a mesurar la pressió arterial.",
+        "adl14_code": "at1025"
+    },
+    "at1026": {
+        "text": "Turmell dret",
+        "description": "Turmell dret del pacient.",
+        "adl14_code": "at1026"
+    },
+    "id1030": {
+        "text": "Esforç",
+        "description": "Dades sobre l'activitat física realitzada al moment de la mesura de la pressió arterial.",
+        "adl14_code": "at1030"
+    },
+    "at1031": {
+        "text": "Turmell esquerre",
+        "description": "Turmell esquerre del pacient.",
+        "adl14_code": "at1031"
+    },
+    "at1032": {
+        "text": "Dit de la mà",
+        "description": "Un dit de la mà del pacient.",
+        "adl14_code": "at1032"
+    },
+    "id1035": {
+        "text": "Mètode",
+        "description": "Mètode de la mesura de la pressió arterial.",
+        "adl14_code": "at1035"
+    },
+    "at1036": {
+        "text": "Auscultació",
+        "description": "Mètode extern de mesura de la pressió arterial, utilitzant un estetoscopi i sons de Korotkoff.",
+        "adl14_code": "at1036"
+    },
+    "at1037": {
+        "text": "Palpació",
+        "description": "Mètode extern de mesura de la pressió arterial, utilitzant la palpació, en general de l'artèria braquial o artèries radials.",
+        "adl14_code": "at1037"
+    },
+    "id1038": {
+        "text": "Fórmula de la pressió arterial mitjana",
+        "description": "Fórmula utilitzada per a calcular la Pressió Arterial Mitjana (en cas de registrar aquesta dada).",
+        "adl14_code": "at1038"
+    },
+    "at1039": {
+        "text": "Màquina",
+        "description": "Mètode extern de mesura de la pressió arterial, utilitzant un dispositiu o màquina.",
+        "adl14_code": "at1039"
+    },
+    "at1040": {
+        "text": "Invasiu",
+        "description": "Mètode intern de mesura de la pressió arterial que involucra la penetració de la pell i mesurar dins dels vasos sanguinis.",
+        "adl14_code": "at1040"
+    },
+    "id1042": {
+        "text": "Mitjana de 24 hores",
+        "description": "Estimació de la pressió arterial mitjana durant un període de 24 hores.",
+        "adl14_code": "at1042"
+    },
+    "id1043": {
+        "text": "Estat del son",
+        "description": "Estat del son - ajuda a la interpretació dels registres de la pressió arterial ambulatòria de 24 hores.",
+        "adl14_code": "at1043"
+    },
+    "at1044": {
+        "text": "Despert",
+        "description": "La persona es troba totalment conscient.",
+        "adl14_code": "at1044"
+    },
+    "at1045": {
+        "text": "Dormit",
+        "description": "La persona es troba en un estat natural de repòs corporal.",
+        "adl14_code": "at1045"
+    },
+    "at1051": {
+        "text": "Dit del peu",
+        "description": "Un dit del peu del pacient.",
+        "adl14_code": "at1051"
+    },
+    "id1052": {
+        "text": "Factors de confusió",
+        "description": "Comentar i registrar altres factors incidentals que puguin estar afectant a la mesura de la pressió arterial. Per exemple, nivell d'ansietat o «hipertensió de bata blanca»; dolor o febre; canvis en la pressió atmosfèrica, etc.",
+        "adl14_code": "at1052"
+    },
+    "at1053": {
+        "text": "Intraarterial",
+        "description": "Mesura invasiva mitjançant un transductor dins d'una artèria.",
+        "adl14_code": "at1053"
+    },
+    "id1054": {
+        "text": "Fórmula de pressió sistòlica",
+        "description": "Fórmula utilitzada per a calcular la pressió sistòlica a partir de la pressió arterial mitjana (en cas de registrar aquesta dada).",
+        "adl14_code": "at1054"
+    },
+    "id1055": {
+        "text": "Fórmula de pressió diastòlica",
+        "description": "Fórmula utilitzada per a calcular la pressió diastòlica a partir de la pressió arterial mitjana (en cas de registrar aquesta dada).",
+        "adl14_code": "at1055"
+    },
+    "at1056": {
+        "text": "Dors del peu",
+        "description": "Dors del peu del pacient.",
+        "adl14_code": "at1056"
+    },
+    "id1057": {
+        "text": "Zona estructurada del mesurament",
+        "description": "Zona anatòmica estructurada d'on es va prendre el mesurament.",
+        "adl14_code": "at1057"
+    },
+    "id1058": {
+        "text": "Extensió",
+        "description": "Informació addicional requerida per a capturar el contingut local o per alinear-se amb altres models/formalismes de referència.",
+        "comment": "Per exemple: informació departamental de l'hospital local o metadades addicionals per alinear-se amb equivalents FHIR o CIMI.",
+        "adl14_code": "at1058"
+    },
+    "id1059": {
+        "text": "Interpretació clínica",
+        "description": "Una sola paraula, frase o descripció breu que representi el significat clínic i la importància de la mesura de la pressió arterial.",
+        "adl14_code": "at1059"
+    },
+    "at9000": {
+        "text": "* Pressure (en)",
+        "description": "* Pressure (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Posició (synthesised)",
+        "description": "Posició del pacient al moment de la mesura. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Estat del son (synthesised)",
+        "description": "Estat del son - ajuda a la interpretació dels registres de la pressió arterial ambulatòria de 24 hores. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "at9003": {
+        "text": "* Angle, plane (en)",
+        "description": "* Angle, plane (en)",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "* mean (en)",
+        "description": "* mean (en)",
+        "adl14_code": "at9004"
+    },
+    "ac9005": {
+        "text": "Grandària del maneguet (synthesised)",
+        "description": "Grandària del maneguet utilitzat per a mesurar la pressió arterial. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "Zona del mesurament (synthesised)",
+        "description": "Zona del cos on es va mesurar la pressió arterial. (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "ac9007": {
+        "text": "Mètode (synthesised)",
+        "description": "Mètode de la mesura de la pressió arterial. (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "Punt final diastòlic (synthesised)",
+        "description": "Registra quin so de Korotkoff s'utilitza per a determinar la pressió diastòlica mitjançant el mètode d'auscultació. (synthesised)",
+        "adl14_code": "ac9008"
+    }
+}

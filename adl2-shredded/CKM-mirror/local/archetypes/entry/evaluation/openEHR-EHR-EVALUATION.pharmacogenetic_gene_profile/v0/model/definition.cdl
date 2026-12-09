@@ -1,0 +1,33 @@
+	EVALUATION[id1] matches {
+		data matches {
+			ITEM_TREE[id2] matches {
+				items cardinality matches {0..*; unordered} matches {
+					allow_archetype CLUSTER[id4] occurrences matches {0..1} matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id16] matches {
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[id17] occurrences matches {0..1} matches {
+						value matches {
+							DV_DATE_TIME[id9000] 
+						}
+					}
+					ELEMENT[id31] matches {
+						value matches {
+							DV_EHR_URI[id9001] 
+						}
+					}
+					allow_archetype CLUSTER[id18] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+

@@ -1,0 +1,290 @@
+{
+    "id1": {
+        "text": "Boligegenskaper",
+        "description": "En oversikt over egenskaper til en bygning, eller en separat del av en bygning og tilhørende arealer, der ett eller flere mennesker bor.",
+        "comment": "Rammen for arketypen inkluderer, men er ikke begrenset til, en bygning, del av en bygning, hus, leilighet, fengsel, husbåt, campingvogn, bobil. Den kan også inkludere opplysninger om tilhørende arealer, som fellesarealer i et borettslag eller sameie, kjeller og hage.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Overordnet beskrivelse",
+        "description": "Fritekstlig beskrivelse om alle egenskaper til en bolig.",
+        "comment": "For eksempel om alle basale rom og fasiliteter er i samme etasje.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Type bolig",
+        "description": "Typen bolig individet bor i.",
+        "comment": "Dersom det er mulig, bør type bolig kodes med en terminologi. Verdisettet for dette elementet vil sannsynligvis variere mellom myndighetsområder, og det er antatt at verdisettet vil bli gitt i et brukerspesifikt templat. For eksempel verdisettet i OID-8709, eller det som måtte passe med brukssituasjonen.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere strukturerte detaljer om boligen.",
+        "comment": "Dette SLOT'et kan brukes til å nøste arketyper som beskriver tilleggsdetaljer om boligen og som kan være aktuelle for det gjeldende myndighetsområdet.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om boligen som ikke fanges opp i andre felt.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Adkomst",
+        "description": "*Description about physical access to, and egress from, the dwellling. (en)",
+        "comment": "*Multiple occurrences will allow details for each access to be recorded. For example: driveway; path; fencing and gates; external stairs or lifts; doorsteps; electric door opener; rails; front access; rear access; or ramps for wheelchairs. For example: floor level of the entrance to the dwelling. (en)",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Inngang",
+        "description": "Beskrivelse om en inngang til en bolig.",
+        "comment": "Multiple forekomster gjør det mulig å registrere detaljer for hver inngang, for eksempel type og vekt på dør, dørhåndtak, type åpne-/lukkemekanisme eller dørstokk.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Parkering",
+        "description": "Beskrivelse av parkering i, eller nær boligen.",
+        "comment": "Multiple forekomster gjør det mulig å registrere detaljer for flere parkeringsområder. Den tiltenkte bruken av dette elementet inkluderer, men er ikke begrenset til: bil, scooter, elektrisk rullestol eller andre kjøretøy som trenger dedikert område eller lagring utendørs. For eksempel: Enkel eller dobbel bilparkering, HC-plass, inn- og utlastingsplass, overbygd eller ikke, takhøyde eller detaljer om garasjedør.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Entré/Gang",
+        "description": "Beskrivelse av en entré eller gang i boligen.",
+        "comment": "*Multiple occurrences will allow details for each hallway to be recorded. For example: width. (en)",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Innvendige trapper/heis.",
+        "description": "Beskrivelse av innvendig trapp og heis i boligen.",
+        "comment": "*Multiple occurrences will allow details for each set of internal stairs or lifts to be recorded. For example: number of steps; condition; banister; or open/closed risers. (en)",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Stue",
+        "description": "Fritekstbeskrivelse av en stue eller oppholdsrom i boligen.",
+        "comment": "*Multiple occurrences will allow details for each living room to be recorded. For example: chair height. (en)",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Kjøkken",
+        "description": "Beskrivelse om et kjøkken i boligen.",
+        "comment": "*Multiple occurrences will allow details for each kitchen to be recorded. For example: storage space; bench heights; or appliances. (en)",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Soverom",
+        "description": "Beskrivelse av et soverom i boligen.",
+        "comment": "*Multiple occurrences will allow details for each bedroom to be recorded. For example: bed size and type; bed height; bedside light; or telephone. (en)",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "*Toilet accessibility (en)",
+        "description": "*Description about accsessibility to a toilet. (en)",
+        "comment": "*Multiple occurrences will allow details for each toilet  to be recorded. The toilet could be located within a separate toilet room, within a bathroom or within another space in the dwelling or property. For example: location; emergency access; height of seat pan and distance from walls; or grab rails. (en)",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Bad",
+        "description": "Beskrivelse av et bad i boligen.",
+        "comment": "*Multiple occurrences will allow details for each bathroom to be recorded. For example: location; type of bathing facility - shower/bath/shower over bath; bath height; recess size; screen; taps; or grab rails. (en)",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Klesvask",
+        "description": "Beskrivelse av fasiliteter for klesvask i eller i tilknytning til boligen.",
+        "comment": "*Multiple occurrences will allow details for each space with laundry facilities to be recorded. The laundry facilities could be located within a separate laundry room or within another space in the dwelling or property. For example: clothes line location and height. (en)",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Uteområde",
+        "description": "Beskrivelse av uteområde i tilknytning til boligen.",
+        "comment": "*Multiple occurrences will allow details for each outdoor space to be recorded. The intended scope of an outdoor space includes, but is not limited to: a yard; rooftop terrace; balcony; porch; garage; or shed. For example: current condition; size; slope; surface; stairs; or maintenance needs. (en)",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "*Emergency communication access (en)",
+        "description": "*Description about the emergency communication access.\r\n\r\n (en)",
+        "comment": "*Multiple occurrences will allow details for each emergency communication device to be recorded. For example: physical location of fixed phone or base stations; or presence of mobile handsets; personal safety alarms. (en)",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Brannsikring",
+        "description": "Beskrivelse av brannsikring i boligen.",
+        "comment": "Multiple forekomster gjør det mulig å registrere detaljer om flere brannsikringstiltak. Den tiltenkte bruken av arketypen inkluderer, men er ikke begrenset til: Røyk- eller CO2-varsler, brannslukningsapparat og sprinkeranlegg. For eksempel: Plassering, funksjonell/ikke funksjonell, vedlikeholdsbehov, seriekoblet, eller koblet til sentral.",
+        "adl14_code": "at0018"
+    },
+    "id21": {
+        "text": "Ringeklokke",
+        "description": "Beskrivelse av ringeklokke eller varslingssystem i boligen.",
+        "comment": "Multiple forekomster gjør det mulig å registrere detaljer for flere ringeklokker eller varslingssystemer. For eksempel: Vibrarsjons-, lys- eller lydvarsling, eller lydvolum.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Søppeloppsamling",
+        "description": "Beskrivelse av søppelcontainere og annen oppsamling av avfall i boligen.",
+        "comment": "Multiple forekomster gjør det mulig å registrere detaljer om hver enkel metode for oppsamling av søppel. For eksempel: Plassering av søppelcontainere eller avfallssug, eller type søppelcontainer.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Post",
+        "description": "Beskrivelse om levering og henting av post til boligen.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Vanntilførsel",
+        "description": "Beskrivelse av hvordan vann blir tilført boligen.",
+        "comment": "Multiple forekomster gjør det mulig å registrere detaljer om flere typer vanntilførsel. For eksempel: Innlagt vann, felles/privat utendørs pumpe eller kran.",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Lagring av vann",
+        "description": "Beskrivelse av hvorvidt, og i så fall hvordan vann lagres i boligen.",
+        "comment": "Multiple forekomster gjør det mulig å registrere detaljer om flere vannlagringsmetoder. For eksempel: Ingen, vanntank eller tønne.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Type toalett",
+        "description": "Beskrivelse av typen avtrede i eller i tilknytning til boligen.",
+        "comment": "Multiple forekomster vil gjøre det mulig å registrere detaljer for hver enkelt type avtrede. For eksempel vannklosett, utedo eller latrine.",
+        "adl14_code": "at0026"
+    },
+    "id29": {
+        "text": "Antall soverom",
+        "description": "Antall soverom i boligen.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Antall baderom",
+        "description": "Antall baderom i boligen.",
+        "adl14_code": "at0029"
+    },
+    "id34": {
+        "text": "Vannkilde",
+        "description": "Beskrivelse av en vannkilde til boligen.",
+        "comment": "Multiple forekomster gjør det mulig å registrere detaljer om flere typer vannkilder. Dette elementet kan brukes til å skille mellom offentlig og privat vannforsyning i tillegg til typen kilde. For eksempel: Offentlig vannforsyning, privat brønn, borrehull, innsjø eller elv, regnvann eller kjøpevann.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Kloakksystem",
+        "description": "Beskrivelse av hvilket kloakksystem det er i boligen.",
+        "comment": "Multiple forekomster gjør det mulig å registrere detaljer om flere typer kloakksystem. For eksempel: Septiktank, latrinehull eller offentlig kloakksystem.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Antall toalett",
+        "description": "Antall toalett, i betydning selve toalettmøbelet, i boligen.",
+        "comment": "Toalettmøbelet kan være plassert i et eget rom, et baderom eller lignende. Eksempler: vegghengt toalett, urinal eller latrine.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Tilstand",
+        "description": "Fritekstlig beskrivelse om boligens fysiske tilstand.",
+        "comment": "For eksempel: Taklekkasje, fuktig kjeller, muggsopp på baderom, dårlig isolasjon, sprukne gulvfliser, hull i veggen.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "*Heating (en)",
+        "description": "*Description about how the dwelling is heated. (en)",
+        "comment": "*Multiple occurrences will allow details for each heating source to be recorded. For example: central heating; open fire. (en)",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Energiforsyning",
+        "description": "Beskrivelse av energikilder til boligen.",
+        "comment": "Multiple forekomster gjør det mulig å registrere detaljer for flere energiforsyningskilder. For eksempel: Strømnett, solenergi, gass, generator eller vedfyring.",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Trygghetstiltak",
+        "description": "Beskrivelse av trygghetstiltak i boligen.",
+        "comment": "Multiple forekomster gjør det mulig å registrere flere trygghetstiltak.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Oppkobling",
+        "description": "*Description about the internet and other forms of connectivity and communication. For example for home monitoring or other medical devices.  (en)",
+        "comment": "*Multiple occurrences will allow details for each form of connectivity to be recorded. For example: internet access; cable; or PSTN line; mobile coverage.\r\n (en)",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Antall etasjer",
+        "description": "Hvor mange etasjer boligenheten består av. OBS: Ikke hvilken etasje boenheten er i.",
+        "adl14_code": "at0041"
+    },
+    "id44": {
+        "text": "Apparat",
+        "description": "Beskrivelse av apparat eller hvitevare i boligen.",
+        "comment": "Multiple forekomster gjør det mulig å registrere detaljer om flere apparater. For eksempel: Kjøleskap, fryser, vannkoker, vaskemaskin, tørketrommel eller oppvaskmaskin.",
+        "adl14_code": "at0043"
+    },
+    "id47": {
+        "text": "*Cooling (en)",
+        "description": "*Description about how the dwelling is cooled. (en)",
+        "comment": "*Multiple occurrences will allow details for cooling source to be recorded. For example: air conditioning; fan. (en)",
+        "adl14_code": "at0046"
+    },
+    "id49": {
+        "text": "*Critical features (en)",
+        "description": "*Availability of critical appliances or services at the dwelling, which may support use of clinical decision support. (en)",
+        "comment": "*For example: hot water for hygiene; a refrigerator for food hygiene and safe medication storage. (en)",
+        "adl14_code": "at0048"
+    },
+    "id50": {
+        "text": "*Feature name (en)",
+        "description": "*The name of the feature. (en)",
+        "comment": "*Coding with a terminology is desirable, where possible. For example: refrigerator; hot running water; backup generator; food cooking facilities;  (en)",
+        "adl14_code": "at0049"
+    },
+    "id51": {
+        "text": "*Presence (en)",
+        "description": "*Presence of any relevant feature. (en)",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "*Present (en)",
+        "description": "",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "*Absent (en)",
+        "description": "",
+        "adl14_code": "at0052"
+    },
+    "at53": {
+        "text": "*Unknown (en)",
+        "description": "",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "*Number of rooms (en)",
+        "description": "*The number of rooms within the dwelling. (en)",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "*Number of people (en)",
+        "description": "*The total number of people living in the dwelling. (en)",
+        "comment": "*The number of people in the household will be a subset of the people living in a shared dwelling. (en)",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "*Ventilation (en)",
+        "description": "*Description about the ventilation within the dwelling. (en)",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "Persons per bedroom",
+        "description": "*Number of household members sharing bedroom. (en)",
+        "comment": "While this data element will usually record the number of people sleeping in the room where the index patient sleeps, this data element has multiple occurrences to allow for more than one bedroom to be recorded, if necessary.",
+        "adl14_code": "at0057"
+    },
+    "id59": {
+        "text": "*Cleanliness (en)",
+        "description": "*Description about the level of cleanliness of the dwelling. (en)",
+        "comment": "*For example: Adequate or Inadequate.\r\n (en)",
+        "adl14_code": "at0058"
+    },
+    "ac9000": {
+        "text": "*Presence (en) (synthesised)",
+        "description": "*Presence of any relevant feature. (en) (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

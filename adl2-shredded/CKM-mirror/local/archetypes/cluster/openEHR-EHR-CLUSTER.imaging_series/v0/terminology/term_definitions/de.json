@@ -1,0 +1,48 @@
+{
+    "id1": {
+        "text": "Bildserie",
+        "description": "Details zu einer Bilderserie im Rahmen einer DICOM-Studie.",
+        "adl14_code": "at0000"
+    },
+    "id11": {
+        "text": "Anzahl der Instanz",
+        "description": "Die Anzahl der in der Serie enthaltenen Instanzen.",
+        "comment": "Entspricht ImagingStudy.series.numberOfInstances in FHIR.",
+        "adl14_code": "at0010"
+    },
+    "id17": {
+        "text": "Serieninstanz-ID",
+        "description": "Eindeutige Kennung für die vom radiologischen Dienst vergebene Bildserie.",
+        "comment": "Entspricht ImagingStudy.identifier in FHIR und Series Instance UID (0020,000E) in DICOM.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Seriennummer",
+        "description": "Die numerische Kennung dieser Serie in der Studie.",
+        "comment": "Entspricht ImagingStudy.series.number in FHIR.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Modalität",
+        "description": "Die Art des diagnostischen Geräts oder die Funktion oder Technik dieses Geräts, das ursprünglich die Daten erfasst hat, die zur Erstellung der Bildserie verwendet wurden.",
+        "comment": "Es wird empfohlen, die \"Modalität\" mit einem Wertesatz zu codieren. Zum Beispiel der Wertesatz DICOM CID 29 Acquisition Modality. Entspricht ImagingStudy.series.modality in FHIR.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Serienendpunkt",
+        "description": "Ort, an dem Bildinhalte und Metadaten (QIDO-RS, WADO-RS, or WADO-URI) abgefragt werden.",
+        "comment": "Der Netzwerkdienst, der den Zugriff (z. B. Abfrage, Ansicht oder Abruf) für die Serie bereitstellt. Entspricht ImagingStudy.series.endpoint in FHIR.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Gerät",
+        "description": "Details zu dem/-n Bildgebungsgerät/-en, das/die zum Erfassen der Serie verwendet wurde/-n.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Serienbeschreibung",
+        "description": "Beschreibung zur Serie.",
+        "comment": "Entspricht Series description (0008, 103E) in DICOM.",
+        "adl14_code": "at0022"
+    }
+}

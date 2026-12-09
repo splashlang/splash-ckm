@@ -1,0 +1,37 @@
+	COMPOSITION[id1] matches {
+		category matches {
+			DV_CODED_TEXT[id9001] matches {
+				defining_code matches {[at9000]}
+			}
+		}
+		context matches {
+			EVENT_CONTEXT[id9002] matches {
+				other_context matches {
+					ITEM_TREE[id2] matches {
+						items cardinality matches {0..*; unordered} matches {
+							ELEMENT[id3] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9003] 
+								}
+							}
+							ELEMENT[id6] matches {
+								value matches {
+									DV_TEXT[id9004] 
+								}
+							}
+							allow_archetype CLUSTER[id7] matches {
+								include
+									archetype_id/value matches {/.*/}
+							}
+							ELEMENT[id8] matches {
+								value matches {
+									DV_TEXT[id9005] 
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+

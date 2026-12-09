@@ -1,0 +1,46 @@
+{
+    "id1": {
+        "text": "Occupazione - sommario",
+        "description": "Informazioni riepilogative o persistenti sull'attuale stato occupazionale (professione o ruolo) di un individuo.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Descrizione",
+        "description": "Descrizione della storia occupazionale dell'individuo.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Episodio lavorativo",
+        "description": "Dettagli strutturati circa ogni professione svolta o ruolo ricoperto dall'individuo, attuali e passati.",
+        "comment": "Un individuo può avere più episodi lavorativi attivi e simultanei se svolge più di una professione o ricopre più di un ruolo. Ad esempio: badante per 2 giorni alla settimana e impiegato in un lavoro di vendita al dettaglio per 3 giorni alla settimana; impiegato a tempo parziale per sostenere gli studi",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Stato occupazionale",
+        "description": "Stato del'occupazione attuale dell'individuo.",
+        "comment": "Ad esempio: occupato; disoccupato; o non in forza lavoro.  La codifica con una terminologia è preferibile, quando possibile. I dettagli circa ogni occupazione possono essere inseriti all'interno dell'archetipo CLUSTER.occupation_record.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Ulteriori dettagli",
+        "description": "Ulteriori dettagli sull'attuale professione o ruolo ricoperto, o sulla storia lavorativa dell'individuo.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Commento",
+        "description": "Note aggiuntive sull'occupazione attuale o sulla storia lavorativa non rilevate dagli altri campi. ",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Estensione",
+        "description": "Informazioni aggiuntive necessarie per registrare specifici contenuti locali o per allinearsi con altri modelli/formalismi di riferimento.",
+        "comment": "Ad esempio: requisiti informativi locali o metadati addizionali per l'allineamento ai corrispondenti modelli FHIR o CIMI.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Data ultimo aggiornamento",
+        "description": "Data in cui il riepilogo occupazionale e i singoli record degli episodi lavorativi associati sono stati aggiornati.",
+        "comment": "Si assume che, al momento dell'implementazione, questa data venga aggiornata ogni volta che un record di un'episodio lavorativo viene aggiunto o aggiornato.",
+        "adl14_code": "at0009"
+    }
+}

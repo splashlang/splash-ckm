@@ -1,0 +1,55 @@
+{
+    "id1": {
+        "text": "Utdanning",
+        "description": "En utdanning eller opplæring individet har foretatt i en gitt periode.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Utdanningsinstitusjon",
+        "description": "Navnet på institusjonen eller skolen hvor utdanningen eller opplæringen ble gjennomført.",
+        "comment": "For eksempel: Norges teknisk-naturvitenskapelige universitet (NTNU) eller University College London.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Organisasjonsdetaljer",
+        "description": "Strukturerte detaljer om utdanningsinstitusjonen eller skolen.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Utdanningsnivå",
+        "description": "Navn på utdanningsnivået eller akademisk kvalifikasjon som er oppnådd.",
+        "comment": "Koding av \"Utdanningsnivå\" med en terminologi er anbefalt der det er mulig. For eksempel med NUS 2000 eller Unescos ISCED klassifikasjon. Sistnevnte forefinnes ikke på norsk, men eksempel er \"'Upper secondary vocational education\"; \"Post-secondary non-tertiary vocational education\"; \"Bachelor’s or equivalent level, professional\"; \"Doctoral or equivalent level, academic\"; \"Post-secondary non-tertiary vocational education\"; or \"Never attended an educational program\".",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Fagområde",
+        "description": "Fagområdet som er omfattet av utdanningen eller opplæringen.",
+        "comment": "Koding med en terminologi er ønskelig, der det er mulig. For eksempel: Økonomi eller helseinformatikk.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Startdato",
+        "description": "Datoen da individet begynte på utdanningen eller opplæringen.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Sluttdato",
+        "description": "Dato da utdanningsnivået var oppnådd eller individet sluttet på utdanningen eller opplæringen.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse om utdanning eller opplæring som er foretatt av individet.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere strukturerte detaljer om utdanningen.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Kommetar",
+        "description": "Ytterligere fritekst om utdanningen/opplæringen som ikke passer i andre felt.",
+        "adl14_code": "at0010"
+    }
+}

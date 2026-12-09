@@ -1,0 +1,60 @@
+{
+    "id1": {
+        "text": "Pregnancy precautions",
+        "description": "The category of pregnancy-related precautions currently applicable to an individual, to inform their care.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Precaution category",
+        "description": "The category of pregnancy-related precautions that currently applies to the individual.",
+        "comment": "The category may be recorded by a clinician or proposed by a clinical system when a relevant clinical event is documented. ‘Elevated’ may apply, for example, when an individual is sexually active without contraception, planning pregnancy, following embryo transfer, or has a suspected pregnancy pending confirmation. ‘Not applicable’ may apply to individuals who are premenarchal or postmenopausal, or to those unable to carry a pregnancy following surgery, such as hysterectomy.",
+        "adl14_code": "at0002"
+    },
+    "at4": {
+        "text": "Routine",
+        "description": "Applies when pregnancy is physiologically possible and an unrecognised pregnancy cannot be excluded without further investigation. This is the default where no category has been recorded.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Elevated",
+        "description": "Applies when the likelihood of an unrecognised pregnancy is increased.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Known pregnancy",
+        "description": "Applies when pregnancy has been established by clinical assessment or investigation.",
+        "adl14_code": "at0006"
+    },
+    "id11": {
+        "text": "Review date",
+        "description": "The date when the category should be reassessed.",
+        "comment": "Review of the current 'Precaution category' may confirm that the category remains applicable or result in a change to a different category. For example: a scheduled review of an 'Elevated' category following embryo transfer.",
+        "adl14_code": "at0010"
+    },
+    "id13": {
+        "text": "Comment",
+        "description": "Additional narrative about the pregnancy precautions not captured in other fields.",
+        "adl14_code": "at0012"
+    },
+    "id15": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Last updated",
+        "description": "The date when these pregnancy precautions were last updated.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Not applicable",
+        "description": "Applies when pregnancy is physiologically not possible.",
+        "adl14_code": "at0016"
+    },
+    "ac9000": {
+        "text": "Precaution category (synthesised)",
+        "description": "The category of pregnancy-related precautions that currently applies to the individual. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

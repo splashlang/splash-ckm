@@ -1,0 +1,21 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Att registrera en mediefil som förvärvats eller använts som en del i en vårdprocess, samt detaljer om filens metadata.",
+    "use": "Används för att registrera en mediefil som förvärvats eller används som del i en vårdprocess, samt detaljer om filens metadata. \r\n\r\nAvsikten med denna arketyp är att lagra mediefilen och dess metadata och beskriva hur den har skapats. Arketypen nästlas vanligtvis in i en OBSERVATION eller ACTION arketyp som innehåller information om kontexten och sammanhanget för skapandet av mediefilen. Till exempel kan detaljer om behandlingsmetod, synvinkel eller aspekt på en röntgenbild eller detaljer rörande DICOM-filer lagras i arketypen OBSERVATION.imaging_exam_result.\r\n\r\nExempel inkluderar, men är inte begränsade till:\r\n-Ett foto av en skada\r\n-Ett diagram över anatomisk lokalisation av ett specifikt kliniskt fynd\r\n-En röntgenbild\r\n-En ljud- eller videoinspelning av en intervju\r\n-Inskannade histopatologiska objektglas\r\n-Data från medicinsk utrustning, så som en EKG-apparat, eller\r\n-Inskannat foto av pappersdokumentation eller handskrivna kliniska anteckningar\r\n\r\nDatafältet \"Innehåll\" tillåter mediefilen att förvärvas och lagras i journalen via datatypen Multimedia. Multimedia datatypen har flertalet Reference modell attribut som filstorlek och URI till en extern källa. Se https://specifications.openehr.org/releases/RM/latest/data_types.html#_dv_multimedia_class.\r\n\r\nOm mer än en mediefil har registrerats, såsom \"före\" och \"efter\" bilder av ett sår, använd separata instanser av denna arketyp för att representera varje mediefil.\r\n\r\nOm en serie av mediefiler representeras av ett enda objekt, till exempel en datortomografi, kan en instans av denna arketyp användas för att representera en URI sträng till filen.",
+    "misuse": "Ska inte användas för innehåll som information, instruktions- eller undervisningsmaterial som utdelats till en patient eller deras vårdgivare, till exempel som utbildningsbroschyrer. Använd CLUSTER.information_resource för detta syfte.\r\n\r\nSka inte användas för att registrera en referens till en databas. Använd CLUSTER.knowledge_base_reference för detta syfte.\r\n\r\n",
+    "keywords": [
+        "bild",
+        "foto",
+        "ljud",
+        "text",
+        "video",
+        "film",
+        "applikation",
+        "fil",
+        "multimedia",
+        "DICOM",
+        "digital",
+        "dokument",
+        "röst"
+    ]
+}

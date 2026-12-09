@@ -1,0 +1,116 @@
+{
+    "id1": {
+        "text": "Nine Hole Peg Test",
+        "description": "The Nine Hole Peg Test is a quantitative measure of upper extremity function, and used for rapid assessment of finger dexterity of a subject. It is the second component of the Multiple Sclerosis Functional Composite (MSFC), a series of three tests to document the course of Multiple Sclerosis. It is also known as NHTP, as 9-Hole Peg Test, or 9-HPT.",
+        "adl14_code": "at0000"
+    },
+    "id14": {
+        "text": "Practice Trial For Dominant Hand?",
+        "description": "Was an untimed practice trial conducted with the dominant hand prior to the timed dominant hand trial?",
+        "comment": "Practice trials are not part of the original Multiple Sclerosis Functional Composite specification, but mandatory for some variants as part of the test.",
+        "adl14_code": "at0013"
+    },
+    "id18": {
+        "text": "Total Time",
+        "description": "The time taken to successfully complete the trial for one hand.",
+        "comment": "The measurement can be stopped after 50 seconds if the trial remains incomplete. (Most healthy people complete the trial in 18 seconds for one hand.)",
+        "adl14_code": "at0017"
+    },
+    "id36": {
+        "text": "Interim Time",
+        "description": "Interim time measured after the placement of the last peg on the pegboard, before returning them to the container.",
+        "comment": "Interim time is optional, used to gather additional information about the subject's performance.",
+        "adl14_code": "at0035"
+    },
+    "id51": {
+        "text": "Number Of Pegs Placed",
+        "description": "The number of pegs successfully placed on the pegboard.",
+        "adl14_code": "at0050"
+    },
+    "id52": {
+        "text": "Number Of Pegs Returned",
+        "description": "The number of pegs successfully returned to the container.",
+        "adl14_code": "at0051"
+    },
+    "id65": {
+        "text": "Confounding Factors",
+        "description": "Record any circumstances that are believed to have affected the patient's perfomance.",
+        "comment": "Example confounding factors include (but are not limited to): \"The patient dropped a peg\", \"The patient has a cold\", \"The Patient forgot eyeglasses and had difficulties seeing pegs\", or \"The patient talked during the task\".",
+        "adl14_code": "at0064"
+    },
+    "id75": {
+        "text": "Dominant Hand - Trial 1",
+        "description": "First trial of the dominant hand.",
+        "adl14_code": "at0074"
+    },
+    "id76": {
+        "text": "Dominant Hand - Trial 2",
+        "description": "Second trial of the dominant hand.",
+        "adl14_code": "at0075"
+    },
+    "id77": {
+        "text": "Non-dominant Hand - Trial 1",
+        "description": "First trial of the non-dominant hand.",
+        "adl14_code": "at0076"
+    },
+    "id78": {
+        "text": "Non-dominant Hand - Trial 2",
+        "description": "Second trial of the non-dominant hand.",
+        "adl14_code": "at0077"
+    },
+    "id81": {
+        "text": "Trial Not Completed?",
+        "description": "Was the trial incomplete?",
+        "adl14_code": "at0080"
+    },
+    "id82": {
+        "text": "Reason For Non-completion",
+        "description": "If the trial was terminated prematurely, record any reasons.",
+        "comment": "Example reasons for non-completion include (but are not limited to): \"The patient was unable to complete trial due physical limitations\", or \"The patient refused to complete trial\".",
+        "adl14_code": "at0081"
+    },
+    "id83": {
+        "text": "Practice Trial For Non-dominant Hand?",
+        "description": "Was an untimed practice trial conducted with the non-dominant hand prior to the timed non-dominant hand trial?",
+        "comment": "Practice trials are not part of the original Multiple Sclerosis Functional Composite specification, but mandatory for some variants as part of the test.",
+        "adl14_code": "at0082"
+    },
+    "id84": {
+        "text": "Dominant Hand",
+        "description": "Indication of the dominant hand (if the subject uses both hands equally, the hand that is prefered for writing).",
+        "adl14_code": "at0083"
+    },
+    "id85": {
+        "text": "Pegs Placed But Not Returned",
+        "description": "Mark as true if the trial only consists in placing the pegs on the board, i.e. without returning them to the container.",
+        "comment": "Some variants of the NHPT do not require to return the pegs in the container after placing them on the pegboard. So just the time for their placement on the board is recorded, which is then the total time.",
+        "adl14_code": "at0084"
+    },
+    "at85": {
+        "text": "Right hand dominant",
+        "description": "The subject's right hand is dominant.",
+        "adl14_code": "at0085"
+    },
+    "at86": {
+        "text": "Left hand dominant",
+        "description": "The subject's left hand is dominant.",
+        "adl14_code": "at0086"
+    },
+    "id88": {
+        "text": "More Than Two Attempts?",
+        "description": "Did it take more than two attempts to get two successful trials per hand? ",
+        "comment": "If Yes, please specify reasons in \"Reason For More Than Two Attempts\" data element.",
+        "adl14_code": "at0087"
+    },
+    "id89": {
+        "text": "Reason For More Than Two Attempts",
+        "description": "If multiple attempts were needed to complete the trials, please specify reasons.",
+        "comment": "Example reasons for more than two attempts include (but are not limited to): \"The patient knocked entire apparatus on the floor\", \"The examiner forgot to start or stop stopwatch\", or \"The examiner forgot to reset stopwatch in between trials\".",
+        "adl14_code": "at0088"
+    },
+    "ac9000": {
+        "text": "Dominant Hand (synthesised)",
+        "description": "Indication of the dominant hand (if the subject uses both hands equally, the hand that is prefered for writing). (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

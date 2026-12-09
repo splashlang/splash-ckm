@@ -1,0 +1,15 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Ett ramverk för att klassificera med med hjälp av CTCAE.",
+    "use": "Används som ett ramverk för att CTCAE-klassificera med med hjälp av termer från lämpliga hierarkier i MedDRA-terminologin.\r\n\r\nDenna arketyp är avsedd att infogas under fältet \"Specifika detaljer\" i antingen EVALUATION.problem_diagnosis eller CLUSTER.symptom_sign arketyperna, eller andra kliniskt relevanta arketyper.",
+    "misuse": "Får inte användas för att registrera detaljer om biverkningar på annat sätt än med CTCAE-klassificeringen.",
+    "keywords": [
+        "CTCAE",
+        "biverkan",
+        "biverkningar",
+        "tecken",
+        "symptom",
+        "sjukdom",
+        "cytostatika"
+    ]
+}

@@ -1,0 +1,290 @@
+{
+    "id1": {
+        "text": "Abitazione",
+        "description": "Una panoramica sulle proprietà di una singola struttura, o di uno spazio discreto all'interno di una struttura, e gli spazi associati in cui vive un individuo.",
+        "comment": "L'estensione dell'abitazione prevista comprende, ma non si limita a: un edificio; una parte di edificio; una casa; un appartamento; una prigione; una casa galleggiante; una casa mobile o un veicolo. Può anche includere gli spazi associati a una struttura o a una proprietà, compreso il seminterrato o il cortile.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Descrizione generale",
+        "description": "Descrizione narrativa di tutti gli aspetti dell'abitazione. ",
+        "comment": "Per esempio: se le strutture abitative di base si trovano allo stesso livello.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Tipo",
+        "description": "Il tipo di abitazione in cui vive un individuo. ",
+        "comment": "Si preferisce, ove possibile, la codifica del tipo di abitazione con una terminologia. I set di valori per questo elemento di dati possono variare da una giurisdizione all'altra - si prevede che saranno di solito impostati all'interno di un modello specifico per il caso d'uso. Ad esempio: \"casa separata\"; \"appartamento, unità o appartamento\"; \"roulotte o tenda\"; o \"casa o appartamento annesso a un negozio o a un ufficio\"",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Dettagli aggiuntivi",
+        "description": "Più dettagli strutturati sull'abitazione.",
+        "comment": "Questo SLOT può essere utilizzato per annidare ulteriori archetipi che descrivono ulteriori dettagli sull'abitazione che può essere locale in una giurisdizione. ",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Commento",
+        "description": "Narrativa aggiuntiva sull'abitazione, non catturata in altri campi.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Accesso/uscita",
+        "description": "Descrizione dell'accesso e dell'uscita dall'abitazione. ",
+        "comment": "*Multiple occurrences will allow details for each access to be recorded. For example: driveway; path; fencing and gates; external stairs or lifts; doorsteps; electric door opener; rails; front access; rear access; or ramps for wheelchairs. For example: floor level of the entrance to the dwelling. (en)",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Entrata",
+        "description": "Descrizione di un ingresso all'abitazione.",
+        "comment": "Multiple occorrenze permetteranno di registrare i dettagli di ogni ingresso. Ad esempio: peso e tipo di porta; maniglia della porta; meccanismo di chiusura; o gradino di soglia.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Parcheggio",
+        "description": "Descrizione del parcheggio dei veicoli presso l'abitazione o nelle sue vicinanze.",
+        "comment": "Multiple occorrenze permetteranno di registrare i dettagli per ogni area di parcheggio. Il campo di applicazione di questo elemento di dati include auto, scooter a motore e altri veicoli che richiedono uno spazio dedicato o un deposito fuori casa. Ad esempio: parcheggio singolo/doppio; spazio per il trasferimento all'interno/all'esterno dell'auto; protezione dalle intemperie; spazio sopraelevato; o dettagli sulla porta del garage.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Corridoio",
+        "description": "Descrizione del corridoio all'interno dell'abitazione.",
+        "comment": "*Multiple occurrences will allow details for each hallway to be recorded. For example: width. (en)",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Scale interne/ascensori",
+        "description": "Descrizione dei gradini interni e degli ascensori all'interno dell'abitazione.",
+        "comment": "*Multiple occurrences will allow details for each set of internal stairs or lifts to be recorded. For example: number of steps; condition; banister; or open/closed risers. (en)",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Soggiorno",
+        "description": "Descrizione di un soggiorno all'interno dell'abitazione.",
+        "comment": "*Multiple occurrences will allow details for each living room to be recorded. For example: chair height. (en)",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Cucina",
+        "description": "Descrizione di una cucina all'interno dell'abitazione. ",
+        "comment": "*Multiple occurrences will allow details for each kitchen to be recorded. For example: storage space; bench heights; or appliances. (en)",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Camera da letto",
+        "description": "Descrizione di una camera da letto all'interno dell'abitazione.",
+        "comment": "*Multiple occurrences will allow details for each bedroom to be recorded. For example: bed size and type; bed height; bedside light; or telephone. (en)",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "*Toilet accessibility (en)",
+        "description": "*Description about accsessibility to a toilet. (en)",
+        "comment": "*Multiple occurrences will allow details for each toilet  to be recorded. The toilet could be located within a separate toilet room, within a bathroom or within another space in the dwelling or property. For example: location; emergency access; height of seat pan and distance from walls; or grab rails. (en)",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Bagno",
+        "description": "Descrizione di un bagno all'interno dell'abitazione.",
+        "comment": "*Multiple occurrences will allow details for each bathroom to be recorded. For example: location; type of bathing facility - shower/bath/shower over bath; bath height; recess size; screen; taps; or grab rails. (en)",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Lavanderia",
+        "description": "Descrizione di una lavanderia all'interno dell'abitazione o associata ad essa.",
+        "comment": "*Multiple occurrences will allow details for each space with laundry facilities to be recorded. The laundry facilities could be located within a separate laundry room or within another space in the dwelling or property. For example: clothes line location and height. (en)",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Spazio esterno",
+        "description": "Descrizione di uno spazio esterno associato all'abitazione.",
+        "comment": "*Multiple occurrences will allow details for each outdoor space to be recorded. The intended scope of an outdoor space includes, but is not limited to: a yard; rooftop terrace; balcony; porch; garage; or shed. For example: current condition; size; slope; surface; stairs; or maintenance needs. (en)",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "*Emergency communication access (en)",
+        "description": "*Description about the emergency communication access.\r\n\r\n (en)",
+        "comment": "*Multiple occurrences will allow details for each emergency communication device to be recorded. For example: physical location of fixed phone or base stations; or presence of mobile handsets; personal safety alarms. (en)",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Protezione antincendio",
+        "description": "Descrizione della protezione antincendio all'interno dell'abitazione.",
+        "comment": "Multiple occorrenze permetteranno di registrare i dettagli di ogni sistema di protezione antincendio. Il campo di applicazione previsto per un sistema di protezione antincendio comprende, ma non si limita a: rilevatori di fumo e di monossido di carbonio, estintori o sprinkler. Per esempio: ubicazione; in ordine di funzionamento; necessità di manutenzione; monitoraggio centrale; o collegamenti seriali.",
+        "adl14_code": "at0018"
+    },
+    "id21": {
+        "text": "Campanello",
+        "description": "Descrizione di un campanello o di un sistema di allarme all'interno dell'abitazione.",
+        "comment": "Multiple occorrenze permetteranno di registrare i dettagli di ogni campanello. Per esempio: vibrazione, lampeggiamento o udibile; tonalità; o volume.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Raccolta spazzatura",
+        "description": "Descrizione dei bidoni della spazzatura e della raccolta dei rifiuti presso l'abitazione.",
+        "comment": "Multiple occorrenze permetteranno di registrare i dettagli per ogni tipo di raccolta dei rifiuti. Ad esempio: posizione dei bidoni o dello scivolo per la spazzatura; o tipo di bidoni.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Posta",
+        "description": "Descrizione della consegna e del ritiro della posta presso l'abitazione.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Fornitura dell'acqua",
+        "description": "Descrizione di come l'acqua viene consegnata all'interno dell'abitazione.",
+        "comment": "Multiple occorrenze permetteranno di registrare i dettagli per ogni fornitura d'acqua. Per esempio: acqua in tubazione (in casa); tubo di stazionamento; o tubo di cantiere.",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Stoccaggio dell'acqua",
+        "description": "Descrizione sulla conservazione dell'acqua potabile nell'abitazione.",
+        "comment": "Multiple occorrenze permetteranno di registrare i dettagli per ogni deposito d'acqua. Per esempio: nessuna; serbatoio; o tamburo. ",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Tipo di bagno",
+        "description": "Descrizione del tipo di toilette dell'abitazione.",
+        "comment": "Multiple occorrenze permetteranno di registrare i dettagli per ogni apparecchio da toilette. Ad esempio: toilette a filo pavimento; o latrina a fossa.",
+        "adl14_code": "at0026"
+    },
+    "id29": {
+        "text": "Numero di camere da letto",
+        "description": "Il numero di camere da letto nell'abitazione.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Numero di bagni",
+        "description": "Il numero di bagni dell'abitazione.",
+        "adl14_code": "at0029"
+    },
+    "id34": {
+        "text": "Sorgente d'acqua",
+        "description": "Descrizione della fonte d'acqua utilizzata presso l'abitazione.",
+        "comment": "Multiple occorrenze permetteranno di registrare i dettagli per ogni fonte d'acqua. Questo elemento di dati può essere utilizzato per differenziare tra fonti pubbliche e private, nonché il tipo di fonte. Per esempio: pubblica; lago; pozzo privato; pozzo privato; trivellazione; pioggia; o fornitori di acqua.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Smaltimento delle acque di scarico",
+        "description": "Descrizione sullo smaltimento delle acque di scarico dell'abitazione.",
+        "comment": "Multipli eventi consentiranno di registrare i dettagli per ogni tipo di smaltimento delle acque di scarico. Ad esempio: fossa settica o fogna; o sistema fognario pubblico.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Numero di servizi igienici",
+        "description": "Il numero di servizi igienici nell'abitazione.",
+        "comment": "La toilette potrebbe essere situata all'interno di un bagno o di uno spazio simile, o in una stanza di toilette separata. Per esempio: suite di servizi igienici; orinatoio, latrina a fossa.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Condizione",
+        "description": "Descrizione narrativa sulle condizioni generali dell'abitazione.",
+        "comment": "Per esempio: tetto che perde, umidità che sale, muffa in bagno, assi del pavimento rotte o fori nei muri.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "*Heating (en)",
+        "description": "*Description about how the dwelling is heated. (en)",
+        "comment": "*Multiple occurrences will allow details for each heating source to be recorded. For example: central heating; open fire. (en)",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Fornitura di energia",
+        "description": "Descrizione delle fonti di energia per l'abitazione.",
+        "comment": "Multiple occorrenze permetteranno di registrare i dettagli per ogni fornitura di energia. Per esempio: elettricità di rete; energia solare; gas in bombole; generatore domestico; o legna da ardere.",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Sicurezza e protezione",
+        "description": "Descrizione delle misure di sicurezza e di protezione all'interno dell'abitazione.",
+        "comment": "Multiple occorrenze permetteranno di registrare i dettagli per ogni misura di sicurezza e di protezione.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Connettività",
+        "description": "*Description about the internet and other forms of connectivity and communication. For example for home monitoring or other medical devices.  (en)",
+        "comment": "*Multiple occurrences will allow details for each form of connectivity to be recorded. For example: internet access; cable; or PSTN line; mobile coverage.\r\n (en)",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Numero di piani",
+        "description": "Il numero di piani all'interno dell'abitazione. ",
+        "adl14_code": "at0041"
+    },
+    "id44": {
+        "text": "Elettrodomestico",
+        "description": "Descrizione di un elettrodomestico presso l'abitazione",
+        "comment": "Multiple occorrenze permetteranno di registrare i dettagli di ogni apparecchio. Ad esempio: frigorifero; boiler per l'acqua calda; lavatrice/asciugatrice o lavastoviglie.",
+        "adl14_code": "at0043"
+    },
+    "id47": {
+        "text": "*Cooling (en)",
+        "description": "*Description about how the dwelling is cooled. (en)",
+        "comment": "*Multiple occurrences will allow details for cooling source to be recorded. For example: air conditioning; fan. (en)",
+        "adl14_code": "at0046"
+    },
+    "id49": {
+        "text": "*Critical features (en)",
+        "description": "*Availability of critical appliances or services at the dwelling, which may support use of clinical decision support. (en)",
+        "comment": "*For example: hot water for hygiene; a refrigerator for food hygiene and safe medication storage. (en)",
+        "adl14_code": "at0048"
+    },
+    "id50": {
+        "text": "*Feature name (en)",
+        "description": "*The name of the feature. (en)",
+        "comment": "*Coding with a terminology is desirable, where possible. For example: refrigerator; hot running water; backup generator; food cooking facilities;  (en)",
+        "adl14_code": "at0049"
+    },
+    "id51": {
+        "text": "*Presence (en)",
+        "description": "*Presence of any relevant feature. (en)",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "*Present (en)",
+        "description": "",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "*Absent (en)",
+        "description": "",
+        "adl14_code": "at0052"
+    },
+    "at53": {
+        "text": "*Unknown (en)",
+        "description": "",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "*Number of rooms (en)",
+        "description": "*The number of rooms within the dwelling. (en)",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "*Number of people (en)",
+        "description": "*The total number of people living in the dwelling. (en)",
+        "comment": "*The number of people in the household will be a subset of the people living in a shared dwelling. (en)",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "*Ventilation (en)",
+        "description": "*Description about the ventilation within the dwelling. (en)",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "*Persons per bedroom (en)",
+        "description": "*Number of household members sharing bedroom. (en)",
+        "comment": "*While this data element will usually record the number of people sleeping in the room where the index patient sleeps, this data element has multiple occurrences to allow for more than one bedroom to be recorded, if necessary. (en)",
+        "adl14_code": "at0057"
+    },
+    "id59": {
+        "text": "*Cleanliness (en)",
+        "description": "*Description about the level of cleanliness of the dwelling. (en)",
+        "comment": "*For example: Adequate or Inadequate.\r\n (en)",
+        "adl14_code": "at0058"
+    },
+    "ac9000": {
+        "text": "*Presence (en) (synthesised)",
+        "description": "*Presence of any relevant feature. (en) (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

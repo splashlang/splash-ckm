@@ -1,0 +1,13 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record the volume of an individual's testicle.",
+    "use": "Use to record the volume of an individual's testicle.\r\n\r\nWhile the measurement of testicular volume may be one component of a full genital examination, this archetype for recording testicular volume has been developed as a standalone OBSERVATION to support the common monitoring of testicular volume by use of growth charts in childhood and puberty.\r\n\r\nUse to record change from repeated measurements. This can currently be modeled by constraining the 'any event' to an interval in a template with an associated mathematical function, as appropriate.",
+    "misuse": "Not to be used to record the volume of an object or other bodypart than testicles. Use an appropriate archetype for this purpose.",
+    "keywords": [
+        "testis",
+        "testicle",
+        "orchiometer",
+        "orchidometer",
+        "volume"
+    ]
+}

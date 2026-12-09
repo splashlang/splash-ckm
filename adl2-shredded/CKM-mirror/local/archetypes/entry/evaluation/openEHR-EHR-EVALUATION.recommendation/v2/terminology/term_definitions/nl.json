@@ -1,0 +1,35 @@
+{
+    "id1": {
+        "text": "Advies",
+        "description": "Een suggestie, advies of voorstel voor behandeling.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Advies",
+        "description": "Verhalende beschrijving van het advies.",
+        "comment": "Mag gecodeerd worden middels terminologie, indien vereist.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Onderbouwing",
+        "description": "De onderbouwing voor het advies.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Uitbreiding",
+        "description": "Additionele informatie benodigd voor het uitbreiden van het model met lokale content of het allignen met andere referentie modellen of formalismen.",
+        "comment": "Bijvoorbeeld: lokale informatie eisen of metadata om te alignen met FHIR.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Onderwerp",
+        "description": "Het onderwerp waar het advies over gaat.",
+        "comment": "Bruikbaar als verschillende type adviezen op het zelfde moment gemaakt worden binnen dezelfde dataset.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Laatst geüpdate",
+        "description": "De datum waarop het advies voor het laatst is geüpdate.",
+        "adl14_code": "at0007"
+    }
+}

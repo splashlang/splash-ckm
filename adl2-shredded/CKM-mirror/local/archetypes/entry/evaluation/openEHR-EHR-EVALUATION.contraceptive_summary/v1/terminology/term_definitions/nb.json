@@ -1,0 +1,275 @@
+{
+    "id1": {
+        "text": "Antikonsepsjonssammendrag",
+        "description": "Sammendrag og varig (persistent) informasjon om bruk av metoder for å forhindre graviditet.",
+        "adl14_code": "at0000"
+    },
+    "at3": {
+        "text": "Bruker antikonsepsjon",
+        "description": "Individet bruker antikonsepsjon.",
+        "adl14_code": "at0003"
+    },
+    "at5": {
+        "text": "Har brukt antikonsepsjon",
+        "description": "Individet har tidligere brukt antikonsepsjon, men bruker det for tiden ikke.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Har aldri brukt antikonsepsjon",
+        "description": "Individet har aldri brukt noen form for antikonsepsjon.",
+        "adl14_code": "at0006"
+    },
+    "id14": {
+        "text": "Episodens startdato",
+        "description": "Dato da episoden startet.",
+        "comment": "Kan være en deldato, for eksempel kun årstall.",
+        "adl14_code": "at0013"
+    },
+    "id20": {
+        "text": "Samlet kommentar",
+        "description": "Ytterligere fritekst om antikonsepsjonsbruken som ikke er omfattet av andre felt.",
+        "adl14_code": "at0019"
+    },
+    "id23": {
+        "text": "Sist oppdatert",
+        "description": "Datoen da dette antikonsepsjonssammendraget sist ble oppdatert.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Spesifikt navn",
+        "description": "Identifisering av den spesifikke antikonsepsjonen som brukes i denne episoden, med navn.",
+        "comment": "For eksempel: Merkenavnet på den p-pillen som brukes. Dette dataelementet er sannsynligvis overflødig for noen antikonsepsjonsmidler der spesifikasjon av merke eller type vanligvis ikke er relevant, som kondom.",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Hensikt",
+        "description": "Forventet utfall som et resultat av bruk av den spesifiserte antikonsepsjonen.",
+        "comment": "For eksempel: Regelmessig syklus, lindring av smerter eller forhindre graviditet. Koding med ekstern terminologi er å foretrekke, der det er mulig.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Episodedetaljer",
+        "description": "Ytterligere strukturerte detaljer om den spesifiserte episoden med antikonsepsjonsbruk.",
+        "adl14_code": "at0026"
+    },
+    "id30": {
+        "text": "Per type",
+        "description": "Detaljer om bruken for en spesifikk type antikonsepsjon.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse om den samlede bruken av antikonsepsjon i løpet av denne episoden.",
+        "comment": "Dette dataelementet kan brukes til å beskrive bruksmønsteret, inkludert regulariteten. For eksempel \"p-pillen ble ofte glemt\" eller \"kondomer brukt noen ganger, eller for å beskrive mindre bivirkninger.",
+        "adl14_code": "at0030"
+    },
+    "id44": {
+        "text": "Overordnet beskrivelse",
+        "description": "Fritekstsammendrag om individets overordnede bruk av antikonsepsjon.",
+        "comment": "Bruk dette dataelementet for å registrere en fritekstbeskrivelse om individets bruk av antikonsepsjon dersom man ikke kan eller trenger de strukturerte elementene. Kan også brukes for å overføre ustrukturert informasjon fra eksisterende eller gamle systemer til arketypeformat.",
+        "adl14_code": "at0043"
+    },
+    "id54": {
+        "text": "Beskrivelse",
+        "description": "Fritekstsammendrag om bruken av den spesifiserte antikonsepsjonen.",
+        "adl14_code": "at0053"
+    },
+    "id65": {
+        "text": "Per episode",
+        "description": "Detaljer om bruk av antikonsepsjon i løpet av en identifisert tidsperiode.",
+        "adl14_code": "at0064"
+    },
+    "id70": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om den spesifiserte antikonsepsjonstypen som ikke er omfattet av andre felt.",
+        "adl14_code": "at0069"
+    },
+    "id74": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0073"
+    },
+    "id75": {
+        "text": "Årsak til opphør",
+        "description": "Fritekstbeskrivelse av årsaken til at en sluttet å bruke den spesifiserte antikonsepsjonstypen i denne episoden.",
+        "comment": "For eksempel: Alvorlige bivirkninger eller ønsker å bli gravid. Koding med ekstern terminologi er å foretrekke der det er mulig.",
+        "adl14_code": "at0074"
+    },
+    "id78": {
+        "text": "Detaljer om antikonsepsjonstypen",
+        "description": "Ytterligere strukturerte detaljer om den spesifiserte typen antikonsepsjon.",
+        "adl14_code": "at0077"
+    },
+    "id82": {
+        "text": "Episodens navn",
+        "description": "Identifisering av en episode med bruk av antikonsepsjon - enten som et nummer i en sekvens og / eller en navngitt hendelse.",
+        "comment": "For eksempel: \"2\" som den andre episoden i en sekvens av episoder eller \"Amming\".",
+        "adl14_code": "at0081"
+    },
+    "id83": {
+        "text": "Episodens sluttdato",
+        "description": "Datoen episoden opphørte.",
+        "comment": "Kan være en deldato, for eksempel kun årstall. Dette datafeltet vil være tomt når gjeldene episode pågår.",
+        "adl14_code": "at0082"
+    },
+    "id88": {
+        "text": "Kommentar til episoden",
+        "description": "Ytterligere fritekst om bruken av antikonsepsjon innenfor den spesifiserte episoden som ikke er omfattet av andre felt.",
+        "adl14_code": "at0087"
+    },
+    "id90": {
+        "text": "Overordnet status",
+        "description": "Utsagn om regelmessig bruk av alle typer antikonsepsjon.",
+        "adl14_code": "at0089"
+    },
+    "id145": {
+        "text": "Status",
+        "description": "Utsagn om nåværende bruk for den spesifiserte antikonsepsjonen.",
+        "adl14_code": "at0144"
+    },
+    "at145": {
+        "text": "Bruker antikonsepsjonstypen",
+        "description": "Individet bruker den angitte typen antikonsepsjon.",
+        "adl14_code": "at0145"
+    },
+    "at146": {
+        "text": "Har brukt antikonsepsjonstypen",
+        "description": "Individet har tidligere brukt den angitte typen antikonsepsjon, men bruker det ikke nå.",
+        "adl14_code": "at0146"
+    },
+    "at147": {
+        "text": "Aldri brukt antikonsepsjonstypen",
+        "description": "Individet har aldri brukt den angitte typen antikonsepsjon.",
+        "adl14_code": "at0147"
+    },
+    "id149": {
+        "text": "Startdato",
+        "description": "Datoen når individet første gang brukte den spesifiserte antikonsepsjonen.",
+        "comment": "Kan være en deldato, for eksempel årstall.",
+        "adl14_code": "at0148"
+    },
+    "id150": {
+        "text": "Sluttdato",
+        "description": "Dato da individet sist brukte den angitte typen antikonsepsjon.",
+        "comment": "Kan være en deldato, for eksempel årstall.",
+        "adl14_code": "at0149"
+    },
+    "id151": {
+        "text": "Samlede detaljer",
+        "description": "Ytterligere strukturerte detaljer om den overordnede bruken av prevensjon.",
+        "adl14_code": "at0150"
+    },
+    "id152": {
+        "text": "Type",
+        "description": "Typen antikonsepsjon individet bruker eller brukte.",
+        "comment": "Koding med ekstern terminologi er å foretrekke, der det er mulig.",
+        "adl14_code": "at0151"
+    },
+    "at152": {
+        "text": "Kondom",
+        "description": "En barriere som dekker penis for fysisk å blokkere ejakulert sæd fra å komme inn i skjeden.",
+        "adl14_code": "at0152"
+    },
+    "at153": {
+        "text": "Femidom",
+        "description": "En barriere som plasseres inne i vagina for fysisk å blokkere ejakulert sæd fra å komme inn i livmorhalsen.",
+        "adl14_code": "at0153"
+    },
+    "at154": {
+        "text": "Pessar",
+        "description": "En grunn, kuppelformet barriere plassert i skjeden for å dekke livmorhalsen.",
+        "adl14_code": "at0154"
+    },
+    "at155": {
+        "text": "Kombinasjonspille",
+        "description": "En kombinasjons p-pille som inneholder både østrogen og gestagen.",
+        "adl14_code": "at0155"
+    },
+    "at156": {
+        "text": "Kombinasjonsplaster",
+        "description": "Et p-plaster som inneholder både østrogen og progestin.",
+        "adl14_code": "at0156"
+    },
+    "at157": {
+        "text": "Progestagen pille",
+        "description": "Progestagen som oral hormonell antikonsepsjon.",
+        "adl14_code": "at0157"
+    },
+    "at158": {
+        "text": "P-sprøyte",
+        "description": "Progestagen som injiserbar hormonell antikonsepsjon.",
+        "adl14_code": "at0158"
+    },
+    "at159": {
+        "text": "Hormonimplantat",
+        "description": "Hormonell antikonsepsjon implantert under huden.",
+        "adl14_code": "at0159"
+    },
+    "at160": {
+        "text": "Vaginal ring",
+        "description": "Hormonimpregnert ring satt inn i skjeden.",
+        "adl14_code": "at0160"
+    },
+    "at161": {
+        "text": "Kvinnelig sterilisering",
+        "description": "Fremgangsmåte ment for å permanent forhindre graviditet, vanligvis ved å blokkere egglederne.",
+        "adl14_code": "at0161"
+    },
+    "at162": {
+        "text": "Mannlig sterilisering",
+        "description": "Fremgangsmåte ment for å permanent forhindre graviditet, vanligvis ved å kutte sædlederne.",
+        "adl14_code": "at0162"
+    },
+    "at163": {
+        "text": "Intrauterin antikonsepsjon uten hormon",
+        "description": "Spiral satt inn i livmoren for å forhindre implantasjon.",
+        "adl14_code": "at0163"
+    },
+    "at164": {
+        "text": "Avbrutt samleie",
+        "description": "Å trekke penis fra skjeden og bort fra kvinnens ytre kjønnsorganer før utløsning.",
+        "adl14_code": "at0164"
+    },
+    "at165": {
+        "text": "Fertilitetsbevissthet",
+        "description": "Periodisk bruk av avholdenhet eller barrieremetoder i sannsynlig fruktbare perioder.",
+        "adl14_code": "at0165"
+    },
+    "at166": {
+        "text": "Avhold",
+        "description": "Unngåelse av vaginalt samleie eller intime aktiviteter som kan føre til graviditet.",
+        "adl14_code": "at0166"
+    },
+    "at167": {
+        "text": "Vaginal skylling",
+        "description": "Intravaginal skylling med en flytende oppløsning.",
+        "adl14_code": "at0167"
+    },
+    "id169": {
+        "text": "Klinisk indikasjon",
+        "description": "Den kliniske årsaken for å bruke spesifisert antikonsepsjon i denne episoden.",
+        "comment": "For eksempel: dysmenoré; eller uregelmessige menstruasjoner. Koding med ekstern terminologi er å foretrekke der det er mulig.",
+        "adl14_code": "at0168"
+    },
+    "at169": {
+        "text": "Intrauterin antikonsepsjon med hormon",
+        "description": "Spiral satt inn i livmoren for å forhindre implantasjon.",
+        "adl14_code": "at0169"
+    },
+    "ac9000": {
+        "text": "Overordnet status (synthesised)",
+        "description": "Utsagn om regelmessig bruk av alle typer antikonsepsjon. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Type (synthesised)",
+        "description": "Typen antikonsepsjon individet bruker eller brukte. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Status (synthesised)",
+        "description": "Utsagn om nåværende bruk for den spesifiserte antikonsepsjonen. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

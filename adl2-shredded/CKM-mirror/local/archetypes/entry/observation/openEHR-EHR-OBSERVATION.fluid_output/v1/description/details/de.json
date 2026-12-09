@@ -1,0 +1,19 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Darstellung von Informationen über die gemessene Flüssigkeit, die über einen beliebigen Mechanismus verloren geht oder ausgeschieden wird.",
+    "use": "Verwenden Sie diesen Archetyp, um Details zu gemessenen Flüssigkeiten darzustellen, die über einen beliebigen Mechanismus verloren gehen oder ausgeschieden werden.\r\n\r\nDieser Archetyp wird verwendet, um Details über Folgendes darzustellen:\r\n- jede einzelne Messung des Flüssigkeitsabgangs, zum Beispiel die Menge des Erbrochenen; oder\r\n- die gesamte Flüssigkeitsabgabe aus einer einzigen Quelle über einen bestimmten Zeitraum, beispielsweise die gesamte Urinausscheidung über eine 8-stündige Schicht.\r\n\r\nJede Flüssigkeitsmessung sollte mit einer separaten Instanz dieses Archetyps aufgezeichnet werden.\r\n\r\nDie Details, die unter Verwendung dieses Archetyps für die Flüssigkeitsabgabe aufgezeichnet werden, können die Berechnung des Flüssigkeitshaushalts beeinflussen.\r\n\r\nEin Diagramm über den Flüssigkeitshaushalt erfordert normalerweise eine Kombination aus mehreren Instanzen dieses Archetyps und mehreren Instanzen des Archetyps OBSERVATION.fluid_input, um alle verschiedenen Ein- und Ausgänge zu erfassen, sowie eine einzelne Instanz des OBSERVATION.fluid_balance, um den gesamten Flüssigkeitsstatus darzustellen.",
+    "misuse": "Nicht zur Darstellung der Flüssigkeitszufuhr verwenden. Verwenden Sie zu diesem Zweck OBSERVATION.fluid_input.\r\n\r\nNicht zur Darstellung von Berechnungen des Flüssigkeitshaushalts oder zur Darstellung des unmerklichen Flüssigkeitsverlusts verwenden. Verwenden Sie zu diesem Zweck OBSERVATION.fluid_balance.",
+    "keywords": [
+        "Flüssigkeit",
+        "Gleichgewicht",
+        "Haushalt",
+        "Abgabe",
+        "Urin",
+        "erbrechen",
+        "ablassen",
+        "Drainage",
+        "absaugen",
+        "Exsudat",
+        "Verlust"
+    ]
+}

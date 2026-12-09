@@ -1,0 +1,83 @@
+{
+    "id1": {
+        "text": "Ingreso de fluido",
+        "description": "La cantidad de fluido ingerido o administrado a un individuo.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Cualquier evento",
+        "description": "Punto en el tiempo o intervalo de un evento que puede ser explícitamente definido en una plantilla o en tiempo de ejecución, por defecto.",
+        "adl14_code": "at0002"
+    },
+    "at18": {
+        "text": "Estimado",
+        "description": "El volumen del fluido ha sido estimado.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Medido",
+        "description": "El volumen del fluido ha sido medido directamente.",
+        "adl14_code": "at0019"
+    },
+    "id29": {
+        "text": "Dispositivo de medición",
+        "description": "El dispositivo utilizado para medir el volumen del fluido.",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "Método",
+        "description": "El enfoque utilizado para cuantificar el volumen del fluido.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Comentario",
+        "description": "Narrativa adicional acerca del ingreso de fluido que no haya sido capturada en otros campos.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Dispositivo de administración",
+        "description": "El dispositivo utilizado a administrar el fluido.",
+        "comment": "Por ejemplo: una sonda nasogástrica o un cateter yeyunal.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Vía",
+        "description": "La vía de administración del fluido.",
+        "comment": "Por ejemplo: sonda nasogástrica, oral, endovenoso o intraoseo. La vía puede ser ingresada manualmente o derivada de una orden de fluido del sistema clínico.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Volumen",
+        "description": "El volumen del fluido ingerido o administrado.",
+        "comment": "El volumen puede ser ingresado manualmente o derivado de una orden de fluido del sistema clínico.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Denominación del fluido",
+        "description": "Identificación del fluido ingerido o administrado.",
+        "comment": "Por ejemplo ClNa al 0.9%; té; nutrición parenteral. La denominación del fluido puede ser ingresada manualmente o derivada de una orden de fluido del sistema clínico.",
+        "adl14_code": "at0036"
+    },
+    "id40": {
+        "text": "Detalles del fluido",
+        "description": "Detalles adicionales acerca del fluido.",
+        "comment": "Por ejemplo, detalles adicionales acerca del fluido, como es su valor nutricional.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Externsión",
+        "description": "Información adicional requerida para la captura de contenido locales o el alineamiento con otros modelos o formalismos de referencia.",
+        "comment": "Ej.: Requerimientos locales de información o metadatos adicionales para el alineamiento con FHIR, CIMI o equivalentes.",
+        "adl14_code": "at0040"
+    },
+    "at9000": {
+        "text": "* Volume (en)",
+        "description": "* Volume (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Método (synthesised)",
+        "description": "El enfoque utilizado para cuantificar el volumen del fluido. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

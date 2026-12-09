@@ -1,0 +1,31 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "Å registrere et individs kroppsmasseindeks/body mass index (KMI/BMI). Forkortelsen BMI foretrekkes i arketyper, siden dette er et innarbeidet uttrykk også i norsk klinisk praksis.\r\n\r\nKroppsmasseindeks er en beregnet verdi som beskriver hvordan individets kroppsvekt forholder seg til høyden.",
+    "use": "Brukes for å registrere kroppsmasseindeks hos både voksne og barn. \r\n\r\nBrukes til manuell registrering av kroppsmasseindeks (dvs. beregnet og skrives inn direkte av klinikeren), eller automatisk (dvs. beregning og oppføring er gjort automatisk av et program, basert på måling av høyde og vekt). \r\n\r\nFormler: Kroppsmasseindeks utregnes på følgende måte: vekt (kg) / [høyde (m) x høyde(m)]. Dette er den antatte formelen, med mindre annet er angitt i elementet som beskriver formel i protokollen.\r\n\r\nI enkelte situasjoner kan en modifisert beregning benyttes, for eksempel ved bruk hos en person som har amputert begge bein, - denne spesifikke formelen kan tas opp som en del av protokollen. Alternativt kan den vanlige formelen for kroppsmasseindeks brukes for personer med amputerte lemmer og lignende skader eller funksjonshemminger hvis du bruker justert høyde og / eller justert vekt. Se openEHR-EHR-OBSERVATION.height og openEHR-EHR-OBSERVATION.body_weight. \r\n\r\nSe WHO referanse for justert høyde / lengde for kroppsmasseindeks i pediatri. \r\n\r\nFor barn og tenåringer vurderes BMI ved hjelp av aldersjusterte referansediagrammer.",
+    "misuse": "Ikke beregnet til å registrere informasjon om persentiler av kroppsmasseindeks - disse vil bli registrert i egne arketyper.",
+    "keywords": [
+        "fedme",
+        "indeks",
+        "kroppsmasse",
+        "BMI",
+        "KMI",
+        "anoreksi",
+        "Quetelet indeks",
+        "feilernæring",
+        "vektøkning",
+        "vektutvikling",
+        "bulimi",
+        "spiseforstyrrelse",
+        "overvekt",
+        "undervekt",
+        "slanking",
+        "vekttap",
+        "høyde",
+        "vekt",
+        "underernæring",
+        "ernæringsmessig risiko",
+        "adipositas",
+        "kroppsmasseindeks",
+        "muskelmasse"
+    ]
+}

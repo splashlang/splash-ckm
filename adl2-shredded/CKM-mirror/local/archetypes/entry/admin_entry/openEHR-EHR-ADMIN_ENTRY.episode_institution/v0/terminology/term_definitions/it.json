@@ -1,0 +1,148 @@
+{
+    "id1": {
+        "text": "episode_institution",
+        "description": "Dettagli amministrativi su un periodo di cura del paziente ricoverato tra un ricovero formale o statistico e una separazione formale o statistica, caratterizzata da un solo tipo di cura da un'istituzione sanitaria. ",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Data di dimissione",
+        "description": "*The date and/or time of the formal or statistical end of the admission to the institution. (en)",
+        "comment": "*For example: transfer of care to home or another institution; or date of death.\r\nFormal recording of the date of death should use CLUSTER.death_details. (en)",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Categoria destinazione",
+        "description": "*The type of residence where the individual resided after the episode of care. (en)",
+        "comment": "Ad esempio: casa, ospedale, casa di cura o ospedale di riabilitazione. ",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Data di ingresso",
+        "description": "*The date and/or time of the formal or statistical admission to the institution. (en)",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Esito",
+        "description": "*Outcome for the individual at the end of the episode of care. (en)",
+        "comment": "Per esempio: recuperato/non recuperato/morte.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "*Source category (en)",
+        "description": "*The category of residence where the individual resided prior to admission. (en)",
+        "comment": "*For example: hospital, community, or nursing home. 'Admission source' should be coded with a terminology, where possible. (en)",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "*Reason for admission (en)",
+        "description": "*The reason why the individual was admitted for an episode of care. (en)",
+        "comment": "*For example: respite; rehabilitation; or infection isolation.\r\nDiagnosies should be recorded using the EVAL.problem_diagnosis archetype plus the nested CLUSTER.problem_qualifier, if necessary. (en)",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "*Admission category (en)",
+        "description": "*The type of admission. (en)",
+        "comment": "*For example: day surgery; elective surgery or em.  (en)",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "*Comment (en)",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "*Additional details (en)",
+        "description": "",
+        "comment": "*For example:  (en)",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "*Destination (en)",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "*Source (en)",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "*Episode ID (en)",
+        "description": "*An identifier for the episode of care. (en)",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "*Attending clinicians (en)",
+        "description": "*The details about the consultant and attending clinicians responsible for care during the episode. (en)",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "*Medical record number (en)",
+        "description": "",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "*Location (en)",
+        "description": "*An organisation, physical address or structured address describing where the individual was located during the episode of care. (en)",
+        "comment": "*For example: 2nd floor, Moorhouse wing, Turnbull building, General Hospital. (en)",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "*Physical location (en)",
+        "description": "*The physical location of the individual within the institution during the episode of care. (en)",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "*Location onset (en)",
+        "description": "*The date the individual was moved to the institution internal location. (en)",
+        "comment": "*For example, the date moved to a new ward or bed. (en)",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "*Location end (en)",
+        "description": "",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "*Attending unit (en)",
+        "description": "*The clinical service unit assigned for care of the individual. (en)",
+        "comment": "*For example: Orthopaedic A unit. (en)",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "*Ward (en)",
+        "description": "",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "*Room (en)",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "*Bed (en)",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "*Location category (en)",
+        "description": "*The type of location (en)",
+        "comment": "*For example: Intensive care unit; high dependency unit. (en)",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "*Health insurance category (en)",
+        "description": "*The type of health insurance applicable for the episode. (en)",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "*Referring clinician (en)",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "*DV_IDENTIFIER (en)",
+        "description": "",
+        "adl14_code": "at0028"
+    }
+}

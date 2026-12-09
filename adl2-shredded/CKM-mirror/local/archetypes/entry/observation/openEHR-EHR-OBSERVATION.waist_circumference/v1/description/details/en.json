@@ -1,0 +1,15 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record the measurement of the circumference of the waist.",
+    "use": "Use to record the measurement of the circumference of the waist. \r\n\r\nThere is no clear agreement on exactly where the waist circumference should be measured. In cases where this is important to the interpretation of the results, this should be documented in the 'Method' element.\r\n\r\nUse to record change from repeated measurements. This can currently be modeled by constraining the 'any event' to an interval in a template with an associated mathematical function, as appropriate.\r\n\r\nThis archetype can also be used for recording an approximation of the waist circumference measurement in a clinical scenario where it is not possible to measure an accurate waist circumference - for example, measuring an uncooperative child. This is not modelled explicitly in the archetype as the openEHR Reference model allows the attribute of Approximation for any Quantity data type. At implementation, for example, an application user interface could allow clinicians to select an appropriately labelled check box adjacent to the 'Waist circumference' data field to indicate that the recorded waist circumference is an approximation, rather than actual.",
+    "misuse": "Not to be used to record the speed of which the waist circumference is growing or decreasing. Use a growth velocity archetype for this purpose.\r\n\r\nNot to be used to record the circumference of another body part. Use OBSERVATION.body_segment in these circumstances except where more specific archetypes exist such as OBSERVATION.hip_circumference.",
+    "keywords": [
+        "anthropometry",
+        "measurement",
+        "estimation",
+        "circumference",
+        "waist",
+        "girth",
+        "abdominal"
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "id1": {
+        "text": "PROMIS",
+        "description": "Patient Reported Outcomes Measurement Information System®, a set of over 300 measures of physical, mental, and social health for use with the general population and with individuals living with chronic conditions.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "PROMIS questions",
+        "description": "Specific PROMIS questions.",
+        "comment": "This SLOT is designed to accept a set of PROMIS question bank CLUSTER archetypes, which can then be constrained in a template to match specific measures such as PROMIS-29.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Assessment or test name",
+        "description": "The name of the PROMIS assessment or test performed.",
+        "comment": "For example: 'PROMIS-29' or 'PROMIS-57'.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Total score",
+        "description": "The total score of the PROMIS assessment.",
+        "adl14_code": "at0008"
+    }
+}

@@ -1,0 +1,25 @@
+	PARTY_IDENTITY[id1] matches {
+		name matches {
+			DV_TEXT[id9001] 
+			DV_CODED_TEXT[id9002] matches {
+				defining_code matches {[ac9000]}
+			}
+		}
+		details matches {
+			ITEM_TREE[id2] matches {
+				items cardinality matches {2; ordered} matches {
+					ELEMENT[id11] occurrences matches {1} matches {
+						value matches {
+							DV_TEXT[id9003] 
+						}
+					}
+					ELEMENT[id12] occurrences matches {1} matches {
+						value matches {
+							DV_TEXT[id9004] 
+						}
+					}
+				}
+			}
+		}
+	}
+

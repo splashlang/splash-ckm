@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Att registrera information om en organisation på det sätt som det ska representeras i en journalanteckning.\r\n",
+    "use": "Används för att registrera information om en organisation på det sätt som är etablerat och gör den begriplig i den kliniska dokumentationen. Ofta sker detta som en lösning när det inte är lämpligt eller möjligt att använda ett formellt demografiskt register eller index. \r\n\r\nExempel på detta omfattar: \r\n- rättighetsinnehavaren av ett vårdsystem för avancerat sjukvård och som utnyttjar den SLOT för Copyholder som finns i inbäddad i arketypen EVALUATION.advance_care_directive\r\n- namn och kontaktuppgifter som kan behövas vid hemsjukvård.\r\n\r\nAnvänds för att dokumentera information om etablerade enheter som vårdföretag eller sjukhus med organisatoriskt underliggande enheter som även har utlokaliserade enheter eller som bedriver hemsjukvård.\r\nArketypen kan även användas för dokumentation om mer informella nätverk och grupper, som samhällsorganiserade lokala stödgrupper. \r\n\r\nAnvänds även för att ersätta en mer formellt genererad demografisk data, när exempelvis domänexperter granskar en mall, där granskare förväntar sig att se information om en organisation i ett formulär.\r\n",
+    "misuse": "Ska inte användas för att ersätta eller underhålla ett officiellt register eller index. Då skall istället arketyper baserat på openEHRs demografiska informationsmodell användas.\r\n\r\nSka inte användas för beskrivning av platsen där vården utförs eller liknande datafält. Det formellt korrekta tillvägagångssättet är istället att använda attribut från Referensmodellen vid dokumentationen.",
+    "keywords": [
+        "organisation, vårdföretag, leverantör, vårdgivare, vårdenhet, enhet, avdelning, nätverk, grupp"
+    ]
+}

@@ -1,0 +1,61 @@
+{
+    "id1": {
+        "text": "Balance de fluidos",
+        "description": "La diferencia entre fluidos de ingreso y egreso durante un intervalo de tiempo específico",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Cualquier evento de intervalo",
+        "description": "Evento de intervalo no especificado que puede definirse explícitamente en una plantilla o en tiempo de ejecución.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Pérdida insensible",
+        "description": "Cantidad de fluido perdido por evaporación a través de la piel y tracto respiratorio",
+        "comment": "La pérdida insensible es calculada usando un rango de parámetros, que incluyen: peso corporal, temperatura corporal, tiempo en cirugía abierta y uso de un ventilador mecánico.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Ingreso total",
+        "description": "Cantidad total de fluidos administrados o ingeridos durante un intervalo de tiempo específico.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Egreso total",
+        "description": "Cantidad total de fluidos perdidos o excretados durante un intervalo de tiempo específico.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Balance de fluidos",
+        "description": "La diferencia entre ingreso y egreso de fluidos durante un intervalo de tiempo especifico",
+        "comment": "Balance de fluidos = Ingreso total de fluidos - (Egreso total de fluidos + pérdida insensible)",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Total de 24 horas",
+        "description": "Volumen total de fluido registrados durante un intervalo de 24 horas de duración",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Fórmula de pérdida insensible",
+        "description": "La fórmula usada para calcular la cantidad de pérdida insensible",
+        "comment": "Por ejemplo: \"10 ml/kg/día cuando no esta intubado\"; \"5 ml/kg/día cuando esta intubado\"; y \"+10% por grado celcius por encima de 37C\"",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Extensión",
+        "description": "Información adicional requerida para capturar contenido local o alinear con otros modelos/formalismos de referencia",
+        "comment": "Ejemplo Requerimientos de información local o metadata adicional para alinear con equivalentes a FHIR o CIMI",
+        "adl14_code": "at0011"
+    },
+    "at9000": {
+        "text": "* Volume (en)",
+        "description": "* Volume (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* total (en)",
+        "description": "* total (en)",
+        "adl14_code": "at9001"
+    }
+}

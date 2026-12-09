@@ -1,0 +1,145 @@
+{
+    "id1": {
+        "text": "Address",
+        "description": "Details about the location of a person, physical building or landmark.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Address line",
+        "description": "An unstructured address line representing all relevant street-level or post-box details that would support the identification of a location.",
+        "comment": "Occurrences for this data element is set to 0..* to allow one or more free text 'Address line' data elements to represent the huge variety of ways that ‘street-level' details may need to be recorded within the context of a specified 'Town'. Multiple address lines can be represented in a template, renamed as 'Address line 1', 'Address line 2,' etc. For example: '7A/52 Davis Street' or 'Apartment 7A' as Address line 1 with '52 Davis Street' as Address line 2; a roadside mail box location, such as 'RMB 725, Princes Highway'; or using a descriptive landmark, such as or 'Corner of Smith & Brown Streets' or 'Second house north of the general store with the red door'.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "City/Town",
+        "description": "The name of the lowest level locality that contains the address.",
+        "comment": "For example: suburb, town, city, settlement, village, or community. Coding with an external terminology is preferred, where possible. For example: 'Fitzroy'; 'Manchester'; 'Kingston' or 'Bergen'.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "District/County",
+        "description": "The name of a local government district or geographical area that contains the address.",
+        "comment": "Coding with an external terminology is preferred, where possible. For example: 'Surf Coast' and 'Yarra' local government councils in Victoria, Australia;and the Parishes of 'Saint Andrew' and 'Kingston' in Jamaica..",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "State/Territory/Province",
+        "description": "The name of a major government district or geographical area that contains the address.",
+        "comment": "Coding with an external terminology is preferred, where possible. For example: 'New South Wales' and 'Queensland' in Australia; 'British Columbia' and 'Nova Scotia' in Canada; and the Counties of 'Cornwall', 'Middlesex' & 'Surrey' in Jamaica.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Postal code",
+        "description": "The code for a postal delivery area containing the address, as defined by the relevant postal delivery service.",
+        "comment": "Also known as a postcode or ZIP code.\r\n",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Country",
+        "description": "The name of the country containing the address.",
+        "comment": "For example: Australia; Canada; Jamaica; or Norway. Coding with an external terminology, such as EN ISO 3166–1 Alpha 2 country code, is recommended.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Latitude",
+        "description": "Horizontal (y) coordinate of a geolocation for the address.",
+        "comment": "Latitude is represented by positive values north of the equator and negative values south of the equator. For example the latitude of the Eiffel Tower is 48.858093.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Longitude",
+        "description": "Horizontal (x) coordinate of a geolocation for the address.",
+        "comment": "Longitude is represented by negative values west of Prime Meridian and positive values east of Prime Meridian. For example the longitude of the Eiffel Tower is 2.294694.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Altitude",
+        "description": "The vertical coordinate of a geolocation representing height or depth of the address.",
+        "comment": "For example, the altitude of the top of the Eiffel Tower is +324m.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Type",
+        "description": "The type of address.",
+        "comment": "For example: physical or postal.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Physical",
+        "description": "A physical location that can be visited.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Postal",
+        "description": "Address used as a destination for mailing letters or parcels.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Both",
+        "description": "Address of a physical location, also used as a destination for mail.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Use",
+        "description": "The primary purpose or use for the address.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Business",
+        "description": "Address of the physical location of a business or office.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Residential",
+        "description": "Address of where a person is living on a regular basis.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Temporary accommodation",
+        "description": "Address of where a person is living on a temporary basis.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Comment",
+        "description": "Additional narrative about the address not captured in other fields.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Map URL",
+        "description": "Link to a location on an online map.",
+        "comment": "For example: a location on a Google or iOS map.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Structured address",
+        "description": "Structured details or extensions to the address.",
+        "comment": "For example: to represent a  structured, fine-grained address, or be used as standardised concepts that can be concatenated together to consistently construct a single 'Address line'.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Geolocation code",
+        "description": "Unique identifier that represents a precise geographical location.",
+        "comment": "Also known as a geocode. For example: GPS coordinates concatenating longitude, latitude +/-altitude; Open Location Code or Plus Code; Universal Transverse Mercator (UTM); and geohash.",
+        "adl14_code": "at0021"
+    },
+    "at9000": {
+        "text": "Angle, plane",
+        "description": "Angle, plane",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "Length",
+        "description": "Length",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Type (synthesised)",
+        "description": "The type of address. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Use (synthesised)",
+        "description": "The primary purpose or use for the address. (synthesised)",
+        "adl14_code": "ac9003"
+    }
+}

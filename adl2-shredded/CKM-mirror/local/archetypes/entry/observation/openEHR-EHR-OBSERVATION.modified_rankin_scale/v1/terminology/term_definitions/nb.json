@@ -1,0 +1,58 @@
+{
+    "id1": {
+        "text": "Modifisert Rankin Skala (mRS)",
+        "description": "Skala for å registrere omfang av funksjonsnedsettelse eller behov for bistand i aktiviteter i dagliglivet hos et individ som har hatt hjerneslag eller en annen form for nevrologisk hendelse.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i et templat eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel: lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Modified Rankin Skala",
+        "description": "Grad av funksjonsnedsettelse eller behov for bistand i aktiviteter i dagliglivet hos et individ som har hatt hjerneslag eller en annen form for nevrologisk hendelse.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Ingen symptomer",
+        "description": "Ingen symptomer i det hele tatt.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Ingen betydningsfull funksjonssvikt til tross for symptomer",
+        "description": "Klarer å utføre alle oppgaver og aktiviteter som før.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Lett funksjonssvikt",
+        "description": "Klarer ikke å utføre alle aktiviteter som før, men klarer sine daglige gjøremål.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Moderat funksjonssvikt",
+        "description": "Trenger noe hjelp, men går uten hjelp.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Alvorlig funksjonssvikt",
+        "description": "Klarer ikke å gå uten hjelp og klarer ikke å ivareta sine grunnleggende behov uten hjelp.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Svært alvorlig funksjonssvikt",
+        "description": "Sengeliggende og behov for konstant tilsyn og hjelp.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Død",
+        "description": "Død.",
+        "adl14_code": "at0014"
+    }
+}

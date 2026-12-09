@@ -1,0 +1,17 @@
+{
+    "language": "[ISO_639-1::es]",
+    "purpose": "Sintetizar y registrar manualmente un resumen narrativo sobre un paciente, desde la perspectiva de un profesional sanitario.",
+    "use": "Se utiliza para registrar una visión narrativa y resumida de la salud del paciente. Este resumen no estructurado puede incluir los problemas de salud identificados; la atención sanitaria prestada; la interpretación asociada; la comprensión del paciente; y permitir la comunicación sobre algunos de los aspectos más suaves y subjetivos de la experiencia y el recorrido del paciente. Lo más habitual es que este resumen esté relacionado con un acontecimiento sanitario concreto, como una consulta específica o un ingreso hospitalario, pero también puede utilizarse para resumir la experiencia sanitaria del paciente a lo largo de distintos periodos de tiempo. \r\nEn la práctica, la sinopsis clínica es una metaobservación que complementará la historia clínica estructurada existente, permitiendo la expresión de información sutil, subjetiva o interpretativa sobre el paciente que, de otro modo, podría no resultar obvia a través de los datos estructurados por sí solos, proporcionando equilibrio y contexto a la historia clínica electrónica. \r\nPor ejemplo, una Sinopsis Clínica puede comunicar un resumen sucinto del ingreso hospitalario del paciente como uno de los componentes de un documento de Resumen de Alta completo y estructurado.",
+    "misuse": "No debe utilizarse para registrar información sanitaria específica y estructurada. Por ejemplo, la información detallada sobre problemas, diagnósticos y resultados de pruebas debe registrarse utilizando los arquetipos específicos pertinentes EVALUATION.problema, EVALUATION.problem-diagnosis, y los resultados de laboratorio o radiología en OBSERVATIONs. La sinopsis clínica puede transmitir algunos resultados numéricos críticos y seleccionados de estos detalles estructurados cuando se considere importante para completar la sinopsis, pero NO es el lugar de registro principal para ellos.\r\nEl término \"Sinopsis Clínica\" puede referirse a veces a documentos complejos y exhaustivos, como un Resumen de Alta o un Informe. En openEHR, estos documentos deben representarse como agregaciones de arquetipos restringidos, es decir, una plantilla de Resumen del alta o una plantilla de Informe, que comprenden una serie de arquetipos separados, de los cuales este arquetipo de Sinopsis Clínica puede ser uno.",
+    "keywords": [
+        "resumen",
+        "conclusión",
+        "esquema",
+        "precisión",
+        "evaluación",
+        "sinopsis",
+        "epicrisis",
+        "comentario",
+        "nota"
+    ]
+}

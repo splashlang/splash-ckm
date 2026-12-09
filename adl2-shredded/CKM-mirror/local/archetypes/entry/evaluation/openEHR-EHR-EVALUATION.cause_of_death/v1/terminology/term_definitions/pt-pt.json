@@ -1,0 +1,104 @@
+{
+    "id1": {
+        "text": "Causa da morte",
+        "description": "Detalhes sobre doenças, condições ou lesões específicas que causaram ou contribuíram para a morte de um indivíduo.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Causa direta",
+        "description": "A doença, condição ou lesão que levou diretamente, ou ocorreu mais próximo, do momento da morte.",
+        "comment": "Recomenda-se que a 'causa Direta' seja codificada com uma terminologia externa.\r\n\r\nEste elemento de dados também pode ser considerado como a Causa rotulada como 'A' numa certidão de óbito registando uma sequência de eventos que levaram à morte. Por exemplo:\r\nHemorragia cerebral (como 'causa Direta', A)\r\n- 'devido a' Metástase cerebral ('causa Antecedente B');\r\n- 'devido a' Cancro da mama (como a 'causa Antecedente C' mais antiga; ou 'causa Subjacente').",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Causa(s) antecedente(s)",
+        "description": "Detalhes sobre uma ou mais doenças, condições ou lesões na sequência de eventos anteriores à morte, registados na ordem do início mais recente até ao início mais antigo.",
+        "comment": "No exemplo seguinte, seriam necessárias apenas duas instâncias deste CLUSTER de 'causa(s) antecedente(s)' representada(s) num modelo:\r\n- Hemorragia cerebral (como 'causa Direta', A)\r\n- 'devido a' Metástase cerebral ('causa Antecedente B');\r\n- 'devido a' Cancro da mama (como a 'causa Antecedente C' mais antiga; ou 'causa Subjacente').\r\nSe existir mais do que uma 'causa Antecedente', cada uma é representada como uma instância separada deste CLUSTER.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Causa",
+        "description": "Identificação de uma doença, condição ou lesão antecedente que contribuiu diretamente para a 'causa Direta'.",
+        "comment": "Recomenda-se que a 'Causa' seja codificada com uma terminologia externa.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Ordem",
+        "description": "Ordem de início da 'causa Antecedente' identificada na sequência de eventos que levaram à morte.",
+        "comment": "A Causa rotulada como 'B' é considerada a causa que mais próxima precedeu a 'causa Direta' e a Causa rotulada como 'C' precede a 'B'. A Causa rotulada como 'D' é considerada a Causa mais antiga na sequência de eventos que levaram à morte e também pode ser conhecida como a 'causa Subjacente'.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "B",
+        "description": "A doença, condição ou lesão que mais próxima precede a 'causa Direta (A)'.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "C",
+        "description": "A doença, condição ou lesão que mais próxima precede a 'Causa' de ordem 'B'.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "D",
+        "description": "A doença, condição ou lesão considerada a mais antiga na sequência de eventos que levaram à morte.",
+        "comment": "Também conhecida como 'causa Subjacente'.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Duração",
+        "description": "O intervalo aproximado desde o início da 'Causa' identificada até a morte.",
+        "adl14_code": "at0009"
+    },
+    "id13": {
+        "text": "Detalhes adicionais",
+        "description": "Detalhes adicionais sobre a causa da morte.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Comentário",
+        "description": "Narrativa adicional sobre a causa da morte, não registada noutros campos.",
+        "adl14_code": "at0013"
+    },
+    "id16": {
+        "text": "Última atualização",
+        "description": "A data em que a causa da morte foi atualizada pela última vez.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Extensão",
+        "description": "Informações adicionais necessárias para ampliar o modelo com conteúdo local ou para alinhá-lo com outros modelos/formalismos de referência.",
+        "comment": "Por exemplo: requisitos de informação local; ou metadados adicionais para alinhar com o FHIR.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Duração da causa direta",
+        "description": "O intervalo aproximado desde o início da 'causa Direta' identificada até a morte.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Condição",
+        "description": "Nome de uma condição significativa que pode ter contribuído para a morte, mas sem associação causal.",
+        "comment": "Recomenda-se que a 'Condição' seja codificada com uma terminologia externa.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Descrição",
+        "description": "Descrição narrativa sobre as doenças, lesões, condições e eventos que levaram à morte.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Condições contribuintes",
+        "description": "Detalhes sobre outras condições significativas que podem ter contribuído para a morte, mas sem associação causal.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Duração",
+        "description": "O intervalo aproximado desde o início da 'Condição' identificada até à morte.",
+        "adl14_code": "at0021"
+    },
+    "ac9000": {
+        "text": "Ordem (synthesised)",
+        "description": "Ordem de início da 'causa Antecedente' identificada na sequência de eventos que levaram à morte. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

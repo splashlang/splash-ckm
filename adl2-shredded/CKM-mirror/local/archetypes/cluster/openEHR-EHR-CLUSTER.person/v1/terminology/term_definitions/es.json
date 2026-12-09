@@ -1,0 +1,68 @@
+{
+    "id1": {
+        "text": "Persona",
+        "description": "Un ser humano individual",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Nombre",
+        "description": "El nombre no estructurado del individuo",
+        "comment": "El contenido de este elemento de datos puede derivarse de uno o más componentes de CLUSTER.structured_name combinados como una cadena de texto. Por ejemplo: \"John Markham\", \"Professor Sir John Markham\", \"John Markham Jnr MP\".",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Nombre estructurado",
+        "description": "Una representación alternativa del nombre completo del individuo separado en componentes estructurados",
+        "comment": "Cualquiera de los elementos del nombre estructurado, o todos ellos, pueden combinarse como una cadena de texto y utilizarse en el elemento de datos \"Nombre\" de este arquetipo.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Identificador",
+        "description": "Identificador asociado con el individuo",
+        "comment": "Las ocurrencias de este elemento de datos se establecen en 0..* para permitir que se registre más de un identificador. Obsérvese que el tipo de datos DV_IDENTIFIER contiene múltiples subcomponentes para registrar el valor del identificador, el tipo, el emisor y el asignador. Por ejemplo, el número de la seguridad social, el del carnet de conducir o el del pasaporte.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Rol",
+        "description": "La relación o rol del individuo con el sujeto al que pertenece el registro de salud",
+        "comment": "Por ejemplo: el encargado de guardar la copia física del documento de voluntades anticipadas; la persona de contacto en una organización; el pariente en una entrada de historia familiar; el recolector de muestras; o el testigo de una caída o accidente. Si la persona que se describe mediante este arquetipo es el sujeto de la historia clínica, estos datos son redundantes.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Dirección",
+        "description": "Detalles sobre la dirección de un individuo",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Comunicación electrónica",
+        "description": "Detalles sobre uno o más tipos de comunicación electrónica del individuo.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Organización",
+        "description": "Detalles sobre el contexto organizacional del individuo",
+        "comment": "Por ejemplo: identificar la empresa u organización comunitaria asociada al 'rol' del individuo.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Detalles adicionales",
+        "description": "Detalles adicionales sobre el individuo.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Foto",
+        "description": "Fotografía del individuo",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Comentario",
+        "description": "Información narrativa adicional sobre el individuo no capturada en otros campos.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Etiqueta",
+        "description": "Una etiqueta para el individuo",
+        "comment": "Por ejemplo: 'Vecino de la casa con la puerta roja'",
+        "adl14_code": "at0011"
+    }
+}

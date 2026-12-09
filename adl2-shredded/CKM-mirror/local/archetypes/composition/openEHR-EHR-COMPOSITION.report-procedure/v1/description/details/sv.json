@@ -1,0 +1,11 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Generell containerarketyp för att hålla information om en fristående åtgärd eller operation som är utförd.",
+    "use": "Används som en generell åtgärdsrelaterad arketyp för att hålla information om en utförd fristående åtgärd eller operation.\r\n\r\nDet förväntas att varje COMPOSITION.report-procedure-arketyp innehåller minst en ACTION.-procedure (eller relaterad arketyp) men beroende på typ och komplexitet av utförd åtgärd kan den innehålla en mängd andra arketyper, till exempel arketyper för att beskriva tillhörande anestesi- eller bilddiagnostiska aktiviteter som utförs under åtgärden.\r\n\r\nAnvänds vanligen för:\r\n- Alla åtgärder som inte registreras som en del av en konsultation utan måste utföras och registreras som en fristående aktivitet.\r\n- Endoskopirapport\r\n- komplett operationsberättelse för laparotomi eller implantation av ledprotes.\r\n\r\nDokumentation av anestesi som används vid åtgärden registreras med ändamålsenliga arketyper. De kan dokumenteras i journalen vid samma tidpunkt som åtgärdsrapporten, troligen på ett av följande sätt:\r\n- i en separat anestesirapport. Detta är troligast om anestesimedlet administreras av annan hälso- och sjukvårdspersonal till den som utför åtgärden; eller\r\n- i samma åtgärdsrapport som åtgärden registreras. Detta är mest sannolikt om anestesimedlet administrerades av samma hälso- och sjukvårdspersonal som utförde åtgärden.\r\n\r\nSektionskomponenten har medvetet lämnats obegränsad för att maximera återanvändningen av denna arketyp.",
+    "misuse": "Ska inte användas för rapporter som inte är relaterade till en åtgärd. Använd den generiska COMPOSITION.report eller ändamålsenlig COMPOSITION efter behov.\r\n\r\nSka inte användas för åtgärder som dokumenteras som en del av besöksanteckning, till exempel avlägsnande av en hudskada vid ett primärvårdsbesök - använd en ACTION.procedure-arketyp i COMPOSITION.encouter för detta ändamål.\r\n\r\nSka inte användas för åtgärder som dokumenteras som en del av en omvårdnadsprocess, till exempel insättning av en kateter - använd en ACTION.procedure arketyp inuti COMPOSITION.progress_note.",
+    "keywords": [
+        "rapport",
+        "åtgärd",
+        "operation"
+    ]
+}

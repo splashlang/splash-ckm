@@ -1,0 +1,106 @@
+{
+    "id1": {
+        "text": "Ödem",
+        "description": "Ein Übermaß an seröser Flüssigkeit, die sich in Hohlräumen oder Geweben des Körpers ansammelt.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Klinische Beschreibung",
+        "description": "Beschreibung der bei der körperlichen Untersuchung festgestellten Ödembefunde.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Untersuchungsbefunde",
+        "description": "Strukturierte Angaben zu den Befunden der körperlichen Untersuchung.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Multimediale Repräsentation",
+        "description": "Digitales Bild, Video oder Diagramm, das die Befunde der körperlichen Untersuchung darstellt.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Klinische Interpretation",
+        "description": "Einzelnes Wort, Ausdruck oder Kurzbeschreibung der klinischen Bedeutung und Aussagekraft der körperlichen Untersuchungsbefunde.",
+        "comment": "Eine Kodierung der 'Klinischen Interpretation' mit einer Terminologie wird, wenn möglich, bevorzugt.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Beschreibung der Befunde der körperlichen Untersuchung, die in den anderen Feldern nicht erfasst werden konnten.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Untersuchung nicht durchgeführt",
+        "description": "Detailangaben, die ausdrücklich festhalten, dass diese Untersuchung nicht durchgeführt wurde.",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "Strukturierte Körperstelle",
+        "description": "Eine strukturierte Beschreibung des untersuchten Körperbereichs.",
+        "comment": "Wenn die Körperstelle im Datenelement 'Untersuchtes System oder untersuchte Struktur' oder im Datenelement 'Körperstelle' vollständig identifiziert wurde, wird die Verwendung dieses SLOT überflüssig.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Körperstelle",
+        "description": "Identifizierung des untersuchten Körperbereichs.",
+        "comment": "Wenn die Körperstelle im Datenelement \"Strukturierte Körperstelle\" vollständig identifiziert wurde, wird dieses Datenelement überflüssig.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Schweregrad",
+        "description": "Einschätzung des Schweregrads des Ödems.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Kein",
+        "description": "Es ist kein Ödem vorhanden.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Leicht (+)",
+        "description": "Es ist ein leichtes Ödem vorhanden.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Mässig (++)",
+        "description": "Das Ödem ist mässig ausgeprägt.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Schwer (+++)",
+        "description": "Das Ödem ist stark ausgeprägt.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Charakter",
+        "description": "Der Charakter des Ödems.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Eindellung",
+        "description": "Eindellung der Haut bei Fingerdruck.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Keine Eindellung",
+        "description": "Keine Eindellung der Haut bei Fingerdruck.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Ausmaß",
+        "description": "Beschreibung des Ausmaßes des Ödems.",
+        "comment": "Zum Beispiel: bis zur Mitte der Wade; oder bis zur Höhe von L2.",
+        "adl14_code": "at0021"
+    },
+    "ac9000": {
+        "text": "Schweregrad (synthesised)",
+        "description": "Einschätzung des Schweregrads des Ödems. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Charakter (synthesised)",
+        "description": "Der Charakter des Ödems. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

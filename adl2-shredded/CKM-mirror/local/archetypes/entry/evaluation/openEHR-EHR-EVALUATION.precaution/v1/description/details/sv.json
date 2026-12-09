@@ -1,0 +1,17 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Att registrera ett tillstånd eller status hos en individ som är kliniskt signifikant och specifik för den här individen och anses vara vital information i samband med beslut om behandling.",
+    "use": "Används för att registrera ett tillstånd eller status hos en individ som är kliniskt signifikant och specifik för den här individen och anses vara vital information i samband med beslut om behandling.\r\n\r\nDen här arketypen bör betraktas som en avgörande arketyp för kliniska beslutsstödssystem när det ska testa relevanta observanda när vårdpersonal ska inleda en ny åtgärd avseende en patient.\r\n\r\nExempel på tillstånd som berättigar att vara ett observandum kan vara att patienten\r\n- är immunosupprimerad eller genomgår immunosupprimerande behandling kopplad till en läkemedelsordination för cytostatika eller steroider, eller har diagnosen leukemi\r\n- har njursvikt kopplad till njurfunktionstest, formell diagnos av njursvikt eller båda\r\n- väntar på organtransplantation\r\n- har en pågående strål- eller dialysbehandling\r\n- är organtransplanterad eller har metallimplantat in situ\r\n- har en pågående utredning eller uppföljning av misstänkt eller verifierad malign sjukdom\r\n- deltar i läkemedelsprövning\r\n- behandlas med blodförtunnande läkemedel.",
+    "misuse": "Ska inte användas för att registrera åtgärder (till exempel en undersökning eller behandling) som inte ska genomföras på grund av sannolikheten för skada hos individen. Använd EVALUATION.contraindication för det syftet.\r\n\r\nSka inte användas för att registrera individens önskemål om vård och behandling. Använd EVALUATION.advance_care_directive för det ändamålet.",
+    "keywords": [
+        "observandum",
+        "observanda",
+        "förebygga",
+        "undvika",
+        "avvikelse",
+        "förebyggande",
+        "försiktighet",
+        "uppmärksamhet",
+        "varning"
+    ]
+}

@@ -1,0 +1,143 @@
+{
+    "id1": {
+        "text": "Downton Fall Risk Index (DFRI)",
+        "description": "A validated assessment tool used to identify risk factors for falls.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Known previous falls",
+        "description": "",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Yes",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Medications",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "None",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Tranquillisers/sedatives",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Diuretics",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Antihypertensives (other than diuretics)",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Antiparkinsonian drugs",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Antidepressants",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Other medications",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Sensory deficits",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "None",
+        "description": "",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Visual impairment",
+        "description": "",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Hearing impairment",
+        "description": "",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Limbs (amputation, stroke, neuropathy, etc.)",
+        "description": "",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Mental state",
+        "description": "",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Orientated",
+        "description": "",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Confused (MTS <7/10)",
+        "description": "",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Gait",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Normal",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Safe with walking aids",
+        "description": "",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Unsafe with/without aids",
+        "description": "",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Unable",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Total score",
+        "description": "The total sum of each component parameter for the DFRI.",
+        "adl14_code": "at0028"
+    },
+    "id31": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0030"
+    }
+}

@@ -1,0 +1,195 @@
+{
+    "id1": {
+        "text": "Dienstleistung",
+        "description": "Antrag auf eine gesundheitsbezogene Dienstleistung oder Aktivität, die von einem Kliniker, einer Klinik oder einer Einrichtung erbracht werden soll.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Aktuelle Aktivität",
+        "description": "Aktuelle Aktivität",
+        "adl14_code": "at0001"
+    },
+    "id11": {
+        "text": "Auftrags-ID des anfordernden/einsendenden Systems",
+        "description": "Lokale Auftrags-ID des anfordernden/einsendenden Systems.",
+        "comment": "Üblicherweise äquivalent zur \"HL7 Placer Order Identifier\".",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Auftrags-ID (Empfänger)",
+        "description": "Lokale Auftrags-ID, die der Anforderung durch den Kliniker oder die Organisation, die die Leistungsanforderung erhält, zugewiesen wurde.",
+        "comment": "Entspricht in der Regel HL7 Filler Order Identifier.",
+        "adl14_code": "at0011"
+    },
+    "id41": {
+        "text": "Anstehende Dienstleistung",
+        "description": "Datum/Uhrzeit oder Beschreibung des Zeitplans für die Erbringung der angeforderten Dienstleistung(en).",
+        "comment": "Dieses Datenelement ermöglicht die Aufzeichnung des Zeitplans für die Dienstleistung(en), entweder als Datum und Uhrzeit, als Intervall von Datum und Uhrzeit oder als Textbeschreibung. In der Praxis denken Kliniker bei der Anordnung von Leistungen oft an relative oder ungefähre Zeitangaben, z. B. \"nächstmöglich\" oder in \"3 Monaten\". Da klinische Systeme genauere Parameter benötigen, werden diese \"3 Monate\" in der Regel in ein genaues Datum umgewandelt, das 3 Monate nach dem Aufnahmedatum liegt, und unter Verwendung dieses Datenelements gespeichert. Wenn komplexe Zeitabläufe oder Sequenzen von Zeitabläufen erforderlich sind, verwenden Sie den Archetyp CLUSTER.service_direction innerhalb des SLOT \"Komplexe Zeitabläufe\" und dieses Datenelement wird überflüssig.",
+        "adl14_code": "at0040"
+    },
+    "id63": {
+        "text": "Grund für die Anforderung",
+        "description": "Das spezifische Problem, das Aufmerksamkeit erfordert, oder die klinische Frage, die untersucht werden muss.",
+        "comment": "Die Kodierung des \"Grundes für die Anfrage\" mit einer externen Terminologie ist wünschenswert, sofern verfügbar. Dieses Datenelement kann mehrfach vorkommen, damit der Benutzer bei Bedarf mehrere Antworten erfassen kann.",
+        "adl14_code": "at0062"
+    },
+    "id65": {
+        "text": "Beschreibung des Grundes",
+        "description": "Narrative Beschreibung des Problems oder der klinischen Frage, die gelöst werden muss.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Intention",
+        "description": "Beschreibung des beabsichtigten Ergebnisses der Anfrage.",
+        "comment": "Es wird empfohlen, die \" Intention \" mit einer externen Terminologie zu kodieren, falls verfügbar. Dieses Datenelement kann mehrfach vorkommen, damit der Benutzer bei Bedarf mehrere Antworten erfassen kann.",
+        "adl14_code": "at0065"
+    },
+    "id69": {
+        "text": "Dringlichkeit",
+        "description": "Dringlichkeit der Anforderung der Dienstleistung.",
+        "comment": "Spezifische Definitionen von Notfall und Dringlichkeit variieren zwischen klinischen Kontexten, klinischen Systemen und der Art der Anfrage selbst und wurden daher in diesem Archetyp nicht definiert. Genauere zeitliche Anforderungen sollten unter Verwendung des Datenelements \"Service due\" oder des Archetyps CLUSTER.service_direction innerhalb des SLOTs \"Complex timing\" angegeben werden.",
+        "adl14_code": "at0068"
+    },
+    "id77": {
+        "text": "Ergänzende Informationen",
+        "description": "Ergänzende Informationen werden auf Anfrage zur Verfügung gestellt.",
+        "comment": "Dokumentieren Sie TRUE, wenn Ergänzende Informationen identifiziert wurden und weitergeleitet werden, wenn sie verfügbar sind. Zum Beispiel: ausstehende Testergebnisse.",
+        "adl14_code": "at0076"
+    },
+    "id79": {
+        "text": "Beschreibung der Informationen",
+        "description": "Beschreibung der Zusatzinformationen.",
+        "adl14_code": "at0078"
+    },
+    "id113": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle / Formalismen.",
+        "comment": "Zum Beispiel: lokale Informationsanforderungen oder zusätzliche Metadaten zur Anpassung an FHIR.",
+        "adl14_code": "at0112"
+    },
+    "id117": {
+        "text": "Anforderungen an Patienten",
+        "description": "Sprach-, Transport- oder andere persönliche Anforderungen, um die Beteiligung oder Teilnahme des Patienten an der Erbringung der Dienstleistung zu unterstützen.",
+        "adl14_code": "at0116"
+    },
+    "id122": {
+        "text": "Name der Dienstleistung",
+        "description": "Der Name der angeforderten Dienstleistung(en).",
+        "comment": "Es wird dringend empfohlen, den \"Dienstleistungsnamen\" mit einer externen Terminologie zu kodieren, falls verfügbar. Dieses Datenelement kann mehrfach vorkommen, damit der Benutzer bei Bedarf mehrere Dienstleistungen als Teil einer einzigen Anfrage erfassen kann.",
+        "adl14_code": "at0121"
+    },
+    "id128": {
+        "text": "Status der Anfrage",
+        "description": "Der Status des Zustellungsantrags, wie vom Antragsteller angegeben.",
+        "comment": "Mit dem Status wird angegeben, ob es sich um den Erstantrag oder um einen Folgeantrag auf Änderung oder Bereitstellung zusätzlicher Informationen handelt. Die Kodierung mit einer Terminologie wird, wenn möglich, bevorzugt.",
+        "adl14_code": "at0127"
+    },
+    "id129": {
+        "text": "Verteilerliste",
+        "description": "Details über weitere Kliniker, Organisationen oder Einrichtungen, die Kopien aller Mitteilungen benötigen.",
+        "adl14_code": "at0128"
+    },
+    "id133": {
+        "text": "Spezifische Details",
+        "description": "Zusätzliche Details über die angeforderte Dienstleistung.",
+        "adl14_code": "at0132"
+    },
+    "id136": {
+        "text": "Beschreibung",
+        "description": "Narrative Beschreibung der gewünschten Dienstleistung.",
+        "comment": "Dieser Datenpunkt sollte verwendet werden, um die genannte Dienstleistung näher zu beschreiben, einschließlich der Art und Weise, wie sie erbracht werden sollte, der Bedenken der Patienten und der Probleme, die bei der Erbringung der Dienstleistung auftreten könnten.",
+        "adl14_code": "at0135"
+    },
+    "at136": {
+        "text": "Notfall",
+        "description": "Die Anforderung erfordert sofortige Behandlung.",
+        "adl14_code": "at0136"
+    },
+    "at137": {
+        "text": "Dringend",
+        "description": "Die Anforderung erfordert eine prioritäre Behandlung.",
+        "adl14_code": "at0137"
+    },
+    "at138": {
+        "text": "Routine",
+        "description": "Die Anforderung erfordert keine priorisierte Planung.",
+        "adl14_code": "at0138"
+    },
+    "id142": {
+        "text": "Einsender",
+        "description": "Details über den Kliniker oder die Abteilung, die die Dienstleistung anfordert.",
+        "adl14_code": "at0141"
+    },
+    "id143": {
+        "text": "Empfänger",
+        "description": "Details über den Kliniker oder die Abteilung, die die Dienstleistung erhält.",
+        "adl14_code": "at0142"
+    },
+    "id149": {
+        "text": "Art der Dienstleistung",
+        "description": "Kategorie der beantragten Dienstleistung.",
+        "comment": "Die Kodierung der \"Art der Dienstleistung\" mit einer externen Terminologie ist wünschenswert, sofern verfügbar. Wenn der \"Name der Dienstleistung\" kodiert wurde, kann dieser Datenpunkt aus dem Code abgeleitet werden.",
+        "adl14_code": "at0148"
+    },
+    "id150": {
+        "text": "Unterstützende Informationen",
+        "description": "Digitales Dokument, Bild, Video oder Diagramm als zusätzliche Information zur Unterstützung oder Information der Anforderung.",
+        "adl14_code": "at0149"
+    },
+    "id151": {
+        "text": "Kommentar",
+        "description": "Weitere Informationen über die Dienstanforderung, welche bisher nicht in den anderen Feldern erfasst wurden.",
+        "adl14_code": "at0150"
+    },
+    "id152": {
+        "text": "Komplexe Zeitplanung",
+        "description": "Einzelheiten über eine komplexe Dienstanforderung, die eine Abfolge von Zeitangaben erfordert.",
+        "comment": "Zum Beispiel: \"stündliche Beobachtung der Vitalparameter für 4 Stunden, dann 4-stündlich für 20 Stunden\" oder \"jeden dritten Mittwoch für 3 Besuche\" oder \"Tag 14-16 des Menstruationszyklus\". Wenn komplexe Zeitpläne oder Zeitabfolgen unter Verwendung des Archetyps CLUSTER.service_direction in diesem SLOT erforderlich sind, wird das Datenelement \"Service due\" überflüssig.",
+        "adl14_code": "at0151"
+    },
+    "id153": {
+        "text": "Klinische Indikation",
+        "description": "Das Symptom, das Zeichen oder die Diagnose, die die angeforderte Leistung erforderlich macht.",
+        "comment": "Es wird empfohlen, die \"Klinische Indikation\" mit einer externen Terminologie zu kodieren, falls verfügbar. Dieses Datenelement kann mehrfach vorkommen, damit der Benutzer bei Bedarf mehrere Antworten erfassen kann.",
+        "adl14_code": "at0152"
+    },
+    "id154": {
+        "text": "Auftragsdetail",
+        "description": "Zusätzliche Details und Anweisungen darüber, wie die Dienstleistungen zu erbringen sind.",
+        "comment": "Eine Codierung des Auftragsdetails mit einer Terminologie wird nach Möglichkeit bevorzugt. Dieses Datenelement darf mehrfach vorkommen.",
+        "adl14_code": "at0153"
+    },
+    "id155": {
+        "text": "Klinischer Kontext",
+        "description": "Beschreibende Information über die Person und ihre Situation, die einen relevanten Kontext für den Antrag liefern.",
+        "adl14_code": "at0154"
+    },
+    "id156": {
+        "text": "Notfallkontakt",
+        "description": "Angaben über die benannte Kontaktperson oder Organisation und die bevorzugte Kontaktart für dringende oder notfallbedingte Benachrichtigungen im Zusammenhang mit diesem Antrag.",
+        "comment": "Zum Beispiel: wenn das Ergebnis des Ersuchens eine dringende oder akute Reaktion des Ersuchenden erfordert.",
+        "adl14_code": "at0155"
+    },
+    "id157": {
+        "text": "Abrechnungshinweise",
+        "description": "Eine Empfehlung des Anforderers an den Empfänger über die Art der Bezahlung der Dienstleistung.",
+        "comment": "Zum Beispiel: \"Privat\"; \"Gesetzliche Versicherung\"; oder \"Private Versicherung\".",
+        "adl14_code": "at0156"
+    },
+    "id158": {
+        "text": "Zahlungspflichtiger",
+        "description": "Angaben zu der Person oder Organisation, die die Verantwortung für die Bezahlung der Dienstleistung übernehmen wird.",
+        "comment": "Dieses Datenelement wird nur verwendet, wenn ein bekannter Zahler identifiziert wurde. Zum Beispiel: eine Einzelperson, wie ein Elternteil im Namen eines Kindes, oder eine Organisation, wie ein Arbeitsplatz oder ein staatliches Versicherungssystem.",
+        "adl14_code": "at0157"
+    },
+    "id159": {
+        "text": "Genehmigungsleitlinie",
+        "description": "Mitteilung des Antragstellers an den Empfänger über die Berechtigung der Person, die beantragte Dienstleistung in Anspruch zu nehmen.",
+        "adl14_code": "at0158"
+    },
+    "ac9000": {
+        "text": "Dringlichkeit (synthesised)",
+        "description": "Dringlichkeit der Anforderung der Dienstleistung. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

@@ -1,0 +1,372 @@
+{
+    "id1": {
+        "text": "Imaging examination result",
+        "description": "The result of an imaging examination performed on an individual, using radiological techniques.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Study name",
+        "description": "The name of the imaging examination performed.",
+        "comment": "For example: 'CT abdomen'; 'Doppler ultrasound of renal artery' or 'Plain chest xray'. Coding with a terminology is strongly recommended, preferably a term specifying both modality and anatomical location, where possible. Examples of candidate terminologies are the LOINC Imaging Document Codes, RadLex Playbook or SNOMED-CT. Equivalent to DiagnosticReport.code in FHIR.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Structured target body site",
+        "description": "Structured detail about the body site or region targetted for imaging.",
+        "comment": "If the body site is specified within the text or code for 'Study name', then this field may be redundant.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Imaging findings",
+        "description": "Narrative description or overview of all clinical findings.",
+        "adl14_code": "at0008"
+    },
+    "id15": {
+        "text": "Clinical summary",
+        "description": "Narrative description of relevant clinical history that provides context for the examination and interpretation of results.",
+        "comment": "Alternatively this data element can include an RM link to clinical information provided in the original examination request or located elsewhere within the health record.",
+        "adl14_code": "at0014"
+    },
+    "id21": {
+        "text": "Imaging diagnosis",
+        "description": "Single word, phrase or brief description representing the likely condition or diagnosis.",
+        "comment": "This data element has multiple occurrences to allow for more than one differential diagnosis. Coding with a terminology such as SNOMED CT is preferred, where possible. This data element should be considered as mutually exclusive to \"Imaging differential diagnosis\", ie only either \"Imaging diagnosis\" or \"Imaging differential diagnosis\" in each instance of the archetype \"Imaging examination result.\" Equivalent to DiagnosticReport.conclusionCode in FHIR.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Overall impression",
+        "description": "Narrative concise, clinically relevant interpretation of all imaging findings, and include a comparison with previous studies where appropriate.",
+        "comment": "Also referred to as 'Opinion' or 'Conclusion'. Equivalent to DiagnosticReport.conclusion in FHIR.",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "Comment",
+        "description": "Additional narrative about the examination not captured in other fields.",
+        "comment": "For example: a note that the film was given to the patient. Equivalent to DiagnosticReport.note in FHIR.",
+        "adl14_code": "at0023"
+    },
+    "id27": {
+        "text": "Imaging service",
+        "description": "Details about the service, organisation or individual carrying out the imaging examination.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Examination request details",
+        "description": "Details about a single imaging examination requested.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Requester order identifier",
+        "description": "Unique identifier for the imaging examination order assigned by the requester.",
+        "comment": "Equivalent to the HL7 Placer Order Identifier.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Examination requested name",
+        "description": "Identification of imaging examination requested.",
+        "comment": "This can be useful in situations where the examination requested differs from the examination performed.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Requester",
+        "description": "Details about the clinician and/or organisation requesting the imaging examination.",
+        "comment": "Equivalent to DICOM Referring Physician's Name (0008,0090)",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Receiver order identifier",
+        "description": "Unique identifier for the imaging examination order assigned by the radiology service.",
+        "comment": "Equivalent to the HL7 Filler Order Identifier or DICOM Accession number attribute (0008,0050).",
+        "adl14_code": "at0031"
+    },
+    "id42": {
+        "text": "Structured technique/procedure",
+        "description": "Additional structured details of technical and clinical aspects of capturing the image/s.",
+        "adl14_code": "at0041"
+    },
+    "id45": {
+        "text": "Structured imaging findings",
+        "description": "Structured details about the imaging examination findings targeting a specific structure or region.",
+        "adl14_code": "at0044"
+    },
+    "id46": {
+        "text": "Report representation",
+        "description": "Digital representation of the examination result.",
+        "comment": "Multiple formats are allowed but they should represent equivalent clinical content. For example a pdf version of the report. Equivalent to DiagnosticReport.presentedForm in FHIR.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0046"
+    },
+    "id49": {
+        "text": "Confounding factors",
+        "description": "Narrative description of factors, not recorded elsewhere, that may influence the examination findings and/or result.",
+        "adl14_code": "at0048"
+    },
+    "id50": {
+        "text": "Technique summary",
+        "description": "Narrative description about the radiological procedure used to capture the study.",
+        "comment": "Use this data element to describe a summary of technique, including technical limitations or deviation from the normal technical procedures. For example: '5 mm axial images from the lung bases through the pubic symphysis were acquired following the administration of intravenous and oral contrast. Coronal and Sagittal reformatted images were constructed from the source data.'",
+        "adl14_code": "at0049"
+    },
+    "id56": {
+        "text": "Target body site",
+        "description": "Description of the simple body site or region targetted for imaging.",
+        "comment": "If the body site is specified within the text or code for 'Study name', then this field may be redundant. Coding of 'Target body site' with a terminology, such as SNOMED CT, is desirable. Equivalent to ImagingStudy.series.bodySite in FHIR.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "Comparison findings",
+        "description": "Narrative description about the comparison of this examination with previous similar studies.",
+        "comment": "Also use this data element to indicate if no comparison images and/or reports are available. Details about the images used for comparison can be recorded using the 'Comparison study details' CLUSTER, within Protocol.",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "Imaging quality description",
+        "description": "Narrative description about the quality of the examination.",
+        "comment": "For example: the nature of any limitations and their impact on interpretation; recommendation that the examination should be repeated; or whether an alternative method of assessment might be more appropriate.",
+        "adl14_code": "at0057"
+    },
+    "id59": {
+        "text": "Imaging differential diagnosis",
+        "description": "Single word, phrase or brief description representing a possible condition or diagnosis.",
+        "comment": "This data element has multiple occurrences to allow for more than one differential diagnosis. Coding with a terminology such as SNOMED CT is preferred, where possible. This data element should be considered as mutually exclusive to \"Imaging diagnosis\", ie only either \"Imaging diagnosis\" or \"Imaging differential diagnosis\" in each instance of the archetype \"Imaging examination result.\"",
+        "adl14_code": "at0058"
+    },
+    "id60": {
+        "text": "Recommendation",
+        "description": "Suggestion for further imaging, investigations and/or referral, and associated rationale.",
+        "comment": "This data element has 0..* occurrences to allow for more than one recommendation. Formal orders for additional imaging examination, investigation should be recorded using an INSTRUCTION archetype, such as INSTRUCTION.service_request.",
+        "adl14_code": "at0059"
+    },
+    "id62": {
+        "text": "Clinical indication",
+        "description": "Narrative description about the reason the examination was originally requested.",
+        "comment": "Also known as 'Clinical question' or 'Clinical query'.",
+        "adl14_code": "at0061"
+    },
+    "id63": {
+        "text": "Procedure summary",
+        "description": "Narrative description about the clinical procedure or other clinical considerations used to capture the study.",
+        "comment": "Use this data element to describe a summary of the clinical procedure, patient positioning, interventions such as Valsalva manoeuvre, and administration of contrast agent, radiopharmaceuticals and/or treatments as part of the imaging study. For example: '80 ml of Isovue-370 was administered intravenously using a bolus-tracking technique centered on the main pulmonary artery'. It can also be used to record an overview of any issues, complications or adverse reactions encountered. ",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "Imaging quality",
+        "description": "Assessment about the quality of the examination.",
+        "comment": "Coding of the imaging quality with a value set is recommended. For example: 'excellent, good, fair, poor, and non-diagnostic'; or 'adequate, suboptimal and inadequate'.\r\n",
+        "adl14_code": "at0063"
+    },
+    "id66": {
+        "text": "Series details",
+        "description": "Details about a series included in this report.",
+        "adl14_code": "at0065"
+    },
+    "id68": {
+        "text": "Comparison series details",
+        "description": "Details about an imaging series being compared to the reported study.",
+        "adl14_code": "at0067"
+    },
+    "id70": {
+        "text": "Device",
+        "description": "Details about imaging device/s used to capture the study.",
+        "adl14_code": "at0069"
+    },
+    "id71": {
+        "text": "Study date",
+        "description": "Date/time when the imaging started.",
+        "comment": "Equivalent to ImagingStudy.started in FHIR.",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Status timestamp",
+        "description": "The date and/or time that ‘Overall result status’ was assigned.",
+        "adl14_code": "at0071"
+    },
+    "id73": {
+        "text": "Overall result status",
+        "description": "The status of the imaging examination result as a whole.",
+        "comment": "The values have been aligned with the FHIR Diagnostic report status, with the exception of 'Entered in error' which is relevant only to a messaging-oriented paradigm. Other local codes/terms can be used via the Text 'choice'. In most use cases, only one status is applicable at any time, however this data element allows multiple occurrences for the use cases where there are a variety of types of status that need to be specified, usually within a template. Equivalent to DiagnosticReport.status in FHIR. ",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "Registered",
+        "description": "The existence of the study is registered, but no result is yet available.",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "Partial",
+        "description": "This is a partial (e.g. initial, interim or preliminary) result but data may be incomplete or unverified.",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "Preliminary",
+        "description": "Verified early results are available, but not all results are final. This is a sub-category of 'Partial'.",
+        "adl14_code": "at0075"
+    },
+    "at76": {
+        "text": "Final",
+        "description": "The result is complete and verified by an authorised person.",
+        "adl14_code": "at0076"
+    },
+    "at77": {
+        "text": "Amended",
+        "description": "Subsequent to being final, the result has been modified.",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "Corrected",
+        "description": "Subsequent to being final, the result has been modified to correct an error. This is a sub-category of 'Amended'.",
+        "adl14_code": "at0078"
+    },
+    "at79": {
+        "text": "Appended",
+        "description": "Subsequent to being final, the result has been modified by adding new content. The existing content is unchanged. This is a sub-category of 'Amended'.",
+        "adl14_code": "at0079"
+    },
+    "at80": {
+        "text": "Cancelled",
+        "description": "The result is unavailable because the test was not started or not completed (also sometimes called 'aborted').",
+        "adl14_code": "at0080"
+    },
+    "id84": {
+        "text": "Distribution list",
+        "description": "Details of additional clinicians or organisations who require a copy of the examination result.",
+        "comment": "The 'Distribution list' is for information-only, and that the primary recipient of the report is the person intended to act on the information.",
+        "adl14_code": "at0083"
+    },
+    "id88": {
+        "text": "Technique",
+        "description": "Name of the radiological procedure used to capture the study.",
+        "comment": "Coding of the 'Technique' with a terminology is permitted. Multiple occurrences allow for identification of one or more techniques.",
+        "adl14_code": "at0087"
+    },
+    "id89": {
+        "text": "Procedure",
+        "description": "Identification of the clinical procedure or management used to capture the study.",
+        "adl14_code": "at0088"
+    },
+    "at90": {
+        "text": "Unknown",
+        "description": "The status of the result is not known.",
+        "adl14_code": "at0090"
+    },
+    "id92": {
+        "text": "Modality",
+        "description": "The type of imaging device, process or method that originally acquired or produced the data used to create the images in the study.",
+        "comment": "For example: 'XRay', 'CT scan', 'ultrasound', 'MRI', 'bone densitometry', 'tomography', 'mammography', 'nuclear medicine', 'PET', 'angiography', and 'fluoroscopy'. This data element may be redundant if the modality is clearly represented in the 'Study name'. Alternatively it may also be possible to autopopulate the 'Modality' from a coded 'Study name'. Coding of the 'Modality' with a value set is recommended, such as the DICOM CID 29 Acquisition Modality value set. Equivalent to ImagingStudy.modality in FHIR and Modality (0008, 0060) in DICOM.",
+        "adl14_code": "at0091"
+    },
+    "id93": {
+        "text": "Study instance identifier",
+        "description": "Unique identifier for the imaging study assigned by the imaging device.",
+        "comment": "Equivalent to Study Instance UID (0020,000D) in DICOM and ImagingStudy.identifier in FHIR.",
+        "adl14_code": "at0092"
+    },
+    "id94": {
+        "text": "Comparison study details",
+        "description": "Details about images from a prior study used for comparison to the reported study.",
+        "adl14_code": "at0093"
+    },
+    "id95": {
+        "text": "Study name",
+        "description": "The name of the comparison imaging examination performed.",
+        "adl14_code": "at0094"
+    },
+    "id96": {
+        "text": "Study identifier",
+        "description": "Unique identifier for the comparison imaging study.",
+        "adl14_code": "at0095"
+    },
+    "id97": {
+        "text": "Study date",
+        "description": "Date and time the comparison examination started.",
+        "adl14_code": "at0096"
+    },
+    "id98": {
+        "text": "Study end point",
+        "description": "Digital location of the comparison imaging content and metadata.",
+        "comment": "This location identifies the network service providing access (for storage, viewing, querying, or retrieval) for the study. Equivalent to ImagingStudy.endpoint in FHIR.",
+        "adl14_code": "at0097"
+    },
+    "id99": {
+        "text": "Study end point",
+        "description": "Digital location of the imaging content and metadata.",
+        "comment": "This location identifies the network service providing access (for storage, viewing, querying, or retrieval) for the study. Equivalent to ImagingStudy.endpoint in FHIR.",
+        "adl14_code": "at0098"
+    },
+    "id100": {
+        "text": "Study status",
+        "description": "The current state of the imaging study.",
+        "comment": "Equivalent to ImagingStudy.status in FHIR.",
+        "adl14_code": "at0099"
+    },
+    "at100": {
+        "text": "Registered",
+        "description": "The existence of the imaging study is registered, but there is nothing yet available.",
+        "adl14_code": "at0100"
+    },
+    "at101": {
+        "text": "Available",
+        "description": "At least one instance has been associated with this imaging study.",
+        "adl14_code": "at0101"
+    },
+    "at102": {
+        "text": "Cancelled",
+        "description": "The imaging study is unavailable because the study was not started or not completed.",
+        "adl14_code": "at0102"
+    },
+    "at103": {
+        "text": "Unknown",
+        "description": "The status is not known by the radiology source system.",
+        "adl14_code": "at0103"
+    },
+    "id105": {
+        "text": "Report identifier",
+        "description": "Unique identifier for the imaging report assigned by the radiology service.",
+        "comment": "As one instance of this archetype is used per study, this identifier can be used to connect more than one imaging study within a single combined report. Equivalent to DiagnosticReport.identifier in FHIR. ",
+        "adl14_code": "at0104"
+    },
+    "id106": {
+        "text": "Study description",
+        "description": "Radiology service-generated description or classification of the study.",
+        "comment": "Equivalent to ImagingStudy.description in FHIR and Study description (0008, 1030) in DICOM. Possible DICOM examples: MR BREAS, UNIT; NEURO^HEAD; or MR BREASTUNI UE.",
+        "adl14_code": "at0105"
+    },
+    "id107": {
+        "text": "Image details",
+        "description": "Link to full details of any imaging carried out during the study.",
+        "comment": "Typically referencing images used the DICOM enabled modalities, but this data field provides an alternative method to access the images. Equivalent to DiagnosticReport.imagingStudy in FHIR.",
+        "adl14_code": "at0106"
+    },
+    "id108": {
+        "text": "Stabilising appliance",
+        "description": "Identification of a stabilising appliance in use.",
+        "comment": "For example: braces, casts, external fixation.",
+        "adl14_code": "at0107"
+    },
+    "id109": {
+        "text": "Position",
+        "description": "Position of the individual during the imaging examination.",
+        "comment": "For example: standing or lying.",
+        "adl14_code": "at0108"
+    },
+    "ac9000": {
+        "text": "Overall result status (synthesised)",
+        "description": "The status of the imaging examination result as a whole. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Study status (synthesised)",
+        "description": "The current state of the imaging study. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

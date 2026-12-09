@@ -1,0 +1,142 @@
+{
+    "id1": {
+        "text": "Resultado de laboratorio del analito",
+        "description": "Resultado de una prueba de laboratorio para un valor de analito único.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Resultado del analito",
+        "description": "Valor del resultado del analito.",
+        "comment": "Por ejemplo, \"7,3 mmol/l\", \"Elevado\". El tipo de datos \"Cualquiera\" deberá limitarse a un tipo de datos adecuado en una especialización, una plantilla o en tiempo de ejecución para reflejar el resultado real del analito. El tipo de dato \"Cantidad\" tiene atributos de modelo de referencia que incluyen indicadores de normalidad/anormalidad, rangos de referencia y aproximaciones (para más información, véase https://specifications.openehr.org/releases/RM/latest/data_types.html#_dv_quantity_class).",
+        "hl7v2_mapping": "OBX.2, OBX.5, OBX.6, OBX.7, OBX.8",
+        "fhir_mapping": "Observation.value[x]",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Comentarios",
+        "description": "Narración adicional sobre el resultado del analito, no registrada en otros campos.",
+        "hl7v2_mapping": "NTE.3",
+        "fhir_mapping": "Observation.note",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Intervalos de referencia",
+        "description": "Asesoramiento adicional sobre la aplicabilidad del intervalo de referencia a este resultado, o bien se puede incluir un texto o guía textual codificada sobre si el resultado está dentro del intervalo normal.\r\n",
+        "comment": "Por ejemplo, \"dentro de los límites normales para la edad y el sexo\".",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Estado del resultado",
+        "description": "Estado del valor del resultado del analito.",
+        "comment": "Los valores se han elegido específicamente para que coincidan con los del informe HL7 FHIR Diagnostic, derivados históricamente de la práctica HL7v2. Pueden utilizarse otros códigos/términos locales mediante el texto \"choice\".\r\n\r\nEste elemento permite múltiples ocurrencias para admitir casos de uso en los que es necesario implementar más de un tipo de estado.",
+        "hl7v2_mapping": "OBX.11",
+        "fhir_mapping": "Observation.status",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Fecha/Hora del estado del resultado",
+        "description": "Fecha y hora en que se emitió el resultado del analito para el estado más reciente.",
+        "hl7v2_mapping": "OBX.19",
+        "fhir_mapping": "Observation.issued",
+        "adl14_code": "at0006"
+    },
+    "id15": {
+        "text": "Detalle del resultado del analito",
+        "description": "Más detalles sobre un resultado individual.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Registrado",
+        "description": "La prueba está registrada en el Sistema de Información de Laboratorios, pero aún no hay nada disponible.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Parcial",
+        "description": "Resultado de prueba parcial (por ejemplo, inicial, provisional o preliminar): los datos del resultado de la prueba pueden estar incompletos o sin verificar.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Preliminar",
+        "description": "Los primeros resultados verificados están disponibles, pero no son definitivos. Se trata de una subcategoría de \"Parcial\".",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Final",
+        "description": "El resultado de la prueba está completo y ha sido verificado por una persona autorizada.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Corregido",
+        "description": "El resultado se ha modificado con posterioridad al estado \"Final\". Está completo y verificado por una persona autorizada. Se trata de una subcategoría de \"Modificado\".",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Modificado",
+        "description": "El resultado se ha modificado con posterioridad al estado \"Final\". Está completo y verificado por una persona autorizada, y se han cambiado los datos del resultado.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Anexo",
+        "description": "Tras pasar a estado \"Final\", el informe se ha modificado añadiendo nuevos contenidos. El contenido existente no ha cambiado. Se trata de una subcategoría de 'Modificado'.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Introducido por error",
+        "description": "El resultado de la prueba ha sido retirado tras haberse publicado.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Cancelado",
+        "description": "El resultado no está disponible porque la prueba no se ha iniciado o no se ha completado (a veces también se denomina \"anulada\").",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Nombre del analito",
+        "description": "Nombre del resultado del analito.",
+        "comment": "El valor de este elemento se suministra normalmente en una especialización, en una plantilla o en tiempo de ejecución para reflejar el analito real. Por ejemplo: \"Sodio sérico\", \"Hemoglobina\". Se recomienda encarecidamente la codificación con una terminología externa, como LOINC, NPU, SNOMED CT o terminologías de laboratorio locales.",
+        "hl7v2_mapping": "OBX.3",
+        "fhir_mapping": "Observation.code",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Tiempo de validación",
+        "description": "Fecha y hora en que un profesional sanitario validó el resultado del analito en el laboratorio.",
+        "comment": "En muchas jurisdicciones se asume que el \"Estado del resultado\" incluye la validación médica, es decir, se asumirá que un resultado \"final\" está validado médicamente, pero en otras esto se registrará y notificará por separado utilizando este elemento de datos.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Muestra",
+        "description": "Identificación de la muestra utilizada para el resultado del analito.",
+        "comment": "En algunas situaciones, un único arquetipo de Resultado de Pruebas de Laboratorio podría contener varios arquetipos de muestra y varios arquetipos de resultados del analito. En estas situaciones, el elemento de datos 'Muestra' es necesario para poder conectar los resultados con las muestras correctas.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Secuencia de resultados del analito",
+        "description": "Posición prevista del resultado del analito dentro de la secuencia general de resultados del analito.",
+        "comment": "Por ejemplo: \"1\", \"2\", \"3\". Si se notifican varios resultados de analitos, la \"Secuencia de resultados del analito\" indica explícitamente el orden en que se notificaron.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Método de prueba",
+        "description": "Descripción del método utilizado para realizar la prueba sólo con este analito.",
+        "comment": "Si el método de prueba se aplica a un panel completo, puede capturarse utilizando el elemento de datos \"Método de prueba\" dentro de OBSERVATION.laboratory_test_result.",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "*Analysis performed time (en)",
+        "description": "*The date and time when the analyte result was performed in the laboratory by a healthcare practitioner. (en)",
+        "comment": "*Represents the actual analysis timestamp, independent of when the result is recorded or reported. (en)",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "*Accredited (en)",
+        "description": "*Indicates whether the analytical method used for this analyte is accredited. (en)",
+        "comment": "*Supports quality assurance and regulatory compliance by specifying whether the laboratory analysis was performed under an accredited method. (en)",
+        "adl14_code": "at0032"
+    },
+    "ac9000": {
+        "text": "Estado del resultado (synthesised)",
+        "description": "Estado del valor del resultado del analito. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

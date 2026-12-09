@@ -1,0 +1,326 @@
+{
+    "id1": {
+        "text": "Symptom/Krankheitsanzeichen",
+        "description": "Berichtete Beobachtung einer körperlichen oder psychischen Störung bei einer Person.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Name des Symptoms/Krankheitsanzeichens",
+        "description": "Der Name des berichteten Symptoms/Krankheitsanzeichens.",
+        "comment": "Der Name des Symptoms sollte, wenn möglich, mit einer Terminologie kodiert werden.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Beschreibung",
+        "description": "Beschreibung des festgestellten Symptoms/Krankheitsanzeichens.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Muster",
+        "description": "Beschreibung des Musters des Symptoms/Krankheitsanzeichens während dieser Episode.",
+        "comment": "Zum Beispiel: Schmerzen können als konstant oder periodisch beschrieben werden.",
+        "adl14_code": "at0003"
+    },
+    "id18": {
+        "text": "Einfluss",
+        "description": "Wahrgenommene Auswirkung des Faktors auf das Symptom/Krankheitsanzeichen.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Einflussfaktor",
+        "description": "Nähere Informationen zur Art und Weise der Beeinflussung des identifizierten Symptoms/Krankheitsanzeichens durch einen bestimmten Faktor während dieser Episode.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Faktor",
+        "description": "Name des Einflussfaktors.",
+        "comment": "Beispiele für Einflussfaktoren: Liegen auf mehreren Kissen, Essen oder Verabreichung eines bestimmten Medikaments.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Schweregrad",
+        "description": "Kategorie, die den allgemeinen Schweregrad des Symptoms/Krankheitsanzeichens beschreibt.",
+        "comment": "Es ist nicht einfach, Werte wie leicht, mittel oder schwer so zu definieren, dass sie auf mehrere Symptome oder Anzeichen anwendbar sind und von mehreren Benutzern konsistent interpretiert und erfasst werden können. Einige Organisationen erweitern den Wertesatz weiter, indem sie zusätzliche Werte wie z.B. \"trivial\", \"sehr stark\", \"leicht-moderat\" oder \"moderat-schwer\", miteinbeziehen, was die Definitionsschwierigkeiten erhöht und auch die Zuverlässigkeit von Aufzeichnungen von verschiedenen Protokollanten verschlechtern kann. Die Verwendung von „lebensbedrohlich“ und „tödlich“ wird ebenfalls oft als Teil dieses Wertesatzes angesehen, obwohl es rein betrachtet eher ein Ergebnis als einen Schweregrad widerspiegeln kann. In Anbetracht dessen wird die Einhaltung einer gut definierten, aber kürzeren Liste bevorzugt, so dass der Wertesatz \"leicht/moderat/schwer\" angeboten wird. Die Wahl eines anderen Textes wird durch die Aufnahme anderer Wertebereiche für dieses Datenelement im Template ermöglicht.",
+        "adl14_code": "at0021"
+    },
+    "at23": {
+        "text": "Leicht",
+        "description": "Die Intensität des Symptoms/Krankheitsanzeichens führt zu keiner Beeinträchtigung der normalen Aktivität.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Moderat",
+        "description": "Die Intensität des Symptoms/Krankheitsanzeichens führt zu einer Beeinträchtigung der normalen Aktivität.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Schwer",
+        "description": "Die Intensität des Symptoms/Krankheitsanzeichens verhindert eine normale Aktivität.",
+        "adl14_code": "at0025"
+    },
+    "id29": {
+        "text": "Episodendauer",
+        "description": "Die Dauer dieser Episode des Symptoms oder Anzeichens seit dem ersten Auftreten.",
+        "comment": "Wenn in Systemen \"Beginn der Episode\" und \"Zeitpunkt des Rückgangs\" verwendet werden, kann dieses Datenelement berechnet oder alternativ in diesem Szenario als redundant angesehen werden. Der Datentyp \"Text\" wird zur Darstellung prädefinierten Dauerintervalle wie „0–7 Tage, 1–2 Wochen, 2 Wochen oder mehr“ verwendet.",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "Anzahl vorangegangener Episoden",
+        "description": "Die Anzahl, wie oft das Symptom/Krankheitsanzeichen bereits aufgetreten ist.",
+        "adl14_code": "at0031"
+    },
+    "id38": {
+        "text": "Beschreibung der Episode",
+        "description": "Beschreibung des Verlaufs des Symptoms/Krankheitsanzeichens während dieser Episode.",
+        "comment": "Zum Beispiel: eine Beschreibung des unmittelbaren Auftretens des Symptoms, Aktivitäten, die das Symptom verschlimmert oder gelindert haben, ob es sich verbessert oder verschlechtert hat und wie es über Wochen zurückging.",
+        "adl14_code": "at0037"
+    },
+    "id57": {
+        "text": "Beschreibung",
+        "description": "Beschreibung des Einflusses des Faktors auf das Symptom/Krankheitsanzeichen.",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "Beschreibung vorangegangener Episoden",
+        "description": "Beschreibung einer oder aller früheren Episoden.",
+        "comment": "Zum Beispiel: Häufigkeit/Periodizität - pro Stunde, Tag, Woche, Monat, Jahr; und Regelmäßigkeit. Kann einen Vergleich zu dieser Episode beinhalten.",
+        "adl14_code": "at0057"
+    },
+    "id64": {
+        "text": "Assoziierte Symptome/Krankheitsanzeichen",
+        "description": "Strukturierte Details über alle assoziierten Symptome/Krankheitsanzeichen, die gleichzeitig auftreten.",
+        "comment": "In vernetzten klinischen Systemen ist es möglich, dass verbundene Symptome/Krankheitsanzeichen bereits in der elektronischen Gesundheitsakte (engl. Electronic Health Record - EHR) erfasst wurden. Die Systeme können es dem Arzt ermöglichen, auf relevante in Zusammenhang stehende Symptomen/Krankheitsanzeichen zu verweisen. In einem System oder einer Nachricht ohne eine Verlinkung zu bestehenden Daten oder bei einem neuen Patienten können zusätzliche Instanzen des Symptom-Archetyps hier aufgenommen werden, um damit verbundene Symptome/Krankheitsanzeichen darzustellen.",
+        "adl14_code": "at0063"
+    },
+    "id147": {
+        "text": "Vorangegangene Episoden",
+        "description": "Strukturierte Details des Symptoms/Befundes während einer früheren Episode.",
+        "comment": "In vernetzten klinischen Systemen ist es möglich, dass vorangegangene Episoden bereits in der elektronischen Gesundheitsakte (engl. Electronic Health Record - EHR) erfasst wurden. Die Systeme können es dem Arzt ermöglichen, auf relevante vorangegangene Episoden zu verweisen. In einem System oder einer Nachricht ohne eine Verlinkung zu bestehenden Daten oder bei einem neuen Patienten können zusätzliche Instanzen des Symptom-Archetyps aufgenommen werden, um frühere Episoden darzustellen. Es wird empfohlen, dass neue Instanzen des Symptom-Archetyps, die in diesen Slot eingefügt werden, eine oder mehrere vorangegangene Episoden dieser Symptom-Instanz darstellen.",
+        "adl14_code": "at0146"
+    },
+    "id148": {
+        "text": "Spezifische anatomische Lokalisation",
+        "description": "Spezifische anatomische Lokalisation des Symptoms/Krankheitsanzeichens.",
+        "comment": "Wenn die anatomische Lokalisation über vordefinierte Codes in den Symptomnamen aufgenommen wird, wird die Verwendung dieses Slots überflüssig. Wenn die anatomische Lokalisation mit dem Datenelement \"Anatomische Lokalisation\" erfasst wird, ist die Verwendung von CLUSTER-Archetypen in diesem Slot nicht erlaubt - erfassen Sie entweder die grobe \"Anatomische Lokalisation\" oder die \"Spezifische anatomische Lokalisation\", nicht beides.",
+        "adl14_code": "at0147"
+    },
+    "id152": {
+        "text": "Anatomische Lokalisation",
+        "description": "Anatomische Lokalisation des Symptoms/Anzeichens.",
+        "comment": "Das Auftreten dieses Datenelements wird auf 0...* gesetzt, um bei Bedarf mehrere Körperstellen im Template voneinander zu trennen. Dies ermöglicht die Darstellung klinischer Szenarien, in denen ein Symptom/Krankheitsanzeichen an mehreren Stellen erfasst werden muss oder in denen sowohl die ursprüngliche als auch die distale Stelle bei der Schmerzausbreitung identifiziert werden, aber alle anderen Attribute wie Wirkung und Dauer identisch sind. Wenn die Anforderungen an die Erfassung der Lokalisation zur Laufzeit durch die Anwendung festgelegt werden oder komplexere Modellierungen wie z.B. relative Positionen erforderlich sind, verwenden Sie CLUSTER.anatomical_location oder CLUSTER.relative_location innerhalb des Slots \"Spezifische anatomische Lokalisation\" in diesem Archetyp. \r\nWird die anatomische Lokalisation über vordefinierte Codes in den Symptomnamen aufgenommen, wird dieses Datenelement redundant. Wenn die anatomische Lokalisation mit dem Slot \"Spezifische anatomische Lokalisation\" erfasst wird, ist die Verwendung dieses Datenelements nicht erlaubt - erfassen Sie entweder die grobe \"Anatomische Lokalisation\" oder die \"Spezifische anatomische Lokalisation\", nicht beides.\r\n",
+        "adl14_code": "at0151"
+    },
+    "id153": {
+        "text": "Beginn der Episode",
+        "description": "Der Beginn der Episode dieses Symptoms/Krankheitsanzeichens.",
+        "comment": "Teil-Datumsangaben sind zulässig, gegebenenfalls kann aber auch das genaue Datum und die genaue Uhrzeit des Beginns erfasst werden. Wenn das Symptom/Krankheitsanzeichen zum ersten Mal auftritt oder ein Wiederauftreten vorliegt, wird dieses Datum verwendet, um den Beginn dieser Episode darzustellen. Wenn das Symptom/Krankheitsanzeichen andauernd ist, kann dieses Datenelement redundant sein, wenn es zuvor bereits erfasst wurde.",
+        "adl14_code": "at0152"
+    },
+    "id154": {
+        "text": "Spezifische Details",
+        "description": "Spezifische Datenelemente, die zusätzlich erforderlich sind, um eindeutige Attribute des identifizierten Symptoms/Krankheitsanzeichens zu erfassen.",
+        "comment": "Zum Beispiel: CTCAE Einteilung.",
+        "adl14_code": "at0153"
+    },
+    "id155": {
+        "text": "Detail zum Faktor",
+        "description": "Strukturiertes Detail über den Faktor, der mit dem identifizierten Symptom/Krankheitsanzeichen in Verbindung steht.",
+        "adl14_code": "at0154"
+    },
+    "id156": {
+        "text": "Auswirkungen",
+        "description": "Beschreibung der Auswirkung des Symptoms/Krankheitsanzeichens.",
+        "comment": "Die Bewertung der Auswirkung könnte die Schwere, Dauer und Häufigkeit des Symptoms sowie die Art der Auswirkungen berücksichtigen, einschließlich (aber nicht beschränkt auf) funktionelle, soziale und emotionale Auswirkungen. Das Auftreten dieses Datenelements wird auf 0...* gesetzt, damit bei Bedarf mehrere Arten von Auswirkungen in einem Template getrennt voneinander erfasst werden können. Beispiele für funktionelle Auswirkungen von Hörverlust können sein: \"Schwierigkeiten beim Hören in ruhiger Umgebung\"; \"Schwierigkeiten beim Hören von TV oder Radio\"; \"Schwierigkeiten beim Hören von Gruppengesprächen\"; und \"Schwierigkeiten beim Hören am Telefon\".",
+        "adl14_code": "at0155"
+    },
+    "at156": {
+        "text": "Keinen Einfluss",
+        "description": "Der Faktor hat keinen Einfluss auf das Symptom/Krankheitsanzeichen.",
+        "adl14_code": "at0156"
+    },
+    "at158": {
+        "text": "Verschlechterung",
+        "description": "Der Faktor erhöht den Schweregrad oder die Folgen des Symptoms/Krankheitsanzeichens.",
+        "adl14_code": "at0158"
+    },
+    "at159": {
+        "text": "Linderung",
+        "description": "Der Faktor verringert den Schweregrad oder den Einfluss des Symptoms/Krankheitsanzeichens, bringt es aber nicht vollständig zum Abklingen.",
+        "adl14_code": "at0159"
+    },
+    "id162": {
+        "text": "Zeitpunkt des Rückgangs",
+        "description": "Der Endzeitpunkt dieser Episode des Symptoms/Krankheitsanzeichens.",
+        "comment": "Wenn in Systemen \"Beginn der Episode\" und \"Dauer\" verwendet werden, kann dieses Datenelement berechnet oder alternativ als redundant betrachtet werden. Teil-Datumsangaben sind zulässig, gegebenenfalls kann aber auch das genaue Datum und die genaue Uhrzeit des Rückgangs erfasst werden.",
+        "adl14_code": "at0161"
+    },
+    "id164": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Angaben zu dem Symptom/Krankheitsanzeichen, die nicht in anderen Feldern erfasst wurden.",
+        "adl14_code": "at0163"
+    },
+    "id165": {
+        "text": "Zeitpunkt des Beginns",
+        "description": "Zeitpunkt des Beginns und der Entwicklung des Symptoms oder Anzeichens.",
+        "comment": "Es besteht die Möglichkeit die Art des Beginns mit einer Terminologie zu kodieren. Zum Beispiel: schleichend oder plötzlich.",
+        "adl14_code": "at0164"
+    },
+    "id166": {
+        "text": "Auslösender Faktor",
+        "description": "Details zu bestimmten Faktoren, die mit der Ausprägung des Symptoms oder Krankheitsanzeichens verbunden sind.",
+        "comment": "Zum Beispiel: Hinlegen führt zu Sodbrennen oder das Gehen bergauf führt zu Claudicatio.",
+        "adl14_code": "at0165"
+    },
+    "id171": {
+        "text": "Faktor",
+        "description": "Name des die Gesundheit betreffenden Ereignisses, Symptoms, Krankheitsanzeichens oder eines anderen Faktors.",
+        "comment": "Zum Beispiel: Beginn eines anderen Symptoms, hinlegen oder bergauf gehen.",
+        "adl14_code": "at0170"
+    },
+    "id172": {
+        "text": "Zeitintervall",
+        "description": "Das Zeitintervall zwischen dem Auftreten oder Einsetzen des Faktors und dem Einsetzen des Symptoms oder Krankheitsanzeichens.",
+        "adl14_code": "at0171"
+    },
+    "id176": {
+        "text": "Episode",
+        "description": "Kategorie dieser Episode für das identifizierte Symptom/Krankheitsanzeichen.",
+        "adl14_code": "at0175"
+    },
+    "at176": {
+        "text": "Neu",
+        "description": "Eine neue Episode des Symptoms/Krankheitsanzeichens - entweder das erste Auftreten oder ein Wiederauftreten, bei dem die vorherige Episode vollständig abgeklungen ist.",
+        "adl14_code": "at0176"
+    },
+    "at177": {
+        "text": "Unbestimmt",
+        "description": "Es ist nicht möglich zu bestimmen, ob dieses Auftreten des Symptoms/Krankheitsanzeichens neu oder andauernd ist.",
+        "adl14_code": "at0177"
+    },
+    "at178": {
+        "text": "Andauernd",
+        "description": "Das Symptom/Krankheitsanzeichen ist andauernd, im Grunde eine einzige, kontinuierliche Episode.",
+        "adl14_code": "at0178"
+    },
+    "id181": {
+        "text": "Progression",
+        "description": "Beschreibung der Entwicklung des Symptoms/Krankheitsanzeichens zum Zeitpunkt der Meldung.",
+        "comment": "Das Vorkommen dieses Datenelements wird auf 0..* gesetzt, um zu ermöglichen, dass mehrere Arten der Progression in einem Template auf Wunsch definiert werden können – zum Beispiel Schweregrad oder Häufigkeit. Der Datentyp Text wird als Option hinzugefügt, um andere Wertesätze als die im Archetyp enthaltenen zu unterstützen.",
+        "adl14_code": "at0180"
+    },
+    "at181": {
+        "text": "Verbesserung",
+        "description": "Der Schweregrad dieses Symptoms/Krankheitsanzeichens hat sich im Verlauf dieser Episode allgemein verbessert.",
+        "adl14_code": "at0181"
+    },
+    "at182": {
+        "text": "Unverändert",
+        "description": "Der Schweregrad dieses Symptoms/Krankheitsanzeichens blieb im Verlauf dieser Episode allgemein unverändert.",
+        "adl14_code": "at0182"
+    },
+    "at183": {
+        "text": "Verschlechterung",
+        "description": "Der Schweregrad des Symptoms/Krankheitsanzeichens hat sich im Verlauf dieser Episode allgemein verschlechtert.",
+        "adl14_code": "at0183"
+    },
+    "at184": {
+        "text": "Vollständiger Rückgang",
+        "description": "Der Schweregrad dieses Symptoms/Krankheitsanzeichens ist im Verlauf dieser Episode vollständig zurückgegangen.",
+        "adl14_code": "at0184"
+    },
+    "id186": {
+        "text": "Beschreibung",
+        "description": "Beschreibung des Einflusses des Faktors auf das identifizierte Symptom/Krankheitsanzeichen.",
+        "adl14_code": "at0185"
+    },
+    "id187": {
+        "text": "Auftreten",
+        "description": "Wie ist die Art des Auftretens des Symptoms/Krankheitsanzeichens?",
+        "adl14_code": "at0186"
+    },
+    "at187": {
+        "text": "Erstmaliges Auftreten",
+        "description": "Dies ist das erstmalige Auftreten des Symptoms/Krankheitsanzeichens.",
+        "adl14_code": "at0187"
+    },
+    "at188": {
+        "text": "Erneutes Auftreten",
+        "description": "Das Symptom/Krankheitsanzeichen ist in der Vergangenheit bereits aufgetreten.",
+        "adl14_code": "at0188"
+    },
+    "id190": {
+        "text": "Charakterisierung",
+        "description": "Wort oder kurzer Satz, mit dem die Art des Symptoms/Krankheitsanzeichens beschrieben wird.",
+        "comment": "Zum Beispiel: Schmerzen können als \"bohrend\", \"brennend\" oder \"wie ein Stromschlag\" beschrieben werden; Kopfschmerzen können \"pochend\" oder \"konstant\" sein. Wenn möglich soll eine Kodierung mit einer externen Terminologie bevorzugt werden.",
+        "adl14_code": "at0189"
+    },
+    "id191": {
+        "text": "Rückbildender Faktor",
+        "description": "Details zu bestimmten Faktoren, die mit der Rückbildung des Symptoms oder Krankheitsanzeichens verbunden sind.",
+        "comment": "Zum Beispiel: eine aufrechte Körperhaltung stoppt Sodbrennen oder Ruhepause bei Claudicatio.",
+        "adl14_code": "at0190"
+    },
+    "id194": {
+        "text": "Faktor",
+        "description": "Name des die Gesundheit betreffenden Ereignisses, Symptoms, Krankheitsanzeichens oder eines anderen Faktors.",
+        "comment": "Zum Beispiel: aufrechte Körperhaltung oder ruhen.",
+        "adl14_code": "at0193"
+    },
+    "id195": {
+        "text": "Detail zum Faktor",
+        "description": "Strukturiertes Detail über den Faktor, der mit dem identifizierten Symptom/Krankheitsanzeichen in Verbindung steht.",
+        "adl14_code": "at0194"
+    },
+    "id196": {
+        "text": "Zeitintervall",
+        "description": "Das Zeitintervall zwischen dem Auftreten oder Einsetzen des Faktors und des Rückgangs des Symptoms oder Krankheitsanzeichens.",
+        "adl14_code": "at0195"
+    },
+    "id197": {
+        "text": "Beschreibung",
+        "description": "Beschreibung des Einflusses des Faktors auf das identifizierte Symptom/Krankheitsanzeichen.",
+        "adl14_code": "at0196"
+    },
+    "id198": {
+        "text": "Detail zum Faktor",
+        "description": "Strukturiertes Detail über den Faktor, der mit dem identifizierten Symptom/Krankheitsanzeichen in Verbindung steht.",
+        "adl14_code": "at0197"
+    },
+    "id199": {
+        "text": "Schwere-Ratingskala",
+        "description": "Numerische Bewertungsskala, die den Gesamtschweregrad des Symptoms oder Anzeichens darstellt.",
+        "comment": "Die Schwere der Symptome kann von der Person bewertet werden, indem sie beispielsweise eine Punktzahl von 0 (d. h. kein Symptom vorhanden) bis 10 (d. h. das Symptom ist so schwerwiegend, wie die Person es sich vorstellen kann) aufzeichnet.",
+        "adl14_code": "at0198"
+    },
+    "id201": {
+        "text": "Tiefpunkt",
+        "description": "Datum/Uhrzeit, als ein monophasisches, fortschreitendes Symptom oder Zeichen seine maximale Intensität oder funktionelle Auswirkung erreichte.",
+        "comment": "Zum Beispiel: das Datum, an dem die neurologischen Symptome bei der Guillain-Barré-Krankheit am schlimmsten waren.",
+        "adl14_code": "at0200"
+    },
+    "ac9000": {
+        "text": "Episode (synthesised)",
+        "description": "Kategorie dieser Episode für das identifizierte Symptom/Krankheitsanzeichen. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Auftreten (synthesised)",
+        "description": "Wie ist die Art des Auftretens des Symptoms/Krankheitsanzeichens? (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Schweregrad (synthesised)",
+        "description": "Kategorie, die den allgemeinen Schweregrad des Symptoms/Krankheitsanzeichens beschreibt. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Progression (synthesised)",
+        "description": "Beschreibung der Entwicklung des Symptoms/Krankheitsanzeichens zum Zeitpunkt der Meldung. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Einfluss (synthesised)",
+        "description": "Wahrgenommene Auswirkung des Faktors auf das Symptom/Krankheitsanzeichen. (synthesised)",
+        "adl14_code": "ac9004"
+    }
+}

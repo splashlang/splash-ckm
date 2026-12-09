@@ -1,0 +1,84 @@
+{
+    "id1": {
+        "text": "Elektronisk kommunikasjon",
+        "description": "Detaljer om en spesifikk type elektronisk kommunikasjon.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Type",
+        "description": "Typen eller formen for elektronisk kommunikasjon.",
+        "comment": "Verdisettet for \"Kodet tekst\" støtter registrering av de vanligste elektroniske kommunikasjonsformene i helsetjenesten. Ved behov for andre alternativer kan datatypen \"Fri eller kodet tekst\" benyttes for å registrere andre former for elektronisk kommunikasjon, som sosiale medier eller videokonferanser, når man bygger et templat.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Verdi",
+        "description": "Den unike kombinasjonen av alfanumeriske tegn for å representere \"Type\".",
+        "comment": "For eksempel: landskode + mobilnummer eller e-postadresse.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Bruksområde",
+        "description": "Formålet med den spesifikke typen elektronisk kommunikasjon.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om elektronisk kommunikasjon som ikke er registrert i andre felt.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Mobiltelefon",
+        "description": "For SMS eller lydsamtaler.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Telefon (ikke mobiltelefon)",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "E-post",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Personsøker",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Faks",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Arbeid",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Privat",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Både arbeid og privat",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere detaljer om den elektroniske kommunikasjonen.",
+        "adl14_code": "at0013"
+    },
+    "ac9000": {
+        "text": "Type (synthesised)",
+        "description": "Typen eller formen for elektronisk kommunikasjon. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Bruksområde (synthesised)",
+        "description": "Formålet med den spesifikke typen elektronisk kommunikasjon. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

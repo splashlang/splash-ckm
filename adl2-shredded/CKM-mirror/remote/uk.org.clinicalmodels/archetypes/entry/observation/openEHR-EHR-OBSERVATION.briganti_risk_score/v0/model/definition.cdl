@@ -1,0 +1,158 @@
+	OBSERVATION[id1] matches {
+		data matches {
+			HISTORY[id2] matches {
+				events cardinality matches {1..*; unordered} matches {
+					POINT_EVENT[id3] occurrences matches {0..1} matches {
+						data matches {
+							ITEM_TREE[id4] matches {
+								items cardinality matches {0..*; unordered} matches {
+									ELEMENT[id5] occurrences matches {0..1} matches {
+										value matches {
+											DV_DURATION[id9001] matches {
+												value matches {PY/|P0Y..P150Y|}
+											}
+										}
+									}
+									ELEMENT[id6] occurrences matches {0..1} matches {
+										value matches {
+											DV_QUANTITY[id9002] matches {
+												property matches {[at9000]}
+												magnitude matches {|0.1..100.0|}
+												units matches {"nanogm/ml"}
+												precision matches {1}
+											}
+										}
+									}
+									allow_archetype CLUSTER[id36] matches {
+										include
+											archetype_id/value matches {/.*/}
+									}
+									allow_archetype CLUSTER[id20] matches {
+										include
+											archetype_id/value matches {/openEHR-EHR-CLUSTER\.tnm_staging_7th-prostate(-[a-zA-Z0-9_]+)*\.v1\..*/}
+									}
+									ELEMENT[id21] occurrences matches {0..1} matches {
+										value matches {
+											DV_COUNT[id9003] matches {
+												magnitude matches {|0..20|}
+											}
+										}
+									}
+									ELEMENT[id22] occurrences matches {0..1} matches {
+										value matches {
+											DV_COUNT[id9004] matches {
+												magnitude matches {|0..20|}
+											}
+										}
+									}
+									ELEMENT[id23] occurrences matches {0..1} matches {
+										value matches {
+											DV_PROPORTION[id9005] matches {
+												numerator matches {|0.0..100.0|}
+												is_integral matches {false}
+												type matches {2}
+											}
+										}
+									}
+									ELEMENT[id24] occurrences matches {0..1} matches {
+										value matches {
+											DV_PROPORTION[id9006] matches {
+												numerator matches {|0.0..100.0|}
+												is_integral matches {false}
+												type matches {2}
+											}
+										}
+									}
+									ELEMENT[id25] occurrences matches {0..1} matches {
+										value matches {
+											DV_PROPORTION[id9007] matches {
+												numerator matches {|0.0..100.0|}
+												is_integral matches {false}
+												type matches {2}
+											}
+										}
+									}
+									ELEMENT[id26] occurrences matches {0..1} matches {
+										value matches {
+											DV_PROPORTION[id9008] matches {
+												numerator matches {|0.0..100.0|}
+												is_integral matches {false}
+												type matches {2}
+											}
+										}
+									}
+									ELEMENT[id27] occurrences matches {0..1} matches {
+										value matches {
+											DV_PROPORTION[id9009] matches {
+												numerator matches {|0.0..100.0|}
+												is_integral matches {false}
+												type matches {2}
+											}
+										}
+									}
+									ELEMENT[id28] occurrences matches {0..1} matches {
+										value matches {
+											DV_PROPORTION[id9010] matches {
+												numerator matches {|0.0..100.0|}
+												is_integral matches {false}
+												type matches {2}
+											}
+										}
+									}
+									ELEMENT[id29] occurrences matches {0..1} matches {
+										value matches {
+											DV_PROPORTION[id9011] matches {
+												numerator matches {|0.0..100.0|}
+												is_integral matches {false}
+												type matches {2}
+											}
+										}
+									}
+									ELEMENT[id30] occurrences matches {0..1} matches {
+										value matches {
+											DV_PROPORTION[id9012] matches {
+												numerator matches {|0.0..100.0|}
+												is_integral matches {false}
+												type matches {2}
+											}
+										}
+									}
+									ELEMENT[id31] occurrences matches {0..1} matches {
+										value matches {
+											DV_PROPORTION[id9013] matches {
+												numerator matches {|0.0..100.0|}
+												is_integral matches {false}
+												type matches {2}
+											}
+										}
+									}
+								}
+							}
+						}
+						state matches {
+							ITEM_TREE[id32] matches {
+								items cardinality matches {0..*; unordered} matches {
+									ELEMENT[id33] matches {
+										value matches {
+											DV_TEXT[id9014] 
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id34] matches {
+				items cardinality matches {0..*; unordered} matches {
+					allow_archetype CLUSTER[id35] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+

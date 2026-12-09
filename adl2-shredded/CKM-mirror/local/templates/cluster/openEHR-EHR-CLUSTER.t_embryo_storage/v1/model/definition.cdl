@@ -1,0 +1,14 @@
+	CLUSTER[id1.1] matches {
+		items matches {
+			ELEMENT[id14] occurrences matches {0} 
+			ELEMENT[id27] occurrences matches {0} 
+			ELEMENT[id36] occurrences matches {0} 
+			use_archetype CLUSTER[id30.1, openEHR-EHR-CLUSTER.t_embryo_storage-specimen_container.v1] occurrences matches {0..1} 
+			allow_archetype CLUSTER[id30] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.specimen(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.specimen_container(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.specimen_container\.v1\..*/}
+			}
+		}
+		/items[id6]/value[id9000]/value matches {"Nitrous tank"}
+	}
+

@@ -1,0 +1,70 @@
+{
+    "id1": {
+        "text": "Sommaire financier",
+        "description": "Informations sommaires sur la situation financière d'un individu.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Description",
+        "description": "Description narrative de la situation financière de l'individu.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Niveau de sécurité financière",
+        "description": "Catégorie décrivant la perception de l'individu quant à l'adéquation de ses revenus pour couvrir ses dépenses.",
+        "comment": "Cet élément de données est destiné à dépister les situations de stress financier qui peuvent avoir un impact sur la santé de l'individu.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Stable",
+        "description": "La personne a un sentiment de certitude et de tranquillité d'esprit quant à sa situation financière - ses revenus sont stables et/ou suffisants pour couvrir ses dépenses.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "En péril",
+        "description": "La personne a un sentiment d'incertitude quant à sa situation financière - ses revenus peuvent varier et/ou parfois ne pas être suffisants pour couvrir ses dépenses.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Instable",
+        "description": "L'individu est inquiet et préoccupé par ses difficultés financières - ses revenus ne sont pas stables et/ou ne suffisent pas à couvrir ses dépenses.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Principale source de revenus",
+        "description": "La principale source de revenus de l'individu.",
+        "comment": "Par exemple : Emploi rémunéré ; aide à la famille ; prêt étudiant ; et pension. Il est souhaitable, dans la mesure du possible, de coder avec une terminologie.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Fiche financière",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Commentaire",
+        "description": "Informations supplémentaires sur le résumé financier qui n'ont pas été saisies dans d'autres champs.",
+        "adl14_code": "at0009"
+    },
+    "id12": {
+        "text": "Dernière mise à jour",
+        "description": "Date de la dernière mise à jour du présent résumé financier.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Extension",
+        "description": "Informations supplémentaires nécessaires pour étendre le modèle au contenu local ou pour l'aligner sur d'autres modèles de référence ou formalismes.",
+        "comment": "Par exemple : exigences locales en matière d'information ou métadonnées supplémentaires pour s'aligner sur FHIR.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Description de la sécurité financière",
+        "description": "Description narrative de la situation de l'individu en matière de sécurité financière.",
+        "adl14_code": "at0013"
+    },
+    "ac9000": {
+        "text": "Niveau de sécurité financière (synthesised)",
+        "description": "Catégorie décrivant la perception de l'individu quant à l'adéquation de ses revenus pour couvrir ses dépenses. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "id1": {
+        "text": "Self-reported data",
+        "description": "Generic container for information provided by an individual.",
+        "adl14_code": "at0000"
+    },
+    "id5": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Device",
+        "description": "To capture the device used to report data.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Information Source",
+        "description": "About one or more source types for the information contained in the report.",
+        "comment": "This data element may be used when the Information source is different to the author or composer. For example: 'parent'; or 'carer'.",
+        "adl14_code": "at0006"
+    },
+    "at9000": {
+        "text": "event",
+        "description": "event",
+        "adl14_code": "at9000"
+    }
+}

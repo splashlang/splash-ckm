@@ -1,0 +1,112 @@
+{
+    "id1": {
+        "text": "Body surface area",
+        "description": "The measured or calculated surface area of a human body.",
+        "comment": "May also be referred to as BSA.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Body Surface Area",
+        "description": "The measured or calculated surface area of a human body.",
+        "comment": "For example: '1.81 m2'",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Formula",
+        "description": "Formula used to calculate the BSA.",
+        "comment": "For example: Mosteller, DuBois and DuBois, Haycock and Boyd.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Device",
+        "description": "The device used to measure or estimate the body surface area.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Method",
+        "description": "The method by which the body surface area was entered into the clinical system.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "System entry",
+        "description": "The Area was entered automatically by the clinical system and without manual intervention of the clinician.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Manual entry",
+        "description": "The Area was entered manually by the clinician.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Dubois and Dubois",
+        "description": "The Dubois and Dubois formula was used to calculate the body surface area.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Mosteller",
+        "description": "The Mosteller formula was used to calculate the body surface area.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Haycock",
+        "description": "The Haycock formula was used to calculate the body surface area.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Gehan and George",
+        "description": "The Gehan and George formula was used to calculate the body surface area.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Boyd",
+        "description": "The Boyd formula was used to calculate the body surface area.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Fujimoto",
+        "description": "The Fujimoto formula was used to calculate the body surface area.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Takihara",
+        "description": "The Takihara formula was used to calculate the body surface area.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Comment",
+        "description": "Additional narrative about the measurement, not captured in other fields.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Confounding factors",
+        "description": "Record of any issues or factors that may impact on the measurement or calculation of body surface area.",
+        "comment": "For example: noting limb amputation; or skin diseases.",
+        "adl14_code": "at0021"
+    },
+    "at9000": {
+        "text": "Area",
+        "description": "Area",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Method (synthesised)",
+        "description": "The method by which the body surface area was entered into the clinical system. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Formula (synthesised)",
+        "description": "Formula used to calculate the BSA. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

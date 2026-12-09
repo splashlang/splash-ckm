@@ -1,0 +1,233 @@
+{
+    "id1": {
+        "text": "SCORAD index",
+        "description": "Clinical assessment tool used to assess the extent and severity of eczema (SCORing Atopic Dermatitis).",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Affected area total (A)",
+        "description": "The estimated total of affected area on the body.",
+        "comment": "Usually calculated using the 'rule of 9'. ",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Intensity - erythema",
+        "description": "The level of intensity of a erythema or redness.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "None",
+        "description": "Erythema is absent.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Mild",
+        "description": "Erythema is mild.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Moderate",
+        "description": "Erythema is moderate.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Severe",
+        "description": "Erythema is severe.",
+        "adl14_code": "at0009"
+    },
+    "id40": {
+        "text": "SCORAD index",
+        "description": "The calculated index score.",
+        "comment": "Based on a formula A/5 = 7B/2 +C.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Total intensity grade",
+        "description": "The total score expressed as a set of grades.",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Mild",
+        "description": "The overall score is less than 25.",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Moderate",
+        "description": "The score is between 25 and 50.",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "Severe",
+        "description": "The toal score is over 50.",
+        "adl14_code": "at0043"
+    },
+    "id11": {
+        "text": "Intensity - oedema/papulation",
+        "description": "The level of intensity of a oedema or papulation.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "None",
+        "description": "Oedema or papulation is absent.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Mild",
+        "description": "Oedema or papulation is mild.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Moderate",
+        "description": "Oedema or papulation is moderate.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Severe",
+        "description": "Oedema or papulation is severe.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Intensity - lichenification",
+        "description": "The level of intensity of a lichenification or thickening of the skin.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "None",
+        "description": "Lichenification is absent.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Mild",
+        "description": "Lichenification is mild.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Moderate",
+        "description": "Lichenification is moderate.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Severe",
+        "description": "Lichenification is severe.",
+        "adl14_code": "at0019"
+    },
+    "id31": {
+        "text": "Intensity - dryness",
+        "description": "The level of intensity of dryness of unaffected skin.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "None",
+        "description": "Dryness is absent.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Mild",
+        "description": "Dryness is mild.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Moderate",
+        "description": "Dryness is moderate.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Severe",
+        "description": "Dryness is severe.",
+        "adl14_code": "at0034"
+    },
+    "id21": {
+        "text": "Intensity - excoriation",
+        "description": "The level of intensity of a excoriation or scratching.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "None",
+        "description": "Excoriation is absent.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Mild",
+        "description": "Excoriation is mild.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Moderate",
+        "description": "Excoriation is moderate.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Severe",
+        "description": "Excoriation is severe.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Intensity - oozing/crusts",
+        "description": "The level of intensity of a oozing or crusting.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "None",
+        "description": "Oozing or crusting is absent.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Mild",
+        "description": "Oozing or crusting is mild.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Moderate",
+        "description": "Oozing or crusting is moderate.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Severe",
+        "description": "Oozing or crusting is severe.",
+        "adl14_code": "at0029"
+    },
+    "id36": {
+        "text": "Intensity total (B)",
+        "description": "The total score for the 6 intensity-related values.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Subjective - daily pruritis",
+        "description": "Subjective assessment of the amount of itchiness experienced.",
+        "comment": "Usually represented on a visual analogue scale.",
+        "adl14_code": "at0036"
+    },
+    "id39": {
+        "text": "Subjective total (C)",
+        "description": "Total of the subjective scores.",
+        "adl14_code": "at0038"
+    },
+    "id38": {
+        "text": "Subjective - sleeplessness",
+        "description": "Subjective assessment of the amount of sleeplessness experienced.",
+        "comment": "Usually represented on a visual analogue scale.",
+        "adl14_code": "at0037"
+    },
+    "id45": {
+        "text": "Objective SCORAD index",
+        "description": "The calculated index score based on the affected area total and intensity only.",
+        "comment": "Based on a formula A/5 + 7B/2.",
+        "adl14_code": "at0044"
+    },
+    "id47": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0046"
+    },
+    "ac9000": {
+        "text": "Total intensity grade (synthesised)",
+        "description": "The total score expressed as a set of grades. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "id1": {
+        "text": "Genomisk deletionsvariant",
+        "description": "En genetisk sekvensförändring hos människa där en eller flera nukleotider saknas jämfört med en genomisk referenssekvens.",
+        "comment": "Exempelvis ändras ”AGAAtCACA” till ”AGAA_CACA”.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Startposition",
+        "description": "Positionen för den borttagna nukleotiden eller den första nukleotiden i det borttagna området.",
+        "comment": "Exempelvis om referenssekvensen ”AGAatcACA” ändras till ”AGA___ACA” är startpositionen 4.",
+        "adl14_code": "at0001"
+    },
+    "id6": {
+        "text": "Slutposition",
+        "description": "Positionen för den sista nukleotiden i det borttagna området.",
+        "comment": "Exempelvis om referenssekvensen ”AGAatcACA” ändras till ”AGA___ACA” är slutpositionen 6.",
+        "adl14_code": "at0005"
+    },
+    "id9": {
+        "text": "Borttagen sekvens",
+        "description": "Den borttagna nukleotiden eller sekvensen.",
+        "comment": "Exempelvis om referenssekvensen ”AGAatcACA” ändras till ”AGA___ACA” är den borttagna sekvensen ”ATC”.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Referenssekvens",
+        "description": "Sekvensfilen som används som referens för att beskriva varianten.",
+        "adl14_code": "at0009"
+    }
+}

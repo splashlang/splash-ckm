@@ -1,0 +1,93 @@
+{
+    "id1": {
+        "text": "POEM score",
+        "description": "POEM (Patient-Oriented Eczema Measure).",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Any event.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Symptom score",
+        "description": "The symptom score.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Frequency",
+        "description": "Frequency of the symptom.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "0 days",
+        "description": "The symptom was not experienced in the past week.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "1-2 days",
+        "description": "The symptom was experienced on 1 or 2 days of the last week.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "3-4 days",
+        "description": "The symptom was experienced on 3 or 4 days of the last week.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "5-6 days",
+        "description": "The symptom was experienced on 5 or 6 days of the last week.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Every day",
+        "description": "The symptom was experienced every day of the past week.",
+        "adl14_code": "at0010"
+    },
+    "id14": {
+        "text": "Symptom name",
+        "description": "Symptom experienced by the patient in the past week.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Itch",
+        "description": "The patient experienced itch.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Sleep loss",
+        "description": "The patient experienced sleep loss.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Weeping",
+        "description": "The patient experienced weeping skin.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Cracking",
+        "description": "The patient experienced cracking of skin.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Flaking",
+        "description": "The patient experienced flaking skin.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Dry or rough skin",
+        "description": "The patient experienced dry or rough skin.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Total Poem score",
+        "description": "The total Poem score.",
+        "comment": "The score is the sum of the frequencies with which all of the symptoms are experienced in the past week.",
+        "adl14_code": "at0020"
+    },
+    "ac9000": {
+        "text": "Symptom name (synthesised)",
+        "description": "Symptom experienced by the patient in the past week. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

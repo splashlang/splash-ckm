@@ -1,0 +1,48 @@
+{
+    "id1": {
+        "text": "Distribution",
+        "description": "Details of the target of communication distribution, whether to identified individual parties or as a category.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Communication mode",
+        "description": "The communications mode by which the distribution is to be made.",
+        "comment": "e.g. fax, email.",
+        "adl14_code": "at0003"
+    },
+    "id7": {
+        "text": "Date sent",
+        "description": "Date that the distribution was sent.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Recipient details",
+        "description": "An individual person or organisation to whom the distribution applies.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Group category",
+        "description": "A named category of group e.g. Social work, patient representatives to whom the distribution applies.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Recipient identifier",
+        "description": "Unique identifier for an individual recipient.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Individual recipient",
+        "description": "Distribution details for an individual recipient.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Urgent",
+        "description": "If true the notification should be distributed made as a matter of urgency.",
+        "adl14_code": "at0012"
+    },
+    "id9005": {
+        "text": "Individual recipient (synthesised)",
+        "description": "Distribution details for an individual recipient. (synthesised)",
+        "adl14_code": "at9005"
+    }
+}

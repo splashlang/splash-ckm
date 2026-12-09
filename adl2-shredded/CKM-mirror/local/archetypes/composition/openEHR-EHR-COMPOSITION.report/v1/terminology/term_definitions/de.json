@@ -1,0 +1,35 @@
+{
+    "id1": {
+        "text": "Bericht",
+        "description": "Ein Dokument zur Übermittlung von Informationen an andere, meist als Antwort auf eine Anfrage.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Bericht ID",
+        "description": "Identifizierungsmerkmal des Berichts.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Status",
+        "description": "Der Status des gesamten Berichts. Hinweis: Dies ist nicht der Status einer Berichtskomponente.",
+        "comment": "*Multiple instances are allowed to represent different aspects or categories of status. (en)",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Erweiterung",
+        "description": "*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)",
+        "comment": "*For example: local information requirements; or additional metadata to align with FHIR. (en)",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "*Comment (en)",
+        "description": "*A narrative statement concerning the diagnostic report as a whole. (en)",
+        "comment": "*For example: justification for a change or cancellation, recommended time frame for action, or a recommendation to repeat the investigation. (en)",
+        "adl14_code": "at0007"
+    },
+    "at9000": {
+        "text": "* event (en)",
+        "description": "* event (en)",
+        "adl14_code": "at9000"
+    }
+}

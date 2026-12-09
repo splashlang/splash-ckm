@@ -1,0 +1,338 @@
+{
+    "id1": {
+        "text": "Zusammenfassung Rauchverhalten",
+        "description": "Zusammenfassende oder persistente Informationen über die Tabakrauchgewohnheiten einer Person.",
+        "adl14_code": "at0000"
+    },
+    "at3": {
+        "text": "Derzeitiger Raucher",
+        "description": "Die Person ist derzeitiger Tabakraucher.",
+        "adl14_code": "at0003"
+    },
+    "at5": {
+        "text": "Ehemaliger Raucher",
+        "description": "Die Person hat früher Tabak geraucht, raucht derzeitig aber keinen Tabak.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Niemals geraucht",
+        "description": "Die Person hat niemals Tabak geraucht.",
+        "adl14_code": "at0006"
+    },
+    "id14": {
+        "text": "Startdatum der Episode",
+        "description": "Datum, an dem die Episode begann.",
+        "comment": "Kann ein Teildatum sein, z.B. nur ein Jahr.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Zeitpunkt des Aufhörens",
+        "description": "Datum, an dem die Person zuletzt die angegebene Tabakart geraucht hat.",
+        "comment": "Kann ein Teildatum sein, z.B. nur ein Jahr. Die Definitionen für ein \"Zeitpunkt des Aufhörens\" sind sehr unterschiedlich und können über das Datenelement \"Definition Zeitpunkts des Aufhörens\" im Abschnitt \"Protokoll\" dieses Archetyps definiert werden. Dieses Datum ist identisch mit dem \"Enddatum der Episode\" der letzten Episode. Dieses Datum könnte von der Entscheidungshilfe genutzt werden, um festzustellen, ob die Person, zum Beispiel in den ersten 12 Monaten nach der Kündigung, einem Rückfallrisiko ausgesetzt ist.\r\n\r\n",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Beginn regelmäßigen Rauchens",
+        "description": "Das Datum oder Teildatum, an dem die Person zuerst angefangen hat häufig oder regelmäßig, aber gewöhnlich nicht täglich, eine beliebige Tabakart zu rauchen.",
+        "comment": "Kann ein Teildatum sein, z.B. nur ein Jahr. Dieses Datum könnte z.B. bedeuten, wann die Person jeden Freitagabend oder auf Partys mit dem Rauchen begonnen hat.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Zeitpunkt des Aufhörens gesamt",
+        "description": "Das Datum, an dem die Person zuletzt aufgehört hat, Tabak jeglicher Art zu konsumieren.",
+        "comment": "Kann ein Teildatum sein, z.B. nur ein Jahr. Dieses Datum könnte von Entscheidungshilfen genutzt werden, um festzustellen, ob die Person, zum Beispiel in den ersten 12 Monaten nach dem Aufhören, einem Rückfallrisiko ausgesetzt ist.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Packungsjahre",
+        "description": "Schätzung der kumulierten Menge an Tabak der angegebenen Art, die geraucht wurde.",
+        "comment": "Wird häufig bei der Beurteilung des Zigarettenkonsums verwendet. Sie errechnet sich aus der Zahl der täglich gerauchten Zigarettenpackungen multipliziert mit der Anzahl der Raucherjahre. Ein Packungsjahr entspricht 365 Packungen Zigaretten. Details zur Berechnung der Packungsjahre für andere Tabakarten finden Sie unter http://smokingpackyears.com. Die Definition einer Packung kann im Protokoll dieses Archetyps mit dem Datenelement \"Definition Packung\" beschrieben werden.\r\n",
+        "adl14_code": "at0017"
+    },
+    "id20": {
+        "text": "Zusätzliche Anmerkungen",
+        "description": "Zusätzliche Anmerkungen über das Rauchen von Tabak, die in anderen Bereichen nicht erfasst wurden.",
+        "comment": "Zum Beispiel: Raucherentwöhnung oder reduzierte Menge bei Schwangerschaft.",
+        "adl14_code": "at0019"
+    },
+    "id23": {
+        "text": "Zuletzt aktualisiert",
+        "description": "Das Datum, an dem diese Zusammenfassung des Rauchverhaltens zuletzt aktualisiert wurde.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Typische Verwendung (Einheiten)",
+        "description": "Geschätzte Anzahl der Einheiten der angegebenen Tabakart die geraucht wurden.",
+        "comment": "Zum Beispiel: Die Anzahl der Zigaretten oder Pfeifen pro Tag oder pro Woche. Dieses Datenelement ist redundant, wenn ein Wert für \"Typische Verwendung (Gewicht)\" erfasst wird.",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Anzahl Versuche mit dem Rauchen aufzuhören",
+        "description": "Gesamtzahl der Versuche innerhalb der Episode mit dem Rauchen der angegebenen Tabakart aufzuhören.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Details der Episode",
+        "description": "Zusätzliche Details über diese Episode des Tabakrauchens.",
+        "adl14_code": "at0026"
+    },
+    "id30": {
+        "text": "Pro Art",
+        "description": "Details über das Rauchen einer bestimmten Art von Tabak.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Rauchmuster",
+        "description": "Das typische Rauchmuster für die spezielle Tabakart.",
+        "adl14_code": "at0030"
+    },
+    "id44": {
+        "text": "Allgemeine Beschreibung",
+        "description": "Zusammenfassung über das allgemeine Tabakrauchverhalten der Person und die Vorgeschichte.",
+        "comment": "Verwenden Sie dieses Datenelement um das Tabakrauchverhalten einer Person zu beschreiben, fwenn die erhobenen strukturierten Daten dies nicht angemessen widerspiegeln. Nutzen Sie dieses Datenelement ebenfalls, um unstrukturierte Tabakrauchinformationen aus bestehenden oder älteren klinischen Systemen in ein Archetypenformat zu integrieren.",
+        "adl14_code": "at0043"
+    },
+    "id53": {
+        "text": "Status",
+        "description": "Aussage über das aktuelle Rauchverhalten für die angegebene Tabakart.",
+        "adl14_code": "at0052"
+    },
+    "id54": {
+        "text": "Beschreibung",
+        "description": "Zusammenfassung des Rauchverhaltens für die angegebene Tabakart.",
+        "adl14_code": "at0053"
+    },
+    "at54": {
+        "text": "Zigaretten",
+        "description": "Auch bekannt als industrielle Zigaretten, \"fabrikmäßig hergestellte\" Zigaretten oder \"maßgeschneiderte\" Zigaretten. Verarbeiteter Tabak, ummantelt mit Papier oder Stoff, der keinen Tabak enthält und zu einer Zigarettenform gerollt wird.",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Handgedrehte Zigaretten",
+        "description": "Auch \"rollies\" genannt. Loser Tabak, der mittels Zigarettenpapier per Hand zu einer Zigarette gedreht wird.",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Zigarren",
+        "description": "Auch als \"große Zigarre\" bekannt. Gerollter Tabak, umhüllt von einem Tabakblatt oder einer Substanz, die Tabak enthält.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Pfeife",
+        "description": "Loser Tabak der in eine Pfeife gedrückt wird.",
+        "adl14_code": "at0057"
+    },
+    "at59": {
+        "text": "Ehemaliger Raucher",
+        "description": "Die Person hat früher die angegebene Tabakart geraucht, ist jedoch derzeit kein Raucher.",
+        "adl14_code": "at0059"
+    },
+    "at61": {
+        "text": "Derzeitiger Raucher",
+        "description": "Die Person ist derzeitiger Raucher der angegebenen Tabakart.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Wasserpfeife",
+        "description": "Auch als \"Hookah\", \"Shisha\", \"Narguileh\" und \"Hubble-Bubble\" bekannt. Der oft aromatisierte Tabak wird verbrannt, dann durch ein Wasserbecken gekühlt und durch einen Schlauch und ein Mundstück eingeatmet.",
+        "adl14_code": "at0062"
+    },
+    "id65": {
+        "text": "Pro Episode",
+        "description": "Angaben zu einem bestimmten Zeitraum des Rauchens der angegebenen Tabakart.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Typische Verwendung (Gewicht)",
+        "description": "Geschätztes Gewicht des losen Tabaks, der geraucht wurde.",
+        "comment": "Dieses Datenelement wird typischerweise für Pfeifen und handgerollte Zigaretten verwendet und ist redundant, wenn ein Wert für \"Typische Verwendung (Einheiten)\" erfasst wird.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Zigarillos",
+        "description": "Auch als \"kleine Zigarren\" bekannt. Kurze und schmale Zigarre.",
+        "adl14_code": "at0066"
+    },
+    "id70": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Anmerkungen über das Tabakrauchen, die nicht in anderen Bereichen erfasst wurden.",
+        "adl14_code": "at0069"
+    },
+    "id72": {
+        "text": "Definition Zeitpunkts des Aufhörens",
+        "description": "Die angewendete Definition für das Datenelement \"Zeitpunkt des Aufhörens\" das in diesem Archetyp verwendet wird.",
+        "adl14_code": "at0071"
+    },
+    "id73": {
+        "text": "Defintion Packung",
+        "description": "Die Definition der Packungsgröße, die als Teil der Algorithmus für die Berechnung der verwendeten Datenelemente \"Packungsjahre\" verwendet wird.",
+        "comment": "Die Definition muss ggf. pro Art angegeben werden. Beispielsweise kann die Anzahl der für Zigaretten verwendeten Einheiten in einer Packung anders sein als bei Zigarren; die Masse des losen Tabaks in einer Packung für handgerollte Zigaretten anders als bei Pfeifentabak.",
+        "adl14_code": "at0072"
+    },
+    "id74": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen oder CIMI-Modelle.",
+        "adl14_code": "at0073"
+    },
+    "id75": {
+        "text": "Packungsjahre gesamt",
+        "description": "Schätzung der kumulierten Menge für alle Arten von Rauchtabak.",
+        "comment": "Die Definition einer Packung kann im Protokoll dieses Archetyps mit dem Datenelement \"Definition Packung\" aufgezeichnet werden.",
+        "adl14_code": "at0074"
+    },
+    "id76": {
+        "text": "Defintion \"Derzeitiger Raucher\"",
+        "description": "Die angewendete Definition für den Wert \"Derzeitiger Raucher\" in jedem der in diesem Archetyp verwendeten \"Status\"-Elemente.",
+        "comment": "Die Definition muss ggf. pro Art angegeben werden. Die aktuellen Raucherdefinitionen variieren in den verschiedenen Ländern. Zum Beispiel: Das \"Center for Disease Control\" in den USA bezieht sich auf das Rauchen innerhalb des letzten Monats und das \"Ministry of Health\" in Neuseeland bezieht sich auf 28 Tage.",
+        "adl14_code": "at0075"
+    },
+    "id77": {
+        "text": "Definiton \"Ehemaliger Raucher\"",
+        "description": "Die angewandte Definition für den Wert \"Ehemaliger Raucher\" in jedem der in diesem Archetyp verwendeten \"Status\"-Elemente.",
+        "comment": "Die Definition muss ggf. pro Art angegeben werden. Ehemalige Raucherdefinitionen variieren in verschiedenen Ländern. Zum Beispiel: Das \"Ministry of Health\" in Neuseeland bezieht sich darauf nicht während der letzten 28 Tage geraucht zu haben.",
+        "adl14_code": "at0076"
+    },
+    "id78": {
+        "text": "Details zur Art",
+        "description": "Zusätzliche Angaben über die angegebene Art des Rauchens.",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "Bidis",
+        "description": "Auch \"Beedis\" genannt. Dünne handgerollte Zigaretten, die mit Tabak gefüllt und in ein Blatt gewickelt sind. Sie sind oft an einem oder beiden Enden mit einer bunten Schnur gebunden. Sie können aromatisiert oder geschmacklos sein.",
+        "adl14_code": "at0078"
+    },
+    "id80": {
+        "text": "Definition \"Niemals geraucht\"",
+        "description": "Die verwendete Definition für den Wert \"Niemals geraucht\" in jedem der in diesem Archetyp verwendeten \"Status\"-Elemente.",
+        "comment": "Die Definition muss ggf. pro Art angegeben werden. Beispielsweise darf die Definition nicht null sein, sondern weniger als eine bestimmte Menge (als Einheit oder Gewicht), die in einem bestimmten Zeitintervall geraucht wurde.",
+        "adl14_code": "at0079"
+    },
+    "id81": {
+        "text": "Beginn des täglichen Rauchens",
+        "description": "Das Datum oder Teildatum, an dem die Person zum ersten Mal täglich mit dem Rauchen von Tabak jeglicher Art begonnen hat.",
+        "comment": "Kann ein Teildatum sein, z.B. nur ein Jahr.",
+        "adl14_code": "at0080"
+    },
+    "id82": {
+        "text": "Episodenlabel",
+        "description": "Identifizierung einer Episode des Rauchens - entweder als Zahl in einer Sequenz und/oder als benanntes Ereignis.",
+        "comment": "Zum Beispiel: \"2\" als zweite Episode innerhalb einer Folge von Episoden; oder \"Schwangerschaft mit Zwillingen\", wenn das Rauchen während eines gesundheitlichen Ereignisses, wie z.B. während einer bestimmten Schwangerschaft, beschrieben wird.",
+        "adl14_code": "at0081"
+    },
+    "id83": {
+        "text": "Enddatum der Episode",
+        "description": "Datum, an dem die Episode endet.",
+        "comment": "Kann ein Teildatum sein, z.B. nur ein Jahr. Das Datenelement ist leer, wenn die Episode aktuell und noch nicht beendet ist.",
+        "adl14_code": "at0082"
+    },
+    "at83": {
+        "text": "Täglich",
+        "description": "Die angegebene Tabakart wird mindestens einmal täglich geraucht.",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Nicht täglich",
+        "description": "Die angegebene Tabakart wird nicht jeden Tag geraucht.",
+        "adl14_code": "at0084"
+    },
+    "id86": {
+        "text": "Defintion Versuch des Aufhörens",
+        "description": "Die angewendete Definition für einen Versuch mit dem Rauchen aufzuhören. Dient zur Bestimmung des Wertes für das in diesem Archetyp verwendete Datenelement \"Anzahl Versuche mit dem Rauchen aufzuhören\".",
+        "comment": "Zum Beispiel: \"Hat mit dem Rauchen für einen Tag oder länger aufgehört\".",
+        "adl14_code": "at0085"
+    },
+    "id87": {
+        "text": "Allgemeine Details",
+        "description": "Zusätzliche strukturierte Details über das gesamte Tabakrauchverhalten.",
+        "adl14_code": "at0086"
+    },
+    "id88": {
+        "text": "Kommentar zur Episode",
+        "description": "Zusätzliche Kommentare über das Rauchen während der angegebenen Episode, die nicht in anderen Bereichen aufgenommen wurden.",
+        "adl14_code": "at0087"
+    },
+    "at88": {
+        "text": "Kreteks",
+        "description": "Auch bekannt als Nelkenzigaretten. Zigaretten, die eine Mischung aus Tabak, Nelken und anderen Zusatzstoffen enthalten.",
+        "adl14_code": "at0088"
+    },
+    "id90": {
+        "text": "Allgemeiner Status",
+        "description": "Aussage zum aktuellen Rauchverhalten bei allen Tabakarten.",
+        "adl14_code": "at0089"
+    },
+    "at91": {
+        "text": "Niemals geraucht",
+        "description": "Die Person hat noch nie die angegebene Tabakart geraucht.",
+        "adl14_code": "at0091"
+    },
+    "id94": {
+        "text": "Raucherjahre gesamt",
+        "description": "Die kumulative Anzahl an Jahren, die die Person Tabak geraucht hat.",
+        "comment": "Das Datenelement berücksichtigt nicht die Menge des gerauchten Tabaks. Es wird verwendet um den \"Raucherindex\" zu berechnen.",
+        "adl14_code": "at0093"
+    },
+    "id95": {
+        "text": "Raucherindex",
+        "description": "Ein Hinweis auf die kumulative Menge Tabakrauchexposition.",
+        "comment": "Dieser Parameter ähnelt dem \"Packungsjahre\" ist aber bezogen auf die Anzahl von Zigaretten, Bidis etc., anstatt der Packungen, die pro Tag geraucht werden.",
+        "adl14_code": "at0094"
+    },
+    "id96": {
+        "text": "Art",
+        "description": "Art von Tabak die von der Person geraucht wird.",
+        "adl14_code": "at0095"
+    },
+    "id97": {
+        "text": "Status",
+        "description": "",
+        "adl14_code": "at0096"
+    },
+    "at97": {
+        "text": "Raucher",
+        "description": "Die Person rauchte während dieser Episode.",
+        "adl14_code": "at0097"
+    },
+    "at98": {
+        "text": "Nicht-Raucher",
+        "description": "Die betreffende Person rauchte während dieser Episode nicht.",
+        "adl14_code": "at0098"
+    },
+    "ac9000": {
+        "text": "Allgemeiner Status (synthesised)",
+        "description": "Aussage zum aktuellen Rauchverhalten bei allen Tabakarten. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Art (synthesised)",
+        "description": "Art von Tabak die von der Person geraucht wird. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Status (synthesised)",
+        "description": "Aussage über das aktuelle Rauchverhalten für die angegebene Tabakart. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Status (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Rauchmuster (synthesised)",
+        "description": "Das typische Rauchmuster für die spezielle Tabakart. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "at9005": {
+        "text": "* Flow rate, mass (en)",
+        "description": "* Flow rate, mass (en)",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "* Mass (en)",
+        "description": "* Mass (en)",
+        "adl14_code": "at9006"
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Beschreibung einer in einer Sequenz beobachteten Variante, bei dem der Variantentyp unbekannt ist, weil z.B. noch keine Annotation der Daten gemacht wurde, oder weil die spezifische Variante nicht von den spezialisierten Variantenarchetypen erfasst wird.",
+    "use": "Dieser Archetyp soll im SLOT \"Variant\" des Archetyps \"Genetic variant\" verwendet werden.\r\n",
+    "misuse": "Dieser Archetyp sollte nur für den Import von vcf-daten verwendet werden, wenn keine Annotation des Variantentyps (Instertion, Deletion usw.) verfügbar ist und daher die spezifischen Archetypen nicht ausgewählt werden können um die Variantenergebnisse zu speichern.",
+    "keywords": [
+        "Variante",
+        "Genetisch",
+        "Genomisch",
+        "Einfache genetische Variante",
+        "Simple Variant"
+    ]
+}

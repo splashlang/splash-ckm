@@ -1,0 +1,30 @@
+{
+    "language": "[ISO_639-1::es]",
+    "purpose": "Registrar los hallazgos de la prueba de imagen de una estructura o región corporal específica y su interpretación, utilizando técnicas radiológicas.",
+    "use": "Se utiliza para registrar los hallazgos en una prueba de imagen de una estructura o región corporal específica y su interpretación mediante técnicas radiológicas.\r\n\r\nEste arquetipo se ha diseñado para centrarse en el informe de hallazgos e interpretación asociados con una sola prueba de imagen (equivalente a un solo estudio DICOM). Se incluyen referencias a atributos relacionados con DICOM, pero el enfoque se centra en la representación de un informe clínico de una prueba de imagen y no en la representación de atributos relacionados con DICOM que podrían esperarse dentro de un sistema de información radiológica. Los detalles específicos sobre la serie DICOM se pueden registrar utilizando CLUSTER.imaging_series anidado dentro de la ranura \"Detalles de la serie\".\r\n\r\nLos hallazgos detallados observados durante una prueba de imagen y dirigidos a una estructura o región específica se pueden registrar anidando CLUSTER.imaging_exam y/o su familia de arquetipos especializados dentro de la ranura \"Hallazgos de imagen estructurados\" de este arquetipo. Se pretende que, con el tiempo, los detalles específicos de cada especialización se amplíen para incluir hallazgos utilizando todas las modalidades de imagen.\r\n\r\nSi una prueba de imagen se realiza como parte de un estudio más complejo En actividades como una intervención quirúrgica guiada por imágenes, los hallazgos de imagen deben registrarse utilizando este arquetipo.\r\nLos detalles estructurados sobre el procedimiento quirúrgico y los medicamentos o el contraste administrado deben registrarse utilizando los arquetipos ACTION.procedure y/o ACTION.medication, respectivamente. En este caso, se recomienda que todos los arquetipos relacionados se reporten en la misma plantilla.\r\n\r\nEste resultado normalmente se reportará al médico solicitante como un componente dentro del contexto de un informe general basado en COMPOSITION.",
+    "misuse": "No debe utilizarse para registrar los resultados de la exploración física. Para ello, utilice CLUSTER.exam y/o su familia de arquetipos especializados.\r\n\r\nNo debe utilizarse para reproducir la funcionalidad o las especificaciones de un sistema fuente o de información radiológica.\r\n\r\nNo debe utilizarse para registrar detalles estructurados sobre cualquier procedimiento realizado. Para ello, utilice los arquetipos específicos relacionados con procedimientos, como el arquetipo ACTION.procedure.\r\n\r\nNo debe utilizarse para registrar detalles estructurados sobre los medicamentos administrados durante la prueba de imagen. Utilice para ello arquetipos específicos relacionados con la medicación, como el arquetipo ACTION.medication.\r\n\r\nNo debe utilizarse para registrar fotografías o vídeos en la historia clínica. Utilice para ello el arquetipo CLUSTER.media_file.",
+    "keywords": [
+        "imagen",
+        "radiología",
+        "modalidad",
+        "rayos X",
+        "TC",
+        "ultrasonido",
+        "resonancia",
+        "magnética",
+        "diagnóstico",
+        "exploración",
+        "imágenes",
+        "biomagnético",
+        "densitometría",
+        "tomografía",
+        "radiografía",
+        "mamografía",
+        "medicina",
+        "nuclear",
+        "positrones",
+        "PET",
+        "angiografía",
+        "fluoroscopia"
+    ]
+}

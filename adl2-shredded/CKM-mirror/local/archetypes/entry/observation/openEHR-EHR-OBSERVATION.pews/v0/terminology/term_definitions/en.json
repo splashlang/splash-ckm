@@ -1,0 +1,39 @@
+{
+    "id1": {
+        "text": "Paediatric Early Warning Score (PEWS)",
+        "description": "A simple assessment score used to identify clinical deterioration in a paediatric patient.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any point in time event",
+        "description": "Default, unspecified point in time event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "PEWS components",
+        "description": "Structured details for a specific PEWS model representation.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Total score",
+        "description": "The total sum of each component parameter for the PEWS.",
+        "comment": "The maximum value for 'Total score' for most PEWS representations is 9, although maximum for the original PEWS is 11.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Model",
+        "description": "The name of the PEWS model used in the 'PEWS components SLOT and/or the 'Total score'.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Clinical risk category",
+        "description": "Overall category representing the urgency and scale of the clinical response required in response to the component variables.",
+        "adl14_code": "at0009"
+    }
+}

@@ -1,0 +1,129 @@
+{
+    "id1": {
+        "text": "Family prevalence",
+        "description": "Summary information about the prevalence of a risk factor, problem or diagnosis in family members.",
+        "adl14_code": "at0000"
+    },
+    "id31": {
+        "text": "Description",
+        "description": "Narrative description about occurrence in family members.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Affected family",
+        "description": "Details about the numbers of family members affected.",
+        "comment": "This cluster will be repeated for each relationship degree, relationship group, family line, sex value or combination of all four. For example, the cluster will be repeated for any or all of first degree relative (without sex specified), first degree relative from maternal line; parents; grandparents; first degree male relative or first degree female relative; or all males, all females.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Relationship degree",
+        "description": "The degree of relationship between the subject of care and a selected group of family members.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Biological sex",
+        "description": "The biological sex of the family member/s.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Number affected",
+        "description": "The number of family members known to be affected.",
+        "comment": "This is the number of family members who are affected AND who also fit selected relationship degree, relationship group, family line and sex criteria. Effectively this number is the numerator for calculation of an 'Affected ratio'.",
+        "adl14_code": "at0034"
+    },
+    "at37": {
+        "text": "First degree relative",
+        "description": "50% genetic share with the subject - for example, parent, sibling or child.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Second degree relative",
+        "description": "25% genetic share with the subject - for example, grandparent, aunt, uncle, niece, nephew, grandchildren and half siblings.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "Third degree relative",
+        "description": "12.5% genetic share with the subject - for example, great grandparent, great aunt, great uncle, first cousin, children of nieces and nephews, and great grandchildren.",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Maternal line",
+        "description": "Related through the subject's mother.",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Paternal line",
+        "description": "Related through the subject's father.",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Genetic family",
+        "description": "All genetically-related family members.",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "Male",
+        "description": "Family member who is biologically male.",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "Female",
+        "description": "Family member who is biologically female.",
+        "adl14_code": "at0044"
+    },
+    "at50": {
+        "text": "Non-genetic family",
+        "description": "All non-genetic family members.",
+        "adl14_code": "at0050"
+    },
+    "id52": {
+        "text": "Family line",
+        "description": "Identification of the maternal or paternal family line in the relationship.",
+        "comment": "Only for use with genetic family members.",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "Indeterminate/Intersex/Unspecified",
+        "description": "Family member who either has the biological attributes of both sexes or lacks some of the biological attributes considered necessary to be defined as one or the other sex.",
+        "adl14_code": "at0052"
+    },
+    "id55": {
+        "text": "Number eligible",
+        "description": "The number of eligible family members.",
+        "comment": "This is the number of family members who potentially could be affected AND who also fit selected relationship degree, relationship group, family line and sex criteria. Effectively this number is the denominator for calculation of an 'Affected ratio'.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Genetic predisposition?",
+        "description": "Is there a genetic basis for the identified risk factor, problem or diagnosis?",
+        "comment": "Optional to record as True if there is a recognised genetic predisposition. In many cases, this may be inferred from the risk factor, problem or diagnosis and not need to be recorded explicitly.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "Inheritance type",
+        "description": "Category of inheritance for the identified risk factor, problem or diagnosis.",
+        "comment": "For example: autosomal dominant, autosomal recessive, X-linked dominant, X-linked recessive, codominant, or mitochondrial.",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "Relationship group",
+        "description": "The relationship between a group of the family members and the subject of care.",
+        "comment": "For example: parents, grandparents, or uncles. Coding of the relationship with a terminology is preferred, where possible.",
+        "adl14_code": "at0057"
+    },
+    "ac9000": {
+        "text": "Relationship degree (synthesised)",
+        "description": "The degree of relationship between the subject of care and a selected group of family members. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Family line (synthesised)",
+        "description": "Identification of the maternal or paternal family line in the relationship. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Biological sex (synthesised)",
+        "description": "The biological sex of the family member/s. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

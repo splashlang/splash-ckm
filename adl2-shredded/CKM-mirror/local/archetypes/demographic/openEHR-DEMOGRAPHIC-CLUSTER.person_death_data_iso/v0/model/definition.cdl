@@ -1,0 +1,21 @@
+	CLUSTER[id1] matches {
+		items cardinality matches {1..*; ordered} matches {
+			ELEMENT[id2] occurrences matches {1} matches {
+				value matches {
+					DV_DATE[id9001] 
+				}
+			}
+			ELEMENT[id3] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9002] matches {
+						defining_code matches {[ac9000]}
+					}
+				}
+			}
+			allow_archetype CLUSTER[id4] occurrences matches {0..1} matches {
+				include
+					archetype_id/value matches {/openEHR-DEMOGRAPHIC-CLUSTER\.person_other_death_data[a-zA-Z0-9_-]*\.v0\..*/}
+			}
+		}
+	}
+

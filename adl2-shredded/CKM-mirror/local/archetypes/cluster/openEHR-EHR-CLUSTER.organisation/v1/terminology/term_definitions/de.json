@@ -1,0 +1,56 @@
+{
+    "id1": {
+        "text": "Organisation",
+        "description": "Eine Einheit, die aus einer oder mehreren Personen besteht und ein bestimmtes Ziel hat.",
+        "comment": "Zum Beispiel: ein Unternehmen, eine Institution, ein Verband, ein Netzwerk, eine Abteilung, eine Gemeindegruppe, eine Gesundheitspraxisgruppe, ein Kostenträger/Versicherer, ein Pflegeteam oder eine Gruppe von Nachbarn, die Pflege oder Unterstützung leisten.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Namenszeile",
+        "description": "Der Name oder Bezeichnung der Organisation in unstrukturierter Form.",
+        "comment": "Zum Beispiel: „Royal Children's Hospital“, \"ABC-Krankenpflegedienst\", „YNWA Oslo“ oder „JB Smith Rechtsanwälte“.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Kontaktperson",
+        "description": "Details zu einer oder mehreren Personen innerhalb der Organisation.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Identifier",
+        "description": "Identifikator, der der identifizierten Organisation zugeordnet ist.",
+        "comment": "Kardinalität für dieses Datenelement wird auf 0..* gesetzt, damit mehr als ein Identifikator aufgezeichnet werden kann. Beachten Sie, dass der ID-Datentyp mehrere Unterkomponenten zum Aufzeichnen des ID-Werts, -Typs, -Ausstellers und -Zuweisers enthält.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Funktion",
+        "description": "Die Beziehung oder Rolle der Organisation zum Pflegebedürftigen oder Patient.",
+        "comment": "Zum Beispiel: Onkologe, ambulanter Palliativdienst oder informelles Supportnetzwerk.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Adresse",
+        "description": "Angaben zu einer Adresse der Organisation.",
+        "adl14_code": "at0005"
+    },
+    "id18": {
+        "text": "Zusätzliche Details",
+        "description": "Weitere Angaben zur Organisation.",
+        "adl14_code": "at0017"
+    },
+    "id20": {
+        "text": "Kommentar",
+        "description": "Zusätzlicher Text zu der Organisation, der in anderen Bereichen nicht erfasst wird.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Muttergesellschaft",
+        "description": "Eine größere Organisation, von der diese Organisation ein Sub- oder Tochterunternehmen ist.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Elektronische Kommunikation",
+        "description": "Details zu einer oder mehreren Arten der elektronischen Kommunikation für die Organisation.",
+        "adl14_code": "at0022"
+    }
+}

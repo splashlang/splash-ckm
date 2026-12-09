@@ -1,0 +1,169 @@
+{
+    "id1": {
+        "text": "Atemfrequenz",
+        "description": "Die Charakteristiken der Spontanatmung einer Person.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beliebiges Ereignis",
+        "description": "Standardmäßiger, nicht näher beschriebener Zeitpunkt oder Intervall Ereignis welches in einem Template oder bei der Anwendung genauer definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Messwert",
+        "description": "Die Frequenz der Spontanatmung.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Regelmäßigkeit",
+        "description": "Die Regelmäßigkeit der Spontanatmung.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Regelmäßig",
+        "description": "Die Atmungsweise ist regelmäßig.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Unregelmäßig",
+        "description": "Die Atmungsweise ist nicht regelmäßig.",
+        "adl14_code": "at0007"
+    },
+    "id10": {
+        "text": "Klinische Auswertung",
+        "description": "Einzelwort, Satz oder Kurzbeschreibung, die die klinische Bedeutung und den Stellenwert der Atmungsbefunde repräsentiert.",
+        "comment": "Wenn möglich, wird eine Kodierung mit einer Terminologie bevorzugt. Zum Beispiel: Normale Atmung; Anzeichen von Atemnot; Kussmaul-Atmung; Cheyne-Stokes-Beatmung; oder Apnoe-Attacken. Mehrere Angaben sind möglich.",
+        "adl14_code": "at0009"
+    },
+    "id17": {
+        "text": "Tiefe",
+        "description": "Die Tiefe der Spontanatmung.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Normal",
+        "description": "Normale Atmungstiefe.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Schwach",
+        "description": "Schwache Atmungstiefe.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Tief",
+        "description": "Tiefes Einatmen.",
+        "adl14_code": "at0019"
+    },
+    "id25": {
+        "text": "Klinische Beschreibung",
+        "description": "Beschreibung der Spontanatmung der Person.",
+        "comment": "Zum Beispiel: Beobachtung von Atemnot, Einsatz von Hilfsmuskeln oder Atemstillstand; Beobachtung von Charakteristiken wie Stridor, Seufzen, Grunzen, Stöhnen, Keuchen. \r\nWenn eine vollständige Untersuchung der Atemwege durchgeführt wurde, könnten einige dieser Befunde als Teil der Untersuchungsergebnisse besser erfasst werden.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Veränderung",
+        "description": "Unterschiedliche Atmungstiefe.",
+        "adl14_code": "at0025"
+    },
+    "id38": {
+        "text": "Anwendung",
+        "description": "Angaben über die körperliche Anstrengung, die während der Untersuchung unternommen wurde.",
+        "comment": "Der Grad der Anstrengung der Person während oder kurz vor der Untersuchung.",
+        "adl14_code": "at0037"
+    },
+    "id56": {
+        "text": "Inspirierter Sauerstoff",
+        "description": "Angaben über die Sauerstoffmenge, die der Person zum Zeitpunkt der Beobachtung verabreicht wurde.",
+        "comment": "Es werden Werte von 21% Sauerstoffkonzentration, Fi02 von 0,21 und eine Sauerstoffflussrate von 0 l/min oder 0 ml/min angenommen.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "Störfaktoren",
+        "description": "Ermittlung von Aspekten oder zufälligen Faktoren, die sich auf die Auswertung der Beobachtung auswirkt.",
+        "comment": "Zum Beispiel: Grad der Angst, Schmerzen, Ernährung bei Säuglingen, Luftröhrenschnitt (Tracheostomie).",
+        "adl14_code": "at0056"
+    },
+    "id59": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen, die zur Erfassung lokaler Inhalte oder zur Anpassung an andere Referenzmodelle/Formalismen erforderlich sind.",
+        "comment": "Zum Beispiel: Lokale Informationsanforderungen oder zusätzliche Metadaten, um Verknüpfungen mit FHIR oder CIMI Äquivalenten herzustellen.",
+        "adl14_code": "at0058"
+    },
+    "id63": {
+        "text": "Präsenz",
+        "description": "Die Beobachtung der Spontanatmung.",
+        "comment": "Dieses Datenelement kann in Grenzsituationen nützlich sein, in denen eine formale Messung der Atemfrequenz nicht möglich ist. Zum Beispiel: eine Person ist bewusstlos und weit entfernt vom Beobachter, wie z.B. in einem Auto eingeklemmt oder von einer Klippe gestürzt. Das Auftreten von Atmung kann impliziert werden, wenn die 'Rate' >0 Atemzüge/min.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Vorhanden",
+        "description": "Es werden die Atmungsbewegungen beobachtet.",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Nicht nachgewiesen",
+        "description": "Bei der Beobachtung werden keine Atembewegungen festgestellt.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Körperposition",
+        "description": "Die Körperposition der Person zum Zeitpunkt der Beobachtung.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Stehend/aufrecht",
+        "description": "Die Person stand, ging oder lief.",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "Sitzend",
+        "description": "Die Person saß (z.B. auf einem Bett oder Stuhl).",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "Zurücklehnen",
+        "description": "Die Person wurde in einem Winkel von ungefähr 45 Grad zurückgelehnt, wobei die Beine auf die Höhe des Beckens angehoben waren.",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Liegend",
+        "description": "Die Person lag auf dem Rücken.",
+        "adl14_code": "at0069"
+    },
+    "id71": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Beschreibung der Atmung, die in anderen Bereichen nicht erfasst wurde.",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "Neigend",
+        "description": "Die Person lag auf der Frontseite.",
+        "adl14_code": "at0071"
+    },
+    "ac9000": {
+        "text": "Präsenz (synthesised)",
+        "description": "Die Beobachtung der Spontanatmung. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Frequency (en)",
+        "description": "* Frequency (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Regelmäßigkeit (synthesised)",
+        "description": "Die Regelmäßigkeit der Spontanatmung. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Tiefe (synthesised)",
+        "description": "Die Tiefe der Spontanatmung. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Körperposition (synthesised)",
+        "description": "Die Körperposition der Person zum Zeitpunkt der Beobachtung. (synthesised)",
+        "adl14_code": "ac9004"
+    }
+}

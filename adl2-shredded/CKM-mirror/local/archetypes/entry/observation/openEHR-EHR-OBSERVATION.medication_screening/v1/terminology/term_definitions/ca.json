@@ -1,0 +1,121 @@
+{
+    "id1": {
+        "text": "Qüestionari de cribratge de medicaments",
+        "description": "Sèrie de preguntes i respostes associades utilitzades per detectar l'ús de medicaments.",
+        "comment": "Les respostes poden ser autoinformades.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Temps",
+        "description": "Indicació del temps relacionat amb l'ús de la medicació o agrupació de medicacions.",
+        "comment": "L'element de dades \"Temps\" s'ha modelat de manera deliberada per donar suport a la infinitat de maneres en què es pot utilitzar als qüestionaris per capturar quan es va utilitzar la medicació o l'agrupació de medicacions. La semàntica específica i prevista es pot aclarir més en una plantilla. Per exemple: la data i/o hora reals; l'hora d'inici i de finalització de l'ús de la medicació o agrupació de medicacions; l'interval de temps durant el qual s'ha utilitzat la medicació o l'agrupació de medicacions; s'ha utilitzat la durada de la medicació o l'agrupació de medicacions; l'edat de l'individu en el moment en què es va utilitzar la medicació o l'agrupació de medicacions; o la durada de temps des que s'ha utilitzat. Una data parcial és vàlida, utilitzant el tipus de dades DV_DATE_TIME, per registrar només un any.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Darrera dosi",
+        "description": "La data i/o l'hora d'administració de la dosi més recent de la medicació o del grup de medicacions.",
+        "comment": "Pot ser una data parcial, per exemple, només un any.",
+        "adl14_code": "at0003"
+    },
+    "id20": {
+        "text": "Extensió",
+        "description": "Informació addicional necessària per ampliar el model amb contingut local o per alinear-se amb altres models de referència o formalismes.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Nom de la medicació",
+        "description": "Nom de la medicació o agrupació de medicacions.",
+        "comment": "Per exemple: \"àcid alendrònic\", \"medicaments contra l'osteoporosi'' o \"bifosfonats\".\r\nEs prefereix la codificació del \"Nom de la medicació\" amb una terminologia, sempre que sigui possible.",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "Qualsevol esdeveniment",
+        "description": "Esdeveniment d'interval o punt per defecte, no especificat, que es pot definir explícitament en una plantilla o en temps d'execució.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Utilitzat",
+        "description": "Hi ha antecedents d'ús d'un medicament o grup de medicaments específics?",
+        "comment": "En una plantilla, l'element de dades normalment es canviaria de nom a la pregunta específica formulada. El conjunt de valors proposat es pot adaptar per a l'ús local mitjançant l'opció de tipus de dades DV_TEXT o DV_BOOLEAN per fer coincidir cada cas d'ús específic.\r\nPer exemple, un conjunt de valors alternatiu que utilitza el tipus de dades DV_TEXT pot ser:\r\nS'utilitza actualment [La persona utilitza actualment la medicació específica, ja sigui de manera regular o segons sigui necessari.]\r\nNo s'ha utilitzat mai [La persona no ha utilitzat mai la medicació específica.]\r\nS'ha utilitzat en el passat [L'individu ha utilitzat la medicació específica en el passat, però no l'està utilitzant actualment.]\r\nDesconegut [No se sap si la persona utilitza o ha fet servir la medicació específica.]",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Comentari",
+        "description": "Narrativa addicional sobre la qüestió de la medicació específica, no capturada en altres camps.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Medicació específica",
+        "description": "Detalls sobre un medicament específic o una agrupació de medicaments rellevants per a la finalitat del cribratge.",
+        "comment": "Utilitzeu instàncies diferents d'aquest CLUSTER per diferenciar medicacions específiques o agrupacions de medicacions.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "S'utilitza algún medicament?",
+        "description": "Hi ha antecedents d'ús d'algun medicament relacionat amb la finalitat del cribratge?",
+        "comment": "En una plantilla, l'element de dades normalment es canviaria de nom a la pregunta específica formulada. El conjunt de valors proposat es pot adaptar per a l'ús local mitjançant l'opció de tipus de dades DV_TEXT o DV_BOOLEAN per fer coincidir cada cas d'ús específic.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Si",
+        "description": "",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Desconegut",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "at36": {
+        "text": "Si",
+        "description": "",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0037"
+    },
+    "at39": {
+        "text": "Desconegut",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Propòsit de cribratge",
+        "description": "El context o el motiu del cribratge.",
+        "comment": "Aquest element de dades està pensat per proporcionar un context de recopilació per als grups de preguntes/respostes quan es sol·liciti més endavant. No s'espera que aquest element de dades estigui exposat a l'individu, sinó que només s'emmagatzemi en dades. Per exemple: el cribratge previ a l'ingrés, el nom del qüestionari real o el cribratge per a l'ús previ d'una classe de medicaments, com ara bifosfonats.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Detalls adicionals",
+        "description": "Detalls estructurats o preguntes sobre la medicació concreta o l'agrupació de medicacions.",
+        "adl14_code": "at0041"
+    },
+    "id43": {
+        "text": "Detalls adicionals",
+        "description": "Detalls estructurats o preguntes sobre la detecció de medicacions.",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "Descripció",
+        "description": "Descripció narrativa sobre l'historial d'ús de qualsevol medicació rellevant per a la finalitat del cribratge.",
+        "adl14_code": "at0043"
+    },
+    "ac9000": {
+        "text": "S'utilitza algún medicament? (synthesised)",
+        "description": "Hi ha antecedents d'ús d'algun medicament relacionat amb la finalitat del cribratge? (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Utilitzat (synthesised)",
+        "description": "Hi ha antecedents d'ús d'un medicament o grup de medicaments específics? (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

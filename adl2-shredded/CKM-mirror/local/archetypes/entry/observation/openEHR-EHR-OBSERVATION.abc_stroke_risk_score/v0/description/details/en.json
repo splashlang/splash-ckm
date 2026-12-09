@@ -1,0 +1,11 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record the component values and the total of the ABC-stroke risk score, plus the predicted risk values based on the total score.",
+    "use": "Use to record the component values and the total of the ABC-stroke risk score, plus the predicted risk values based on the total score.",
+    "misuse": "Not to be used to record the actual values of each component. Use separate archetypes for this purpose: OBSERVATION.age, OBSERVATION.laboratory_test_result and EVALUATION.problem_diagnosis for this purpose.",
+    "keywords": [
+        "atrial fibrillation",
+        "stroke risk",
+        "systemic embolism risk"
+    ]
+}

@@ -1,0 +1,192 @@
+{
+    "id1": {
+        "text": "Substansanamnese",
+        "description": "Sammendrag eller varig (persistent) informasjon om bruksmønsteret individet vanligvis har av en spesifikk substans eller klasse av substanser som kan ha skadelige effekter på individets helse eller sosiale velferd.",
+        "comment": "Tobakksrøyking, bruk av røykfri tobakk, alkoholbruk, damping (vaping) og administrasjon av medikamenter i henhold til etablerte medisinske retningslinjer og standarder er bevisst holdt utenfor konseptet, og skal registreres ved å bruke andre arketyper laget for formålet.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Substansnavn",
+        "description": "Navnet på substansen eller klassen av substanser.",
+        "comment": "Koding med ekstern terminologi anbefales om det er mulig.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Overordnet status",
+        "description": "Utsagn om nåværende substansbruk, uavhengig av administrasjonsvei.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Aldri brukt",
+        "description": "Individet har aldri brukt den identifiserte substansen.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Bruker",
+        "description": "Individet bruker den identifiserte substansen.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Tidligere brukt",
+        "description": "Individet har tidligere brukt den identifiserte substansen.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Overordnet beskrivelse",
+        "description": "Fritekstsammendrag om bruk av substansen gjennom individets livsløp.",
+        "comment": "Dette elementet kan også brukes til å ta inn fritekstlige beskrivelser av substansbruk fra eksisterende eller historiske kliniske systemer.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Første gangs bruk",
+        "description": "Dato eller deldato for når individet brukte substansen første gang.",
+        "comment": "Kan være en deldato, for eksempel bare et årstall, eller måned og årstall.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Startet regelmessig bruk",
+        "description": "Dato eller deldato da individet for første gang begynte å bruke substansen hyppig eller regelmessig, men vanligvis ikke daglig.",
+        "comment": "Kan være en deldato, for eksempel bare et årstall, eller måned og årstall. For eksempel kan denne datoen representere tidspunktet da individet begynte å bruke substansen hver fredagskveld eller på fest.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Start daglig bruk",
+        "description": "Dato eller deldato individet begynte å bruke substansen daglig.",
+        "comment": "Kan være en deldato, for eksempel bare et årstall, eller måned og årstall.",
+        "adl14_code": "at0010"
+    },
+    "id13": {
+        "text": "Per episode",
+        "description": "Detaljer om en periode med bruk av substansen som er oppgitt i elementet \"Substansnavn\", eller for å legge til rette for å registrere detaljer om bruk av en spesifikk substans dersom det i stedet er oppgitt en klasse av substanser.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Episodenavn",
+        "description": "Identifisering av en episode med bruk av substansen, enten som et nummer i en sekvens eller som en navngitt hendelse.",
+        "comment": "For eksempel: \"2\" som den andre episoden i en serie av episoder, \"Livtidsbruk\" dersom det gjelder overordnet bruk, \"1995-2000\" eller \"I studentperioden\" for et tidsintervall, eller \"Gravid med tvillinger\" om en beskriver bruken av substansen under en helserelatert hendelse, som en spesifikk graviditet.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Episodens startdato",
+        "description": "Dato eller deldato da episoden startet.",
+        "comment": "Kan være en deldato, for eksempel bare et årstall, eller måned og årstall.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Episodens sluttdato",
+        "description": "Datoen episoden opphørte.",
+        "comment": "Kan være en deldato, for eksempel bare et årstall, eller måned og årstall. Dette dataelementet vil være tomt om episoden er pågående.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Navn på spesifikk substans",
+        "description": "Navnet på den spesifikke substansen som brukes i denne perioden.",
+        "comment": "Det som er registrert i \"Substansnavn\" kan bli kopiert hit dersom den spesifikke substansen allerede har blitt identifisert. Dersom \"Substansnavn\" er brukt til å identifisere en gruppe eller klasse av substanser kan dette dataelementet imidlertid bli brukt til å identifisere en spesifikk substans som rettferdiggjør en separat episode.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Status",
+        "description": "Rapportert bruk av den spesifikke substansen i løpet av perioden.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Episodebeskrivelse",
+        "description": "Fritekstsammendrag om bruken av den spesifikke substansen i løpet av episoden.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Mønster",
+        "description": "Bruksmønsteret og frekvensen av bruken av den spesifikke substansen i løpet av episoden.",
+        "comment": "Dette elementet er repeterbart, for å tillate flere dimensjoner av bruksmønster. Det typiske bruksmønsteret kan gjøres mer finkornet ved å kode med en terminologi eller med et lokalt verdisett i et templat.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Daglig",
+        "description": "Bruker substansen minst en gang per dag.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Ikke daglig",
+        "description": "Bruker ikke substansen daglig.",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "Typisk mengde",
+        "description": "Mengden som vanligvis blir brukt av den spesifikke substansen i løpet av episoden.",
+        "comment": "For eksempel som mengde \"6 g/uke\" eller som fritekst \"Varierende mengde etter stressnivå, mellom 1 og 10 gram per uke\".",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Antall forsøk på å slutte",
+        "description": "Totalt antall ganger individet har forsøkt å slutte å bruke den spesifiserte substansen innenfor denne episoden.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Episodedetaljer",
+        "description": "Ytterligere strukturerte detaljer om episoden.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Episodekommentar",
+        "description": "Ytterligere fritekst om bruk av den spesifikke substansen innenfor denne episoden, og som ikke er fanget i andre felt.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Overordnede detaljer",
+        "description": "Ytterligere strukturerte detaljer om overordnet bruk av substansen.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Overordnet sluttdato",
+        "description": "Datoen da individet sist brukte substansen.",
+        "comment": "Kan være en deldato, for eksempel bare et årstall, eller måned og årstall.",
+        "adl14_code": "at0028"
+    },
+    "id31": {
+        "text": "Overordnet kommentar",
+        "description": "Ytterligere fritekst om den overordnede bruken av substansen, og som ikke er fanget i andre felt.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Sist oppdatert",
+        "description": "Datoen da Substansbruk sist ble oppdatert.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0032"
+    },
+    "id37": {
+        "text": "Administrasjonsvei",
+        "description": "Navnet på administrasjonsveien for den spesifikke substansen i løpet av episoden.",
+        "comment": "Koding med en ekstern terminologi er ønskelig, dersom mulig.",
+        "adl14_code": "at0036"
+    },
+    "at42": {
+        "text": "Brukt",
+        "description": "Individet brukte den identifiserte substansen i løpet av denne episoden.",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "Ikke brukt",
+        "description": "Individet har ikke brukt den identifiserte substansen i løpet av denne episoden.",
+        "adl14_code": "at0043"
+    },
+    "ac9000": {
+        "text": "Overordnet status (synthesised)",
+        "description": "Utsagn om nåværende substansbruk, uavhengig av administrasjonsvei. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Status (synthesised)",
+        "description": "Rapportert bruk av den spesifikke substansen i løpet av perioden. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Mønster (synthesised)",
+        "description": "Bruksmønsteret og frekvensen av bruken av den spesifikke substansen i løpet av episoden. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

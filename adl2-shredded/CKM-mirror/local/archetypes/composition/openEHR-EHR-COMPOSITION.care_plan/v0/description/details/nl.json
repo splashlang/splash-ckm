@@ -1,0 +1,11 @@
+{
+    "language": "[ISO_639-1::nl]",
+    "purpose": "Om een persistente en beheerde lijst van elke combinatie van archetypen vast te leggen die de nauwkeurige vastlegging van een zorgplan ondersteunt.",
+    "use": "Gebruik om een persistente en beheerde lijst van elke combinatie van archetypen vast te leggen die de nauwkeurige vastlegging van een Zorgplan ondersteunt dat in de loop van de tijd kan evolueren.\r\n\r\nDit archetype bevat combinaties van geplande activiteiten, activiteiten die in uitvoering zijn of zijn uitgevoerd, doelen, doelstellingen en adviezen.\r\n\r\nDit zorgplan kan bevatten:\r\n- de volgorde en activiteitsstatus voor het zorgplan als geheel, met behulp van INSTRUCTION.care_plan_request en ACTION.care_plan;\r\n- de volgorde voor elk van de voorgestelde activiteiten, bijvoorbeeld INSTRUCTION.service_request of INSTRUCTION.health_education_request;\r\n- de overeenkomstige ACTION archetypes voor elke activiteit, die de status van elke opdracht aangeven - bijvoorbeeld diegenen die zijn gepland, in uitvoering, voltooid of geannuleerd; en\r\n- optioneel, instanties van EVALUATION.goal om het algehele doel van het zorgplan en/of klinische doelen voor elk van de activiteiten vast te leggen.\r\n\r\nHet SECTION.care_plan archetype is een voorbeeld van een kader voor klinische inhoud die binnen dit archetype kan worden gebruikt.",
+    "keywords": [
+        "zorgplan",
+        "plan",
+        "zorgmanagement plan",
+        "managementplan"
+    ]
+}

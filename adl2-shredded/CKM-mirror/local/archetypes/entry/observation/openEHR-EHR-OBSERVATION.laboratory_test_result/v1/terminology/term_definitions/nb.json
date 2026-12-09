@@ -1,0 +1,215 @@
+{
+    "id1": {
+        "text": "Laboratorieresultat",
+        "description": "Resultat, inkludert funn og laboratoriets tolkning, av en laboratorieundersøkelse utført på prøvemateriale fra et individ eller relatert til individet.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i en templat eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Undersøkelsesnavn",
+        "description": "Navn på laboratorieundersøkelsen som er utført på prøvematerialet.",
+        "comment": "Undersøkelsesnavnet kan dekke ett enkelt resultat eller en gruppe av resultater. Undersøkelsesnavnet kan kodes med medisinsk kodeverk som for eksempel NLK (Norsk laboratoriekodeverk), LOINC, SNOMED CT eller lokale laboratoriekodeverk. Eksempler kan være \"Glukose\", \"Elektrolytter\", \"Blodgass\", \"Differensialtelling\", \"Dyrkning\", \"Kortisol (morgen)\" eller \"histologi melanom\". Navnet kan noen ganger inneholde typen prøvemateriale og/eller pasientstatus, for eksempel \"fastende blodglukose\" \"Kalium i svette\", eller inneholde annen informasjon, som \"Kalium (PNA blodgass)\".",
+        "adl14_code": "at0005"
+    },
+    "id18": {
+        "text": "Ansvarlig laboratorium",
+        "description": "Detaljer om laboratoriet som mottok den opprinnelige rekvisisjonen og har det overordnede ansvaret for prøven, selv om det er andre laboratorier som utfører de enkelte analysene.",
+        "comment": "Dette SLOTet er ment for detaljer om laboratoriet som mottok rekvisisjonen og har det overordnede ansvaret for å sende en svarrapport, selv om andre laboratorier utfører spesifikke deler av den.\r\n\r\nDet ansvarlige laboratoriet kan enten utføre undersøkelsene selv, eller videresende til andre laboratorier. Hvis et annet laboratorium har utført spesifikke undersøkelser bør informasjon om dette bli beskrevet i SLOTet \"Detaljer om analyseresultat\" i arketypen \"Analyseresultat\".\r\n\r\n\"Ansvarlig laboratorium\" kalles ofte \"Tjenesteyter\".",
+        "adl14_code": "at0017"
+    },
+    "id36": {
+        "text": "Kopimottakere",
+        "description": "Detaljert informasjon knyttet til kliniker eller organisatorisk enhet som skal motta en kopi av laboratoriesvaret.",
+        "comment": "Personene eller organisasjonene på distribusjonslisten mottar svaret kun til informasjon, og det er hovedmottakeren av rapporten som forventes å agere på den.",
+        "adl14_code": "at0035"
+    },
+    "at37": {
+        "text": "Ufullstendig",
+        "description": "Dette er et delvis (dvs initalt, foreløpig eller preliminært) svar: Data i svaret kan være ukomplett eller ubekreftet.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Endelig",
+        "description": "Svaret er komplett og er bekreftet av ansvarlig person.",
+        "adl14_code": "at0038"
+    },
+    "at40": {
+        "text": "Revidert",
+        "description": "Svaret har blitt modifisert etter å ha vært i status \"Endelig\", og er komplett og verifisert av ansvarlig person, og svardata er endret.",
+        "adl14_code": "at0040"
+    },
+    "id58": {
+        "text": "Konklusjon",
+        "description": "Fritekstbeskrivelse av de viktigste funnene.",
+        "comment": "For eksempel \"mønsteret indikerer betydelig nedsatt nyrefunksjon\". Innholdet av konklusjonen vil variere, basert på hvilken undersøkelse som er utført. Konklusjonen bør være i overensstemmelse med kodene brukt i elementet \"Diagnose\".",
+        "adl14_code": "at0057"
+    },
+    "id63": {
+        "text": "Rekvirentens rekvisisjonsID",
+        "description": "Rekvirentens/bestillers lokale ID for rekvisisjonen.",
+        "comment": "Tilsvarende HL7 \"Placer Order Identifier\".",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "Rekvisisjonsmottakers rekvisisjonsID",
+        "description": "Bestillingens/rekvisisjonens lokale identifikator/referansenummer tildelt av tjenesteyter/mottaker, som regel av LIMS.",
+        "comment": "Når Laboratorieinformasjonssystemet (LIMS) tildeler en identifikator, åpnes det for sporing av fremdriften/prosessforløpet på bestillingen av undersøkelsen/rekvisisjonen og for å koble undersøkelsesresultatet til rekvisisjonen/bestillingen. Som regel tilsvarer dette HL7 \"Filler Order Identifier\".\r\n\r\nDenne identifikatoren kalles også ofte \"rekvisisjonsnummer\" eller \"remissenummer\".",
+        "adl14_code": "at0063"
+    },
+    "id66": {
+        "text": "Prøvedetaljer",
+        "description": "Detaljer om den fysiske substansen som er analysert.",
+        "comment": "Hvis prøvematerialet er tilstrekkelig spesifisert med en kode i analysenavnet er ikke dette dataelementet nødvendig. Det er mulig å koble svar med spesifikke prøver ved hjelp av elementene \"ID for prøvemateriale\" i både CLUSTER.specimen og de forskjellige CLUSTER-arketypene for laboratoriesvar.",
+        "adl14_code": "at0065"
+    },
+    "id69": {
+        "text": "Laboratorieintern identifikator",
+        "description": "En lokal identifikator tildelt av det mottagende laboratoriesystemet (LIMS), for å kunne spore analyseprosessen.",
+        "comment": "Denne identifikatoren er et internt sporingsnummer tildelt av LIMS, og det er ikke ment å være navnet på undersøkelsen.",
+        "adl14_code": "at0068"
+    },
+    "id74": {
+        "text": "Overordnet resultatstatus",
+        "description": "Den overordnede statusen for hele laboratorieresultatet/prøven.",
+        "comment": "Verdiene er valgt spesifikt for å samsvare med verdiene i HL7 FHIR-ressursen \"Diagnostic report\", som historisk sett kommer fra HL7 v2. Andre lokale koder eller termer kan brukes ved å bruke datatypen \"Fri eller kodet tekst.\r\n\r\nDette elementet kan repeteres for å understøtte bruksområdene der statuser for forskjellige aspekter av resultatet er delt opp i flere elementer. Et eksempel på dette er de norske standard labsvarmeldingene i HIS 1.4-standarden, der status for svaret og status for laboratorieprosessen håndteres separat.",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "Kansellert",
+        "description": "Svaret er utilgjengelig fordi analysen ikke ble påbegynt eller ferdigstilt (også kalt \"avbrutt\").",
+        "adl14_code": "at0074"
+    },
+    "id76": {
+        "text": "Tidsangivelse for overordnet resultatstatus",
+        "description": "Tidspunktet for utstedelsen av \"Overordnet resultatstatus\".",
+        "adl14_code": "at0075"
+    },
+    "id78": {
+        "text": "Laboratoriedisiplin",
+        "description": "Laboratoriefagområdet, -disiplinen eller subdisiplinen som er ansvarlig for resultatet.",
+        "comment": "Dette er ikke ment for å gjenspeile laboratoriets interne organisering, men for å angi hvilken laboratoriedisiplin analysene tilhører. For eksempel patologi, immunologi og transfusjonsmedisin, medisinsk mikrobiologi, klinisk farmakologi, medisinsk genetikk og medisinsk biokjemi. Eventuelt enda mer findelte subkategorier eller subdisipliner som f.eks. hormoner/endokrinologi, hematologi, allergologi. Dette hjelper klinikere med å filtrere mellom resultatkategorier i henhold til lokalt oppsett. Koding med en terminologi er ønskelig, der det er mulig.",
+        "adl14_code": "at0077"
+    },
+    "id91": {
+        "text": "Rekvirent",
+        "description": "Detaljert informasjon knyttet til kliniker eller organisatorisk enhet som har rekvirert/bestilt analysen.",
+        "adl14_code": "at0090"
+    },
+    "id95": {
+        "text": "Rekvisisjonsdetaljer",
+        "description": "Detaljer knyttet til rekvisisjonen.",
+        "comment": "I de fleste situasjoner finnes det én rekvisisjon og ett korresponderende svar, men under noen omstendigheter kan flere rekvisisjoner representeres ved hjelp av en enkelt laboratorieresultat-arketype.\r\n\r\nFor eksempel kan en kliniker bestille \"glukose\" i en rekvisisjon og \"urea og elektrolytter\" i en ytterligere rekvisisjon, mens laboratoriet utfører begge analysene og sender en samlet rapport.",
+        "adl14_code": "at0094"
+    },
+    "id98": {
+        "text": "Undersøkelsesresultat",
+        "description": "Resultat av undersøkelsen som er utført på prøvematerialet.",
+        "comment": "Dette SLOTet kan inneholde resultat for ett enkelt analyseresultat, for en gruppe analyseresultater, eller for en mer kompleks og spesifikk struktur.",
+        "adl14_code": "at0097"
+    },
+    "id99": {
+        "text": "Diagnose",
+        "description": "Enkeltord, frase eller kort beskrivelse som representerer den kliniske betydningen og signifikansen av laboratorieresultatet.",
+        "comment": "For eksempel \"Betydelig nedsatt leverfunksjon\" eller \"Salmonella\". Koding med en terminologi foretrekkes, der det er mulig. Diagnosen bør være i overensstemmelse med teksten i \"Konklusjon\".",
+        "adl14_code": "at0098"
+    },
+    "id101": {
+        "text": "Tilgjengelig klinisk informasjon",
+        "description": "Beskrivelse av klinisk informasjon som er tilgjengelig på tolkningstidspunktet.",
+        "comment": "Dette dataelementet kan inkludere en lenke til den opprinnelige kliniske informasjonen som ble angitt i rekvisisjonen.",
+        "adl14_code": "at0100"
+    },
+    "id102": {
+        "text": "Kommentar",
+        "description": "Tekstlig tilleggsinformasjon om analyseresultatet, som ikke er registrert i andre felt.",
+        "adl14_code": "at0101"
+    },
+    "id107": {
+        "text": "Navn på opprinnelig rekvirert analyse",
+        "description": "Navn på undersøkelsen som opprinnelig ble rekvirert.",
+        "comment": "Dette dataelementet er tenkt brukt dersom det er forskjell mellom undersøkelsen som er rekvirert og den som faktisk er utført.",
+        "adl14_code": "at0106"
+    },
+    "at107": {
+        "text": "Registrert",
+        "description": "Analysen er registrert i laboratoriesystemet, men svaret er ikke tilgjengelig per nå.",
+        "adl14_code": "at0107"
+    },
+    "id111": {
+        "text": "Undersøkelsesdetaljer",
+        "description": "Strukturert tilleggsinformasjon om hvilken analysemetode, utstyr eller tolkning som er benyttet.",
+        "comment": "For eksempel \"detaljer om ELISA/nefelometri\".",
+        "adl14_code": "at0110"
+    },
+    "id112": {
+        "text": "Pasientnær analysering",
+        "description": "Dette indikerer hvorvidt analysen ble utført gjennom pasientnær analysering (PNA) i stedet for en mer formell laboratorietjeneste.",
+        "comment": "Sann dersom analysen ble utført ved pasientnær analysering (PNA).",
+        "adl14_code": "at0111"
+    },
+    "id114": {
+        "text": "Konfunderende faktorer",
+        "description": "Forhold eller omstendigheter som påvirker tolkningen av laboratorieresultatet.",
+        "comment": "\"Konfunderende faktorer\" bør være reservert for ukontrollerte eller uplanlagte forhold hos pasienten som kan påvirke tolkningen av laboratorieresultatet. For eksempel \"nylig fysisk aktivitet\", \"nylig røykt tobakk\". \r\n\r\nKjente forutsetninger som \"fastende\" bør dokumenteres i elementet \"Prøvetakingsforhold\" i arketypen CLUSTER.specimen. I noen tilfeller er slike forutsetninger del av undersøkelsesnavnet, for eksempel \"Fastende blodsukker\".\r\n\r\nKjente forhold knyttet til prøvetaking eller håndtering av prøven, som \"langvarig stase\" eller \"hemolyse\" (preanalytiske forhold) bør dokumenteres i elementet \"Prøvekvalitet\" i arketypen CLUSTER.specimen.\r\n\r\nKoding med en terminologi er ønskelig, der det er mulig.",
+        "adl14_code": "at0113"
+    },
+    "id115": {
+        "text": "Strukturerte konfunderende faktorer",
+        "description": "Ytterligere detaljer om forhold i tilstand eller omstendigheter som kan påvirke tolkningen av laboratorieresultatet.",
+        "comment": "For eksempel siste normale menstruasjonsperiode.",
+        "adl14_code": "at0114"
+    },
+    "at115": {
+        "text": "Korrigert",
+        "description": "Svaret har blitt modifisert etter å ha vært i status \"Endelig\" og er komplett og verifisert. Dette er en underkategori til \"Revidert\".",
+        "adl14_code": "at0115"
+    },
+    "at116": {
+        "text": "Feilregistrert",
+        "description": "Analysesvaret har blitt trukket tilbake etter å ha vært i status \"Endelig\".",
+        "adl14_code": "at0116"
+    },
+    "id118": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at0117"
+    },
+    "id119": {
+        "text": "Multimediarepresentasjon",
+        "description": "Digitalt bilde, video eller diagram som representerer analyseresultatet.",
+        "comment": "Flere formater tillates, men innholdet i de forskjellige formatene må representere det samme innholdet.",
+        "adl14_code": "at0118"
+    },
+    "at119": {
+        "text": "Tillegg",
+        "description": "Etter å ha vært satt som status \"Endelig\", har det blitt lagt nytt innhold til rapporten. Det eksisterende innholdet er uendret. Dette er en underkategori av \"Revidert\".",
+        "adl14_code": "at0119"
+    },
+    "at120": {
+        "text": "Foreløpig",
+        "description": "Verifiserte tidlige svar er tilgjengelige, men ikke alle svar er endelige. Dette er en underkategori av \"Ufullstendig\".",
+        "adl14_code": "at0120"
+    },
+    "id122": {
+        "text": "Undersøkelsesmetode",
+        "description": "Beskrivelse av metoden som ble brukt for å utføre undersøkelsen.",
+        "comment": "Koding med en terminologi er ønskelig, der det er mulig.",
+        "adl14_code": "at0121"
+    },
+    "id123": {
+        "text": "Strukturert diagnose",
+        "description": "En strukturert eller kompleks diagnose for laboratorieundersøkelsen.",
+        "comment": "For eksempel patologidiagnoser bestående av flere forskjellige akser som morfologi, etiologi og funksjon.",
+        "adl14_code": "at0122"
+    },
+    "ac9000": {
+        "text": "Overordnet resultatstatus (synthesised)",
+        "description": "Den overordnede statusen for hele laboratorieresultatet/prøven. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

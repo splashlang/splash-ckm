@@ -1,0 +1,199 @@
+{
+    "id1": {
+        "text": "Localització anatòmica",
+        "description": "Una part física dins o del cos humà.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Nom de la part del cos",
+        "description": "Identificació d'una única part física, ja sigui dins o del cos humà.",
+        "comment": "Aquest element de dades és l'únic punt de dades obligatori en aquest arquetip i s'ha d'utilitzar com el punt de dades primari per registrar una ubicació anatòmica amb un nom d'ús comú. És molt recomanable que el 'nom del lloc del cos' es registri de la manera més específica possible anatòmicament. Per exemple, enregistrar 'parpella superior' en lloc d'enregistrar 'parpella' amb 'superior' com a qualificador; 'cinquena costella' en lloc de 'costella' amb un qualificador numèric. Utilitzar els altres elements de dades per lateralitat, aspecte, regió i línia anatòmica per proporcionar més detall.\r\n\r\nAquest element de dades s'ha de codificar amb una terminologia capaç d'activar el suport a la decisió, sempre que sigui possible - un conjunt de termes apropiat per al seu ús aquí podria comprendre conceptes individuals o una llista de termes precoordinats. El text lliure només s'ha d'utilitzar si no hi ha una terminologia adequada disponible.\r\n\r\nSi el nom del lloc corporal ja està identificat en un arquetip en el qual s'ha imbricat aquest arquetip de localització anatòmica, llavors aquest element de dades pot ser redundant. No obstant això, podria ser raonable duplicar 'nom del lloc corporal' en aquest arquetip per donar suport a la consulta semàntica utilitzant aquest arquetip, en lloc de l'arquetip en el qual ha estat niat.\"",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Lateralitat",
+        "description": "El costat del cos on es troba la part del cos identificada.",
+        "comment": "*If the 'Body site name' includes a pre-coordinated term that already specifies laterality, this data element may be redundant. If the findings require documentation of a body site on both the left and right sides of the body, or involving both sides of a paired structure or region, use 'Left and right' only when the same anatomical site is affected on both sides and side-specific detail is not required. If the findings differ significantly between sides, each should be recorded as a separate instance of this archetype with the appropriate laterality. (en)",
+        "adl14_code": "at0002"
+    },
+    "at3": {
+        "text": "Esquerra",
+        "description": "La part esquerra del cos.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Dreta",
+        "description": "La part dreta del cos.",
+        "adl14_code": "at0004"
+    },
+    "id24": {
+        "text": "Informació",
+        "description": "Descripció narrativa que es pot utilitzar per ampliar i donar suport al 'nom de la part del cos'.",
+        "comment": "Per exemple: adjacent a la vora del vermilion; un tatuatge cobreix la meitat inferior d'aquesta àrea.",
+        "adl14_code": "at0023"
+    },
+    "id54": {
+        "text": "Estructura alternativa",
+        "description": "Informació addicional sobre el lloc anatòmic utilitzant enfocaments alternatius per descriure la mateixa part del cos.",
+        "comment": "Per exemple: ubicació relativa o ubicacions precises utilitzant coordenades.",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "Representació multimèdia",
+        "description": "Imatge o altres suports utilitzats per a la identificació de la part del cos.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Línia anatòmica",
+        "description": "Detall addicional utilitzant línies teòriques dibuixades a través d'estructures anatòmiques utilitzades per proporcionar un punt de referència coherent sobre el cos humà.",
+        "comment": "Les línies anatòmiques comunes s'han inclòs com un conjunt de valors, que es pot ampliar amb el temps, més una opció de text lliure. L'ús addicional d'aquest element de dades permet registrar la posició típica del ritme de l'àpex del cor en el cinquè espai intercostal, el costat esquerre i la línia central del clavicular. Si l'element de dades 'nom de la part del cos' utilitza termes precoordinats que inclouen la línia anatòmica, llavors aquest element de dades és redundant.",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Linia axilar medial",
+        "description": "Línia que corre verticalment per la superfície del cos, passant per l'àpex de l'axil·la.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Linia axilar anterior",
+        "description": "Línia que corre verticalment per la superfície del cos, passant pel plec axil·lar anterior.",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Linia axilar posterior",
+        "description": "Línia que corre verticalment per la superfície del cos, passant a través del plec axil·lar posterior.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Línia mitjana clavicular",
+        "description": "Línia que corre verticalment per la superfície del cos, paral·lela a la línia mitjana i que passa pel punt mitjà de la clavícula.",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Línia pupil·lar mitja",
+        "description": "Línia que corre verticalment per la cara a través del punt mitjà de la pupil·la quan mira directament cap endavant.",
+        "adl14_code": "at0060"
+    },
+    "at62": {
+        "text": "Línia mitja",
+        "description": "Línia que corre verticalment que divideix el cos en porcions esquerra i dreta, passant pel cap, la medul·la espinal i el melic. Alternativament pot referir-se a una línia que divideix una part del cos en dues porcions iguals, per exemple, un dit.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Línia mitja escapular",
+        "description": "Línia que corre verticalment per la superfície posterior del cos, paral·lela a la línia mitja i que passa pel punt inferior de l'escàpula.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "Aspecte",
+        "description": "Qualificació sobre l'aspecte específic de la part del cos identificada.",
+        "comment": "S'utilitza per augmentar la precisió de la identificació de la part del cos, si es requereix. S'han inclòs aspectes comuns com un conjunt de valors, que es pot ampliar amb el temps, a més d'una opció de text lliure. Suposa que el cos està sent descrit mentre està en la posició anatòmica; per exemple, uretra proximal; aspecte plantar del polze esquerre. També es poden descriure múltiples aspectes, si es requereix, permetent ocurrències 0..2; per exemple, una lesió pot estar a la paret del pit anterior/lateral esquerra (és a dir, anterolateral). Si l'element de dades \"nom de la part del cos\" utilitza termes precoordinats que inclouen l'aspecte, llavors aquest element de dades és redundant.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Part específica",
+        "description": "Informació addicional utilitzant una regió específica o un punt del o dins del cos del pacient.",
+        "comment": "S'utilitza per augmentar la precisió de la identificació del lloc del cos, si es requereix. Per exemple, el quadrant superior dret o el punt de McBurney a la paret abdominal o l'articulació interfalangial del dit gran. Si l'element de dades \"nom de la part del cos\" utilitza termes precoordinats que inclouen el lloc específic, llavors aquest element de dades és redundant.\r\nEn la majoria de situacions aquest serà un únic lloc específic. Aquest element de dades té múltiples ocurrències per donar suport a casos d'ús menys comuns que necessiten identificar una única ubicació anatòmica que implica dos o més llocs específics adjacents i continus. Per exemple, descriure el lloc específic d'un únic tumor que s'estén a través de les costelles 2a, 3a i 4a.",
+        "adl14_code": "at0065"
+    },
+    "at67": {
+        "text": "Línia mitjana",
+        "description": "Cap a la línia mitjana de la part del cos.",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "Lateral",
+        "description": "Cap al lateral, o vora, de la part del cos.",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Superior",
+        "description": "Per sobre de la part del cos, sovint significa cap al cap.",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "Inferior",
+        "description": "Per sota de la part del cos, sovint significa cap als peus.",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "Anterior",
+        "description": "Cap a la part davantera, o superfície ventral, de la part del cos.",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "Posterior",
+        "description": "Cap a la part posterior, o la superfície dorsal, de la part del cos.",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "Proximal",
+        "description": "Més central o més proper al punt d'únió, i normalment descrivint part d'un membre, dit o apèndix.",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "Distal",
+        "description": "Més perifèric, o més enllà del punt d'unió, i normalment descrivint part d'una extremitat, dit o apèndix.",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "Palmar",
+        "description": "Cap al palmell de la mà.",
+        "adl14_code": "at0075"
+    },
+    "at76": {
+        "text": "Plantar",
+        "description": "Cap a la planta del peu.",
+        "adl14_code": "at0076"
+    },
+    "at77": {
+        "text": "Mig",
+        "description": "Al mig de la part del cos.",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "Oral",
+        "description": "Cap a la boca. Normalment s'utilitza per descriure ubicacions dins del sistema digestiu.",
+        "adl14_code": "at0078"
+    },
+    "at79": {
+        "text": "Anal",
+        "description": "Cap a l'anus. Normalment s'utilitza per descriure ubicacions dins del sistema digestiu.",
+        "adl14_code": "at0079"
+    },
+    "at80": {
+        "text": "Profund",
+        "description": "Lluny de la superfície del la part del cos.",
+        "adl14_code": "at0080"
+    },
+    "at81": {
+        "text": "Superficial",
+        "description": "Cap a la superfície de la part del cos.",
+        "adl14_code": "at0081"
+    },
+    "at82": {
+        "text": "Dorsal",
+        "description": "Cap a la part posterior de la mà o superior del peu. S'ha d'utilitzar com a oposats de palmar o plantar, no com a sinònim de posterior.",
+        "adl14_code": "at0082"
+    },
+    "at83": {
+        "text": "*Right and left (en)",
+        "description": "*Both the right and sides of the body, or involving both sides of a paired organ, body structure, or anatomical region. (en)",
+        "adl14_code": "at0083"
+    },
+    "ac9000": {
+        "text": "Lateralitat (synthesised)",
+        "description": "El costat del cos on es troba la part del cos identificada. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Aspecte (synthesised)",
+        "description": "Qualificació sobre l'aspecte específic de la part del cos identificada. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Línia anatòmica (synthesised)",
+        "description": "Detall addicional utilitzant línies teòriques dibuixades a través d'estructures anatòmiques utilitzades per proporcionar un punt de referència coherent sobre el cos humà. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

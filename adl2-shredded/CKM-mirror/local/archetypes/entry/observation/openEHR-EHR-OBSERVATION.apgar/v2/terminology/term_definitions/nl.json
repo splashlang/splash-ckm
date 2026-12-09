@@ -1,0 +1,149 @@
+{
+    "id1": {
+        "text": "Apgar score",
+        "description": "*A tool to assess the clinical status of the newborn infant immediately after birth and their response to resuscitation. (en)",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "1 minuut",
+        "description": "Apgar score 1 minuut na de geboorte.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "*Heart rate (en)",
+        "description": "Opnemen van de hartslag van het kind.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Afwezig",
+        "description": "Er is geen hartslag te zien, voelen of horen.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "<100 slagen per minuut",
+        "description": "Hartfrequentie minder dan 100 slagen per minuut.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "≥100 slagen per minuut",
+        "description": "Hartslag hoger of gelijk aan 100 slagen per minuut.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Ademhalingsinspanning",
+        "description": "Observatie van de ademhalingsinspanning van het kind.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Afwezig",
+        "description": "Geen ademhalingsinspanning.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Matig of onregelmatig",
+        "description": "Enige ademhalingsinspanning, beweging van de borst.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Normaal",
+        "description": "Normale ademhaling of huilend.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Spiertonus",
+        "description": "Observatie van de spiertonus van het kind.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Slap",
+        "description": "Geen spontane bewegingen.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Verminderde tonus",
+        "description": "Enige flexie van de ledematen.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Normale tonus",
+        "description": "Normale, krachtige bewegingen.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Reactie op prikkels",
+        "description": "Observatie van de reactie van het kind op een irritante prikkeling, bijvoorbeeld het uitzuigen van de keel en neus met een zachte rubberen katheter.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Geen reactie",
+        "description": "Geen reactie op prikkeling.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Verminderde reactie",
+        "description": "Grimas of zwak huilen bij prikkeling.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Normale reactie",
+        "description": "Grimas en niezen, hoesten of terugtrekken bij prikkeling.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Huidskleur",
+        "description": "Observatie van de huidskleur van het kind.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Helemaal blauw",
+        "description": "Lichaam en extremiteiten zijn blauw.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Lichaam is roze, extremiteiten blauw",
+        "description": "Het lichaam van het kind is roze, de extremiteiten zijn blauw.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Helemaal roze",
+        "description": "Lichaam en extremiteiten zijn roze, geen cyanose.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Totaal",
+        "description": "*The total sum of each component parameter for the Apgar score. (en)",
+        "comment": "*If the total is to be calculated, it is necessary for all 5 component values to be recorded. (en)",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "2 minuten",
+        "description": "Apgar score 2 minuten na de geboorte.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "3 minuten",
+        "description": "Apgar score 3 minuten na de geboorte.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "5 minuten",
+        "description": "Apgar score 5 minuten na de geboorte.",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "10 minuten",
+        "description": "Apgar score 10 minuten na de geboorte.",
+        "adl14_code": "at0031"
+    },
+    "id38": {
+        "text": "Any event",
+        "description": "Apgar score op elk toe te voegen tijdstip, indien nodig",
+        "adl14_code": "at0037"
+    },
+    "id41": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)",
+        "comment": "*For example: local information requirements; or additional metadata to align with FHIR. (en)",
+        "adl14_code": "at0040"
+    }
+}

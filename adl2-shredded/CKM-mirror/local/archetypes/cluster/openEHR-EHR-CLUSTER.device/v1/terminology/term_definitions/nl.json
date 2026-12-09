@@ -1,0 +1,110 @@
+{
+    "id1": {
+        "text": "Medisch hulpmiddel",
+        "description": "Een instrument, apparaat, implantaat, materiaal of dergelijke dat wordt gebruikt bij het verlenen van gezondheidszorg. In deze context omvat een medisch hulpmiddel een breed scala aan hulpmiddelen die op verschillende fysische, mechanische, thermische of soortgelijke manieren werken, maar sluit specifiek hulpmiddelen uit die op medicinale wijze werken, zoals farmacologische, metabolische of immunologische methoden. De reikwijdte omvat zowel wegwerpapparaten als duurzame of blijvende hulpmiddelen waarvoor tracking, onderhoudsactiviteiten of regelmatige kalibratie nodig zijn, waarbij wordt erkend dat elk type apparaat specifieke vereisten voor gegevensregistratie heeft.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Naam hulpmiddel",
+        "description": "Identificatie van het medische hulpmiddel, bij voorkeur door middel van een algemene naam, een formeel volledig beschrijvende naam of, indien vereist, per klasse of categorie van het hulpmiddel.",
+        "comment": "Dit gegevenselement legt de term, woordgroep of categorie vast die in de klinische praktijk wordt gebruikt. Bijvoorbeeld: <merknaam><machine> (XYZ audiometer); <maat> <merknaam> <intraveneuze katheter> (14G Jelco IV-katheter); of <merknaam/type> <implantaat>. Waar mogelijk is codering met een terminologie wenselijk, hoewel dit plaatselijk kan zijn en afhankelijk is van de beschikbare lokale voorraden.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Omschrijving",
+        "description": "Verhalende beschrijving van het medische hulpmiddel.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Type",
+        "description": "De categorie of het soort hulpmiddel.",
+        "comment": "Niet van toepassing als er al een categorie is vastgelegd in 'Naam hulpmiddel'.\r\n Voorbeeld: als het 'Hulpmiddel' de naam 'urinekatheter' heeft; het 'Type' kan worden geregistreerd als 'verblijfs' of 'condoom'. Codering met een terminologie is waar mogelijk wenselijk. Dit kan het gebruik van GTIN- of EAN-nummers omvatten.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Fabrikant",
+        "description": "Naam van de fabrikant.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Fabricagedatum",
+        "description": "Datum waarop het hulpmiddel is vervaardigd.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Batch/serie-nummer",
+        "description": "Het nummer dat door de fabrikant is toegekend en dat een groep artikelen identificeert die tegelijkertijd zijn vervaardigd, meestal te vinden op het etiket of het verpakkingsmateriaal.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Verloopdatum",
+        "description": "Datum waarna het hulpmiddel/product niet meer geschikt is voor gebruik, meestal te vinden op het hulpmiddel zelf of afgedrukt op de bijbehorende verpakking.",
+        "comment": "Deze datum is meestal alleen van toepassing op hulpmiddelen voor eenmalig gebruik of wegwerpartikelen.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Toelichting",
+        "description": "Aanvullend beschrijving over het hulpmiddel dat niet in andere velden is vastgelegd.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Eigenschappen",
+        "description": "Verdere details over specifieke eigenschappen van het medische hulpmiddel.",
+        "adl14_code": "at0009"
+    },
+    "id19": {
+        "text": "Componenten",
+        "description": "Aanvullende gestructureerde informatie over geïdentificeerde componenten van het hulpmiddel.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Assetmanagement",
+        "description": "Verdere details over beheer en onderhoud van het hulpmiddel.",
+        "comment": "Bijvoorbeeld: Eigenaar, Contactgegevens, Locatie, Netwerkadres, Datum voor vervanging, Kalibratiegegevens etc.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Serienummer",
+        "description": "Nummer toegewezen door de fabrikant dat op het hulpmiddel, het etiket of de bijbehorende verpakking kan worden gevonden en dat specifiek moet zijn voor elk hulpmiddel.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Unieke hulpmiddelenidentificatie (UDI)",
+        "description": "Een numerieke of alfanumerieke tekenreeks die binnen een bepaald systeem aan dit hulpmiddel is gekoppeld.",
+        "comment": "Vaak als streepjescode op het hulpmiddel aanwezig.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Catalogusnummer",
+        "description": "Het exacte nummer dat door de fabrikant is toegekend, zoals het wordt vermeld in de catalogus van de fabrikant, op de hulpmiddeletiketten of in de bijbehorende verpakking.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Modelnummer",
+        "description": "Het exacte modelnummer toegewezen door de fabrikant en te vinden op het hulpmiddeletiket of de bijbehorende verpakking.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Ander identificatie",
+        "description": "Niet-gespecificeerde identifier, die verder kan worden gespecificeerd in een sjabloon of tijdens runtime.",
+        "comment": "Codering van de naam van de identifier met een coderingssysteem is wenselijk, indien aanwezig.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Softwareversie",
+        "description": "Identificatie van de versie van de software die in het medische hulpmiddel wordt gebruikt.",
+        "comment": "Wanneer het medische hulpmiddel een daadwerkelijke softwaretoepassing is, noteer dan de versie van de software met behulp van dit gegevenselement. Als het medische hulpmiddel meerdere softwareapplicaties bevat, registreert u elke softwarecomponent in een apart CLUSTER-archetype binnen de Componenten slot - ofwel als een geneste instantie van een ander CLUSTER.device-archetype of met behulp van een CLUSTER-archetype dat speciaal is ontworpen voor het vastleggen van softwaredetails (maar nog niet beschikbaar ten tijde van de ontwikkeling van dit archetype).",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Uitbreiding",
+        "description": "Aanvullende informatie die vereist is om de lokale context vast te leggen of in lijn te brengen met andere referentie-modellen/formalismen.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Multimedia",
+        "description": "Digitale afbeelding van het hulpmiddel.",
+        "comment": "Bijvoorbeeld: een technisch schema van een hulpmiddel, of een digitale afbeelding.",
+        "adl14_code": "at0027"
+    }
+}

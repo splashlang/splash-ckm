@@ -1,0 +1,322 @@
+{
+    "id1": {
+        "text": "Orden de medicamento",
+        "description": "Una orden para un medicamento, vacuna, producto nutricional u otro ítem terapéutico para un individuo identificado.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Orden",
+        "description": "Detalles de la orden requerida.",
+        "adl14_code": "at0001"
+    },
+    "id5": {
+        "text": "Identificador de la orden",
+        "description": "Identificador unívoco de la orden de medicamento.",
+        "comment": "Este elemento permite que ocurrencias múltiples puedan ser definidas mas explícitamente en tiempo de ejecución si así se requiere.",
+        "adl14_code": "at0004"
+    },
+    "id9": {
+        "text": "Extensión",
+        "description": "Información adicional requerida para representar contenidos locales o para compatibilizar con otros modelos o formalismos de referencia.",
+        "comment": "Por ejemplo: requerimientos locales de información o metadatos para compatibilizar con equivalentes FHIR o CIMI.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Descripción de las directivas generales",
+        "description": "Descripción narrativa completa del modo en que el ítem ordenado debe ser utilizado.",
+        "comment": "Esta narrativa normalmente debería subsumir los datos contenidos en 'cantidad de dosis', 'temporalidad de la dosis', y cualquier otra instrucción adicional para el uso. Cuando las directivas de la dosis del medicamento se encuentran completamente incluidas en las dosis estructuradas y computables, este elemento debería contener su equivalente narrativo, generalmente autogenerado. Si no resulta posible representar la directiva de dosis en forma computable, no se recomienda una representación parcial y las directivas solo deberán ser registradas como narrativa utilizando este elemento.",
+        "adl14_code": "at0009"
+    },
+    "id12": {
+        "text": "Criterio de comienzo de la orden",
+        "description": "La condición frente a la cual se debe comenzar la administración o uso.",
+        "comment": "Por ejemplo: 'Comenzar si los síntomas recurren'. Esto se utiliza como un pre-condición que debería gatillar el inicio del curso completo de la medicación y no como la administración 'según necesidad' de una orden activa.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Fecha y hora de comienzo de la orden",
+        "description": "La fecha y hora (esta última opcional) de comienzo del uso del ítem ordenado.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Fecha y hora de finalización de la orden",
+        "description": "La fecha y hora (esta última opcional) para la cual se planea discontinuar el uso del ítem ordenado.",
+        "adl14_code": "at0013"
+    },
+    "id17": {
+        "text": "Criterio de finalización de la orden",
+        "description": "La condición frente a la cual se debe discontinuar la administración o uso.",
+        "comment": "Por ejemplo: 'Discontinuar ante la desaparición de los síntomas''.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Indicación clínica",
+        "description": "La razón clínica para el uso del ítem ordenado.",
+        "comment": "Pro ejemplo 'Angina'. Este elemento puede ocurrir múltiples veces. No esta destinado a contener una indicación de autorización con fines administrativos.",
+        "adl14_code": "at0018"
+    },
+    "id45": {
+        "text": "Instrucciones adicionales",
+        "description": "Instrucciones adicionales acerca de como utilizar o almacenar el ítem ordenado.",
+        "comment": "Por ejemplo: precauciones tales como 'tomar junto con un alimento', 'evitar pomelo', 'disolver en agua', 'guardar en sitio fresco y seco'. Este elemento puede ocurrir múltiples veces y debe ser codificado mediante una terminología de referencia cuando sea posible.",
+        "adl14_code": "at0044"
+    },
+    "id48": {
+        "text": "Directivas parseables",
+        "description": "La de las directivas en forma de texto parseable y computable.",
+        "comment": "Generalmente esto solo se utiliza cuando se transfiere información entre sistemas legados. Por ejemplo: '10mg bd; 20mg n' como utiliza la NHS Dose syntax (en desarrollo).",
+        "adl14_code": "at0047"
+    },
+    "id51": {
+        "text": "Duración de la orden completada",
+        "description": "El período de tiempo durante el cual el individuo/paciente ha estado recibiendo el item ordenado como parte de la orden completa panificaa pero previo a la emisión de esta orden.",
+        "comment": "Por ejemplo: Para registrar que el paciente ya había estado tomando antibióticos tres días previos a la admisión, en el contexto de un curso de 7 días.",
+        "adl14_code": "at0050"
+    },
+    "id52": {
+        "text": "Dosis máxima",
+        "description": "Detalles acerca de la dosis máxima acumulativa permitida para un lapso definido para el ítem ordenado.",
+        "comment": "Por ejemplo: 'hasta 1 gramo por día'. Este cluster permite múltiples instancias que permitan representar múltiples dosis máximas que puedan aplicar a diferentes lapsos. La dosis máxima de por vida no debe registrarse aquí ya que se refiere a ordenes múltiples a través del tiempo.",
+        "adl14_code": "at0051"
+    },
+    "id54": {
+        "text": "Período permitido",
+        "description": "El período de tiempo permitido para la dosis máxima calculada.",
+        "comment": "Ejemplo: 24 horas.",
+        "adl14_code": "at0053"
+    },
+    "id61": {
+        "text": "Administraciones realizadas",
+        "description": "La cantidad de administraciones del ítem ordenado que ya han sido completadas como parte de la orden completa pero previo a la emisión de esta orden.",
+        "comment": "Por ejemplo: Para registrar que el paciente ya ha tomado dos tabletas del antibiótico de un curso de tres días, previo a ser dado de alta desde el hospital para su traslado a un hogar de ancianos.",
+        "adl14_code": "at0060"
+    },
+    "id63": {
+        "text": "Seguridad del medicamento",
+        "description": "Detalles acerca de la seguridad del ítem ordenado.",
+        "adl14_code": "at0062"
+    },
+    "id65": {
+        "text": "¿Problema de seguridad ignorado por excepción?",
+        "description": "Confirmación por parte del prescriptor de que la dosis normal o un límite de seguridad han sido ignorados por circunstancias excepcionales.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Cantidad a dispensar",
+        "description": "Detalles acerca de la cantidad del ítem ordenado a dispensar.",
+        "comment": "Este SLOT permite la variación local en diferentes jurisdicciones respecto de la gestión de la cantidad del medicamento que debe ser dispensada.",
+        "adl14_code": "at0065"
+    },
+    "id70": {
+        "text": "Directivas de autorización",
+        "description": "Detalles sobre la autorización del ítem ordenado, incluyendo ayuda para autoadministración local, y politicas frente a problemas y ratificaciones.",
+        "comment": "Por ejemplo: Detalles sobre el provisión de repeticiones de receta. Este SLOT permite variaciones locales para las diferentes jurisdicciones respecto de autorización y re-autorizaciones que deban ser gestionadas.",
+        "adl14_code": "at0069"
+    },
+    "id71": {
+        "text": "Ítem medicamentoso",
+        "description": "Nombre del medicamento, vacuna, u otro ítem terapéutico o prescribible que es ordenado",
+        "comment": "Dependiendo del contexto de prescripción este campo puede ser utilizado para una prescripción basada tanto en genéricos como en productos. Este campo puede ser utilizado para registrar ordenes de diferentes medicamentos estrechamente vinculados que son prescriptos como paquete único. Se recomienda fuertemente que este atributo sea codificado mediante una terminología capaz de disparar procesos de apoyo a la decisión cuando esto sea posible. El alcance de la codificación puede variar desde el simple nombre del medicamento hasta los detalles estructurados del paquete a ser utilizado. El texto libre solo debe ser utilizado cuando no exista una terminología disponible.",
+        "adl14_code": "at0070"
+    },
+    "id92": {
+        "text": "Ruta",
+        "description": "La ruta o vía de administración a través de la cual el ítem ordenado debe ser administrado en el cuerpo del sujeto.",
+        "comment": "Por ejemplo: `oral´, `intravenoso´, o `tópico´.\r\nLa codificación de la ruta mediante una terminología debe preferirse cuando sea posible. Se pueden especificar múltiples rutas potenciales.",
+        "adl14_code": "at0091"
+    },
+    "id93": {
+        "text": "Sitio corporal",
+        "description": "Nombre del sitio de administración del ítem ordenado.",
+        "comment": "Por ejemplo: 'brazo izquierdo', 'catéter endovenoso de la mano derecha'.\r\nLa codificación del sitio corporal mediante una terminología debe preferirse cuando sea posible.",
+        "adl14_code": "at0092"
+    },
+    "id94": {
+        "text": "Sitio corporal estructurado",
+        "description": "Descripción estructurada del sitio de administración del ítem ordenado.",
+        "adl14_code": "at0093"
+    },
+    "id95": {
+        "text": "Método de administración",
+        "description": "La técnica o dispositivo mediante el cual el ítem ordenado será administrado.",
+        "comment": "Por ejemplo: 'a través de inyección en Z', 'por nebulización'. La codificación del método mediante una terminología debe preferirse cuando sea posible.",
+        "adl14_code": "at0094"
+    },
+    "id96": {
+        "text": "Detalles del dispositivo de administración",
+        "description": "Detalles del dispositivo médico utilizado para asistir en la administración del ítem ordenado.",
+        "adl14_code": "at0095"
+    },
+    "id106": {
+        "text": "Información para el paciente",
+        "description": "Instrucciones adicionales dirigidas al individuo/paciente o a sus tutores.",
+        "comment": "Por ejemplo: 'Para disminuir su presión arterial', 'Para evitar la coagulación de su sangre'. Este elemento puede ocurrir múltiples veces y debe ser codificado mediante una terminología de referencia cuando sea posible.",
+        "adl14_code": "at0105"
+    },
+    "id107": {
+        "text": "Instrucciones de dispensación",
+        "description": "Instrucción adicional dirigida principalmente a la persona que dispensa el ítem ordenado.",
+        "comment": "Ejemplo: Instrucciones detalladas para la dispensación de opioides por fases.",
+        "adl14_code": "at0106"
+    },
+    "id108": {
+        "text": "Instrucciones de monitoreo",
+        "description": "Instrucciones adicionales que brindan recomendaciones o monitoreos requeridos para el ítem ordenado.",
+        "comment": "Por ejemplo: 'Por favor revise su función renal dentro de dos semanas'. Este elemento puede ocurrir múltiples veces.",
+        "adl14_code": "at0107"
+    },
+    "id113": {
+        "text": "Resumen de orden",
+        "description": "Información resumida acerca del uso del ítem ordenado, tal como el estado actual o ciertas fechas clave, generalmente utilizado en contexto no vinculados a una prescripción.",
+        "comment": "Un resumen del curso puede ser requerido cuando se transmite información sobre medicación entre sistemas o para la representación de una declaración FHIR. Por ejemplo: como parte de una derivación, un resumen de atención en emergencia o como una nota de alta.",
+        "adl14_code": "at0112"
+    },
+    "id114": {
+        "text": "Detalle de la orden",
+        "description": "Detalles aplicados a la orden en su totalidad.",
+        "adl14_code": "at0113"
+    },
+    "id130": {
+        "text": "Directivas para dispensación",
+        "description": "Directivas relativas a la dispensación del ítem ordenado.",
+        "adl14_code": "at0129"
+    },
+    "id131": {
+        "text": "Cantidad máxima",
+        "description": "*The maximum, cumulative amount of medication which should be administered within the allowed period. (en)",
+        "comment": "*For example: 1 ml, 1.5 mg, 0.125 g. (en)",
+        "adl14_code": "at0130"
+    },
+    "id133": {
+        "text": "Directiva de sustitución",
+        "description": "Permisos para la sustitución por un ítem bioequivalente.",
+        "comment": "En muchas jurisdicciones se permite la sustitución, en el punto de dispensa o aprovisionamiento, de un ítem ordenado como forma genérica o como una marca comercial diferente por otro que ha sido determinado como bioequivalente. En otros casos la sustitución es asumida y el clínico debe indicar explícitamente la no sustitución.",
+        "adl14_code": "at0132"
+    },
+    "id140": {
+        "text": "Prioridad",
+        "description": "Un indicador de la urgencia con la cual el ítem ordenado debe ser dispensado.",
+        "comment": "Por ejemplo 'Urgente'. Esto debe ser configurado o especializado de acuerdo con listas locales. Algunas jurisdicciones ermiten que las instrucciones de dispensa sen marcadas como 'urgente' para que el dispensario las gestione mas rápidamente.",
+        "adl14_code": "at0139"
+    },
+    "id144": {
+        "text": "*Medication details (en)",
+        "description": "*Structured details about the overall medication including strength, form and constituent substances. (en)",
+        "comment": "Utilizar este SLOT cuando la descripción detallada de los ítems ordenados debe ser explícitamente declarada.",
+        "adl14_code": "at0143"
+    },
+    "id149": {
+        "text": "Propósito terapéutico",
+        "description": "El propósito terapéutico general del ítem ordenado.",
+        "comment": "Por ejemplo: 'alivio del dolor'; 'cuidado paliativo'; 'profilaxis a baja dosis'; 'rehidratación'; 'infusión nutricional';",
+        "adl14_code": "at0148"
+    },
+    "id151": {
+        "text": "Dosis diaria total efectiva",
+        "description": "Detalles de la dosis diaria total efectiva el ítem ordenado y que se espera administrar.",
+        "comment": "La dosis diaria total registra la dosis efectiva esperada y por lo tanto permite la titulación de una dosis inicial baja que alcanza la dosis efectiva en un período de tiempo. Esta no es en si misma la dosis que se tiene como objetivo sino la dosis diaria efectiva para alcanzar el objetivo. En algunas circunstancias la dosis diaria total puede calcularse a partir de directivas computables en tanto que en otras debe ser manualmente registrada.",
+        "adl14_code": "at0150"
+    },
+    "id152": {
+        "text": "Cantidad diaria total",
+        "description": "La cantidad del ítem ordenado que puede ser consumida diariamente si se la administra como se ha planificado.",
+        "comment": "*For example '20 mg'. (en)",
+        "adl14_code": "at0151"
+    },
+    "id155": {
+        "text": "Razón de la no sustitución",
+        "description": "La razón por la cual un ítem ordenado no debe ser sustituido al momento de la dispensa.",
+        "comment": "Por ejemplo: 'La preparación genérica no es bioequivalente'.",
+        "adl14_code": "at0154"
+    },
+    "id156": {
+        "text": "Fecha de inicio de la dispensa",
+        "description": "La fecha a partir de la cual se permite la dispensa del ítem ordenado por primera vez.",
+        "comment": "Puede ser utilizado para controlar el tiempo de dispensa de medicamentos con potencial para abuso. Por ejemplo benzodiacepinas o analgésicos.",
+        "adl14_code": "at0155"
+    },
+    "id162": {
+        "text": "Fecha de expiración de la dispensa",
+        "description": "La fecha posterior a la cual el ítem ordenado o puede ser legalmente dispensado.",
+        "comment": "En algunas jurisdicciones, las órdenes de dispensa pueden tener una fecha de expiración a partir de la cual la prescripcion no puede ser dispensada.",
+        "adl14_code": "at0161"
+    },
+    "id163": {
+        "text": "Razón para ignorar la seguridad",
+        "description": "La razón por la cual se ignoró un problema de seguridad clínica o una dosis máxima.",
+        "comment": "Por ejemplo: 'No responde a la dosis máxima recomendada. Situación crítica.', 'La penicilina es el único tratamiento válido, la probabilidad real de alergia a la penicilina es baja.'.",
+        "adl14_code": "at0162"
+    },
+    "id166": {
+        "text": "Propósito",
+        "description": "Descripción de la razón por la cual se registró una dosis diaria total efectiva.",
+        "comment": "Por ejemplo: 'Control de hipertensión', 'Dosis objetivo 20 mg diarios' La descripción puede ser utilizada para identificar un nombre, frase o párrafo acerca del propósito tenido para registrar la dosis diaria total efectiva, generalmente para permitir la titulación dirigida a una dosis objetivo específica.\r\nLa dosis objetivo puede ser registrada aquí o, mas comúnmente como parte del arquetipo EVALUATION.Goal que debe asociarse a este.",
+        "adl14_code": "at0165"
+    },
+    "id167": {
+        "text": "Detalles adicionales",
+        "description": "Dealles adicionales estructurados acerca del ítem ordenado que pueden no haber sido representados en otros campos.",
+        "adl14_code": "at0166"
+    },
+    "id168": {
+        "text": "Comentario",
+        "description": "Narrativa adicional relativa a datos del medicamento que pueden no haber sido representados en otros campos.",
+        "adl14_code": "at0167"
+    },
+    "at168": {
+        "text": "Permitida",
+        "description": "La sustitución del medicamento por un bioequivalente es permitida.",
+        "adl14_code": "at0168"
+    },
+    "at169": {
+        "text": "No permitida",
+        "description": "La sustitución del medicamento por un bioequivalente no es permitida.",
+        "adl14_code": "at0169"
+    },
+    "id171": {
+        "text": "Detalles para la dispensa",
+        "description": "Mayores detalles relativos a las diectivas de dispensación.",
+        "comment": "Este SLOT permite representar variaciones locales para diferentes jurisdicciones respecto de la dispensa de medicamentos.",
+        "adl14_code": "at0170"
+    },
+    "id172": {
+        "text": "Alerta de seguridad omitida",
+        "description": "Un problema de seguridad reconocido para el sujeto y el ítem ordenado, tal como una alergia, la duplicación de una droga o una contraindicación, normalmente registrada solo cuando el mismo es deliberadamente ignorado.",
+        "comment": "Por ejemplo: 'alérgico a la penicilina', 'atenolol duplicado'.",
+        "adl14_code": "at0171"
+    },
+    "id174": {
+        "text": "Descripción de las directivas específicas",
+        "description": "La descripción narrativa de una parte específica de las directivas generales.",
+        "comment": "En determinadas situaciones es común dividir la descripción narrativa general en segmentos específicos, también narrativos. Por ejemplo, en el contexto hospitalario es común separar las directivas generales en 'Cantidad de dosis' y 'frecuencia de la dosis', ambas como texto narrativo. Estos términos pueden ser aplicados como una plantilla o en tiempo de ejecución.",
+        "adl14_code": "at0173"
+    },
+    "id175": {
+        "text": "Justificación de la dosis",
+        "description": "La descripción de la justificación utilizada para calcular la cantidad o frecuencia de administración de una dosis cuando este depende de otro factor.",
+        "comment": "Por ejemplo: 'ajustada por amputación'.",
+        "adl14_code": "at0174"
+    },
+    "id178": {
+        "text": "Directivas estructuradas de dosis y frecuencia",
+        "description": "Detalles de las directivas estructuradas de dosis y frecuencia.",
+        "comment": "*This SLOT has been designed to be used with the CLUSTER.therapeutic_direction archetype to enable recording of a complex set of dosage and timing directions. While it's possible to use other CLUSTER archetypes within this SLOT, it's strongly advised to do so only when predictable queryability is not a priority. (en)",
+        "adl14_code": "at0177"
+    },
+    "id179": {
+        "text": "Omisión asunto de seguridad",
+        "description": "La omisión de una cuestión de seguridad conocida o detectada que aplica al sujeto y al ítem de la orden, tal como una alergia, la duplicación de droga o una contraindicación.",
+        "adl14_code": "at0178"
+    },
+    "id180": {
+        "text": "*Clinician guidance (en)",
+        "description": "*Advice to future prescribers/dispensers about the ongoing, long term order. (en)",
+        "comment": "*For example: 'don't allow brand substitution' or advice regarding using a specific brand to avoid fillers that cause reactions. (en)",
+        "adl14_code": "at0179"
+    },
+    "ac9000": {
+        "text": "Directiva de sustitución (synthesised)",
+        "description": "Permisos para la sustitución por un ítem bioequivalente. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

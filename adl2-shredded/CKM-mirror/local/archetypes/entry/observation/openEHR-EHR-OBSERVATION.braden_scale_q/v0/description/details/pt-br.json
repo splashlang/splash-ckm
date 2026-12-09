@@ -1,0 +1,15 @@
+{
+    "language": "[ISO_639-1::pt-br]",
+    "purpose": "Registrar informações sobre os fatores utilizados para avaliar o risco de desenvolvimento de úlceras por pressão e a pontuação total da Escala de Braden.",
+    "use": "Use para avaliar o risco de desenvolvimento de úlceras por pressão em uma população adulta ou para crianças com 5 anos ou mais, tanto em ambientes hospitalares quanto em comunitários.\r\n\r\nExistem duas variantes comumente utilizadas - uma destinada a uso hospitalar e outra a uso doméstico. Elas diferem apenas na descrição do elemento de dados de umidade onde a frequência de mudança de cama é descrita como \"três vezes em 24 horas\" para uso doméstico ou \"uma vez por turno\" para uso hospitalar. Como estas duas descrições tem o mesmo significado essencial, este arquétipo usou a formulação mais aplicável, baseada na variante de uso doméstico.\r\n\r\nEnquanto os arquétipos openEHR estão todos disponíveis gratuitamente sob uma licença aberta, o conteúdo específico deste arquétipo de Escala de Braden é protegido por direitos autorais. Qualquer uso deste arquétipo dentro de implementações deve estar em conformidade com os termos estabelecidos pelos proprietários de direitos autorais.\r\n\r\nDeclaração de direitos autorais: Barbara Braden and Nancy Bergstrom, 1988 All rights reserved\r\n\r\nInformações sobre direitos autorais: http://bradenscale.com/copyright.htm",
+    "misuse": "Não deve ser utilizado a menos que os termos dos direitos autorais tenham sido observados - consulte os detalhes em http://bradenscale.com/copyright.htm. \r\n\r\nA escala de Braden não deve ser utilizada para crianças entre 21 dias e 5 anos. Use um arquétipo projetado especificamente para a escala de Braden Pediátrica.\r\n\r\nA escala de Braden não deve ser utilizada para ser utilizada para crianças menores de 21 dias. Use um arquétipo projetado especificamente para a escala de Braden Neonatal.\r\n\r\n",
+    "keywords": [
+        "pressão",
+        "ferida",
+        "úlcera",
+        "Braden",
+        "adulto",
+        "score",
+        "avaliação"
+    ]
+}

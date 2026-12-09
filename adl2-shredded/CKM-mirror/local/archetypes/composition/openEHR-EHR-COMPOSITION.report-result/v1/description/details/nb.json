@@ -1,0 +1,17 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "Generisk COMPOSITION-arketype som skal inneholde informasjon om resultatet av en undersøkelse eller vurdering.",
+    "use": "Brukes som en generisk arketype for informasjon om resultatet av en frittstående undersøkelse eller vurdering, eller en gruppe av relaterte resultater.\r\n\r\nDet er forventet at hver COMPOSITION.report-resultat arketype vil inneholde minst én OBSERVATION-arketype som vil inneholde undersøkelsesresultatene, men avhengig av kompleksiteten av undersøkelsen eller vurderingene kan også andre arketyper inkluderes for å gi en fullstendig klinisk kontekst.\r\n\r\nVanlige bruksområder kan være:\r\n- Ett eller flere patologi/laboratoriesvar;\r\n- Ett eller flere bildediagnostiske svar;\r\n- EKG-svar\r\n- Vurdering av audiogram.\r\nInnholdskomponenten er bevisst latt være ubegrenset. Dette tillater bruk av enhver SECTION- og/eller ENTRY-arketype som er nødvendig/hensiktsmessig i templaten brukt i den aktuelle kliniske konteksten.en)",
+    "misuse": "Skal ikke brukes for rapporter som ikke er knyttet til et svar på en prøve eller undersøkelse. Bruk den generiske COMPOSITION.report eller en annen passende formåls-spesifikk COMPOSITION.\r\n\r\nSkal ikke brukes til prøve- eller undersøkelsessvar som er registrert som en del av et konsultasjonsnotat, for eksempel Glasgow Coma Scale i forbindelse med en akutt konsultasjon. For dette eksempelet bruk OBSERVATION.glasgow_coma_scale arketypen som en komponent i arketypen COMPOSITION.encounter for dette formålet.",
+    "keywords": [
+        "rapport",
+        "test",
+        "prøve",
+        "svar",
+        "resultat",
+        "diagnostikk",
+        "undersøkelse",
+        "informasjon",
+        "vurdering"
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere sammendrag eller detaljer om et individs tidligere og nåværende bruk av alkohol.",
+    "use": "Brukes for å registrere sammendrag eller detaljer om et individs tidligere og nåværende bruk av alkohol.\r\n\r\nDenne arketypen er tenkt brukt til å registrere informasjon om både nåværende og tidligere bruk av alkohol.\r\n\r\nRammen for denne arketypen er å dokumentere alle typer alkoholinntak, fordi konsum av alkohol er forbundet med helserisiko.\r\n\r\nHistorikken knyttet til økt eller redusert bruk av hver type alkoholholdig drikk over tid kan registreres ved å bruke clusteret 'Per episode'. Clusteret kan repeteres. Denne samlingen dataelementer tillater detaljert registrering av alkoholrelatert atferd per type alkoholholdig drikk, for eksempel dersom individet drikker øl hver dag, vin hver fredag og sprit av og til på fest.\r\n\r\nAvgjørelsen om når én episode avslutter og en ny episode starter, skal reflektere de lokale preferansene for datainnsamling, for eksempel dersom individet:\r\n- slutter i en periode av signifikant varighet (hva som er 'signifikant varighet' vil mest sannsynlig være definert lokalt), eller\r\n- gjør en signifikant endring i inntaksmengden av, eller mønsteret i sin alkoholbruk.\r\n\r\nClusteret 'Per type' tillater registrering av spesifikke detaljer knyttet til ulike typer alkoholholdig drikke. Clusteret kan repeteres for hver type alkoholholdig drikke som konsumeres. Typen alkoholholdig drikke identifiseres i elementet \"Type\" og man kan velge å angi dette som enten fritekst, eller fra verdisettet som er definert som kodet tekst.\r\n\r\nI noen tilfeller vil individet konsumere kun én type alkohol, som for eksempel øl. Inntas også andre typer alkoholholdig drikke, legges detaljene i en ny instans av clusteret 'Per type'.\r\n\r\nDataelementet 'Overordnet beskrivelse' brukes til å gi fritekstbeskrivelser av alkoholbruk, eller til å overføre data fra eksisterende eller tidligere kliniske systemer til arketypeformat.",
+    "misuse": "Brukes ikke til registrering av hendelses- eller periodebasert informasjon om drikking av alkohol, som faktisk daglig bruk eller gjennomsnittlig bruk over en gitt periode, som siste 30 dager - bruk arketypen OBSERVATION.alcohol_intake til dette.\r\n\r\nBrukes ikke til registrering av vurdering av alkoholavhengighet. Bruk spesifikke arketyper til dette formålet, for eksempel OBSERVATION.audit.\r\n\r\nBrukes ikke til registrering av andre måter å innta alkohol på enn drikking, som for eksempel inhalasjon.",
+    "keywords": [
+        "drikking",
+        "full",
+        "alkoholbegjær",
+        "alkoholiker",
+        "alkoholisme",
+        "ethyl",
+        "etanol",
+        "alkoholforbruk",
+        "avhold",
+        "rus"
+    ]
+}

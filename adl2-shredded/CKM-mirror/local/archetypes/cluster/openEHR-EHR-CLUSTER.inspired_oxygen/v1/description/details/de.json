@@ -1,0 +1,19 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Dokumentation der Sauerstoffmenge in der Luft, die die Person zum Zeitpunkt der Beobachtung einatmet oder die Sauerstoffmenge, die als Teil einer Behandlung verabreicht werden soll.\r\neiner Anordnung",
+    "use": "Diesen Archetypen innerhalb eines INSTRUCTION-Archetyps zur Angabe einer Behandlung mit Sauerstoffs, innerhalb eines ACTION-Archetyps zur Aufzeichnung der durchgeführten Sauerstofftherapie oder innerhalb eines OBSERVATION-Archetyps wie Blutgase oder Atmung als Teil des Patientenzustands, bei dem die Kenntnis des Luftsauerstoffstatus für die Interpretation der Beobachtung entscheidend ist.\r\n\r\nDer SLOT \"Details zur Sauerstoffzufuhr\" kann verwendet werden, um zusätzliche strukturierte Informationen über die Sauerstoffzufuhr zu spezifizieren, z.B. Befeuchtung oder assistierte Beatmung. Dies ist dann relevant, wenn ein OBSERVATION-Archetyp auf der obersten Ebene gibt, wo dieser Archetyp verschachtelt ist, z.B. OBSERVATION.indirect_oximetry. In anderen Anwendungsfällen in denen die Sauerstoffzufuhr selbst das Konzept ist, z.B. bei einem Archetyp über mechanische Beatmung, ist dieser Archetyp sinnvoll, um die Sauerstoffmenge zu erfassen, die die Person empfängt.\r\n\r\nDer Archetyp kann auch bei der Berechnung des Verhältnisses FiO₂/PaO₂, zusätzlich zu anderen Algorithmen in der Intensivmedizin z.B. dem Sauerstoff-Extraktionsverhältnis usw. verwendet werden\r\n\r\nSofern nicht anders angegeben, wird angenommen, dass der Luftdruck dem Durck auf Meereshöhe entspricht. \r\n\r\nWo nicht ausdrücklich angegeben, können die Werte O₂, FiO₂ von 0,21 und die Sauerstoffdurchflussrate von Null angenommen werden.\r\n\r\n'Eingeatmeter Sauerstoff' impliziert die Sauerstoffmenge, die verordnet oder verabreicht wurde und normalerweise in den klinischen Aufzeichnungen angegeben wird, z.B. \"der Patient ist auf 30% Sauerstoff\" und ist nicht dazu gedacht die tatsächliche \"physiologische\" Sauerstoffmenge, die der Patient erhält, zu erfassen, die je nach Verabreichungsmethode und anderen äußeren Bedingungen variiert, wie z.B. ob die Person flach atmet oder häufig die Nasensonde entfernt.",
+    "misuse": "Nicht zur Darstellen von anderen eingeatmeten Gasen wie Distickstoffoxid verwenden.",
+    "keywords": [
+        "Atmung",
+        "Sauerstoff",
+        "Luft",
+        "Beatmung",
+        "Respiration",
+        "Flussrate",
+        "Therapie",
+        "O2",
+        "O₂",
+        "PaO2",
+        "FiO2"
+    ]
+}

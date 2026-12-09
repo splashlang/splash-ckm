@@ -1,0 +1,83 @@
+{
+    "id1": {
+        "text": "Erklæring om legemiddelbruk",
+        "description": "En beskrivelse av nåværende bruk av et enkelt legemiddel for et individ.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i et templat eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som er nødvendig for å sammenstille med andre referansemodeller/formalismer.",
+        "comment": "F.eks. lokale informasjonskrav eller ekstra metadata for å samsvare med FHIR.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Legemiddelnavn",
+        "description": "Navnet på legemiddelet.",
+        "comment": "Det anbefales sterkt at \"Legemiddel\" kodes med en terminologi som understøtter beslutningsstøtte der dette er mulig, f.eks. FEST. Fritekst bør bare brukes om ingen passende terminologi er tilgjengelig, eller for tilpassede tilberedninger på bestilling. Nivå av koding kan variere fra legemiddelnavn til strukturerte detaljer om den aktuelle legemiddelforpakningen som skal brukes.\r\nFor eksempel: 'Plaquenil'; 'Ibrutinib 420 mg tablett'; 'Rectinol salve, 50 g, tube'; or 'Hydrofiber bandasje med sølv'.\r\n",
+        "adl14_code": "at0006"
+    },
+    "id24": {
+        "text": "Klinisk indikasjon",
+        "description": "Den kliniske årsaken for bruken av legemiddelet.",
+        "comment": "For eksempel: \"Angina\" eller \"Migrene\". Der det er mulig foretrekkes at den den kliniske indikasjonen blir kodet med en terminologi. Dette dataelementet tillater flere forekomster per legemiddel.",
+        "adl14_code": "at0023"
+    },
+    "id27": {
+        "text": "Sist administrert",
+        "description": "Dato/tidspunkt for når legemiddelet ble sist tatt av eller administrert til individet.",
+        "comment": "For eksempel: siste gang warfarin ble tatt i forkant av innleggelse i sykehus, eller når siste dose ble administrert før overføring fra sykehus til sykehjem.",
+        "adl14_code": "at0026"
+    },
+    "id30": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekstbeskrivelse av legemiddelerklæringen som ikke er registrert i andre felt.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Administreringsvei",
+        "description": "Administreringsveien for det ordinerte legemiddelet",
+        "comment": "For eksempel \"oral bruk\", \"intravenøst\", \"på huden\" eller \"enteralt\". Det bør om mulig benyttes terminologi, f.eks. FEST, for å angi administreringsvei.",
+        "adl14_code": "at0030"
+    },
+    "id33": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse om bruken av det navngitte legemiddelet.",
+        "adl14_code": "at0032"
+    },
+    "id38": {
+        "text": "Seponering",
+        "description": "Den tiltenkte absolutte sluttdatoen for bruk av legemiddelet eller en tekstlig indikasjon på at legemiddelet vil bli brukt på ubestemt tid.",
+        "comment": "Datatypen DV_DATE_TIME kan indikere en presis, absolutt dato og valgfri tid for den tiltenkte slutten på en begrenset legemiddelkur - for eksempel sluttpunktet for en kur med antibiotika som avsenderen nettopp har startet. Alternativet DV_CODED_TEXT kan også brukes for å registrere at legemiddelet er ment for ubestemt bruk, for eksempel potensielt livslang bruk av et antihypertensivt legemiddel.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Ubestemt",
+        "description": "Det er ingen foreslått sluttdato for for dette legemiddelet.",
+        "adl14_code": "at0038"
+    },
+    "id46": {
+        "text": "Strukturerte anvisninger om dose og timing",
+        "description": "Detaljerte og strukturerte anvisninger om dose og timing.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Legemiddeldetaljer",
+        "description": "Strukturerte detaljer om legemiddelet, blant annet styrke, form og virkestoffene det består av.",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "Overordnet anvisningsbeskrivelse",
+        "description": "En komplett fritekstbeskrivelse av hvordan det ordinerte legemiddelet skal brukes.",
+        "adl14_code": "at0047"
+    },
+    "id49": {
+        "text": "Ytterligere detaljer",
+        "description": "Strukturerte detaljer om legemiddelbruken.",
+        "adl14_code": "at0048"
+    }
+}

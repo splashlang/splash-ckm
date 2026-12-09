@@ -1,0 +1,237 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=52fa2b9c-ed55-4821-a300-1150fb382c05; build_uid=820ff293-1e51-478b-9694-a8fb43480cfe)
+	openEHR-EHR-COMPOSITION.t_sars_event_notification.v1.0.0
+
+specialize
+	openEHR-EHR-COMPOSITION.encounter.v1.0.12
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"Initial">
+	original_author = <
+		["name"] = <"????">
+		["Name"] = <"Blanda Mello">
+		["Email"] = <"blandamellus@gmail.com">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template 2b4a2b47-f656-4690-9744-cf8230825da9 (SARS event notification)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["MetaDataSet:Sample Set"] = <"Template metadata sample set">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"Notify events with relevants sign or symptom like SARS disease">
+			use = <"Notify SARS case in hospitalization patients feverish, cough or sore throat and  shortness_of_breath or oxygen saturation < 95% or any other respiratory distress than evolve for dead with or not admission in the hospital.">
+			misuse = <"Any other kind of respiratory syndrome disease">
+			keywords = <"SARS", "notify", "covid19">
+		>
+	>
+
+definition
+	COMPOSITION[at0000.1] matches {
+		content matches {
+			use_archetype ADMIN_ENTRY[at0.9000, openEHR-EHR-ADMIN_ENTRY.episode_institution.v0] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9001, openEHR-EHR-EVALUATION.t_sars_event-education_summary.v1] 
+			use_archetype OBSERVATION[at0.9002, openEHR-EHR-OBSERVATION.symptom_sign_screening.v1] 
+			use_archetype EVALUATION[at0.9003, openEHR-EHR-EVALUATION.t_sars_event-occupation_summary.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9004, openEHR-EHR-OBSERVATION.t_sars_event-story.v1] 
+			use_archetype EVALUATION[at0.9005, openEHR-EHR-EVALUATION.health_risk.v1] 
+			use_archetype EVALUATION[at0.9006, openEHR-EHR-EVALUATION.problem_diagnosis.v1] 
+			use_archetype OBSERVATION[at0.9007, openEHR-EHR-OBSERVATION.imaging_exam_result.v1] 
+			use_archetype OBSERVATION[at0.9008, openEHR-EHR-OBSERVATION.laboratory_test_result.v1] 
+			use_archetype ACTION[at0.9009, openEHR-EHR-ACTION.medication.v1] 
+			use_archetype EVALUATION[at0.9010, openEHR-EHR-EVALUATION.t_sars_event-advance_care.v1] 
+			use_archetype SECTION[at0.9011, openEHR-EHR-SECTION.t_sars_event-conclusion.v1] 
+		}
+		/context[at9002]/other_context[at0001]/items matches {
+			use_archetype CLUSTER[at0002.1, openEHR-EHR-CLUSTER.organisation.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"SARS event notification">
+				description = <"Interaction, contact or care event between a subject of care and healthcare provider(s).">
+			>
+			["at0.9000"] = <
+				text = <"Admission">
+				description = <"Admission">
+			>
+			["at0.9001"] = <
+				text = <"Education summary">
+				description = <"Education summary">
+			>
+			["at0.9002"] = <
+				text = <"Symptom/sign screening questionnaire">
+				description = <"Symptom/sign screening questionnaire">
+			>
+			["at0.9003"] = <
+				text = <"Occupation summary">
+				description = <"Occupation summary">
+			>
+			["at0.9004"] = <
+				text = <"Story/History">
+				description = <"Story/History">
+			>
+			["at0.9005"] = <
+				text = <"Health risk assessment">
+				description = <"Health risk assessment">
+			>
+			["at0.9006"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Problem/Diagnosis">
+			>
+			["at0.9007"] = <
+				text = <"Imaging examination result">
+				description = <"Imaging examination result">
+			>
+			["at0.9008"] = <
+				text = <"Laboratory test result">
+				description = <"Laboratory test result">
+			>
+			["at0.9009"] = <
+				text = <"Medication management">
+				description = <"Medication management">
+			>
+			["at0.9010"] = <
+				text = <"Advance care directive">
+				description = <"Advance care directive">
+			>
+			["at0.9011"] = <
+				text = <"Conclusion">
+				description = <"Conclusion">
+			>
+			["at0002.1"] = <
+				text = <"Organisation">
+				description = <"Organisation">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_sars_event-education_summary.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.education_summary.v1.0.2
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0003]/value[at9001]/value matches {PYM}
+		/data[at0001]/items[at0031]/value[at9002]/value matches {PYM}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Education summary">
+				description = <"Summary or persistent information about an individual's current and past education or training.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_sars_event-occupation_summary.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.occupation_summary.v1.0.3
+
+definition
+	EVALUATION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Occupation summary">
+				description = <"Summary or persistent information about an individual's current and past jobs and/or roles.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_sars_event-story.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.story.v1.3.3
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0004] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0006.1, openEHR-EHR-CLUSTER.symptom_sign.v2] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Story/History">
+				description = <"The subjective clinical history of the subject of care as recorded directly by the subject, or reported to a clinician by the subject or a carer.">
+			>
+			["at0006.1"] = <
+				text = <"Symptom/Sign">
+				description = <"Symptom/Sign">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_sars_event-advance_care.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.advance_care_directive.v2.0.4
+
+definition
+	EVALUATION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Advance care directive">
+				description = <"A framework to communicate the preferences of an individual for future medical treatment and care.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_sars_event-conclusion.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.conclusion.v0.0.1-alpha
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0001.1, openEHR-EHR-EVALUATION.clinical_synopsis.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Conclusion">
+				description = <"Example framework for modelling opinions, conclusions or diagnoses drawn at the end of an investigative clinical process.">
+			>
+			["at0001.1"] = <
+				text = <"Clinical synopsis">
+				description = <"Clinical synopsis">
+			>
+		>
+	>
+

@@ -1,0 +1,35 @@
+{
+    "id1": {
+        "text": "Priporočilo",
+        "description": "Predlog, nasvet ali priporočilo za klinično vodenje.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Priporočilo",
+        "description": "Pripovedni opis priporočila.",
+        "comment": "Lahko se kodira s terminologijo, če je potrebno.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Utemeljitev",
+        "description": "Utemeljitve za priporočilo.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Razširitev",
+        "description": "Dodatne informacije, potrebne za zajemanje lokalnega konteksta ali za uskladitev z drugimi referenčnimi modeli/formalizmi.",
+        "comment": "Na primer: informacije lokalnega bolnišničnega oddelka ali dodatni metapodatki za uskladitev z ekvivalenti FHIR.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Tema",
+        "description": "Tema ali predmet priporočila.",
+        "comment": "Uporabno, če se hkrati podaja več vrst priporočil znotraj istega nabora podatkov.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Zadnja posodobitev",
+        "description": "Datum zadnje posodobitve tega priporočila.",
+        "adl14_code": "at0007"
+    }
+}

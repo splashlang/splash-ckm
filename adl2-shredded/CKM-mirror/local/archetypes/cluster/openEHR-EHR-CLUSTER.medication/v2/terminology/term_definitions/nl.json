@@ -1,0 +1,150 @@
+{
+    "id1": {
+        "text": "*Medication details (en)",
+        "description": "Gegevens over een medicament of onderdeel van een medicament, inclusief dosis, vorm en details over een specifiek bestandsdeel.",
+        "adl14_code": "at0000"
+    },
+    "at1": {
+        "text": "Combinatie product",
+        "description": "Het medicament of medicatie bestanddeel bestaat uit een aantal onafhankelijke producten die voorverpakt zijn door de fabrikant, bijvoorbeeld 'Canesten Combi'.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Houdbaarheid",
+        "description": "De houdbaarheidsdatum en/of tijd van het medicament of medicatie bestanddeel, zoals bepaald door de fabrikant of het individu dat het mengsel bereidt.",
+        "comment": "*Any other form of expiry date, such as time from production or depending on storage environment, can be inserted using a specific CLUSTER archetype in the Substance Details slot or added as part of the Description.\r\n For example: '2017-05-23'. (en)",
+        "adl14_code": "at0003"
+    },
+    "id72": {
+        "text": "Vorm",
+        "description": "De vorm waarin het medicament of medicatie bestandsdeel aangeboden wordt.",
+        "comment": "Bijvoorbeeld: 'tablet', 'capsule', 'creme', 'infusie vloeistof' of 'inhalatie poeder'. Coderen van de vorm met een terminology verdient de voorkeur, indien mogelijk. Medicatie formularia kunnen onderscheid maken tussen vormen die toegediend kunnen worden: 'oplossing voor injectie' en productvormen: 'poeder voor oplossing voor injectie'. De vastgelegde vorm zal afhangen van de specifieke gebruikscontext maar toedienbare vorm zal waarschijnlijk het meest gebruikt worden.",
+        "adl14_code": "at0071"
+    },
+    "at80": {
+        "text": "Therapeuticum",
+        "description": "*Constituent that alone or in combination with one or more other ingredients is considered to fulfil the intended activity of a medicinal product. (en)",
+        "adl14_code": "at0080"
+    },
+    "at83": {
+        "text": "Adjuvans",
+        "description": "*Constituent whose primary function is to modify the activity of an active constituent. An adjuvant constituent itself may or may not be therapeutically active.",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "*Excipient (en)",
+        "description": "*Constituent that is inert in relation to the intended activity of the medicinal product. (en)",
+        "adl14_code": "at0084"
+    },
+    "id116": {
+        "text": "Dosis (concentratie)",
+        "description": "*The strength of the medication or medication component, as a concentration. (en)",
+        "comment": "*This element is used for liquid or semisolid medications, or medications intended to be diluted in a liquid before administration. For example: '10 mg/ml', '20 mg/g', '5 %', '10,000 SQ-U/ml'. If the 'Strength (presentation)' cluster is used, this element becomes redundant. (en)",
+        "adl14_code": "at0115"
+    },
+    "id128": {
+        "text": "Rol",
+        "description": "De rol van het medicament of het medicatie bestanddeel in een mengsel.",
+        "adl14_code": "at0127"
+    },
+    "id133": {
+        "text": "Naam",
+        "description": "De naam van het medicament of medicatie bestandsdeel.",
+        "comment": "Bijvoorbeeld: 'Zinacef 750mg poeder' of 'cefuroxim'. Dit veld dient, indien mogelijk, gecodeerd te worden met behulp van bijvoorbeeld RxNorm, DM+D, Autralian Medicines Terminology, FEST of de G-Standaard. Gebruik van dit veld zal verschillen per gebruikscontext. Dit element can overgeslagen worden wanneer de naam van het medicament vastgelegd is in het bovenliggende INSTRUCTION of ACTION archetype en dit archetype zelf alleen gebruikt wordt voor het vastleggen dat de vorm 'vloeibaar' is, of dient te zijn.",
+        "adl14_code": "at0132"
+    },
+    "id134": {
+        "text": "Beschrijving",
+        "description": "*Narrative description of the medication or medication component where it is not possible to describe this fully using structured elements. (en)",
+        "adl14_code": "at0133"
+    },
+    "id139": {
+        "text": "Bestanddeel",
+        "description": "Gegevens over een bestanddeel of product als onderdeel van een gemengde strip, bereiding of infusie.",
+        "comment": "*This slot is intended to be used to add details about constituents of the medication or medication component, using nested instances of this archetype. This is not normally required other than where a mixture is being described. (en)",
+        "adl14_code": "at0138"
+    },
+    "id140": {
+        "text": "Hoeveelheid",
+        "description": "*The amount of medication or medication component. (en)",
+        "comment": "*For example: '1 ml', '1.5 mg', '1000 ml'.  (en)",
+        "adl14_code": "at0139"
+    },
+    "id142": {
+        "text": "*Structured details (en)",
+        "description": "*Additional details about the medication or medication component. (en)",
+        "comment": "*For example: detailed information about the drug class or intended routes, or additional expiry information. (en)",
+        "adl14_code": "at0141"
+    },
+    "id143": {
+        "text": "Categorie",
+        "description": "De categorie van het medicament of het medicatie bestandsdeel, gerelateerd aan fabricage of bereiding en het aantal bestandsdelen.",
+        "comment": "Bijvoorbeeld: 'Paracetamol/codeïne' is een combinatiepreparaat, terwijl 'Morphine 60mg + Haloperidol 2 mg +Midazolam 5 mg' een ad-hoc mix is waarvan de samenstelling in het recept wordt beschreven.",
+        "adl14_code": "at0142"
+    },
+    "at143": {
+        "text": "Ad-hoc mengsel",
+        "description": "Het medicament of medicatie bestandsdeel bestaat uit een mengsel van bestanddelen vastgelegd in het recept. Deze worden normaal specifiek voor een patient bereidt door apotheek- of verpleegafdelingspersoneel.",
+        "adl14_code": "at0143"
+    },
+    "at144": {
+        "text": "Samengesteld product",
+        "description": "Het medicament of het medicatie bestanddeel bestaat uit een aantal actieve onderdelen die in enkele vorm zoals een table, creme of poeder, bereid zijn door de fabrikant, bijvoorbeeld 'Paracetamol/codeïne'.",
+        "adl14_code": "at0144"
+    },
+    "at145": {
+        "text": "Enkelvoudig productie",
+        "description": "Een medicament of medicatie bestanddeel is een gefabriceerd product dat een enkel actief bestanddeel bevat.",
+        "adl14_code": "at0145"
+    },
+    "at146": {
+        "text": "Bestanddeel",
+        "description": "Het medicament of het medicatie bestanddeel is een enkel bestanddeel van het medicament. Deze term wordt gebruikt wanneer het archetype onderdeel is van een 'parent instance' van zichzelf, voor het beschrijven van individuele bestanddelen van een medicament.",
+        "adl14_code": "at0146"
+    },
+    "id149": {
+        "text": "Alternatieve hoeveelheid",
+        "description": "*An equivalent representation of the amount of the medication or medication component. (en)",
+        "comment": "*For example: for a medication with a strength of '5 mg/ml' and where the Amount is '1 ml', and the value recorded in this data element would be '5 mg'. (en)",
+        "adl14_code": "at0148"
+    },
+    "id151": {
+        "text": "Batch ID",
+        "description": "De identificatie toegewezen aan de productie batch door de fabrikant tijdens de productie. Ook wel partij-, lot- of chargenummer genoemd.",
+        "adl14_code": "at0150"
+    },
+    "id152": {
+        "text": "Fabrikant",
+        "description": "De fabrikant van het medicament of medicatie bestanddeel.",
+        "comment": "Bijvoorbeeld: 'Abbott'.",
+        "adl14_code": "at0151"
+    },
+    "id153": {
+        "text": "Dosis (presentatie)",
+        "description": "De dosis van het medicament of medicatie bestanddeel, uitgedrukt als een ratio.",
+        "comment": "*In some cases, as for liquid or semisolid medications, the denominator of the strength ratio is a physical quantity, for example 2 mg/5 ml. In some of these cases the denominator also reflects the actual volume of the component: 5 ml in the previous example. In this case the 'Strength (concentration)' would be 0.4 mg/ml. In other cases, where the strength involves a denominator which is not a physical quantity, for example 4 mg/tablet, the denominator is expressed as a unitary value '1' with a unit of '1', and 'tablet' is carried in the 'Unit of presentation' element. This arrangement was chosen to align with the approach adopted by the ISO IDMP standard for medication catalogues. If the 'Strength (concentration)' element is used, this cluster becomes redundant. (en)",
+        "adl14_code": "at0152"
+    },
+    "id154": {
+        "text": "Dosis teller",
+        "description": "*The numerator of the strength fraction. (en)",
+        "comment": "*For example: For a presentation strength of '300 µg/0.3 ml', the strength numerator is '300 µg'. For a presentation strength of '100 mg/tablet', the strength numerator value is '100 mg'. (en)",
+        "adl14_code": "at0153"
+    },
+    "id158": {
+        "text": "Dosis noemer",
+        "description": "*The denominator of the strength fraction. (en)",
+        "comment": "*For example: For a presentation strength of '300 µg/0.3 ml', the strength denominator value is '0.3 ml'. For a presentation strength of '100 mg/tablet', the strength denominator value is '1 tablet'. (en)",
+        "adl14_code": "at0157"
+    },
+    "ac9000": {
+        "text": "Categorie (synthesised)",
+        "description": "De categorie van het medicament of het medicatie bestandsdeel, gerelateerd aan fabricage of bereiding en het aantal bestandsdelen. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Rol (synthesised)",
+        "description": "De rol van het medicament of het medicatie bestanddeel in een mengsel. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

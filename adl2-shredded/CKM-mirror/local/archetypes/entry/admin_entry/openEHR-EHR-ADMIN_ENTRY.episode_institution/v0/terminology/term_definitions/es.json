@@ -1,0 +1,148 @@
+{
+    "id1": {
+        "text": "episode_institution",
+        "description": "Detalles administrativos sobre un periodo de atención a los pacientes ingresados entre un ingreso formal o estadístico y una alta formal o estadística, caracterizados únicamente por un tipo de atención en una institución sanitaria.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Fecha de alta",
+        "description": "La fecha y/u hora del final del ingreso formal o estadístico de la institución.",
+        "comment": "Por ejemplo: traslado de episodio de atención a hogar u otra institución; o fecha de defunción. \r\nEl registro formal de la fecha de defunción tendrá que utilizar el CLUSTER.death_details.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Categoría de destino",
+        "description": "El tipo de residencia donde residirá el individuo después del episodio de atención.",
+        "comment": "Por ejemplo: casa, hospital, residencia u hospital de rehabilitación.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Fecha de ingreso",
+        "description": "La fecha u hora del ingreso formal o estadístico en la institución.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Resultado",
+        "description": "Resultado para el individuo al final del episodio de atención.",
+        "comment": "Por ejemplo: recuperado/no recuperado/fallecido.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Categoría de origen",
+        "description": "El tipo de residencia donde residía el individuo antes del ingreso.",
+        "comment": "Por ejemplo: hospital, comunidad, o residencia. Se recomienda codificar \"Categoría de origen\" cuando sea posible con una terminología.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Razón del ingreso",
+        "description": "Razón por la cual el individuo es ingresado para un episodio de atención.",
+        "comment": "Por ejemplo: descanso; rehabilitación; o aislamiento por infección.\r\nSe recomienda registrar los diagnósticos utilizando el arquetipo EVALUATION.problem_diagnosis conjuntamente con el CLUSTER.problem_qualifier, si fuera necesario.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Categoría de ingreso",
+        "description": "El tipo de ingreso.",
+        "comment": "Por ejemplo: cirugía ambulatoria; cirugía electiva o medicina de urgencias.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Comentario",
+        "description": "Información adicional sobre el episodio no recogida en otros campos.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Detalles adicionales",
+        "description": "Detalles adicionales estructurados sobre el episodio de atención dentro de una institución.",
+        "comment": "Por ejemplo:",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Destinación",
+        "description": "La organización o dirección del individuo después del ingreso.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Origen",
+        "description": "El organismo o dirección donde está destinado el paciente antes del ingreso.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Identificación del episodio",
+        "description": "Un identificador para el episodio de atención.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Médicos responsables",
+        "description": "Detalles sobre el especialista y los médicos responsables encargados de la atención durante el episodio.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Número de la historia clínica",
+        "description": "Identificación del número de la historia clínica.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Ubicación",
+        "description": "Un organismo, dirección física o dirección estructurada describiendo el lugar donde el individuo estaba ubicado durante el episodio de salud.",
+        "comment": "Por ejemplo: 2a planta, ala \"Moorhouse\", Edificio \"Turnbull\" del Hospital General.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Ubicación física",
+        "description": "La ubicación física del paciente dentro de la institución durante el episodio de atención.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Llegada a la ubicación",
+        "description": "La fecha en que el individuo se trasladó a la ubicación interna de la institución.",
+        "comment": "Por ejemplo, la fecha en que se trasladó a un nuevo pabellón o cama.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Final de la ubicación",
+        "description": "La fecha en que el paciente se trasladó fuera de la ubicación interna de la institución.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Unidad responsable",
+        "description": "La unidad de servicios clínicos asignada para atender al paciente.",
+        "comment": "Por ejemplo: Unidad ortopédica A.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Pabellón",
+        "description": "El nombre del pabellón dentro de la institución donde el individuo está ubicado.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Habitación",
+        "description": "El nombre de la Habitación dentro de la institución donde el individuo está ubicado.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Cama",
+        "description": "El nombre de la cama de la institución donde el individuo está ubicado.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Categoría de ubicación",
+        "description": "El tipo de ubicación.",
+        "comment": "Por ejemplo: unidad de cuidados intensivos; unidad de alta dependencia.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Categoría de la aseguradora de salud",
+        "description": "El tipo de aseguradora de salud que se puede aplicar al episodio.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Médico de traslado",
+        "description": "Detalles sobre los médicos responsables de trasladar al paciente desde el origen.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "*DV_IDENTIFIER (en)",
+        "description": "",
+        "adl14_code": "at0028"
+    }
+}

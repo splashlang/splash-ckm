@@ -1,0 +1,153 @@
+{
+    "id1": {
+        "text": "AIR Score",
+        "description": "AIR Score används som kliniskt understöd i bedömning av prognos och lämplig vårdnivå för patienter med misstänkt akut appendicit. AIR är en akronym för Appendicitis Inflammatory Response och består av sju faktorer som vardera bidrar till poängsumman (max.12); förekomst av kräkning, smärta i höger fossa, släppömhet eller muskelförsvar, kroppstemperatur ≥38,5, leukocyter, andel neutrofiler och CRP. Resultatet genererar en uppskattad sannolikhet för att appendicit föreligger, samt en rekommendation kring vidare åtgärd.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "*Any event(en)",
+        "description": "**(en)",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Kräkning",
+        "description": "Kräkning utgör ett av symtomen",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Smärta höger fossa",
+        "description": "Patienten upplever smärta i höger fossa",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Släppömhet eller muskelförsvar",
+        "description": "Släppömhet eller muskelförsvar påvisas i status",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Kroppstemperatur ≥38.5",
+        "description": "Kroppstemperatur över 38,5 grader",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Nej",
+        "description": "*",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Ja",
+        "description": "*",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Nej",
+        "description": "*",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Ja",
+        "description": "*",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Nej",
+        "description": "*",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Lätt",
+        "description": "*",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Måttlig",
+        "description": "*",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Kraftig",
+        "description": "*",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Nej",
+        "description": "*",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Ja",
+        "description": "*",
+        "adl14_code": "at0017"
+    },
+    "id22": {
+        "text": "Total poäng",
+        "description": "Summan av samtliga faktorer",
+        "adl14_code": "at0021"
+    },
+    "id26": {
+        "text": "Neutrofiler",
+        "description": "Provsvar - antal neutrofiler per liter",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Leukocyter",
+        "description": "Provsvar - antal leukocyter per liter",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "CRP",
+        "description": "Provsvar - C-Reaktivt Protein",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "<70%",
+        "description": "*",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "70-84%",
+        "description": "*",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "≥85%",
+        "description": "*",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "<10",
+        "description": "*",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "10-14,9",
+        "description": "*",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "≥15",
+        "description": "*",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "<10",
+        "description": "*",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "10-49",
+        "description": "*",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "≥50",
+        "description": "*",
+        "adl14_code": "at0036"
+    },
+    "id39": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms.(en)",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)",
+        "adl14_code": "at0038"
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "id1": {
+        "text": "ATRS",
+        "description": "Achilles Tendon Total Rupture Score (ATRS).",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Point in time",
+        "description": "A specific date and/or time which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Extension",
+        "description": "Additional information required to capture local context or to align with other reference models/formalisms.",
+        "comment": "e.g. Local hospital departmental infomation or additional metadata to align with HL7 or CDISC equivalents.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Confounding factors",
+        "description": "Record any issues or factors that may impact on the overall assessment or score.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Limitation due to decreased strength",
+        "description": "Assessment of degree of limitation due to decreased strength in calf or Achilles tendon or foot.",
+        "comment": "Questionnaire wording: Are you limited due to decreased strength in the calf/Achilles tendon/foot? 0=Major limitation, 10=No limitations.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Limitation due to fatigue",
+        "description": "Assessment of degree of limitation due to fatigue in calf or Achilles tendon or foot.",
+        "comment": "Questionnaire wording: Are you limited due to fatigue in the calf/Achilles tendon/foot? 0=Major limitation, 10=No limitations.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Limitation due to stiffness",
+        "description": "Assessment of degree of limitation due to stiffness in calf or Achilles tendon or foot.",
+        "comment": "Questionnaire wording: Are you limited due to stiffness in the calf/Achilles tendon/foot? 0=Major limitation, 10=No limitations.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Limitation due to pain",
+        "description": "Assessment of degree of limitation due to pain in calf or Achilles tendon or foot.",
+        "comment": "Questionnaire wording: Are you limited due to pain in the calf/Achilles tendon/foot? 0=Major limitation, 10=No limitations.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Limitation during activities of daily living",
+        "description": "Assessment of degree of limitation during activities of daily living.",
+        "comment": "Questionnaire wording: Are you limited during activities of daily living? 0=Major limitation, 10=No limitations.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Limitation walking on uneven surfaces",
+        "description": "Assessment of degree of limitation when walking on uneven surfaces.",
+        "comment": "Questionnaire wording: Are you limited when walking on uneven surfaces? 0=Major limitation, 10=No limitations.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Limitation walking quickly up stairs or hill",
+        "description": "Assessment of degree of limitation when walking quickly up the stairs or up a hill.",
+        "comment": "Questionnaire wording: Are you limited when walking quickly up the stairs or up a hill? 0=Major limitation, 10=No limitation.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Limitation running",
+        "description": "Assessment of degree of limitation during activities that include running.",
+        "comment": "Questionnaire wording: Are you limited during activities that include running? 0=Major limitation, 10=No limitation.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Limitation jumping",
+        "description": "Assessment of degree of limitation during activities that include jumping.",
+        "comment": "Questionnaire wording: Are you limited during activities that include jumping? 0=Major limitation, 10=No limitations.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Limitation performing hard physical labour",
+        "description": "Assessment of degree of limitation performing hard physical labour.",
+        "comment": "Questionnaire wording: Are you limited in performing hard physical labour? 0=Major limitation, 10=No limitations.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Total score",
+        "description": "Total score from all individual scores.",
+        "adl14_code": "at0018"
+    }
+}

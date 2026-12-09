@@ -1,0 +1,107 @@
+{
+    "id1": {
+        "text": "Screening-Fragebogen zum sozialen Kontext",
+        "description": "Eine Reihe von Fragen und zugehörigen Antworten, um das soziale Kontext zu untersuchen und Faktoren zu identifizieren die sich auf das Wohlbefinden des Patienten auswirken können.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beliebiges Ereignis",
+        "description": "Standardwert, ein undefinierter/s Zeitpunkt oder Intervallereignis, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Kontext",
+        "description": "Identifizierung einer bestimmten sozialen Situation oder eines Problems, das für den Fragebogen relevant ist, oder Gruppe derer.",
+        "comment": "Dieses Element bietet die Wahl zwischen freiem und kodiertem Text. Es ist davon auszugehen, dass die Liste der kodierten Werte mit der Identifizierung weiterer Anforderungen wachsen wird. Die Kodierung des „Kontexts“ mithilfe einer Terminologie sollte bevorzugt werden - beispielsweise können relevante Begriffe innerhalb der Hierarchie „Sozialer Kontext“ in SNOMED CT (SCTID: 108329005) genutzt werden. Alternativ kann auch Freitext verwendet werden, etwa „Soziale Isolation“, „Diskriminierung“ oder „Minderheitenstress“.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Vorhanden?",
+        "description": "Wurde der angegebene Kontext erlebt?",
+        "comment": "In einem Template würde das Datenelement normalerweise in die spezifische gestellte Frage umbenannt. Der vorgeschlagene Wertesatz kann für die lokale Verwendung angepasst werden, indem die Datentypauswahl DV_TEXT oder DV_BOOLEAN verwendet wird, um jedem spezifischen Anwendungsfall zu entsprechen.",
+        "adl14_code": "at0005"
+    },
+    "id22": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Spezifischer sozialer Kontext",
+        "description": "Details zu einem spezifischen sozialen Kontext oder Problem, oder Gruppe derer, die für das Screening relevant sind.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Ja",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Nein",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Angaben zum spezifischen sozialen Kontext, die nicht anderswo erfasst werden.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Zusätzliche Angaben",
+        "description": "Zusätzliche Angaben oder Fragen zum spezifischen sozialen Kontext.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Unbekannt",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "id35": {
+        "text": "Zweck des Screenings",
+        "description": "Der Kontext oder Grund für das Screening.",
+        "comment": "Dieses Datenelement soll bei einer späteren Abfrage den Erhebungskontext für die Frage/Antwort-Gruppen bereitstellen. Es ist für die interne Speicherung vorgesehen, eine Einbeziehung des Patienten bei der Erfassung wird nicht erwartet. Zum Beispiel: \"Screening vor der Aufnahme\" oder der Name des eigentlichen Fragebogens.",
+        "adl14_code": "at0034"
+    },
+    "id45": {
+        "text": "Zusätzliche Angaben",
+        "description": "Zusätzliche Angaben oder Fragen zum sozialen Kontext im Allgemeinen.",
+        "adl14_code": "at0044"
+    },
+    "at48": {
+        "text": "Obdachlos",
+        "description": "Die Person hat keinen festen Wohnsitz.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Dolmetscher erforderlich",
+        "description": "Die Person benötigt Hilfe mit dem Übersetzen.",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "Unsicher",
+        "description": "",
+        "adl14_code": "at0050"
+    },
+    "id52": {
+        "text": "Zeitangaben",
+        "description": "Wann die Situation erlebt wurde.",
+        "comment": "Das Datenelement „Timing“ wurde bewusst flexibel gestaltet, um die vielfältigen Einsatzmöglichkeiten in Fragebögen zu unterstützen. Die konkrete und beabsichtigte Semantik kann in einem Template weiter spezifiziert werden. Beispiele hierfür sind: Start- oder Enddatum und/oder Uhrzeit; das Alter der Person zum Zeitpunkt des Auftretens; oder die Dauer seit dem Einfluss des sozialen Kontexts. Auch ein unvollständiges Datum ist zulässig, wobei der Datentyp DV_DATE_TIME beispielsweise die Erfassung nur des Jahres ermöglicht.",
+        "adl14_code": "at0051"
+    },
+    "id53": {
+        "text": "Allgemeiner Kommentar",
+        "description": "Zusätzliche Angaben zum sozialen Kontext im Allgemeinen, die nicht anderswo erfasst werden.",
+        "adl14_code": "at0052"
+    },
+    "ac9000": {
+        "text": "Kontext (synthesised)",
+        "description": "Identifizierung einer bestimmten sozialen Situation oder eines Problems, das für den Fragebogen relevant ist, oder Gruppe derer. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Vorhanden? (synthesised)",
+        "description": "Wurde der angegebene Kontext erlebt? (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

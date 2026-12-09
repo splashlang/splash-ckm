@@ -1,0 +1,53 @@
+	CLUSTER[id1.1] matches {
+		items matches {
+			use_archetype CLUSTER[id2.1, openEHR-EHR-CLUSTER.knowledge_base_reference.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[id103.1, openEHR-EHR-CLUSTER.knowledge_base_reference.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[id46.1, openEHR-EHR-CLUSTER.genomic_conversion_variant.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[id46.2, openEHR-EHR-CLUSTER.genomic_copy_number_variant.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[id46.3, openEHR-EHR-CLUSTER.genomic_deletion_variant.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[id46.4, openEHR-EHR-CLUSTER.genomic_deletion_insertion_variant.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[id46.5, openEHR-EHR-CLUSTER.genomic_duplication_variant.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[id46.6, openEHR-EHR-CLUSTER.genomic_insertion_variant.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[id46.7, openEHR-EHR-CLUSTER.genomic_inversion_variant.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[id46.8, openEHR-EHR-CLUSTER.genomic_repeated_sequence_variant.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[id46.9, openEHR-EHR-CLUSTER.genomic_substitution_variant.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[id46.10, openEHR-EHR-CLUSTER.translocation_variant.v0] occurrences matches {0..1} 
+			allow_archetype CLUSTER[id2] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.knowledge_base_reference(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+			allow_archetype CLUSTER[id103] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.knowledge_base_reference(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+		/items[id9]/items[id16]/items matches {
+			use_archetype CLUSTER[id17.1, openEHR-EHR-CLUSTER.knowledge_base_reference.v1] occurrences matches {0..1} 
+			allow_archetype CLUSTER[id17] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.knowledge_base_reference(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+		/items[id9]/items[id53]/items matches {
+			use_archetype CLUSTER[id54.1, openEHR-EHR-CLUSTER.citation.v0] occurrences matches {0..1} 
+			allow_archetype CLUSTER[id54] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.citation(-[a-zA-Z0-9_]+)*\.v0\..*/}
+			}
+		}
+		/items[id25]/items matches {
+			use_archetype CLUSTER[id26.1, openEHR-EHR-CLUSTER.knowledge_base_reference.v1] occurrences matches {0..1} 
+			allow_archetype CLUSTER[id26] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.knowledge_base_reference(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+		/items[id30]/items matches {
+			use_archetype CLUSTER[id31.1, openEHR-EHR-CLUSTER.knowledge_base_reference.v1] occurrences matches {0..1} 
+			allow_archetype CLUSTER[id31] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.knowledge_base_reference(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+	}
+

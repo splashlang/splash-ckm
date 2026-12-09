@@ -1,0 +1,143 @@
+{
+    "id1": {
+        "text": "Functional support requirements",
+        "description": "Summary information about the supports needed to enable or assist an individual to perform an activity.",
+        "comment": "Throughout this archetype, the phrase \"perform an activity\", or similar, refers to carrying out a single activity or a grouping of related activities, or participating in an everyday life situation. The term \"assistive device\" refers to any tool, aid, or technology used by an individual to support, maintain, or optimise performance of an activity, including digital technologies and medical devices.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Activity name",
+        "description": "The name of the activity for which support is required.",
+        "comment": "Coding with an external terminology is recommended. For example: rolling over in bed, transferring from bed to chair, walking; climbing stairs; brushing teeth, putting on shoes, menstrual care; reading, speaking, writing; preparing meals, doing housework; using public transport, seeking a job, withdrawing money from an ATM; attending school, playing sport, joining a club, attending the theatre. Free text entry should only be permitted where no appropriate coded value is available.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Support description",
+        "description": "Narrative description of all supports needed to perform the activity.",
+        "comment": "Supports may include human assistance, assistive devices, assistance animals, and environmental conditions.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Assistance type",
+        "description": "The type of human assistance needed to enable or assist the individual to perform the activity safely or effectively.",
+        "comment": "More than one 'Assistance type' may be recorded. \"No assistance\" may be recorded where only supports other than human assistance are needed, or where human assistance is no longer needed.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "No assistance",
+        "description": "No assistance from other people is needed.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Supervision",
+        "description": "Observation from a distance by one or more people.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Task preparation",
+        "description": "Set-up of the environment or equipment by one or more people.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Cognitive support",
+        "description": "Guidance from one or more people on how to plan or approach the activity, or cues during the activity.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Physical assistance",
+        "description": "Physical proximity or hands-on assistance from one or more people.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Physical assistance level",
+        "description": "The degree of physical involvement needed from one or more people to enable or assist the individual to perform the activity safely or effectively.",
+        "comment": "Record only where 'Assistance type' includes \"Physical assistance\". Physical assistance may relate to safety, balance, coordination, strength, or motor execution. The levels are informed by, but deliberately not aligned with, the Functional Independence Measure (FIM). They add standby and contact guarding. Each level is described in plain language rather than by proportion of effort. Where FIM or another scale is required, its values may be used in place of the local value set in a template.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Standby assistance (guarding)",
+        "description": "The individual performs the whole activity without physical contact while one or more people remain within arm's reach, ready to provide immediate physical assistance.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Light physical contact (contact guarding)",
+        "description": "The individual performs the whole activity while one or more people maintain light physical contact to provide immediate support.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Minimal physical assistance",
+        "description": "The individual performs most of the activity while one or more people provide a small amount of physical effort.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Moderate physical assistance",
+        "description": "The individual and one or more people contribute approximately equal physical effort.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Extensive physical assistance",
+        "description": "The individual contributes a small part of the physical effort and one or more people provide the rest. Sometimes known as 'Maximal' assistance.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Total physical assistance",
+        "description": "The individual is not able to contribute any effort and is dependent on one or more people to provide all the physical effort.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Number of people",
+        "description": "The number of people needed to provide human assistance for the individual to perform the activity safely or effectively.",
+        "comment": "The number of people needed may vary with environmental conditions or the use of assistive devices.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Support person details",
+        "description": "Structured details of one or more specific people who must provide the assistance.",
+        "comment": "Use only where the assistance must be provided by a particular person or role, for example: shopping only with their mother, or support from a familiar support worker. This may be a named individual, a relationship, such as partner or family member, or a defined role, such as carer, therapist, or support worker.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Assistive device details",
+        "description": "Structured detail about one or more assistive devices needed to perform the activity.",
+        "comment": "For example: smartphone reminders, modified cutlery, reading glasses, hearing aids, mobility aids, prostheses, self-care aids, or communication aids.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Additional details",
+        "description": "Additional structured detail about the functional support requirements for an activity.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Comment",
+        "description": "Additional narrative about the functional support requirements for an activity not captured in other fields.",
+        "comment": "For example: variation in support requirements with circumstances, such as fatigue, pain, or time of day.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Last updated",
+        "description": "The date when these functional support requirements were last updated.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Assistive devices description",
+        "description": "Narrative description of the assistive devices needed to perform the activity.",
+        "comment": "For example: smartphone reminders, modified cutlery, reading glasses, hearing aids, mobility aids, prostheses, self-care aids, or communication aids.",
+        "adl14_code": "at0025"
+    },
+    "ac9000": {
+        "text": "Assistance type (synthesised)",
+        "description": "The type of human assistance needed to enable or assist the individual to perform the activity safely or effectively. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Physical assistance level (synthesised)",
+        "description": "The degree of physical involvement needed from one or more people to enable or assist the individual to perform the activity safely or effectively. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

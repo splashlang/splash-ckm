@@ -1,0 +1,60 @@
+{
+    "id1": {
+        "text": "Eksklusjonsutsagn - spesifikt",
+        "description": "Et utsagn om eksklusjon av en spesifikk problem/diagnose, familiær sykdom, legemiddel, prosedyre, overfølsomhet eller andre kliniske konsepter som ikke er tilstede hos et individ, enten i nåtid eller fortid.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Eksklusjonsutsagn",
+        "description": "Et kvalifiserende utsagn om eksklusjonen av en problem/diagnose, familiær sykdom, legemiddel, prosedyre, overfølsomhet eller andre kliniske konsepter.",
+        "comment": "Utsagnet er ment for å brukes sammen med dataelementet \"Ekskludert konsept\". For eksempel: Dataelementet legger til rette for registrering av utsagn som: \"Ingen tidligere...\" hvor \"Ekskludert konsept\" navngir det spesifikke problemet, diagnosen, substansen, prosedyren eller legemiddelet. Dersom elementet \"Ekskludert konsept\" brukes for å registrere et prekoordinert uttrykk som f.eks. \"Ingen kjent diabetes i familien\" er dette elementet overflødig.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Ekskludert konsept",
+        "description": "Navngiving av det spesifikke konseptet som ekskluderes.",
+        "comment": "Dette dataelementet kan brukes på to forskjellige måter. For det første kan eksklusjon av familiær diabetes uttrykkes ved å bruke runtime name constraint'en \"Familiær sykdom\", og \"diabetes\" som elementets verdi. Alternativt kan verdien være et prekoordinert uttrykk som \"Ingen kjent diabetes i familien\". Der det er mulig er det ønskelig å kode verdien av \"Ekskludert konsept\" med en terminologi, enten med enkle eller prekoordinerte termer.\r\n\r\nDersom en prekoordinert term brukes i dette dataelementet blir elementet \"Eksklusjonsutsagn\" overflødig.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Problem/diagnose",
+        "description": "Problemet eller diagnoses som \"Eksklusjonsutsagn\" omhandler. For eksempel: \"Diabetes\", \"KOLS\" eller \"Astma\".",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Familiær sykdom",
+        "description": "Den familiære sykdommen som \"Eksklusjonsutsagn\" omhandler. For eksempel \"hjertesykdom\", \"diabetes\" eller \"Alzheimer\".",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Legemiddel",
+        "description": "Legemiddelet som \"Eksklusjonsutsagn\" omhandler. For eksempel: \"Paracetamol\", \"Kodein\" eller \"Antidepressiver\".",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Prosedyre",
+        "description": "Prosedyren som \"Eksklusjonsutsagn\" omhandler. For eksempel: \"Hjertekirurgi\", \"appendektomi\" eller \"hofteprotese\".",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Substans for overfølsomhetsreaksjon",
+        "description": "Substansen \"Eksklusjonsutsagn\" omhandler. For eksempel \"pencillin\", \"peanøtter\" eller \"latex\".",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om \"Spesifikk eksklusjon\" som ikke er registrert i andre felt.",
+        "adl14_code": "at0012"
+    },
+    "ac9000": {
+        "text": "Ekskludert konsept (synthesised)",
+        "description": "Navngiving av det spesifikke konseptet som ekskluderes. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

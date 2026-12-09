@@ -1,0 +1,64 @@
+{
+    "id1": {
+        "text": "AVDA",
+        "description": "Escala simples utilizada como parte de uma medida de avaliação e registro da responsividade de um paciente, indicando o seu nível de consciência. AVDA é um acrônimo para 'Alerta', 'Voz', 'Dor' e \"Arresponsivo'",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Qualquer evento",
+        "description": "Padrão, evento ponto no tempo ou intervalo não especificado que pode ser definido explicitamente num template ou no tempo corrente.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Observação AVDA",
+        "description": "A observação da responsividade do paciente.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Alerta",
+        "description": "O paciente está completamente acordado e alerta.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Voz",
+        "description": "O paciente responde de alguma forma a um estímulo vocal.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Dor",
+        "description": "O paciente responde de alguma forma a um estímulo doloroso.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Arresponsivo",
+        "description": "O paciente não responde de forma alguma a um estímulo vocal ou doloroso.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "*Pain stimulus(en)",
+        "description": "*Description of the type of pain stimulus used to elicit the observation.(en)",
+        "comment": "* This element should be coded with a terminology, where possible. For example: pressing the nail root or the sternum.(en)",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms.(en)",
+        "comment": "*e.g. Local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "*Comment(en)",
+        "description": "*Additional narrative about the observation, not captured in other fields.(en)",
+        "adl14_code": "at0012"
+    },
+    "id15": {
+        "text": "*Confounding factors(en)",
+        "description": "*Narrative descripiton of any issues or factors that may impact on the observation.(en)",
+        "adl14_code": "at0014"
+    },
+    "ac9000": {
+        "text": "Observação AVDA (synthesised)",
+        "description": "A observação da responsividade do paciente. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "För att spela in eventuella PROMIS-mått.",
+    "use": "\r\nAnvänds för att spela in valfritt PROMIS-mått.\r\n\r\nDenna arketyp har utformats för att användas som ett ramverk för att konstruera mallar för specifika PROMIS-mått, till exempel PROMIS-29 eller PROMIS-57. CLUSTER-arketyper bör modelleras för varje PROMIS-frågebank, begränsad inom den här arketypen.\r\n\r\nMedan openEHR-arketyper alla är fritt tillgängliga under en öppen licens, är det specifika innehållet i denna arketyp upphovsrättsskyddat. All användning av denna arketyp inom implementeringar måste vara i enlighet med de villkor som fastställts av upphovsrättsinnehavarna.\r\n\r\nUpphovsrättsförklaring: PROMIS-tester, testprotokoll, testobjekt, normer, normtabeller, poängsättningsprogram, poängsättningsnycklar (inklusive poängsättningsalgoritmer, skaldefinitioner, skalmedlemskap och poängriktningar), poängrapporter, programvara och annat PROMIS-relaterat material är ©2006-2017 PROMIS Health Organization eller andra individer / enheter som har bidragit med information och material och används med tillstånd av upphovsrättsinnehavarna.\r\n\r\nAnvändarvillkor: https://www.healthmeasures.net/images/PROMIS/Terms_of_Use_HM_approved_1-12-17_-_Updated_Copyright_Notices.pdf",
+    "misuse": "Får inte användas för att registrera andra mått än PROMIS."
+}

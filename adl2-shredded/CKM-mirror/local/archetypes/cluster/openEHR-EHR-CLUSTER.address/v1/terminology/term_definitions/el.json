@@ -1,0 +1,145 @@
+{
+    "id1": {
+        "text": "Στοιχεία Διεύθυνσης",
+        "description": "*Details about the location of a person, physical building or landmark.(en)",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Διεύθυνση",
+        "description": "Μια μη δομημένη γραμμή διεύθυνσης που αντιπροσωπεύει όλες τις σχετικές λεπτομέρειες σε επίπεδο δρόμου ή ταχυδρομικής θυρίδας που θα υποστήριζαν την αναγνώριση μιας τοποθεσίας.",
+        "comment": "Οι εμφανίσεις για αυτό το στοιχείο δεδομένων έχουν οριστεί σε 0..* για να επιτραπεί σε ένα ή περισσότερα στοιχεία δεδομένων «Γραμμή διεύθυνσης» ελεύθερου κειμένου να αντιπροσωπεύουν την τεράστια ποικιλία τρόπων με τους οποίους ενδέχεται να χρειάζεται να καταγράφονται οι λεπτομέρειες «σε επίπεδο δρόμου» στο πλαίσιο ενός καθορισμένου 'Πόλη'. Πολλές γραμμές διευθύνσεων μπορούν να αναπαρασταθούν σε ένα πρότυπο, που μετονομάζεται σε \"Γραμμή διεύθυνσης 1\", \"Γραμμή διεύθυνσης 2\" κ.λπ. Για παράδειγμα: \"7A/52 Davis Street\" ή \"Apartment 7A\" ως γραμμή διεύθυνσης 1 με \"52 Davis Street\" ' ως γραμμή διεύθυνσης 2, μια θέση ταχυδρομικής θυρίδας στην άκρη του δρόμου, όπως «RMB 725, Princes Highway». ή χρησιμοποιώντας ένα περιγραφικό ορόσημο, όπως ή \"Corner of Smith & Brown Streets\" ή \"Second house βόρεια του γενικού καταστήματος με την κόκκινη πόρτα\"",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Πόλη",
+        "description": "Το όνομα της τοποθεσίας χαμηλότερου επιπέδου που περιέχει τη διεύθυνση",
+        "comment": "Για παράδειγμα: προάστιο, πόλη, πόλη, οικισμός, χωριό ή κοινότητα. Προτιμάται η κωδικοποίηση με εξωτερική ορολογία, όπου είναι δυνατόν.Για παράδειγμα: 'Αθήνα'; 'Λάρισα'",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Χώρα",
+        "description": "Το όνομα μιας τοπικής περιφέρειας ή γεωγραφικής περιοχής που περιέχει τη διεύθυνση.",
+        "comment": "Προτιμάται η κωδικοποίηση με εξωτερική ορολογία, όπου είναι δυνατόν. Για παράδειγμα: τα συμβούλια τοπικής αυτοδιοίκησης «Surf Coast» και «Yarra» στη Βικτώρια της Αυστραλίας και οι Ενορίες του «Saint Andrew» και «Kingston» στην Τζαμάικα.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Πολιτεία /περιοχή /Επαρχία",
+        "description": "Το όνομα μιας μεγάλης κυβερνητικής περιφέρειας ή γεωγραφικής περιοχής που περιέχει τη διεύθυνση.",
+        "comment": "Προτιμάται η κωδικοποίηση με εξωτερική ορολογία, όπου είναι δυνατόν. Για παράδειγμα: «New South Wales» και «Queensland» στην Αυστραλία. «British Columbia» και «Nova Scotia» στον Καναδά. και οι κομητείες της «Κορνουάλης», «Middlesex» και «Surrey» στην Τζαμάικα.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Ταχυδρομικός κώδικας",
+        "description": "Ο κωδικός για έναν χώρο ταχυδρομικής παράδοσης που περιέχει τη διεύθυνση, όπως ορίζεται από τη σχετική υπηρεσία ταχυδρομικής παράδοσης",
+        "comment": "*Also known as a postcode or ZIP code.\r\n(en)",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Χώρα",
+        "description": "Το όνομα της χώρας που περιέχει τη διεύθυνση.",
+        "comment": "*For example: Australia; Canada; Jamaica; or Norway. Coding with an external terminology, such as EN ISO 3166–1 Alpha 2 country code, is recommended.(en)",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Γεωγραφικό πλάτος",
+        "description": "Οριζόντια (y) συντεταγμένη μιας γεωγραφικής θέσης για τη διεύθυνση.",
+        "comment": "*Latitude is represented by positive values north of the equator and negative values south of the equator. For example the latitude of the Eiffel Tower is 48.858093.(en)",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Γεωγραφικό Μήκος",
+        "description": "Οριζόντια (x) συντεταγμένη μιας γεωγραφικής θέσης για τη διεύθυνση.",
+        "comment": "*Longitude is represented by negative values west of Prime Meridian and positive values east of Prime Meridian. For example the longitude of the Eiffel Tower is 2.294694.(en)",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Υψόμετρο",
+        "description": "Η κατακόρυφη συντεταγμένη μιας γεωγραφικής θέσης που αντιπροσωπεύει το ύψος ή το βάθος της διεύθυνσης.",
+        "comment": "*For example, the altitude of the top of the Eiffel Tower is +324m.(en)",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Τύπος",
+        "description": "Τύπος διεύθυνησς",
+        "comment": "*For example: physical or postal.(en)",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Φυσική Διεύυνση",
+        "description": "Μια φυσική τοποθεσία που μπορείτε να επισκεφτείτε.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Ταχυδρομική διεύθυνση",
+        "description": "Διεύθυνση που χρησιμοποιείται ως προορισμός για την αποστολή επιστολών ή δεμάτων.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Και τα δύο",
+        "description": "Διεύθυνση μιας φυσικής τοποθεσίας, που χρησιμοποιείται επίσης ως προορισμός αλληλογραφίας.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Χρήση",
+        "description": "Ο πρωταρχικός σκοπός ή χρήση για τη διεύθυνση.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Επαγγελματική",
+        "description": "Διεύθυνση της φυσικής τοποθεσίας μιας επιχείρησης ή γραφείου.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Κατοικήσιμη",
+        "description": "Διεύθυνση όπου ζει ένα άτομο σε τακτική βάση.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Προσωρινή κατοικία",
+        "description": "Διεύθυνση όπου ζει ένα άτομο σε προσωρινή βάση.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Σχόλιο",
+        "description": "Πρόσθετη αφήγηση σχετικά με τη διεύθυνση που δεν καταγράφεται σε άλλα πεδία.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Χάρτης URL",
+        "description": "Σύνδεσμος σε μια τοποθεσία σε έναν διαδικτυακό χάρτη.",
+        "comment": "*For example: a location on a Google or iOS map.(en)",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Διεύθυνση",
+        "description": "Δομημένες λεπτομέρειες ή επεκτάσεις στη διεύθυνση.",
+        "comment": "*For example: to represent a  structured, fine-grained address, or be used as standardised concepts that can be concatenated together to consistently construct a single 'Address line'.(en)",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Kωδικός Γεωγραφικής Θέσης",
+        "description": "Μοναδικό αναγνωριστικό που αντιπροσωπεύει μια ακριβή γεωγραφική τοποθεσία.",
+        "comment": "*Also known as a geocode. For example: GPS coordinates concatenating longitude, latitude +/-altitude; Open Location Code or Plus Code; Universal Transverse Mercator (UTM); and geohash.(en)",
+        "adl14_code": "at0021"
+    },
+    "at9000": {
+        "text": "* Angle, plane (en)",
+        "description": "* Angle, plane (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Τύπος (synthesised)",
+        "description": "Τύπος διεύθυνησς (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Χρήση (synthesised)",
+        "description": "Ο πρωταρχικός σκοπός ή χρήση για τη διεύθυνση. (synthesised)",
+        "adl14_code": "ac9003"
+    }
+}

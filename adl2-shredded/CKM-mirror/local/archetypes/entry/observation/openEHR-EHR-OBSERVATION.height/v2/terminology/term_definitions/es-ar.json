@@ -1,0 +1,69 @@
+{
+    "id1": {
+        "text": "Altura/Longitud corporal",
+        "description": "La altura o longitud corporal es medida desde la coronilla de la cabeza hasta la planta de los pies. La altura es medida con el individuo en posición erguida y la longitud corporal, en posición recostada.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Altura/Longitud corporal",
+        "description": "La longitud corporal desde la coronilla de la cabeza hasta la planta de los pies.",
+        "adl14_code": "at0004"
+    },
+    "id12": {
+        "text": "Instrumento",
+        "description": "Descripción del dispositivo usado para medir la altura o la longitud corporal.",
+        "adl14_code": "at0011"
+    },
+    "id15": {
+        "text": "Posición",
+        "description": "Posición del individuo durante la medición de estatura.",
+        "adl14_code": "at0014"
+    },
+    "at16": {
+        "text": "De pie",
+        "description": "La altura se mide de pie, sobre ambos pies con el peso distribuido en forma homogénea, con los talones juntos y ambos glúteos y talones en contacto con una placa posterior vertical o pared.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "*Comment(en)",
+        "description": "*Additional narrative about the measurement, not captured in other fields.(en)",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "*Confounding factors(en)",
+        "description": "*Narrative description of any issues or factors that may impact on the measurement. (en)",
+        "comment": "*For example: noting of amputation.(en)",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Acostado",
+        "description": "La longitud corporal es medida en una posición recostada y completamente extendida, con la pelvis plana, las piernas extendidas y los pies flexionados.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "*Birth(en)",
+        "description": "*Usually the first length measurement, recorded soon after birth. This event will only be used once per health record\r\n.(en)",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms.(en)",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)",
+        "adl14_code": "at0022"
+    },
+    "at9000": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Posición (synthesised)",
+        "description": "Posición del individuo durante la medición de estatura. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

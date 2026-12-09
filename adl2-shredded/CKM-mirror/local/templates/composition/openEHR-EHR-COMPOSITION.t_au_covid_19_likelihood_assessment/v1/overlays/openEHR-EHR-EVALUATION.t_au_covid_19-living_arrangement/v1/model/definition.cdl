@@ -1,0 +1,14 @@
+	EVALUATION[id1.1] matches {
+		/data[id2]/items matches {
+			ELEMENT[id4] occurrences matches {0} 
+			ELEMENT[id5] occurrences matches {0} 
+			ELEMENT[id7] occurrences matches {0} 
+			ELEMENT[id6] occurrences matches {0} 
+			use_archetype CLUSTER[id9.1, openEHR-EHR-CLUSTER.t_au_covid_19-dwelling.v1] 
+			ELEMENT[id11] occurrences matches {0} 
+		}
+		/protocol[id3]/items matches {
+			ELEMENT[id13] occurrences matches {0} 
+		}
+	}
+

@@ -1,0 +1,171 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=dec1165f-c612-4ca9-85ea-e8323f9b356d; build_uid=75f79cd3-2313-48c5-bf87-2d06f3a9ecdc)
+	openEHR-EHR-CLUSTER.t_embryo_storage.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen_container.v1.0.1
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"unmanaged">
+	original_author = <
+		["name"] = <"Heather Leslie">
+		["organisation"] = <"Atomica Informatics">
+		["email"] = <"heather.leslie@atomicainformatics.com">
+		["date"] = <"2021-11-30">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template 3c9a7abf-92e5-4ea6-a0c3-d4e291d19342 (Embryo storage)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["sem_ver"] = <"8.0.0">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"Embryo storage">
+			use = <"See purpose">
+		>
+	>
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0013] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0035] occurrences matches {0} 
+			use_archetype CLUSTER[at0029.1, openEHR-EHR-CLUSTER.t_embryo_storage-specimen_container.v1] occurrences matches {0..1} 
+			allow_archetype CLUSTER[at0029] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.specimen(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.specimen_container(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.specimen_container\.v1\..*/}
+			}
+		}
+		/items[at0005]/value[at9000]/value matches {"Nitrous tank"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Embryo storage">
+				description = <"Details of a container used to hold, transport and/or archive a specimen for laboratory examination.">
+			>
+			["at0029.1"] = <
+				text = <"Basket">
+				description = <"Basket">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_embryo_storage-specimen_container_3.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen_container.v1.0.1
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0026.1] 
+			ELEMENT[at0035] occurrences matches {0} 
+			use_archetype CLUSTER[at0029.1, openEHR-EHR-CLUSTER.art_container_details.v0] occurrences matches {0..1} 
+			ELEMENT[at0026] occurrences matches {0} 
+			allow_archetype CLUSTER[at0029] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.specimen(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.specimen_container(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.specimen_container\.v1\..*/}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Embryo straw">
+				description = <"Details of a container used to hold, transport and/or archive a specimen for laboratory examination.">
+			>
+			["at0026.1"] = <
+				text = <"Cryoprotectant">
+				description = <"Introduced substance to preserve, maintain or enhance the specimen.">
+			>
+			["at0029.1"] = <
+				text = <"ART container details">
+				description = <"ART container details">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_embryo_storage-specimen_container_2.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen_container.v1.0.1
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0013] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0035] occurrences matches {0} 
+			use_archetype CLUSTER[at0029.1, openEHR-EHR-CLUSTER.t_embryo_storage-specimen_container_3.v1] occurrences matches {0..1} 
+			allow_archetype CLUSTER[at0029] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.specimen(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.specimen_container(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.specimen_container\.v1\..*/}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Goblet">
+				description = <"Details of a container used to hold, transport and/or archive a specimen for laboratory examination.">
+			>
+			["at0029.1"] = <
+				text = <"Embryo straw">
+				description = <"Embryo straw">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_embryo_storage-specimen_container.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.specimen_container.v1.0.1
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0013] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			ELEMENT[at0035] occurrences matches {0} 
+			use_archetype CLUSTER[at0029.1, openEHR-EHR-CLUSTER.t_embryo_storage-specimen_container_2.v1] occurrences matches {0..1} 
+			allow_archetype CLUSTER[at0029] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.specimen(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.specimen_container(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.specimen_container\.v1\..*/}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Basket">
+				description = <"Details of a container used to hold, transport and/or archive a specimen for laboratory examination.">
+			>
+			["at0029.1"] = <
+				text = <"Goblet">
+				description = <"Goblet">
+			>
+		>
+	>
+

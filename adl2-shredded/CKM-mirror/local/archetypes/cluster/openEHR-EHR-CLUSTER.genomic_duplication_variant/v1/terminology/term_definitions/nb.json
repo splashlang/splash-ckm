@@ -1,0 +1,31 @@
+{
+    "id1": {
+        "text": "Genetisk variant - duplikasjon",
+        "description": "En endring av den humane gensekvensen hvor en kopi av en eller flere nuklotider har blitt satt direkte inn i 3' (-enden) av den originale sekvenskopien, sammenliknet med referansesekvensen (tandem duplisering). Engelsk: duplication.",
+        "comment": "For eksempel: endring av 'AGtagaGG' til 'AGtagatagaGG'.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Startposisjon",
+        "description": "Posisjonen til det dupliserte nukleotidet eller det første nukleotidet av det dupliserte området.",
+        "comment": "For eksempel: for en variant hvor referansesekvensen 'AGtagaGG' er endret til 'AGtagatagaGG' er startposisjonen 3.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Sluttposisjon",
+        "description": "Posisjonen til det siste nukleotidet av det dupliserte området.",
+        "comment": "For eksempel: for en variant hvor referansesekvensen 'AGtagaGG' er endret til 'AGtagatagaGG' er sluttposisjonen 6.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Duplisert sekvens",
+        "description": "Nukleotidet eller sekvensen som er duplisert.",
+        "comment": "For eksempel: for en variant hvor referansesekvensen 'AGtagaGG' er endret til 'AGtagatagaGG' er den dupliserte nukleotiden 'TAGA'.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Referansesekvens",
+        "description": "Sekvensfilen som har blitt brukt som en referanse for å beskrive varianten.",
+        "adl14_code": "at0006"
+    }
+}

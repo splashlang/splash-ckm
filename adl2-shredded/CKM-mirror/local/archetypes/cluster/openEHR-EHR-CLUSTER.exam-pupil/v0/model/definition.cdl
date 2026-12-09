@@ -1,0 +1,73 @@
+	CLUSTER[id1.1] matches {
+		items matches {
+			after [id9]
+			ELEMENT[id0.3] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id0.9010] matches {
+						defining_code matches {[ac0.9001]}
+					}
+				}
+			}
+			ELEMENT[id0.9] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id0.9011] matches {
+						property matches {[at0.9002]}
+						magnitude matches {|0.0..20.0|}
+						units matches {"mm"}
+						precision matches {0}
+					}
+					DV_CODED_TEXT[id0.9012] matches {
+						defining_code matches {[ac0.9003]}
+					}
+				}
+			}
+			ELEMENT[id0.14] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id0.9013] matches {
+						defining_code matches {[ac0.9004]}
+					}
+				}
+			}
+			ELEMENT[id0.17] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id0.9014] matches {
+						defining_code matches {[ac0.9005]}
+					}
+				}
+			}
+			ELEMENT[id0.22] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id0.9015] matches {
+						defining_code matches {[ac0.9006]}
+					}
+				}
+			}
+			ELEMENT[id0.25] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id0.9016] matches {
+						defining_code matches {[ac0.9007]}
+					}
+				}
+			}
+			ELEMENT[id0.29] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id0.9017] matches {
+						defining_code matches {[ac0.9008]}
+					}
+				}
+			}
+			ELEMENT[id0.32] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id0.9018] matches {
+						defining_code matches {[ac0.9009]}
+					}
+				}
+			}
+		}
+		/items[id2.1]/value matches {
+			DV_CODED_TEXT[id9000.1] matches {
+				defining_code matches {[ac0.9000]}
+			}
+		}
+	}
+

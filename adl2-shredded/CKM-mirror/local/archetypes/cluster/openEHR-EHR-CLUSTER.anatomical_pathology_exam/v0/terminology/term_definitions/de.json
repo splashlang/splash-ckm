@@ -1,0 +1,78 @@
+{
+    "id1": {
+        "text": "Pathologisch-anatomische Begutachtung",
+        "description": "Befunde und Interpretationen von pathologisch-anatomischen Begutachtungen (Histopathologie) an Gewebe und Körperflüssigkeiten.",
+        "adl14_code": "at0000"
+    },
+    "id6": {
+        "text": "Pathologisch-anatomischer Befund",
+        "description": "Details zu einem einzelnen pathologisch-anatomischen Befund, oft im Bezug zu einer spezifischen anatomischen Lokalisation oder Probe.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Gewebe vorhanden",
+        "description": "Ist \"wahr\", wenn das Gewebe für die Untersuchung zur Verfügung steht.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Befundbeschreibung",
+        "description": "Eine Beschreibung des pathologisch-anatomischen Befunds.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Strukturierte Befunde",
+        "description": "Detaillierte strukturierte Befunde.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Pathologische Interpretation",
+        "description": "Ein Wort oder ein kurzer Satz, der eine Interpretation des pathologisch-anatomischen Befundes beschreibt. Eine kodierte Erfassung wird bevorzugt.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Untersuchungsbefund",
+        "description": "Eine Beschreibung der gesamten anatomisch-pathologischen Begutachtung.",
+        "adl14_code": "at0011"
+    },
+    "id18": {
+        "text": "Probenbehälter ID",
+        "description": "Referenz-ID, URI oder Text der Probe für diesen Befund.  ",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Probenbehälter ID",
+        "description": "Referenz-ID, URI oder Text der Probe für diesen Befund.  ",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Art der Untersuchung",
+        "description": "Identifizierung der Art der durchgeführten anatomisch-pathologischen Untersuchung.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Makroskopische Untersuchung",
+        "description": "Befunde aus einer makroskopischen Gewebeprobe.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Mikroskopische Untersuchung",
+        "description": "Befunde aus einer mikroskopischen Gewebeuntersuchung.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Testrepräsentation",
+        "description": "Rich Text oder eine andere multimediale Darstellung eines speziellen Ergebnisses, ermittelt durch einen Diagnosedienst.",
+        "comment": "Es sind mehrere Formatangaben erlaubt, diese müssen aber semantisch äquivalent sein.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Befundbezeichnung",
+        "description": "Bezeichnung für den konkreten Befund.\r\n",
+        "adl14_code": "at0023"
+    },
+    "ac9000": {
+        "text": "Art der Untersuchung (synthesised)",
+        "description": "Identifizierung der Art der durchgeführten anatomisch-pathologischen Untersuchung. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

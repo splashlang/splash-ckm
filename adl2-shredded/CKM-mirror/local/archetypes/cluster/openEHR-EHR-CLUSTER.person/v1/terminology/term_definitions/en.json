@@ -1,0 +1,68 @@
+{
+    "id1": {
+        "text": "Person",
+        "description": "An individual human being.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Name",
+        "description": "The unstructured name for the individual.",
+        "comment": "The content of this data element may be derived from one or more components from CLUSTER.structured_name combined together as a text string. For example: 'John Markham', 'Professor Sir John Markham', 'John Markham Jnr MP'.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Structured name",
+        "description": "Alternative representation of an individual's complete name by separation into discrete, structured components.",
+        "comment": "Any or all of the structured name elements can be combined together as a text string and represented in the 'Name' data element in this archetype.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Identifier",
+        "description": "Identifier associated with the individual.",
+        "comment": "Occurrences for this data element is set to 0..* to allow for more than one Identifier to be recorded. Note that the DV_IDENTIFIER data type contains multiple subcomponents for recording the ID value, type, issuer and assigned. For example - social security number; driver's license; or passport number.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Role",
+        "description": "The relationship or role of the individual to the subject of the health record.",
+        "comment": "For example - the copyholder of an advance care record; contact person in an organisation; relative in a family history entry; specimen collector; or witness to a fall or accident. If the individual being described using this archetype is the subject of the health record, then this data element is redundant.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Address",
+        "description": "Details about an address for the individual.",
+        "adl14_code": "at0005"
+    },
+    "id9": {
+        "text": "Additional details",
+        "description": "Additional details about the individual.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Comment",
+        "description": "Additional narrative about the individual not captured in other fields.",
+        "adl14_code": "at0010"
+    },
+    "id8": {
+        "text": "Organisation",
+        "description": "Details about the organisational context for the individual.",
+        "comment": "For example: identifying the business or community organisation associated with the 'Role' of the individual.",
+        "adl14_code": "at0007"
+    },
+    "id7": {
+        "text": "Electronic communication",
+        "description": "Details about one or more types of electronic communication for the individual.",
+        "adl14_code": "at0006"
+    },
+    "id10": {
+        "text": "Photo",
+        "description": "Photograph of the individual.",
+        "adl14_code": "at0009"
+    },
+    "id12": {
+        "text": "Label",
+        "description": "A label for the individual.",
+        "comment": "For example: 'Neighbour in the house with the red door'.",
+        "adl14_code": "at0011"
+    }
+}

@@ -1,0 +1,214 @@
+{
+    "id1.1": {
+        "text": "Fynd vid undersökning",
+        "description": "Observerade fynd vid fysisk undersökning av system i kroppen, eller av anatomisk struktur",
+        "adl14_code": "at0000.1"
+    },
+    "id2.1": {
+        "text": "System eller struktur som undersökts",
+        "description": "Identifiering av systemet eller strukturen som undersökts.",
+        "comment": "Om möjligt, koda systemet eller strukturen med hjälp av ett terminologisystem.",
+        "adl14_code": "at0001.1"
+    },
+    "at0.1": {
+        "text": "Left external auditory canal",
+        "description": "The left auditory canal was examined.",
+        "adl14_code": "at0.1"
+    },
+    "at0.2": {
+        "text": "Right external auditory canal",
+        "description": "The right auditory canal was examined.",
+        "adl14_code": "at0.2"
+    },
+    "id0.3": {
+        "text": "Wax description",
+        "description": "Narrative description of the wax findings in the external auditory canal.",
+        "adl14_code": "at0.3"
+    },
+    "id0.4": {
+        "text": "Canal tenderness",
+        "description": "Presence of tenderness in the external auditory canal.",
+        "adl14_code": "at0.4"
+    },
+    "at0.5": {
+        "text": "Present",
+        "description": "Tenderness is noted in the external auditory canal wall.",
+        "adl14_code": "at0.5"
+    },
+    "at0.6": {
+        "text": "Absent",
+        "description": "Tenderness is not noted in the external auditory canal wall.",
+        "adl14_code": "at0.6"
+    },
+    "id0.7": {
+        "text": "Offensive odour",
+        "description": "Presence of any offensive odour originating from the external auditory canal.",
+        "adl14_code": "at0.7"
+    },
+    "at0.8": {
+        "text": "Present",
+        "description": "An offensive odour is noted as originating from the external auditory canal.",
+        "adl14_code": "at0.8"
+    },
+    "at0.9": {
+        "text": "Absent",
+        "description": "No offensive odour is noted as originating from the external auditory canal.",
+        "adl14_code": "at0.9"
+    },
+    "id0.10": {
+        "text": "Discharge presence",
+        "description": "Presence of a discharge observed in the external auditory canal.",
+        "adl14_code": "at0.10"
+    },
+    "at0.11": {
+        "text": "Present",
+        "description": "Discharge is observed within the external auditory canal.",
+        "adl14_code": "at0.11"
+    },
+    "at0.12": {
+        "text": "Absent",
+        "description": "Discharge is not observed within the external auditory canal.",
+        "adl14_code": "at0.12"
+    },
+    "id0.13": {
+        "text": "Discharge type",
+        "description": "Type of discharge observed in the external auditory canal or at the tympanic membrane.",
+        "adl14_code": "at0.13"
+    },
+    "at0.14": {
+        "text": "Blood-stained",
+        "description": "The discharge appears to consist mostly of blood.",
+        "adl14_code": "at0.14"
+    },
+    "at0.15": {
+        "text": "Haemoserous",
+        "description": "The discharge appears to consist of both blood and clear, watery fluid.",
+        "adl14_code": "at0.15"
+    },
+    "at0.16": {
+        "text": "Mucoid",
+        "description": "The discharge appears to consist mostly of a thick, mucoid substance.",
+        "adl14_code": "at0.16"
+    },
+    "at0.17": {
+        "text": "Mucopurulent",
+        "description": "The discharge appears to consist of both mucous and pus.",
+        "adl14_code": "at0.17"
+    },
+    "at0.18": {
+        "text": "Purulent",
+        "description": "The discharge appears to consist mostly of pus.",
+        "adl14_code": "at0.18"
+    },
+    "at0.19": {
+        "text": "Serous",
+        "description": "The discharge appears to consist mostly of clear, watery fluid.",
+        "adl14_code": "at0.19"
+    },
+    "id0.20": {
+        "text": "Discharge amount",
+        "description": "Qualitative amount of discharge observed in the external auditory canal or at the tympanic membrane perforation.",
+        "adl14_code": "at0.20"
+    },
+    "at0.21": {
+        "text": "Scant",
+        "description": "A small amount of discharge is observed in the external auditory canal.",
+        "adl14_code": "at0.21"
+    },
+    "at0.22": {
+        "text": "Moderate",
+        "description": "A moderate amount of discharge is observed in the external auditory canal.",
+        "adl14_code": "at0.22"
+    },
+    "at0.23": {
+        "text": "Profuse",
+        "description": "A profuse amount of discharge is observed in the external auditory canal.",
+        "adl14_code": "at0.23"
+    },
+    "id0.24": {
+        "text": "Discharge description",
+        "description": "Narrative description of the discharge observed in the external auditory canal or at the tympanic membrane perforation.",
+        "adl14_code": "at0.24"
+    },
+    "id0.25": {
+        "text": "Foreign body presence",
+        "description": "Presence of a foreign body in the external auditory canal.",
+        "adl14_code": "at0.25"
+    },
+    "at0.26": {
+        "text": "Present",
+        "description": "A foreign body is present in the external auditory canal.",
+        "adl14_code": "at0.26"
+    },
+    "at0.27": {
+        "text": "Absent",
+        "description": "A foreign body is not present in the external auditory canal.",
+        "adl14_code": "at0.27"
+    },
+    "id0.28": {
+        "text": "Foreign body location",
+        "description": "Location of the foreign body within the external auditory canal.",
+        "comment": "This data element is redundant if a foreign body is absent from the canal.",
+        "adl14_code": "at0.28"
+    },
+    "at0.29": {
+        "text": "Outer canal",
+        "description": "The foreign body is located in the outer part of the external auditory canal.",
+        "adl14_code": "at0.29"
+    },
+    "at0.30": {
+        "text": "Deep canal",
+        "description": "The foreign body is located in the deep, inner part of the external auditory canal.",
+        "adl14_code": "at0.30"
+    },
+    "at0.31": {
+        "text": "Middle ear",
+        "description": "The foreign body is located within the middle ear cavity.",
+        "adl14_code": "at0.31"
+    },
+    "id5.1": {
+        "text": "Fynd vid undersökning",
+        "description": "Strukturerade detaljer om fynd vid den fysiska undersökningen.",
+        "adl14_code": "at0004.1"
+    },
+    "ac0.9000": {
+        "text": "System eller struktur som undersökts (synthesised)",
+        "description": "Identifiering av systemet eller strukturen som undersökts. (synthesised)",
+        "adl14_code": "ac0.9000"
+    },
+    "ac0.9001": {
+        "text": "Canal tenderness (synthesised)",
+        "description": "Presence of tenderness in the external auditory canal. (synthesised)",
+        "adl14_code": "ac0.9001"
+    },
+    "ac0.9002": {
+        "text": "Offensive odour (synthesised)",
+        "description": "Presence of any offensive odour originating from the external auditory canal. (synthesised)",
+        "adl14_code": "ac0.9002"
+    },
+    "ac0.9003": {
+        "text": "Discharge presence (synthesised)",
+        "description": "Presence of a discharge observed in the external auditory canal. (synthesised)",
+        "adl14_code": "ac0.9003"
+    },
+    "ac0.9004": {
+        "text": "Discharge type (synthesised)",
+        "description": "Type of discharge observed in the external auditory canal or at the tympanic membrane. (synthesised)",
+        "adl14_code": "ac0.9004"
+    },
+    "ac0.9005": {
+        "text": "Discharge amount (synthesised)",
+        "description": "Qualitative amount of discharge observed in the external auditory canal or at the tympanic membrane perforation. (synthesised)",
+        "adl14_code": "ac0.9005"
+    },
+    "ac0.9006": {
+        "text": "Foreign body presence (synthesised)",
+        "description": "Presence of a foreign body in the external auditory canal. (synthesised)",
+        "adl14_code": "ac0.9006"
+    },
+    "ac0.9007": {
+        "text": "Foreign body location (synthesised)",
+        "description": "Location of the foreign body within the external auditory canal. (synthesised)",
+        "adl14_code": "ac0.9007"
+    }
+}

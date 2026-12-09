@@ -1,0 +1,114 @@
+{
+    "id1": {
+        "text": "Examination of a blastocyst",
+        "description": "Morphological findings obtained by microscopy of a human blastocyst.",
+        "adl14_code": "at0000"
+    },
+    "id50": {
+        "text": "Degree of expansion",
+        "description": "Degree of expansion of the blastocyst.",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "Grade 1",
+        "description": "The blastocoel cavity is less than the half of the embryo volume.",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "Grade 2",
+        "description": "The blastocoel cavity is > 50% of the embryo volume.",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "Grade 3",
+        "description": "The blastocoel cavity completely fills the embryo volume.",
+        "adl14_code": "at0052"
+    },
+    "at53": {
+        "text": "Grade 4",
+        "description": "The blastocoel cavity is larger than the original volume of the embryo, thinned zona pellucida.",
+        "adl14_code": "at0053"
+    },
+    "at54": {
+        "text": "Grade 5",
+        "description": "Hatching blastocyst.",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Grade 6",
+        "description": "Completely hatched blastocyst.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "Inner cell mass morphology",
+        "description": "Morphology of the inner cell mass.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "A",
+        "description": "The inner call mass contains many tightly packed cells.",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "B",
+        "description": "The inner call mass contains several loosely grouped cells.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "C",
+        "description": "The inner call mass contains few loosely bound cells.",
+        "adl14_code": "at0059"
+    },
+    "id61": {
+        "text": "Trophectoderm morphology",
+        "description": "Morphology of the trophectoderm of the blastocyst.",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "A",
+        "description": "Trophectoderm contains many cells that form a cohesive epithelium.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "B",
+        "description": "Trophectoderm contains few cells that form a loose epithelium.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "C",
+        "description": "Trophectoderm contains very few large cells that struggle to form a cohesive epithelium.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "Other morphological features",
+        "description": "Additional morphological features of the blastocyst not captured by specific parameters.",
+        "comment": "For example: signs of degeneration, such as presence of necrosis and exclusion of cells; cellular bridges, vacuolation; or multiple hatching points. The occurrences for this data element is set to 0..* to allow for more than one morphological attribute to be added as a coded value.",
+        "adl14_code": "at0064"
+    },
+    "at67": {
+        "text": "Not accessible",
+        "description": "Inner cell mass morphology is not accessible.",
+        "adl14_code": "at0067"
+    },
+    "id69": {
+        "text": "Morphology grade",
+        "description": "Overall grading or score based on recorded morphological features of the blastocyst.",
+        "comment": "Use of an established morphology assessment classification is preferred.",
+        "adl14_code": "at0068"
+    },
+    "ac9000": {
+        "text": "Degree of expansion (synthesised)",
+        "description": "Degree of expansion of the blastocyst. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Inner cell mass morphology (synthesised)",
+        "description": "Morphology of the inner cell mass. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Trophectoderm morphology (synthesised)",
+        "description": "Morphology of the trophectoderm of the blastocyst. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

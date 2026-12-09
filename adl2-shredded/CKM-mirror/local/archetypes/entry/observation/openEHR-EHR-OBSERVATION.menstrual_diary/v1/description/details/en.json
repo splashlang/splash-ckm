@@ -1,0 +1,15 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record details about menstrual bleeding and associated symptoms within a specified day.",
+    "use": "Use to record details about menstrual bleeding and associated symptoms within a specified day. For example in a period tracker or diary.",
+    "misuse": "Not to be used to record the Last menstrual period (LNMP) use the EVALUATION.last_menstrual_period archetype for this purpose.\r\n\r\nNot to be used to record overall information about menses or related symptoms in a cycle, use the OBSERVATION.menstruation archetype for this purpose. \r\n\r\nNot to be used to record details about menarche or menopause, use the EVALUATION.menstruation_summary archetype for this purpose.\r\n\r\nNot to be used to record information about an individual's menstruation history events or patterns of menstruation over time, use the EVALUATION.menstruation_summary archetype for this purpose.",
+    "keywords": [
+        "menstruation",
+        "menses",
+        "cycle",
+        "menstrual",
+        "dysmenorrhoea",
+        "pain",
+        "bloating"
+    ]
+}

@@ -1,0 +1,72 @@
+{
+    "id1": {
+        "text": "Resumen del parto",
+        "description": "Resumen o registro resumido del embarazo y el nacimiento de una persona.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "País de nacimiento",
+        "description": "El país de nacimiento del individuo.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Fechas de nacimiento alternativas",
+        "description": "Detalles adicionales sobre posibles fechas de nacimiento alternativas.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Fecha/hora de nacimiento",
+        "description": "La fecha/hora de nacimiento de la persona.",
+        "comment": "También puede utilizarse para registrar la fecha/hora de nacimiento supuesta o acordada con fines operativos, si la fecha/hora real no se registra formalmente. Las posibles alternativas para la fecha/hora de nacimiento del individuo pueden registrarse utilizando el arquetipo CLUSTER.DOB_alternative 'Date of birth details' SLOT. Se permiten fechas parciales.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Lugar de nacimiento detallado",
+        "description": "Datos detallados sobre el lugar de nacimiento.",
+        "comment": "Nota: existe una posible duplicidad del dato \"País de nacimiento\" si se utiliza CLUSTER.address.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Resumen del embarazo/parto",
+        "description": "Descripción narrativa del embarazo, parto y alumbramiento del individuo, incluidas las complicaciones tanto maternas como infantiles.",
+        "comment": "Este elemento de datos puede derivarse del elemento de datos \"Sinopsis del embarazo\" dentro del arquetipo EVALUATION.pregnancy_summary en el registro de salud materna.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Parto múltiple",
+        "description": "Término que representa el número total de nacidos vivos y mortinatos resultantes del embarazo.",
+        "comment": "Se recomienda codificar el término 'parto múltiple'. Por ejemplo: feto único, gemelos, trillizos o cuatrillizos. La definición de \"mortinato\" puede variar en función del lugar.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Detalles del parto",
+        "description": "Un subconjunto de información persistente o resumida sobre el embarazo y el nacimiento de un bebé, seleccionada por su utilidad de uso dentro de los historiales médicos materno e infantil.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Última actualización",
+        "description": "Fecha de la última actualización del resumen del parto.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Extensión",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Lugar de nacimiento",
+        "description": "Representación sencilla del lugar de nacimiento.",
+        "comment": "Este dato ofrece la posibilidad de dar detalles sencillos sobre el lugar de nacimiento, como la ciudad, la región, el pueblo o el suburbio dentro del \"País de nacimiento\" identificado. Por ejemplo: Kingston (Jamaica); Manhattan (EE.UU.); o Box Hill (Australia).",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Detalles adicionales",
+        "description": "Detalles adicionales estructurados, relacionados con el parto.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Comentarios",
+        "description": "Información adicional sobre el parto no recogida en otros campos.",
+        "adl14_code": "at0014"
+    }
+}

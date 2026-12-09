@@ -1,0 +1,17 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record details of the performed sequencing analysis including a list of all tested genes if panel sequencing was performed.",
+    "use": "Use to record details of the performed sequencing analysis including a list of all tested genes if panel sequencing was performed.\r\n\r\nOne or more instances of this archetype may be nested within the 'Testing details' SLOT in the OBSERVATION.laboratory_test_result.",
+    "misuse": "Used only to document the analysis protocol but not to document the results of the sequence analysis. The results are documented with the archetype 'CLUSTER.genomic_variant_result'.",
+    "keywords": [
+        "Sequencing",
+        "Genomics",
+        "Panel",
+        "Assay",
+        "Pathology",
+        "Sequencing analysis",
+        "Panel sequencing",
+        "Gene",
+        "Specimen"
+    ]
+}

@@ -1,0 +1,137 @@
+{
+    "id1": {
+        "text": "Qüestionari de detecció de recerca diagnòstica",
+        "description": "Sèrie de preguntes i respostes associades, utilitzades per avaluar si s'han fet investigacions diagnòstiques.",
+        "comment": "Les respostes poden ser autoinformades.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Conclusió",
+        "description": "Breu descripció, resum o interpretació del resultat de la investigació.",
+        "comment": "*For example: 'All results within normal range', 'Normal', 'Further investigations needed'. This data element is not to contain a representation of the actual results or findings of laboratory tests. In that situation, nest a CLUSTER archetype carrying the structured result within the following 'Additional details' SLOT, for example the CLUSTER.laboratory_test_analyte archetype. (en)",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Temps",
+        "description": "Indicació del moment relacionat amb la investigació.",
+        "comment": "L'element de dades 'Temps' s'ha modelat deliberadament de manera flexible per permetre la infinitat de formes en què es pot utilitzar en qüestionaris, per tal de registrar quan es va dur a terme una investigació. La semàntica específica i prevista es pot aclarir encara més en una template. Per exemple: la data i/o hora real; l'hora d'inici i de finalització de la investigació; l'interval de temps durant el qual es va dur a terme la investigació; la durada de la investigació; l'edat de l'individu al moment de la investigació; o el temps transcorregut des que va passar. Una data parcial és vàlida, utilitzant el tipus de dades DV_DATE_TIME, per registrar només un any.",
+        "adl14_code": "at0003"
+    },
+    "id20": {
+        "text": "Extensió",
+        "description": "Es requereix informació addicional per ampliar el model amb contingut local o per alinear-lo amb altres models o formalismes de referència.",
+        "comment": "Per exemple: requisits dinformació local; o metadades addicionals per alinear-se amb FHIR.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Nom de la investigació",
+        "description": "Nom de la investigació diagnòstica o grup de recerca.",
+        "comment": "Per exemple: 'Gas en sang', Radiografia de tòrax', 'ECG'; o 'Audiometria'.\r\nSempre que sigui possible, es prefereix codificar el 'nom de la investigació' amb una terminologia.",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "Qualsevol esdeveniment",
+        "description": "Esdeveniment predeterminat, en un interval de temps o moment no específic, que es pot definir de forma expressa en una plantilla o en temps d'execució.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Realitzat?",
+        "description": "Hi ha antecedents que s'hagi dut a terme la investigació?",
+        "comment": "En un template, el nom de l'element de dades normalment es canviaria segons la pregunta específica formulada. El conjunt de valors proposat es pot adaptar per a ús local utilitzant lopció de tipus de dades DV_TEXT o DV_BOOLEAN perquè coincideixi amb cada cas dús específic.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Comentaris",
+        "description": "Narració addicional sobre la prova de recerca diagnòstica, no registrada a altres camps.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Investigació específica",
+        "description": "Detalls sobre una investigació o grup d'investigacions rellevants per al propòsit de l'screening.",
+        "comment": "Utilitzeu instàncies separades d'aquest CLUSTER per diferenciar entre investigacions específiques o grup de recerca.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Alguna investigació?",
+        "description": "Hi ha antecedents d'alguna prova diagnòstica o investigació relacionada amb el propòsit de l'screening?",
+        "comment": "En un template, el nom de l'element de dades normalment es canviaria segons la pregunta específica formulada. El conjunt de valors proposat es pot adaptar per a ús local utilitzant l'opció de tipus de dades DV_TEXT o DV_BOOLEAN perquè coincideixi amb cada cas d'ús específic.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Sí",
+        "description": "",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Desconegut",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "at36": {
+        "text": "Sí",
+        "description": "",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0037"
+    },
+    "at39": {
+        "text": "Desconegut",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Propòsit de l'screening",
+        "description": "Context o motiu de l'screening.",
+        "comment": "Aquest element de dades té com a objectiu proporcionar una recollida d'informació per als grups de preguntes/respostes, quan es facin consultes en una data posterior. No s'espera que aquest element de dades sigui exposat a l'individu, sinó que només s'emmagatzemi en forma de dades. Per exemple: screening previ a l'ingrés, nom del qüestionari pròpiament dit o screening d'investigacions prèvies.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Detalls addicionals",
+        "description": "Detalls estructurats o preguntes sobre la investigació específica o grup de recerca.",
+        "adl14_code": "at0041"
+    },
+    "id44": {
+        "text": "Descripció",
+        "description": "Descripció narrativa sobre la història de qualsevol investigació rellevant per al propòsit de l'screening.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Detalls addicionals",
+        "description": "Detalls estructurats o preguntes sobre l'screening per a investigacions diagnòstiques.",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "Unsure",
+        "description": "",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "Unsure",
+        "description": "",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "*Type (en)",
+        "description": "*The method, technique, modality or other more specific identification of the diagnostic investigation. (en)",
+        "comment": "*For example: contrast-enhanced mammography, magnification mammography, mammographic digital tomosynthesis,  contrast imaging technique,  fluorescence in situ hybridisation, Immunoassay method. (en)",
+        "adl14_code": "at0047"
+    },
+    "ac9000": {
+        "text": "Alguna investigació? (synthesised)",
+        "description": "Hi ha antecedents d'alguna prova diagnòstica o investigació relacionada amb el propòsit de l'screening? (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Realitzat? (synthesised)",
+        "description": "Hi ha antecedents que s'hagi dut a terme la investigació? (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

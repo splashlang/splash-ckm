@@ -1,0 +1,19 @@
+{
+    "id1": {
+        "text": "*Exclusion of a symptom or sign(en)",
+        "description": "*Statement to explicitly record that a symptom or signe was reported as not present.(en)",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "*Exclusion Statement(en)",
+        "description": "*A statement about the exclusion of known symptoms in the health record.(en)",
+        "comment": "*For example: \"No significant symptoms\".(en)",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "*Excluded Symptom(en)",
+        "description": "*Identification of the specific symptom to which the Exclusion Statement applies.(en)",
+        "comment": "*Coding of the Symptom with a terminology is desirable, where possible.(en)",
+        "adl14_code": "at0002"
+    }
+}

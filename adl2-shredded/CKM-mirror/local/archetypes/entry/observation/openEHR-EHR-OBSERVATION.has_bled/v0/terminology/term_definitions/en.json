@@ -1,0 +1,81 @@
+{
+    "id1": {
+        "text": "HAS-BLED score",
+        "description": "A risk assessment score to assess the bleeding risk in individuals with atrial fibrillation.",
+        "comment": "The HAS-BLED mnemonic represents each risk factor:\r\n- Hypertension,\r\n- Abnormal renal/liver function, \r\n- Stroke, \r\n-Bleeding history or predisposition, \r\n- Labile INR, \r\n- Elderly (>65), and\r\n- Drugs/alcohol concomitantly.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any point in time event",
+        "description": "Default, unspecified point in time event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Hypertension",
+        "description": "The systolic blood pressure is >160 mmHg.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Abnormal renal function",
+        "description": "The presence of chronic dialysis or renal transplantation or serum creatinine ≥200µmol/L.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Abnormal liver function",
+        "description": "Chronic hepatic disease (eg. cirrhosis) or biochemical evidence of significant hepatic derangement (eg. bilirubin >2x upper limit of normal, in association with AST/ALT/ALP >3x upper limit normal, etc).",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Stroke",
+        "description": "A previous history of stroke, particularly lacunar.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Bleeding history or predisposition",
+        "description": "A previous bleeding history and/or predisposition to bleeding .",
+        "comment": "For example: bleeding diathesis, anaemia, etc.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Labile INR",
+        "description": "Unstable/high INRs or poor time in therapeutic range.",
+        "comment": "For example: <60%.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Elderly",
+        "description": "Age >65 yrs.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Drugs concomitantly",
+        "description": "The concomitant use of drugs, such as antiplatelet agents, non-steroidal anti-inflammatory drugs, etc.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Alcohol concomitantly",
+        "description": "Alcohol consumption ≥ 8 units per week.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Total score",
+        "description": "Sum of points assigned for each of the component parameters.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "No",
+        "description": "The risk factor is not present.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Yes",
+        "description": "The risk factor is present.",
+        "adl14_code": "at0015"
+    },
+    "id19": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0018"
+    }
+}

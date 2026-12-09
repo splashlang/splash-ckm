@@ -1,0 +1,10 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To enable clinical systems to generate a notice or announcement containing non-clinical information, which will be triggered at certain time/s or by occurrence of an event.",
+    "use": "Use to enable clinical systems to generate a notice or announcement containing non-clinical information, which will be triggered at certain time/s or by occurrence of an event.",
+    "misuse": "Not to be used to provide clinical safety alerts or warnings. Use other, more specific archetypes for this purpose, such as EVALUATION.adverse_reaction_risk or EVALUATION.contraindication.",
+    "keywords": [
+        "notice",
+        "announcement"
+    ]
+}

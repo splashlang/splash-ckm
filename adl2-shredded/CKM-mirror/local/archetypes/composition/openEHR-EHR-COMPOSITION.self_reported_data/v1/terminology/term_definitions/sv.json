@@ -1,0 +1,29 @@
+{
+    "id1": {
+        "text": "Egenrapporterad data",
+        "description": "En generisk behållare för uppgifter som lämnas av en individ.",
+        "adl14_code": "at0000"
+    },
+    "id5": {
+        "text": "Tilläggsinformation",
+        "description": "Ytterligare information som krävs för att fånga lokalt innehåll eller för att anpassa till andra referensmodeller eller formella krav.",
+        "comment": "Exempelvis lokala informationskrav eller ytterligare metadata för att anpassa till FHIR.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Utrustning",
+        "description": "Anger vilken utrustning som använts för att rapportera data.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Informationskälla",
+        "description": "En eller flera typer av källor för informationen i rapporten.",
+        "comment": "Detta datafält kan användas när informationskällan är en annan än författaren eller den som registrerat uppgifterna. Till exempel: \"förälder\" eller \"omsorgsgivare\".",
+        "adl14_code": "at0006"
+    },
+    "at9000": {
+        "text": "* event (en)",
+        "description": "* event (en)",
+        "adl14_code": "at9000"
+    }
+}

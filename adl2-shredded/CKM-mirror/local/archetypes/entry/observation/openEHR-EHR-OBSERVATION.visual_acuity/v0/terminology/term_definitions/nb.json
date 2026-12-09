@@ -1,0 +1,1238 @@
+{
+    "id1": {
+        "text": "Visusundersøkelse",
+        "description": "En undersøkelse for å tallfeste et individs visus som et mål på evnen til å oppdage, skille eller gjenkjenne visuelle detaljer.",
+        "adl14_code": "at0000"
+    },
+    "id8": {
+        "text": "Undersøkt øye",
+        "description": "Øyet som ble undersøkt, eller begge øyne ved en binokulær undersøkelse.",
+        "comment": "'Begge øyne' skal kun brukes ved undersøkelse av binokulær visus.",
+        "adl14_code": "at0007"
+    },
+    "at12": {
+        "text": "Venstre øye",
+        "description": "Venstre øye ble undersøkt.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Høyre øye",
+        "description": "Høyre øye ble undersøkt.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Begge øyne",
+        "description": "Begge øyne ble undersøkt samtidig.",
+        "adl14_code": "at0014"
+    },
+    "id22": {
+        "text": "Optotype",
+        "description": "Typen symbol som brukes for å undersøke visus.",
+        "comment": "Koding med en terminologi anbefales. Fritekst bør kun tillates dersom det ikke finnes en egnet kodet verdi.",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "Type tavle eller stimulus",
+        "description": "Typen tavle eller kort som brukes for å måle visus.",
+        "comment": "Koding med en terminologi anbefales. Fritekst bør kun tillates dersom det ikke finnes en egnet kodet verdi.",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Detaljer om tavle eller stimulusutstyr",
+        "description": "Detaljer om utstyret som brukes for å gi en stimulus som skal oppløses av øyet som undersøkes, for eksempel en tavle, en projektor eller en digital skjerm.",
+        "adl14_code": "at0025"
+    },
+    "id41": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om målingen, som ikke omfattes av andre felt.",
+        "adl14_code": "at0040"
+    },
+    "id82": {
+        "text": "Kategori for undersøkelsesavstand",
+        "description": "En kategorisering av undersøkelsesavstanden.",
+        "comment": "Grensedefinisjonene kan variere, og det oppfordres derfor til å fylle ut elementet 'Undersøkelsesavstand', særlig ved mellomavstand og nær avstand.",
+        "adl14_code": "at0081"
+    },
+    "at82": {
+        "text": "logMAR-tavle",
+        "description": "En logMAR-tavle ble brukt.",
+        "adl14_code": "at0082"
+    },
+    "at83": {
+        "text": "Snellen-tavle",
+        "description": "En Snellen-tavle ble brukt.",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "ETDRS-tavle",
+        "description": "En ETDRS-tavle ble brukt.",
+        "adl14_code": "at0084"
+    },
+    "at106": {
+        "text": "Bokstaver",
+        "description": "Bokstavoptotyper ble brukt.",
+        "adl14_code": "at0106"
+    },
+    "at107": {
+        "text": "Retningsoptotyper",
+        "description": "Retningsoptotyper ble brukt.",
+        "adl14_code": "at0107"
+    },
+    "at108": {
+        "text": "Piktogrammer",
+        "description": "Piktogramoptotyper ble brukt.",
+        "adl14_code": "at0108"
+    },
+    "id113": {
+        "text": "Konfunderende faktorer",
+        "description": "Beskrivelse av tilfeldige faktorer knyttet til individets tilstand som kan påvirke den kliniske tolkningen av målingen.",
+        "comment": "Eksempler: 'Pasienten var forvirret', \"Øyelokket ble holdt åpent for hånd\", \"Eksentrisk fiksering\".",
+        "adl14_code": "at0112"
+    },
+    "id135": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i et templat eller i en applikasjon.",
+        "adl14_code": "at0134"
+    },
+    "id142": {
+        "text": "Undersøkelse ikke utført",
+        "description": "Detaljer for eksplisitt å registrere at denne undersøkelsen ikke ble utført.",
+        "adl14_code": "at0141"
+    },
+    "id144": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0143"
+    },
+    "id152": {
+        "text": "Beste kvalitative resultat",
+        "description": "Det høyeste nivået av synsfunksjon individet viste under kvalitativ undersøkelse.",
+        "comment": "Brukes ikke for undersøkelse av lysprojeksjon. Bruk arketypen OBSERVATION.light_projection_test til dette formålet.\r\nHøyere ordinalverdier representerer bedre synsfunksjon.",
+        "adl14_code": "at0151"
+    },
+    "id194": {
+        "text": "Avledet resultat",
+        "description": "En gruppering av beregnede eller estimerte visusverdier som er avledet ved omregning fra det primært registrerte resultatet.",
+        "adl14_code": "at0193"
+    },
+    "at206": {
+        "text": "Lea-symboler",
+        "description": "Lea-symboloptotyper ble brukt.",
+        "adl14_code": "at0206"
+    },
+    "at207": {
+        "text": "Kay-bilder",
+        "description": "Kay-bildeoptotyper ble brukt.",
+        "adl14_code": "at0207"
+    },
+    "at208": {
+        "text": "Allen-bilder",
+        "description": "Allen-bildeoptotyper ble brukt.",
+        "adl14_code": "at0208"
+    },
+    "at209": {
+        "text": "Auckland-optotyper",
+        "description": "Auckland-optotyper ble brukt.",
+        "adl14_code": "at0209"
+    },
+    "at210": {
+        "text": "Amsterdam-bilder",
+        "description": "Amsterdam-bildeoptotyper ble brukt.",
+        "adl14_code": "at0210"
+    },
+    "at211": {
+        "text": "Landolt C",
+        "description": "Landolt C-optotyper ble brukt.",
+        "adl14_code": "at0211"
+    },
+    "at212": {
+        "text": "Tumbling E",
+        "description": "Tumbling E-optotyper ble brukt.",
+        "adl14_code": "at0212"
+    },
+    "at213": {
+        "text": "Tall",
+        "description": "Talloptotyper ble brukt.",
+        "adl14_code": "at0213"
+    },
+    "at215": {
+        "text": "Lea-tall",
+        "description": "Lea-talloptotyper ble brukt.",
+        "adl14_code": "at0215"
+    },
+    "at216": {
+        "text": "Sloan-bokstaver",
+        "description": "Sloan-bokstavoptotyper ble brukt.",
+        "adl14_code": "at0216"
+    },
+    "at217": {
+        "text": "Kyrilliske bokstaver",
+        "description": "Kyrilliske bokstavoptotyper ble brukt.",
+        "adl14_code": "at0217"
+    },
+    "at218": {
+        "text": "Snellen-bokstaver",
+        "description": "Snellen-bokstavoptotyper ble brukt.",
+        "adl14_code": "at0218"
+    },
+    "at219": {
+        "text": "HOTV-bokstaver",
+        "description": "HOTV-bokstavoptotyper ble brukt.",
+        "adl14_code": "at0219"
+    },
+    "at220": {
+        "text": "LRVC-bokstaver",
+        "description": "LRVC-bokstavoptotyper ble brukt.",
+        "adl14_code": "at0220"
+    },
+    "at221": {
+        "text": "Britiske bokstaver (2003)",
+        "description": "Britiske bokstavoptotyper (2003) ble brukt.",
+        "adl14_code": "at0221"
+    },
+    "at222": {
+        "text": "Europeiske bokstaver",
+        "description": "Europeiske bokstavoptotyper ble brukt.",
+        "adl14_code": "at0222"
+    },
+    "at223": {
+        "text": "Nær",
+        "description": "Undersøkelsen ble utført på nær avstand.",
+        "adl14_code": "at0223"
+    },
+    "at224": {
+        "text": "Mellomavstand",
+        "description": "Undersøkelsen ble utført på mellomavstand.",
+        "adl14_code": "at0224"
+    },
+    "at225": {
+        "text": "Lang",
+        "description": "Undersøkelsen ble utført på lang avstand.",
+        "adl14_code": "at0225"
+    },
+    "id227": {
+        "text": "Stimulusmetode",
+        "description": "Informasjon om måten den visuelle stimulusen presenteres på.",
+        "comment": "Gjør det mulig å registrere grunnleggende informasjon når ytterligere detaljer om type eller utstyrsnavn for stimulusen er ukjent.",
+        "adl14_code": "at0226"
+    },
+    "at227": {
+        "text": "Elektronisk tavleskjerm",
+        "description": "En elektronisk skjerm.",
+        "adl14_code": "at0227"
+    },
+    "at231": {
+        "text": "Trykt tavle eller kort",
+        "description": "En trykt tavle eller et trykt kort.",
+        "adl14_code": "at0231"
+    },
+    "at239": {
+        "text": "Golovin-Sivtsev-tavle",
+        "description": "En Golovin-Sivtsev-tavle ble brukt.",
+        "adl14_code": "at0239"
+    },
+    "at240": {
+        "text": "Monoyer-tavle",
+        "description": "En Monoyer-tavle ble brukt.",
+        "adl14_code": "at0240"
+    },
+    "at242": {
+        "text": "Keeler-visuskort",
+        "description": "Keeler-visuskort ble brukt, en type gitterbasert blikkpreferansetest.",
+        "adl14_code": "at0242"
+    },
+    "id245": {
+        "text": "Bakgrunnsluminans",
+        "description": "Luminansen i bakgrunnen til den visuelle stimulusen, for eksempel den hvite bakgrunnen på en tavle.",
+        "comment": "Candela per kvadratmeter tilsvarer den ikke-SI-baserte enheten 'nit'.",
+        "adl14_code": "at0244"
+    },
+    "id246": {
+        "text": "Weber-kontrast",
+        "description": "Differansen mellom luminansen til stimulusen og bakgrunnen, delt på bakgrunnsluminansen.",
+        "adl14_code": "at0245"
+    },
+    "id249": {
+        "text": "Michelson-kontrast",
+        "description": "Differansen mellom høyeste og laveste luminans i stimulusen, delt på summen av dem.",
+        "adl14_code": "at0248"
+    },
+    "id257": {
+        "text": "Belysningsstyrke i omgivelsene",
+        "description": "Belysningsstyrken i rommet der visusundersøkelsen utføres.",
+        "adl14_code": "at0256"
+    },
+    "id263": {
+        "text": "Synshjelpemiddel per øye",
+        "description": "Et cluster som beskriver hvilken type synshjelpemiddel som ble brukt under undersøkelsen, og hvilket øye det var plassert foran.",
+        "comment": "Når flere hjelpemidler er plassert foran samme øye, forventes dette clusteret brukt én gang for hvert av dem.",
+        "adl14_code": "at0262"
+    },
+    "id295": {
+        "text": "Resultat i desimalnotasjon",
+        "description": "Visus målt og uttrykt i desimalnotasjon.",
+        "adl14_code": "at0294"
+    },
+    "id296": {
+        "text": "Resultat som meterbrøk",
+        "description": "Visus målt og uttrykt som en Snellen-brøk i meter eller en brøk på M-skalaen.",
+        "comment": "For Snellen-brøk er telleren vanligvis en referanseavstand på seks meter, uavhengig av den faktiske undersøkelsesavstanden.\r\nFor notasjon på M-skalaen skal telleren være lik den faktiske undersøkelsesavstanden.\r\nFyll ut elementet 'Undersøkelsesavstand' for å unngå tvetydighet, særlig dersom M-skalaen brukes.\r\n",
+        "adl14_code": "at0295"
+    },
+    "id297": {
+        "text": "Resultat som fotbrøk",
+        "description": "Visus målt og uttrykt som en Snellen-brøk i fot.",
+        "comment": "En referanseavstand på 20 fot brukes ofte som standard teller.\r\nBruk elementet 'Undersøkelsesavstand' for å unngå tvetydighet.\r\n",
+        "adl14_code": "at0296"
+    },
+    "id298": {
+        "text": "logMAR-resultat",
+        "description": "Visus målt og uttrykt som titallslogaritmen til minste oppløsningsvinkel (MAR).",
+        "comment": "Omtales noen ganger som 'logRAD' ved lesevisusundersøkelser.",
+        "adl14_code": "at0297"
+    },
+    "id300": {
+        "text": "Resultat i N-skriftstørrelse",
+        "description": "N-skriftstørrelsen til den minste linjen eller teksten som ble gjenkjent.",
+        "comment": "Strengt tatt ikke en visusenhet, men et mål på stimulusstørrelse.",
+        "adl14_code": "at0299"
+    },
+    "id303": {
+        "text": "Resultat i Jaeger-skriftstørrelse",
+        "description": "Jaeger-skriftstørrelsen til den minste tekstlinjen som ble gjenkjent.",
+        "comment": "Strengt tatt ikke en visusenhet, men et mål på stimulusstørrelse.",
+        "adl14_code": "at0302"
+    },
+    "id320": {
+        "text": "Avledet resultat i desimalnotasjon",
+        "description": "Visus i desimalnotasjon, avledet fra den primære registreringen.",
+        "adl14_code": "at0319"
+    },
+    "id321": {
+        "text": "Avledet resultat som meterbrøk",
+        "description": "Visus som meterbrøk (Snellen eller M-skala), avledet fra den primære registreringen.",
+        "adl14_code": "at0320"
+    },
+    "id322": {
+        "text": "Avledet resultat som fotbrøk",
+        "description": "Visus som Snellen-brøk i fot, avledet fra den primære registreringen.",
+        "adl14_code": "at0321"
+    },
+    "id323": {
+        "text": "Avledet logMAR-resultat",
+        "description": "Visus i logMAR-notasjon, avledet fra den primære registreringen.",
+        "adl14_code": "at0322"
+    },
+    "id334": {
+        "text": "Tolkning",
+        "description": "Tolkning av resultatene.",
+        "comment": "Brukes ikke for informasjon om hvordan undersøkelsen ble utført, eller om pasientforhold som påvirker resultatet.",
+        "adl14_code": "at0333"
+    },
+    "id356": {
+        "text": "Resultat i 5-skår-notasjon",
+        "description": "Visus målt og uttrykt med den logaritmiske 5-skår-notasjonen, som er mye brukt i Kina.",
+        "comment": "Definert som 5 minus logMAR-resultatet, og inngår i den kinesiske nasjonale standarden GB11533-1989.",
+        "adl14_code": "at0355"
+    },
+    "id357": {
+        "text": "ETDRS-bokstavskår",
+        "description": "Visus målt og uttrykt som ETDRS-bokstavskår.",
+        "comment": "Merk: ETDRS-skåren inkluderer de 30 bokstavene som kan presenteres på 1 m avstand, og som legges til resultatene fra undersøkelsen på 4 m avstand.\r\nSe ETDRS-rapport nummer 7 i referansene.\r\nEn bokstavskår på 85 tilsvarer 20/20, 1,0 desimal og 0,0 logMAR.\r\n",
+        "adl14_code": "at0356"
+    },
+    "id358": {
+        "text": "Avledet resultat som ETDRS-bokstavskår",
+        "description": "Visus i ETDRS-notasjon, avledet fra den primære registreringen.",
+        "comment": "Merk: ETDRS-skåren inkluderer de 30 bokstavene som kan presenteres på 1 m avstand, og som legges til resultatene fra undersøkelsen på 4 m avstand.\r\nSe ETDRS-rapport nummer 7 i referansene.\r\nEn bokstavskår på 85 tilsvarer 20/20, 1,0 desimal og 0,0 logMAR.",
+        "adl14_code": "at0357"
+    },
+    "id371": {
+        "text": "Sammenlignende merkelapp",
+        "description": "Klassifisering av undersøkelsen og resultatet som 'best korrigerte' eller 'best registrerte' visus, eller lignende utsagn.",
+        "comment": "Disse klassifikatorene inneholder ikke informasjon om den faktiske korreksjonen som ble brukt.\r\nDet oppfordres til å registrere de spesifikke hjelpemidlene som ble brukt i clusteret 'Synshjelpemiddel per øye'.\r\n",
+        "adl14_code": "at0370"
+    },
+    "at371": {
+        "text": "BCVA",
+        "description": "Dette resultatet er klassifisert som best korrigerte visus (Best Corrected Visual Acuity).",
+        "adl14_code": "at0371"
+    },
+    "at372": {
+        "text": "BRVA",
+        "description": "Dette resultatet er klassifisert som best registrerte visus (Best Recorded Visual Acuity).",
+        "adl14_code": "at0372"
+    },
+    "id374": {
+        "text": "Type synshjelpemiddel",
+        "description": "Informasjon som angir typen utstyr, eller fravær av utstyr, plassert foran ett av øynene.",
+        "comment": "Unngå å bruke den generiske verdien \"Korrigert\" når utstyret eller opphavet til korreksjonsverdiene er kjent.\r\n\r\nKoding med en terminologi anbefales. Fritekst bør kun tillates dersom det ikke finnes en egnet kodet verdi.",
+        "adl14_code": "at0373"
+    },
+    "at374": {
+        "text": "Korreksjon basert på autorefraksjon",
+        "description": "En korreksjon med styrker basert på en autorefraksjonsmåling.",
+        "adl14_code": "at0374"
+    },
+    "at375": {
+        "text": "Korreksjon basert på subjektiv refraksjon",
+        "description": "En korreksjon med styrker basert på en subjektiv refraksjon.",
+        "adl14_code": "at0375"
+    },
+    "at376": {
+        "text": "Briller",
+        "description": "Briller.",
+        "adl14_code": "at0376"
+    },
+    "at377": {
+        "text": "Hard kontaktlinse",
+        "description": "En kontaktlinse med hardt optisk senter, inkludert hybridlinser.",
+        "adl14_code": "at0377"
+    },
+    "at378": {
+        "text": "Myk kontaktlinse",
+        "description": "En kontaktlinse med mykt optisk senter.",
+        "adl14_code": "at0378"
+    },
+    "at381": {
+        "text": "Korreksjon basert på retinoskopi",
+        "description": "En korreksjon med styrker basert på en retinoskopiundersøkelse.",
+        "adl14_code": "at0381"
+    },
+    "at382": {
+        "text": "Korrigert",
+        "description": "Linser der opphavet til eller kilden for styrkene ikke er kjent.",
+        "adl14_code": "at0382"
+    },
+    "at383": {
+        "text": "Tåkeleggingslinse",
+        "description": "En linse som brukes for bevisst å gjøre synet uskarpt på det ene øyet mens det andre øyet undersøkes.",
+        "adl14_code": "at0383"
+    },
+    "at384": {
+        "text": "Pinhole-okkluder",
+        "description": "Utstyr med ett eller flere små hull som fungerer som blenderåpninger.",
+        "adl14_code": "at0384"
+    },
+    "at385": {
+        "text": "Korreksjon basert på subjektiv overrefraksjon",
+        "description": "En korreksjon med verdier basert på subjektiv overrefraksjon ble brukt.",
+        "adl14_code": "at0385"
+    },
+    "at386": {
+        "text": "Uten korreksjon",
+        "description": "Det er eksplisitt ingenting foran øyet under visusundersøkelsen, også omtalt som \"ukorrigert\".",
+        "adl14_code": "at0386"
+    },
+    "id396": {
+        "text": "Detaljer om tilleggsbelysning",
+        "description": "Detaljer om bruk av tilleggslyskilder, inkludert blendingstesting og blendingslys.",
+        "adl14_code": "at0395"
+    },
+    "at404": {
+        "text": "Projisert tavle",
+        "description": "En tavleprojektor.",
+        "adl14_code": "at0404"
+    },
+    "id406": {
+        "text": "Øye med hjelpemiddel",
+        "description": "Øyet som synshjelpemiddelet var plassert foran.",
+        "comment": "Ved monokulære undersøkelser der det andre øyet er helt tildekket, antas det at synshjelpemiddelet er plassert foran øyet som undersøkes.\r\nUnder disse omstendighetene er automatisk utfylling fra elementet 'Undersøkt øye' mulig.\r\n",
+        "adl14_code": "at0405"
+    },
+    "id411": {
+        "text": "Bommede eller ekstra optotyper",
+        "description": "Informasjon om enkeltoptotyper der hovedskåren var basert på en hel linje med optotyper.\r\nNegativ: Antall uriktige optotyper i den siste linjen som ble markert som korrekt.\r\nPositiv: Antall korrekte optotyper i den første linjen som ble markert som ikke korrekt.\r\nKoden \"Delvis\" angir at et uspesifisert antall optotyper ble bommet i den minste skårede linjen.",
+        "adl14_code": "at0410"
+    },
+    "at411": {
+        "text": "Delvis",
+        "description": "Enkelte symboler ble ikke lest korrekt i den minste linjen som ble skåret som korrekt lest.",
+        "adl14_code": "at0411"
+    },
+    "id413": {
+        "text": "Undersøkelsesavstand",
+        "description": "Avstanden mellom øyet som undersøkes og den (tilsynelatende) plasseringen av stimulusen.",
+        "comment": "Stimulusen kan være et virtuelt bilde.",
+        "adl14_code": "at0412"
+    },
+    "id416": {
+        "text": "Merknad om ingen bedring",
+        "description": "En merknad som angir at tillegg eller bruk av en annen type hjelpemiddel ikke ga et bedre undersøkelsesresultat.",
+        "comment": "Brukes når nøyaktig visus med den ekstra korreksjonen (i en annen hendelse) ikke ble bestemt, vanligvis fordi det ble vurdert som irrelevant siden det ikke ga bedring.\r\nKoding med en terminologi anbefales. Fritekst bør kun tillates dersom det ikke finnes en egnet kodet verdi.",
+        "adl14_code": "at0415"
+    },
+    "at416": {
+        "text": "Ingen bedring med ekstra pinhole",
+        "description": "Ingen bedring med en ekstra pinhole plassert foran øyet som undersøkes.",
+        "adl14_code": "at0416"
+    },
+    "at417": {
+        "text": "Ingen bedring med korreksjon basert på subjektiv refraksjon",
+        "description": "Ingen bedring med korreksjonslinser basert på subjektiv refraksjon.",
+        "adl14_code": "at0417"
+    },
+    "id419": {
+        "text": "Pupilltilstand",
+        "description": "Utsagn som beskriver tilstanden til individets pupiller under undersøkelsen.",
+        "comment": "Den fysiske undersøkelsen av øyet registreres ved hjelp av arketypefamilien CLUSTER.exam-eye.\r\nKoding med en terminologi anbefales. Fritekst bør kun tillates dersom det ikke finnes en egnet kodet verdi.",
+        "adl14_code": "at0418"
+    },
+    "at419": {
+        "text": "Normal",
+        "description": "Pupillen er i sin naturlige fysiologiske tilstand uten farmakologisk påvirkning eller patologiske endringer.",
+        "adl14_code": "at0419"
+    },
+    "at420": {
+        "text": "Medikamentelt indusert mydriasis",
+        "description": "Pupillen var utvidet på grunn av tidligere administrasjon av mydriatiske midler.",
+        "adl14_code": "at0420"
+    },
+    "at421": {
+        "text": "Medikamentelt indusert miose",
+        "description": "Pupillen var innsnevret på grunn av tidligere administrasjon av miotiske midler.",
+        "adl14_code": "at0421"
+    },
+    "at422": {
+        "text": "Patologisk pupilltilstand",
+        "description": "Pupillen var i en ikke-fysiologisk tilstand på grunn av sykdom, traume eller strukturelle avvik.",
+        "adl14_code": "at0422"
+    },
+    "id462": {
+        "text": "Resultat",
+        "description": "En gruppering av dataelementer som representerer den primære notasjonen for resultatet av visusundersøkelsen.",
+        "comment": "Vanligvis skal kun ett resultat fylles ut.\r\nOmregnede eller avledede verdier skal lagres i det egnede elementet i clusteret 'Avledet resultat'.",
+        "adl14_code": "at0461"
+    },
+    "id465": {
+        "text": "Sfærisk styrke",
+        "description": "Brytningsstyrken som er lik i alle meridianer.",
+        "comment": "Brukes som grunnkorreksjonen som sylinder og akse legges til.",
+        "adl14_code": "at0464"
+    },
+    "id466": {
+        "text": "Detaljer om synshjelpemiddel",
+        "description": "Strukturerte detaljer om utstyret som ble brukt som synshjelpemiddel under undersøkelsen, for eksempel en foropter, en prøvebrille, briller eller kontaktlinser.",
+        "adl14_code": "at0465"
+    },
+    "id467": {
+        "text": "Sylinderstyrke",
+        "description": "Brytningsstyrken som legges til den sfæriske korreksjonen i meridianen 90° fra sylinderaksen for å kompensere for astigmatisme.",
+        "adl14_code": "at0466"
+    },
+    "id468": {
+        "text": "Sylinderakse",
+        "description": "Sylinderens orientering i grader.",
+        "comment": "Etter konvensjon defineres sylinderaksen av meridianen uten styrke.",
+        "adl14_code": "at0467"
+    },
+    "id469": {
+        "text": "Nærtillegg",
+        "description": "Den ekstra sfæriske linsestyrken for syn på nært hold.",
+        "adl14_code": "at0468"
+    },
+    "at471": {
+        "text": "Fysisk objekt",
+        "description": "Andre fysiske objekter enn tavler eller kort.",
+        "adl14_code": "at0471"
+    },
+    "at472": {
+        "text": "Berkeley rudimentary vision test",
+        "description": "Berkeley rudimentary vision test (BRVT) ble brukt.",
+        "adl14_code": "at0472"
+    },
+    "at473": {
+        "text": "Lesekort for nær avstand",
+        "description": "Et lesekort for nær avstand med tekstavsnitt ble brukt.",
+        "adl14_code": "at0473"
+    },
+    "at474": {
+        "text": "LEA gratings visustest",
+        "description": "LEA-gitre ble brukt, en type gitterbasert blikkpreferansetest.",
+        "adl14_code": "at0474"
+    },
+    "at475": {
+        "text": "Teller-visuskort",
+        "description": "Teller-visuskort ble brukt, en type gitterbasert blikkpreferansetest.",
+        "adl14_code": "at0475"
+    },
+    "at476": {
+        "text": "Cardiff-visustest",
+        "description": "Cardiff-visustesten ble brukt, en type blikkpreferansetest basert på forsvinnende optotyper.",
+        "adl14_code": "at0476"
+    },
+    "at483": {
+        "text": "Allen-bildetest",
+        "description": "En Allen-bildetest ble brukt.",
+        "adl14_code": "at0483"
+    },
+    "at484": {
+        "text": "Sheridan-Gardner-test",
+        "description": "En Sheridan-Gardner-test ble brukt.",
+        "adl14_code": "at0484"
+    },
+    "at485": {
+        "text": "Cambridge crowding cards",
+        "description": "En test med Cambridge crowding cards ble brukt.",
+        "adl14_code": "at0485"
+    },
+    "at486": {
+        "text": "MNREAD-tavle",
+        "description": "En MNREAD-lesevisustavle (Minnesota Low Vision Reading) ble brukt.",
+        "adl14_code": "at0486"
+    },
+    "at487": {
+        "text": "Radner-lesetavle",
+        "description": "En Radner-lesetavle ble brukt.",
+        "adl14_code": "at0487"
+    },
+    "at488": {
+        "text": "Freiburg visusundersøkelse",
+        "description": "En Freiburg visusundersøkelse (FrACT) ble brukt.",
+        "adl14_code": "at0488"
+    },
+    "at489": {
+        "text": "Sheridan Gardiner-test",
+        "description": "En Sheridan Gardiner-test ble brukt.",
+        "adl14_code": "at0489"
+    },
+    "at490": {
+        "text": "Integrert virtuell tavlevisning",
+        "description": "En tavle presentert som et virtuelt bilde inne i et instrument, for eksempel en autorefraktor.",
+        "adl14_code": "at0490"
+    },
+    "id492": {
+        "text": "Resultat i perioder per centimeter",
+        "description": "Antall perioder (linjepar) per centimeter i det fineste gittermønsteret individet gjenkjente.",
+        "comment": "Strengt tatt ikke en visusenhet, men et mål på stimulusstørrelse.",
+        "adl14_code": "at0491"
+    },
+    "id493": {
+        "text": "Resultat i perioder per grad",
+        "description": "Visus målt og uttrykt som antall par av svarte og hvite linjer (perioder) som spenner over en vinkel på én grad ved øyet som undersøkes.",
+        "comment": "Brukes i gitterbaserte tester, som Teller-visuskort.",
+        "adl14_code": "at0492"
+    },
+    "id494": {
+        "text": "Avledet resultat i perioder per grad",
+        "description": "Visus i perioder per grad, avledet ved omregning fra den primære registreringen.",
+        "adl14_code": "at0493"
+    },
+    "at494": {
+        "text": "Ingen bedring med korreksjon basert på autorefraksjon",
+        "description": "Ingen bedring med korreksjonslinser basert på en autorefraksjonsmåling.",
+        "adl14_code": "at0494"
+    },
+    "at495": {
+        "text": "Ingen bedring med briller",
+        "description": "Ingen bedring med briller.",
+        "adl14_code": "at0495"
+    },
+    "at496": {
+        "text": "Ingen bedring med myk kontaktlinse",
+        "description": "Ingen bedring med en myk kontaktlinse.",
+        "adl14_code": "at0496"
+    },
+    "at497": {
+        "text": "Ingen bedring med korreksjon basert på retinoskopi",
+        "description": "Ingen bedring med korreksjonslinser basert på retinoskopi.",
+        "adl14_code": "at0497"
+    },
+    "at498": {
+        "text": "Ingen bedring med hard kontaktlinse",
+        "description": "Ingen bedring med en hard kontaktlinse.",
+        "adl14_code": "at0498"
+    },
+    "at499": {
+        "text": "Sonksen Silver-test",
+        "description": "En Sonksen Silver-test ble brukt.",
+        "adl14_code": "at0499"
+    },
+    "id501": {
+        "text": "Cykloplegi under refraksjon",
+        "description": "Informasjon om hvorvidt korreksjonen som ble brukt var basert på en måling av refraksjonsfeilen i cykloplegisk tilstand.",
+        "adl14_code": "at0500"
+    },
+    "at501": {
+        "text": "Cykloplegisk refraksjon",
+        "description": "Korreksjonen som ble brukt var basert på en måling av refraksjonsfeil i cykloplegisk tilstand.",
+        "adl14_code": "at0501"
+    },
+    "at502": {
+        "text": "Ikke-cykloplegisk refraksjon",
+        "description": "Korreksjonen som ble brukt var basert på en måling av refraksjonsfeil i ikke-cykloplegisk tilstand.",
+        "adl14_code": "at0502"
+    },
+    "at510": {
+        "text": "Ingen bedring med ytterligere korreksjon",
+        "description": "Ingen bedring med en uspesifisert ytterligere korreksjon.",
+        "adl14_code": "at0510"
+    },
+    "id513": {
+        "text": "Supplerende resultater",
+        "description": "Ytterligere strukturerte detaljer om resultatet av visusundersøkelsen som ikke fanges opp av andre dataelementer.",
+        "comment": "Eksempler er å angi hvilket kort som ble skåret i en Cardiff-visustest, eller supplerende resultater fra lesevisusundersøkelser.",
+        "adl14_code": "at0512"
+    },
+    "id514": {
+        "text": "Kontrastkategori",
+        "description": "Et utsagn om kontrastnivået i undersøkelsen.",
+        "comment": "Merk at de fleste visusundersøkelser utføres under forhold med høy kontrast.\r\nDer det er mulig, oppfordres det til å fylle ut kvantitative elementer om kontrast.",
+        "adl14_code": "at0513"
+    },
+    "at514": {
+        "text": "Høy kontrast",
+        "description": "Undersøkelsen ble utført med høy kontrast.",
+        "adl14_code": "at0514"
+    },
+    "at515": {
+        "text": "Lav kontrast",
+        "description": "Undersøkelsen ble utført med lav kontrast.",
+        "adl14_code": "at0515"
+    },
+    "id517": {
+        "text": "Detaljer om presentasjon av optotyper",
+        "description": "Detaljer om hvordan optotypene ble presentert, inkludert utsagn om crowding.",
+        "adl14_code": "at0516"
+    },
+    "at517": {
+        "text": "Defokuslinse",
+        "description": "En linse som brukes med den hensikt å tilføre refraksjonsfeil.",
+        "adl14_code": "at0517"
+    },
+    "at518": {
+        "text": "N 1",
+        "description": "N-skriftstørrelse 1.",
+        "adl14_code": "at0518"
+    },
+    "at519": {
+        "text": "N 1.5",
+        "description": "N-skriftstørrelse 1,5.",
+        "adl14_code": "at0519"
+    },
+    "at520": {
+        "text": "N 2",
+        "description": "N-skriftstørrelse 2.",
+        "adl14_code": "at0520"
+    },
+    "at521": {
+        "text": "N 2.5",
+        "description": "N-skriftstørrelse 2,5.",
+        "adl14_code": "at0521"
+    },
+    "at522": {
+        "text": "N 3",
+        "description": "N-skriftstørrelse 3.",
+        "adl14_code": "at0522"
+    },
+    "at523": {
+        "text": "N 3.5",
+        "description": "N-skriftstørrelse 3,5.",
+        "adl14_code": "at0523"
+    },
+    "at524": {
+        "text": "N 4",
+        "description": "N-skriftstørrelse 4.",
+        "adl14_code": "at0524"
+    },
+    "at525": {
+        "text": "N 4.5",
+        "description": "N-skriftstørrelse 4,5.",
+        "adl14_code": "at0525"
+    },
+    "at526": {
+        "text": "N 5",
+        "description": "N-skriftstørrelse 5.",
+        "adl14_code": "at0526"
+    },
+    "at527": {
+        "text": "N 5.5",
+        "description": "N-skriftstørrelse 5,5.",
+        "adl14_code": "at0527"
+    },
+    "at528": {
+        "text": "N 6",
+        "description": "N-skriftstørrelse 6.",
+        "adl14_code": "at0528"
+    },
+    "at529": {
+        "text": "N 6.5",
+        "description": "N-skriftstørrelse 6,5.",
+        "adl14_code": "at0529"
+    },
+    "at530": {
+        "text": "N 7.5",
+        "description": "N-skriftstørrelse 7,5.",
+        "adl14_code": "at0530"
+    },
+    "at531": {
+        "text": "N 8",
+        "description": "N-skriftstørrelse 8.",
+        "adl14_code": "at0531"
+    },
+    "at532": {
+        "text": "N 9",
+        "description": "N-skriftstørrelse 9.",
+        "adl14_code": "at0532"
+    },
+    "at533": {
+        "text": "N 10",
+        "description": "N-skriftstørrelse 10.",
+        "adl14_code": "at0533"
+    },
+    "at534": {
+        "text": "N 11",
+        "description": "N-skriftstørrelse 11.",
+        "adl14_code": "at0534"
+    },
+    "at535": {
+        "text": "N 12",
+        "description": "N-skriftstørrelse 12.",
+        "adl14_code": "at0535"
+    },
+    "at536": {
+        "text": "N 13",
+        "description": "N-skriftstørrelse 13.",
+        "adl14_code": "at0536"
+    },
+    "at537": {
+        "text": "N 14",
+        "description": "N-skriftstørrelse 14.",
+        "adl14_code": "at0537"
+    },
+    "at538": {
+        "text": "N 15",
+        "description": "N-skriftstørrelse 15.",
+        "adl14_code": "at0538"
+    },
+    "at539": {
+        "text": "N 16",
+        "description": "N-skriftstørrelse 16.",
+        "adl14_code": "at0539"
+    },
+    "at540": {
+        "text": "N 18",
+        "description": "N-skriftstørrelse 18.",
+        "adl14_code": "at0540"
+    },
+    "at541": {
+        "text": "N 20",
+        "description": "N-skriftstørrelse 20.",
+        "adl14_code": "at0541"
+    },
+    "at542": {
+        "text": "N 22",
+        "description": "N-skriftstørrelse 22.",
+        "adl14_code": "at0542"
+    },
+    "at543": {
+        "text": "N 24",
+        "description": "N-skriftstørrelse 24.",
+        "adl14_code": "at0543"
+    },
+    "at544": {
+        "text": "N 26",
+        "description": "N-skriftstørrelse 26.",
+        "adl14_code": "at0544"
+    },
+    "at545": {
+        "text": "N 28",
+        "description": "N-skriftstørrelse 28.",
+        "adl14_code": "at0545"
+    },
+    "at546": {
+        "text": "N 30",
+        "description": "N-skriftstørrelse 30.",
+        "adl14_code": "at0546"
+    },
+    "at547": {
+        "text": "N 32",
+        "description": "N-skriftstørrelse 32.",
+        "adl14_code": "at0547"
+    },
+    "at548": {
+        "text": "N 36",
+        "description": "N-skriftstørrelse 36.",
+        "adl14_code": "at0548"
+    },
+    "at549": {
+        "text": "N 40",
+        "description": "N-skriftstørrelse 40.",
+        "adl14_code": "at0549"
+    },
+    "at550": {
+        "text": "N 42",
+        "description": "N-skriftstørrelse 42.",
+        "adl14_code": "at0550"
+    },
+    "at551": {
+        "text": "N 44",
+        "description": "N-skriftstørrelse 44.",
+        "adl14_code": "at0551"
+    },
+    "at552": {
+        "text": "N 48",
+        "description": "N-skriftstørrelse 48.",
+        "adl14_code": "at0552"
+    },
+    "at553": {
+        "text": "N 54",
+        "description": "N-skriftstørrelse 54.",
+        "adl14_code": "at0553"
+    },
+    "at554": {
+        "text": "N 56",
+        "description": "N-skriftstørrelse 56.",
+        "adl14_code": "at0554"
+    },
+    "at555": {
+        "text": "N 60",
+        "description": "N-skriftstørrelse 60.",
+        "adl14_code": "at0555"
+    },
+    "at556": {
+        "text": "N 66",
+        "description": "N-skriftstørrelse 66.",
+        "adl14_code": "at0556"
+    },
+    "at557": {
+        "text": "N 72",
+        "description": "N-skriftstørrelse 72.",
+        "adl14_code": "at0557"
+    },
+    "id559": {
+        "text": "Crowding",
+        "description": "Et kategorisk utsagn om hvorvidt den visuelle stimulusen forventes å framkalle en crowding-effekt.",
+        "comment": "Ytterligere detaljer om graden av crowding og forekomst av crowding-streker kan registreres ved hjelp av SLOT-en 'Detaljer om presentasjon av optotyper'.",
+        "adl14_code": "at0558"
+    },
+    "at560": {
+        "text": "Med crowding",
+        "description": "Stimulusen ble presentert på en måte som antas å framkalle en crowding-effekt.",
+        "adl14_code": "at0560"
+    },
+    "at561": {
+        "text": "Uten crowding",
+        "description": "Stimulusen ble presentert på en måte som antas ikke å framkalle en crowding-effekt.",
+        "adl14_code": "at0561"
+    },
+    "id563": {
+        "text": "Type tilleggsbelysning som ble brukt",
+        "description": "Typen lyskilder som ble brukt i tillegg til vanlig rom-, stimulus- eller tavlebelysning.",
+        "comment": "Koding med en terminologi anbefales. Fritekst bør kun tillates dersom det ikke finnes en egnet kodet verdi.",
+        "adl14_code": "at0562"
+    },
+    "at563": {
+        "text": "Blendingslys",
+        "description": "En eller flere lyskilder ble rettet mot øyet for å framkalle blending.",
+        "adl14_code": "at0563"
+    },
+    "at564": {
+        "text": "Brightness Acuity Test",
+        "description": "Et håndholdt ganzfeld-belysningsinstrument ble brukt for å simulere lysstyrke i omgivelsene.",
+        "adl14_code": "at0564"
+    },
+    "id566": {
+        "text": "Kommentar",
+        "description": "Fritekstkommentar om det spesifikke synshjelpemiddelet som ble brukt.",
+        "adl14_code": "at0565"
+    },
+    "at566": {
+        "text": "J1",
+        "description": "Jaeger-skriftstørrelse 1.",
+        "adl14_code": "at0566"
+    },
+    "at567": {
+        "text": "J2",
+        "description": "Jaeger-skriftstørrelse 2.",
+        "adl14_code": "at0567"
+    },
+    "at568": {
+        "text": "J3",
+        "description": "Jaeger-skriftstørrelse 3.",
+        "adl14_code": "at0568"
+    },
+    "at569": {
+        "text": "J4",
+        "description": "Jaeger-skriftstørrelse 4.",
+        "adl14_code": "at0569"
+    },
+    "at570": {
+        "text": "J5",
+        "description": "Jaeger-skriftstørrelse 5.",
+        "adl14_code": "at0570"
+    },
+    "at571": {
+        "text": "J6",
+        "description": "Jaeger-skriftstørrelse 6.",
+        "adl14_code": "at0571"
+    },
+    "at572": {
+        "text": "J7",
+        "description": "Jaeger-skriftstørrelse 7.",
+        "adl14_code": "at0572"
+    },
+    "at573": {
+        "text": "J8",
+        "description": "Jaeger-skriftstørrelse 8.",
+        "adl14_code": "at0573"
+    },
+    "at574": {
+        "text": "J9",
+        "description": "Jaeger-skriftstørrelse 9.",
+        "adl14_code": "at0574"
+    },
+    "at575": {
+        "text": "J10",
+        "description": "Jaeger-skriftstørrelse 10.",
+        "adl14_code": "at0575"
+    },
+    "at576": {
+        "text": "J11",
+        "description": "Jaeger-skriftstørrelse 11.",
+        "adl14_code": "at0576"
+    },
+    "at577": {
+        "text": "J12",
+        "description": "Jaeger-skriftstørrelse 12.",
+        "adl14_code": "at0577"
+    },
+    "at578": {
+        "text": "J13",
+        "description": "Jaeger-skriftstørrelse 13.",
+        "adl14_code": "at0578"
+    },
+    "at579": {
+        "text": "J14",
+        "description": "Jaeger-skriftstørrelse 14.",
+        "adl14_code": "at0579"
+    },
+    "at580": {
+        "text": "J15",
+        "description": "Jaeger-skriftstørrelse 15.",
+        "adl14_code": "at0580"
+    },
+    "at581": {
+        "text": "J16",
+        "description": "Jaeger-skriftstørrelse 16.",
+        "adl14_code": "at0581"
+    },
+    "at582": {
+        "text": "J17",
+        "description": "Jaeger-skriftstørrelse 17.",
+        "adl14_code": "at0582"
+    },
+    "at583": {
+        "text": "J18",
+        "description": "Jaeger-skriftstørrelse 18.",
+        "adl14_code": "at0583"
+    },
+    "at584": {
+        "text": "J19",
+        "description": "Jaeger-skriftstørrelse 19.",
+        "adl14_code": "at0584"
+    },
+    "at585": {
+        "text": "J20",
+        "description": "Jaeger-skriftstørrelse 20.",
+        "adl14_code": "at0585"
+    },
+    "id587": {
+        "text": "Perseptuell oppgave",
+        "description": "Typen perseptuelt endepunkt som resultatet representerer.",
+        "comment": "Lesevisus uttrykt i logMAR omtales noen ganger som logRAD.\r\nSupplerende resultater fra lesevisusundersøkelser kan registreres via SLOT-en 'Supplerende resultater'.",
+        "adl14_code": "at0586"
+    },
+    "at587": {
+        "text": "Minste oppløsbare visus",
+        "description": "Et mål på evnen til å skille to atskilte objekter fra hverandre.",
+        "adl14_code": "at0587"
+    },
+    "at588": {
+        "text": "Lesevisus",
+        "description": "Et mål på den minste synsvinkelen der tekst kan leses.",
+        "adl14_code": "at0588"
+    },
+    "id590": {
+        "text": "Lysadaptasjonstilstand",
+        "description": "Den antatte adaptasjonstilstanden til synssystemet under undersøkelsen.",
+        "comment": "Dette er en kategorisk beskrivelse av individets antatte netthinneadaptasjon, ikke en måling av belysningen i omgivelsene.",
+        "adl14_code": "at0589"
+    },
+    "at590": {
+        "text": "Fotopisk",
+        "description": "Individet er adaptert til forhold med høy luminans.",
+        "adl14_code": "at0590"
+    },
+    "at591": {
+        "text": "Mesopisk",
+        "description": "Individet er i en overgangstilstand mellom fotopisk og skotopisk adaptasjon.",
+        "adl14_code": "at0591"
+    },
+    "at592": {
+        "text": "Skotopisk",
+        "description": "Individet er adaptert til forhold med lav luminans.",
+        "adl14_code": "at0592"
+    },
+    "at593": {
+        "text": "N 7",
+        "description": "N-skriftstørrelse 7.",
+        "adl14_code": "at0593"
+    },
+    "at594": {
+        "text": "Ingen lyssans",
+        "description": "Individet klarte ikke å identifisere fravær eller tilstedeværelse av lys.",
+        "adl14_code": "at0594"
+    },
+    "at595": {
+        "text": "Lyssans",
+        "description": "Individet identifiserte korrekt fravær eller tilstedeværelse av lys.",
+        "adl14_code": "at0595"
+    },
+    "at596": {
+        "text": "Håndbevegelser",
+        "description": "Individet oppfattet håndbevegelser.",
+        "adl14_code": "at0596"
+    },
+    "at597": {
+        "text": "Fingertelling",
+        "description": "Individet telte fingre korrekt.",
+        "adl14_code": "at0597"
+    },
+    "at598": {
+        "text": "Bailey-Lovie-tavle",
+        "description": "En Bailey-Lovie-tavle ble brukt.",
+        "adl14_code": "at0598"
+    },
+    "at599": {
+        "text": "E-ETDRS-test",
+        "description": "En elektronisk eller datamaskinbasert ETDRS-undersøkelsesprotokoll ble brukt.",
+        "adl14_code": "at0599"
+    },
+    "at600": {
+        "text": "ATS-HOTV-test",
+        "description": "Undersøkelsesprotokollen HOTV fra Amblyopia Treatment Study ble brukt.",
+        "adl14_code": "at0600"
+    },
+    "at601": {
+        "text": "Minste synbare visus",
+        "description": "Et mål på evnen til å oppdage et visuelt objekt.",
+        "adl14_code": "at0601"
+    },
+    "at602": {
+        "text": "Minste gjenkjennbare visus",
+        "description": "Et mål på evnen til å gjenkjenne og identifisere et visuelt objekt.",
+        "adl14_code": "at0602"
+    },
+    "at603": {
+        "text": "Venstre øye",
+        "description": "Hjelpemiddelet var plassert foran venstre øye.",
+        "adl14_code": "at0603"
+    },
+    "at604": {
+        "text": "Høyre øye",
+        "description": "Hjelpemiddelet var plassert foran høyre øye.",
+        "adl14_code": "at0604"
+    },
+    "ac9000": {
+        "text": "Undersøkt øye (synthesised)",
+        "description": "Øyet som ble undersøkt, eller begge øyne ved en binokulær undersøkelse. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Kategori for undersøkelsesavstand (synthesised)",
+        "description": "En kategorisering av undersøkelsesavstanden. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "at9002": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9002"
+    },
+    "ac9003": {
+        "text": "Perseptuell oppgave (synthesised)",
+        "description": "Typen perseptuelt endepunkt som resultatet representerer. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Stimulusmetode (synthesised)",
+        "description": "Informasjon om måten den visuelle stimulusen presenteres på. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "Type tavle eller stimulus (synthesised)",
+        "description": "Typen tavle eller kort som brukes for å måle visus. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "Optotype (synthesised)",
+        "description": "Typen symbol som brukes for å undersøke visus. (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "ac9007": {
+        "text": "Crowding (synthesised)",
+        "description": "Et kategorisk utsagn om hvorvidt den visuelle stimulusen forventes å framkalle en crowding-effekt. (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "Kontrastkategori (synthesised)",
+        "description": "Et utsagn om kontrastnivået i undersøkelsen. (synthesised)",
+        "adl14_code": "ac9008"
+    },
+    "ac9009": {
+        "text": "Merknad om ingen bedring (synthesised)",
+        "description": "En merknad som angir at tillegg eller bruk av en annen type hjelpemiddel ikke ga et bedre undersøkelsesresultat. (synthesised)",
+        "adl14_code": "ac9009"
+    },
+    "ac9010": {
+        "text": "Sammenlignende merkelapp (synthesised)",
+        "description": "Klassifisering av undersøkelsen og resultatet som 'best korrigerte' eller 'best registrerte' visus, eller lignende utsagn. (synthesised)",
+        "adl14_code": "ac9010"
+    },
+    "ac9011": {
+        "text": "Øye med hjelpemiddel (synthesised)",
+        "description": "Øyet som synshjelpemiddelet var plassert foran. (synthesised)",
+        "adl14_code": "ac9011"
+    },
+    "ac9012": {
+        "text": "Type synshjelpemiddel (synthesised)",
+        "description": "Informasjon som angir typen utstyr, eller fravær av utstyr, plassert foran ett av øynene. (synthesised)",
+        "adl14_code": "ac9012"
+    },
+    "ac9013": {
+        "text": "Cykloplegi under refraksjon (synthesised)",
+        "description": "Informasjon om hvorvidt korreksjonen som ble brukt var basert på en måling av refraksjonsfeilen i cykloplegisk tilstand. (synthesised)",
+        "adl14_code": "ac9013"
+    },
+    "at9014": {
+        "text": "* Refractive power (en)",
+        "description": "* Refractive power (en)",
+        "adl14_code": "at9014"
+    },
+    "at9015": {
+        "text": "* Angle, plane (en)",
+        "description": "* Angle, plane (en)",
+        "adl14_code": "at9015"
+    },
+    "ac9016": {
+        "text": "Pupilltilstand (synthesised)",
+        "description": "Utsagn som beskriver tilstanden til individets pupiller under undersøkelsen. (synthesised)",
+        "adl14_code": "ac9016"
+    },
+    "ac9017": {
+        "text": "Type tilleggsbelysning som ble brukt (synthesised)",
+        "description": "Typen lyskilder som ble brukt i tillegg til vanlig rom-, stimulus- eller tavlebelysning. (synthesised)",
+        "adl14_code": "ac9017"
+    },
+    "ac9018": {
+        "text": "Lysadaptasjonstilstand (synthesised)",
+        "description": "Den antatte adaptasjonstilstanden til synssystemet under undersøkelsen. (synthesised)",
+        "adl14_code": "ac9018"
+    },
+    "at9019": {
+        "text": "* Illuminance (en)",
+        "description": "* Illuminance (en)",
+        "adl14_code": "at9019"
+    }
+}

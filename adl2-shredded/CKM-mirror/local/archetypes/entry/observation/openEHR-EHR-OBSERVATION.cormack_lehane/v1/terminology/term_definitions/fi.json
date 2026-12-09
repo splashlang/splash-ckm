@@ -1,0 +1,53 @@
+{
+    "id1": {
+        "text": "Cormack-Lehane-luokitus",
+        "description": "Cormack-Lehane järjestelmällä luokitellaan suoralla laryngoskopialla tehdyt havainnot niissä nähtyjen rakenteiden mukaisesti.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Luokitus",
+        "description": "Kurkunpään anatomian näkyvyyden luokitus.",
+        "adl14_code": "at0001"
+    },
+    "at2": {
+        "text": "Luokka 1: Äänirako näkyy kokonaan.",
+        "description": "Äänirako näkyy kokonaan.",
+        "adl14_code": "at0002"
+    },
+    "at3": {
+        "text": "Luokka 2: Äänirako tai kannurustot näkyvät osittain.",
+        "description": "Äänirako tai kannurustot näkyvät osittain.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Luokka 3: Vain kurkunkansi näkyy",
+        "description": "Vain kurkunkansi näkyy.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Luokka 4: Äänirako ja kurkunkansi eivät näy",
+        "description": "Äänirako ja kurkunkansi eivät näy.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Kommentti",
+        "description": "Kertomusmuodossa oleva kommentti Cormack-Lehane-luokittelusta.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Tapahtuma minä tahansa ajankohtana",
+        "description": "Määrittämättömänä ajanhetkenä ilmenevä tapahtuma, joka voi olla määritetty tarkasti jossakin mallissa tai suorituksen aikana.",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "Laajennus",
+        "description": "Lisätiedot, joita tarvitaan paikallisen asiayhteyden kirjaamiseksi tai yhtenäistämiseksi muiden viitemallien tai formalismien kanssa.",
+        "comment": "Esimerkki: Paikallisen sairaalan osastotiedot tai muu metadata, joilla saadaan aikaan vastaavuus vastaavien FHIR- tai CIMI-tietojen kanssa.",
+        "adl14_code": "at0011"
+    },
+    "ac9000": {
+        "text": "Luokitus (synthesised)",
+        "description": "Kurkunpään anatomian näkyvyyden luokitus. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

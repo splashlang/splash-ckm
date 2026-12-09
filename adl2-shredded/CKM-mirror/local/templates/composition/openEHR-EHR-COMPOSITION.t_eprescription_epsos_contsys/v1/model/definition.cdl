@@ -1,0 +1,10 @@
+	COMPOSITION[id1.1] matches {
+		content matches {
+			use_archetype INSTRUCTION[id0.9000, openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1] 
+		}
+		/context[id9002]/other_context[id2]/items matches {
+			ELEMENT[id9.1] 
+			ELEMENT[id9] occurrences matches {0} 
+		}
+	}
+

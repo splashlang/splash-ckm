@@ -1,0 +1,23 @@
+	ACTION[id1.1] matches {
+		/description[id2]/items[id3]/value matches {
+			DV_TEXT[id9029] matches {}.default matches {
+				value matches {"Consent to share arthroplasty report"}
+			}
+		}
+		/description[id2]/items matches {
+			ELEMENT[id31] occurrences matches {0} 
+			ELEMENT[id32] occurrences matches {0} 
+			ELEMENT[id12] occurrences matches {0} 
+			ELEMENT[id5] occurrences matches {0} 
+			ELEMENT[id8] occurrences matches {0} 
+			ELEMENT[id10] occurrences matches {0} 
+			ELEMENT[id11] occurrences matches {0} 
+			ELEMENT[id13] occurrences matches {0} 
+		}
+		/protocol[id25]/items matches {
+			ELEMENT[id26] occurrences matches {0} 
+			ELEMENT[id27] occurrences matches {0} 
+			CLUSTER[id34] occurrences matches {0} 
+		}
+	}
+

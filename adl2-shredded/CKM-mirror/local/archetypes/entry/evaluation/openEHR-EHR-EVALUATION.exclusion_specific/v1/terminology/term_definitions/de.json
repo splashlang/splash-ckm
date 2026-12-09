@@ -1,0 +1,60 @@
+{
+    "id1": {
+        "text": "Ausschluss - spezifisch",
+        "description": "Ein Bericht über den Ausschluss eines/r Problems/Diagnose, familiäre Krankengeschichte, Medikation, Nebenwirkung/Allergens oder eines anderen klinischen Ereignisses, welche/s zur Zeit nicht oder noch nie vorhanden war.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Aussage über den Ausschluss",
+        "description": "Ein Bericht über den Ausschluss eines/r bestimmten Problems/Diagnose, familiäre Krankengeschichte, Medikation, Verfahren, Nebenwirkung oder eines anderen klinischen Ereignisses.",
+        "comment": "Diese Beschreibung muss in Verbindung mit dem Datenelement \"ausgeschlossene Kategorie\" verwendet werden. Zum Beispiel: Dieses Datenelement kann zur Erfassung einer allgemeinen Aussage, wie z.B. \"keine bekannte Vorgeschichte über...\" verwendet werden. Die \"ausgeschlossene Kategorie\" spezifiziert die Aussage, in dem eine Zuordnung zu z.B. Diagnose oder Medikation vorgenommen werden kann. Wird bereits die \"ausgeschlossene Kategorie\" dafür genutzt, durch eine präkoordinierte Bezeichnung das Vorliegen von Diabetes in der familiären Krankengeschichte auszuschließen, ist der Eintrag in diesem Datenelement redundant. \r\n",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Ausgeschlossene Kategorie",
+        "description": "Benennung der Kategorie, des ausgeschlossenen Sachverhalts.",
+        "comment": "Dieses Item kann unterschiedlich genutzt werden. Zum Beispiel: \"Familiäre Vorgeschichte Diabetes\":\r\n\r\n(1) Einschränkung des Namens der \"ausgeschlossenen Kategorie\" zur Laufzeit über einen \"Name constraint\" (in diesem Fall \"familiäre Probleme/Diagnosen\") und Speicherung von \"Diabetes\" als Wert dieses Datenelements. \r\noder\r\n(2) Belegung des Wertes mit Hilfe von präkoordinierten Benennungen, z.B. \"keine familiäre Diabetes-Vorgeschichte\".\r\n\r\nDie Kodierung des Datenelements \"ausgeschlossene Kategorie\", z.B. durch präkoordinierte Benennungen oder Terminologien, ist wünschenswert.\r\n\r\nWird das Datenelement wie in Beispiel (2) kodiert, ist eine weitere Spezifikation im Feld \"Aussage über den Ausschluss\" nicht notwendig.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Problem/Diagnose",
+        "description": "Das Problem oder die Diagnose, auf die sich die Ausschlussaussage bezieht. Zum Beispiel: \"Diabetes\", \"COPD\" oder \"Asthma\".",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Familiäre Krankengeschichte",
+        "description": "Das Element der familiären Krankengeschichte auf das sich die Ausschlussaussage bezieht. Zum Beispiel: Herzerkrankung, Diabetes oder Alzheimer.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Medikation",
+        "description": "Der Name des Medikaments, auf das sich die Ausschlussaussage bezieht. Zum Beispiel: \"Paracetamol\", \"Codein\" oder \"Antidepressiva\".",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Eingriff",
+        "description": "Der Eingriff, auf den sich die Ausschlussaussage bezieht. Zum Beispiel: \"Herz-OP\" oder \"Appendektomie\" oder \"Hüftersatz\".",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Nebenwirkungen auslösende Substanz/Allergen",
+        "description": "Die Bennenung der Nebenwirkungen auslösenden Substanz/des Allergens, welche/s ausgeschlossen wird. Zum Beispiel: \"Penicillin\", \"Erdnüsse\" oder \"Latex\".",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokale Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen oder CIMI-Modelle.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Kommentar",
+        "description": "Es kann ein zusätzlicher Kommentar zum ausgeschlossenen Sachverhalt erfasst werden, wenn er nicht schon bereits an einer anderen Stelle dokumentiert wurde.",
+        "adl14_code": "at0012"
+    },
+    "ac9000": {
+        "text": "Ausgeschlossene Kategorie (synthesised)",
+        "description": "Benennung der Kategorie, des ausgeschlossenen Sachverhalts. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

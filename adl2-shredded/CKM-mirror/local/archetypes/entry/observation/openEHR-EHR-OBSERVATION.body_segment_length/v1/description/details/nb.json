@@ -1,0 +1,15 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere måling av avstanden mellom to definerte punkter på kroppsoverflaten.",
+    "use": "Brukes for å registrere måling av avstanden mellom to definerte punkter på kroppsoverflaten.\r\n\r\nAntropometriske målinger som er vanlige, og ofte er brukt som en del av vekstdiagrammer i barndommen, er modellert som egne arketyper. Hensikten med denne arketypen er å tilby en standard måte å registrere en eller alle mulige målinger mellom to identifiserte punkter på kroppen, identifisert av dataelementelementet \"Kroppsdel\", heller enn å lage en egen/ separat arketype for alle mulige målinger.\r\n\r\nDenne målingen kan registreres og følges over tid, for eksempel å følge utvikling av et barns vekst, eller for å gi innblikk i formen og proporsjonene av et individs kropp i en klinisk, antropometrisk eller ergonomisk vurdering. Man kan også følge utviklingen av en tilstand eller sykdom ved å registrere målinger av unormale kliniske funn eller observasjoner i denne arketypen.\r\n\r\nDe vanligste parametrene som blir målt mellom to definerte punkter er lagt til DV_CODED_TEXT-datatype i elementet \"Kroppsdel\". Når behovet flere målinger blir identifisert kan disse etter hvert bli lagt til listen.",
+    "misuse": "Brukes ikke til å registrere allment utbredte kliniske målinger, som har sine egne spesifikke arketyper, for eksempel:\r\n\r\n- bruk OBSERVATION.height (Høyde/lengde) for for å måle en persons høyde eller lengde.\r\n- bruk OBSERVATION.head_circumference (Hodeomkrets) for å måle hodeomkrets.\r\n- bruk OBSERVATION.waist_circumference (Midjeomkrets) for å måle midjeomkrets.\r\n- bruk OBSERVATION.hip_circumference (Hofteomkrets) for å måle hofteomkrets.\r\n- bruk OBSERVATION.chest_circumference for å måle brystomkrets.\r\n\r\nSkal ikke brukes for å registrere omkretsen av en kroppsdel eller del av en kroppsdel. Bruk OBSERVATION.body_segment_circumference (Kroppsmåling - omkrets) for dette.\r\n\r\nSkal ikke brukes til å registrere areal av kroppsegmenter, bruk arketypen OBSERVATION.body_segment_area (Kroppsmåling - areal) for dette formålet.\r\n\r\nSkal ikke brukes til å registrere dimensjonene på et indre organ eller en lesjon/skade.\r\n\r\nSkal ikke brukes til å registrere målinger av hudfolder - bruk arketyper spesifikke for dette formålet.\r\n\r\nSkal ikke brukes til å registrere Isse - sete lengde på foster når det er brukt bildedannende utstyr.\r\n\r\nBrukes ikke for å registrere måling av sideforskjell i lengde mellom parvise kroppsegmenter. Bruk arketypen OBSERVATION.body_segment_length_discrepancy for dette formålet.",
+    "keywords": [
+        "antropometri",
+        "måling",
+        "lengde",
+        "høyde",
+        "bredde",
+        "avstand",
+        "spenn"
+    ]
+}

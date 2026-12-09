@@ -1,0 +1,13 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere måling av den lengste distansen rundt hodet.",
+    "use": "Brukes for å registrere måling av den lengste distansen rundt hodet.\r\n\r\nDenne arketypen kan også brukes for å registrere et anslag av hodeomkretsen i et klinisk scenario der det ikke er mulig å få til en nøyaktig måling, f.eks. ved måling av et barn som ikke samarbeider. Dette er ikke modellert eksplisitt inn i arketypen, siden openEHR referansemodellen tillater attributten \"Approksimering\" for datatypen \"Quantity\". Ved implementasjon kan f.eks. et brukergrensesnitt tillate klinikerne å velge en avkrysningsboks ved siden av elementet \"Hodeomkrets\" for å indikere at omkretsen er en approksimering heller enn en faktisk måling. Et utsagn om at hodet ikke er fysisk intakt kan registreres i elementet \"Konfunderende faktorer\" hvis nødvendig.",
+    "misuse": "Brukes ikke til å registrere omkretsen av andre kroppsdeler. Bruk OBSERVATION.body_segment i disse tilfellene med unntak av der det finnes mer spesifikke arketyper som for eksempel OBSERVATION.waist_circumference.",
+    "keywords": [
+        "antropometri",
+        "måling",
+        "estimering",
+        "omkrets",
+        "hodestørrelse"
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "id1": {
+        "text": "SOAP headings",
+        "description": "Acronym for a group of headings used to aid recording of consistent, problem-oriented notes in a patient's health record.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Subjective (S)",
+        "description": "The subjective component, usually focused on the presenting complaint, history of present illness, relevant medical history and review of system.",
+        "comment": "For example: EVALUATION.reason_for_encounter and OBSERVATION.story.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Objective (O)",
+        "description": "The objective component, usually focused on observations, measurements, examination findings and diagnostic test results.",
+        "comment": "For example: OBSERVATION.exam, OBSERVATION.blood_pressure and OBSERVATION.laboratory_test_result.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Assessment (A)",
+        "description": "The assessment component, usually focused on conclusions and synopses about progress or change.",
+        "comment": "For example: EVALUATION.differential_diagnoses, EVALUATION.problem_diagnosis, and EVALUATION.clinical_synopsis.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Plan (P)",
+        "description": "The plan component, usually focused on future investigations and treatment, goals of therapy and monitoring.",
+        "comment": "For example: INSTRUCTION.service_request, INSTRUCTION.medication_order, and INSTRUCTION.health_education_request.",
+        "adl14_code": "at0004"
+    }
+}

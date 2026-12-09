@@ -1,0 +1,29 @@
+	EVALUATION[id1] matches {
+		data matches {
+			ITEM_TREE[id2] matches {
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[id3] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9000] 
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id4] matches {
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[id5] occurrences matches {0..1} matches {
+						value matches {
+							DV_DATE_TIME[id9001] 
+						}
+					}
+					allow_archetype CLUSTER[id6] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+

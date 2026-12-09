@@ -1,0 +1,53 @@
+	CLUSTER[id1] matches {
+		items cardinality matches {1..*; unordered} matches {
+			ELEMENT[id39] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9002] 
+				}
+			}
+			ELEMENT[id2] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9003] matches {
+						defining_code matches {[ac9000]}
+					}
+				}
+			}
+			ELEMENT[id9] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id9004] matches {
+						property matches {[at9001]}
+						magnitude matches {|>=0.0|}
+						units matches {"cm"}
+					}
+				}
+			}
+			ELEMENT[id10] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id9005] matches {
+						property matches {[at9001]}
+						[magnitude, units, precision] matches {
+							[{|>=0.0|}, {"mm"}, {|>=0|}],
+							[{|>=0.0|}, {"[Ch]"}, {0}]
+						}
+					}
+				}
+			}
+			ELEMENT[id45] occurrences matches {0..1} matches {
+				value matches {
+					DV_COUNT[id9006] matches {
+						magnitude matches {|>=1|}
+					}
+				}
+			}
+			ELEMENT[id11] occurrences matches {0..1} matches {
+				value matches {
+					DV_BOOLEAN[id9007] 
+				}
+			}
+			allow_archetype CLUSTER[id12] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.[a-zA-Z0-9_]+(-[a-zA-Z0-9_]+)*\.v[0-9]+/}
+			}
+		}
+	}
+

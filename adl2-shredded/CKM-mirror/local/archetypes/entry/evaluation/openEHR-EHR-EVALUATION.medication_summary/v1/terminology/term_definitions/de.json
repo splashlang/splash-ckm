@@ -1,0 +1,135 @@
+{
+    "id1": {
+        "text": "Zusammenfassung der Medikation",
+        "description": "Zusammenfassende oder dauerhafte Informationen über die Anwendung eines einzelnen Medikaments oder einer Medikamentengruppe oder -klasse, insbesondere wenn das Anwendungsmuster oder die kumulative Dosierung überwacht werden muss.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Name des Medikaments",
+        "description": "Name des Medikaments oder der Medikamentengruppe.",
+        "comment": "Der Medikamentenname kann als generische Substanz, Handelsname oder eine Medikamentengruppe oder -klasse dargestellt werden. Die Codierung des „Name des Medikaments“ mit einer Terminologie, die eine Entscheidungsunterstützung auslösen kann, wird nach Möglichkeit dringend empfohlen. Die Freitexteingabe sollte nur verwendet werden, wenn keine passende Terminologie vorhanden ist. Zum Beispiel: „Adriamycin“, „Doxorubicin“ oder „Anthracycline“, „Fosamax“, „Alendronat“ oder „Bisphosphanate“.",
+        "adl14_code": "at0002"
+    },
+    "id7": {
+        "text": "Datum der letzten Aktualisierung",
+        "description": "Das Datum der letzten Aktualisierung der Zusammenfassung der Medikation.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Klinische Beschreibung",
+        "description": "Einfache Beschreibung über die allgemeine Anrwendung des Medikaments.",
+        "comment": "Zum Beispiel: „Zwischen 1996 und 2001 gegen Osteoporose eingesetzt. Nach fünfjähriger Anwendung eingestellt, um das Risiko von Nebenwirkungen zu minimieren.“",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Anwendungszeitraum",
+        "description": "Details zur Anwendung des Medikaments während eines bestimmten Zeitraums.",
+        "comment": "Auslöser für das Beenden einer Episode und das Beginnen einer neuen können sein:\r\n- eine Dosisänderung,\r\n- oder eine wesentliche Änderung des Anwendungsmusters.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Beginn der Anwendung",
+        "description": "Das Datum, an dem das Medikament zum ersten Mal verabreicht wurde.",
+        "comment": "Kann ein Teildatum sein, zum Beispiel nur ein Jahr.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Ende der Anwendung",
+        "description": "Das Datum, an dem das Medikament zuletzt verabreicht wurde.",
+        "comment": "Kann ein Teildatum sein, zum Beispiel nur ein Jahr.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Beginn des Anwendungszeitraums",
+        "description": "Das Datum der ersten Verabreichung des Medikaments für diese Episode.",
+        "comment": "Kann ein Teildatum sein, zum Beispiel nur ein Jahr.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Ende des Anwendungszeitraums",
+        "description": "Das Datum der letzten Verabreichung des Medikaments für diese Episode.",
+        "comment": "Kann ein Teildatum sein, zum Beispiel nur ein Jahr.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Grund für das Ende des Anwendungszeitraums",
+        "description": "Der Grund, warum die Anwendung des Medikaments beendet wurde.",
+        "comment": "Wenn möglich, wird die Codierung mit einer externen Terminologie bevorzugt. Zum Beispiel: suboptimale Kontrolle von Diabetes; Nebenwirkung oder hohe Kosten.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Beschreibung",
+        "description": "Einfache Beschreibung der Anwendung des Medikaments während des definierten Anwendungszeitraums.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Kumulative Dosis",
+        "description": "Gesamtmenge des über die Lebenszeit der Person angewendeten Medikaments.",
+        "comment": "Zum Beispiel: Überwachung der kumulativen Dosis von Doxorubicin.\r\nKann manuell berechnet oder über die EHR aus mehreren Quellen abgeleitet werden.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Menge im Anwendungszeitraum",
+        "description": "Kumulative Dosis des in dieser Episode verwendeten Medikaments.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Indikation für den Anwendungszeitraum",
+        "description": "Die klinische Indikation für die Anwendung des Medikaments in dem Anwendungszeitraum, insbesondere wenn dieser spezifischer ist oder von der „Klinischen Indikation“ abweicht oder es keine klinische Indikation gibt, die für alle Anwendungszeiträume gilt.",
+        "comment": "Möglicherweise können dieses Element und das Element auf dem Grundlevel „Klinische Indikation“ miteinander in Konflikt stehen. In diesen Situationen hat dieses Element den Vorrang vor der „Klinischen Indikation“ für diese Episode.\r\nWenn möglich, wird die Kodierung mit einer externen Terminologie bevorzugt. Zum Beispiel: „Krebstherapie“ oder „rheumatoide Arthritis bei Osteoporose“.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Therapeutische Intention",
+        "description": "Die therapeutische Absicht für die Anrwendung des Medikaments in diesem Anwendungszeitraum.",
+        "comment": "Codierung mit einer externen Terminologie, soweit möglich wird empfohlen. Zum Beispiel: Schmerzlinderung; palliativ oder kurativ; Kurzzeitkurs oder lebenslange Antibiotika.\r\n\t\r\n\r\n",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Therapeutisches Ansprechen",
+        "description": "Das beobachtete Ansprechen der Person auf die Behandlung mit diesem Medikament während des Anwendungszeitraums.",
+        "comment": "Wenn möglich, wird die Codierung mit einer externen Terminologie bevorzugt. Zum Beispiel: HWI behoben.",
+        "adl14_code": "at0022"
+    },
+    "id28": {
+        "text": "Kumulative Dauer",
+        "description": "Die Gesamtdauer über alle Anwendungszeiträume.",
+        "comment": "Kann manuell berechnet oder über die EHR aus mehreren Quellen abgeleitet werden.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Klinische Indikation",
+        "description": "Die allgemeine klinische Indikation für die Anrwendung des Medikaments.",
+        "comment": "Wenn möglich, wird die Codierung mit einer externen Terminologie bevorzugt. Zum Beispiel: „Osteoporose“.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Zusätzliche Angaben",
+        "description": "Zusätzliche Angaben zur Anwendung des Medikaments innerhalb des Anwendungszeitraums.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Grund für das Ende",
+        "description": "Der Grund, warum die Anwendung des Medikaments eingestellt wurde.",
+        "comment": "Wenn möglich, wird die Codierung mit einer externen Terminologie bevorzugt. Zum Beispiel: suboptimale Kontrolle von Diabetes; Nebenwirkung oder hohe Kosten.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Dauer des Anwendungszeitraums",
+        "description": "Die Dauer der Anwendung des Medikaments in dieser Episode.",
+        "comment": "Wenn die Elemente „Beginn des Anwendungszeitraums“ und „Ende des Anwendungszeitraums“ in Systemen verwendet werden, kann dieses Datenelement in diesem Szenario berechnet oder alternativ als redundant betrachtet werden.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Verabreichungsweg",
+        "description": "Der Verabreichungsweg des Medikamentes während dieses Anwendungszeitraumes.",
+        "comment": "Zum Beispiel: „oral“, „intravenös“ oder „topisch“. Wenn möglich, ist eine Kodierung des Verabreichungswegs mit einer Terminologie vorzuziehen.",
+        "adl14_code": "at0032"
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "id1": {
+        "text": "Hånddominans",
+        "description": "Hånddominans er et individs naturlige preferanse for å bruke en bestemt hånd for å gjennomføre ulike motoriske handlinger.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Dominant hånd",
+        "description": "Hvilken hånd individet vanligvis bruker for vanlige oppgaver.",
+        "adl14_code": "at0002"
+    },
+    "at3": {
+        "text": "Høyrehendt",
+        "description": "Individet bruker hovedsakelig sin høyre hånd.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Venstrehendt",
+        "description": "Individet bruker hovedsakelig sin venstre hånd.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Ambidekster",
+        "description": "Individet bruker bruker begge hender like mye. Også kalt kapphendt eller tvehendt.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Kryssdominant",
+        "description": "Individet bruker ulike hender avhengig av oppgaven, som f.eks. skriver med høyre hånd, og bruker hammer med venstre.",
+        "adl14_code": "at0006"
+    },
+    "id14": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om hånddominans som ikke er omfattet i andre felter.",
+        "adl14_code": "at0013"
+    },
+    "id16": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Vurderingsmetode",
+        "description": "Hvilken metode som ble brukt for å fastslå individets hånddominans.",
+        "comment": "For eksempel, Edinburgh Handedness Inventory.",
+        "adl14_code": "at0016"
+    },
+    "id24": {
+        "text": "Sist oppdatert",
+        "description": "Datoen da hånddominans sist ble oppdatert.",
+        "adl14_code": "at0023"
+    },
+    "ac9000": {
+        "text": "Dominant hånd (synthesised)",
+        "description": "Hvilken hånd individet vanligvis bruker for vanlige oppgaver. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

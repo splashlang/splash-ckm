@@ -1,0 +1,119 @@
+{
+    "id1": {
+        "text": "Kroppsmåling - tverrsnittsareal",
+        "description": "Utregning av tverrsnittsarealet til en identifisert del av kroppen.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i et templat eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Navn på kroppsdel",
+        "description": "Navn på del av kroppen som måles.",
+        "comment": "Måten man har gjort målingen av kroppsdelen på skal registreres ved hjelp av elementet \"Målemetode\" og/eller av \"Sted for omkrets\".",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Lateralitet",
+        "description": "Hvilken side av kroppen kroppsdelen er på.",
+        "comment": "Bare relevant ved arealmåling av et lem.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Venstre",
+        "description": "Venstre side av kroppen.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Høyre",
+        "description": "Høyre side av kroppen.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Tverrsnittsareal",
+        "description": "Utregnet tverrsnittsareal av området på kroppen.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om utregning av tverrsnittsarealet som ikke er fanget i andre felt.",
+        "adl14_code": "at0009"
+    },
+    "id12": {
+        "text": "Konfunderende faktorer",
+        "description": "Forhold eller omstendigheter som kan påvirke målingen av kroppsdelen.",
+        "comment": "For eksempel: Et barn som ikke samarbeider.",
+        "adl14_code": "at0011"
+    },
+    "id16": {
+        "text": "Måleinstrument",
+        "description": "Detaljer om måleinstrumentet som ble brukt i måling av kroppsdelen.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Areal av overarmsmuskel",
+        "description": "Utregning av tverrsnittsarealet av overarmsmuskel, vanligvis utledet fra måling av overarmsomkrets.",
+        "adl14_code": "at0017"
+    },
+    "id28": {
+        "text": "Målemetode",
+        "description": "Fritekstbeskrivelse av metoden som ble benyttet for målingen.",
+        "comment": "Spesifiser for å sikre at en sekvens av målinger blir gjort på de samme punktene og på samme måte. For eksempel \"Sittende med kneet bøyd 90 grader\".",
+        "adl14_code": "at0027"
+    },
+    "id30": {
+        "text": "Sted for omkrets",
+        "description": "Stedet på kroppen som identifiserer start og endepunkt for måling av omkrets.",
+        "comment": "Målingen av omkrets er ofte brukt som basis for utregning av areal. Koding av navnet på stedet på kroppen med en terminologi er fortrukket, om mulig.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Strukturert sted for omkrets",
+        "description": "En strukturert anatomisk lokalisering av stedet på kroppen som er start- og endepunkt for omkretsmålingen, inkludert relativ anatomisk plassering, dersom det er nødvendig.",
+        "comment": "For eksempel å registrere at målingen av leggomkrets ble gjort 10 centimeter distalt for tuberositas tibiae.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Stilling",
+        "description": "Individets posisjon ved tidspunktet for målingen.",
+        "adl14_code": "at0031"
+    },
+    "at36": {
+        "text": "Stående",
+        "description": "Stående ved tidspunktet for målingen.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Sittende",
+        "description": "Sittende (for eksempel på en stol eller på en seng med føttene på gulvet) på tidspunkt for målingen.",
+        "adl14_code": "at0037"
+    },
+    "at39": {
+        "text": "Liggende",
+        "description": "Liggende flatt på tidspunkt for målingen.",
+        "adl14_code": "at0039"
+    },
+    "ac9000": {
+        "text": "Lateralitet (synthesised)",
+        "description": "Hvilken side av kroppen kroppsdelen er på. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Area (en)",
+        "description": "* Area (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Stilling (synthesised)",
+        "description": "Individets posisjon ved tidspunktet for målingen. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

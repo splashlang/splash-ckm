@@ -1,0 +1,229 @@
+{
+    "id1": {
+        "text": "Modifizierter Barthel-Index",
+        "description": "Änderung des Barthel-Index, der als funktionelle Bewertung für Alltagsaktivitäten (ADL) verwendet wird.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Beliebiges Ereignis",
+        "description": "Standardwert, ein undefinierter/s Zeitpunkt oder Intervallereignis, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Harnblase",
+        "description": "Beurteilung der Urinkontrolle in der Vorwoche, gelegentlicher Urinverlust <= 1 Mal pro Woche.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Inkontinent",
+        "description": "Urininkontinenz oder katheterisiert.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Gelegentlicher Urinverlust",
+        "description": "Weniger als oder gleich einmal pro Woche.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Kontinent (Selbstkatheterismus)",
+        "description": "Kontinent, umfasst eigenständige Anwendung von Katheter.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Darm",
+        "description": "In der Vorwoche kam es einmal pro Woche zu gelegentlichen Kontrollverlusten.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Baden",
+        "description": "Selbstständig = ohne Aufsicht oder Hilfe beim Ein- und Aussteigen aus dem Bad und beim Waschen.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Abhängig",
+        "description": "Benötigt Unterstützung beim Baden oder Duschen.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Selbstständig",
+        "description": "Keine Hilfe beim An- und Auskleiden im Bad oder beim Waschen erforderlich.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "An- und Auskleiden",
+        "description": "Fähigkeit, Kleidung auszuwählen, anzuziehen und zu befestigen.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Abhängig",
+        "description": "Benötigt Unterstützung beim Auswählen und Anziehen von Kleidung.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Benötigt Hilfe, kann aber ungefähr die Hälfte ohne Hilfe tun",
+        "description": "Benötigt Hilfe nur mit Knöpfen, Reißverschlüssen, kann aber ohne fremde Hilfe Kleidung anziehen.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Gesamtpunktzahl",
+        "description": "Summe der einzelnen Bewertungen, die für jede der beitragenden Variablen zugewiesen wurden.",
+        "comment": "Ein Wert von 0-9 zeigt eine hohe Abhängigkeit an, 10-19 eine moderate Abhängigkeit und mit 20 ist sebstständig.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Mobilität",
+        "description": "Fähigkeit, sich im Haus oder in der Einrichtung zurechtzufinden.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Immobil",
+        "description": "Person kann weniger als 50 Meter im Rollstuhl zurücklegen.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Unabhängig mit Rollstuhl",
+        "description": "Unabhängig mit Rollstuhl (einschließlich Ecken)",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Unterstütztes Gehen",
+        "description": "Die Person geht mit Hilfe einer Person, mit körperlicher oder verbaler Hilfe.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Transfer",
+        "description": "Transfer vom Bett zum Stuhl und zurück.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Unfähig, keine Sitzbalance",
+        "description": "Keine Sitzbalance, eine Hebevorrichtung wird verwendet.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Mit großer Hilfe, kann sitzen",
+        "description": "Eine körperlich kräftige Person oder 2 Personen erforderlich, der Patient kann gerade sitzen.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Mit kleiner Hilfe",
+        "description": "Eine Person ist zur Überwachung oder Hilfe erforderlich.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Selbstständig",
+        "description": "Die Person kann sich selbstständig vom Bett zum Stuhl bewegen.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Essen",
+        "description": "Fähigkeit zu essen.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Unfähig allein zu essen",
+        "description": "Erfordert manuelle Fütterung.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Benötigt Hilfe",
+        "description": "Benötigt Hilfe beim Schneiden, Butter auftragen oder erfordert eine veränderte Ernährung - kann alleine essen.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Selbständig",
+        "description": "Fähig, allein zu essen.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Toilettenbenutzung",
+        "description": "Fähigkeit, die Toilette in den letzten 48 Stunden zu benutzen.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Abhängig",
+        "description": "Die Person ist völlig von anderen abhängig, um die Toilette zu benutzen.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Benötigt Hilfe, kann aber einige Aufgaben alleine erledigen",
+        "description": "Die Person ist selbstständig bei einigen Toilettenaufgaben.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Selbständig (Hinsetzen & Aufstehen, Anziehen, Abwischen)",
+        "description": "Die Person ist bei allen Toilettenaufgaben völlig selbständig.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Körperpflege",
+        "description": "Fähigkeit in den letzten 24-48 Stunden, sich um persönliche Hygiene wie Zähneputzen, Rasieren und Waschen zu kümmern.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Benötigt Hilfe",
+        "description": "Benötigt Hilfe bei der Körperpflege.",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Selbständig",
+        "description": "Kann Zähne putzen, Haare und Gesicht waschen, sich rasieren.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Inkontinent (oder erfordert Einläufe)",
+        "description": "Stuhlinkontinenz oder erfordert Einläufe.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Kontinent",
+        "description": "Stuhlkontinenz.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "Selbstständig",
+        "description": "Die Person kann jedes Hilfsmittel (nicht Rollstuhl) rund um das Haus oder die Station benutzen.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Treppe",
+        "description": "Fähigkeit, Treppen zu steigen.",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Unfähig",
+        "description": "Unfähig, Treppen zu steigen.",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Benötigt Hilfe",
+        "description": "Mündliche, körperliche oder sonstige Unterstützung.",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "Selbstständig",
+        "description": "Kann alleine, mit Hilfsmitteln bei Bedarf.",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "Gelegentlicher Stuhlverlust",
+        "description": "Weniger als oder gleich einmal pro Woche.",
+        "adl14_code": "at0044"
+    },
+    "id47": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen oder CIMI-Modelle.",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Beschreibung des modifizierten Barthel-Index, die in anderen Feldern nicht dargestellt wurde.",
+        "adl14_code": "at0047"
+    },
+    "id50": {
+        "text": "Einflussfaktoren",
+        "description": "Beschreibung aller Probleme oder Faktoren, die sich auf die Bewertung auswirken können.",
+        "adl14_code": "at0049"
+    }
+}

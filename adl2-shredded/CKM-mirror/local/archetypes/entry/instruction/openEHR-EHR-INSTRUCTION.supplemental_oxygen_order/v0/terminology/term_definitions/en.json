@@ -1,0 +1,297 @@
+{
+    "id1": {
+        "text": "Supplemental oxygen order",
+        "description": "A request for supplemental oxygen for an individual who is breathing spontaneously.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Current Activity",
+        "description": "",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Target O₂ saturation",
+        "description": "The target levels of oxygenation that is appropriate for the individual.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "94-98%",
+        "description": "",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "88-92%",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Flow rate",
+        "description": "The rate of flow of oxygen delivered to the delivery device.",
+        "comment": "For example: 4 L/min.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Pattern",
+        "description": "The intended approach for administration.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Continuous",
+        "description": "Oxygen is delivered at a constant flow rate throughout the 24 hour period.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Intermittent",
+        "description": "At various times of the day or during activities specified using the 'Timing' CLUSTER.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Duration per administration",
+        "description": "Duration of each administration of supplemental oxygen.",
+        "comment": "Redundant if 'Continuous' is selected in the 'Mode' data element.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Timing",
+        "description": "Structured desciption of the timing of intermittent administration within a 24 hour period.",
+        "comment": "Redundant if 'Continuous' is selected in the 'Mode' data element.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "As required",
+        "description": "Also known as 'PRN (pro re nata)' or 'PN (per necessare)'.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Duration per day",
+        "description": "Total administration of supplemental oxygen over a 24 hour period.",
+        "comment": "Redundant if 'Continuous' is selected in the 'Mode' data element.\r\nFor example: 'at least 15 hours per day'.",
+        "adl14_code": "at0013"
+    },
+    "id16": {
+        "text": "Activity",
+        "description": "Specific activity that requires supplemental oxygen.",
+        "comment": "Redundant if 'Continuous' is selected in the 'Mode' data element.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "At rest/awake",
+        "description": "Delivered while at rest and awake.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Nocturnal/asleep",
+        "description": "Delivered at night or while sleeping.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "During exertion",
+        "description": "Delivered during exercise or activities of daily living.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Used with PAP",
+        "description": "Flag if the order requires PAP.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Delivery device details",
+        "description": "Structured details about the delivery device.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Delivery device",
+        "description": "Type of oxygen delivery device.",
+        "comment": "For example: 'nasal prongs'; or 'V40, Venturi mask 40%'.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Standard nasal cannulae",
+        "description": "",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "High-flow nasal cannulae",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Simple face mask",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Non-rebreather reservoir mask",
+        "description": "",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Venturi mask",
+        "description": "",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Transtracheal catheter",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Clinical indication",
+        "description": "The clinical reason for supplemental use of oxygen.",
+        "comment": "For example: 'Chronic obstructive pulmonary disease'; or 'Obstructive sleep apnea'. Coding of the clinical indication with a terminology is preferred, where possible. This data element allows multiple occurrences to enable recording of multiple conditions.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Therapeutic intent",
+        "description": "The therapeutic goal for use of supplemental oxygen.",
+        "comment": "For example: 'symptom relief'; or 'increase exercise tolerance'.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Urgency",
+        "description": "Urgency of the request for oxygen.",
+        "comment": "Specific definitions of emergency and urgent will vary between clinical contexts, clinical systems and the clinical scenario. If explicit timing is required then the Order start and expiry times should be clearly stated.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Emergency",
+        "description": "The order requires immediate attention.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Urgent",
+        "description": "The order requires prioritised attention.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Routine",
+        "description": "The order does not require immediate or prioritised attention.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Equipment type",
+        "description": "",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Portable",
+        "description": "The individual will require equipment that allows them to be ambulatory or mobile.",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Stationary",
+        "description": "The individual will not require equipment that allows them to be ambulatory or mobile.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Order start",
+        "description": "The date/time when supplemental oxygen order commences.",
+        "comment": "Only required if the start date/time is different to the date/time when this order is recorded.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Order end",
+        "description": "The date/time when supplemental oxygen order ceases.",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Indefinite",
+        "description": "The order is open ended and has no end date.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Comment",
+        "description": "Additional narrative about the supplemental oxygen order not captured in other fields.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Description",
+        "description": "Narrative description about the supplemental oxygen order.",
+        "comment": "This data element should be used to describe the named service in more detail, including how it should be delivered, patient concerns and issues that might be encountered in delivering the order.",
+        "adl14_code": "at0041"
+    },
+    "id43": {
+        "text": "Requester order identifier",
+        "description": "The local identifier assigned by the requesting clinical system.",
+        "comment": "Usually equivalent to the HL7 Placer Order Identifier.",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "Requester",
+        "description": "Details about the clinician or organisation ordering the supplemental oxygen.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Receiver order identifier",
+        "description": "The local identifier assigned to the request by the clinician or organisation receiving the order.",
+        "comment": "Usually equivalent to the HL7 Filler Order Identifier.",
+        "adl14_code": "at0044"
+    },
+    "id46": {
+        "text": "Receiver",
+        "description": "Details about the clinician or organisation receiving the order.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Request status",
+        "description": "The status of the order as indicated by the requester.",
+        "comment": "Status is used to denote whether this is the initial request, or a follow-up request to change or provide supplementary information. Coding with a terminology is preferred, where possible.",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "Distribution list",
+        "description": "Details of additional clinicians, organisations or agencies who require copies of any communication.",
+        "adl14_code": "at0047"
+    },
+    "id49": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0048"
+    },
+    "ac9000": {
+        "text": "Target O₂ saturation (synthesised)",
+        "description": "The target levels of oxygenation that is appropriate for the individual. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "Proportion",
+        "description": "Proportion",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "Flow rate, volume",
+        "description": "Flow rate, volume",
+        "adl14_code": "at9002"
+    },
+    "ac9003": {
+        "text": "Delivery device (synthesised)",
+        "description": "Type of oxygen delivery device. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Pattern (synthesised)",
+        "description": "The intended approach for administration. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "Urgency (synthesised)",
+        "description": "Urgency of the request for oxygen. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "at9006": {
+        "text": "Time",
+        "description": "Time",
+        "adl14_code": "at9006"
+    },
+    "ac9007": {
+        "text": "Activity (synthesised)",
+        "description": "Specific activity that requires supplemental oxygen. (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "Equipment type (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9008"
+    }
+}

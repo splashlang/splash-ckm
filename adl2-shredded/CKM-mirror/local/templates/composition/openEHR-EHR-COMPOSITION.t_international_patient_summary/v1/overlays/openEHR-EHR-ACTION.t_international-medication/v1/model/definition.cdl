@@ -1,0 +1,60 @@
+	ACTION[id1.1] matches {
+		ism_transition matches {
+			ISM_TRANSITION[id110.1] 
+			ISM_TRANSITION[id146] occurrences matches {0} 
+			ISM_TRANSITION[id14] occurrences matches {0} 
+			ISM_TRANSITION[id13] occurrences matches {0} 
+			ISM_TRANSITION[id151] occurrences matches {0} 
+			ISM_TRANSITION[id17] occurrences matches {0} 
+			ISM_TRANSITION[id154] occurrences matches {0} 
+			ISM_TRANSITION[id3] occurrences matches {0} 
+			ISM_TRANSITION[id4] occurrences matches {0} 
+			ISM_TRANSITION[id107] occurrences matches {0} 
+			ISM_TRANSITION[id11] occurrences matches {0} 
+			ISM_TRANSITION[id149] occurrences matches {0} 
+			ISM_TRANSITION[id5] occurrences matches {0} 
+			ISM_TRANSITION[id42] occurrences matches {0} 
+			ISM_TRANSITION[id6] occurrences matches {0} 
+			ISM_TRANSITION[id19] occurrences matches {0} 
+			ISM_TRANSITION[id45] occurrences matches {0} 
+			ISM_TRANSITION[id9] occurrences matches {0} 
+			ISM_TRANSITION[id10.1] 
+			ISM_TRANSITION[id12] occurrences matches {0} 
+			ISM_TRANSITION[id16.1] 
+			ISM_TRANSITION[id40] occurrences matches {0} 
+			ISM_TRANSITION[id152] occurrences matches {0} 
+			ISM_TRANSITION[id8.1] 
+			ISM_TRANSITION[id153] occurrences matches {0} 
+		}
+		/description[id18]/items matches {
+			use_archetype CLUSTER[id105.1, openEHR-EHR-CLUSTER.medication.v2] occurrences matches {0..1} 
+			use_archetype CLUSTER[id132.1, openEHR-EHR-CLUSTER.t_international-dosage.v1] occurrences matches {0..1} 
+			ELEMENT[id133] occurrences matches {0} 
+			ELEMENT[id134] occurrences matches {0} 
+			ELEMENT[id44] occurrences matches {0} 
+			ELEMENT[id155] occurrences matches {0} 
+			ELEMENT[id156] occurrences matches {0} 
+			ELEMENT[id22] occurrences matches {0} 
+			use_archetype CLUSTER[id54.1, openEHR-EHR-CLUSTER.timing_nondaily.v1] occurrences matches {0..1} 
+			ELEMENT[id34] occurrences matches {0} 
+			ELEMENT[id150] occurrences matches {0} 
+			ELEMENT[id26] occurrences matches {0} 
+			ELEMENT[id25] occurrences matches {0} 
+			allow_archetype CLUSTER[id105] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.medication(-[a-zA-Z0-9_]+)*\.v2\..*/}
+			}
+			allow_archetype CLUSTER[id132] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.medication_supply_amount(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.medication_supply_amount(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.dosage(-[a-zA-Z0-9_]+)*\.v2\..*/}
+			}
+			allow_archetype CLUSTER[id54] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.medication_authorisation(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.medication_authorisation(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+		/description[id18]/items[id141]/items matches {
+			ELEMENT[id144] occurrences matches {0} 
+		}
+	}
+

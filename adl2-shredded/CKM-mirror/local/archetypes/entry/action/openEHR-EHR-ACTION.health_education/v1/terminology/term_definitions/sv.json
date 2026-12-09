@@ -1,0 +1,238 @@
+{
+    "id1": {
+        "text": "Hälsorådgivning/information/undervisning",
+        "description": "Kommunikation avsedd att öka hälsokunskap och praktiska färdigheter (ofta relaterade till hälsotillstånd)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Ämne",
+        "description": "Namn/benämning för rådgivningen/undervisningen",
+        "comment": "\"Ämnet\" kan avse enskild information, kunskap eller en färdighet, det kan även vara namnet på en utbildning, kurs eller ett program som ges vid flera tillfällen eller besök. Benämningen kan visa om utbildningen var individuell eller i grupp.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Beskrivning",
+        "description": "Beskrivande text om rådgivningen/utbildningen",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Metod",
+        "description": "Metod genom vilken rådgivningen/hälsoutbildningen genomförs.",
+        "comment": "Exempelvis: muntligt, demonstration, mobilapp eller skriftligt/tryckt material",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Rådgivning/utbildning planerad",
+        "description": "Rådgivning/utbildning är planerad men inga övriga åtgärder har gjorts för att påbörja den.",
+        "adl14_code": "at0006"
+    },
+    "at6": {
+        "text": "Rådgivning/utbildning planerad",
+        "description": "Rådgivning/utbildning är planerad men inga övriga åtgärder har gjorts för att påbörja den.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Rådgivning/utbildning inbokad",
+        "description": "Rådgivning/utbildning har bokats eller schemalagts.",
+        "adl14_code": "at0007"
+    },
+    "at7": {
+        "text": "Rådgivning/utbildning inbokad",
+        "description": "Rådgivning/utbildning har bokats eller schemalagts.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Rådgivning/utbildning genomförd",
+        "description": "Rådginings-/utbildningstillfälle har genomförts eller råd/undervisningsmaterial har delats ut.",
+        "adl14_code": "at0008"
+    },
+    "at8": {
+        "text": "Rådgivning/utbildning genomförd",
+        "description": "Rådginings-/utbildningstillfälle har genomförts eller råd/undervisningsmaterial har delats ut.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Orsak",
+        "description": "Orsak till att detta processteg nåddes",
+        "comment": "Exempelvis \"Pausat - patienten var för trött för att fortsätta\" eller \"Rådgivning ej fullbordad - patienten kom inte till alla fyra undervisningstillfällen\"",
+        "adl14_code": "at0010"
+    },
+    "id14": {
+        "text": "Rådgivning/utbildning fullbordad",
+        "description": "All planerad rådgivning/utbildning har genomförts.",
+        "adl14_code": "at0013"
+    },
+    "at13": {
+        "text": "Rådgivning/utbildning fullbordad",
+        "description": "All planerad rådgivning/utbildning har genomförts.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Rådgivning/utbildning uppskjuten",
+        "description": "Rådgivning/utbildning sköts upp innan den hade påbörjats.",
+        "adl14_code": "at0014"
+    },
+    "at14": {
+        "text": "Rådgivning/utbildning uppskjuten",
+        "description": "Rådgivning/utbildning sköts upp innan den hade påbörjats.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Rådgivning/utbildning inställd",
+        "description": "Rådgivning/utbildning ställdes in innan den hade påbörjats.",
+        "adl14_code": "at0015"
+    },
+    "at15": {
+        "text": "Rådgivning/utbildning inställd",
+        "description": "Rådgivning/utbildning ställdes in innan den hade påbörjats.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Rådgivning/utbildning ej fullbordad",
+        "description": "Rådgivning/utbildning avbröts innan den var fullbordad.",
+        "adl14_code": "at0016"
+    },
+    "at16": {
+        "text": "Rådgivning/utbildning ej fullbordad",
+        "description": "Rådgivning/utbildning avbröts innan den var fullbordad.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Rådgivning/utbildning pausad",
+        "description": "Planerad rådgivning/utbildning har pausats (efter att ha påbörjats).",
+        "adl14_code": "at0017"
+    },
+    "at17": {
+        "text": "Rådgivning/utbildning pausad",
+        "description": "Planerad rådgivning/utbildning har pausats (efter att ha påbörjats).",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Rådgivning/utbildning rekommenderas",
+        "description": "Rådgivning/utbildning har rekommenderats men inga åtgärder har gjorts för att påbörja den.",
+        "adl14_code": "at0018"
+    },
+    "at18": {
+        "text": "Rådgivning/utbildning rekommenderas",
+        "description": "Rådgivning/utbildning har rekommenderats men inga åtgärder har gjorts för att påbörja den.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Resultat",
+        "description": "Beskrivning av rådgivningens/undervisningens resultat",
+        "comment": "Exempelvis beskrivande text om individens förtåelse och förmåga sett ur undervisarens synvinkel. eller berättad av individen själv. Alternativt \"godkänd\"/\"ej godkänd\". Kodning med extern terminologi är möjlig.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Undervisningstillfälle",
+        "description": "Numret i ordningen av antal tillfällen i en kurs med flera tillfällen.",
+        "adl14_code": "at0020"
+    },
+    "id24": {
+        "text": "Utökning",
+        "description": "Plats för att infoga ytterligare information som krävs för att fånga upp lokalt innehåll eller för att anpassa sig till andra referensmodeller/format.",
+        "comment": "Till exempel: Lokala informationskrav eller ytterligare metadata för att anpassa sig till FHIR- eller CIMI-motsvarigheter.",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Detaljer om materialet",
+        "description": "Beskivning av materialet som individen fick. (kan exempelvis vara bild/kopia)",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Bokad/schemalagd tidpunkt",
+        "description": "Datumet och/eller tiden då rådgivnings/undervisningsaktiviteten ska genomföras.",
+        "comment": "Detta ska bara användas för processteget \"Rådgivning inbokad\"",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Kommentar",
+        "description": "Ytterligare beskrivning av aktiviteten eller processteget som inte redan fångats i övriga fält.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Beställare/Remittent",
+        "description": "Detaljer om den som beställt rådgivningen/undervisningen",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Remissmottagare/utförare",
+        "description": "Detaljer om den som genomför utbildningen/rådgivningen \r\n",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Beställarens ID för beställningen/remissen",
+        "description": "Lokalt beställnings/remiss-ID tilldelat av beställande/remitterande vårdgivare eller organisation som efterfrågar utbildningen/rådgivningen",
+        "comment": "Detta motsvarar \"Placer Order Number\" i HL7 v2 specifikationerna.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Remissmottagarens ID för beställningen/remissen",
+        "description": "Lokalt beställnings/remiss-ID tilldelat av mottagande vårdgivare eller organisation som genomför utbildningen/rådgivningen \r\n",
+        "comment": "Detta motsvarar \"Filler Order Number\" i HL7 v2 specifikationerna.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Informationsmottagare/Kursdeltagare",
+        "description": "Den som tar emot råden/undervisningen.",
+        "comment": "I många fall är detta patienten/vårdtagaren själv. Detta fält är relevant att fylla i främst då informationsmottagaren/kursdeltagaren är någon annan som blir utbidad å patientens vägnar. Exempelvis: vårdare, vårdnadshavare, släkting, barn eller förälder.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Ytterligare detaljer",
+        "description": "Plats för att infoga ytterligare strukturerade detaljer om rådgivningen/undervisningen",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Information om tolk",
+        "description": "Detaljer om tolkhjälp.",
+        "comment": "Inklusive språk, metod och identifiering av tolk.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "*Clinical indication(en)",
+        "description": "*The clinical reason for the education activity.(en)",
+        "comment": "*For example: 'Diabetes' or 'Cancer management'. Coding of the indication with a terminology is preferred, where possible. This data element allows multiple occurrences.(en)",
+        "adl14_code": "at0035"
+    },
+    "at9000": {
+        "text": "* planned (en)",
+        "description": "* planned (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* postponed (en)",
+        "description": "* postponed (en)",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "* cancelled (en)",
+        "description": "* cancelled (en)",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "* scheduled (en)",
+        "description": "* scheduled (en)",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "* active (en)",
+        "description": "* active (en)",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "* suspended (en)",
+        "description": "* suspended (en)",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "* aborted (en)",
+        "description": "* aborted (en)",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "* complete (en)",
+        "description": "* complete (en)",
+        "adl14_code": "at9007"
+    }
+}

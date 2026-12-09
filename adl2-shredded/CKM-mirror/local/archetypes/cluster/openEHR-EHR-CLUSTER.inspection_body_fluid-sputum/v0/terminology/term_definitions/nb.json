@@ -1,0 +1,124 @@
+{
+    "id1.1": {
+        "text": "*Inspection of a body fluid (en)",
+        "description": "Funn observert under undersøkelse av en kroppsvæske på et kroppssted eller fra en identifisert kroppskilde. Undersøkelsen gjøres vanligvis som en del av en fysisk undersøkelse utført av en kliniker.",
+        "adl14_code": "at0000.1"
+    },
+    "id2.1": {
+        "text": "Navn på kroppsvæske",
+        "description": "*The name of the body fluid being examined. (en)",
+        "comment": "Koding av \"Navn på kroppsvæske\" med et kodeverk er ønskelig, dersom tilgjengelig.",
+        "adl14_code": "at0001.1"
+    },
+    "at0.1": {
+        "text": "*Sputum (en)",
+        "description": "*",
+        "adl14_code": "at0.1"
+    },
+    "id22.1": {
+        "text": "*Blood clots (en)",
+        "description": "*Blood clots are observed within or associated with the body fluid. (en)",
+        "adl14_code": "at0021.1"
+    },
+    "id0.2": {
+        "text": "*Consistency (en)",
+        "description": "*The viscosity of the sputum (en)",
+        "adl14_code": "at0.2"
+    },
+    "at0.3": {
+        "text": "*Thin (en)",
+        "description": "*Low viscosity; flowing relatively freely. (en)",
+        "adl14_code": "at0.3"
+    },
+    "at0.4": {
+        "text": "*Thick (en)",
+        "description": "*Relatively firm or viscous; not flowing freely. (en)",
+        "adl14_code": "at0.4"
+    },
+    "id0.5": {
+        "text": "*Type (en)",
+        "description": "*",
+        "adl14_code": "at0.5"
+    },
+    "at0.6": {
+        "text": "*Mucoid (en)",
+        "description": "*The sputum consists mostly of mucus. (en)",
+        "adl14_code": "at0.6"
+    },
+    "at0.7": {
+        "text": "*Mucopurulent (en)",
+        "description": "*The sputum consists of both mucus and pus. (en)",
+        "adl14_code": "at0.7"
+    },
+    "at0.8": {
+        "text": "*Purulent (en)",
+        "description": "*The sputum consists mostly of pus. (en)",
+        "adl14_code": "at0.8"
+    },
+    "id19.1": {
+        "text": "Farge",
+        "description": "*The colour of the body fluid. (en)",
+        "comment": "*The intent of this data element is to record either a narrative description of the colour or to select one or more codes from a value set, appropriate to the body fluid, in a template. (en)",
+        "adl14_code": "at0018.1"
+    },
+    "at0.9": {
+        "text": "*Clear (en)",
+        "description": "*Appears transparent. (en)",
+        "adl14_code": "at0.9"
+    },
+    "at0.10": {
+        "text": "*White (en)",
+        "description": "*Pale or off white. (en)",
+        "adl14_code": "at0.10"
+    },
+    "at0.11": {
+        "text": "*Grey (en)",
+        "description": "*Shade between white and charcoal, like ash. (en)",
+        "adl14_code": "at0.11"
+    },
+    "at0.12": {
+        "text": "*Yellow (en)",
+        "description": "*Shade between cream and mustard. (en)",
+        "adl14_code": "at0.12"
+    },
+    "at0.13": {
+        "text": "*Green (en)",
+        "description": "*Shade between pale honeydew and olive. (en)",
+        "adl14_code": "at0.13"
+    },
+    "at0.14": {
+        "text": "*Rust (en)",
+        "description": "*Shade between red and brown. (en)",
+        "adl14_code": "at0.14"
+    },
+    "at0.15": {
+        "text": "*Brown (en)",
+        "description": "*Shade between light tan and chocolate. (en)",
+        "adl14_code": "at0.15"
+    },
+    "at0.16": {
+        "text": "*Pink (en)",
+        "description": "*Shade between pale pink and watermelon. (en)",
+        "adl14_code": "at0.16"
+    },
+    "at0.17": {
+        "text": "*Black (en)",
+        "description": "*Shade between dark grey and jet black. (en)",
+        "adl14_code": "at0.17"
+    },
+    "ac0.9000": {
+        "text": "*Type (en) (synthesised)",
+        "description": "* (synthesised)",
+        "adl14_code": "ac0.9000"
+    },
+    "ac0.9001": {
+        "text": "*Consistency (en) (synthesised)",
+        "description": "*The viscosity of the sputum (en) (synthesised)",
+        "adl14_code": "ac0.9001"
+    },
+    "ac0.9002": {
+        "text": "Farge (synthesised)",
+        "description": "*The colour of the body fluid. (en) (synthesised)",
+        "adl14_code": "ac0.9002"
+    }
+}

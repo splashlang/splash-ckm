@@ -1,0 +1,46 @@
+{
+    "id1": {
+        "text": "Zusammenfassung der Beschäftigung",
+        "description": "Zusammenfassung oder beständige Information zu aktuellen und früheren Jobs und / oder Rollen einer Person.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beschreibung",
+        "description": "Beschreibung des gesamten Beschäftigungsverlaufs der Person.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Beschäftigungsepisode",
+        "description": "Strukturierte Angaben zu jedem Job oder jeder Rolle, sowohl aktuell als auch in der Vergangenheit.",
+        "comment": "Eine Person kann mehrere aktive Episoden eines Berufs gleichzeitig haben, wenn sie eine Vielzahl von Jobs oder Rollen hat. Zum Beispiel: Betreuer an 2 Tagen pro Woche und 3 Tage in der Woche in einem Einzelhandelsjob beschäftigt; Teilzeitbeschäftigung zur Unterstützung des Studiums.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Beschäftigungsstatus",
+        "description": "Aussage über die aktuelle Beschäftigung der Person.",
+        "comment": "Zum Beispiel: beschäftigt, arbeitslos oder nicht erwerbstätig. Eine Codierung mit einer Terminologie ist nach Möglichkeit wünschenswert. Angaben zu jeder Beschäftigung können im Archetyp CLUSTER.occupation_record dargestellt werden.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Zusätzliche Angaben",
+        "description": "Weitere Angaben zu den aktuellen Jobs oder Rollen oder zum vorherigen Beschäftigungsverlauf einer Person.\r\n",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Beschreibung der aktuellen Beschäftigung einer Person oder des Beschäftigungsverlaufs, die nicht in anderen Feldern erfasst wurde.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen oder CIMI-Modelle.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Zuletzt aktualisiert",
+        "description": "Das Datum, an dem die Zusammenfassung der Beschäftigung oder der zugehörige Beschäftigungsdatensatz aktualisiert wurde.",
+        "comment": "Bei der Implementierung wird davon ausgegangen, dass dieses Datum ebenfalls aktualisiert wird, wenn ein zugehöriger Beschäftigungsdatensatz hinzugefügt oder aktualisiert wird.",
+        "adl14_code": "at0009"
+    }
+}

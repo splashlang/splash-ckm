@@ -1,0 +1,104 @@
+{
+    "id1": {
+        "text": "Paced Auditory Serial Addition Test",
+        "description": "The Paced Auditory Serial Addition Test (PASAT) measures the cognitive function that specifically assesses auditory information processing speed and flexibility, as well as calculation ability of a patient. It is the third component of the Multiple Sclerosis Functional Composite (MSFC), a series of three tests to document the course of Multiple Sclerosis.",
+        "adl14_code": "at0000"
+    },
+    "id13": {
+        "text": "Number Sequence Used",
+        "description": "Record which sequence of numbers was used.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Form A",
+        "description": "The Form A number sequence was used.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Form B",
+        "description": "The Form B number sequence was used.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Total Correct Answers",
+        "description": "The number of correctly summed answers.",
+        "comment": "Record only totals for the successfully completed test.",
+        "adl14_code": "at0015"
+    },
+    "id30": {
+        "text": "First Half Total Correct Answers",
+        "description": "The number of correctly summed answers in the first half of the test.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Second Half Total Correct Answers",
+        "description": "The number of correctly summed answers in the second half of the test.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Total Errors of Commission",
+        "description": "The total number of occasions where the subject was able to give a response but the answer was incorrect.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Total Errors of Omission",
+        "description": "The total number of occasions where the subject was unable to perform the calculation.",
+        "adl14_code": "at0032"
+    },
+    "id50": {
+        "text": "Reason for Non-completion",
+        "description": "If the trial was terminated prematurely, record any reasons for this.",
+        "comment": "Example reasons for non-completion include (but are not limited to): \"Unable to complete test due to cognitive/physical limitations\" (please specify), or \"The patient refused to complete the test\".",
+        "adl14_code": "at0049"
+    },
+    "id55": {
+        "text": "Confounding Factors",
+        "description": "Record any circumstances that may have affected the patient's perfomance.",
+        "comment": "Example confounding factors include (but are not limited to): \"Subtle noises outside of the testing room\", \"Patient reports frustration or mild distress\", or \"Patient talked during test (other than to give answers)\".",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Test Not Completed?",
+        "description": "Was the test incomplete?",
+        "comment": "Record as True if the test was not able to be completed as directed by the standard methodology. Please specify reasons for this separately. A successful test needs not to be specifically marked.",
+        "adl14_code": "at0055"
+    },
+    "id64": {
+        "text": "Percentage of Correct Answers",
+        "description": "Percentage of correctly summed answers.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "PASAT-3''",
+        "description": "PASAT where stimuli are given to the subject every three seconds.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "PASAT-2''",
+        "description": "PASAT where stimuli are given to the subject every two seconds (not to be used if the subject is unable to give single correct answer on PASAT-3'').",
+        "adl14_code": "at0065"
+    },
+    "id69": {
+        "text": "Practice Trial Conducted?",
+        "description": "Has a practice trial been conducted?",
+        "comment": "The practice trial (without documenting results) is an important part of the PASAT, and mandatory in the MSFC assessment but not in some variants of the test.",
+        "adl14_code": "at0068"
+    },
+    "id70": {
+        "text": "Additional Attempts?",
+        "description": "Did it take more than one attempt to achieve one successful trial?",
+        "comment": "If more than one attempt is needed, please specify reasons in \"Reason For Additional Attempts\" data element.",
+        "adl14_code": "at0069"
+    },
+    "id71": {
+        "text": "Reason for Additional Attempts",
+        "description": "If more than one attempted trial was needed to complete the test, please specify reasons.",
+        "comment": "Example reasons for more than one attempt include (but are not limited to): Test interruption (e.g. someone walked in the room or other major disturbance), or examiner errors (such as starting the tape in the wrong place or using the wrong form).",
+        "adl14_code": "at0070"
+    },
+    "ac9000": {
+        "text": "Number Sequence Used (synthesised)",
+        "description": "Record which sequence of numbers was used. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

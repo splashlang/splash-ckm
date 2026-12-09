@@ -1,0 +1,78 @@
+{
+    "id1": {
+        "text": "FIGO-stadium for gynekologisk kreft",
+        "description": "Stadium for gynekologisk kreft i henhold til FIGO-stadieinndeling.",
+        "comment": "FIGO - The International Federation of Gynecology and Obstetrics.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "FIGO-stadium",
+        "description": "FIGO-stadiet valgt fra de spesifiserte kriteriene.",
+        "comment": "Koding med en FIGO-stadium som er passende for den gynekologiske kreften som klassifiseres er forventet. For eksempel: \"IIA\" eller \"IVB\".",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Molekylær subtype",
+        "description": "FIGO-molekylær subtype relatert til den gynekologiske kreften som klassifiseres.",
+        "comment": "Koding med en FIGO-molekylær subtype som er passende for gynekologisk kreft forventes. For eksempel: p53abn eller POLEmut.\r\nDenne informasjonen kan brukes sammen med tradisjonelle stadieinndelingskriterier for å gi en mer helhetlig forståelse av kreften og forbedre kliniske beslutninger.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "FIGO-versjon",
+        "description": "Versjonen av FIGO-stadieinndeling som er brukt for å bestemme FIGO-stadiet.",
+        "comment": "For eksempel: 2009.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Kriteriesett",
+        "description": "Identifikasjon av organ- eller vevsspesifikke FIGO-kriteriene som brukes for klassifiseringen.",
+        "comment": "Koding foretrekkes der det er mulig.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "FIGO- stadium med moleklyær klassifisering",
+        "description": "Sammentrekning av FIGO-stadium og molekylær subtype med 'm' som skilletegn.",
+        "comment": "For eksempel: IIImPOLEmut eller IVmPOLEmut.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Livmorhals",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Livmor (endometrium)",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Uterussarkom",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Eggstokk, eggleder og bukhinne",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Vagina",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Vulva",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Morkake (trofoblastsykdom)",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "ac9000": {
+        "text": "Kriteriesett (synthesised)",
+        "description": "Identifikasjon av organ- eller vevsspesifikke FIGO-kriteriene som brukes for klassifiseringen. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

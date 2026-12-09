@@ -1,0 +1,13 @@
+{
+    "language": "[ISO_639-1::fr]",
+    "purpose": "Enregistrer des informations sommaires ou persistantes sur la situation actuelle et passée d'une personne en matière de logement ou d'hébergement.",
+    "use": "À utiliser pour enregistrer des informations sommaires ou persistantes sur la situation actuelle et passée d'une personne en matière de logement ou d'hébergement.\r\n\r\nPlusieurs instances du CLUSTER.housing_record utilisées dans le SLOT de l'enregistrement relatif au logement permettront d'agréger un historique du logement passé et présent, y compris la possibilité d'enregistrer des situations dans lesquelles les personnes vivent dans plusieurs endroits au cours de la même période, pour les résidences principales et les maisons de vacances, etc.\r\n\r\nL'élément de données \"Dernière mise à jour\" enregistre la dernière mise à jour de la synthèse du logement dans son ensemble, y compris les fiches de logement individuelles.\r\n\r\nL'élément de données \"Description\" permet d'incorporer les descriptions narratives de l'historique du logement dans les systèmes cliniques existants ou hérités dans un format archétypique.",
+    "misuse": "Ne pas utiliser pour enregistrer des détails spécifiques sur le cadre dans lequel une personne réside habituellement - utiliser CLUSTER.housing_record imbriqué dans le SLOT de l'enregistrement de logement dans cet archétype.\r\n\r\nNe pas utiliser pour enregistrer des détails spécifiques sur les personnes avec lesquelles un individu vit - utiliser CLUSTER.living_arrangement imbriqué dans le SLOT Additional details du CLUSTER.housing_record, ou des archétypes similaires cliniquement appropriés.\r\n\r\nNe pas utiliser pour enregistrer des détails spécifiques sur la structure du logement dans lequel vit un individu - utiliser CLUSTER.dwelling imbriqué dans le SLOT Additional details de CLUSTER.housing_record, ou des archétypes similaires cliniquement appropriés.\r\n\r\nNe pas utiliser pour enregistrer l'adresse physique où vit un individu - utiliser les archétypes démographiques à cette fin, ou CLUSTER.address dans le CLUSTER.housing_record, ou un archétype similaire, si l'adresse de l'individu doit être enregistrée dans le dossier médical.",
+    "keywords": [
+        "maison",
+        "logement",
+        "arrangement",
+        "maison commune",
+        "maison de retraite"
+    ]
+}

@@ -1,0 +1,78 @@
+{
+    "id1": {
+        "text": "Karnofsky Performance Status (KPS) scale",
+        "description": "En vurderingsskala for å beskrive funksjonsnivå/status hos et individ.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert tidspunkthendelse",
+        "description": "Standard, uspesifisert tidspunkt som kan defineres mer eksplisitt i et templat eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Karnofsky performance status",
+        "description": "",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Død.",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Moribund, dødsprosessen er i sterk frammarsj.",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Svært syk, hospitalisering og understøttende behandling nødvendig.",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Helt ufør, hospitalisering nødvendig, men fare for død er ikke overhengende.",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Ufør, trenger spesiell hjelp og omsorg.",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Trenger betydelig hjelp og stadig medisinsk omsorg.",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Trenger noe hjelp, men klarer stort sett å tilfredsstille egne behov.",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Klarer seg selv, ute av stand til normal aktivitet eller aktivt arbeid.",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Klarer med nød normal aktivitet. Sykdommen gir en del symptomer.",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Klarer normal aktivitet, sykdommen gir lite symptomer.",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Normal, ingen plager eller subjektive tegn på sykdom.",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "id18": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0017"
+    }
+}

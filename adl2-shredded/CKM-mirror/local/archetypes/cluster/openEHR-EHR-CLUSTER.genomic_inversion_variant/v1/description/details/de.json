@@ -1,0 +1,17 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Beschreibung der in einer Sequenz beobachteten \"Inversion variante\" menschlicher DNA.",
+    "use": "Verwenden Sie diesen Archetyp, um die Details einer Inversion Variante menschlicher DNA darzustellen, die in einer genomischen Sequenz beobachtet wurde.\r\n\r\nDieser Archetyp wurde speziell für die Verwendung im SLOT \"Structured variant\" innerhalb des Archetyps CLUSTER.genomic_variant_result entwickelt, kann jedoch auch in anderen ENTRY- oder CLUSTER-Archetypen verwendet werden, sofern dies klinisch angemessen ist.\r\n\r\nIn den Beispielen in diesem Archetyp sollen Nukleotide in Kleinbuchstaben nur die veränderten Positionen der DNA-Sequenz hervorheben.\r\n\r\nAlle Definitionen und Beispiele in diesem Archetyp folgen den HGVS-Standard.",
+    "misuse": "Nicht zur Darstellung von Informationen über Varianten nicht-menschlicher DNA oder jeglicher Art von RNA oder Protein verwenden.\r\n\r\nNicht zur Darstellung einer Inversion mit einem Nukleotid verwenden. Verwenden Sie zu diesem Zweck den Archetyp CLUSTER.genomic_substitution_variant.\r\n",
+    "keywords": [
+        "Inversion",
+        "Variation",
+        "genetisch",
+        "genomisch",
+        "Variante",
+        "DNA",
+        "Chromosom",
+        "Mutation",
+        "Nukleotid"
+    ]
+}

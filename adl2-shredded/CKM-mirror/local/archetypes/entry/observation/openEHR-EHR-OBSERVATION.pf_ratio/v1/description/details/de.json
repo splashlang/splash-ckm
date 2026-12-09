@@ -1,0 +1,17 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Repräsentation des Verhältnisses zwischen dem Sauerstoffpartialdruck im Blut (PaO2) und dem Sauerstoffanteil in der eingeatmeten Luft (FiO2).",
+    "use": "Zur Repräsentation des Verhältnisses zwischen dem Sauerstoffpartialdruck im Blut (PaO2) und dem Sauerstoffanteil in der eingeatmeten Luft (FiO2).\r\n\r\nDer Wert von PaO2 wird in der Regel an einer anderen Stelle in der Patientenakte als Teil eines arteriellen Blutgas-Testergebnisses protokolliert (OBSERVATION.laboratory_test_result).\r\n\r\nDer Wert von FiO2 wird in der Regel an anderer Stelle in der Patientenakte unter Verwendung des Datenelements \"FiO2\" (at0052) im CLUSTER.inspired_oxygen dargestellt.\r\n\r\nDieses Verhältnis kann in anderen Scores verwendet werden, z. B. im SOFA-Score (OBSERVATION.sofa_score), im SMART-COP-Risiko-Score, im ARDS-Schweregrad-Score und im Simplified Acute Physiology Score (SAPS) II.",
+    "keywords": [
+        "Carrico",
+        "Horovitz",
+        "Index",
+        "Ratio",
+        "PF",
+        "Oxygenierungsindex",
+        "Quotient",
+        "Horovitz-Quotient",
+        "PaO2",
+        "FiO2"
+    ]
+}

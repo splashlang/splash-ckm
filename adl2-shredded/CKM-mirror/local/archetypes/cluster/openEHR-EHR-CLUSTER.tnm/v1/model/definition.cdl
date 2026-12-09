@@ -1,0 +1,112 @@
+	CLUSTER[id1] matches {
+		items cardinality matches {1..*; unordered} matches {
+			ELEMENT[id2] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9004] 
+				}
+			}
+			ELEMENT[id3] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9005] 
+				}
+			}
+			ELEMENT[id4] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9006] 
+				}
+			}
+			ELEMENT[id5] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9007] 
+				}
+			}
+			ELEMENT[id6] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9008] 
+				}
+			}
+			ELEMENT[id7] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9009] 
+				}
+			}
+			ELEMENT[id8] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9010] matches {
+						defining_code matches {[ac9000]}
+					}
+				}
+			}
+			ELEMENT[id13] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9011] matches {
+						defining_code matches {[ac9001]}
+					}
+				}
+			}
+			ELEMENT[id17] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9012] matches {
+						defining_code matches {[ac9002]}
+					}
+				}
+			}
+			ELEMENT[id22] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9013] matches {
+						defining_code matches {[ac9003]}
+					}
+				}
+			}
+			ELEMENT[id26] occurrences matches {0..1} matches {
+				value matches {
+					DV_COUNT[id9014] 
+					DV_BOOLEAN[id9015] 
+				}
+			}
+			ELEMENT[id27] occurrences matches {0..1} matches {
+				value matches {
+					DV_BOOLEAN[id9016] matches {
+						value matches {true}
+					}
+				}
+			}
+			ELEMENT[id28] occurrences matches {0..1} matches {
+				value matches {
+					DV_BOOLEAN[id9017] matches {
+						value matches {true}
+					}
+				}
+			}
+			ELEMENT[id29] occurrences matches {0..1} matches {
+				value matches {
+					DV_BOOLEAN[id9018] matches {
+						value matches {true}
+					}
+				}
+			}
+			ELEMENT[id30] occurrences matches {0..1} matches {
+				value matches {
+					DV_BOOLEAN[id9019] matches {
+						value matches {true}
+					}
+				}
+			}
+			ELEMENT[id31] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9020] 
+				}
+			}
+			ELEMENT[id32] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9021] 
+				}
+			}
+			ELEMENT[id33] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9022] 
+				}
+			}
+		}
+	}
+

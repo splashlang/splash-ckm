@@ -1,0 +1,142 @@
+{
+    "id1": {
+        "text": "Laboratorium analyt uitslag",
+        "description": "Het resultaat van een laboratorium test voor een bepaling van een enkele bepaling.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Uitslag van een analyt",
+        "description": "De waarde van een analyt uitslag.",
+        "comment": "Bijvoorbeeld: '7.3 mmol/l', 'Verhoogd'. Om het daadwerkelijke analyt result weer te geven dient het 'Any' data type gespecificeerd te worden tot een toepasselijk data type in een specialisatie, een template of terwijl de applicatie loopt.",
+        "hl7v2_mapping": "OBX.2, OBX.5, OBX.6, OBX.7, OBX.8",
+        "fhir_mapping": "Observation.value[x]",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Opmerking",
+        "description": "Extra beschrijving van de analyt uitslag, die niet past binnen andere velden.",
+        "hl7v2_mapping": "NTE.3",
+        "fhir_mapping": "Observation.note",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Referentiebereik aanwijzing",
+        "description": "Extra advies over de toepasselijkheid van het referentiebereik van deze uitslag; mag ook een textuele of gecodeerd textuele aanwijzing bevatten of het resultaat binnen het normale bereik valt.",
+        "comment": "Bijvoorbeeld: 'binnen het normale bereik voor leeftijd en geslacht'",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Uitslag status",
+        "description": "De status van de waarde van de analyt uitslag.",
+        "comment": "*The values have been specifically chosen to match those in the HL7 FHIR Diagnostic report, historically derived from HL7v2 practice. Other local codes/terms can be used via the Text 'choice'.\r\n\r\nThis element is multiple occurrence to cater for the use cases where there are more than one type of status need to be implemented by using two or more instances of this data element. (en)",
+        "hl7v2_mapping": "OBX.11",
+        "fhir_mapping": "Observation.status",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Tijd van de status van de uitslag",
+        "description": "De datum en tijd van de 'Status van de uitslag' van de analyt uitslag.",
+        "hl7v2_mapping": "OBX.19",
+        "fhir_mapping": "Observation.issued",
+        "adl14_code": "at0006"
+    },
+    "id15": {
+        "text": "Analyte uitslag details",
+        "description": "Verdere details over een individuele uitslag.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Vastgelegd",
+        "description": "Het bestaan van de test is vastgelegd in het Laboratorium informatie systeem, maar er is nog niets beschikbaar.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Gedeeltelijk",
+        "description": "Dit is een gedeeltelijke (bijvoorbeeld initiële, tussentijdse of voorlopige) Test Uitslag: data in de Test Uitslag kan incompleet of ongevalideerd zijn.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Voorlopig",
+        "description": "Gevalideerde uitslagen zijn beschikbaar, maar niet alle uitslagen zijn definitief. Dit is een subcategorie van 'Gedeeltelijk'.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Definitief",
+        "description": "De Test uitslag is compleet en geverifieerd door een bevoegd persoon.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Gewijzigd",
+        "description": "*The result has been modified subsequent to being Final, and is complete and verified by an authorised person. This is a sub-category of 'Amended'. (en)",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Aangepast",
+        "description": "*The result has been modified subsequent to being Final, and is complete and verified by an authorised person, and result data has been changed. (en)",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Informatie toegevoegd",
+        "description": "Er is nieuwe informatie toegevoegd nadat het verslag eerder Definitief was. De bestaande informatie is onveranderd. Dit is een subcategorie van 'Aangepast'.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Verkeerd ingevoerd",
+        "description": "De Tets Uitslag is teruggetrokken nadat hij eerder definitief was.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Geanuleerd",
+        "description": "De uitslag is niet beschikbaar omdat de test niet gestart of niet compleet was.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Naam van het Analyt",
+        "description": "De naam van de analyt uitslag",
+        "comment": "De waarde voor dit element wordt normaal bepaald in een specialisatie, in een template of terwijl de applicatie loopt om het daadwerkelijke analyt weer te geven. Bijvoorbeeld: 'Serum natrium' of 'Haemoglobine'. Het wordt sterk aanbevolen te coderen met een externe terminologie, zoals LOINC, NPU, SNOMED CT, of een lokale lab terminologie.",
+        "hl7v2_mapping": "OBX.3",
+        "fhir_mapping": "Observation.code",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Tijd van validatie",
+        "description": "De datum en tijd waarop de analyt uitslag werd gevalideerd in het laboratorium door een gezondheidsprofessional.",
+        "comment": "In veel jurisdicties wordt aangenomen dat de 'Status van de uitslag' een medische validatie bevat, bijvoorbeeld: een 'definitieve' uitslag wordt opgevat als medisch gevalideerd, maar in de andere gebieden wordt deze status apart vastgelegd in dit data element.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Specimen",
+        "description": "Identificatie van het specimen/monster gebruikt voor de analyt uitslag",
+        "comment": "In sommige situaties, zal een enkel Laboratorium test archetype meerdere Specimen archetypes en meerdere Analyt uitslag archetypes bevatten. In deze situaties is dit 'Specimen' data element nodig om de uitslag met het juiste monster te verbinden.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Analyt uitslag volgore",
+        "description": "De bedoelde positie van deze analyt uitslag binnen de gehele volgorde van analyt uitslagen.",
+        "comment": "Bijvoorbeeld: '1', '2' of '3'. Waar meerdere analyt uitslagen worden gerapporteerd, maakt de 'Analyt uitslag volgorde' de volgorde waarin de uitslagen worden gerapporteerd expliciet.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Test methode",
+        "description": "Omschrijving van de methode die gebruikt is als onderzoek voor specifiek dit analyt.",
+        "comment": "Als de test methode van toepassing is op het hele test panel, can de test methode vastgelegd worden middels het 'Test methode' data element in",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "*Analysis performed time (en)",
+        "description": "*The date and time when the analyte result was performed in the laboratory by a healthcare practitioner. (en)",
+        "comment": "*Represents the actual analysis timestamp, independent of when the result is recorded or reported. (en)",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "*Accredited (en)",
+        "description": "*Indicates whether the analytical method used for this analyte is accredited. (en)",
+        "comment": "*Supports quality assurance and regulatory compliance by specifying whether the laboratory analysis was performed under an accredited method. (en)",
+        "adl14_code": "at0032"
+    },
+    "ac9000": {
+        "text": "Uitslag status (synthesised)",
+        "description": "De status van de waarde van de analyt uitslag. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

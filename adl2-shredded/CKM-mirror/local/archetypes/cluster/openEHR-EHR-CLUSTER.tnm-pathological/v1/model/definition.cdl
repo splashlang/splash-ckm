@@ -1,0 +1,40 @@
+	CLUSTER[id1.1] matches {
+		items matches {
+			ELEMENT[id4.1] 
+			ELEMENT[id5.1] 
+			ELEMENT[id6.1] 
+			ELEMENT[id26.1] 
+			ELEMENT[id31.1] 
+			ELEMENT[id32.1] 
+			after [id33]
+			ELEMENT[id0.1] occurrences matches {0..1} matches {
+				value matches {
+					DV_BOOLEAN[id0.9001] matches {
+						value matches {true}
+					}
+				}
+			}
+			ELEMENT[id0.2] occurrences matches {0..1} matches {
+				value matches {
+					DV_BOOLEAN[id0.9002] matches {
+						value matches {true}
+					}
+				}
+			}
+			ELEMENT[id0.3] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id0.9003] matches {
+						defining_code matches {[ac0.9000]}
+					}
+				}
+			}
+			ELEMENT[id0.8] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id0.9004] matches {
+						defining_code matches {[ac0.9000]}
+					}
+				}
+			}
+		}
+	}
+

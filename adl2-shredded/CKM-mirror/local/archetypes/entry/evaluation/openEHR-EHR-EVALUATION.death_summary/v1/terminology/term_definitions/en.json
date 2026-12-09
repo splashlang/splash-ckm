@@ -1,0 +1,161 @@
+{
+    "id1": {
+        "text": "Death summary",
+        "description": "Summary information about the circumstances and context of the death of an individual, excluding the cause(s) of death.",
+        "adl14_code": "at0000"
+    },
+    "id11": {
+        "text": "Manner of death",
+        "description": "Context or setting of the death.",
+        "comment": "For example: 'Disease'; 'Accident'; 'Assault'; 'Poisoning'; 'Homicide'; 'Suicide'; and 'Indeterminate'.\r\nIt is recommended that 'Manner of death' be coded with an external terminology.",
+        "adl14_code": "at0010"
+    },
+    "id22": {
+        "text": "Place category",
+        "description": "The category of the place where the individual died.",
+        "comment": "This data element has multiple occurrences to allow more than one level of category, including subcategories about the place of death. It is recommended that 'Place category' be coded with an external terminology. For example: hospital or home; or, within the context of a hospital: 'delivery suite'; 'ward'; or 'operating theatre'.",
+        "adl14_code": "at0021"
+    },
+    "id43": {
+        "text": "Additional details",
+        "description": "Additional structured details related to the death.",
+        "adl14_code": "at0042"
+    },
+    "id45": {
+        "text": "Gestation at death",
+        "description": "Number of completed weeks of gestation of the foetus at the time of foetal death.",
+        "adl14_code": "at0044"
+    },
+    "id55": {
+        "text": "Age at death",
+        "description": "The age of the individual at the time of death.",
+        "comment": "If the age is ≤28 days, the death may be categorised as a neonatal death.",
+        "adl14_code": "at0054"
+    },
+    "id93": {
+        "text": "Date/time of death",
+        "description": "The known, or assumed, date and time of death.",
+        "comment": "Partial dates and an absence of time of death are allowed, if necessary. For example: based on findings pertaining to examination of the body and the pathologist's reconstruction of time of death based on post-mortem changes, temperature, etc. May also be known as DOD (date of death). If more than one 'Date of death alternatives' have been proposed, this data element could be renamed in a template as the 'Confirmed/Agreed date of death'.",
+        "adl14_code": "at0092"
+    },
+    "id94": {
+        "text": "Manner description",
+        "description": "Narrative description about the context or setting of the death.",
+        "adl14_code": "at0093"
+    },
+    "id101": {
+        "text": "Structured place of death",
+        "description": "Structured detail about the place where the individual died.",
+        "comment": "For example: details about a facility or institution; or a landmark or a road intersection.",
+        "adl14_code": "at0100"
+    },
+    "id102": {
+        "text": "Last updated",
+        "description": "The date when the death summary was last updated.",
+        "adl14_code": "at0101"
+    },
+    "id103": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0102"
+    },
+    "id104": {
+        "text": "Information source(s)",
+        "description": "Narrative description about source(s) of information.",
+        "comment": "For example: capturing information about one or more sources for this information, including their contribution. This may be useful if there is potentially conflicting sources of information and to enable consideration of their credibility/reliability.",
+        "adl14_code": "at0103"
+    },
+    "id105": {
+        "text": "Date of death alternatives",
+        "description": "Additional details about possible alternative dates of death.",
+        "comment": "For example: In situations where there is no authoritative single source of death, there may be potentially conflicting dates & times of death from different sources.",
+        "adl14_code": "at0104"
+    },
+    "id106": {
+        "text": "Comment",
+        "description": "Additional narrative about the death, not captured in other fields.",
+        "comment": "For example: Recording the degree of certainty for place of death.",
+        "adl14_code": "at0105"
+    },
+    "id107": {
+        "text": "Days post partum",
+        "description": "The number of days after birth to the death of a mother.",
+        "comment": "While the post partum period is usually regarded as 42 days, the late post natal period used in reporting lasts until 1 year after birth.",
+        "adl14_code": "at0106"
+    },
+    "id110": {
+        "text": "Place of death",
+        "description": "The simple name, address or landmark of the place where the individual died.",
+        "comment": "For example: 'City Hospital'; 'Mother's house'; or 'Mt Vesuvius crater'; or 'Corner of Smith & Brown Streets'. This data element has multiple occurrences to allow more than one level of detail about the place of death, such as recording both 'City Hospital' and 'Ward 6 North'.",
+        "adl14_code": "at0109"
+    },
+    "id111": {
+        "text": "Pregnancy context",
+        "description": "Timing of a woman's death categorised as a phase of the active pregnancy.",
+        "adl14_code": "at0110"
+    },
+    "at112": {
+        "text": "Antenatal",
+        "description": "The woman died while pregnant and before labour commenced.",
+        "adl14_code": "at0112"
+    },
+    "at113": {
+        "text": "During labour/delivery",
+        "description": "The woman died during labour or delivery.",
+        "adl14_code": "at0113"
+    },
+    "at114": {
+        "text": "Postnatal",
+        "description": "The woman died ≤42 days after delivery.",
+        "adl14_code": "at0114"
+    },
+    "at115": {
+        "text": "Late postnatal",
+        "description": "The woman died >42 days and ≤1 year after delivery.",
+        "adl14_code": "at0115"
+    },
+    "id117": {
+        "text": "Stillbirth context",
+        "description": "Timing of a stillborn foetus' death categorised as a phase of pregnancy.",
+        "adl14_code": "at0116"
+    },
+    "at117": {
+        "text": "Antenatal",
+        "description": "The foetus died before labour commenced.",
+        "adl14_code": "at0117"
+    },
+    "at118": {
+        "text": "During labour/delivery",
+        "description": "The foetus died during labour or delivery.",
+        "adl14_code": "at0118"
+    },
+    "id120": {
+        "text": "Place of injury",
+        "description": "The category of the place where the injury contributing to death occurred.",
+        "comment": "Use this data element to record additional details if an external cause or poisoning has been recorded using the 'Manner of death'.\r\nFor example: 'Residential institution'; ' At home'; 'Street and highway'; 'Farm' and 'Sports and athletics area'.",
+        "adl14_code": "at0119"
+    },
+    "id121": {
+        "text": "Date of injury",
+        "description": "The known, or assumed, date and time of injury.",
+        "comment": "Use this data element to record additional details if an external cause or poisoning has been recorded using the 'Manner of death'.",
+        "adl14_code": "at0120"
+    },
+    "id122": {
+        "text": "Activity at the time of injury",
+        "description": "Type of activity at the time of injury.",
+        "comment": "Use this data element to record additional details if an external cause or poisoning has been recorded using the 'Manner of death'.\r\nFor example: 'Driving a car'; 'Skiing' and 'Showering'.",
+        "adl14_code": "at0121"
+    },
+    "ac9000": {
+        "text": "Pregnancy context (synthesised)",
+        "description": "Timing of a woman's death categorised as a phase of the active pregnancy. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Stillbirth context (synthesised)",
+        "description": "Timing of a stillborn foetus' death categorised as a phase of pregnancy. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

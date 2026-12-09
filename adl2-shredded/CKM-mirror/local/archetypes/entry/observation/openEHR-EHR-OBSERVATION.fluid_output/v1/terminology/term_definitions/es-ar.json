@@ -1,0 +1,84 @@
+{
+    "id1": {
+        "text": "Egreso de fluido",
+        "description": "La medición del fluido perdido o excretados del cuerpo por cualquier mecanismo.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Cualquier evento",
+        "description": "Punto en el tiempo o intervalo de un evento que puede ser explícitamente definido en una plantilla o en tiempo de ejecución, por defecto.",
+        "adl14_code": "at0002"
+    },
+    "at18": {
+        "text": "Estimado",
+        "description": "El volumen del fluido ha sido estimado.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Medido",
+        "description": "El volumen del fluido ha sido medido directamente.",
+        "adl14_code": "at0019"
+    },
+    "id29": {
+        "text": "Dispositivo de medición",
+        "description": "El dispositivo utilizado para medir el volumen del fluido.",
+        "comment": "Por ejemplo: bolsa de orina.",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "Método",
+        "description": "El enfoque utilizado para cuantificar el volumen del fluido.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Comentario",
+        "description": "Narrativa adicional acerca del egreso de fluido que no haya sido capturada en otros campos.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Dispositivo de egreso",
+        "description": "Detalles del dispositivo utilizado para recolectar el líquido.",
+        "comment": "Por ejemplo: un catéter urinario o un tubo de drenaje.",
+        "adl14_code": "at0033"
+    },
+    "id36": {
+        "text": "Volumen",
+        "description": "El volumen del fluido.",
+        "comment": "Si se trata de un material absorbente como pañales o apósitos, se los pesa como parte de la estimación de la perdida del fluido y el peso debe ser convertido a volumen para su registro.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Denominación del fluido",
+        "description": "Identificación del fluido eliminado o excretado.",
+        "comment": "Por ejemplo: orina o vómito. Se prefiere la codificación del fluido mediante una terminología si esto es posible.",
+        "adl14_code": "at0036"
+    },
+    "id39": {
+        "text": "Detalles del fluido",
+        "description": "Detalles adicionales del fluido, incluyendo el aspecto macroscópico u otros exámenes no registrados mediante datos estructurados.",
+        "comment": "Por ejemplo: el color de la orina.",
+        "adl14_code": "at0038"
+    },
+    "id41": {
+        "text": "Extensión",
+        "description": "Información adicional requerida para la captura de contenido locales o el alineamiento con otros modelos o formalismos de referencia.",
+        "comment": "Ej.: Requerimientos locales de información o metadatos adicionales para el alineamiento con FHIR, CIMI o equivalentes.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Fuente",
+        "description": "La fuente de pérdida o excreción del fluido.",
+        "comment": "Por ejemplo: tubo de drenaje; catéter urinario o nasofaringeo. En una aplicación clínica, si el mismo tipo de fluido esta siendo observado a partir de dos o mas fuentes, como en el caso de drenajes múltiples de una misma herida, la fuente será descrita como \"tubo de drenaje 1\" y \"tubo de drenaje 2\". Se codificará la fuente mediante una terminología si esto es posible.",
+        "adl14_code": "at0041"
+    },
+    "at9000": {
+        "text": "* Volume (en)",
+        "description": "* Volume (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Método (synthesised)",
+        "description": "El enfoque utilizado para cuantificar el volumen del fluido. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

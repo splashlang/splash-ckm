@@ -1,0 +1,31 @@
+{
+    "id1": {
+        "text": "Genetisk variant - insersjon",
+        "description": "En endring av den humane gensekvensen hvor det settes inn en eller flere nukleotider, og innsettingen ikke er en kopi av en sekvensens umiddelbare 5 '(-ende), sammenliknet med referansesekvensen. Engelsk: Insertion.",
+        "comment": "For eksempel: endring av 'AGTAGAGG' til 'AGTAGatAGG'.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Startposisjon",
+        "description": "Posisjonen til det første av de to flankerende nukleotidene.",
+        "comment": "For eksempel: for en variant hvor referansesekvensen 'AGTAGAGG' er endret til 'AGTAGatAGG', er startposisjonen 5.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Sluttposisjon",
+        "description": "Posisjonen til nukleotidet etter det siste innsatte nukleotidet.",
+        "comment": "For eksempel: for en variant hvor referansesekvensen 'AGTAGAGG' er endret til 'AGTAGatAGG', er sluttposisjonen 6.",
+        "adl14_code": "at0003"
+    },
+    "id7": {
+        "text": "Innsatt sekvens",
+        "description": "Nukleotidet eller sekvensen som er innsatt.",
+        "comment": "For eksempel: for en variant hvor referansesekvensen 'AGTAGAGG' er endret til 'AGTAGatAGG' er den insatte sekvensen 'AT'.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Referansesekvensen",
+        "description": "Sekvensfilen som har blitt brukt som en referanse for å beskrive varianten.",
+        "adl14_code": "at0007"
+    }
+}

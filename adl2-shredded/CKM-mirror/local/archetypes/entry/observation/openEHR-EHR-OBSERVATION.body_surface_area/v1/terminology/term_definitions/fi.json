@@ -1,0 +1,112 @@
+{
+    "id1": {
+        "text": "Kehon pinta-ala",
+        "description": "Mitattu tai laskettu ihmiskehon pinta-ala.",
+        "comment": "May also be referred to as BSA.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Mikä tahansa tapahtuma",
+        "description": "Oletusarvoinen, määrittämättömänä ajanhetkenä tai ajanjaksolla ilmenevä tapahtuma, joka voi olla määritetty tarkasti jossakin mallissa tai suorituksen aikana.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Kehon pinta-ala",
+        "description": "Mitattu tai laskettu ihmiskehon pinta-ala.",
+        "comment": "For example: '1.81 m2'",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Kaava",
+        "description": "Kehon pinta-alan laskennassa käytettävä kaava.",
+        "comment": "For example: Mosteller, DuBois and DuBois, Haycock and Boyd.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Laajennus",
+        "description": "Lisätiedot, joita tarvitaan paikallisen sisällön kirjaamiseksi tai yhtenäistämiseksi muiden viitemallien tai formalismien kanssa.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Laite",
+        "description": "Laite, jolla kehon pinta-ala mitataan tai arvioidaan.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Menetelmä",
+        "description": "Menetelmä, jolla kehon pinta-ala kirjattiin kliiniseen järjestelmään.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Järjestelmään kirjaaminen",
+        "description": "Kliininen järjestelmä kirjasi pinta-alan automaattisesti ilman kliinikon käsin tekemiä toimia.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Käsinkirjaus",
+        "description": "Kliinikko kirjasi pinta-alan käsin.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Dubois ja Dubois",
+        "description": "Kehon pinta-ala lasketaan Dubois’n ja Dubois’n kaavalla.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Mosteller",
+        "description": "Kehon pinta-ala lasketaan Mostellerin kaavalla.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Haycock",
+        "description": "Kehon pinta-ala lasketaan Haycockin kaavalla.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Gehan ja George",
+        "description": "Kehon pinta-ala lasketaan Gehanin ja Georgen kaavalla.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Boyd",
+        "description": "Kehon pinta-ala lasketaan Boydin kaavalla.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Fujimoto",
+        "description": "Kehon pinta-ala lasketaan Fujimoton kaavalla.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Takihara",
+        "description": "Kehon pinta-ala lasketaan Takiharan kaavalla.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Kommentti",
+        "description": "Mittauksen kertomusmuodossa olevat lisätiedot, joita ei voida ilmoittaa muissa kentissä.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Sekoittavat tekijät",
+        "description": "Kirjaus ongelmista tai tekijöistä, jotka saattavat vaikuttaa kehon pinta-alan mittaukseen tai laskentaan.",
+        "comment": "For example: noting limb amputation; or skin diseases.",
+        "adl14_code": "at0021"
+    },
+    "at9000": {
+        "text": "* Area (en)",
+        "description": "* Area (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Menetelmä (synthesised)",
+        "description": "Menetelmä, jolla kehon pinta-ala kirjattiin kliiniseen järjestelmään. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Kaava (synthesised)",
+        "description": "Kehon pinta-alan laskennassa käytettävä kaava. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

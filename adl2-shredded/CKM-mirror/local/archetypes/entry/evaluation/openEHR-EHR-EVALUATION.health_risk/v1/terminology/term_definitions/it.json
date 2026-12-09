@@ -1,0 +1,147 @@
+{
+    "id1": {
+        "text": "Valutazione del rischio sanitario",
+        "description": "Valutazione del potenziale e della probabilità di futuri effetti negativi per la salute, determinati da fattori di rischio identificati.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Rischio sanitario",
+        "description": "Identificazione della potenziale futura malattia, condizione o problema sanitario per il quale si sta valutando il rischio, per nome.",
+        "comment": "Si preferisce, ove possibile, la codifica di \"Rischio per la salute\" con una terminologia. Il testo libero deve essere utilizzato solo se non è disponibile una terminologia appropriata. Ad esempio: rischio di malattie cardiovascolari, con fattori di rischio di ipertensione e ipercolesterolemia.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Valutazione del rischio",
+        "description": "Valutazione del rischio per la salute.",
+        "comment": "Ci possono essere molteplici variazioni nella valutazione del rischio. Il tipo di dati Choice permette di registrare la valutazione come testo libero o come set di valori (come basso, medio o alto). Il tipo di dati proporzionali permette di registrare una percentuale, un rapporto o una frazione. Il tipo di dati quantitativi permette la registrazione di un numero decimale.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Motivazione",
+        "description": "Giustificazione di questa valutazione del rischio.",
+        "comment": "I dati che possono essere aggiunti a questo elemento di dati possono includere informazioni sui sottogruppi di popolazione ecc. rispetto ai quali viene valutata la determinazione del rischio.",
+        "adl14_code": "at0004"
+    },
+    "id12": {
+        "text": "Extension",
+        "description": "Informazioni aggiuntive necessarie per acquisire contenuti locali o per allinearsi con altri modelli/formalismi di riferimento.",
+        "comment": "Per esempio: requisiti informativi locali o metadati aggiuntivi per allinearsi con gli equivalenti FHIR o CIMI.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Collegamento alle prove",
+        "description": "Identificazione del percorso dell'archetipo o del nodo dati per l'evidenza del rischio.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Fattore di rischio",
+        "description": "Identificazione del fattore di rischio, per nome.",
+        "comment": "Per esempio: ipertensione e ipercolesterolemia, che può essere utilizzato come parte della valutazione globale per le malattie cardiovascolari; o un marcatore genetico. Codifica di \r\nFattore di rischio\" con una terminologia, ove possibile.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Descrizione",
+        "description": "Descrizione narrativa del fattore di rischio.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Commento",
+        "description": "Narrativa aggiuntiva sulla valutazione del rischio non catturata in altri campi.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Fattori di rischio",
+        "description": "Dettagliati su ogni possibile fattore di rischio.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Presenza",
+        "description": "Presenza del fattore di rischio.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Presente",
+        "description": "Il fattore di rischio è stato identificato per questo individuo.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Assente",
+        "description": "Il fattore di rischio non è stato identificato per questo individuo.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Tipo di valutazione",
+        "description": "Raccordare se la valutazione del rischio è relativa o assoluta.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Rischio relativo",
+        "description": "Rapporto di probabilità che si verifichi un evento o una condizione di salute rispetto ad una popolazione con caratteristiche simili, ad esempio la stessa età e lo stesso sesso.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Rischio assoluto",
+        "description": "Rapporto di probabilità che un evento o una condizione di salute si verifichi rispetto alla popolazione nel suo complesso.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Periodo di tempo",
+        "description": "Il periodo di tempo durante il quale il rischio previsto per la salute è rilevante.",
+        "comment": "Vale a dire: il rischio di incorrere nel \"rischio sanitario\" identificato nei prossimi <X> anni.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Ultimo aggiornamento",
+        "description": "La data dell'ultimo aggiornamento di questa valutazione del rischio per la salute.",
+        "comment": "Questo elemento di dati può essere considerato ridondante se i dati sono registrati e memorizzati utilizzando COMPOSIZIONI all'interno di un sistema clinico chiuso. Tuttavia, se queste informazioni sono estratte dal suo contesto COMPOSIZIONE originale, per esempio, per essere incluse in un altro documento o messaggio, allora il contesto temporale viene effettivamente rimosso. Questo elemento di dati \"Ultimo aggiornamento\" è stato aggiunto esplicitamente per permettere che i dati temporali critici siano conservati accanto ai dati clinici in tutte le circostanze. Si presume che il sistema clinico possa copiare la data dal COMPOSIZIONE per ridurre la necessità di duplicare l'inserimento dei dati da parte del clinico. \r\n\r\nTradotto con www.DeepL.com/Translator (versione gratuita)",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Metodo di valutazione",
+        "description": "Identificazione dell'algoritmo o della linea guida utilizzata per effettuare la valutazione del rischio.",
+        "comment": "Per esempio: Calcolatore del rischio cardiovascolare Framingham.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Indeterminato",
+        "description": "Non è possibile determinare se il fattore di rischio è presente o assente.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Dettaglio",
+        "description": "Dettaglio strutturato su altri aspetti della valutazione dei fattori di rischio.",
+        "comment": "Per esempio: Prevalenza del fattore di rischio nei membri della famiglia.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Mitigato",
+        "description": "Il fattore di rischio è stato identificato come presente, ma successivamente è stato mitigato da un trattamento o da un'indagine.",
+        "comment": "Registrare come True se il fattore di rischio è stato trattato o indagato e il rischio da questo fattore di rischio è considerato diminuito. Ad esempio: un neonato a cui viene somministrata la gentamicina in terapia intensiva neonatale è considerato a rischio di perdita permanente dell'udito. Se i test diagnostici non mostrano alcuna evidenza di perdita uditiva nel primo anno di vita, il rischio di perdita uditiva successiva è considerato molto ridotto, ma comunque possibile. Questo dato consente ai medici di affermare che il rischio è stato mitigato, ma dovrebbe essere considerato ancora possibile in futuro. In pratica, il fattore di rischio potrebbe essere mantenuto nella valutazione del rischio nel caso in cui possa avere un impatto sulla salute dell'individuo in un momento futuro, ma segnalando che il suo contributo al calcolo del rischio potrebbe non essere così grande come se non fosse stato precedentemente trattato o studiato. \r\n\r\nTradotto con www.DeepL.com/Translator (versione gratuita)",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Data identificazione rischio",
+        "description": "La data/ora in cui è stato individuato il fattore di rischio.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Commento",
+        "description": "Narrativa aggiuntiva sul fattore di rischio non catturato in altri campi.",
+        "adl14_code": "at0030"
+    },
+    "ac9000": {
+        "text": "Presenza (synthesised)",
+        "description": "Presenza del fattore di rischio. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Qualified real (en)",
+        "description": "* Qualified real (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Tipo di valutazione (synthesised)",
+        "description": "Raccordare se la valutazione del rischio è relativa o assoluta. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

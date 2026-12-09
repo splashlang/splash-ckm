@@ -1,0 +1,30 @@
+{
+    "id1": {
+        "text": "Fehlen von Informationen",
+        "description": "Aussage darüber, dass bestimmte Gesundheitsinformationen zum Zeitpukt der Erfassung nicht in der Krankenakte oder einem Schriftstück erfasst werden können, da keine Kenntnisse darüber vorhanden sind.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Aussage über Abwesenheit",
+        "description": "Positive Aussage, dass keine Informationen verfügbar sind.",
+        "comment": "Zum Beispiel: \"Es liegen keine Informationen über Nebenwirkungen vor\"; \"Es liegen keine Informationen über Probleme oder Diagnosen vor\"; \"Es liegen keine Informationen über vorangegangene Verfahren vor\"; oder \"Es liegen keine Informationen über verwendete Medikamente vor\".",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Letzte Aktualisierung",
+        "description": "Das Datum, an dem das Fehlen der Information das letzte Mal aktualisiert wurde.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Grund für die Abwesenheit",
+        "description": "Beschreibung des Grundes, warum keine Informationen vorhanden sind.",
+        "comment": "Zum Beispiel: Der Patient ist bewusstlos oder weigert sich Informationen preiszugeben. Die Codierung mit einer Terminologie wird empfohlen, wenn möglich.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Kommentar: Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen oder CIMI-Modelle.",
+        "adl14_code": "at0006"
+    }
+}

@@ -1,0 +1,1238 @@
+{
+    "id1": {
+        "text": "*Visual acuity test (en)",
+        "description": "*A test to quantify an individual's visual acuity as a measure of the ability to detect, resolve or recognize visual details.  (en)",
+        "adl14_code": "at0000"
+    },
+    "id8": {
+        "text": "*Eye examined (en)",
+        "description": "*The eye which is being examined, or both eyes in case of a binocular test. (en)",
+        "comment": "*'Both eyes' may only be used for test of binocular visual acuity. (en)",
+        "adl14_code": "at0007"
+    },
+    "at12": {
+        "text": "*Left eye(en)",
+        "description": "*The left eye was examined. (en)",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "*Right eye(en)",
+        "description": "*The right eye was examined. (en)",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "*Both eyes (en)",
+        "description": "*Both eyes were examined simultaneously. (en)",
+        "adl14_code": "at0014"
+    },
+    "id22": {
+        "text": "*Optotype (en)",
+        "description": "*The type of symbol used to assess visual acuity. (en)",
+        "comment": "*Coding with a terminology is recommended. Free text entry should only be permitted if no appropriate coded value is available. (en)",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "*Chart or Stimulus type (en)",
+        "description": "*The type of chart or card used to measure visual acuity. (en)",
+        "comment": "*Coding with a terminology is recommended. Free text entry should only be permitted if no appropriate coded value is available. (en)",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "*Chart or stimulus device details (en)",
+        "description": "*Details of the devices used provide a stimulus to be resolved by the eye being tested, such as a chart, projector or digital display. (en)",
+        "adl14_code": "at0025"
+    },
+    "id41": {
+        "text": "*Comment(en)",
+        "description": "*Additional narrative about the measurement, not captured in other fields. (en)",
+        "adl14_code": "at0040"
+    },
+    "id82": {
+        "text": "*Testing distance category (en)",
+        "description": "*A categorisation of the testing distance. (en)",
+        "comment": "*Boundary definitions may vary, therefore population of the  'Testing distance' element is encouraged, especially for intermediate or near distances. (en)",
+        "adl14_code": "at0081"
+    },
+    "at82": {
+        "text": "*logMAR chart (en)",
+        "description": "*A logMAR chart was used. (en)",
+        "adl14_code": "at0082"
+    },
+    "at83": {
+        "text": "*Snellen chart(en)",
+        "description": "*A Snellen chart was used. (en)",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "*ETDRS chart (en)",
+        "description": "*An ETDRS chart was used. (en)",
+        "adl14_code": "at0084"
+    },
+    "at106": {
+        "text": "*Letters (en)",
+        "description": "*Letter optotypes were used (en)",
+        "adl14_code": "at0106"
+    },
+    "at107": {
+        "text": "*Orientation-Type Optotypes (en)",
+        "description": "*Orientation-Type optotypes were used (en)",
+        "adl14_code": "at0107"
+    },
+    "at108": {
+        "text": "*Pictograms (en)",
+        "description": "*Pictogram optotypes were used. (en)",
+        "adl14_code": "at0108"
+    },
+    "id113": {
+        "text": "*Confounding factors (en)",
+        "description": "*Description of any incidental factors related to the state of the subject which may affect clinical interpretation of the measurement. (en)",
+        "comment": "*Examples: 'Patient was confused', \"Lid held open by hand\" \"Eccentric Fixation\". (en)",
+        "adl14_code": "at0112"
+    },
+    "id135": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0134"
+    },
+    "id142": {
+        "text": "*Test not done(en)",
+        "description": "*Details to explicitly record that this test was not performed.(en)",
+        "adl14_code": "at0141"
+    },
+    "id144": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms.(en)",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)",
+        "adl14_code": "at0143"
+    },
+    "id152": {
+        "text": "*Best qualitative result (en)",
+        "description": "*Measures of visual acuity that are qualitative, rather than quantitative. (en)",
+        "comment": "*Not to be used for light projection testing. Use OBSERVATION.light_projection_test archetype for this purpose.\r\nHigher ordinal values represent better visual function.  (en)",
+        "adl14_code": "at0151"
+    },
+    "id194": {
+        "text": "*Derived result (en)",
+        "description": "*A grouping of calculated or estimated visual acuity result values derived by conversion from the primary recorded result. (en)",
+        "adl14_code": "at0193"
+    },
+    "at206": {
+        "text": "*Lea Symbols (en)",
+        "description": "*Lea symbol optotypes were used. (en)",
+        "adl14_code": "at0206"
+    },
+    "at207": {
+        "text": "*Kay pictures (en)",
+        "description": "*Kay picture optotypes were used. (en)",
+        "adl14_code": "at0207"
+    },
+    "at208": {
+        "text": "*Allen pictures (en)",
+        "description": "*Allen picture optotypes were used. (en)",
+        "adl14_code": "at0208"
+    },
+    "at209": {
+        "text": "*Auckland Optotypes (en)",
+        "description": "*Auckland  optotypes were used (en)",
+        "adl14_code": "at0209"
+    },
+    "at210": {
+        "text": "*Amsterdam pictures (en)",
+        "description": "*Amsterdam picture optotypes were used. (en)",
+        "adl14_code": "at0210"
+    },
+    "at211": {
+        "text": "*Landolt C (en)",
+        "description": "*Landolt C optotypes were used (en)",
+        "adl14_code": "at0211"
+    },
+    "at212": {
+        "text": "*Tumbling E (en)",
+        "description": "*Tumbling E optotypes were used (en)",
+        "adl14_code": "at0212"
+    },
+    "at213": {
+        "text": "*Numbers (en)",
+        "description": "*Number optotypes were used (en)",
+        "adl14_code": "at0213"
+    },
+    "at215": {
+        "text": "*Lea numbers (en)",
+        "description": "*Lea number optotypes were used. (en)",
+        "adl14_code": "at0215"
+    },
+    "at216": {
+        "text": "*Sloan letters (en)",
+        "description": "*Sloan letter optotypes were used. (en)",
+        "adl14_code": "at0216"
+    },
+    "at217": {
+        "text": "*Cyrillic letters (en)",
+        "description": "*Cyrillic letter optotypes were used. (en)",
+        "adl14_code": "at0217"
+    },
+    "at218": {
+        "text": "*Snellen letters (en)",
+        "description": "*Snellen letter optotypes were used. (en)",
+        "adl14_code": "at0218"
+    },
+    "at219": {
+        "text": "*HOTV letters (en)",
+        "description": "*HOTV letter optotypes were used. (en)",
+        "adl14_code": "at0219"
+    },
+    "at220": {
+        "text": "*LRVC letters (en)",
+        "description": "*LRVC letter optotypes were used. (en)",
+        "adl14_code": "at0220"
+    },
+    "at221": {
+        "text": "*British letters (2003) (en)",
+        "description": "*British letter (2003) optotypes were used. (en)",
+        "adl14_code": "at0221"
+    },
+    "at222": {
+        "text": "*European-wide letters (en)",
+        "description": "*European-wide letter optotypes were used. (en)",
+        "adl14_code": "at0222"
+    },
+    "at223": {
+        "text": "*Near (en)",
+        "description": "*The test was performed at near distance. (en)",
+        "adl14_code": "at0223"
+    },
+    "at224": {
+        "text": "*Intermediate (en)",
+        "description": "*The test was performed at intermediate distance. (en)",
+        "adl14_code": "at0224"
+    },
+    "at225": {
+        "text": "*Far (en)",
+        "description": "*The test was performed at far distance. (en)",
+        "adl14_code": "at0225"
+    },
+    "id227": {
+        "text": "*Stimulus method (en)",
+        "description": "*Information on the way the visual stimulus is displayed. (en)",
+        "comment": "*Allows for the capture of basic information where additional detail about the type or device name of the stimulus are unknown. (en)",
+        "adl14_code": "at0226"
+    },
+    "at227": {
+        "text": "*Electronic chart display (en)",
+        "description": "*An electronic display. (en)",
+        "adl14_code": "at0227"
+    },
+    "at231": {
+        "text": "*Printed chart or card (en)",
+        "description": "*A printed chart or card. (en)",
+        "adl14_code": "at0231"
+    },
+    "at239": {
+        "text": "*Golovin-Sitsev table (en)",
+        "description": "*A Golovin-Sitsev table was used. (en)",
+        "adl14_code": "at0239"
+    },
+    "at240": {
+        "text": "*Monoyer chart (en)",
+        "description": "*A Monoyer chart was used. (en)",
+        "adl14_code": "at0240"
+    },
+    "at242": {
+        "text": "*Keeler acuity cards (en)",
+        "description": "*Keeler acuity cards were used, a type of  grating-based preferential looking test. (en)",
+        "adl14_code": "at0242"
+    },
+    "id245": {
+        "text": "*Background luminance (en)",
+        "description": "*Background luminance of the visual stimulus, such as the white background on a chart. (en)",
+        "comment": "*Candela per square meter is equivalent the non-SI unit 'nit'. (en)",
+        "adl14_code": "at0244"
+    },
+    "id246": {
+        "text": "*Weber contrast (en)",
+        "description": "",
+        "adl14_code": "at0245"
+    },
+    "id249": {
+        "text": "*Michelson contrast (en)",
+        "description": "",
+        "adl14_code": "at0248"
+    },
+    "id257": {
+        "text": "*Ambient illuminance (en)",
+        "description": "*The ambient illuminance in the room where the visual acuity testing is taking place. (en)",
+        "adl14_code": "at0256"
+    },
+    "id263": {
+        "text": "*Visual aid per eye (en)",
+        "description": "*A cluster describing what type of visual aid was used during the test, and which eye it was positioned in front of. \r\n (en)",
+        "comment": "*Where multiple devices are positioned in front of the same eye, this cluster is expected to be used once for each. (en)",
+        "adl14_code": "at0262"
+    },
+    "id295": {
+        "text": "*Decimal notation result (en)",
+        "description": "*The visual acuity measured and expressed as a decimal notation. (en)",
+        "adl14_code": "at0294"
+    },
+    "id296": {
+        "text": "*Metre ratio result (en)",
+        "description": "*The visual acuity measured and expressed as a metre Snellen ratio or M-Scale ratio. (en)",
+        "comment": "*For Snellen ratio notation, the numerator is typically a reference distance of six meters, regardless of the real testing distance. \r\nFor M-Scale notation, the numerator should be equal to to the real testing distance. \r\nTo avoid ambiguity, populate the 'Testing distance' element, especially if the M-Scale notation is used.\r\n (en)",
+        "adl14_code": "at0295"
+    },
+    "id297": {
+        "text": "*Feet ratio result (en)",
+        "description": "*The visual acuity measured and expressed as a feet Snellen ratio. (en)",
+        "comment": "*A reference distance of 20 feet is often used as the default numerator.\r\nUsethe 'Testing distance' element to avoid ambiguity. \r\n  (en)",
+        "adl14_code": "at0296"
+    },
+    "id298": {
+        "text": "*logMAR result (en)",
+        "description": "*The visual acuity measured and expressed as the base-10 logarithm of the minimum angle of resolution (MAR). (en)",
+        "comment": "*Sometimes referred to as 'logRAD' in reading acuity tests.  (en)",
+        "adl14_code": "at0297"
+    },
+    "id300": {
+        "text": "*N point font size notation result (en)",
+        "description": "*The N point font size of the smallest recognized line or text. (en)",
+        "comment": "*Strictly not a unit of visual acuity but a measure of stimulus size. (en)",
+        "adl14_code": "at0299"
+    },
+    "id303": {
+        "text": "*Jaeger font size notation result (en)",
+        "description": "*The Jaeger font size of the smallest recognized line of text. (en)",
+        "comment": "*Strictly not a unit of visual acuity but a measure of stimulus size. (en)",
+        "adl14_code": "at0302"
+    },
+    "id320": {
+        "text": "*Derived decimal notation result (en)",
+        "description": "*Visual acuity in decimal notation, derived from the primary recording. (en)",
+        "adl14_code": "at0319"
+    },
+    "id321": {
+        "text": "*Derived meter ratio result (en)",
+        "description": "*Visual acuity in metre ratio (Snellen or M-Score) notation, derived from the primary recording. (en)",
+        "adl14_code": "at0320"
+    },
+    "id322": {
+        "text": "*Derived feet ratio result (en)",
+        "description": "*Visual acuity in feet (Snellen) ratio notation, derived from the primary recording. (en)",
+        "adl14_code": "at0321"
+    },
+    "id323": {
+        "text": "*Derived logMAR result (en)",
+        "description": "*Visual acuity in logMAR notation, derived from the primary recording. (en)",
+        "adl14_code": "at0322"
+    },
+    "id334": {
+        "text": "*Interpretation (en)",
+        "description": "*Interpretation of the results. (en)",
+        "comment": "*Not to be used for information about how the test was performed or patient circumstances affecting result. (en)",
+        "adl14_code": "at0333"
+    },
+    "id356": {
+        "text": "*5-Score notation result (en)",
+        "description": "*The visual acuity measured and expressed using the logarithmic 5-score notation, widely used in China. (en)",
+        "comment": "*Defined as 5 minus the LogMAR result, part of the Chinese national standard GB11533-1989. (en)",
+        "adl14_code": "at0355"
+    },
+    "id357": {
+        "text": "*ETDRS letter score (en)",
+        "description": "*The visual acuity measured and expressed as the ETDRS letter score. (en)",
+        "comment": "*Caution: The ETDRS score is inclusive of the 30 letters that may be presented at 1m distance, which are added to the results of testing at 4m distance. \r\nSee ETDRS report number 7 in References. \r\nA letter score of 85 is equivalent to 20/20, 1.0 decimal, 0.0 logMAR. \r\n (en)",
+        "adl14_code": "at0356"
+    },
+    "id358": {
+        "text": "*Derived ETDRS letter score result (en)",
+        "description": "*Visual acuity as ETDRS notation, derived from the primary recording. (en)",
+        "comment": "*Caution: The ETDRS score is inclusive of the 30 letters that may be presented at 1m distance, which are added to the results of testing at 4m distance. \r\nSee ETDRS report number 7 in References. \r\nA letter score of 85 is equivalent to 20/20, 1.0 decimal, 0.0 logMAR.  (en)",
+        "adl14_code": "at0357"
+    },
+    "id371": {
+        "text": "*Comparative label (en)",
+        "description": "*Classification of the test and its result as 'best corrected', 'best recorded' visual acuity, or similar statements. (en)",
+        "comment": "*These classifiers do not contain information on the actual correction used.\r\nIt is encouraged to record the specific aids used within 'Visual aid per eye' clusters.\r\n (en)",
+        "adl14_code": "at0370"
+    },
+    "at371": {
+        "text": "*BCVA (en)",
+        "description": "*This result is classified as a Best Corrected Visual Acuity. (en)",
+        "adl14_code": "at0371"
+    },
+    "at372": {
+        "text": "*BRVA (en)",
+        "description": "*This result is classified as a Best Recorded Visual Acuity. (en)",
+        "adl14_code": "at0372"
+    },
+    "id374": {
+        "text": "*Visual aid type (en)",
+        "description": "*Information specifying the type of device, or lack of a device positioned in front of one of the eyes. (en)",
+        "comment": "*Avoid using the generic value \"Corrected\" where the device or provenance of corrective values are known. \r\n\r\nCoding with a terminology is recommended. Free text entry should only be permitted if no appropriate coded value is available.\r\n (en)",
+        "adl14_code": "at0373"
+    },
+    "at374": {
+        "text": "*Autorefraction-based correction (en)",
+        "description": "*A correction with powers based on an autorefraction test. (en)",
+        "adl14_code": "at0374"
+    },
+    "at375": {
+        "text": "*Subjective refraction-based correction (en)",
+        "description": "*A correction with powers based on a subjective refraction. (en)",
+        "adl14_code": "at0375"
+    },
+    "at376": {
+        "text": "*Glasses (en)",
+        "description": "*Eyeglasses. (en)",
+        "adl14_code": "at0376"
+    },
+    "at377": {
+        "text": "*Rigid contact lens (en)",
+        "description": "*A contact lens with a rigid optical center, including hybrid lenses. (en)",
+        "adl14_code": "at0377"
+    },
+    "at378": {
+        "text": "*Soft contact lens (en)",
+        "description": "*A soft contact lens with a soft optical center. (en)",
+        "adl14_code": "at0378"
+    },
+    "at381": {
+        "text": "*Retinoscopy based correction (en)",
+        "description": "*A correction with powers based on a retinoscopy test. (en)",
+        "adl14_code": "at0381"
+    },
+    "at382": {
+        "text": "*Corrected (en)",
+        "description": "*Lenses without a known provenance or source of the powers. (en)",
+        "adl14_code": "at0382"
+    },
+    "at383": {
+        "text": "Fogging lens",
+        "description": "*A lens used to intentionally blur the vision in that eye while the other eye ist tested. (en)",
+        "adl14_code": "at0383"
+    },
+    "at384": {
+        "text": "*Pinhole occluder (en)",
+        "description": "*A device with one or multiple small holes that acting apertures. (en)",
+        "adl14_code": "at0384"
+    },
+    "at385": {
+        "text": "*Subjective overrefraction-based correction (en)",
+        "description": "*A correction with values based on subjective overrefraction was used. (en)",
+        "adl14_code": "at0385"
+    },
+    "at386": {
+        "text": "*Unaided (en)",
+        "description": "*There is explicitly nothing in front of the eye during the visual acuity testing, also referred to as \"uncorrected\". (en)",
+        "adl14_code": "at0386"
+    },
+    "id396": {
+        "text": "*Ancillary lighting details (en)",
+        "description": "*Details on the use of ancillary lighting sources, including brightness acuity testing and glare lights. (en)",
+        "adl14_code": "at0395"
+    },
+    "at404": {
+        "text": "*Projected chart (en)",
+        "description": "*A chart projector. (en)",
+        "adl14_code": "at0404"
+    },
+    "id406": {
+        "text": "*Aided eye (en)",
+        "description": "*The eye in front of which the visual aid was positioned. (en)",
+        "comment": "*For monocular tests where the partner eye is fully occluded, the assumption is that the visual aid is positioned in front of the eye being tested. \r\nIn these circumstances automated population from the 'Eye examined' element is possible.\r\n (en)",
+        "adl14_code": "at0405"
+    },
+    "id411": {
+        "text": "*Missed or additional optotypes (en)",
+        "description": "*Information on single optotypes where the main score was based on a whole line of optotypes. \r\nNegative: Number incorrect optotypes in the last line that was marked as correct.\r\nPositive: The number of correct optotypes in the first line that was marked as incorrect.\r\n\"Partial\" code indicates some unspecified number of optotypes were missed in the smallest scored line. (en)",
+        "adl14_code": "at0410"
+    },
+    "at411": {
+        "text": "*partial (en)",
+        "description": "*Some symbols were not read correctly in the smallest line that was scored as being successfully read. (en)",
+        "adl14_code": "at0411"
+    },
+    "id413": {
+        "text": "*Testing distance (en)",
+        "description": "*The distance between the tested eye and the (apparent) location of the stimulus. (en)",
+        "comment": "*The stimulus may be a virtual image. (en)",
+        "adl14_code": "at0412"
+    },
+    "id416": {
+        "text": "*No improvement note (en)",
+        "description": "*A note indicating that the addition or use of another type of aid did not result in a better test result. (en)",
+        "comment": "*Used where a determination of the exact visual acuity with the additional correction (in another event) was not performed, typically because it was deemed irrelevant for lack of improvement.\r\nCoding with a terminology is recommended. Free text entry should only be permitted if no appropriate coded value is available. (en)",
+        "adl14_code": "at0415"
+    },
+    "at416": {
+        "text": "*NI with additional pinhole (en)",
+        "description": "*No improvement with an additional pinhole placed in front of the tested eye. (en)",
+        "adl14_code": "at0416"
+    },
+    "at417": {
+        "text": "*NI with subjective refraction-based correction (en)",
+        "description": "*No improvement with corrective lenses based on subjective refraction. (en)",
+        "adl14_code": "at0417"
+    },
+    "id419": {
+        "text": "Pupil state",
+        "description": "*Statement describing the condition of the individual's pupils during the test. (en)",
+        "comment": "*The physical examination of the eye will be recorded using the CLUSTER.exam-eye family of archetypes. \r\nCoding with a terminology is recommended. Free text entry should only be permitted if no appropriate coded value is available. (en)",
+        "adl14_code": "at0418"
+    },
+    "at419": {
+        "text": "Normal",
+        "description": "The pupil is in its natural physiological state without pharmacological intervention or pathological changes.",
+        "adl14_code": "at0419"
+    },
+    "at420": {
+        "text": "Medically induced mydriasis",
+        "description": "The pupil was dilated due to prior administration of mydriatic agents.",
+        "adl14_code": "at0420"
+    },
+    "at421": {
+        "text": "Medically induced miosis",
+        "description": "The pupil was constricted due to prior administration of miotic agents.",
+        "adl14_code": "at0421"
+    },
+    "at422": {
+        "text": "Pathological pupil state",
+        "description": "The pupil was in an unphysiological state due to disease, trauma, or structural abnormalities.",
+        "adl14_code": "at0422"
+    },
+    "id462": {
+        "text": "*Result (en)",
+        "description": "*A grouping of data elements to represent the primary notation of the visual acuity assessment result. (en)",
+        "comment": "*Typically, only one result should be populated.  \r\nConverted or derived values should be stored in the appropriate element in the 'Derived result' cluster. (en)",
+        "adl14_code": "at0461"
+    },
+    "id465": {
+        "text": "*Power of sphere (en)",
+        "description": "*The refractive power that is equal in all meridians. (en)",
+        "comment": "*Used as the base correction upon which cylinder and axis are applied. (en)",
+        "adl14_code": "at0464"
+    },
+    "id466": {
+        "text": "*Visual aid details (en)",
+        "description": "",
+        "adl14_code": "at0465"
+    },
+    "id467": {
+        "text": "*Power of cylinder (en)",
+        "description": "*The refractive power added to the spherical correction at the meridian 90° from the cylinder axis to compensate for astigmatism. (en)",
+        "adl14_code": "at0466"
+    },
+    "id468": {
+        "text": "*Axis of cylinder (en)",
+        "description": "*The orientation of the cylinder in degrees. (en)",
+        "comment": "*By convention, the axis of the cylinder is defined by its medirian of zero power. (en)",
+        "adl14_code": "at0467"
+    },
+    "id469": {
+        "text": "*Near addition (en)",
+        "description": "*The additional spherical lens power for near vision. (en)",
+        "adl14_code": "at0468"
+    },
+    "at471": {
+        "text": "*Physical object (en)",
+        "description": "*Physical objects other than charts or cards. (en)",
+        "adl14_code": "at0471"
+    },
+    "at472": {
+        "text": "*Berkeley rudimentary vision test (en)",
+        "description": "*Berkeley rudimentary vision test (BRVT) was used. (en)",
+        "adl14_code": "at0472"
+    },
+    "at473": {
+        "text": "*Near reading card (en)",
+        "description": "*A near reading card with segments of text was used. (en)",
+        "adl14_code": "at0473"
+    },
+    "at474": {
+        "text": "*LEA gratings acuity test (en)",
+        "description": "*LEA gratings were used, a type of a grating-based preferential looking test. (en)",
+        "adl14_code": "at0474"
+    },
+    "at475": {
+        "text": "*Teller acuity cards (en)",
+        "description": "*Teller acuity cards were used, a type of grating-based preferential looking test. (en)",
+        "adl14_code": "at0475"
+    },
+    "at476": {
+        "text": "*Cardiff acuity test (en)",
+        "description": "*The Cardiff acuity test was used, a type of vanishing optotype-based preferential looking test. (en)",
+        "adl14_code": "at0476"
+    },
+    "at483": {
+        "text": "*Allen picture test. (en)",
+        "description": "*An Allen picture test was used. (en)",
+        "adl14_code": "at0483"
+    },
+    "at484": {
+        "text": "*Sheridan-Gardner test (en)",
+        "description": "*A Sheridan-Gardner test was used. (en)",
+        "adl14_code": "at0484"
+    },
+    "at485": {
+        "text": "*Cambridge crowding cards (en)",
+        "description": "*A Cambridge crowding card test was used. (en)",
+        "adl14_code": "at0485"
+    },
+    "at486": {
+        "text": "*MNREAD chart (en)",
+        "description": "*A Minnesota Low Vision Reading (MNREAD) reading acuity chart was used. (en)",
+        "adl14_code": "at0486"
+    },
+    "at487": {
+        "text": "*Radner reading chart (en)",
+        "description": "*A Radner reading chart was used. (en)",
+        "adl14_code": "at0487"
+    },
+    "at488": {
+        "text": "*Freiburg visual acuity test (en)",
+        "description": "*A Freiburg visual acuity test (FrACT) was used. (en)",
+        "adl14_code": "at0488"
+    },
+    "at489": {
+        "text": "*Sheridan Gardiner test (en)",
+        "description": "*A Sheridan Gardiner test was used. (en)",
+        "adl14_code": "at0489"
+    },
+    "at490": {
+        "text": "*Integrated virtual chart display (en)",
+        "description": "*A chart presented as a virtual image inside a device, such as an autorefractor. (en)",
+        "adl14_code": "at0490"
+    },
+    "id492": {
+        "text": "*Cycles per centimetre result (en)",
+        "description": "*The number of cycles (line pairs) per centimetre of the finest grating pattern recognized by the individual. (en)",
+        "comment": "*Strictly not a unit of visual acuity but a measure of stimulus size. (en)",
+        "adl14_code": "at0491"
+    },
+    "id493": {
+        "text": "*Cycles per degree result (en)",
+        "description": "*The visual acuity measured and expressed as the number of pairs of black and white lines (cycles) that subtend an angle of one degree at the tested eye. (en)",
+        "comment": "*Used in grating based tests such as Teller acuity cards.  (en)",
+        "adl14_code": "at0492"
+    },
+    "id494": {
+        "text": "*Derived cycles per degree (en)",
+        "description": "*Visual acuity as cycles per degree, derived by conversion from the primary recording. (en)",
+        "adl14_code": "at0493"
+    },
+    "at494": {
+        "text": "*NI with autorefraction-based correction (en)",
+        "description": "*No improvement withf corrective lenses based on an autorefraction test. (en)",
+        "adl14_code": "at0494"
+    },
+    "at495": {
+        "text": "*NI with glasses (en)",
+        "description": "*No improvement with eyeglasses. (en)",
+        "adl14_code": "at0495"
+    },
+    "at496": {
+        "text": "*NI with soft contact lens (en)",
+        "description": "*No improvement with a soft contact lens. (en)",
+        "adl14_code": "at0496"
+    },
+    "at497": {
+        "text": "*NI with retinoscopy-based correction (en)",
+        "description": "*No improvement with corrective lenses based on retinoscopy. (en)",
+        "adl14_code": "at0497"
+    },
+    "at498": {
+        "text": "*NI with rigid contact lens (en)",
+        "description": "*No improvement with a hard contact lens (en)",
+        "adl14_code": "at0498"
+    },
+    "at499": {
+        "text": "*Sonksen Silver test (en)",
+        "description": "*A Sonksen Silver test was used. (en)",
+        "adl14_code": "at0499"
+    },
+    "id501": {
+        "text": "*Cycloplegia during refraction (en)",
+        "description": "*Information on whether the correction used was based on a measurement of the refractive error in a cycloplegic state. (en)",
+        "adl14_code": "at0500"
+    },
+    "at501": {
+        "text": "*Cycloplegic refraction (en)",
+        "description": "*The correction used was based on a measurement of refractive error in a cycloplegic state. (en)",
+        "adl14_code": "at0501"
+    },
+    "at502": {
+        "text": "*Non-cycloplegic refraction (en)",
+        "description": "*The correction used was based on a measurement of refractive error in a non-cycloplegic state. (en)",
+        "adl14_code": "at0502"
+    },
+    "at510": {
+        "text": "*NI with further correction (en)",
+        "description": "*No improvement with an unspecified further correction. (en)",
+        "adl14_code": "at0510"
+    },
+    "id513": {
+        "text": "*Supplementary results (en)",
+        "description": "*Additional structured details on visual acuity test result not captured in other data elements. (en)",
+        "comment": "*Examples include specifying the card scored in a Cardiff acuity test, or supplementary results on reading visual acuity tests.  (en)",
+        "adl14_code": "at0512"
+    },
+    "id514": {
+        "text": "*Contrast category (en)",
+        "description": "*A statement on the contrast level of the test. (en)",
+        "comment": "*Note that the majority of visual acuity tests are performed under high contrast conditions.\r\nWhere possible, population of quantitative elements on contrast is encouraged. (en)",
+        "adl14_code": "at0513"
+    },
+    "at514": {
+        "text": "*High-contrast (en)",
+        "description": "*The test was performed with high contrast. (en)",
+        "adl14_code": "at0514"
+    },
+    "at515": {
+        "text": "*Low-contrast (en)",
+        "description": "*The test was performed with low contrast. (en)",
+        "adl14_code": "at0515"
+    },
+    "id517": {
+        "text": "*Optotype presentation details (en)",
+        "description": "*Details on how the optotypes were presented, including statements on crowding. (en)",
+        "adl14_code": "at0516"
+    },
+    "at517": {
+        "text": "*Defocus lens (en)",
+        "description": "*A lens used with the intention of adding refractive error. (en)",
+        "adl14_code": "at0517"
+    },
+    "at518": {
+        "text": "*N 1 (en)",
+        "description": "",
+        "adl14_code": "at0518"
+    },
+    "at519": {
+        "text": "*N 1.5 (en)",
+        "description": "*N font size 1.5 (en)",
+        "adl14_code": "at0519"
+    },
+    "at520": {
+        "text": "*N 2 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0520"
+    },
+    "at521": {
+        "text": "*N 2.5 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0521"
+    },
+    "at522": {
+        "text": "*N 3 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0522"
+    },
+    "at523": {
+        "text": "*N 3.5 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0523"
+    },
+    "at524": {
+        "text": "*N 4 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0524"
+    },
+    "at525": {
+        "text": "*N 4.5 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0525"
+    },
+    "at526": {
+        "text": "*N 5 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0526"
+    },
+    "at527": {
+        "text": "*N 5.5 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0527"
+    },
+    "at528": {
+        "text": "*N 6 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0528"
+    },
+    "at529": {
+        "text": "*N 6.5 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0529"
+    },
+    "at530": {
+        "text": "*N 7.5 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0530"
+    },
+    "at531": {
+        "text": "*N 8 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0531"
+    },
+    "at532": {
+        "text": "*N 9 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0532"
+    },
+    "at533": {
+        "text": "*N 10 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0533"
+    },
+    "at534": {
+        "text": "*N 11 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0534"
+    },
+    "at535": {
+        "text": "*N 12 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0535"
+    },
+    "at536": {
+        "text": "*N 13 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0536"
+    },
+    "at537": {
+        "text": "*N 14 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0537"
+    },
+    "at538": {
+        "text": "*N 15 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0538"
+    },
+    "at539": {
+        "text": "*N 16 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0539"
+    },
+    "at540": {
+        "text": "*N 18 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0540"
+    },
+    "at541": {
+        "text": "*N 20 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0541"
+    },
+    "at542": {
+        "text": "*N 22 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0542"
+    },
+    "at543": {
+        "text": "*N 24 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0543"
+    },
+    "at544": {
+        "text": "*N 26 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0544"
+    },
+    "at545": {
+        "text": "*N 28 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0545"
+    },
+    "at546": {
+        "text": "*N 30 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0546"
+    },
+    "at547": {
+        "text": "*N 32 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0547"
+    },
+    "at548": {
+        "text": "*N 36 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0548"
+    },
+    "at549": {
+        "text": "*N 40 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0549"
+    },
+    "at550": {
+        "text": "*N 42 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0550"
+    },
+    "at551": {
+        "text": "*N 44 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0551"
+    },
+    "at552": {
+        "text": "*N 48 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0552"
+    },
+    "at553": {
+        "text": "*N 54 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0553"
+    },
+    "at554": {
+        "text": "*N 56 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0554"
+    },
+    "at555": {
+        "text": "*N 60 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0555"
+    },
+    "at556": {
+        "text": "*N 66 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0556"
+    },
+    "at557": {
+        "text": "*N 72 (en)",
+        "description": "*N font size (en)",
+        "adl14_code": "at0557"
+    },
+    "id559": {
+        "text": "*Crowdedness (en)",
+        "description": "*A categorical statement on whether a crowding effect is expected to be induced by the visual stimulus. (en)",
+        "comment": "*Additional detail on the degree of crowding, and presence of crowding bars can be recorded using the 'Optotype presentation details' SLOT. (en)",
+        "adl14_code": "at0558"
+    },
+    "at560": {
+        "text": "*Crowded (en)",
+        "description": "",
+        "adl14_code": "at0560"
+    },
+    "at561": {
+        "text": "*Not Crowded (en)",
+        "description": "",
+        "adl14_code": "at0561"
+    },
+    "id563": {
+        "text": "*Type of ancillary lighting used (en)",
+        "description": "*Type of light sources used in addition to the typical room, stimulus or chart lighting. (en)",
+        "comment": "*Coding with a terminology is recommended. Free text entry should only be permitted if no appropriate coded value is available. (en)",
+        "adl14_code": "at0562"
+    },
+    "at563": {
+        "text": "*Glare light (en)",
+        "description": "*A light source, or multiple light sources were directed at the eye to induce glare. (en)",
+        "adl14_code": "at0563"
+    },
+    "at564": {
+        "text": "*Brightness Acuity Test (en)",
+        "description": "*A handheld ganzfeld illumination device was used to simulate environmental brightness. (en)",
+        "adl14_code": "at0564"
+    },
+    "id566": {
+        "text": "*Comment (en)",
+        "description": "*Narrative comment about the specific visual aid used. (en)",
+        "adl14_code": "at0565"
+    },
+    "at566": {
+        "text": "*J1 (en)",
+        "description": "*Jaeger font size 1. (en)",
+        "adl14_code": "at0566"
+    },
+    "at567": {
+        "text": "*J2 (en)",
+        "description": "*Jaeger font size 2. (en)",
+        "adl14_code": "at0567"
+    },
+    "at568": {
+        "text": "*J3 (en)",
+        "description": "*Jaeger font size 3. (en)",
+        "adl14_code": "at0568"
+    },
+    "at569": {
+        "text": "*J4 (en)",
+        "description": "*Jaeger font size 4. (en)",
+        "adl14_code": "at0569"
+    },
+    "at570": {
+        "text": "*J5 (en)",
+        "description": "*Jaeger font size 5. (en)",
+        "adl14_code": "at0570"
+    },
+    "at571": {
+        "text": "*J6 (en)",
+        "description": "*Jaeger font size 6. (en)",
+        "adl14_code": "at0571"
+    },
+    "at572": {
+        "text": "*J7 (en)",
+        "description": "*Jaeger font size 7. (en)",
+        "adl14_code": "at0572"
+    },
+    "at573": {
+        "text": "*J8 (en)",
+        "description": "*Jaeger font size 8. (en)",
+        "adl14_code": "at0573"
+    },
+    "at574": {
+        "text": "*J9 (en)",
+        "description": "*Jaeger font size 9. (en)",
+        "adl14_code": "at0574"
+    },
+    "at575": {
+        "text": "*J10 (en)",
+        "description": "*Jaeger font size 10. (en)",
+        "adl14_code": "at0575"
+    },
+    "at576": {
+        "text": "*J11 (en)",
+        "description": "*Jaeger font size 11. (en)",
+        "adl14_code": "at0576"
+    },
+    "at577": {
+        "text": "*J12 (en)",
+        "description": "*Jaeger font size 12. (en)",
+        "adl14_code": "at0577"
+    },
+    "at578": {
+        "text": "*J13 (en)",
+        "description": "*Jaeger font size 13. (en)",
+        "adl14_code": "at0578"
+    },
+    "at579": {
+        "text": "*J14 (en)",
+        "description": "*Jaeger font size 14. (en)",
+        "adl14_code": "at0579"
+    },
+    "at580": {
+        "text": "*J15 (en)",
+        "description": "*Jaeger font size 15. (en)",
+        "adl14_code": "at0580"
+    },
+    "at581": {
+        "text": "*J16 (en)",
+        "description": "*Jaeger font size 16. (en)",
+        "adl14_code": "at0581"
+    },
+    "at582": {
+        "text": "*J17 (en)",
+        "description": "*Jaeger font size 17. (en)",
+        "adl14_code": "at0582"
+    },
+    "at583": {
+        "text": "*J18 (en)",
+        "description": "*Jaeger font size 18. (en)",
+        "adl14_code": "at0583"
+    },
+    "at584": {
+        "text": "*J19 (en)",
+        "description": "*Jaeger font size 19. (en)",
+        "adl14_code": "at0584"
+    },
+    "at585": {
+        "text": "*J20 (en)",
+        "description": "*Jaeger font size 20. (en)",
+        "adl14_code": "at0585"
+    },
+    "id587": {
+        "text": "*Perceptual task (en)",
+        "description": "*The type of perceptual task  endpoint that the result represents. (en)",
+        "comment": "*Reading visual acuity expressed LogMAR is sometimes referred to as LogRAD. \r\nSupplementary results of reading visual acuity tests can be recorded via the 'supplementary results' slot.  (en)",
+        "adl14_code": "at0586"
+    },
+    "at587": {
+        "text": "*Minimum resolvable visual acuity (en)",
+        "description": "*A measurement of the ability to distinguish two separate objects as distinct. (en)",
+        "adl14_code": "at0587"
+    },
+    "at588": {
+        "text": "*Reading acuity (en)",
+        "description": "*A measurement of the smallest visual angle at which text can be read. (en)",
+        "adl14_code": "at0588"
+    },
+    "id590": {
+        "text": "*Light adaptation state (en)",
+        "description": "*The presumed adaptation state of the visual system during testing. (en)",
+        "comment": "*This is a categorical description of the individual's presumed retinal adaptation state, not a measurement of the ambient lighting. (en)",
+        "adl14_code": "at0589"
+    },
+    "at590": {
+        "text": "*Photopic (en)",
+        "description": "*The individual is adapted to high luminance conditions. (en)",
+        "adl14_code": "at0590"
+    },
+    "at591": {
+        "text": "*Mesopic (en)",
+        "description": "*The individual is in a transitional adaptation state between photopic and scotopic. (en)",
+        "adl14_code": "at0591"
+    },
+    "at592": {
+        "text": "*Scotopic (en)",
+        "description": "*The individual is adapted to low luminance conditions. (en)",
+        "adl14_code": "at0592"
+    },
+    "at593": {
+        "text": "*N 7 (en)",
+        "description": "*N font size 7 (en)",
+        "adl14_code": "at0593"
+    },
+    "at594": {
+        "text": "*No light perception (en)",
+        "description": "*The individual was unable to identify the absence or presence of light. (en)",
+        "adl14_code": "at0594"
+    },
+    "at595": {
+        "text": "*Light perception (en)",
+        "description": "*The individual correctly identified the absence or presence of light. (en)",
+        "adl14_code": "at0595"
+    },
+    "at596": {
+        "text": "*Hand Movement (en)",
+        "description": "*The individual perceived hand movements. (en)",
+        "adl14_code": "at0596"
+    },
+    "at597": {
+        "text": "*Count Fingers (en)",
+        "description": "*The individual correctly counted fingers. (en)",
+        "adl14_code": "at0597"
+    },
+    "at598": {
+        "text": "*Bailey-Lovie chart (en)",
+        "description": "*A Bailey-Lovie chart was used. (en)",
+        "adl14_code": "at0598"
+    },
+    "at599": {
+        "text": "*E-ETDRS test (en)",
+        "description": "*An electronic or computerized ETRDS testing protocol was used. (en)",
+        "adl14_code": "at0599"
+    },
+    "at600": {
+        "text": "*ATS-HOTV test (en)",
+        "description": "*The Amblyopia Treatment Study HOTV testing protocol was used. (en)",
+        "adl14_code": "at0600"
+    },
+    "at601": {
+        "text": "*Minimum detectable visual acuity (en)",
+        "description": "*A measurement of the ability to detect a visual object. (en)",
+        "adl14_code": "at0601"
+    },
+    "at602": {
+        "text": "*Minimum recognizable visual acuity (en)",
+        "description": "*A measurement of the ability to recognize and identify a visual object. (en)",
+        "adl14_code": "at0602"
+    },
+    "at603": {
+        "text": "*Left eye (en)",
+        "description": "*The aid was positioned in front of the left eye. (en)",
+        "adl14_code": "at0603"
+    },
+    "at604": {
+        "text": "*Right eye (en)",
+        "description": "*The aid was positioned in front of the left eye. (en)",
+        "adl14_code": "at0604"
+    },
+    "ac9000": {
+        "text": "*Eye examined (en) (synthesised)",
+        "description": "*The eye which is being examined, or both eyes in case of a binocular test. (en) (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "*Testing distance category (en) (synthesised)",
+        "description": "*A categorisation of the testing distance. (en) (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "at9002": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9002"
+    },
+    "ac9003": {
+        "text": "*Perceptual task (en) (synthesised)",
+        "description": "*The type of perceptual task  endpoint that the result represents. (en) (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "*Stimulus method (en) (synthesised)",
+        "description": "*Information on the way the visual stimulus is displayed. (en) (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "*Chart or Stimulus type (en) (synthesised)",
+        "description": "*The type of chart or card used to measure visual acuity. (en) (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "*Optotype (en) (synthesised)",
+        "description": "*The type of symbol used to assess visual acuity. (en) (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "ac9007": {
+        "text": "*Crowdedness (en) (synthesised)",
+        "description": "*A categorical statement on whether a crowding effect is expected to be induced by the visual stimulus. (en) (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "*Contrast category (en) (synthesised)",
+        "description": "*A statement on the contrast level of the test. (en) (synthesised)",
+        "adl14_code": "ac9008"
+    },
+    "ac9009": {
+        "text": "*No improvement note (en) (synthesised)",
+        "description": "*A note indicating that the addition or use of another type of aid did not result in a better test result. (en) (synthesised)",
+        "adl14_code": "ac9009"
+    },
+    "ac9010": {
+        "text": "*Comparative label (en) (synthesised)",
+        "description": "*Classification of the test and its result as 'best corrected', 'best recorded' visual acuity, or similar statements. (en) (synthesised)",
+        "adl14_code": "ac9010"
+    },
+    "ac9011": {
+        "text": "*Aided eye (en) (synthesised)",
+        "description": "*The eye in front of which the visual aid was positioned. (en) (synthesised)",
+        "adl14_code": "ac9011"
+    },
+    "ac9012": {
+        "text": "*Visual aid type (en) (synthesised)",
+        "description": "*Information specifying the type of device, or lack of a device positioned in front of one of the eyes. (en) (synthesised)",
+        "adl14_code": "ac9012"
+    },
+    "ac9013": {
+        "text": "*Cycloplegia during refraction (en) (synthesised)",
+        "description": "*Information on whether the correction used was based on a measurement of the refractive error in a cycloplegic state. (en) (synthesised)",
+        "adl14_code": "ac9013"
+    },
+    "at9014": {
+        "text": "* Refractive power (en)",
+        "description": "* Refractive power (en)",
+        "adl14_code": "at9014"
+    },
+    "at9015": {
+        "text": "* Angle, plane (en)",
+        "description": "* Angle, plane (en)",
+        "adl14_code": "at9015"
+    },
+    "ac9016": {
+        "text": "Pupil state (synthesised)",
+        "description": "*Statement describing the condition of the individual's pupils during the test. (en) (synthesised)",
+        "adl14_code": "ac9016"
+    },
+    "ac9017": {
+        "text": "*Type of ancillary lighting used (en) (synthesised)",
+        "description": "*Type of light sources used in addition to the typical room, stimulus or chart lighting. (en) (synthesised)",
+        "adl14_code": "ac9017"
+    },
+    "ac9018": {
+        "text": "*Light adaptation state (en) (synthesised)",
+        "description": "*The presumed adaptation state of the visual system during testing. (en) (synthesised)",
+        "adl14_code": "ac9018"
+    },
+    "at9019": {
+        "text": "* Illuminance (en)",
+        "description": "* Illuminance (en)",
+        "adl14_code": "at9019"
+    }
+}

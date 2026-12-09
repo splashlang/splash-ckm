@@ -1,0 +1,25 @@
+	CLUSTER[id1] matches {
+		items cardinality matches {1..*; unordered} matches {
+			ELEMENT[id2] matches {
+				value matches {
+					DV_TEXT[id9000] 
+				}
+			}
+			ELEMENT[id3] matches {
+				value matches {
+					DV_TEXT[id9001] 
+				}
+			}
+			ELEMENT[id6] matches {
+				value matches {
+					DV_TEXT[id9002] 
+				}
+			}
+			ELEMENT[id7] matches {
+				value matches {
+					DV_TEXT[id9003] 
+				}
+			}
+		}
+	}
+

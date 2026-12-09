@@ -1,0 +1,47 @@
+{
+    "id1.1": {
+        "text": "Identificador de um prestador de assistência à saúde",
+        "description": "Identificador de um prestador de assistência à saúde.",
+        "adl14_code": "at0000.1"
+    },
+    "id0.2": {
+        "text": "Uso da identificação",
+        "description": "O propósito de uso deste identificador único.",
+        "adl14_code": "at0.2"
+    },
+    "id0.3": {
+        "text": "Resolução de duplicidade",
+        "description": "Este grupo de dados permite aos usuários identificar onde eles determinaram que dois identificadores que parecem ser duplicatas não são duplicatas, ou indicar, no caso de se descobrir qe eles são duplicatas: que número está inativo e não é mais usado, e qual deve ser mantido.",
+        "adl14_code": "at0.3"
+    },
+    "id0.30": {
+        "text": "Não é duplicata de",
+        "description": "O identificador digitado neste campo não é uma duplicata deste identificador.",
+        "adl14_code": "at0.30"
+    },
+    "id0.31": {
+        "text": "Duplicata de",
+        "description": "O identificador digitado neste campo não é uma duplicata deste identificador.",
+        "adl14_code": "at0.31"
+    },
+    "id0.32": {
+        "text": "Confirmado pela organização",
+        "description": "A organização que confirmou o status de duplicata ou não deste identificador.",
+        "adl14_code": "at0.32"
+    },
+    "id0.33": {
+        "text": "Data da confirmação",
+        "description": "A data onde este identificador foi determinado como sendo ou não uma duplicata.",
+        "adl14_code": "at0.33"
+    },
+    "id0.34": {
+        "text": "Identificador desativado",
+        "description": "Para um conjunto de identificadores duplicados, este campo indica se este número é o que deve ser desativado (não mais usado) ou não.",
+        "adl14_code": "at0.34"
+    },
+    "ac0.1": {
+        "text": "Código de uso do identificador.",
+        "description": "códigos válidos para os usos de identificadores.",
+        "adl14_code": "ac0000.1"
+    }
+}

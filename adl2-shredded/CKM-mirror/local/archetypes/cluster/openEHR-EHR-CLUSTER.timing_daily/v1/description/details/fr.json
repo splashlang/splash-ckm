@@ -1,0 +1,17 @@
+{
+    "language": "[ISO_639-1::fr]",
+    "purpose": "Enregistrer des informations structurées sur le moment prévu pour une activité thérapeutique ou diagnostique au cours d'une période de 24 heures.",
+    "use": "A utiliser pour enregistrer des informations structurées sur le moment prévu pour une activité thérapeutique ou diagnostique au cours d'une période de 24 heures.\r\n\r\nCet archétype est conçu pour être utilisé dans le SLOT 'Timing' de l'archétype CLUSTER.dosage, mais peut également être utilisé dans d'autres archétypes de classe CLUSTER et ENTRY lorsque cela est cliniquement approprié.",
+    "misuse": "Ne doit pas être utilisé pour enregistrer les détails du chronométrage sur des périodes plus longues qu'une seule période de 24 heures. Utilisez l'archétype CLUSTER.timing_repetition à cette fin.",
+    "keywords": [
+        "timming",
+        "l'administration",
+        "dosage",
+        "fréquence",
+        "intervalle",
+        "ordre",
+        "recommandation",
+        "horaire",
+        "par jour"
+    ]
+}

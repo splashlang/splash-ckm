@@ -1,0 +1,77 @@
+{
+    "id1": {
+        "text": "Person identifier",
+        "description": "Identifier for a person.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Identifier main data",
+        "description": "Identifier number or code, issuer, assigner and type of identifier.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Geographic scope",
+        "description": "Indicates the geographic area within which the identifier is valid.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Issuing City",
+        "description": "Indicates the city where the identifier was issued.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Issuing State",
+        "description": "Indicates the state where the identifier was issued.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Issuing Country",
+        "description": "Indicates the country where the identifier was issued.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Time validity",
+        "description": "Period in which this identifier is valid.",
+        "adl14_code": "at0006"
+    },
+    "at10": {
+        "text": "Local",
+        "description": "Indicates that this identifier is used locally.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Area/Regional/District",
+        "description": "Indicates that this identifier is used within a specific area.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "State/Province/Territory",
+        "description": "Indicates that this identifier is used within a political boundary such as a state or territory or province.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "National",
+        "description": "Indicates that this identifier is used nationally.",
+        "adl14_code": "at0013"
+    },
+    "ac1": {
+        "text": "City codes",
+        "description": "valid codes for city/town/locality.",
+        "adl14_code": "ac0001"
+    },
+    "ac2": {
+        "text": "State codes",
+        "description": "valid codes for state/territory/province.",
+        "adl14_code": "ac0002"
+    },
+    "ac3": {
+        "text": "Country codes",
+        "description": "valid codes for countries.",
+        "adl14_code": "ac0003"
+    },
+    "ac9000": {
+        "text": "Geographic scope (synthesised)",
+        "description": "Indicates the geographic area within which the identifier is valid. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

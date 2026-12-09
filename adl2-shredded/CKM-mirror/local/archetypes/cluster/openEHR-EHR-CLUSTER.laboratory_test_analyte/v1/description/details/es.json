@@ -1,0 +1,13 @@
+{
+    "language": "[ISO_639-1::es]",
+    "purpose": "Registrar el resultado de un analito de laboratorio de valor único, normalmente en pruebas de patología clínica como bioquímica médica, hematología, inmunología y medicina transfusional.",
+    "use": "*Use to record a single value laboratory analyte result, commonly found in clinical pathology testing such as medical biochemistry, haematology, immunology and transfusion medicine. These results may also appear in anatomical pathology reports as ‘ancillary tests', for example flow cytometry.\r\n\r\nOne or more instances of this archetype may be nested within the 'Test result' SLOT in the OBSERVATION.laboratory_test_result. \r\n\r\nIn some circumstances this archetype may be carried within a CLUSTER.laboratory_test_panel archetype, together with other analytes which are normally tested and/or reported as part of a battery, panel or profile. \r\n\r\nThis archetype may be used within the setting of more complex laboratory/pathology reporting such as anatomical pathology reports where quantitative results such as cytometric flow studies are often reported alongside conventional macroscopic and microscopic reporting. (en)",
+    "misuse": "*Not to be used to record structured details about anatomical pathology macroscopic/microscopic findings.\r\n\r\nNot to be used to record detailed structured results for microbiological culture findings. (en)",
+    "keywords": [
+        "laboratorio",
+        "patología",
+        "analito",
+        "componente",
+        "resultado"
+    ]
+}

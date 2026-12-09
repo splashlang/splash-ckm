@@ -1,0 +1,64 @@
+{
+    "id1": {
+        "text": "Provbehållare",
+        "description": "Detaljer om en provbehållare som används för att förvara, transportera eller arkivera provmaterial för en laboratorieundersökning.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Provbehållarens ID",
+        "description": "Unik identifierare för provbehållaren.",
+        "comment": "Detta datafält kan förekomma flera gånger för att möjliggöra registrering av flera olika ID-nummer, till exempel RID-nummer, batchnummer eller tillverkarens streckkod.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Provbehållartyp",
+        "description": "Typen av provbehållare knytet till provmaterial.",
+        "comment": "Kodning till en terminologi som SNOMED CT, LOINC eller en lokal terminologi för laboratorier, är stark rekommenderat.\r\nExempelvis: Loinckoden 'LA20376-2' för provrör. \r\nSNOMED koder '712485008' för Uppsamlingsrör för autologt blod, eller '22566001' för cytologiborste.",
+        "adl14_code": "at0005"
+    },
+    "id14": {
+        "text": "Beskrivning",
+        "description": "Beskrivning om provbehållaren.",
+        "adl14_code": "at0013"
+    },
+    "id27": {
+        "text": "Tillsats",
+        "description": "Ämne eller ämnen som tillsätts för att bevara, underhålla eller förbättra provet.",
+        "comment": "Detta datafält kan förekomma flera gånger för att möjliggöra registrering av fler än ett tillsatsmedel i behållaren.\r\nKodning till en terminologi rekommenderas starkt, till exempel SNOMED CT.\r\nExempelvis Formalin, Citrat, EDTA.\r\n",
+        "adl14_code": "at0026"
+    },
+    "id29": {
+        "text": "Ytterligare detaljer",
+        "description": "Ytterligare detaljer relaterade till provbehållaren.",
+        "comment": "Exempelvis platsen för förvaring i en biobank, detaljer om transport.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Innehåll",
+        "description": "Provbehållarens innehåll.",
+        "comment": "Exempelvis provbehållare för delprover eller provmaterial.",
+        "adl14_code": "at0029"
+    },
+    "id36": {
+        "text": "Kapacitet",
+        "description": "Provbehållarens kapacitet.",
+        "comment": "Beskrivning om provbehållarens specifika kapacitet, exempelvis volym.\r\nExampelvis \"125\" (125 mL), eller fritexten \"dragninsvolym 2 mL - 5 ml\", \"dimensionerna är 12 cm i diameter och 9 cm i höjd\".",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Kommentar",
+        "description": "Ytterligare detaljer om transport av provbehållaren som inte omfattas av andra fält.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Komponenter",
+        "description": "Beskrivning av provbehållarens fysiska komponenter.",
+        "comment": "Exempelvis färgen på locket.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Lägsta volym",
+        "description": "Den lägsta volymen som ska fyllas i provbehållaren.",
+        "adl14_code": "at0038"
+    }
+}

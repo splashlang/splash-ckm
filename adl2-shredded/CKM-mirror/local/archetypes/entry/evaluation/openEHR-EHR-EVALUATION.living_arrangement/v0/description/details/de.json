@@ -1,0 +1,14 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Darstellung der Umstände dahingehend, wie eine Person allein oder mit anderen zusammen lebt.",
+    "use": "Der Archetyp wird verwendet, um die Umstände darzustellen, wie eine Person alleine oder mit anderen lebt.\r\n\r\nDieses Archetyp wurde als einer von mehreren Archetypen entworfen, die die soziale Verbundenheit einer Person in ihrer häuslichen Umgebung beschreiben.\r\n\r\nIm Rahmen dieses Archetyps soll der Begriff \"Haushalt\" Informationen über eine oder mehrere Personen erfassen, die zusammen leben und Mahlzeiten, wirtschaftliche Ressourcen und/oder Wohnraum teilen. In diesem Kontext kann ein einzelner Haushalt verschiedene Formen annehmen, wie zum Beispiel Patchwork-Familien, eine Studenten-WG, eine Wohngruppe oder eine allein lebende Person. Eine einzelne Unterkunft kann als mehrere Haushalte betrachtet werden, wenn sie keine Mahlzeiten oder Ressourcen teilen oder getrennte Wohnräume haben.",
+    "misuse": "Nicht zur Darstellung allgemeiner Informationen über die aktuelle und vergangene Wohnsituation einer Person verwenden. Verwenden Sie dazu EVALUATION.housing_summary.\r\n\r\nDarf nicht verwendet werden, um Details der Wohnstätte, in der die Person wohnt, darzustellen – verwenden Sie CLUSTER.dwelling für diesen Zweck.\r\n\r\nNicht zur Beschreibung der sozialen Verbindungen der Person verwenden, einschließlich der Identifizierung von Haushaltsmitgliedern - verwenden Sie dafür EVALUATION.social_network.\r\n\r\nNicht zur Erfassung von Details zur Wohnsituation der Person oder des Wohnens für einen bestimmten Zeitraum verwenden. Verwenden Sie dafür CLUSTER.housing_record.",
+    "keywords": [
+        "allein",
+        "solo",
+        "Familie",
+        "Freunde",
+        "andere",
+        "Haushalt"
+    ]
+}

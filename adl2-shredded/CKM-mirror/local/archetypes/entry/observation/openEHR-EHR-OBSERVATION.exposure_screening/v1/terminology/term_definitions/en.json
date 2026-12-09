@@ -1,0 +1,129 @@
+{
+    "id1": {
+        "text": "Exposure screening questionnaire",
+        "description": "Series of questions and associated answers used to screen for potential exposure to a chemical, physical or biological agent which has caused or may cause harm to an individual.",
+        "comment": "The answers may be self-reported.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Screening purpose",
+        "description": "The context or reason for screening.",
+        "comment": "This data element is intended to provide collection context for the question/answer groups when queried at a later date. It is not expected that this data element will be exposed to the individual, but only stored in data. For example: pre-admission screening, the name of the actual questionnaire or screening for previous exposure to a group of agents, such as antibiotic resistant bacteria.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Any exposure?",
+        "description": "Presence of any relevant exposure.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Yes",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Unknown",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Specific exposure",
+        "description": "Details about each possible specific exposure circumstance.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Situation",
+        "description": "The exposure event, or situation or activity where exposure may have occurred.",
+        "comment": "For example: Bee sting; travel to an 'at risk' location; exposure to infected body fluids; or worked as a healthcare provider. Coding of 'Situation' with a terminology is preferred, where possible.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Presence?",
+        "description": "Has the specified 'Situation' occurred?",
+        "comment": "In a template, the data element would usually be renamed to the specific question asked. The proposed value set can be adapted for local use by using the DV_TEXT or the DV_BOOLEAN datatypes choice to match each specific use case.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Yes",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Unknown",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Timing",
+        "description": "Indication of timing related to the exposure situation.",
+        "comment": "The 'Timing' data element has deliberately been loosely modelled to support the myriad of ways that it can be used in questionnaires to capture when an exposure situation occurred. The specific and intended semantics can be further clarified in a template. For example: the actual date and/or time; the start and stop time for the exposure situation; the interval of time during which the exposure situation occurred; the duration of the exposure situation; the age of the individual at the time of the exposure situation; or the duration of time since it occurred. A partial date is valid, using the DV_DATE_TIME data type, to record only a year.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Additional details",
+        "description": "Additional details about the specific exposure event, location or associated contacts.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Comment",
+        "description": "Additional narrative about the specific exposure situation, not captured in other fields.",
+        "adl14_code": "at0017"
+    },
+    "id20": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Agent name",
+        "description": "The name of the chemical, physical or biological agent or grouping of agents to which an individual may have been exposed.",
+        "comment": "For example: noise, environmental cigarette smoke, insect venom, ionising radiation, or a virus. Coding of 'Agent name' with a terminology is preferred, where possible. Free text should be used only if there is no appropriate terminology available.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Unsure",
+        "description": "",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Description",
+        "description": "Narrative description about the history of exposure to the identified chemical, physical or biological agent or grouping of agents.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Additional details",
+        "description": "Structured details or questions about screening for exposure.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Unsure",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "ac9000": {
+        "text": "Any exposure? (synthesised)",
+        "description": "Presence of any relevant exposure. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Presence? (synthesised)",
+        "description": "Has the specified 'Situation' occurred? (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

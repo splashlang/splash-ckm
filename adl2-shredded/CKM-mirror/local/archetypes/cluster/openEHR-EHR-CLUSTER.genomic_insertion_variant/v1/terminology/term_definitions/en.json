@@ -1,0 +1,31 @@
+{
+    "id1": {
+        "text": "Genomic insertion variant",
+        "description": "A human genetic sequence change where, compared to the genomic reference sequence, one or more nucleotides are inserted and where the insertion is not a copy of a sequence immediately 5'.",
+        "comment": "For example: changing 'AGTAGAGG' to 'AGTAGatAGG'.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Start position",
+        "description": "The position of the first of the two flanking nucleotides.",
+        "comment": "For example: for a variant where the reference sequence 'AGTAGAGG' is changed to 'AGTAGatAGG', the start position is 5.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "End position",
+        "description": "The position of the last of the two flanking nucleotides.",
+        "comment": "For example: for a variant where the reference sequence 'AGTAGAGG' is changed to 'AGTAGatAGG', the end position is 6.",
+        "adl14_code": "at0003"
+    },
+    "id7": {
+        "text": "Inserted sequence",
+        "description": "The inserted nucleotide or sequence.",
+        "comment": "For example: for a variant where the reference sequence 'AGTAGAGG' is changed to 'AGTAGatAGG', the inserted sequence is 'AT'.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Reference sequence",
+        "description": "The sequence file used as a reference to describe this variant.",
+        "adl14_code": "at0007"
+    }
+}

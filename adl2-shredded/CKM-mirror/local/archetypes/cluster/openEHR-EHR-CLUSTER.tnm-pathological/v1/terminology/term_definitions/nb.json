@@ -1,0 +1,92 @@
+{
+    "id0.1": {
+        "text": "Vaktpostlymfeknute (sn)",
+        "description": "Registreres som 'Sann' hvis det er funn av metastaser i en eller flere vaktpostlymfeknute(r), (Sentinel Lymph Node, SNL).",
+        "comment": "Angis ved å legge til suffikset \"sn\" i \"TNM-vurdering\".",
+        "adl14_code": "at0.1"
+    },
+    "id0.2": {
+        "text": "Mikrometastaser (mi)",
+        "description": "Registreres som 'Sann' hvis det er funn av mikrometastaser i lymfedrenasjeområdet til primærsvulsten.",
+        "comment": "Angis ved å legge til suffikset \"mi\" i \"TNM-vurdering\".",
+        "adl14_code": "at0.2"
+    },
+    "id0.3": {
+        "text": "Regional lymfeknute ITC",
+        "description": "Funn av isolerte tumorceller (ITC), ved bruk av HE-farging eller immunhistokjemi i regionale lymfeknuter.",
+        "comment": "For eksempel \"pN0(i-) Ingen metastaser i regionale lymfeknuter histologisk, negativt morfologisk funn for ITC\", \"pN0(mol+) Ingen metastaser i regionale lymfeknuter histologisk, positive funn non-morfologisk av ITC\" eller \"pN0(i+)(sn) Ingen metastase i vaktpostlymfeknute histologisk, positive morfologiske funn av ITC.",
+        "adl14_code": "at0.3"
+    },
+    "at0.4": {
+        "text": "i-",
+        "description": "Ingen morfologiske funn av ITC.",
+        "adl14_code": "at0.4"
+    },
+    "at0.5": {
+        "text": "i+",
+        "description": "Funn av morfologisk ITC.",
+        "adl14_code": "at0.5"
+    },
+    "at0.6": {
+        "text": "mol-",
+        "description": "Ingen non-morfologiske funn av ITC.",
+        "adl14_code": "at0.6"
+    },
+    "at0.7": {
+        "text": "mol+",
+        "description": "Non-morfologiske funn av ITC.",
+        "adl14_code": "at0.7"
+    },
+    "id0.8": {
+        "text": "Fjernmetastase ITC (pM)",
+        "description": "Funn av isolerte tumorceller (ITC), oppdaget ved HE-farging eller immunhistokjemi som fjernmetastaser, for eksempel i beinmarg.",
+        "comment": "For eksempel \"pM0(i+) eller \"pM0(mol+).",
+        "adl14_code": "at0.8"
+    },
+    "id1.1": {
+        "text": "TNM-klassifikasjon patologi",
+        "description": "Et rammeverk for patologisk klassifikasjon og gradering av maligne tumorer i henhold til TNM-systemet.",
+        "comment": "Betegnes som pTNM.",
+        "adl14_code": "at0000.1"
+    },
+    "id4.1": {
+        "text": "Primærtumor (pT)",
+        "description": "Vurdering av primærtumor.",
+        "comment": "Kodes med en T-kode som passer for tumortypen og den anatomiske lokaliseringen, for eksempel \"pT1\" eller \"pT3\". Fremkommer i \"TNM-vurdering\" som \"pT\".",
+        "adl14_code": "at0003.1"
+    },
+    "id5.1": {
+        "text": "Regionale lymfeknuter (pN)",
+        "description": "Vurdering av hvorvidt det er metastaser i regionale lymfeknuter eller ikke, og i så fall i hvilken grad.",
+        "comment": "Kodes med en N-kode som passer for tumortypen og den anatomiske lokaliseringen, for eksempel \"pNX\" eller \"pN2\". Fremkommer i \"TNM-vurdering\" som \"pN\".",
+        "adl14_code": "at0004.1"
+    },
+    "id6.1": {
+        "text": "Fjernmetastase (pM)",
+        "description": "Vurdering av hvorvidt det er fjernmetastaser eller ikke.",
+        "comment": "Kodes med en M-kode som passer for tumortypen og den anatomiske lokaliseringen, for eksempel \"pM1. Fremkommer i \"TNM-vurdering\" som \"pM\".",
+        "adl14_code": "at0005.1"
+    },
+    "id26.1": {
+        "text": "Multiple primærtumorer (m)",
+        "description": "Funn av multiple samtidige primærsvulster på ett enkelt sted.",
+        "comment": "Angis med en tilføyelse, enten bokstaven \"m\" eller antallet av primærsvulster, i parantes bak T-koden, for eksempel \"pT2(m)\" eller \"pT2(4)\". Fremkommer i \"TNM-vurdering\" som \"pm\".",
+        "adl14_code": "at0025.1"
+    },
+    "id31.1": {
+        "text": "pTNM-vurdering",
+        "description": "Sammentrekning av vurdering av \"pT\", \"pN\" og \"pM\", pluss eventuelle tilleggsvurderinger av \"G\", \"R\", \"L\", \"V\", prefiks og/eller tillegg der det er passende.",
+        "adl14_code": "at0030.1"
+    },
+    "id32.1": {
+        "text": "Stadium",
+        "description": "Kategoriseringen av tumorens stadium, vanligvis basert på pTNM vurderingen.",
+        "comment": "For eksempel: Karsinom in situ er kategorisert som stadium 0, tumorer med fjernmetastaser er kategorisert som stadium IV.",
+        "adl14_code": "at0031.1"
+    },
+    "ac0.9000": {
+        "text": "Regional lymfeknute ITC (synthesised)",
+        "description": "Funn av isolerte tumorceller (ITC), ved bruk av HE-farging eller immunhistokjemi i regionale lymfeknuter. (synthesised)",
+        "adl14_code": "ac0.9000"
+    }
+}

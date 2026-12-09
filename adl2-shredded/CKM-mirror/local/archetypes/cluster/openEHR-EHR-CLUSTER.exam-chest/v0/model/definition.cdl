@@ -1,0 +1,14 @@
+	CLUSTER[id1.1] matches {
+		items matches {
+			allow_archetype CLUSTER[id5] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.exam-breast\.v0\..*|openEHR-EHR-CLUSTER\.exam-breasts\.v0\..*|openEHR-EHR-CLUSTER\.exam-lung\.v0\..*|openEHR-EHR-CLUSTER\.exam-auscultation-bowel_sounds\.v0\..*|openEHR-EHR-CLUSTER\.exam-auscultation-breath_sounds\.v0\..*|openEHR-EHR-CLUSTER\.exam-heart\.v0\..*/}
+			}
+		}
+		/items[id2.1]/value matches {
+			DV_CODED_TEXT[id9000.1] matches {
+				defining_code matches {[at0.1]}
+			}
+		}
+	}
+

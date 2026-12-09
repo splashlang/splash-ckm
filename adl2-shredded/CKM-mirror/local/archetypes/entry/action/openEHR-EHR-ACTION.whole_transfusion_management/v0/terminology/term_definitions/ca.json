@@ -1,0 +1,249 @@
+{
+    "id1": {
+        "text": "Gestió de la transfusió completa",
+        "description": "Procediment per transferir sang o els seus components d'un donant a un receptor per reposar els elements sanguinis mancants.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Nom del producte sanguini",
+        "description": "Producte sanguini transfós.",
+        "comment": "Exemples: glòbuls vermells, plaquetes, plasma...",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Nombre unitats",
+        "description": "Quantitat d'unitats de producte transfoses.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Volum unitat",
+        "description": "Quantitat de producte sanguini contingut a cada unitat.",
+        "comment": "En cas de necessitar registrar diferents volums d'unitat pel mateix producte, utilitzar el CLUSTER openEHR-EHR-CLUSTER.transfusion_unit.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Ubicació del producte",
+        "description": "La ubicació física del producte després del lliurament i abans de l'administració.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Descripció",
+        "description": "Descripció narrativa sobre la transfusió.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Volum total administrat",
+        "description": "El volum total acumulat del producte sanguini que s'ha administrat.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Comentari",
+        "description": "Comentaris addicionals sobre l'activitat o estat de l'acció no capturats en altres camps, incloent detalls de qualsevol variança entre l'acció prevista i l'acció realment realitzada.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Detalls addicionals",
+        "description": "Més detalls estructurats de l'acció, possiblement específics d'un estat d'aquesta acció.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Reacció adversa",
+        "description": "Informació addicional sobre un esdeveniment de reacció adversa específic causat per l'exposició a una substància específica.",
+        "comment": "Es recomana la utilització del CLUSTER \"Adverse reaction event\".",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Data/hora agendada per la transfusió",
+        "description": "La data i/o hora en què es pretén realitzar la transfusió.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Identificador de la transfusió",
+        "description": "Identificador únic de la transfusió global, que normalment és definit per la sol·licitud de la transfusió.",
+        "comment": "Aquest identificador permet enllaçar la sol·licitud corresponent amb el seu procés de transfusió.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Identificador d'ordre del sol·licitant",
+        "description": "L'ID local assignat a l'ordre pel proveïdor sanitari o l'organització que sol·licita el servei.",
+        "comment": "Equivalent al Placer Order Number a les especificacions HL7 v2.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Detalls del dispositiu mèdic",
+        "description": "Utilitzat per registrar detalls sobre dispositius mèdics fets servir durant la transfusió.",
+        "comment": "Es recomana la utilització del \tCLUSTER \"Medical Device\".",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Transfusió planejada",
+        "description": "La transfusió està planejada.",
+        "adl14_code": "at0018"
+    },
+    "at18": {
+        "text": "Transfusió planejada",
+        "description": "La transfusió està planejada.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Productes sanguinis sol·licitats",
+        "description": "Els productes sanguinis estan sol·licitats.",
+        "adl14_code": "at0019"
+    },
+    "at19": {
+        "text": "Productes sanguinis sol·licitats",
+        "description": "Els productes sanguinis estan sol·licitats.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Productes sanguinis entregats",
+        "description": "Els productes sanguinis s'han lliurat al lloc físic on es realitzarà la transfusió.",
+        "adl14_code": "at0020"
+    },
+    "at20": {
+        "text": "Productes sanguinis entregats",
+        "description": "Els productes sanguinis s'han lliurat al lloc físic on es realitzarà la transfusió.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Transfusió agendada",
+        "description": "Transfusió agendada per ser duta a terme.",
+        "adl14_code": "at0021"
+    },
+    "at21": {
+        "text": "Transfusió agendada",
+        "description": "Transfusió agendada per ser duta a terme.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Transfusió postposada",
+        "description": "La transfusió s'ha postposat.",
+        "adl14_code": "at0022"
+    },
+    "at22": {
+        "text": "Transfusió postposada",
+        "description": "La transfusió s'ha postposat.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Transfusió cancel·lada",
+        "description": "La transfusió s'ha cancel·lat per no ser ja apropiada o requerida.",
+        "adl14_code": "at0023"
+    },
+    "at23": {
+        "text": "Transfusió cancel·lada",
+        "description": "La transfusió s'ha cancel·lat per no ser ja apropiada o requerida.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Transfusió començada",
+        "description": "S'ha començat a transfondre la primera unitat de producte sanguini.",
+        "adl14_code": "at0024"
+    },
+    "at24": {
+        "text": "Transfusió començada",
+        "description": "S'ha començat a transfondre la primera unitat de producte sanguini.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Transfusió suspesa",
+        "description": "La transfusió s'ha interromput i es pot reiniciar.",
+        "adl14_code": "at0025"
+    },
+    "at25": {
+        "text": "Transfusió suspesa",
+        "description": "La transfusió s'ha interromput i es pot reiniciar.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Transfusió aturada",
+        "description": "La transfusió que s'estava duent a terme s'ha aturat abans de ser completada.",
+        "adl14_code": "at0026"
+    },
+    "at26": {
+        "text": "Transfusió aturada",
+        "description": "La transfusió que s'estava duent a terme s'ha aturat abans de ser completada.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Transfusió completada",
+        "description": "Tots els productes sanguinis han estat administrats.",
+        "adl14_code": "at0027"
+    },
+    "at27": {
+        "text": "Transfusió completada",
+        "description": "Tots els productes sanguinis han estat administrats.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Extensió",
+        "description": "Informació addicional requerida per capturar contingut local o per alinear-se amb altres models de referència/formalismes.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Sol·licitant",
+        "description": "Dades del professional sanitari o organització que sol·licita el servei.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Receptor",
+        "description": "Dades sobre el proveïdor o organització sanitària que rep la sol·licitud de servei.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Identificador d'ordre del receptor",
+        "description": "L'identificador assignat a l'ordre pel proveïdor sanitari o organització que rep la sol·licitud de servei. També s'anomena identificador d'ordre d'emplenament.",
+        "comment": "Equivalent al Filler Order Number a les especificacions HL7 v2.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Transfusió reiniciada",
+        "description": "S'ha començat a transfondre de nou una unitat de producte sanguini.",
+        "adl14_code": "at0032"
+    },
+    "at32": {
+        "text": "Transfusió reiniciada",
+        "description": "S'ha començat a transfondre de nou una unitat de producte sanguini.",
+        "adl14_code": "at0032"
+    },
+    "at9000": {
+        "text": "* planned (en)",
+        "description": "* planned (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* scheduled (en)",
+        "description": "* scheduled (en)",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "* postponed (en)",
+        "description": "* postponed (en)",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "* cancelled (en)",
+        "description": "* cancelled (en)",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "* active (en)",
+        "description": "* active (en)",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "* suspended (en)",
+        "description": "* suspended (en)",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "* aborted (en)",
+        "description": "* aborted (en)",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "* complete (en)",
+        "description": "* complete (en)",
+        "adl14_code": "at9007"
+    }
+}

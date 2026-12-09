@@ -1,0 +1,67 @@
+{
+    "id1": {
+        "text": "Common Terminology Criteria for Adverse Events (CTCAE)",
+        "description": "Et rammeverk for å registrere CTCAE klassifikasjon av en uønsket hendelse, symptom eller sykdomtilstand.",
+        "comment": "Tidligere kjent som Common Toxicity Criteria (CTC).",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Kategori",
+        "description": "Kategorien innenfor MedDRA System Organ Class (SOC) som er knyttet til CTCAE Term (LTT).",
+        "comment": "Dette elementet identifiserer et anatomisk eller fysiologisk system, etiologi eller formål.\r\n\r\n",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Term",
+        "description": "Navnet på sykdomstegnet, symptomet eller sykdommen som er observert, registrert som en MedDRA Lowest Level Term (LLT).",
+        "comment": "Dette elementet kan mappes til den korresponderende MedDRA-koden.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Kategori for grad",
+        "description": "Kategorien som representerer alvorlighetsgraden av den uønskede hendelsen.",
+        "comment": "Den kliniske beskrivelsen for hver \"Kategori for grad\" er dokumentert i den publiserte spesifikasjonen av CTCAE v5.0. Grad 0 har ikke vært i bruk siden CTCAE v2, men er tatt med for å kunne brukes for alle versjoner av CTCAE.",
+        "adl14_code": "at0003"
+    },
+    "id10": {
+        "text": "CTCAE- versjon",
+        "description": "Den versjonen av CTCAE-terminologien som er brukt.",
+        "adl14_code": "at0009"
+    },
+    "at15": {
+        "text": "Grad 1",
+        "description": "Mild, ELLER asymptomatisk eller milde symptomer, ELLER kun kliniske eller diagnostiske observasjoner, ELLER ikke grunnlag for intervensjon.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Grad 2",
+        "description": "Moderat, ELLER minimal, lokal eller indikasjon for ikke-invasiv intervensjon, ELLER begrenser alders-tilpasset ADL.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Grad 3",
+        "description": "Alvorlig eller medisinsk betydningsfull, men ikke umiddelbart livstruende, ELLER indikasjon for sykehusinnleggelse eller forlengelse av sykehusopphold, ELLER invalidiserende, begrenset evne til egenomsorg og ADL.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Grad 4",
+        "description": "Livstruende konsekvenser, ELLER indikasjon for øyeblikkelig intervensjon.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Grad 5",
+        "description": "Død relatert til uønsket medisinsk hendelse.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Beskrivelse av grad",
+        "description": "Termen eller frasen som representerer alvorlighetsgraden til den uønskede hendelsen.",
+        "comment": "Dette elementet er en plassholder for term eller frase som tilhører en identifisert grad. I de fleste implementasjonene vil det bli utfylt via en eksterne kilde, som en CTCAE kunnskapsbase eller en annen kilde, under kjøring av dataprogrammet (run-time).",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Grad 0",
+        "description": "Fravær av en uønsket hendelse eller innenfor normale verdier. Bare for CTC versjon 1 og 2.",
+        "adl14_code": "at0021"
+    }
+}

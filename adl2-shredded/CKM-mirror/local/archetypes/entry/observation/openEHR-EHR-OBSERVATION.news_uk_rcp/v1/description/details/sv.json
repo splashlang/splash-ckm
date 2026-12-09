@@ -1,0 +1,23 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Att bedöma och registrera försämring av den kliniska statusen, inklusive vitala funktioner, för en sjuk patient som är 16 år eller äldre. Detta görs genom att registrera en poängsumma som är baserad på kategorisering av fysiologiska mätvärden. Poängsumman kan användas som en förenklad metod för att göra en objektiv bedömning av patienten.",
+    "use": "Används för att registrera en poängsumma baserat på kategorisering av fysiologiska mätvärden. Poängsumman används för att på ett objektivt sätt bedöma och följa försämringen av vitala funktioner hos sjuka patienter som är 16 år eller äldre.",
+    "misuse": "Ska inte användas för att registrera enskilda fysiska mätningar eller kliniska observationer. Använd istället specifika arketyper (OBSERVATION) för att registrera\r\nenskilda mätvärden såsom: OBSERVATION.blood_pressure, OBSERVATION.pulse, OBSERVATION.respirations, OBSERVATION.body_temperature, OBSERVATION.avpu, CLUSTER.ambient_oxygen eller OBSERVATION.indirect_oximetry.\r\n\r\nSka inte användas för barn och ungdomar under 16 år eller under graviditet.",
+    "keywords": [
+        "varning",
+        "AVPU",
+        "AF",
+        "HF",
+        "BT",
+        "temperatur",
+        "SBT",
+        "triage",
+        "NEWS",
+        "syrgas",
+        "saturation",
+        "syremättnad",
+        "sjukdom",
+        "grad",
+        "poäng"
+    ]
+}

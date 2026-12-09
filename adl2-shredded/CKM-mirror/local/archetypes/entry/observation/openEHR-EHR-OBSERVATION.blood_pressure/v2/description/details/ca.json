@@ -1,0 +1,18 @@
+{
+    "language": "[ISO_639-1::ca]",
+    "purpose": "Registrar la pressió arterial d'un pacient.",
+    "use": "Utilitzar per a registrar totes les representacions de la mesura sistemàtica de la pressió arterial, independentment del mètode o la part del cos que s'utilitzi per registrar-la. \r\n\r\nL'arquetip està destinat a capturar mesures de la pressió arterial en tots els escenaris clínics, per exemple: \r\n\r\n- automedició amb un tensiòmetre domèstic; \r\n\r\n- avaluació d'emergència de la pressió arterial sistòlica mitjançant la palpitació i un esfigmomanòmetre; \r\n\r\n- mesures preses en consultes clíniques o durant proves d'esforç físic; i\r\n\r\n- mesures realitzades per una màquina a la Unitat de Cures Intensives.",
+    "misuse": "No utilitzar per a registrar la mesura de la pressió arterial que NO sigui substituta de la pressió arterial de la circulació sistemàtica. Per exemple, una mesura específica de la pressió de l'artèria pulmonar dreta. Utilitzar OBSERVATION.intravascular_pressure en aquesta situació. \r\n\r\n No utilitzar per registrar mesures de pressió intravenosa. Utilitzar les especialitzacions apropiades de OBSERVATION.intravascular_pressure en aquesta situació.",
+    "keywords": [
+        "observacions",
+        "mesura",
+        "pressió arterial",
+        "signes vitals",
+        "pressió arterial mitjana",
+        "pressió de pols",
+        "sistòlica",
+        "diastòlica",
+        "freqüència respiratòria",
+        "pressió arterial no invasiva"
+    ]
+}

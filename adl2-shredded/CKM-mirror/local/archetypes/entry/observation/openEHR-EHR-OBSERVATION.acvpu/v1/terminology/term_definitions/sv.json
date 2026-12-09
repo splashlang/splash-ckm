@@ -1,0 +1,54 @@
+{
+    "id1": {
+        "text": "*ACVPU scale (en)",
+        "description": "En skala som används som del av bedömningen och registreringen av en individs medvetandegrad.",
+        "comment": "*ACVPU is an acronym for 'Alert', 'Confusion', 'Voice', 'Pain', 'Unresponsive'. (en)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Ospecificerad händelse",
+        "description": "Ospecificerad standardhändelse vid en tidpunkt eller inom ett tidsintervall som explicit kan definieras i en mall eller genereras automatiskt av vissa IT-system.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "*ACVPU (en)",
+        "description": "Den observerade medvetenhetsgraden hos patienten.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Vaken",
+        "description": "Öppnar ögonen spontant, sammanhängande tal, följer uppmaningar.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Röst",
+        "description": "Någon form av verbal, motorisk eller ögonrespons på röststimulans.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Smärta",
+        "description": "Någon form av verbal, motorisk eller ögonrespons på smärtstimulans, såsom tryck mot nagelband, men inte på röststimulans.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Ingen respons",
+        "description": "Ingen respons på vare sig röst- eller smärtstimulans.",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "Tilläggsinformation",
+        "description": "Plats för att infoga tilläggsinformation som krävs för lokala anpassningar eller anpassning till andra referensmodeller eller formella krav.",
+        "comment": "Exempelvis lokala informationskrav eller metadata för anpassning till FHIR- eller CIMI-motsvarigheter.",
+        "adl14_code": "at0011"
+    },
+    "at15": {
+        "text": "Förvirring",
+        "description": "Nytillkommen förvirring, desorientering och/eller oro, där tillståndet tidigare varit normalt.",
+        "adl14_code": "at0015"
+    },
+    "ac9000": {
+        "text": "*ACVPU (en) (synthesised)",
+        "description": "Den observerade medvetenhetsgraden hos patienten. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "id1": {
+        "text": "Sosialt nettverk",
+        "description": "Gruppe av individer som er knyttet sammen ved sosial interaksjon og personlige forbindelser.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Sivilstand",
+        "description": "Enkeltord eller frase som beskriver et individs nåværende forhold til en livspartner.",
+        "comment": "Det anbefales å kode sivilstatus med en terminologi dersom mulig. Det er stor variasjon i verdisett som benyttes på tvers av jurisdiksjoner. Det finnes lokale, myndighetspålagte verdisett eller terminologier som for eksempel SNOMED CT eller lignende. For eksempel Ugift, Gift, Registrert partner, Samboer, Skilt, Enke, Enkemann, Enslig.",
+        "adl14_code": "at0002"
+    },
+    "id12": {
+        "text": "Sist oppdatert",
+        "description": "Datoen da det sosiale nettverket siste ble oppdatert.",
+        "comment": "Det antas at det ved implementasjon legges til rette for at denne datoen bli oppdatert dersom en tilknyttet \"Person\"- eller \"Organisasjons\"- arketype legges til eller oppdateres.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0012"
+    },
+    "id16": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse om det sosiale nettverket og tilknytninger for individet.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Nettverk",
+        "description": "Strukturerte detaljer om mennesker eller organisasjoner som har en forbindelse med individet.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere strukturerte detaljer om det sosiale nettverket.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om det sosiale nettverket som ikke er registrert i andre felt.",
+        "adl14_code": "at0018"
+    }
+}

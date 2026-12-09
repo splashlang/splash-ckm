@@ -1,0 +1,92 @@
+{
+    "id0.1": {
+        "text": "Sentinel-Knoten (sn)",
+        "description": "Als WAHR darzustellen, wenn Metastasierung innerhalb eines oder mehrerer Sentinel-Knoten vorhanden ist.",
+        "comment": "Dargestellt durch das Suffix \"sn\", das der \"TNM-Bewertung\" hinzugefügt wurde.",
+        "adl14_code": "at0.1"
+    },
+    "id0.2": {
+        "text": "Mikrometastasen (mi)",
+        "description": "Als WAHR darzustellen, wenn Mikrometastasen im regionalen Lymphabflussgebiet des Primärtumors vorhanden sind.",
+        "comment": "Dargestellt durch das Suffix \"mi\", das der \"TNM-Bewertung\" hinzugefügt wurde.",
+        "adl14_code": "at0.2"
+    },
+    "id0.3": {
+        "text": "Regionäre Lymphknoten ITC",
+        "description": "Das Vorhandensein von isolierten Tumorzellen (ITC), die durch H&E-Färbung oder Immunhistochemie in regionären Lymphknoten nachgewiesen wurden.",
+        "comment": "Zum Beispiel „pN0(i-) Histologisch keine regionäre Lymphknotenmetastasierung, negative morphologische Befunde für ITC“; „pN0(mol+) Histologisch keine regionäre Lymphknotenmetastasierung, positiver nichtmorphologischer Befund für ITC“; oder „pN0(i+)(sn) Histologisch keine Sentinel-Lymphknotenmetastasen, positiver morphologischer Befund für ITC“.",
+        "adl14_code": "at0.3"
+    },
+    "at0.4": {
+        "text": "i-",
+        "description": "Negative morphologische Befunde für ITC",
+        "adl14_code": "at0.4"
+    },
+    "at0.5": {
+        "text": "i+",
+        "description": "Positive morphologische Befunde für ITC.",
+        "adl14_code": "at0.5"
+    },
+    "at0.6": {
+        "text": "mol-",
+        "description": "Negative nichtmorphologische Befunde für ITC.",
+        "adl14_code": "at0.6"
+    },
+    "at0.7": {
+        "text": "mol+",
+        "description": "Positive morphologische Befunde für ITC.",
+        "adl14_code": "at0.7"
+    },
+    "id0.8": {
+        "text": "Fernmetastasierung ITC",
+        "description": "Das Vorhandensein von isolierten Tumorzellen (ITC), die durch H&E-Färbung oder Immunhistochemie in Fernmetastasen wie im Knochenmark nachgewiesen wurden.",
+        "comment": "Zum Beispiel: \"pM0(i+)\" oder \"pM0(mol+)\".",
+        "adl14_code": "at0.8"
+    },
+    "id1.1": {
+        "text": "Pathologische TNM-Klassifikation",
+        "description": "Ein Archetyp für die pathologische Klassifikation und die Einteilung der Malignität in Stadien anhand des TNM-Systems.",
+        "comment": "Bezeichnet als pTNM.",
+        "adl14_code": "at0000.1"
+    },
+    "id4.1": {
+        "text": "Primärtumor (pT)",
+        "description": "Die Beurteilung des Ausmaßes des Primärtumors.",
+        "comment": "Die Codierung mit einem T-Code, der der Art des Tumors und der anatomischen Lokalisation entspricht, wird erwartet. Zum Beispiel: \"pT1\" oder \"pT3\". Dargestellt als \"pT\" in der \"TNM-Bewertung\".",
+        "adl14_code": "at0003.1"
+    },
+    "id5.1": {
+        "text": "Regionäre Lymphknoten (pN)",
+        "description": "Die Beurteilung des Fehlens oder Vorhandenseins und des Ausmaßes regionären Lymphknotenmetastasen.",
+        "comment": "Die Codierung mit einem N-Code, der der Art des Tumors und der anatomischen Lokalisation entspricht, wird erwartet. Zum Beispiel: \"pNX\" oder \"pN2\". Dargestellt als \"pN\" in der \"TNM-Bewertung\".",
+        "adl14_code": "at0004.1"
+    },
+    "id6.1": {
+        "text": "Fernmetastasierung (pM)",
+        "description": "Beurteilung des Fehlens oder Vorhandenseins von Fernmetastasen.",
+        "comment": "Die Codierung mit einem M-Code, der der Art des Tumors und der anatomischen Lokalisation entspricht, wird erwartet. Zum Beispiel: \"pM1\". Dargestellt als \"pM\" in der \"TNM-Bewertung\".",
+        "adl14_code": "at0005.1"
+    },
+    "id26.1": {
+        "text": "Multiple Primärtumoren (m)",
+        "description": "Das Vorhandensein multipler simultaner Primärtumoren mit einer Lokalisation.",
+        "comment": "Dargestellt durch das Suffix, entweder als \"(m)\" oder als Anzahl der Primärtumoren, die dem T-Code in Klammern hinzugefügt wurden. Zum Beispiel: \"pT2(m)\" oder \"pT2(4)\". Dargestellt als \"pm\" in der \"TNM-Bewertung\".",
+        "adl14_code": "at0025.1"
+    },
+    "id31.1": {
+        "text": "pTNM-Bewertung",
+        "description": "Verknüpfung von \"pT\", \"pN\" und \"pM\"-Bewertungen sowie ggf. optionale Bewertungen von „G“, „R“, „L“, „V“, Präfixen und / oder Suffixen.",
+        "adl14_code": "at0030.1"
+    },
+    "id32.1": {
+        "text": "Stadiumeinteilung",
+        "description": "Die Kategorisierung des anatomischen Stadiums des Tumors, in der Regel basierend auf die TNM-Bewertung.",
+        "comment": "Zum Beispiel: Carcinoma in situ wird in das Stadium 0 eingeteilt; oder Tumoren mit Fernmetastasen werden in das Stadium IV eingruppiert.",
+        "adl14_code": "at0031.1"
+    },
+    "ac0.9000": {
+        "text": "Regionäre Lymphknoten ITC (synthesised)",
+        "description": "Das Vorhandensein von isolierten Tumorzellen (ITC), die durch H&E-Färbung oder Immunhistochemie in regionären Lymphknoten nachgewiesen wurden. (synthesised)",
+        "adl14_code": "ac0.9000"
+    }
+}

@@ -1,0 +1,119 @@
+{
+    "id1": {
+        "text": "Body segment area",
+        "description": "Calculation of the cross-sectional area of an identified part of the body, usually identified in relation to points of surface anatomy.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Body segment name",
+        "description": "Name of the measured body segment.",
+        "comment": "Use the 'Measurement method' element and/or recording the 'Measurement origin/endpoint' to record how the body segment is measured.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Laterality",
+        "description": "Side of the segment measured.",
+        "comment": "Only relevant for calculation of the area of a limb.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Left",
+        "description": "Left side of the body.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Right",
+        "description": "Right side of the body.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Area",
+        "description": "Calculated area of the identified body segment.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Comment",
+        "description": "Additional narrative about the calculation of the area of the body segment, not captured in other fields.",
+        "adl14_code": "at0009"
+    },
+    "id12": {
+        "text": "Confounding factors",
+        "description": "Record any issues or factors that may impact on the measurement of the body segment.",
+        "comment": "For example: an uncooperative child.",
+        "adl14_code": "at0011"
+    },
+    "id16": {
+        "text": "Measuring device",
+        "description": "Details of the device used for measuring the body part.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Upper arm muscle area",
+        "description": "Calculation of the area of the upper arm, usually derived from the measurement of the upper arm circumference.",
+        "adl14_code": "at0017"
+    },
+    "id28": {
+        "text": "Measurement method",
+        "description": "Narrative description of the method used for measurement.",
+        "comment": "Specify in order to ensure that a sequence of measurements are taken at the same point and in the same way. For example: 'Sitting with knee bent at 90 degrees'.",
+        "adl14_code": "at0027"
+    },
+    "id30": {
+        "text": "Measurement origin/endpoint",
+        "description": "Identification of a simple body site for the location of the origin/end point of the circumference measurement.",
+        "comment": "The circumference measurement is often used as a basis for the area calculation. Coding of the name of the body site with a terminology is preferred, where possible.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Structured origin/endpoint",
+        "description": "A structured anatomical location for the start/end point of the circumference measurement including relative location, if required.",
+        "comment": "For example: to record that a measurement around the calf was taken 10cm distal to the tibial tuberosity.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Body position",
+        "description": "The position of the individual at the time of measurement.",
+        "adl14_code": "at0031"
+    },
+    "at36": {
+        "text": "Standing",
+        "description": "Standing at the time of measurement.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Sitting",
+        "description": "Sitting (for example on bed or chair) at the time of measurement.",
+        "adl14_code": "at0037"
+    },
+    "at39": {
+        "text": "Lying",
+        "description": "Lying flat at the time of measurement.",
+        "adl14_code": "at0039"
+    },
+    "ac9000": {
+        "text": "Laterality (synthesised)",
+        "description": "Side of the segment measured. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "Area",
+        "description": "Area",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Body position (synthesised)",
+        "description": "The position of the individual at the time of measurement. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

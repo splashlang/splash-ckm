@@ -1,0 +1,18 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Darstellung zusammenfassender Informationen über die Umstände und den Kontext des Todes einer Person, nicht jedoch die Ursache(n) des Todes.",
+    "use": "Verwenden Sie den Archetyp, um zusammenfassende Informationen über die Umstände und den Kontext des Todes einer Person zu erfassen, ausgenommen die Todesursache(n).\r\n\r\nDieser Archetyp wurde entwickelt, um die Details über den Tod einer Person zu erfassen, die nur einmal in einer Krankenakte aufgezeichnet werden müssen, einschließlich, aber nicht beschränkt auf:\r\n- das Datum und die Uhrzeit des Todes;\r\n- den Sterbeort als Kategorie, benannter Ort oder Adresse;\r\n- Kontext zum Tod einer Mutter während der Geburt;\r\n- Kontext zum Tod eines Neugeborenen; und\r\n- Art und Umstände des Todes.\r\n\r\nEs wird erwartet, dass ein oder mehrere Datenfelder in diesem Archetyp in den folgenden Anwendungsfällen verwendet werden können:\r\n- Todesbescheinigung - Datum/Uhrzeit des Todes und Sterbeort;\r\n- Obduktionsbericht - Beschreibung bekannter Umstände im Zusammenhang mit dem Tod, einschließlich Informationen zum mütterlichen, fötalen oder neonatalen Tod.\r\n- Krankheitsregister.\r\n\r\n",
+    "misuse": "Nicht zur Darstellung von Informationen über die formale Todesursache(n) verwenden - verwenden Sie dafür den Archetyp EVALUATION.cause_of_death.\r\n\r\nNicht zur Darstellung von Informationen über postmortale Untersuchungsergebnisse wie Leichenflecken oder Leichenstarre verwenden - verwenden Sie hierfür geeignete untersuchungsbezogene Befunde im Container-Archetyp COMPOSITION.report-post_mortem.\r\n\r\nNicht zur Darstellung von Informationen über den Vitalstatus verwenden - verwenden Sie dafür den Archetyp OBSERVATION.vital_status für diesen Zweck.",
+    "keywords": [
+        "Zertifikat",
+        "Tod",
+        "MCCD (Medical Certificate of Cause of Death)",
+        "ärztliches Totenschein",
+        "tot",
+        "Zusammenfassung",
+        "Notiz",
+        "getötet",
+        "Bescheinigung",
+        "tödlicher Unfall"
+    ]
+}

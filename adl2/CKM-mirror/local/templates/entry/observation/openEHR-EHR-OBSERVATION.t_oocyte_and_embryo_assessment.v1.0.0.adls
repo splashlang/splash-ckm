@@ -1,0 +1,106 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=6bce9f1a-8cee-4dfc-89ad-c4c50a526906; build_uid=499194be-296c-4b50-8452-51ca8b9ff491)
+	openEHR-EHR-OBSERVATION.t_oocyte_and_embryo_assessment.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.embryo_assessment.v1.0.0
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"Initial">
+	original_author = <
+		["name"] = <"????">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template dc942add-66ab-4571-9604-7a15e9ca3feb (Oocyte and Embryo assessment)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["MetaDataSet:Sample Set"] = <"Template metadata sample set">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"Oocyte and Embryo assessment">
+			use = <"See purpose">
+		>
+	>
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			use_archetype CLUSTER[at0013.1, openEHR-EHR-CLUSTER.exam_oocyte.v1] 
+			use_archetype CLUSTER[at0013.2, openEHR-EHR-CLUSTER.exam_zygote.v1] 
+			use_archetype CLUSTER[at0013.3, openEHR-EHR-CLUSTER.exam_zygote.v1] 
+			use_archetype CLUSTER[at0013.4, openEHR-EHR-CLUSTER.exam_embryo.v1] 
+			use_archetype CLUSTER[at0013.5, openEHR-EHR-CLUSTER.exam_embryo.v1] 
+			use_archetype CLUSTER[at0013.6, openEHR-EHR-CLUSTER.exam_embryo.v1] 
+			use_archetype CLUSTER[at0013.7, openEHR-EHR-CLUSTER.exam_blastocyst.v1] 
+			use_archetype CLUSTER[at0013.8, openEHR-EHR-CLUSTER.exam_blastocyst.v1] 
+			use_archetype CLUSTER[at0013.9, openEHR-EHR-CLUSTER.exam_blastocyst.v1] 
+			use_archetype CLUSTER[at0013.10, openEHR-EHR-CLUSTER.exam_blastocyst.v1] 
+			use_archetype CLUSTER[at0013.11, openEHR-EHR-CLUSTER.exam_blastocyst.v1] 
+			use_archetype CLUSTER[at0013.12, openEHR-EHR-CLUSTER.exam_blastocyst.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Oocyte and Embryo assessment">
+				description = <"Assessment of morphological features and development of a single oocyte or embryo.">
+			>
+			["at0013.1"] = <
+				text = <"Examination of an oocyte">
+				description = <"Examination of an oocyte">
+			>
+			["at0013.2"] = <
+				text = <"Examination of a zygote">
+				description = <"Examination of a zygote">
+			>
+			["at0013.3"] = <
+				text = <"Examination of a zygote">
+				description = <"Examination of a zygote">
+			>
+			["at0013.4"] = <
+				text = <"Examination of a cleavage-stage embryo">
+				description = <"Examination of a cleavage-stage embryo">
+			>
+			["at0013.5"] = <
+				text = <"Examination of a cleavage-stage embryo">
+				description = <"Examination of a cleavage-stage embryo">
+			>
+			["at0013.6"] = <
+				text = <"Examination of a cleavage-stage embryo">
+				description = <"Examination of a cleavage-stage embryo">
+			>
+			["at0013.7"] = <
+				text = <"Examination of a blastocyst">
+				description = <"Examination of a blastocyst">
+			>
+			["at0013.8"] = <
+				text = <"Examination of a blastocyst">
+				description = <"Examination of a blastocyst">
+			>
+			["at0013.9"] = <
+				text = <"Examination of a blastocyst">
+				description = <"Examination of a blastocyst">
+			>
+			["at0013.10"] = <
+				text = <"Examination of a blastocyst">
+				description = <"Examination of a blastocyst">
+			>
+			["at0013.11"] = <
+				text = <"Examination of a blastocyst">
+				description = <"Examination of a blastocyst">
+			>
+			["at0013.12"] = <
+				text = <"Examination of a blastocyst">
+				description = <"Examination of a blastocyst">
+			>
+		>
+	>
+

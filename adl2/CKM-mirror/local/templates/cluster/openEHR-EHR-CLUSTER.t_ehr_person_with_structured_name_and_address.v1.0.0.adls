@@ -1,0 +1,157 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=3f7fbe34-4e64-4c02-8d1a-402f7b0f57ce; build_uid=8c7cbe6a-27d2-4889-aecc-186c4fc52428)
+	openEHR-EHR-CLUSTER.t_ehr_person_with_structured_name_and_address.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.person.v1.0.5
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"unmanaged">
+	original_author = <
+		["name"] = <"Heather Leslie">
+		["organisation"] = <"Atomica Informatics">
+		["email"] = <"heather.leslie@atomicainformatics.com">
+		["date"] = <"2021-09-13">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template d2db5ce2-4652-4d94-bcb6-7013c7dbb5fd (EHR Person with structured name and address)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["sem_ver"] = <"3.0.0">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"EHR Person with structured name and address">
+			use = <"See purpose">
+		>
+	>
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001] occurrences matches {0} 
+			use_archetype CLUSTER[at0002.1, openEHR-EHR-CLUSTER.t_ehr_person_with-structured_name.v1] occurrences matches {0..1} 
+			ELEMENT[at0003] occurrences matches {0} 
+			use_archetype CLUSTER[at0005.1, openEHR-EHR-CLUSTER.t_ehr_person_with-address.v1] occurrences matches {0..1} 
+			allow_archetype CLUSTER[at0006] occurrences matches {0..1} matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.electronic_communication(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+			use_archetype CLUSTER[at0.9000, openEHR-EHR-CLUSTER.t_ehr_person_with-organisation.v1] occurrences matches {0..1} 
+			allow_archetype CLUSTER[at0002] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.structured_name(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+			allow_archetype CLUSTER[at0005] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.address(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+		/items[at0004]/value[at9004]/value matches {"Legal guardian"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"EHR Person with structured name and address">
+				description = <"An individual human being.">
+			>
+			["at0002.1"] = <
+				text = <"Name">
+				description = <"Name">
+			>
+			["at0005.1"] = <
+				text = <"Address">
+				description = <"Address">
+			>
+			["at0.9000"] = <
+				text = <"Employer">
+				description = <"Employer">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ehr_person_with-structured_name.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.structured_name.v1.0.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0006] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Name">
+				description = <"Discrete components of an individual's name.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ehr_person_with-address.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.address.v1.1.3
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			allow_archetype CLUSTER[at0020] occurrences matches {0} matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.structured_address(-[a-zA-Z0-9_]+)*\.v0\..*/}
+			}
+			ELEMENT[at0009] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Address">
+				description = <"Details about the location of a person, physical building or landmark.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_ehr_person_with-organisation.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.organisation.v1.0.4
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0019] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Employer">
+				description = <"An entity comprising one or more people and having a particular purpose.">
+			>
+		>
+	>
+

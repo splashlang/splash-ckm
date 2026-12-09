@@ -1,0 +1,142 @@
+{
+    "id1": {
+        "text": "Resultat de l'anàlit de laboratori",
+        "description": "Resultat d'una prova de laboratori per a un únic valor d'anàlit.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Resultat de l'anàlit",
+        "description": "Valor del resultat de l'anàlit.",
+        "comment": "Per exemple, «7,3 mmol/l», «Elevat». El tipus de dades «Qualsevol» s'haurà de restringir a un tipus de dades apropiat en una especialització, una plantilla o en un temps d'execució per a reflectir el resultat real de l’anàlit. El tipus de dades «Quantitat» té atributs de model de referència que inclouen indicadors per a normal/anormal, rangs de referència i aproximacions. Veure https://specifications.openehr.org/releases/RM/latest/data_types.html#_dv_quantity_class per a obtindre més detalls.",
+        "hl7v2_mapping": "OBX.2, OBX.5, OBX.6, OBX.7, OBX.8",
+        "fhir_mapping": "Observation.value[x]",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Observacions",
+        "description": "Informació addicional sobre el resultat de l'anàlit no recollida en altres caselles.",
+        "hl7v2_mapping": "NTE.3",
+        "fhir_mapping": "Observation.note",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Instruccions dels rangs de referència",
+        "description": "Consells addicionals sobre l'aplicabilitat del rang de referència per a aquest resultat, o es pot incloure un text o guia textual programada sobre si el resultat es troba dins del rang normal.",
+        "comment": "Per exemple, «dins dels límits normals per a l’edat i el sexe».",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Estat del resultat",
+        "description": "L’estat del valor del resultat de l'anàlit.",
+        "comment": "Els valors s’han escollit específicament perquè coincideixin amb els de l’Informe de diagnòstic HLT7 FHIR, derivats històricament de la pràctica HL7v2. Es poden utilitzar altres codis/termes mitjançant l'«elecció» del Text.\r\n\r\nAquest element permet múltiples esdeveniments per admetre casos d'ús on calgui implementar més d'un tipus d'estat.",
+        "hl7v2_mapping": "OBX.11",
+        "fhir_mapping": "Observation.status",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Data i hora de l'estat del resultat",
+        "description": "Data i hora en què es va emetre el resultat de l'anàlit per a «L'estat del Resultat» enregistrat.",
+        "hl7v2_mapping": "OBX.19",
+        "fhir_mapping": "Observation.issued",
+        "adl14_code": "at0006"
+    },
+    "id15": {
+        "text": "Detall del resultat de l'anàlit",
+        "description": "Més informació d'un resultat individual.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Registrat",
+        "description": "L'existència de la prova està registrada en el Sistema d'Informació del Laboratori, però encara no hi ha res disponible.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Parcial",
+        "description": "Aquest és un Resultat de la Prova parcial (per exemple; inicial, provisional o preliminar): les dades del Resultat de la Prova poden estar incompletes o sense verificar.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Preliminar",
+        "description": "Es disposa de resultats preliminars verificats, però no tots els resultats són definitius. Aquesta és una subcategoria de «Parcial».",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Definitiu",
+        "description": "El resultat de la Prova està complet i l’ha verificat una persona autoritzada.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Corregit",
+        "description": "S’ha modificat el resultat després d’esdevenir Definitiu i està complet i verificat per una persona autoritzada. Aquesta és una subcategoria de «Modificat».",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Modificat",
+        "description": "S’ha modificat el resultat després d’esdevenir Definitiu, està complet i verificat per una persona autoritzada i les dades del resultat s’han modificat.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Annex",
+        "description": "Després d’esdevenir definitiu, l’informe s’ha modificat afegint-hi continguts nous. No s’ha modificat el contingut existent. Aquesta és una subcategoria de «Modificat».",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Introduït per error",
+        "description": "El Resultat de la Prova s’ha retirat després de la publicació Definitiva anterior.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Cancel·lat",
+        "description": "El resultat no està disponible perquè la prova no s’ha iniciat o no s’ha completat (de vegades també s’anomena «Interromput»).",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Nom de l'anàlit",
+        "description": "Nom del resultat de l'anàlit.",
+        "comment": "El valor per a aquest element normalment s’aporta mitjançant una especialització, en una plantilla o en un temps d'execució per a reflectir l’anàlit real. Per exemple: «Sodi sèric», «Hemoglobina». Es recomana encaridament programar amb terminologia externa, com LOINC, NPU, SNOMED CT o terminologies de laboratoris locals.",
+        "hl7v2_mapping": "OBX.3",
+        "fhir_mapping": "Observation.code",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Temps de validació",
+        "description": "Data i hora en què un professional sanitari va validar el resultat de l'anàlit en un laboratori.",
+        "comment": "En moltes jurisdiccions, «L'estat del resultat» es pressuposa que inclou validació mèdica. És a dir, es pressuposarà que un resultat «definitiu» estarà validat mèdicament, però en altres es registrarà i notificarà per separat utilitzant aquest element de dades.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Mostra",
+        "description": "Identificació de la mostra utilitzada per al resultat de l'anàlit.",
+        "comment": "En algunes situacions, un únic arquetip de resultat de proves de laboratori contindrà múltiples arquetips de mostra i diversos arquetips de resultat de l'anàlit. En aquestes situacions, aquest element de dades de «Mostra» ha de poder connectar els resultats amb les mostres correctes.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Seqüència de resultats de l'analit",
+        "description": "Posició prevista d'aquest resultat d'anàlit dins de la seqüència general dels resultats de l'anàlit.",
+        "comment": "Per exemple: «1», «2», «3». On s'informen diversos resultats de l’anàlit, la «Seqüència de resultats de l'anàlit» és qui explicita l'ordre en què es van informar.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Mètode de prova",
+        "description": "Descripció sobre el mètode utilitzat per a dur a terme la prova únicament en aquest anàlit.",
+        "comment": "Si el mètode de prova s'aplica a una llista completa, el mètode de prova es pot registrar utilitzant l’element de dades «Mètode de prova» dins de OBSERVATION.laboratory_test_result.",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "*Analysis performed time (en)",
+        "description": "*The date and time when the analyte result was performed in the laboratory by a healthcare practitioner. (en)",
+        "comment": "*Represents the actual analysis timestamp, independent of when the result is recorded or reported. (en)",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "*Accredited (en)",
+        "description": "*Indicates whether the analytical method used for this analyte is accredited. (en)",
+        "comment": "*Supports quality assurance and regulatory compliance by specifying whether the laboratory analysis was performed under an accredited method. (en)",
+        "adl14_code": "at0032"
+    },
+    "ac9000": {
+        "text": "Estat del resultat (synthesised)",
+        "description": "L’estat del valor del resultat de l'anàlit. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

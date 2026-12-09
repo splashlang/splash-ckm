@@ -1,0 +1,103 @@
+{
+    "id1": {
+        "text": "*CHA2DS2-VASc score (en)",
+        "description": "*Risk stratification for stroke based on the CHA2DS2-VASc score defined by the European Society of Cardiology (ESC) guidelines for management of atrial fibrillation. (en)",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Tree",
+        "description": "*",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "history",
+        "description": "*",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Uspesfisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i en template eller i en applikasjon.",
+        "adl14_code": "at0003"
+    },
+    "id27": {
+        "text": "Hjertesvikt",
+        "description": "Gjelder kun pasienter med atrieflimmer.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Ikke tilstede",
+        "description": "*",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Tilstede",
+        "description": "*",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Hypertensjon",
+        "description": "Gjelder kun pasienter med atrieflimmer.",
+        "adl14_code": "at0029"
+    },
+    "id33": {
+        "text": "Diabetes",
+        "description": "Gjelder kun pasienter med atrieflimmer.",
+        "adl14_code": "at0032"
+    },
+    "id36": {
+        "text": "Alder",
+        "description": "Gjelder kun pasienter med atrieflimmer.",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "65 år eller yngre",
+        "description": "*",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Mellom 65 og 74 år",
+        "description": "*",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "75 år eller eldre",
+        "description": "*",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Tidligere tilfeller av hjerneslag",
+        "description": "Gjelder kun pasienter med atrieflimmer.",
+        "adl14_code": "at0039"
+    },
+    "id43": {
+        "text": "Kjønn",
+        "description": "Gjelder kun pasienter med atrieflimmer.",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "Mann",
+        "description": "*",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "Kvinne",
+        "description": "*",
+        "adl14_code": "at0044"
+    },
+    "id47": {
+        "text": "Vaskulær sykdom",
+        "description": "Gjelder kun pasienter med atrieflimmer.",
+        "adl14_code": "at0046"
+    },
+    "id100": {
+        "text": "Totalscore",
+        "description": "*The total sum of each component parameter for the CHA2DS2-VASc score. (en)",
+        "adl14_code": "at0099"
+    },
+    "id102": {
+        "text": "*Extension (en)",
+        "description": "*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)",
+        "comment": "*For example: local information requirements; or additional metadata to align with FHIR. (en)",
+        "adl14_code": "at0101"
+    }
+}

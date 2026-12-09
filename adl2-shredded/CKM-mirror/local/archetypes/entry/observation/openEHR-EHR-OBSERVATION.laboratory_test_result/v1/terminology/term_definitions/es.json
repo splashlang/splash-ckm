@@ -1,0 +1,215 @@
+{
+    "id1": {
+        "text": "Resultado de pruebas de laboratorio",
+        "description": "El resultado, incluidas las conclusiones y la interpretación del laboratorio, de una investigación realizada con muestras recogidas de una persona o relacionadas con ella.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Cualquier evento",
+        "description": "Evento predeterminado, no especificado, en un punto del tiempo o intervalo que puede definirse explícitamente en una plantilla o en tiempo de ejecución.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Nombre de la prueba",
+        "description": "Nombre de la investigación de laboratorio realizada en la(s) muestra(s).",
+        "comment": "El resultado de una prueba puede corresponder a un único analito o a un grupo de elementos, incluidas las pruebas de panel. Se recomienda encarecidamente que \"Nombre de la prueba\" se codifique con una terminología, por ejemplo LOINC o SNOMED CT. Por ejemplo: \"Glucosa\", \"Urea y electrolitos\", \"Hisopo\", \"Cortisol (am)\", \"Potasio en la transpiración\" o \"Histopatología del melanoma\". El nombre puede incluir a veces el tipo de muestra y el estado del paciente, por ejemplo 'Glucosa en sangre en ayunas' o incluir otra información, como 'Potasio (gasometría PNA)'.",
+        "adl14_code": "at0005"
+    },
+    "id18": {
+        "text": "Laboratorio receptor",
+        "description": "Datos del laboratorio que ha recibido la solicitud y tiene la responsabilidad general de gestionar la notificación de la prueba, aunque otros laboratorios realicen aspectos específicos.",
+        "comment": "Este slot está destinado a llevar los datos del laboratorio que recibió la solicitud y tiene la responsabilidad general de gestionar la notificación de la prueba, aunque otros laboratorios realicen aspectos específicos.\r\n\r\nEl laboratorio receptor puede realizar la prueba o remitirla a otro laboratorio. En caso de que un laboratorio diferente sea responsable de realizar las pruebas de analitos específicos, se espera que estos datos se incluyan en el slot \"Detalle del resultado del analito\" del arquetipo CLUSTER.laboratory_test_analyte.",
+        "adl14_code": "at0017"
+    },
+    "id36": {
+        "text": "Lista de distribución",
+        "description": "Datos de otros médicos u organizaciones que necesiten una copia del resultado de la prueba.",
+        "comment": "La \"Lista de distribución\" es meramente informativa, y el destinatario principal del informe es la persona destinada a actuar en función de la información.",
+        "adl14_code": "at0035"
+    },
+    "at37": {
+        "text": "Parcial",
+        "description": "Se trata de un resultado parcial (por ejemplo, inicial, provisional o preliminar): los datos del resultado pueden estar incompletos o sin verificar.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Definitivo",
+        "description": "El resultado de la prueba está completo y ha sido verificado por una persona autorizada.",
+        "adl14_code": "at0038"
+    },
+    "at40": {
+        "text": "Modificado",
+        "description": "El resultado ha sido modificado con posterioridad a ser Definitivo, y está completo y verificado por el patólogo responsable, y los datos del resultado han sido modificados.",
+        "adl14_code": "at0040"
+    },
+    "id58": {
+        "text": "Conclusión",
+        "description": "Descripción narrativa de las principales conclusiones.",
+        "comment": "Por ejemplo: \"El patrón sugiere una insuficiencia renal significativa\". El contenido de la conclusión variará en función de la investigación realizada. Esta conclusión debe coincidir con el \"Diagnóstico de la prueba\" codificado.",
+        "adl14_code": "at0057"
+    },
+    "id63": {
+        "text": "Identificador del pedido del solicitante",
+        "description": "El identificador local asignado por el sistema clínico solicitante.",
+        "comment": "Equivalente al Depósito de Identificador de Orden de HL7.",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "Identificador de la orden del receptor",
+        "description": "El identificador local asignado a la orden de prueba por el cumplimentador de la orden, normalmente por el Sistema de Información del Laboratorio (SIL).",
+        "comment": "La asignación de un identificador a una solicitud por parte del Sistema de Información de Laboratorio (SIL) permite seguir el progreso de la solicitud y relacionar los resultados con las solicitudes. También proporciona una referencia para ayudar con las consultas y suele ser equivalente al identificador HL7 Filler Order Identifier.",
+        "adl14_code": "at0063"
+    },
+    "id66": {
+        "text": "Detalles de la muestra",
+        "description": "Datos sobre la sustancia física analizada.",
+        "comment": "Si el tipo de muestra está suficientemente especificado con un código en el nombre de la prueba, estos datos adicionales no son necesarios. La vinculación de los resultados a muestras específicas puede registrarse utilizando elementos de \"Identificador de muestra\" tanto en CLUSTER.specimen como en los distintos arquetipos CLUSTER de resultados.",
+        "adl14_code": "at0065"
+    },
+    "id69": {
+        "text": "Identificador interno del laboratorio",
+        "description": "Identificador local asignado por el Sistema de Información del Laboratorio receptor (SIL) para seguir el proceso de la prueba.",
+        "comment": "Este identificador es un número de seguimiento interno asignado por el SIL, y no pretende ser el nombre de la prueba.",
+        "adl14_code": "at0068"
+    },
+    "id74": {
+        "text": "Estado general de las pruebas",
+        "description": "El estado del resultado de la prueba de laboratorio en su conjunto.",
+        "comment": "\r\nLos valores se han elegido específicamente para que coincidan con los del informe HL7 FHIR Diagnostic, derivados históricamente de la práctica HL7v2. Pueden utilizarse otros códigos/términos locales mediante el texto \"choice\".\r\n\r\nEste elemento es de ocurrencia múltiple para atender a los casos de uso en los que los estados para diferentes aspectos del resultado se han dividido en varios elementos.",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "Cancelado",
+        "description": "El resultado no está disponible porque la prueba no se ha iniciado o no se ha completado (a veces también se denomina \"abortada\").",
+        "adl14_code": "at0074"
+    },
+    "id76": {
+        "text": "Registro de tiempo del estado general de la prueba",
+        "description": "La fecha y/o la hora en que se emitió el \"Estado general de las pruebas\".",
+        "adl14_code": "at0075"
+    },
+    "id78": {
+        "text": "Especialidad médica/clínica",
+        "description": "El servicio o disciplina de diagnóstico responsable del resultado de la prueba de laboratorio.",
+        "comment": "Se trata de una categorización general y no del nombre organizativo del laboratorio. Por ejemplo: anatomía patológica, inmunología y medicina transfusional, microbiología médica, farmacología clínica, genética médica, bioquímica médica. También pueden utilizarse subcategorías o subdisciplinas más granulares, como endocrinología, hematología y servicios de alergología. Esto puede ayudar a los clínicos a filtrar entre categorías de resultados. Siempre que sea posible, es deseable codificar con una terminología.",
+        "adl14_code": "at0077"
+    },
+    "id91": {
+        "text": "Solicitante",
+        "description": "Datos del clínico u organización que solicita el resultado de la prueba de laboratorio.",
+        "adl14_code": "at0090"
+    },
+    "id95": {
+        "text": "Detalles de la solicitud de la prueba",
+        "description": "Detalles sobre la solicitud de la prueba.",
+        "comment": "En la mayoría de las situaciones hay una solicitud de prueba y un único resultado de prueba correspondiente, sin embargo, este grupo de repetición permite la situación en la que puede haber varias solicitudes de prueba notificadas utilizando un único resultado de prueba.\r\n\r\nPor ejemplo: \"un clínico solicita glucosa en sangre en una petición y urea/electrolitos en una segunda petición, pero el técnico del laboratorio realiza ambas y el laboratorio desea notificarlas juntas\".",
+        "adl14_code": "at0094"
+    },
+    "id98": {
+        "text": "Resultado de la prueba",
+        "description": "Resultados de la prueba realizada en la(s) muestra(s).",
+        "comment": "Este SLOT puede transportar un analito individual, un grupo, panel o batería de múltiples analitos, o una estructura más compleja y específica.",
+        "adl14_code": "at0097"
+    },
+    "id99": {
+        "text": "Dignóstico de la prueba",
+        "description": "Palabra única, frase o breve descripción que representa el significado clínico y la importancia del resultado de la prueba de laboratorio.",
+        "comment": "Por ejemplo: 'Insuficiencia hepática grave', 'Contaminación por Salmonella'. Se recomienda encarecidamente codificar el diagnóstico con una terminología, siempre que sea posible. Este diagnóstico debe estar alineado con la información registrada en la 'Conclusión'.",
+        "adl14_code": "at0098"
+    },
+    "id101": {
+        "text": "Información clínica facilitada",
+        "description": "Descripción de la información clínica disponible en el momento de la interpretación de los resultados.",
+        "comment": "Este elemento de datos puede incluir un enlace a la información clínica original facilitada en la solicitud de prueba.",
+        "adl14_code": "at0100"
+    },
+    "id102": {
+        "text": "Comentarios",
+        "description": "Información adicional sobre el resultado de la prueba no recogida en otros campos.",
+        "adl14_code": "at0101"
+    },
+    "id107": {
+        "text": "Nombre de la prueba original solicitada",
+        "description": "Nombre de la prueba de laboratorio original solicitada.",
+        "comment": "Este dato se utilizará cuando la prueba solicitada difiera de la prueba realmente realizada por el laboratorio.",
+        "adl14_code": "at0106"
+    },
+    "at107": {
+        "text": "Registrado",
+        "description": "La existencia de la prueba está registrada en el Sistema de Información del Laboratorio, pero aún no hay nada disponible.",
+        "adl14_code": "at0107"
+    },
+    "id111": {
+        "text": "Detalles de la prueba",
+        "description": "Detalles estructurados sobre el método de análisis, dispositivo o interpretación utilizado.",
+        "comment": "Por ejemplo: 'detalles de ELISA/nefelometría'.",
+        "adl14_code": "at0110"
+    },
+    "id112": {
+        "text": "Prueba en el punto de atención sanitaria",
+        "description": "Indica si la prueba se realizó directamente en el punto de atención (POCT), en contraposición a un resultado formal de un laboratorio u otra organización de prestación de servicios.",
+        "comment": "Verdadero si la prueba se realizó directamente en el punto de atención (POCT).",
+        "adl14_code": "at0111"
+    },
+    "id114": {
+        "text": "Factores de confusión",
+        "description": "Cuestiones o circunstancias que influyen en la interpretación exacta de la medición o del resultado de la prueba.",
+        "comment": "Los \"factores de confusión\" deben reservarse para cuestiones no controladas/no planificadas del estado/fisiología del paciente que puedan afectar a la interpretación, por ejemplo \"ejercicio reciente\" o \"tabaquismo reciente\".\r\n\r\nLas condiciones previas conocidas o requeridas, como \"ayuno\", deben incluirse en el elemento \"Condiciones de muestreo\" del arquetipo CLUSTER.specimen. En algunos casos, las condiciones previas forman parte del nombre de la prueba, por ejemplo \"Glucosa en sangre en ayunas\".\r\n\r\nLos problemas conocidos de recogida o manipulación de muestras, como \"uso prolongado de torniquete\" o \"muestra hemolizada\", deben incluirse en los elementos \"Calidad de la muestra\" del arquetipo CLUSTER.specimen.\r\n\r\nSiempre que sea posible, es deseable codificar con una terminología.",
+        "adl14_code": "at0113"
+    },
+    "id115": {
+        "text": "Factores de confusión estructurados",
+        "description": "Detalles de los problemas o circunstancias que influyen en la interpretación exacta de la medición o del resultado del ensayo.",
+        "comment": "Por ejemplo: Última menstruación normal (LNMP).",
+        "adl14_code": "at0114"
+    },
+    "at115": {
+        "text": "Corregida",
+        "description": "El resultado ha sido modificado con posterioridad a ser Definitivo, y está completo y verificado por el patólogo responsable. Se trata de una subcategoría de \"Modificado\".",
+        "adl14_code": "at0115"
+    },
+    "at116": {
+        "text": "Añadido por error",
+        "description": "El resultado de la prueba se ha retirado tras la publicación final anterior.",
+        "adl14_code": "at0116"
+    },
+    "id118": {
+        "text": "Ampliación",
+        "description": "Información adicional necesaria para captar el contenido local o para alinearse con otros modelos/formalismos de referencia.",
+        "comment": "Por ejemplo: requisitos locales de información o metadatos adicionales para alinearse con los equivalentes de FHIR o CIMI.",
+        "adl14_code": "at0117"
+    },
+    "id119": {
+        "text": "Representación multimedia",
+        "description": "Imagen digital, vídeo o diagrama que representa el resultado de la prueba.",
+        "comment": "Se permiten múltiples formatos, pero deben representar contenidos clínicos equivalentes.",
+        "adl14_code": "at0118"
+    },
+    "at119": {
+        "text": "Anexo",
+        "description": "Tras ser definitivo, el informe se ha modificado añadiendo nuevos contenidos. El contenido existente no se ha modificado. Se trata de una subcategoría de \"Modificado\".",
+        "adl14_code": "at0119"
+    },
+    "at120": {
+        "text": "Preliminar",
+        "description": "Se dispone de resultados preliminares verificados, pero no todos los resultados son definitivos. Se trata de una subcategoría de \"Parcial\".",
+        "adl14_code": "at0120"
+    },
+    "id122": {
+        "text": "Método de prueba",
+        "description": "Descripción del método utilizado para realizar la prueba.",
+        "comment": "En la medida de lo posible, es deseable codificar con una terminología.",
+        "adl14_code": "at0121"
+    },
+    "id123": {
+        "text": "Diagnóstico de prueba estructurado",
+        "description": "Un diagnóstico estructurado o complejo para la prueba de laboratorio.",
+        "comment": "Por ejemplo: Diagnósticos anatomopatológicos que constan de varios ejes diferentes, como la morfología, la etiología y la función.",
+        "adl14_code": "at0122"
+    },
+    "ac9000": {
+        "text": "Estado general de las pruebas (synthesised)",
+        "description": "El estado del resultado de la prueba de laboratorio en su conjunto. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

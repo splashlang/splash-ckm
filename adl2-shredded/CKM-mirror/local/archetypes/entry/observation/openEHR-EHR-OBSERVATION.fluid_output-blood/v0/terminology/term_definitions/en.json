@@ -1,0 +1,38 @@
+{
+    "id1.1": {
+        "text": "Blood loss",
+        "description": "The measurement of blood loss from the body via any mechanism.",
+        "adl14_code": "at0000.1"
+    },
+    "id37.1": {
+        "text": "Fluid name",
+        "description": "Identification of the fluid lost or excreted.",
+        "comment": "For example: urine or vomit. Coding of fluid name with a terminology is preferred, if possible.",
+        "adl14_code": "at0036.1"
+    },
+    "at0.1": {
+        "text": "Blood",
+        "description": "Fluid loss from the body as a result of bleeding.",
+        "adl14_code": "at0.1"
+    },
+    "id0.2": {
+        "text": "Blood clots?",
+        "description": "Description the presence or absence of blood clots.",
+        "adl14_code": "at0.2"
+    },
+    "at0.3": {
+        "text": "Present",
+        "description": "Blood clots were present.",
+        "adl14_code": "at0.3"
+    },
+    "at0.4": {
+        "text": "Absent",
+        "description": "Blood clots were not present.",
+        "adl14_code": "at0.4"
+    },
+    "ac0.9000": {
+        "text": "Blood clots? (synthesised)",
+        "description": "Description the presence or absence of blood clots. (synthesised)",
+        "adl14_code": "ac0.9000"
+    }
+}

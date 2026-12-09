@@ -1,0 +1,25 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere klinisk respons på spesifikk stimuli, som en objektiv vurdering av bevissthetsnivået til en pasient.",
+    "use": "Brukes for å registrere den kliniske responsen på spesifikk stimuli hos en voksen pasient. Brukes vanligvis for å etablere en basis for bevissthetsnivå og nevrologisk funksjonsnivå og/eller for å fange opp pasienter som trenger en øyeblikkelig medisinsk intervensjon.\r\n\r\nGlasgow coma scale har tre subskalaer Ø (øye), V (Verbal) og M (Motorisk). I klinisk praksis rapporteres alle de tre subskalaene individuelt, samt \"Totalskår\" dersom aktuelt.\r\n\r\nEn registrert respons på Ø, V og M er obligatorisk. I tilfeller der en respons ikke kan testes, skal null-verdien \"Not applicable\" registreres. Bruk ikke ordinalverdien \"Ingen\" for å registrere en manglende komponent. Detaljer om hvorfor en ikke var i stand til å utføre en eller flere av testene kan registreres i dataelementet \"Konfunderende faktorer\".\r\n\r\n\"Totalskår\" beregnes som en sum av verdiene registrert i datelementene for \"Åpning av øynene\", \"Verbal respons\" og \"Motorisk respons\". En skal ikke rapportere \"Totalskår\" når en eller flere komponenter ikke lar seg teste da skåringen vil bli kunstig lav - i slike situasjoner benyttes ØVM-profilen i stedet.\r\n\r\nDe tre responsverdiene vurderes separat og som en totalskår. \"ØVM-profilen\" kan utledes som en sammensetning av hver enkelt av de registrerte skåringene for \"Åpning av øynene\", \"Verbal respons\" og \"Motorisk respons\". For eksempel vil Ø3 V4 M2 representere bevissthetstilstanden til et individ som åpner øyne ved tiltale, har en usammehengende tale, og reagerer med ekstensjon ved smertestimulering.\r\n\r\nEn totalskår kan som et minimum ha verdien 3 (Tilsvarer Ø1, V1, M1) og en maksimumsverdi på 15 (Ø4, V5, M6).\r\n\r\nI praksis registreres Glasgow coma scale som en del av klinisk monitorering, målingene utføres sekvensielt og som gjentagende tidspunktmålinger. Dato og tid bør registreres for hver enkelt måling, på samme måte som faktorer som kan påvirke tolkning av målingen. Endringer i \"Totalskår\" eller verdiene Ø, V eller M har vanligvis en like stor klinisk betydning som verdien som først ble registrert.",
+    "misuse": "Brukes ikke for å vurdere spedbarn og små barn - en vil da måtte bruke en arketype for Paediatric Glasgow Coma Scale for å sikre at valgene knyttet til øyne, motorikk og verbal respons valg er best tilpasset barnets alder og evner.",
+    "keywords": [
+        "respons",
+        "motorikk",
+        "verbal",
+        "øye",
+        "stimuli",
+        "koma",
+        "skala",
+        "nevrologisk",
+        "responsitivitet",
+        "ØVM",
+        "ØMV",
+        "Bevisst",
+        "GCS",
+        "traume",
+        "sentralnervesystemet",
+        "bevisstløs",
+        "CNS"
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "id1": {
+        "text": "Klinični povzetek",
+        "description": "Pripovedni povzetek ali pregled o pacientu, specifično iz perspektive izvajalca zdravstvenih storitev, z ali brez povezanih interpretacij.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Povzetek",
+        "description": "Povzetek, ocena, sklepi ali evalvacija kliničnih ugotovitev.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Razširitev",
+        "description": "Dodatne informacije, potrebne za zajemanje lokalnega konteksta ali za uskladitev z drugimi referenčnimi modeli/formalizmi.",
+        "comment": "Na primer: informacije lokalnega bolnišničnega oddelka ali dodatni metapodatki za uskladitev z ekvivalenti FHIR ali CIMI.",
+        "adl14_code": "at0004"
+    }
+}

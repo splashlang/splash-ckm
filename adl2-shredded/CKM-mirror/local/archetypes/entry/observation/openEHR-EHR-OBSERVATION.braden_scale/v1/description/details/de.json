@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Erfassung von Faktoren, die zur Bewertung der Dekubitusgefahr verwendet werden und des daraus resultierenden Braden Scores.",
+    "use": "Der Archetyp wird verwendet, um das Dekubitusrisiko von Erwachsenen und Kindern ab einem Altern von 5 Jahren zu bewerten.\r\n\r\nEs gibt zwei häufig verwendete Varianten - eine für die Anwendung im Krankenhaus sowie eine für die Anwendung zu Hause. Die Varianten unterscheiden sich in der Beschreibung des Datenelements 'Feuchtigkeit'.  Die Häufigkeit, mit der die Bettwäsche gewechselt werden muss, wird für die Anwendung zu Hause mit 'dreimal in 24 Stunden' beschrieben und für die Anwendung im Krankenhaus mit 'einmal pro Schicht'. Da beide Beschreibungen die selbe Bedeutung haben, wird in der deutschen Übersetzung (anders als in der englischen Originalversion) die Version verwendet, die im Krankenhaus angewendet wird.\r\n\r\nWährend openEHR Archetypen frei verfügbar sind, ist der Inhalt dieses Archetypen ist durch das Urheberrecht geschützt. Die Verwendung des Archetypen muss in Übereinstimmung mit den Bedingungen erfolgen, die durch die Eigentümerinnen des Urheberrechts festgelegt wurden.\r\n\r\nCopyright statement: Barbara Braden and Nancy Bergstrom, 1988 All rights reserved",
+    "misuse": "Der Archetyp darf nicht ohne Kenntnisnahme der Bestimmungen durch das Urheberrecht verwendet werden. Weitere Informationen unter http://bradenscale.com/copyright.htm.\r\n\r\nDie Braden-Skala ist nicht für die Anwendung bei Kindern zwischen 21 Tagen und 5 Jahren bestimmt. Hier sollte ein für die pädiatrische Braden-Skala konzipierter Archetyp verwendet werden. \r\n\r\nDie Braden-Skala ist nicht für die Anwendung bei nicht bei Kindern unter 21 Tagen bestimmt. Hier sollte ein für die neonatale Braden-Skala konzipierter Archetyp verwendet werden. \r\n",
+    "keywords": [
+        "Dekubitus, Druckbelastung, Geschwür, Braden, Erwachsene, Skala"
+    ]
+}

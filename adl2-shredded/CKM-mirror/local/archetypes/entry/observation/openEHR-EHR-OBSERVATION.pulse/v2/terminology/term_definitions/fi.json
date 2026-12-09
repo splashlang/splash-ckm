@@ -1,0 +1,284 @@
+{
+    "id1": {
+        "text": "Pulssi/syke",
+        "description": "*The rate and associated attributes for a pulse or heart beat. (en)",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Mikä tahansa tapahtuma",
+        "description": "Oletusarvoinen, määrittämättömänä ajanhetkenä tai ajanjaksolla ilmenevä tapahtuma, joka voi olla määritetty tarkasti jossakin mallissa tai suorituksen aikana.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Taajuus",
+        "description": "*The rate of the pulse or heart beat, measured in beats per minute. (en)",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Säännöllinen?",
+        "description": "Onko pulssi tai syke säännöllinen?",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Säännöllinen",
+        "description": "Syke on säännöllinen.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Säännöllisesti epäsäännöllinen",
+        "description": "Syke on epäsäännöllinen, mutta säännöllisellä tavalla. Esimerkiksi yksittäinen puuttuva lyönti joka n:nnen lyönnin välein.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Epäsäännöllisesti epäsäännöllinen",
+        "description": "Syke on epäsäännöllinen kaoottisella ja ennustamattomalla tavalla. Esimerkiksi eteisvärinä.",
+        "adl14_code": "at0008"
+    },
+    "id14": {
+        "text": "Asento",
+        "description": "Tutkittavan kehon asento havainnoinnin aikana.",
+        "adl14_code": "at0013"
+    },
+    "at1000": {
+        "text": "Makuulla",
+        "description": "Tutkittava oli makuulla.",
+        "adl14_code": "at1000"
+    },
+    "at1001": {
+        "text": "Istuen",
+        "description": "Tutkittava istui (esimerkiksi vuoteella tai tuolissa).",
+        "adl14_code": "at1001"
+    },
+    "at1002": {
+        "text": "Taaksepäin nojaten",
+        "description": "Tutkittava nojasi taaksepäin noin 45 asteen kulmassa jalat nostettuina lantion tasalle.",
+        "adl14_code": "at1002"
+    },
+    "at1003": {
+        "text": "Seisten/pystyssä",
+        "description": "Tutkittava istui, käveli tai juoksi.",
+        "adl14_code": "at1003"
+    },
+    "id1005": {
+        "text": "Läsnäolo",
+        "description": "Pulssin tai sykkeen läsnäolo.",
+        "comment": "*It can be implied that the pulse or heart beat is present if Rate >0 /min. (en)",
+        "adl14_code": "at1005"
+    },
+    "id1013": {
+        "text": "Laite",
+        "description": "Tietoja pulssin tai sykkeen mittaamiseen käytetystä laitteesta.",
+        "adl14_code": "at1013"
+    },
+    "id1017": {
+        "text": "Rasitus",
+        "description": "Tietoja ruumiillisesta rasituksesta tutkimuksen aikana.",
+        "adl14_code": "at1017"
+    },
+    "id1018": {
+        "text": "Sekoittavat tekijät",
+        "description": "Kertomusmuodossa oleva kuvaus satunnaistekijöistä, jotka saattavat vaikuttaa fysikaalisten löydösten tulkintaan.",
+        "comment": "For example, presence of a pacemaker, level of anxiety; pain or fever etc.",
+        "adl14_code": "at1018"
+    },
+    "id1019": {
+        "text": "Menetelmä",
+        "description": "Pulssin tai sykkeen havainnointiin käytettävä menetelmä.",
+        "comment": "For example, auscultation or electronic monitoring. ",
+        "adl14_code": "at1019"
+    },
+    "id1022": {
+        "text": "Kliininen kuvaus",
+        "description": "Kertomusmuodossa oleva kuvaus pulssista tai sykkeestä.",
+        "adl14_code": "at1022"
+    },
+    "id1023": {
+        "text": "Kliininen tulkinta",
+        "description": "Yksittäinen sana, fraasi tai lyhyt kuvaus joka edustaa pulssi- tai sykelöydöksen (ml. rytmi) kliinistä merkitystä.",
+        "comment": "Coding with a terminology is preferred, where possible. For example: Bradycardia, Extrasystoles or Sinus rhythm. Multiple statements are allowed. ",
+        "adl14_code": "at1023"
+    },
+    "at1024": {
+        "text": "Havaittu",
+        "description": "Pulssi tai syke on havaittavissa.",
+        "adl14_code": "at1024"
+    },
+    "at1025": {
+        "text": "Ei havaittu",
+        "description": "Pulssi tai syke ei ole havaittavissa.",
+        "adl14_code": "at1025"
+    },
+    "at1028": {
+        "text": "Epäsäännöllinen",
+        "description": "Syke on epäsäännöllinen.",
+        "adl14_code": "at1028"
+    },
+    "id1030": {
+        "text": "Luonne",
+        "description": "Kuvaus pulssin tai sykkeen luonteesta.",
+        "comment": "Coding with a terminology is desired, where possible. For example: full, thready, bounding, slow rising, or collapsing. Multiple terms may be recorded.",
+        "adl14_code": "at1030"
+    },
+    "at1032": {
+        "text": "Palpaatio",
+        "description": "Löydökset havaitaan havaitsijan koskettaessa tutkittavaa fyysisesti.",
+        "adl14_code": "at1032"
+    },
+    "at1033": {
+        "text": "Auskultaatio",
+        "description": "Löydökset havaitaan jonkin laitteen avulla, esimerkiksi stetoskoopilla.",
+        "adl14_code": "at1033"
+    },
+    "at1034": {
+        "text": "Automaattinen, kajoamaton",
+        "description": "Löydökset havaitaan kajoamattomasti jonkin laitteen avulla, esimerkiksi pulssioksimetrilla tai stetoskoopilla.",
+        "adl14_code": "at1034"
+    },
+    "id1036": {
+        "text": "Korkein",
+        "description": "Korkein rasituksen aikana havaittu syke.",
+        "adl14_code": "at1036"
+    },
+    "id1037": {
+        "text": "Kehon kohta",
+        "description": "Kehon kohta, josta pulssi tai syke havaittiin.",
+        "adl14_code": "at1037"
+    },
+    "at1038": {
+        "text": "Värttinävaltimo – vasen",
+        "description": "Vasen värttinävaltimo.",
+        "adl14_code": "at1038"
+    },
+    "at1039": {
+        "text": "Värttinävaltimo – oikea",
+        "description": "Oikea värttinävaltimo.",
+        "adl14_code": "at1039"
+    },
+    "at1040": {
+        "text": "Sydän",
+        "description": "Sydämen alue.",
+        "adl14_code": "at1040"
+    },
+    "at1041": {
+        "text": "Kaulavaltimo – vasen",
+        "description": "Vasen kaulavaltimo.",
+        "adl14_code": "at1041"
+    },
+    "at1042": {
+        "text": "Kaulavaltimo – oikea",
+        "description": "Oikea kaulavaltimo.",
+        "adl14_code": "at1042"
+    },
+    "at1043": {
+        "text": "Reisivaltimo – vasen",
+        "description": "Vasen reisivaltimo.",
+        "adl14_code": "at1043"
+    },
+    "at1044": {
+        "text": "Reisivaltimo – oikea",
+        "description": "Oikea reisivaltimo.",
+        "adl14_code": "at1044"
+    },
+    "at1047": {
+        "text": "Sormi",
+        "description": "Tarkemmin määrittämätön sormi.",
+        "adl14_code": "at1047"
+    },
+    "at1048": {
+        "text": "Olkavarsivaltimo - vasen",
+        "description": "Vasen olkavarsivaltimo.",
+        "adl14_code": "at1048"
+    },
+    "at1049": {
+        "text": "Olkavarsivaltimo - oikea",
+        "description": "Oikea olkavarsivaltimo.",
+        "adl14_code": "at1049"
+    },
+    "at1050": {
+        "text": "Automaattinen, kajoava",
+        "description": "Löydökset havaitaan kajoavasti jonkin laitteen avulla, kuten valtimokatetrilla.",
+        "adl14_code": "at1050"
+    },
+    "at1051": {
+        "text": "Korvalehti",
+        "description": "Tarkemmin määrittämätön korvalehti.",
+        "adl14_code": "at1051"
+    },
+    "at1054": {
+        "text": "Varvas",
+        "description": "Tarkemmin määrittämätön varvas.",
+        "adl14_code": "at1054"
+    },
+    "id1055": {
+        "text": "Tyypiltään epäsäännöllinen",
+        "description": "Epäsäännöllisen pulssin tai sykkeen tarkempi luonnehdinta.",
+        "comment": "Selection of a value from this value set is only valid if 'Irregular' is selected from the 'Regularity' data element.",
+        "adl14_code": "at1055"
+    },
+    "id1056": {
+        "text": "Laajennus",
+        "description": "Lisätiedot, joita tarvitaan paikallisen sisällön kirjaamiseksi tai yhtenäistämiseksi muiden viitemallien tai formalismien kanssa.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at1056"
+    },
+    "at1057": {
+        "text": "Kliininen tulkinta",
+        "description": "Yleinen otsikko, jonka alle voidaan kirjata jokin tai kaikki lausunnot pulssista tai sykkeestä.",
+        "adl14_code": "at1057"
+    },
+    "at1058": {
+        "text": "Rytmi",
+        "description": "Nimenomainen johtopäätös pulssin tai sykkeen rytmistä, perustuu sykkeeseen, sykkeen ominaisuuksiin ja muihin tutkimuksessa havaittuihin ominaispiirteisiin.",
+        "adl14_code": "at1058"
+    },
+    "id1059": {
+        "text": "Kommentti",
+        "description": "Pulssi- tai sykelöydösten kertomusmuodossa olevat lisätiedot, joita ei voida ilmoittaa muissa kentissä.",
+        "adl14_code": "at1059"
+    },
+    "ac9000": {
+        "text": "Läsnäolo (synthesised)",
+        "description": "Pulssin tai sykkeen läsnäolo. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Frequency (en)",
+        "description": "* Frequency (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Säännöllinen? (synthesised)",
+        "description": "Onko pulssi tai syke säännöllinen? (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Tyypiltään epäsäännöllinen (synthesised)",
+        "description": "Epäsäännöllisen pulssin tai sykkeen tarkempi luonnehdinta. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Kliininen tulkinta (synthesised)",
+        "description": "Yksittäinen sana, fraasi tai lyhyt kuvaus joka edustaa pulssi- tai sykelöydöksen (ml. rytmi) kliinistä merkitystä. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "Asento (synthesised)",
+        "description": "Tutkittavan kehon asento havainnoinnin aikana. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "at9006": {
+        "text": "* maximum (en)",
+        "description": "* maximum (en)",
+        "adl14_code": "at9006"
+    },
+    "ac9007": {
+        "text": "Menetelmä (synthesised)",
+        "description": "Pulssin tai sykkeen havainnointiin käytettävä menetelmä. (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "Kehon kohta (synthesised)",
+        "description": "Kehon kohta, josta pulssi tai syke havaittiin. (synthesised)",
+        "adl14_code": "ac9008"
+    }
+}

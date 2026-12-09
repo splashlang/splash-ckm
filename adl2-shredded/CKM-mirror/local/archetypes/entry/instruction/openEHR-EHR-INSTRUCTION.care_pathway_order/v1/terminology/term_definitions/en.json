@@ -1,0 +1,77 @@
+{
+    "id1": {
+        "text": "Care pathway order",
+        "description": "An order for a standardised care pathway for a specific condition or treatment.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Order",
+        "description": "Details of the requested order.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Care pathway name",
+        "description": "The name of the care pathway.",
+        "comment": "For example: 'Breast cancer pathway' or 'STEMI pathway'. Coding of the care pathway name with a terminology is preferred, where possible.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Start date/time",
+        "description": "Date/time when the ordered care pathway should commence.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Description",
+        "description": "Narrative description about the care pathway order, including any relevant details about how the pathway is intended to be carried out.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Additional details",
+        "description": "Additional structured details about the care pathway order.",
+        "adl14_code": "at0006"
+    },
+    "id11": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0010"
+    },
+    "id14": {
+        "text": "Comment",
+        "description": "Additional narrative about the care pathway order not captured in other fields.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Clinical indication",
+        "description": "The clinical reason for ordering care pathway.",
+        "comment": "For example: 'Cancer'. Coding of the clinical indication with a terminology is preferred, where possible.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "End date/time",
+        "description": "Date/time when the ordered care pathway should end.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Review due",
+        "description": "The date when the care pathway order is intended to be reviewed.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Knowledge base reference",
+        "description": "Structured details about a knowledge base item used in the care pathway order.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Order identifier",
+        "description": "Unique identifier for this specific care pathway order for the individual.",
+        "comment": "This element identifies this specific care pathway order, not the pathway template or protocol itself. It may be used to group all related ACTION and INSTRUCTION compositions belonging to the same patient's care pathway order. The identifier may be issued externally, for example by a national pathway registry or a referring organisation. Multiple occurrences allow more than one identifier to be recorded simultaneously if required.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Parent order identifier",
+        "description": "Unique identifier of the parent of this pathway order, where an overarching pathway contains distinct predefined phases.",
+        "comment": "For example: an oncology protocol pathway may be the parent of a neoadjuvant therapy pathway.",
+        "adl14_code": "at0019"
+    }
+}

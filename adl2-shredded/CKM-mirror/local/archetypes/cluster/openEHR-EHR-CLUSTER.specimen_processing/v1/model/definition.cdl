@@ -1,0 +1,62 @@
+	CLUSTER[id1] matches {
+		items cardinality matches {1..*; unordered} matches {
+			ELEMENT[id95] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9000] 
+				}
+			}
+			ELEMENT[id90] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9001] 
+				}
+			}
+			ELEMENT[id75] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9002] 
+				}
+			}
+			ELEMENT[id97] occurrences matches {0..1} matches {
+				value matches {
+					DV_DATE_TIME[id9003] 
+				}
+			}
+			ELEMENT[id98] occurrences matches {0..1} matches {
+				value matches {
+					DV_DATE_TIME[id9004] 
+				}
+			}
+			ELEMENT[id92] matches {
+				value matches {
+					DV_TEXT[id9005] 
+				}
+			}
+			allow_archetype CLUSTER[id89] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.device\.v1\..*/}
+			}
+			CLUSTER[id87] matches {
+				items cardinality matches {1..*; unordered} matches {
+					ELEMENT[id72] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9006] 
+							DV_COUNT[id9007] 
+						}
+					}
+					allow_archetype CLUSTER[id93] matches {
+						include
+							archetype_id/value matches {/openEHR-EHR-CLUSTER\.specimen_processing\.v1\..*/}
+					}
+				}
+			}
+			allow_archetype CLUSTER[id94] matches {
+				include
+					archetype_id/value matches {/.*/}
+			}
+			ELEMENT[id96] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9008] 
+				}
+			}
+		}
+	}
+

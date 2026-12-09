@@ -1,0 +1,21 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Darstellung einer beständigen und sich entwickelnden Zusammenfassung von Informationen über Lifestyle-Entscheidungen und -Aktivitäten, die den gesundheitlichen Zustand, die klinische Entscheidungsfindung und die Gesundheitsversorgung beeinflussen könnten.",
+    "use": "Verwenden Sie diesen Archetyp, um eine beständige und sich entwickelnde Zusammenfassung von Informationen über relevante Lifestyle-Entscheidungen und -Aktivitäten, die den gesundheitlichen Zustand, die klinische Entscheidungsfindung und die Gesundheitsversorgung beeinflussen könnten, zu erstellen.\r\n\r\nDer Umfang der Darstellung beinhaltet folgende Elemente, ist aber nicht auf diese beschränkt: eine Übersicht über das Rauchverhalten und Tabakkonsum, den Alkoholkonsum; den Gebrauch von Substanzen; Glücksspiele; über die körperliche Aktivität; Ernährung und Essverhalten; die sexuelle Gesundheit.\r\n\r\nDieser Archetyp wird normalerweise als beständige Liste behandelt. Es gibt jedoch Situationen, in denen die Liste innerhalb der episodischen Behandlung verwendet werden kann und zusätzliche Attribute wie Kontext usw. erforderlich sind, um eine genaue Aufzeichnung zu ermöglichen. Das openEHR-Referenzmodell ermöglicht derzeit Aufzeichnung von Kontexten nur in Event-basierten COMPOSITION-Archetypen. Infolgedessen wurde dieser Archetyp als Event und nicht als beständige COMPOSITION modelliert, um die Flexibilität zu ermöglichen - so können dann einige klinische Systeme die Lebensstilfaktoren für Behandlungsepisoden sicher verwalten, während andere sich dafür entscheiden, diese COMPOSITION zu implementieren, um dauerhaft zu handeln.\r\n\r\nDas initiale Design des Archetyps, wurde durch das iCareNet Antenatal Shared Care Plan Projekt, Northern Territory, Australia gefördert.",
+    "misuse": "Nicht zur Darstellung einer Reihe von OBSERVATION-Archetypen über aktuelle Aktivitäten verwenden, wie sie beispielsweise verwendet werden können um ein Tagebuch über den Alkoholkonsum, oder über das Ausführen einer bestimmten körperlichen Tätigkeit zu erstellen.",
+    "keywords": [
+        "Leben",
+        "Stil",
+        "Lebensstil",
+        "Risiko",
+        "Faktor",
+        "Tabak",
+        "Rauchen",
+        "Alkohol",
+        "Sucht",
+        "Ernährung",
+        "Diät",
+        "Übung",
+        "Bewegung"
+    ]
+}

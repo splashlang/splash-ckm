@@ -1,0 +1,75 @@
+{
+    "id1": {
+        "text": "Fysiske dimensjoner",
+        "description": "De romlige målene til en anatomisk struktur, et objekt eller en væske som er en del av, finnes i, eller stammer fra et individ.",
+        "adl14_code": "at0000"
+    },
+    "id47": {
+        "text": "Volum",
+        "description": "Mengden tredimensjonalt rom som opptas av en struktur eller et objekt.",
+        "adl14_code": "at0046"
+    },
+    "id50": {
+        "text": "Lengde",
+        "description": "Den lengste dimensjonen til en anatomisk struktur eller et objekt, vanligvis orientert i henhold til den primære anatomiske eller longitudinale akse.",
+        "comment": "Dette dataelementet har multiple forekomster for å tillate registrering av mer enn én lengde.\r\n\r\nDersom orienteringen til en anatomisk struktur eller et objekt er uklar, kan hver dimensjon registreres ved å bruke det samme dataelementet gjentatte ganger, for eksempel: «lengde × lengde × lengde».",
+        "adl14_code": "at0049"
+    },
+    "id51": {
+        "text": "Bredde",
+        "description": "Dimensjonen som står vinkelrett på lengden, målt i koronalretning (venstre-til-høyre) eller tverrretning (side-til-side) — ofte den nest lengste aksen.",
+        "comment": "Dette dataelementet har multiple forekomster for å tillate registrering av mer enn én bredde, for eksempel den bredeste og smaleste delen av en masse som er avvikende.",
+        "adl14_code": "at0050"
+    },
+    "id53": {
+        "text": "Diameter",
+        "description": "Lengden av en rett linje som går gjennom midten av et objekt fra én side til motsatt side, vanligvis målt over den bredeste delen.",
+        "comment": "Dette dataelementet har multiple forekomster for å tillate registrering av mer enn én måling.\r\n\r\nHvis orienteringen til en anatomisk struktur eller et objekt er uklar, bruk flere forekomster av det samme dataelementet for å registrere diameteren langs to eller flere akser uten en spesifikk retning. For eksempel en lesjon med diametre registrert som 3 mm × 4 mm, som angir målinger langs to vinkelrette akser uten å spesifisere hva som er lengde eller bredde.",
+        "adl14_code": "at0052"
+    },
+    "id54": {
+        "text": "Dybde",
+        "description": "Den vertikale avstanden fra en nøytral basis- eller referanseflate til et lavere punkt på en anatomisk struktur eller et objekt.",
+        "comment": "For eksempel dybden på et sår målt fra den normale hudoverflaten.\r\n\r\nDette dataelementet har multiple forekomster for å tillate registrering av for eksempel den dypeste og grunneste delen av en hudlesjon, eller den maksimale og minimale dybden av en indre svulst i bløtvev.",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "Høyde",
+        "description": "Den vertikale avstanden fra en nøytral basis- eller referanseflate til et høyere punkt på en anatomisk struktur eller et objekt.",
+        "comment": "For eksempel høyden på en lesjon over den normale hudoverflaten, eller høyden på en prøvemateriale fra bordoverflaten.\r\n\r\nDette dataelementet har multiple forekomster for å tillate registrering av mer enn én høyde, for eksempel den maksimale og minimale høyden på en svulst over hudoverflaten.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Omkrets",
+        "description": "Den lineære avstanden rundt ytterkanten eller yttergrensen av et objekt.",
+        "comment": "På norsk refereres både uregelmessige eller polygonale former og sirkulære eller nesten sirkulære former som omkrets. Tilsvarene er \"perimeter\" og \"circumference\" på engelsk, og dataelementet har derfor blitt gitt navnet \"Circumference/perimeter\" på i den orignale språkdrakten.\r\n\r\nDette dataelementet har multiple forekomster for å tillate registrering av mer enn én måling. For eksempel den indre og ytre omkretsen av et arr eller en ujevn hudforandring, eller den indre og ytre omkretsen av en cyste eller knute målt på ulike steder.",
+        "adl14_code": "at0055"
+    },
+    "id81": {
+        "text": "Radius",
+        "description": "Lengden av en rett linje fra midten av et objekt til dets overflate eller yttergrense, vanligvis tilsvarende halvparten av diameteren.",
+        "comment": "Dette dataelementet har multiple forekomster for å tillate registrering av mer enn én måling, for eksempel maksimal og minimal radius av en cyste eller knute.",
+        "adl14_code": "at0080"
+    },
+    "id82": {
+        "text": "Areal",
+        "description": "Det beregnede arealet av strukturen/objektet i to dimensjoner.",
+        "adl14_code": "at0081"
+    },
+    "id83": {
+        "text": "Tykkelse",
+        "description": "Avstanden mellom to motsatte flater eller grenser på en anatomisk struktur eller et objekt.",
+        "comment": "For eksempel tykkelsen på et vevslag, en organvegg eller en vevsbit fra en biopsi.\r\n\r\nDette dataelementet har multiple forekomster for å tillate registrering av mer enn én måling, for eksempel den maksimale og minimale tykkelsen på en cystevegg.",
+        "adl14_code": "at0082"
+    },
+    "at9000": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* Area (en)",
+        "description": "* Area (en)",
+        "adl14_code": "at9001"
+    }
+}

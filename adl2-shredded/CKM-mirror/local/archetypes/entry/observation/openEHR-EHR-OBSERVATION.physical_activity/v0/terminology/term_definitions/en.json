@@ -1,0 +1,89 @@
+{
+    "id1": {
+        "text": "Physical activity",
+        "description": "Measurement of the actual physical activity of an individual.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Physical activity level (PAL)",
+        "description": "Calculated physical activity level (PAL) of an individual.",
+        "adl14_code": "at0004"
+    },
+    "id9": {
+        "text": "Techniques",
+        "description": "Details of the techiniques used to assess the body part.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Direct Observation",
+        "description": "Is carried out by observers who watch or videotape activies performed by the subjects and quantify them.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Questionnaires",
+        "description": "Quantifying physical activity in daily life through questionnaire and diaries has the advantage of being inexpensive  and easy to apply. E.g.: International physical activity questionnaire; Physical activity questionnaire by Crocker et al. 1997; Behavioral risk factor surveillance system, etc.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Motion sensors",
+        "description": "Electronic or mechanical methods (Motion sensors are instruments used to detect body movement which can be used to objectively quantify physical activity in daily life over a period.",
+        "adl14_code": "at0011"
+    },
+    "id16": {
+        "text": "Physical activity category",
+        "description": "The category of the physical activity level (PAL) of an individual.",
+        "comment": "Note: This data element is to be used when recording the category at a specified point in time or during a specified period of time. If the intent is to record the typical activity as a summative statement then use the similar data point in the EVALUATION.physical_activity_summary.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Extremely inactive",
+        "description": "The individual is extremely inactive, for example a bedridden patient.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Sedentary",
+        "description": "The individual spends most of their time sitting, for example an office worker getting little or no exercise.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Moderately active",
+        "description": "The individual is moerately active, for example a construction worker or a person running one hour daily.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Vigorously active",
+        "description": "The individual is very active, for example a manual labourer or a person swimming two hours daily.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Extremely active",
+        "description": "The individual is extremely active, for example a competitive cyclist.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Exclusion",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0021"
+    },
+    "at9000": {
+        "text": "Qualified real",
+        "description": "Qualified real",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Physical activity category (synthesised)",
+        "description": "The category of the physical activity level (PAL) of an individual. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Techniques (synthesised)",
+        "description": "Details of the techiniques used to assess the body part. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

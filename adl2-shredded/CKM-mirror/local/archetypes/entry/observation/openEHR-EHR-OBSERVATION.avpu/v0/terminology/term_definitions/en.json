@@ -1,0 +1,64 @@
+{
+    "id1": {
+        "text": "AVPU",
+        "description": "Simple scale used as part of an assessment to measure and record an individual's level of consciousness. AVPU is an acronym for 'Alert', 'Voice', 'Pain', 'Unresponsive'.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Observation",
+        "description": "The observation of the patient's level of consciousness.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Alert",
+        "description": "Eyes open spontaneously, oriented speech, obeys commands.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Voice",
+        "description": "Any verbal, motor or eye response to a voice stimulus.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Pain",
+        "description": "Any verbal, motor or eye response to a pain stimulus, such as pressing the nail root, but not to voice stimulus.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Unresponsive",
+        "description": "No response to voice or pain stimuli.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Pain stimulus",
+        "description": "Description of the type of pain stimulus used to elicit the observation.",
+        "comment": "This element should be coded with a terminology, where possible. For example: pressing the nail root or the sternum.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "e.g. Local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Comment",
+        "description": "Additional narrative about the observation, not captured in other fields.",
+        "adl14_code": "at0012"
+    },
+    "id15": {
+        "text": "Confounding factors",
+        "description": "Narrative description of any issues or factors that may impact on the observation.",
+        "adl14_code": "at0014"
+    },
+    "ac9000": {
+        "text": "Observation (synthesised)",
+        "description": "The observation of the patient's level of consciousness. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

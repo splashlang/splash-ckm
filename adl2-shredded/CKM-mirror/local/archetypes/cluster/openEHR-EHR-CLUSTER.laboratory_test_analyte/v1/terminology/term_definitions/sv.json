@@ -1,0 +1,138 @@
+{
+    "id1": {
+        "text": "Analysresultat",
+        "description": "Resultatet för en enskild analys i en laboratorieundersökning.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Analysresultat",
+        "description": "Analysresultatets värde",
+        "comment": "Till exempel \"7,3 mmol/L\" eller \"Förhöjd\". Datatypen \"Any\", som är en odefinierad datatyp, måste begränsas till en lämplig datatyp i en specialisering, mall eller applikation. Datatypen \"Quantity\" har attribut från referensmodellen som täcker flaggor för normal/onormal, referensområden och approximationer.\r\nSe https://specifications.openehr.org/releases/RM/latest/data_types.html#_dv_quantity_class för mer information.",
+        "hl7v2_mapping": "OBX.2, OBX.5, OBX.6, OBX.7, OBX.8",
+        "fhir_mapping": "Observation.value[x]",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Kommentar",
+        "description": "Ytterligare fritext om analysresultatet som inte fångas av andra dataelement.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Vägledning för referensintervall",
+        "description": "Ytterligare vägledning för information om referensintervallet är tillämpbart för detta resultat. Kan innehålla text eller kodad text med råd om huruvida resultatet ligger inom det normala intervallet.\r\n",
+        "comment": "Till exempel \"inom normalområde avseende ålder och kön\".",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Resultatstatus",
+        "description": "Status för analysresultatet.",
+        "comment": "Värdena har valts specifikt för att motsvara de i HL7 FHIR-resursen \"Diagnostic report\", som historiskt kommer från praxis i HL7 v2. Andra lokala koder eller termer kan användas med datatypen \"Fri eller kodad text\".\r\n\r\nDet här fältet kan repeteras för att stödja användningsfall där behov finns av flera statustyper.",
+        "hl7v2_mapping": "OBX.11",
+        "fhir_mapping": "Observation.status",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Tidsangivelse för resultatstatus",
+        "description": "Datum och tid då analysresultatet utfärdades för den aktuella resultatstatusen.",
+        "adl14_code": "at0006"
+    },
+    "id15": {
+        "text": "Detaljer om analysresultat",
+        "description": "Ytterligare detaljer om ett enskilt analysresultat.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Registrerad",
+        "description": "Analysen är registrerad i laboratoriesystemet, men resultatet är ej ännu tillgängligt.\r\n\r\n",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Partiellt resultat",
+        "description": "Detta är ett partiellt (dvs. initialt eller preliminärt) testresultat: Data i resultatet kan vara ofullständiga eller obekräftade.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Preliminärt resultat",
+        "description": "Verifierade tidiga resultat är tillgängliga, men inte alla resultat är slutgiltiga. Detta är en underkategori av \"Partiellt resultat\".",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Slutgiltigt resultat",
+        "description": "Testresultatet är fullständigt och verifierat av en auktoriserad person.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Slutgiltigt resultat, korrigerat",
+        "description": "Resultatet har korrigerats efter att tidigare ha varit markerat som slutgiltigt. Detta är en underkategori av \"Slutgiltigt resultat, reviderat\".",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Slutgiltigt resultat, reviderat",
+        "description": "Resultatet har reviderats och ändrats efter att tidigare ha varit markerat som slutgiltigt.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Slutgiltigt resultat, tillägg",
+        "description": "Efter att ha slutförts har resultatrapporten ändrats genom att nytt innehåll har inkluderats. Det befintliga innehållet är oförändrat. Detta är en underkategori av ”Slutgiltigt svar, reviderat”.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Felaktigt registrerat resultat",
+        "description": "Analysresultatet har dragits tillbaka efter att ha varit i status \"Slutgiltigt resultat\".",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Avbrutet",
+        "description": "Resultatet är inte tillgängligt eftersom testet inte har startats eller inte slutförts (kallas även ibland för \"inställt\").",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Analysnamn",
+        "description": "Namnet på analysen.",
+        "comment": "Värdet för detta fält anges vanligtvis i en specialisering av den här arketypen, i en mall eller i applikationen. Till exempel \"S-natrium\" eller \"hemoglobin\". Det rekommenderas starkt att koda med en terminologi såsom exempelvis NPU, LOINC, SNOMED CT eller lokala kodverk.",
+        "hl7v2_mapping": "OBX.3",
+        "fhir_mapping": "Observation.code",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Tidpunkt för validering",
+        "description": "Datum och tid då analysresultatet validerades medicinskt i laboratoriet.\r\n",
+        "comment": "I många fall antas 'resultatstatus' inkludera medicinsk validering, dvs. ett \"slutligt\" resultat antas vara medicinskt validerat. I andra fall kommer detta att registreras och rapporteras separat med hjälp av detta fält.\r\n\r\n\r\n",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Provmaterial",
+        "description": "Identifiering av det provmaterial som använts för analysresultatet.",
+        "comment": "I vissa situationer kommer en arketyp för laboratorietestresultat (OBSERVATION.Laboratory_test_result) att innehålla flera arketyper för provmaterial (Specimen) och flera arketyper för analysresultat (Laboratory_analyte_result). I dessa situationer måste man använda detta dataelement för att kunna koppla resultaten till rätt provmaterial.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Rapporteringsordning",
+        "description": "Den faktiska positionen för ett enskilt analysresultat i den totala rapporteringsordningen.\r\n\r\n\r\n\r\n",
+        "comment": "Till exempel 1, 2 eller 3. Om flera analysresultat rapporteras visar detta värde var i ordningsföljden detta resultat har besvarats. \r\n\r\n\r\n\r\n",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Testmetod",
+        "description": "Beskrivning av metoden som har använts för att utföra testet specifikt för denna analyt.\r\n",
+        "comment": "Om testmetoden gäller för en hel panel kan testmetoden fångas med hjälp av dataelementet 'Testmetod' i OBSERVATION.laboratory_test_result.",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "*Analysis performed time (en)",
+        "description": "*The date and time when the analyte result was performed in the laboratory by a healthcare practitioner. (en)",
+        "comment": "*Represents the actual analysis timestamp, independent of when the result is recorded or reported. (en)",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "*Accredited (en)",
+        "description": "*Indicates whether the analytical method used for this analyte is accredited. (en)",
+        "comment": "*Supports quality assurance and regulatory compliance by specifying whether the laboratory analysis was performed under an accredited method. (en)",
+        "adl14_code": "at0032"
+    },
+    "ac9000": {
+        "text": "Resultatstatus (synthesised)",
+        "description": "Status för analysresultatet. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

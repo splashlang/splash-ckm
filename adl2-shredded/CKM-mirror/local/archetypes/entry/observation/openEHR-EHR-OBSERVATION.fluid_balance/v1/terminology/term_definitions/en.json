@@ -1,0 +1,61 @@
+{
+    "id1": {
+        "text": "Fluid balance",
+        "description": "The difference between fluid input and output during a specified interval of time.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any interval event",
+        "description": "Unspecified interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Insensible loss",
+        "description": "The amount of fluid loss by evaporation from the skin and respiratory tract.",
+        "comment": "The insensible loss is calculated using a range of parameters, including: body weight, body temperature, time in open surgery and use of a mechanical ventilator.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Total input",
+        "description": "The total amount of fluid administered or ingested during a specified interval of time.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Total output",
+        "description": "The total amount of fluid lost or excreted during a specified interval of time.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Fluid balance",
+        "description": "The difference between fluid input and output during a specified interval of time.",
+        "comment": "Fluid Balance = Total Fluid Input - (Total Fluid Output + Insensible Loss).",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "24 hour total",
+        "description": "Total fluid volume recorded during an interval of 24 hour duration.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Insensible loss formula",
+        "description": "The formula used to calculate the amount of insensible loss.",
+        "comment": "For example: \"10 ml/kg/day when not intubated\"; \"5 ml/kg/day when intubated\"; and \"+10% per degree celcius over 37C\". \r\n",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0011"
+    },
+    "at9000": {
+        "text": "Volume",
+        "description": "Volume",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "total",
+        "description": "total",
+        "adl14_code": "at9001"
+    }
+}

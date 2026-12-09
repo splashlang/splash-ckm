@@ -1,0 +1,51 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=70e1c139-739e-42be-992a-bb1891d222e8; build_uid=f27a8630-fdca-43dd-8048-1baefb95a46a)
+	openEHR-EHR-EVALUATION.t_health_risk_assessment.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.health_risk.v1.2.2
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"Initial">
+	original_author = <
+		["name"] = <"????">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template d4d259b9-f4c3-417d-a4ca-d3ce23817b0a (Health risk assessment)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["MetaDataSet:Sample Set"] = <"Template metadata sample set">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"To record an assessment of health risk, including risk related to affected ratios in families.">
+			use = <"See purpose">
+		>
+	>
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0016]/items matches {
+			use_archetype CLUSTER[at0027.1, openEHR-EHR-CLUSTER.family_prevalence.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Health risk assessment">
+				description = <"Assessment of the potential and likelihood of future adverse health effects as determined by identified risk factors.">
+			>
+			["at0027.1"] = <
+				text = <"Family prevalence">
+				description = <"Family prevalence">
+			>
+		>
+	>
+

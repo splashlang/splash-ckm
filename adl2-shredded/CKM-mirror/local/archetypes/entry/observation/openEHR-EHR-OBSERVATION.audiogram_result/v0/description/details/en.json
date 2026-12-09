@@ -1,0 +1,19 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record measurements of hearing acuity using a calibrated hearing test device, and their interpretation by a clinician.",
+    "use": "Use to record measurements and related findings for a single identified test of hearing acuity, for each ear tested separately or both ears simultaneously, via air conduction and/or bone conduction, with masking when required.\r\n\r\nUse to record the interpretation of all measurements of hearing acuity for each ear or both ears if tested simultaneously, and an overall interpretation (or audiological diagnosis). \r\n\r\nThis archetype has been designed to capture hearing threshold determination for air conduction and/or bone conduction (with or without masking) for the following tests: \r\n- Pure Tone Audiometry;\r\n- Play Audiometry;\r\n- Auditory Brainstem Response; and\r\n- Visual Reinforcement Orientation Audiometry.\r\n\r\nAll of the data elements are recorded using a single method or protocol. If, during the test, any of the protocol parameters need to be modified, then the subsequent part of the test will need to be recorded within a separate instance of the test data, using the updated protocol parameters.",
+    "misuse": "Not to be used for hearing screening assessment - use the OBSERVATION.hearing_screening archetype.\r\n\r\nNot to be used to record other auditory assessments such as:\r\n- Behavioural Observation Audiometry (BOA);\r\n- Most Comfortable Listening Level (MCL) and Uncomfortable Listening Level (UCL); and\r\n- Auditory Brainstem Response (ABR) for any purpose other than hearing threshold determination.\r\nThese assessments need to be recorded in specific archetypes for the purpose.",
+    "keywords": [
+        "hearing",
+        "test",
+        "audiogram",
+        "audiometry",
+        "acuity",
+        "threshold",
+        "decibels",
+        "ABR",
+        "VROA",
+        "VRA",
+        "play"
+    ]
+}

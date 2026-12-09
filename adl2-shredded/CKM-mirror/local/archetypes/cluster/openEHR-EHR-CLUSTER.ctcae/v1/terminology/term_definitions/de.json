@@ -1,0 +1,67 @@
+{
+    "id1": {
+        "text": "Common Terminology Criteria of Adverse Events (CTCAE)",
+        "description": "Eine Rahmenstruktur zur Darstellung der CTCAE-Klassifikation eines ungünstigen und unbeabsichtigten Anzeichens, Symptoms oder einer Krankheit.",
+        "comment": "Früher bekannt als Common Toxicity Criteria (CTC).",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Kategorie",
+        "description": "Die MedDRA-Systemorganklasse (SOC) welche den CTCAE-\"Term\" (LLT) einschließt.",
+        "comment": "Dieses Element identifiziert das anatomische oder physiologische System, die Ätiologie oder den Zweck.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Term",
+        "description": "Der Name des beobachteten Anzeichens, Symptoms oder der Krankheit, dargestellt mit MedDRA Lowest Level Term (LLT).",
+        "comment": "Dieses Element kann dem entsprechenden MedDRA-Code zugeordnet werden.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Grad-Kategorie",
+        "description": "Die Kategorie, die den Schweregrad des unerwünschten Ereignisses darstellt.",
+        "comment": "Die klinischen Beschreibungen für jede „Grad-Kategorie“ sind in der veröffentlichten CTCAE v5.0-Spezifikation dokumentiert. Grad 0 wird seit CTCAE v2 nicht mehr verwendet, ermöglicht jedoch die Verwendung aller Versionen von CTCAE.",
+        "adl14_code": "at0003"
+    },
+    "id10": {
+        "text": "CTCAE-Version",
+        "description": "Die verwendete Version der CTCAE-Terminologie.",
+        "adl14_code": "at0009"
+    },
+    "at15": {
+        "text": "Grad 1",
+        "description": "Mild; ODER asymptomatisch oder milde Symptome; ODER nur klinische oder diagnostische Beobachtungen; ODER Intervention nicht indiziert.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Grad 2",
+        "description": "Mäßig; ODER minimale, lokale oder nicht-invasive Intervention angezeigt; ODER Einschränkung altersgerechter instrumenteller ADL (ADL=Activities of Daily Living).",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Grad 3",
+        "description": "Schwerwiegend oder medizinisch bedeutsam, aber nicht unmittelbar lebensbedrohlich; ODER Krankenhausaufenthalt oder Verlängerung des Krankenhausaufenthalts angezeigt; ODER Behinderung; Einschränkung der Selbstversorgung ADL (ADL=Activities of Daily Living).",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Grad 4",
+        "description": "Lebensbedrohliche Folgen ODER dringende Intervention indiziert.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Grad 5",
+        "description": "Tod in Zusammenhang zu AE.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Beschreibung des Grades",
+        "description": "Der Begriff oder Ausdruck, der die Schwere des unerwünschten Ereignisses angibt.",
+        "comment": "Dieses Element ist ein Platzhalter für den Begriff oder die Phrase, die einem identifizierten Grad zugeordnet ist. In den meisten Implementierungen wird es zur Laufzeit aus einer externen CTCAE-Wissensdatenbank oder -Ressource bezogen.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Grad 0",
+        "description": "Das Fehlen eines unerwünschten Ereignisses oder innerhalb normaler Grenzen (nur in den CTC-Versionen 1 und 2 zu finden).",
+        "adl14_code": "at0021"
+    }
+}

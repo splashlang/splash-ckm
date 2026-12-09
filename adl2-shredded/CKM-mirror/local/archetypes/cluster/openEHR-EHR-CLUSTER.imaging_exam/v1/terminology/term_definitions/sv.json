@@ -1,0 +1,46 @@
+{
+    "id1": {
+        "text": "Bilddiagnostisk undersökning av en kroppsstruktur",
+        "description": "Fynden vid en bilddiagnostisk undersökning av en specificerad kroppsstruktur eller region",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Kroppsstruktur",
+        "description": "Namn på den kroppsstruktur eller region som har undersökts.",
+        "comment": "Exempelvis ”Lever”, ”Höger fotled” eller ”Lymfkörtelgrupp”. Kodning av kroppsstrukturen med en lämplig terminologi, t.ex. SNOMED CT, rekommenderas. Om kroppsstrukturen har identifierats fullständigt i detta ”Kroppsstruktur”-fält blir datafältet ”Kroppsställe\" och SLOT för \"Strukturerad kroppslokalisation\" överflödiga.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Kroppslokalisation",
+        "description": "Namn på det område av kroppen som undersöks.\r\n",
+        "comment": "Exempelvis en lymfkörtelgrupp (kroppsstruktur) som finns i ”höger axill”. Kodning av ”Kroppslokalisation” med en terminologi, t.ex. SNOMED CT, är önskvärd. Om kroppslokalisationen har identifierats fullständigt i datafältet ”Kroppsstruktur” blir detta datafält överflödigt.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Strukturerad kroppslokalisation",
+        "description": "Strukturerade detaljer om det område av kroppen som undersöks.",
+        "comment": "Exempelvis detaljer om en relativ anatomisk lokalisation, såsom ”2 cm distalt om blindtarmen”. Om kroppslokalisationen har identifierats fullständigt i datafältet \"Kroppsstruktur\" eller \"Kroppslokalisation\" blir denna SLOT överflödig.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Bilddiagnostiskt fynd",
+        "description": "Beskrivning av de bilddiagnostiska fynd som har observerats under denna undersökning.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Ytterligare detaljer",
+        "description": "Ytterligare strukturerade detaljer om bilddiagnostiska fynd för den identifierade kroppsstrukturen eller regionen, eller fynd av relaterade strukturer.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Slutsats",
+        "description": "Enstaka ord, fras eller kort beskrivning som representerar den kliniska innebörden och betydelsen av alla bilddiagnostiska fynd för den identifierade kroppsstrukturen.",
+        "comment": "Kallas även \"Bedömning\". Exempelvis ”Ingen avvikelse upptäckt” eller ”Fri vätska närvarande”. Kodning av ”Slutsats” med en terminologi är tillåten, om det är användbart. Flera förekomster möjliggör mer än en kodad slutsats. En beskrivning kan omfatta en jämförelse med tidigare undersökningar av den identifierade kroppsstrukturen, om så är lämpligt.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Kommentar",
+        "description": "Ytterligare beskrivning av de bilddiagnostiska fynden gällande kroppsstrukturen, som inte fångas upp i andra datafält.",
+        "adl14_code": "at0007"
+    }
+}

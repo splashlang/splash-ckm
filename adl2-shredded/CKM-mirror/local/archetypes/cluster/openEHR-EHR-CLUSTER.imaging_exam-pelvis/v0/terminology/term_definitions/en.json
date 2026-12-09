@@ -1,0 +1,33 @@
+{
+    "id1.1": {
+        "text": "Imaging examination of pelvis",
+        "description": "Findings on radiological examination of the pelvis.",
+        "adl14_code": "at0000.1"
+    },
+    "id2.1": {
+        "text": "Body structure",
+        "description": "Identification of the body structure or region examined.",
+        "comment": "For example: 'Liver', 'Right ankle' or 'Lymph node group'. Coding of the body structure with an appropriate terminology, such as SNOMED CT, is recommended. If the body structure has been fully identified in this 'Body structure' element, then the 'Body site' data element and 'Structured body site' SLOT become redundant.",
+        "adl14_code": "at0001.1"
+    },
+    "at0.1": {
+        "text": "Pelvis",
+        "description": "",
+        "adl14_code": "at0.1"
+    },
+    "id0.2": {
+        "text": "Pelvic incidence",
+        "description": "The measured angle between a perpendicular line at the midpoint of the sacral endplate, and a line joining this point to the axis of the femoral head.",
+        "adl14_code": "at0.2"
+    },
+    "id0.3": {
+        "text": "Pelvic tilt",
+        "description": "The measured angle between a line running from the midpoint of the sacral endplate to the midpoint of the bifemoral heads, and the vertical axis in the sagittal plane.",
+        "adl14_code": "at0.3"
+    },
+    "at0.9000": {
+        "text": "Angle, plane",
+        "description": "Angle, plane",
+        "adl14_code": "at0.9000"
+    }
+}

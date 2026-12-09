@@ -1,0 +1,14 @@
+{
+    "language": "[ISO_639-1::pt-pt]",
+    "purpose": "Providenciar uma estrutura para registar a classificação CTCAE.",
+    "use": "Usar para providenciar uma estrutura para registo da classificação CTCAE, utilizando termos da hierarquia de terminologia MedDRA apropriada.\r\n\r\nÉ pretendido que este arquétipo seja colocado na SLOT 'Specific details' do arquétipo EVALUATION.problem_diagnosis ou do CLUSTER.symptom_sign, ou noutros arquétipos clinicamente relevantes.",
+    "misuse": "Não usar para registar detalhes de eventos adversos fora da classificação CTCAE.",
+    "keywords": [
+        "ctcea",
+        "sinal",
+        "sintoma",
+        "doença",
+        "adverso",
+        "evento"
+    ]
+}

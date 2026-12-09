@@ -1,0 +1,205 @@
+{
+    "id1": {
+        "text": "EAU NMIBC risikogruppering (2021)",
+        "description": "Den europeiske urologiforeningen (EAU) sin risikovurdering fra 2021 for ikke-muskelinvasiv blærekreft (NMIBC) stratifiserer pasienter basert på prognostiske faktorer som svulstkarakteristika, pasientens alder og WHO-graderingssystemer for urotheliale neoplasmer.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Risikogruppe",
+        "description": "Risiko for residiv basert på parametrene.",
+        "comment": "Ytterligere kliniske risikofaktorer er: alder > 70 år; multiple papillære tumorer; og tumordiameter > 3 cm.",
+        "adl14_code": "at0001"
+    },
+    "at2": {
+        "text": "Lav risiko",
+        "description": "En primær, solitær TaT1 LG/G1-svulst &lt; 3 cm i diameter uten CIS hos en pasient ≤ 70 år ELLER en primær Ta LG/G1-svulst uten CIS med maksimalt ÉN av de ytterligere kliniske risikofaktorene.",
+        "adl14_code": "at0002"
+    },
+    "at3": {
+        "text": "Middels risiko",
+        "description": "Pasienter uten CIS som ikke er inkludert i verken lav-, høy- eller svært høyrisikogruppene.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Høy risiko",
+        "description": "Alle T1 HG/G3 uten CIS, UNNTATT de som er inkludert i gruppen med svært høy risiko ELLER Alle CIS-pasienter, UNNTATT de som er inkludert i gruppen med svært høy risiko ELLER Ta LG/G2 eller T1G1, ingen CIS med alle 3 risikofaktorer ELLER Ta HG/G3 eller T1 LG, ingen CIS med minst 2 risikofaktorer ELLER T1G2 ingen CIS med minst 1 risikofaktor.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Svært høy risiko",
+        "description": "Ta HG/G3 og CIS med alle 3 risikofaktorer ELLER T1G2 og CIS med minst 2 risikofaktorer ELLER T1 HG/G3 og CIS med minst 1 risikofaktor ELLER T1 HG/G3 ingen CIS med alle 3 risikofaktorer.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Alder",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Tumorstatus",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Maksimum tumordiameter",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Primær",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Residiv",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "< 3 cm",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "≥ 3 cm",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "≤ 70 år",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "> 70 år",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Stadium",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Ta",
+        "description": "Ikke-invasiv papillær tumor begrenset til urotelet.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "T1",
+        "description": "Tumorinfiltrasjon av lamina propria, uten infiltrasjon i muscularis propria.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Samtidig CIS",
+        "description": "",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Nei",
+        "description": "",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Ja",
+        "description": "",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "WHO-grad 2004/2016",
+        "description": "",
+        "comment": "Bare ett av de to klassifiseringssystemene (WHO 1973 eller WHO 2004/2016) skal brukes om gangen.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "LMP-LG",
+        "description": "Ikke-invasive papillære tumorer med minimal atypi og ordnede celler.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "HG",
+        "description": "Tumorer med markert arkitektur og kjerneatypi, hyppige mitoser og tap av normal cellestruktur.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "WHO-grad 1973",
+        "description": "",
+        "comment": "Bare ett av de to klassifiseringssystemene (WHO 1973 eller WHO 2004/2016) skal brukes om gangen.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "G1",
+        "description": "Veldifferensierte tumorer med minimal atypi og ordnet arkitektur.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "G2",
+        "description": "Moderat differensierte tumorer med intermediær atypi og arkitektoniske uregelmessigheter.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "G3",
+        "description": "Dårlig differensierte tumorer med markert atypi, desorganisert arkitektur og hyppige mitoser.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Antall svulster",
+        "description": "",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Solitær",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Multiple",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "ac9000": {
+        "text": "Alder (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Tumorstatus (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Antall svulster (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Maksimum tumordiameter (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Stadium (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "Samtidig CIS (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "WHO-grad 2004/2016 (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "ac9007": {
+        "text": "WHO-grad 1973 (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "Risikogruppe (synthesised)",
+        "description": "Risiko for residiv basert på parametrene. (synthesised)",
+        "adl14_code": "ac9008"
+    }
+}

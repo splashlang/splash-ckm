@@ -1,0 +1,24 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record details about a single home or other residential setting of an individual during a specified period of time.",
+    "use": "Use to record details about a single home or other residential setting of an individual during a specified period of time.\r\n\r\nThe scope of this archetype is inclusive of all residential settings occupied by an individual. For example: all rented homes over time; alternating between two homes during a specified period of time; transience, such as nomadic herders moving between seasonal pastures; itinerant travellers; or homeless.\r\n\r\nAn individual may require more than one active housing record at a time. Each new residential setting or address should be recorded in a separate instance of this archetype. For example if an individual is moving from a house to another house or apartment, or moving the same mobile home from one address to another.\r\n\r\nMultiple instances of this archetype captured over time will result in the aggregation of a history of past and present housing situations.\r\n\r\nAn active, or current housing situation may be implied from a 'Date commenced' but no 'Date ceased'. \r\n\r\nIf the housing situation changes significantly, such as a change of address or type of tenure, then this should also be recorded as a separate instance of this archetype.\r\n\r\nThis archetype has been specifically designed to be used in the 'Housing record' SLOT within the EVALUATION.housing_summary archetype, but can also be used within any other ENTRY or CLUSTER archetypes, where clinically appropriate.\r\n\r\nThere may be some apparent or real overlap between the data elements in this archetype and housing/address details that may be stored as demographic details in clinical or administrative systems. These data elements have been designed specifically to support clinical purposes.",
+    "misuse": "Not to be used to record information about a physical building where an individual lives. Use CLUSTER.dwelling for this purpose.\r\n\r\nNot to be used to record information about the living arrangements for an individual. Use EVALUATION.living_arrangement for this purpose.\r\n\r\nNot to be used to record who an individual lives with. Use EVALUATION.social_network for this purpose.\r\n\r\nNot to be used to record temporary changes or episodes within a single housing record, such as being on holiday.\r\n\r\nNot to be used for detailed descriptions of health risks or exposure to hazardous substances in the home or residential setting. Use the archetypes EVALUATION.health_risk or EVALUATION.exposure for this purpose.\r\n\r\nNot to be used to record information about the housing situation of an individual at a specific point in time (for example, on June 16, 2014) or during a relative interval of time (for example 'in the past 30 days'. Use an appropriate OBSERVATION archetype for this purpose.",
+    "keywords": [
+        "housing",
+        "accommodation",
+        "residential care",
+        "home",
+        "house",
+        "apartment",
+        "homeless",
+        "rent",
+        "owner",
+        "shared",
+        "temporary",
+        "institution",
+        "flat",
+        "condo",
+        "condominium",
+        "hospice"
+    ]
+}

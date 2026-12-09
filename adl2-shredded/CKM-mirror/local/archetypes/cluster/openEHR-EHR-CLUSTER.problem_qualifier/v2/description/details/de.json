@@ -1,0 +1,16 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Darstellung eines klinischen, kontext- oder zeitspezifischen Attributs für ein bestimmtes Problem oder eine bestimmte Diagnose.",
+    "use": "Zur Darstellung eines kontext- oder zeitspezifischen Attributs, welches weitere Details liefert, die zum Zeitpunkt der Erfassung, oder im klinischen Kontext in dem das Problem, oder die Diagnose erfasst wurde, relevant ist. Das Attribut könnte zu einer anderen Zeit, oder in einem anderen klinischen Kontext, nicht angemessen sein.\r\n\r\nDieser Archetyp wurde entworfen, um in den SLOT \"Status\" des EVALUATION.problem_diagnosis Archetyps eingefügt zu werden. Die Absicht des EVALUATION.problem_diagnosis Archetyps ist es alle Informationen zu beinhalten, die in allen Kontexten relevant sein könnten. Dieser Archetyp hingegen soll nur Informationen beschreiben, welche vom Verwendungskontext abhängen. \r\n\r\nWICHTIGE ANMERKUNG ZUM IMPLEMENTIEREN DES ARCHETYPS:\r\n-Es ist weder die Absicht, noch wird impliziert, dass irgendein, oder alle Attribute in dem gleichen Kontext, oder in dem gleichen Zeitraum genutzt werden sollten. Im Gegensatz zu dem üblichen Design von Archetypen, wurde dieser Archetyp absichtlich so konzipiert, dass oft genutzte Merkmale an einer Stelle gesammelt werden können. Dies gewährleistet eine einfache Standardisierung eines sonst sehr chaotischen Bereiches der klinischen Praxis. Es ist uns bewusst, dass die Datenelemente in diesem Archetyp viele verschiedene Konzepte, und teilweise auch konkurrierende Konzepte, einschließen. Dies wurde hauptsächlich gemacht um die Notwendigkeit von mehreren, meist nur wenige Elemente beinhaltenden, Attribut-Archetypen zu vermeiden.\r\n\r\n-Manche Datenelemente sind unter Umständen widersprüchlich, wenn sie gleichzeitig in demselben Kontext genutzt werden. Zum Beispiel würde die Nutzung eines \"Inaktiven\" Problems, zusammen mit einer \"Andauernden\" Episode keinen Sinn ergeben. Aus diesem Grund sollten diese Status-Attribute mit hoher Sorgfalt genutzt werden. Sie können zwar variabel angewandt werden, aber in dem praktischen Gebrauch kann die Interoperabilität nur gewährleistet werden, wenn die Richtlinien innerhalb der klinischen Gemeinschaft in welcher das Archetyp-Paar \"Problem/Diagnose\" und \"Problem/Diagnose Attribut\" geteilt wird, klar definiert sind.\r\n\r\nFür eine vollständige DRG-Codierung sind die DRG-bezogenen Datenelemente dieses Archetyps in Kombination mit Datenelementen anderer Archetypen erforderlich.",
+    "misuse": "Nicht zur Darstellung einer Differentialdiagnose - nutze den Archetyp EVALUATION.differential_diagnosis für diesen Zweck.\r\n\r\nNicht zur Darstellung der diagnostischen Sicherheit - nutze das Datenelement \"Diagnostische Sicherheit\" innerhalb des EVALUATION.problem/diagnosis Archetyps für diesen Zweck.",
+    "keywords": [
+        "Problem",
+        "Aktiv",
+        "Inaktiv",
+        "Status",
+        "Episode",
+        "Diagnose",
+        "Attribut",
+        "Merkmal"
+    ]
+}

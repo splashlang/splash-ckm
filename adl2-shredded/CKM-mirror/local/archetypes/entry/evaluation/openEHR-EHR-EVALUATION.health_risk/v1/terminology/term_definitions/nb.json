@@ -1,0 +1,148 @@
+{
+    "id1": {
+        "text": "Helserisiko",
+        "description": "Vurdering av potensiale og sannsynlighet for fremtidige uønskede helseeffekter, bestemt ut fra spesifikke risikofaktorer.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Helserisiko",
+        "description": "Navnet på den potensielle fremtidige sykdommen, tilstanden eller helseproblemet som risikoen gjelder.",
+        "comment": "Dersom mulig foretrekkes det at \"Helserisiko\" kodes med en terminologi. Fritekst bør kun brukes dersom ingen passende terminologi er tilgjengelig. Eksempel: Risiko for kardiovaskulær sykdom, med risikofaktorene hypertensjon og hyperkolesterolemi.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Risikovurdering",
+        "description": "Evaluering av helserisikoen.",
+        "comment": "Det finnes flere måter å registrere risikovurderingen på. Datatypen Choice tillater registrering av vurderingen som enten fritekst eller verdisett (som lav, middels og høy). Datatypen proporsjon tillater registrering av prosent, ratio eller fraksjon. Datatypen kvantitet tillater registrering av desimaltall.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Berettigelse",
+        "description": "Berettigelse for risikovurderingen.",
+        "comment": "Detaljer som kan legges til dette dataelementet kan omfatte informasjon om populasjonssubgrupper etc. som risikovurderingen er gjort for.",
+        "adl14_code": "at0004"
+    },
+    "id12": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Lenke til underlag",
+        "description": "Sti til arketypen eller dataelementet der underlagsinformasjonen for risikofaktoren er lagret.\r\n",
+        "comment": "For eksempel: Lenke til siste blodtrykksverdi, røykestatus eller kolesterolmåling i journalen.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Risikofaktor",
+        "description": "Navnet på risikofaktoren.",
+        "comment": "For eksempel hypertensjon og hyperkolesterolemi, som kan brukes som del av den totale vurderingen for kardiovaskulær sykdom, eller en genetisk markør. Der det er mulig foretrekkes koding av \"Risikofaktor\" med en terminologi.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Beskrivelse",
+        "description": "Fritekst beskrivelse av risikofaktoren.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Kommentar",
+        "description": "Fritekst om risikovurderingen som ikke passer i andre felt.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Risikofaktorer",
+        "description": "Detaljer om hver enkelt mulige risikofaktor.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Tilstedeværelse",
+        "description": "Risikofaktorens tilstedeværelse.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Tilstede",
+        "description": "Risikofaktoren er tilstede hos individet.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Fraværende",
+        "description": "Risikofaktoren er ikke tilstede hos individet.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Vurderingstype",
+        "description": "Registrering av hvorvidt risikovurderingen er relativ eller absolutt.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Relativ risiko",
+        "description": "Proporsjonal sannsynlighet for at en helserelatert hendelse eller tilstand skal opptre sammenlignet med en populasjon med lignende karakteristika, som f.eks. samme alder og kjønn.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Absolutt risiko",
+        "description": "Proporsjonal sannsynlighet for at en helserelatert hendelse eller tilstand skal opptre sammenlignet med befolkningen som en helhet.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Tidsramme",
+        "description": "Tidsrammen helserisikoen er relevant i.",
+        "comment": "Risikoen for å oppleve den identifiserte \"Helserisiko\" i løpet av de neste X årene.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Sist oppdatert",
+        "description": "Datoen da risikovurderingen sist ble oppdatert.",
+        "comment": "Dette dataelementet kan tenkes å være unødvendig dersom dataene registreres og lagres ved hjelp av COMPOSITION arketyper innenfor et lukket klinisk system. Dersom risikodata hentes ut fra den opprinnelige COMPOSITION-konteksten f.eks. for å legges ved en oppsummering eller melding, blir den tidsmessige konteksten i praksis fjernet hvis arketypen brukes i en annen COMPOSITION-arketype. Dette dataelementet er eksplisitt lagt til for å tillate bevaring av kritisk tidsmessige data sammen med de kliniske dataene i alle sammenhenger. Det antas at det kliniske systemet kan kopiere datoen fra COMPOSITION-arketypen for å redusere behovet for manuell registrering av klinikeren.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Vurderingsmetode",
+        "description": "Algoritmen eller regelen som ble brukt til å gjøre risikovurderingen.\r\n",
+        "comment": "For eksempel: Framingham cardiovascular risk calculator.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Ubestemmelig",
+        "description": "Det er ikke mulig å fastslå om risikofaktoren er tilstede eller fraværende.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Detaljer",
+        "description": "Strukturerte detaljer om andre aspekter ved risikovurderingen.\r\n",
+        "comment": "For eksempel: Forekomst av risikofaktorer hos familiemedlemmer.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Moderert",
+        "description": "Risikofaktoren er identifisert som tilstede, men er deretter moderert ved behandling eller utredning.",
+        "comment": "Registrer som Sann om risikofaktoren har blitt behandlet eller utredet og risikoen fra denne risikofaktoren er vurdert som redusert. For eksempel: Nyfødt som gis gentamycin ved nyfødtintensiv har en risiko for å utvikle permanent hørselstap. Viser diagnostiske undersøkelser at det ikke finnes evidens for hørselstap første leveår, er risiko for senere hørselstap redusert, men fortsatt mulig. Dataelementet tillater at klinikere kan beskrive at risikoen er redusert, men fortsatt bør vurderes som mulig i framtiden. I praksis bør risikofaktoren vedlikeholdes i risikovurderingen i tilfelle den kan ha innvirkning på individets helse i framtiden, men flagges for å vise at innvirkning på helserisiko ikke er så stor som om den ikke hadde vært tidligere behandlet eller utredet.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Dato påvist",
+        "description": "Dato / klokkeslett da risikofaktoren ble påvist.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om risikofaktoren som ikke er fanget opp i andre felt.",
+        "adl14_code": "at0030"
+    },
+    "ac9000": {
+        "text": "Tilstedeværelse (synthesised)",
+        "description": "Risikofaktorens tilstedeværelse. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Qualified real (en)",
+        "description": "* Qualified real (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Vurderingstype (synthesised)",
+        "description": "Registrering av hvorvidt risikovurderingen er relativ eller absolutt. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

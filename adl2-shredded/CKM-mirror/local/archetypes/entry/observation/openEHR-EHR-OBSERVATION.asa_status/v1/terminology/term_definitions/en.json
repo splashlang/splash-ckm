@@ -1,0 +1,60 @@
+{
+    "id1": {
+        "text": "ASA physical status classification system",
+        "description": "Classification system adopted by the American Society of Anesthesiologists (ASA) as part of a pre-surgical risk assessment.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Classification",
+        "description": "Assessed classification of a patient.",
+        "comment": "Examples for each class can be found in the ASA (2020) reference.",
+        "adl14_code": "at0001"
+    },
+    "id17": {
+        "text": "Any point in time event",
+        "description": "Unspecified point in time event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0016"
+    },
+    "id20": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Emergency (E)",
+        "description": "Record as True if the surgery was carried out in an emergency situation.",
+        "comment": "Represented by the suffix 'E' added to the class. For example: '3E'. Class 5 is usually an emergency and is therefore almost always only designated as '5E'. The class '6E' is not valid and is simply recorded as class '6', as all organ retrieval in brain-dead patients is done urgently. Definition of an emergency can be found in the ASA (2020) reference.",
+        "adl14_code": "at0020"
+    },
+    "at3": {
+        "text": "ASA 1",
+        "description": "A normal healthy patient.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "ASA 2",
+        "description": "A patient with mild systemic disease.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "ASA 3",
+        "description": "A patient with severe systemic disease.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "ASA 4",
+        "description": "A patient with severe systemic disease that is a constant threat to life.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "ASA 5",
+        "description": "A moribund patient who is not expected to survive without the operation.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "ASA 6",
+        "description": "A declared brain-dead patient whose organs are being removed for donor purposes.",
+        "adl14_code": "at0008"
+    }
+}

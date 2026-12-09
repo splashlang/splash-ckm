@@ -1,0 +1,37 @@
+{
+    "id1": {
+        "text": "Genetisk variant - delesjon-insersjon",
+        "description": "En endring i DNA-sekvensen hvor en eller flere nukleotider erstattes av en eller flere nukleotider, og som verken er en substitusjon, inversjon eller genkonversjon Også kalt DELIN variant. Engelsk: deletion-insertion.",
+        "comment": "For eksempel: erndring av 'AGGCtcaTT' til 'AGGCcTT'.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Startposisjon",
+        "description": "Posisjonen til det slettede nukleotidet eller det første nukleotidet i det slettede området.",
+        "comment": "For eksempel: for en variant hvor referansesekvensen 'AGGCtcaTT' har blitt endret til 'AGGCcTT' er startposisjonen 5.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Sluttposisjon",
+        "description": "Posisjonen til det siste nukleotidet i det slettede området.",
+        "comment": "For eksempel: for en variant hvor referansesekvensen 'AGGCtcaTT' har blitt endret til 'AGGCcTT' er sluttposisjonen 7.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Slettet sekvens",
+        "description": "Nukleotidet eller nukleotidesekvensen som er fjernet.",
+        "comment": "For eksempel: for en variant hvor referansesekvensen 'AGGCtcaTT' har blitt endret til 'AGGCcTT' er den slettede nukleotidesekvensen 'TCA'.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Innsatte sekvens",
+        "description": "Nukleotidet eller nukleotidesekvensen som er satt inn/lagt til.",
+        "comment": "For eksempel: for en variant hvor referansesekvensen 'AGGCtcaTT' har blitt endret til 'AGGCcTT' er det insatte nukleotidet 'C'.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Referansesekvens",
+        "description": "Sekvensfilen som har blitt brukt som en referanse for å beskrive varianten.",
+        "adl14_code": "at0008"
+    }
+}

@@ -1,0 +1,70 @@
+{
+    "id1": {
+        "text": "Pituus",
+        "description": "Kehon pituus mitataan päälaesta jalkapohjaan.",
+        "comment": "Height is measured with the individual in a standing position and body length in a recumbent position.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Mikä tahansa tapahtuma",
+        "description": "Oletusarvoinen, määrittämättömänä ajanhetkenä tai ajanjaksolla ilmenevä tapahtuma, joka voi olla määritetty tarkasti jossakin mallissa tai suorituksen aikana.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Pituus",
+        "description": "Kehon pituus päälaesta jalkapohjaan.",
+        "adl14_code": "at0004"
+    },
+    "id12": {
+        "text": "Laite",
+        "description": "Laite, jolla kehon pituus mitataan.",
+        "adl14_code": "at0011"
+    },
+    "id15": {
+        "text": "Asento",
+        "description": "Henkilön asento mitattaessa.",
+        "adl14_code": "at0014"
+    },
+    "at16": {
+        "text": "Seisten",
+        "description": "Pituus mitataan henkilön seistessä molemmilla jaloilla paino tasaisesti kummallakin jalalla, kantapäät samalla viivalla ja sekä pakarat että kantapäät kosketuksissa pystysuoraan taustaan henkilön takana.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Kommentti",
+        "description": "Mittauksen kertomusmuodossa olevat lisätiedot, joita ei voida ilmoittaa muissa kentissä.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Sekoittavat tekijät",
+        "description": "Kertomusmuodossa oleva kuvaus ongelmista tai tekijöistä, jotka saattavat vaikuttaa mittaukseen.",
+        "comment": "For example: noting of amputation.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Makuulla",
+        "description": "Pituus mitataan henkilön ollessa täysin ojentuneena makaavassa asennossa lantio kiinni alustassa, jalat ojentuneina ja jalkaterät taivutettuina.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Syntymä",
+        "description": "Usually the first length measurement, recorded soon after birth. This event will only be used once per health record\r\n.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Laajennus",
+        "description": "Lisätiedot, joita tarvitaan paikallisen sisällön kirjaamiseksi tai yhtenäistämiseksi muiden viitemallien tai formalismien kanssa.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0022"
+    },
+    "at9000": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Asento (synthesised)",
+        "description": "Henkilön asento mitattaessa. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

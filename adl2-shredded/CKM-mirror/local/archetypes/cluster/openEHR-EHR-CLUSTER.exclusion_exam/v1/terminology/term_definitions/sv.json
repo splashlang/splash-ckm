@@ -1,0 +1,19 @@
+{
+    "id1": {
+        "text": "Uteslutning av undersökning",
+        "description": "Positivt uttalande för att registrera att en fysisk undersökning eller kliniskt test inte utfördes.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Undersökningen är inte klar",
+        "description": "Uttalande för att uttryckligen registrera att undersökningen inte utfördes.",
+        "comment": "Record as True if the examination was not performed.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Anledning",
+        "description": "Anledningen till uttalandet \"inte klar\".",
+        "comment": "Till exempel: patientfaktorer, utrustningsfaktorer, tidsbegränsningar.",
+        "adl14_code": "at0002"
+    }
+}

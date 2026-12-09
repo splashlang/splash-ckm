@@ -1,0 +1,59 @@
+{
+    "id1": {
+        "text": "Sprache",
+        "description": "Eine Sammlung von Wörtern, ihrer Aussprache und Methoden zu ihrer Kombination, die von einer bestimmten Gemeinschaft verstanden und als Kommunikationsform verwendet werden.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Sprachenname",
+        "description": "Der Name der Sprache.",
+        "comment": "Zum Beispiel: Deutsch, Mandarin, Swahili, Französisch oder Norwegische Gebärdensprache. Die Kodierung von „Sprache“ mit einer Terminologie wird nach Möglichkeit bevorzugt. ISO 639-3-Codes enthalten den einfachen Namen der Sprache, können aber den Namen und die Modalität kombiniert darstellen - zum Beispiel die deutsche Gebärdensprache. Der für geeignete Codes festgelegte Wert kann vom Modus abhängen.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Variante",
+        "description": "Der Name des Dialekts oder Soziolekts, falls zutreffend.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Kommentar",
+        "description": "Zusätzlicher Text über die Sprache, die in anderen Bereichen nicht erfasst wurde.",
+        "comment": "Zum Beispiel: Blindenschrift wird zum taktilen Lesen/Schreiben verwendet oder das Lippenlesen wird verwendet, um eine Hörbehinderung zu ergänzen.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Modus",
+        "description": "Die Kommunikationsmethode für die angegebene Sprache.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Sprechen",
+        "description": "Die Stimme wird verwendet.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Zeichen",
+        "description": "Körperliche Aktionen oder Gesten werden verwendet. Dieser Wert ist redundant, wenn die Identifizierung des Modus Bestandteil des \"Sprachnamens\" ist, wie z. B. 'Norwegische Gebärdensprache'.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Lesen",
+        "description": "Es werden geschriebene oder gedruckte Buchstaben, Wörter, Bilder oder Symbole verwendet.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Schreiben",
+        "description": "Es wird eine Zusammensetzung aus Buchstaben, Wörtern, Bildern oder Symbolen verwendet.",
+        "adl14_code": "at0010"
+    },
+    "at12": {
+        "text": "Taktiles Lesen",
+        "description": "Interpretation von schriftlichem Material durch Berührung wird verwendet.",
+        "adl14_code": "at0012"
+    },
+    "ac9000": {
+        "text": "Modus (synthesised)",
+        "description": "Die Kommunikationsmethode für die angegebene Sprache. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

@@ -1,0 +1,880 @@
+2026-12-08T22:05:47 OET template conversion: 42 of 44 templates converted, 30 with errors, 2 not converted
+
+---------- not converted ----------
+CKM-mirror/local/templates/composition/GECCO core.oet
+    ERROR: root archetype openEHR-EHR-COMPOSITION.data_set.v0 not found in any version
+CKM-mirror/local/templates/composition/eReferral.oet
+    ERROR: root archetype openEHR-EHR-COMPOSITION.referral.v1 not found in any version
+
+---------- converted with errors ----------
+CKM-mirror/local/templates/cluster/EHR Person with structured name and address.oet
+    ERROR: openEHR-EHR-CLUSTER.t_ehr_person_with-address.v1.0.0: included archetype openEHR-EHR-CLUSTER.structured_address.v0 not found in any version; left out
+CKM-mirror/local/templates/cluster/Embryo storage.oet
+    ERROR: openEHR-EHR-CLUSTER.t_embryo_storage.v1.0.0: included archetype openEHR-EHR-CLUSTER.biobank_storage.v0 not found in any version; left out
+CKM-mirror/local/templates/composition/AU COVID-19 Likelihood Assessment.oet
+    ERROR: openEHR-EHR-COMPOSITION.t_au_covid_19_likelihood_assessment.v1.0.0: included archetype openEHR-EHR-OBSERVATION.exposure_assessment.v0 not found in any version; left out
+    ERROR: openEHR-EHR-COMPOSITION.t_au_covid_19_likelihood_assessment.v1.0.0: included archetype openEHR-EHR-OBSERVATION.travel_event.v0 not found in any version; left out
+    ERROR: openEHR-EHR-COMPOSITION.t_au_covid_19_likelihood_assessment.v1.0.0: included archetype openEHR-EHR-OBSERVATION.travel_event.v0 not found in any version; left out
+    ERROR: openEHR-EHR-CLUSTER.t_au_covid_19-dwelling.v1.0.0: included archetype openEHR-EHR-CLUSTER.overcrowding_screening.v0 not found in any version; left out
+CKM-mirror/local/templates/composition/COVID-19 Pneumonia Diagnosis and Treatment (7th edition).oet
+    ERROR: openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc.v1.0.0: included archetype openEHR-EHR-OBSERVATION.age.v0 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc.v1.0.0: included archetype openEHR-EHR-OBSERVATION.condition_screening.v0 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: included archetype openEHR-EHR-CLUSTER.imaging_finding.v0 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: included archetype openEHR-EHR-CLUSTER.imaging_finding.v0 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: included archetype openEHR-EHR-CLUSTER.imaging_finding.v0 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: included archetype openEHR-EHR-CLUSTER.imaging_finding.v0 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_2.v1.0.0: included archetype openEHR-EHR-OBSERVATION.exposure_assessment.v0 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_covid_19_pneumonia-adhoc_3.v1.0.0: included archetype openEHR-EHR-INSTRUCTION.therapeutic_activity_order.v0 not found in any version; left out
+CKM-mirror/local/templates/composition/Demo with hide-on-form.oet
+    ERROR: openEHR-EHR-SECTION.t_demo_with_hide_on-soap.v1.0.0: included archetype openEHR-EHR-OBSERVATION.heart_rate-pulse.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_demo_with_hide_on-soap.v1.0.0: included archetype openEHR-EHR-EVALUATION.problem-diagnosis.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_demo_with_hide_on-soap.v1.0.0: included archetype openEHR-EHR-INSTRUCTION.imaging.v1 not found in any version; left out
+CKM-mirror/local/templates/composition/EAR Primary Hip Arthroplasty Report.oet
+    ERROR: openEHR-EHR-COMPOSITION.t_ear_primary_hip_arthroplasty_report.v1.0.0: included archetype openEHR-EHR-CLUSTER.person_identifiable_parent.v1 not found in any version; left out
+    ERROR: openEHR-EHR-COMPOSITION.t_ear_primary_hip_arthroplasty_report.v1.0.0: included archetype openEHR-EHR-CLUSTER.healthcare_professional_parent.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_ear_primary_hip-adhoc.v1.0.0: included archetype openEHR-EHR-EVALUATION.exclusion-procedure.v1 not found in any version; left out
+    ERROR: openEHR-EHR-ACTION.t_ear_primary_hip-procedure.v1.0.0: included archetype openEHR-EHR-CLUSTER.healthcare_provider_parent.v1 not found in any version; left out
+    ERROR: openEHR-EHR-ACTION.t_ear_primary_hip-procedure_2.v1.0.0: included archetype openEHR-EHR-CLUSTER.healthcare_provider_parent.v1 not found in any version; left out
+CKM-mirror/local/templates/composition/EAR Revision Hip Arthroplasty Report.oet
+    ERROR: openEHR-EHR-COMPOSITION.t_ear_revision_hip_arthroplasty_report.v1.0.0: included archetype openEHR-EHR-CLUSTER.person_identifiable_parent.v1 not found in any version; left out
+    ERROR: openEHR-EHR-COMPOSITION.t_ear_revision_hip_arthroplasty_report.v1.0.0: included archetype openEHR-EHR-CLUSTER.healthcare_professional_parent.v1 not found in any version; left out
+    ERROR: openEHR-EHR-ACTION.t_ear_revision_hip-procedure.v1.0.0: included archetype openEHR-EHR-CLUSTER.healthcare_provider_parent.v1 not found in any version; left out
+CKM-mirror/local/templates/composition/Examination archetypes.oet
+    ERROR: openEHR-EHR-OBSERVATION.t_examination-exam.v1.0.0: included archetype openEHR-EHR-CLUSTER.exam_breasts.v0 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_examination-exam.v1.0.0: included archetype openEHR-EHR-CLUSTER.exam_chest.v0 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_examination-exam.v1.0.0: included archetype openEHR-EHR-CLUSTER.exam_nervous_system.v0 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_examination-exam.v1.0.0: included archetype openEHR-EHR-CLUSTER.exam_cranial_nerves.v0 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_examination-exam.v1.0.0: included archetype openEHR-EHR-CLUSTER.exam_abdomen.v0 not found in any version; left out
+CKM-mirror/local/templates/composition/Heart Failure Clinic First Visit Summary.oet
+    ERROR: openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc.v1.0.0: included archetype openEHR-EHR-EVALUATION.tobacco_use_summary.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc.v1.0.0: included archetype openEHR-EHR-EVALUATION.alcohol_use_summary.v1 not found in any version; left out
+    ERROR: openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis.v1.0.0: included archetype openEHR-EHR-CLUSTER.problem_status.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_16.v1.0.0: included archetype openEHR-EHR-EVALUATION.exclusion-problem_diagnosis.v1 not found in any version; left out
+    ERROR: openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis_2.v1.0.0: included archetype openEHR-EHR-CLUSTER.problem_status.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_17.v1.0.0: included archetype openEHR-EHR-EVALUATION.adverse_reaction.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_17.v1.0.0: included archetype openEHR-EHR-EVALUATION.exclusion-adverse_reaction.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_14.v1.0.0: included archetype openEHR-EHR-OBSERVATION.nyha_heart_failure_score.v1 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_heart_failure_clinic-story.v1.0.0: included archetype openEHR-EHR-CLUSTER.symptom.v1 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_heart_failure_clinic-story.v1.0.0: included archetype openEHR-EHR-CLUSTER.symptom.v1 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_heart_failure_clinic-story.v1.0.0: included archetype openEHR-EHR-CLUSTER.symptom.v1 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_heart_failure_clinic-story.v1.0.0: included archetype openEHR-EHR-CLUSTER.symptom.v1 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_heart_failure_clinic-story.v1.0.0: included archetype openEHR-EHR-CLUSTER.symptom.v1 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_heart_failure_clinic-story.v1.0.0: included archetype openEHR-EHR-CLUSTER.symptom.v1 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_heart_failure_clinic-story.v1.0.0: included archetype openEHR-EHR-CLUSTER.symptom.v1 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_heart_failure_clinic-story.v1.0.0: included archetype openEHR-EHR-CLUSTER.symptom.v1 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_heart_failure_clinic-story.v1.0.0: included archetype openEHR-EHR-CLUSTER.symptom.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_3.v1.0.0: included archetype openEHR-EHR-OBSERVATION.indirect_oximetry.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_4.v1.0.0: included archetype openEHR-EHR-OBSERVATION.pathology_test.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_4.v1.0.0: included archetype openEHR-EHR-OBSERVATION.pathology_test.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_5.v1.0.0: included archetype openEHR-EHR-OBSERVATION.ecg.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_6.v1.0.0: included archetype openEHR-EHR-OBSERVATION.imaging_exam.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_7.v1.0.0: included archetype openEHR-EHR-OBSERVATION.imaging_exam.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_8.v1.0.0: included archetype openEHR-EHR-OBSERVATION.pulmonary_function.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_9.v1.0.0: included archetype openEHR-EHR-EVALUATION.advance_decision_refuse_treatment_uk.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_10.v1.0.0: included archetype openEHR-EHR-OBSERVATION.imaging_exam.v1 not found in any version; left out
+    ERROR: openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis_3.v1.0.0: included archetype openEHR-EHR-CLUSTER.problem_status.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_20.v1.0.0: included archetype openEHR-EHR-INSTRUCTION.request-lab_test.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_20.v1.0.0: included archetype openEHR-EHR-INSTRUCTION.request.v1 not found in any version; left out
+CKM-mirror/local/templates/composition/International Patient Summary.oet
+    ERROR: openEHR-EHR-OBSERVATION.t_international-laboratory_test.v1.0.0: included archetype openEHR-EHR-CLUSTER.multimedia_source.v0 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_international-imaging_exam_result.v1.0.0: included archetype openEHR-EHR-CLUSTER.imaging_finding.v0 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_international-imaging_exam_result.v1.0.0: included archetype openEHR-EHR-CLUSTER.multimedia_source.v0 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_international-adhoc_10.v1.0.0: included archetype openEHR-EHR-OBSERVATION.exclusion_pregnancy.v0 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_international-adhoc_14.v1.0.0: included archetype openEHR-EHR-EVALUATION.limitation_of_treatment.v0 not found in any version; left out
+CKM-mirror/local/templates/composition/Molecular Pathology Report.oet
+    ERROR: openEHR-EHR-OBSERVATION.t_molecular_pathology-laboratory_test.v1.0.0: included archetype openEHR-EHR-CLUSTER.genetic_variant.v0 not found in any version; left out
+    ERROR: openEHR-EHR-CLUSTER.t_molecular_pathology-specimen.v1.0.0: included archetype openEHR-EHR-CLUSTER.specimen_preparation.v0 not found in any version; left out
+CKM-mirror/local/templates/composition/SARS event notification.oet
+    ERROR: openEHR-EHR-COMPOSITION.t_sars_event_notification.v1.0.0: included archetype openEHR-EHR-OBSERVATION.pregnancy_status.v0 not found in any version; left out
+    ERROR: openEHR-EHR-COMPOSITION.t_sars_event_notification.v1.0.0: included archetype openEHR-EHR-OBSERVATION.travel_event.v0 not found in any version; left out
+    ERROR: openEHR-EHR-COMPOSITION.t_sars_event_notification.v1.0.0: included archetype openEHR-EHR-ADMIN_ENTRY.admission.v0 not found in any version; left out
+    ERROR: openEHR-EHR-COMPOSITION.t_sars_event_notification.v1.0.0: included archetype openEHR-EHR-CLUSTER.individual_personal.v0 not found in any version; left out
+    ERROR: openEHR-EHR-COMPOSITION.t_sars_event_notification.v1.0.0: included archetype openEHR-EHR-CLUSTER.healthcare_professional_parent.v1 not found in any version; left out
+    ERROR: openEHR-EHR-EVALUATION.t_sars_event-occupation_summary.v1.0.0: included archetype openEHR-EHR-CLUSTER.outbreak_exposure.v0 not found in any version; left out
+    ERROR: openEHR-EHR-EVALUATION.t_sars_event-advance_care.v1.0.0: included archetype openEHR-EHR-CLUSTER.ventilator_settings2.v0 not found in any version; left out
+CKM-mirror/local/templates/composition/Slovenia RES Primary Hip Arthroplasty Report.oet
+    ERROR: openEHR-EHR-COMPOSITION.t_slovenia_res_primary_hip_arthroplasty_report.v1.0.0: included archetype openEHR-EHR-CLUSTER.person_identifiable_parent.v1 not found in any version; left out
+    ERROR: openEHR-EHR-COMPOSITION.t_slovenia_res_primary_hip_arthroplasty_report.v1.0.0: included archetype openEHR-EHR-CLUSTER.healthcare_professional_parent.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_slovenia_res_primary-adhoc.v1.0.0: included archetype openEHR-EHR-ACTION.procedure-Hip_arthroplasty_previous_procedure_res.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_slovenia_res_primary-adhoc.v1.0.0: included archetype openEHR-EHR-EVALUATION.exclusion-procedure.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_slovenia_res_primary-adhoc_2.v1.0.0: included archetype openEHR-EHR-ACTION.procedure-primary_hip_arthroplasty_res.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_slovenia_res_primary-adhoc_3.v1.0.0: included archetype openEHR-EHR-OBSERVATION.harris_hip_score.v1 not found in any version; left out
+CKM-mirror/local/templates/composition/Slovenia RES Revision Hip Arthroplasty Report.oet
+    ERROR: openEHR-EHR-COMPOSITION.t_slovenia_res_revision_hip_arthroplasty_report.v1.0.0: included archetype openEHR-EHR-CLUSTER.person_identifiable_parent.v1 not found in any version; left out
+    ERROR: openEHR-EHR-COMPOSITION.t_slovenia_res_revision_hip_arthroplasty_report.v1.0.0: included archetype openEHR-EHR-CLUSTER.healthcare_professional_parent.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_slovenia_res-adhoc.v1.0.0: included archetype openEHR-EHR-ACTION.procedure-hip_arthroplasty_revision_previous_procedure_res.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_slovenia_res-adhoc_2.v1.0.0: included archetype openEHR-EHR-ACTION.procedure-revision_hip_arthroplasty_res.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_slovenia_res-adhoc_4.v1.0.0: included archetype openEHR-EHR-OBSERVATION.harris_hip_score.v1 not found in any version; left out
+CKM-mirror/local/templates/composition/TREAT Registry report.oet
+    ERROR: openEHR-EHR-COMPOSITION.t_treat_registry_report.v1.0.0: included archetype openEHR-EHR-CLUSTER.person_identifiable_parent.v1 not found in any version; left out
+    ERROR: openEHR-EHR-COMPOSITION.t_treat_registry_report.v1.0.0: included archetype openEHR-EHR-CLUSTER.healthcare_professional_parent.v1 not found in any version; left out
+    ERROR: openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis.v1.0.0: included archetype openEHR-EHR-CLUSTER.problem_status.v1 not found in any version; left out
+    ERROR: openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis_2.v1.0.0: included archetype openEHR-EHR-CLUSTER.problem_status.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_12.v1.0.0: included archetype openEHR-EHR-OBSERVATION.dermatology_therapy_summary.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_12.v1.0.0: included archetype openEHR-EHR-OBSERVATION.dermatology_therapy_summary.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_12.v1.0.0: included archetype openEHR-EHR-OBSERVATION.dermatology_therapy_summary.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_12.v1.0.0: included archetype openEHR-EHR-OBSERVATION.dermatology_therapy_summary.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_5.v1.0.0: included archetype openEHR-EHR-OBSERVATION.dermatology_therapy_summary.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_5.v1.0.0: included archetype openEHR-EHR-OBSERVATION.dermatology_therapy_summary.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_5.v1.0.0: included archetype openEHR-EHR-OBSERVATION.dermatology_therapy_summary.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_5.v1.0.0: included archetype openEHR-EHR-OBSERVATION.dermatology_therapy_summary.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_5.v1.0.0: included archetype openEHR-EHR-OBSERVATION.dermatology_therapy_summary.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_5.v1.0.0: included archetype openEHR-EHR-OBSERVATION.dermatology_therapy_summary.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_6.v1.0.0: included archetype openEHR-EHR-EVALUATION.adverse_reaction_fhir.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_6.v1.0.0: included archetype openEHR-EHR-EVALUATION.exclusion-problem_diagnosis.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_6.v1.0.0: included archetype openEHR-EHR-EVALUATION.exclusion-adverse_reaction.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_7.v1.0.0: included archetype openEHR-EHR-OBSERVATION.lab_test.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_7.v1.0.0: included archetype openEHR-EHR-OBSERVATION.lab_test.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_7.v1.0.0: included archetype openEHR-EHR-OBSERVATION.lab_test.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_7.v1.0.0: included archetype openEHR-EHR-OBSERVATION.lab_test.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_7.v1.0.0: included archetype openEHR-EHR-OBSERVATION.lab_test.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_8.v1.0.0: included archetype openEHR-EHR-OBSERVATION.lab_test.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_9.v1.0.0: included archetype openEHR-EHR-OBSERVATION.iga.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_9.v1.0.0: included archetype openEHR-EHR-OBSERVATION.patients_global_assessment.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_9.v1.0.0: included archetype openEHR-EHR-OBSERVATION.scorad_score.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_treat_registry-adhoc_10.v1.0.0: included archetype openEHR-EHR-EVALUATION.medication_safety_event.v1 not found in any version; left out
+CKM-mirror/local/templates/composition/ePrescription (FHIR).oet
+    ERROR: openEHR-EHR-INSTRUCTION.t_eprescription_fhir-medication_order.v1.0.0: included archetype openEHR-EHR-CLUSTER.medication_substance.v0 not found in any version; left out
+    ERROR: openEHR-EHR-INSTRUCTION.t_eprescription_fhir-medication_order.v1.0.0: included archetype openEHR-EHR-CLUSTER.timing_repetition.v0 not found in any version; left out
+    ERROR: openEHR-EHR-INSTRUCTION.t_eprescription_fhir-medication_order.v1.0.0: included archetype openEHR-EHR-CLUSTER.medication_course_summary.v0 not found in any version; left out
+CKM-mirror/local/templates/composition/ePrescription (epSoS_Contsys).oet
+    ERROR: openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1.0.0: included archetype openEHR-EHR-CLUSTER.medication_substance.v0 not found in any version; left out
+CKM-mirror/local/templates/composition/openEHR confirmed COVID-19 infection report.v0.oet
+    ERROR: openEHR-EHR-COMPOSITION.t_openehr_confirmed_covid_19_infection_report_v0.v1.0.0: included archetype openEHR-EHR-CLUSTER.person_anonymised_parent.v0 not found in any version; left out
+    ERROR: openEHR-EHR-COMPOSITION.t_openehr_confirmed_covid_19_infection_report_v0.v1.0.0: included archetype openEHR-EHR-CLUSTER.address_cc.v0 not found in any version; left out
+    ERROR: openEHR-EHR-COMPOSITION.t_openehr_confirmed_covid_19_infection_report_v0.v1.0.0: included archetype openEHR-EHR-CLUSTER.address_cc.v0 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_openehr_confirmed-adhoc_2.v1.0.0: included archetype openEHR-EHR-OBSERVATION.condition_screening.v0 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_openehr_confirmed-adhoc_2.v1.0.0: included archetype openEHR-EHR-OBSERVATION.gestation.v0 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_openehr_confirmed-adhoc_3.v1.0.0: included archetype openEHR-EHR-EVALUATION.infectious_exposure.v0 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_openehr_confirmed-adhoc_3.v1.0.0: included archetype openEHR-EHR-OBSERVATION.travel_event.v0 not found in any version; left out
+    ERROR: openEHR-EHR-CLUSTER.t_openehr_confirmed-occupation_record.v1.0.0: included archetype openEHR-EHR-CLUSTER.organisation_cc.v0 not found in any version; left out
+CKM-mirror/local/templates/composition/openEHR suspected COVID-19 risk assessment.v0.oet
+    ERROR: openEHR-EHR-COMPOSITION.t_openehr_suspected_covid_19_risk_assessment_v0.v1.0.0: included archetype openEHR-EHR-OBSERVATION.travel_event.v0 not found in any version; left out
+    ERROR: openEHR-EHR-CLUSTER.t_openehr_suspected-occupation_record.v1.0.0: included archetype openEHR-EHR-CLUSTER.organisation_cc.v0 not found in any version; left out
+    ERROR: openEHR-EHR-CLUSTER.t_openehr_suspected-dwelling.v1.0.0: included archetype openEHR-EHR-CLUSTER.overcrowding_screening.v0 not found in any version; left out
+CKM-mirror/local/templates/entry/evaluation/Cause of death.oet
+    ERROR: openEHR-EHR-EVALUATION.t_cause_of_death.v1.0.0: included archetype openEHR-EHR-CLUSTER.death_details.v0 not found in any version; left out
+CKM-mirror/local/templates/entry/evaluation/PGX - Cumulative pharmacogenetic profile.oet
+    ERROR: openEHR-EHR-EVALUATION.t_pgx_cumulative_pharmacogenetic_profile.v1.0.0: included archetype openEHR-EHR-CLUSTER.pharmacogenetic_result.v0 not found in any version; left out
+CKM-mirror/local/templates/entry/observation/Folliculometry.oet
+    ERROR: openEHR-EHR-OBSERVATION.t_folliculometry.v1.0.0: included archetype openEHR-EHR-CLUSTER.imaging_exam-uterine_body.v0 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_folliculometry.v1.0.0: included archetype openEHR-EHR-CLUSTER.imaging_exam-abnormality-adnexal_mass.v0 not found in any version; left out
+CKM-mirror/local/templates/entry/observation/Genomics example template.oet
+    ERROR: openEHR-EHR-CLUSTER.t_genomics_example-genomic_variant.v1.0.0: included archetype openEHR-EHR-CLUSTER.reference_sequence.v1 not found in any version; left out
+    ERROR: openEHR-EHR-CLUSTER.t_genomics_example-genomic_variant.v1.0.0: included archetype openEHR-EHR-CLUSTER.reference_sequence.v1 not found in any version; left out
+CKM-mirror/local/templates/entry/observation/Imaging examination result.oet
+    ERROR: openEHR-EHR-OBSERVATION.t_imaging_examination_result.v1.0.0: included archetype openEHR-EHR-CLUSTER.imaging_result.v0 not found in any version; left out
+CKM-mirror/local/templates/entry/observation/Imaging.oet
+    ERROR: openEHR-EHR-OBSERVATION.t_imaging.v1.0.0: included archetype openEHR-EHR-CLUSTER.imaging_exam-uterine_body.v0 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_imaging.v1.0.0: included archetype openEHR-EHR-CLUSTER.imaging_study_details.v0 not found in any version; left out
+    ERROR: openEHR-EHR-CLUSTER.t_imaging-imaging_exam.v1.0.0: included archetype openEHR-EHR-CLUSTER.imaging_exam-abnormality-adnexal_mass.v0 not found in any version; left out
+CKM-mirror/local/templates/entry/observation/Pelvic ultrasound simple.oet
+    ERROR: openEHR-EHR-OBSERVATION.t_pelvic_ultrasound_simple.v1.0.0: included archetype openEHR-EHR-CLUSTER.imaging_exam-uterine_body.v0 not found in any version; left out
+    ERROR: openEHR-EHR-OBSERVATION.t_pelvic_ultrasound_simple.v1.0.0: included archetype openEHR-EHR-CLUSTER.imaging_exam-abnormality-adnexal_mass.v0 not found in any version; left out
+CKM-mirror/local/templates/section/epSOS Active Problems Section 1.3.6.1.4.1.19376.1.5.3.1.3.6.oet
+    ERROR: openEHR-EHR-EVALUATION.t_epsos_active-problem_diagnosis.v1.0.0: included archetype openEHR-EHR-CLUSTER.problem_status.v1 not found in any version; left out
+CKM-mirror/local/templates/section/epSOS Allergy and Other Adverse Reactions Section 1.3.6.1.4.1.19376.1.5.3.1.3.13.oet
+    ERROR: openEHR-EHR-SECTION.t_epsos_allergy_and_other_adverse_reactions_section_1_3_6_1_4_1_19376_1_5_3_1_3_13.v1.0.0: included archetype openEHR-EHR-EVALUATION.adverse_reaction.v1 not found in any version; left out
+    ERROR: openEHR-EHR-SECTION.t_epsos_allergy_and_other_adverse_reactions_section_1_3_6_1_4_1_19376_1_5_3_1_3_13.v1.0.0: included archetype openEHR-EHR-EVALUATION.exclusion-adverse.v1 not found in any version; left out
+CKM-mirror/local/templates/section/epSOS History of Past Illness Section   1.3.6.1.4.1.19376.1.5.3.1.3.8.oet
+    ERROR: openEHR-EHR-EVALUATION.t_epsos_history_of-problem_diagnosis.v1.0.0: included archetype openEHR-EHR-CLUSTER.problem_status.v1 not found in any version; left out
+CKM-mirror/local/templates/section/epSOS Medication Summary Section 1.3.6.1.4.1.12559.11.10.1.3.1.2.3.oet
+    ERROR: openEHR-EHR-INSTRUCTION.t_epsos_medication-medication_order.v1.0.0: included archetype openEHR-EHR-CLUSTER.medication_substance.v0 not found in any version; left out
+
+---------- warnings ----------
+CKM-mirror/local/templates/cluster/EHR Organisation with contact person.oet
+    WARNING: archetype openEHR-EHR-CLUSTER.organisation.v0 not found; using openEHR-EHR-CLUSTER.organisation.v1
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_organisation_with_contact_person.v1.0.0: rule path /items[at0006] not found in openEHR-EHR-CLUSTER.organisation.v1.0.4; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_organisation_with_contact_person.v1.0.0: rule path /items[at0006] not found in openEHR-EHR-CLUSTER.organisation.v1.0.4; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_organisation_with_contact_person.v1.0.0: rule path /items[at0006]/items[at0007] not found in openEHR-EHR-CLUSTER.organisation.v1.0.4; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_organisation_with_contact_person.v1.0.0: rule path /items[at0006]/items[at0016] not found in openEHR-EHR-CLUSTER.organisation.v1.0.4; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_organisation_with_contact_person.v1.0.0: rule path /items[at0006]/items[at0018] not found in openEHR-EHR-CLUSTER.organisation.v1.0.4; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.address.v0 not found; using openEHR-EHR-CLUSTER.address.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.person.v0 not found; using openEHR-EHR-CLUSTER.person.v1
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_organisation-address.v1.0.0: rule path /items[at0015] not found in openEHR-EHR-CLUSTER.address.v1.1.3; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_organisation-address.v1.0.0: rule path /items[at0016] not found in openEHR-EHR-CLUSTER.address.v1.1.3; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_organisation-address.v1.0.0: rule path /items[at0017] not found in openEHR-EHR-CLUSTER.address.v1.1.3; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_organisation-address.v1.0.0: rule path /items[at0015] not found in openEHR-EHR-CLUSTER.address.v1.1.3; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_organisation-address.v1.0.0: rule path /items[at0016] not found in openEHR-EHR-CLUSTER.address.v1.1.3; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_organisation-address.v1.0.0: rule path /items[at0023] not found in openEHR-EHR-CLUSTER.address.v1.1.3; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_organisation-person.v1.0.0: rule path /items[at0019] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+CKM-mirror/local/templates/cluster/EHR Person with structured name and address.oet
+    WARNING: archetype openEHR-EHR-CLUSTER.person.v0 not found; using openEHR-EHR-CLUSTER.person.v1
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_structured_name_and_address.v1.0.0: /items[at0006]: slot not renamed ("Mobile phone"): a slot keeps its node id
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_structured_name_and_address.v1.0.0: /items[at0006]: slot not cloned ("Email"): a slot keeps its node id
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_structured_name_and_address.v1.0.0: /items[at0006]: slot not cloned ("Twitter"): a slot keeps its node id
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_structured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Mobile phone']/items[at0007] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_structured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Mobile phone']/items[at0016] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_structured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Mobile phone']/items[at0012] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_structured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Mobile phone']/items[at0018] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_structured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Email']/items[at0007] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_structured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Email']/items[at0016] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_structured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Email']/items[at0012] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_structured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Email']/items[at0018] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_structured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Twitter']/items[at0007] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_structured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Twitter']/items[at0016] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_structured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Twitter']/items[at0012] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_structured_name_and_address.v1.0.0: rule path /items[at0019] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.structured_name.v0 not found; using openEHR-EHR-CLUSTER.structured_name.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.address.v0 not found; using openEHR-EHR-CLUSTER.address.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.organisation.v0 not found; using openEHR-EHR-CLUSTER.organisation.v1
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with-structured_name.v1.0.0: rule path /items[at0004] not found in openEHR-EHR-CLUSTER.structured_name.v1.0.3; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with-address.v1.0.0: rule path /items[at0017] not found in openEHR-EHR-CLUSTER.address.v1.1.3; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with-address.v1.0.0: /items[at0001]: excluded values on no DV_CODED_TEXT
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with-address.v1.0.0: /items[at0005]: excluded values on no DV_CODED_TEXT
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with-address.v1.0.0: rule path /items[at0016] not found in openEHR-EHR-CLUSTER.address.v1.1.3; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with-address.v1.0.0: rule path /items[at0023] not found in openEHR-EHR-CLUSTER.address.v1.1.3; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with-organisation.v1.0.0: rule path /items[at0006] not found in openEHR-EHR-CLUSTER.organisation.v1.0.4; dropped
+CKM-mirror/local/templates/cluster/EHR Person with unstructured name and address.oet
+    WARNING: archetype openEHR-EHR-CLUSTER.person.v0 not found; using openEHR-EHR-CLUSTER.person.v1
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_unstructured_name_and_address.v1.0.0: /items[at0006]: slot not renamed ("Mobile phone"): a slot keeps its node id
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_unstructured_name_and_address.v1.0.0: /items[at0006]: slot not cloned ("Email"): a slot keeps its node id
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_unstructured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Mobile phone']/items[at0007] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_unstructured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Mobile phone']/items[at0016] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_unstructured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Mobile phone']/items[at0012] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_unstructured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Mobile phone']/items[at0018] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_unstructured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Email']/items[at0007] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_unstructured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Email']/items[at0016] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_unstructured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Email']/items[at0012] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with_unstructured_name_and_address.v1.0.0: rule path /items[at0006 and name/value='Email']/items[at0018] not found in openEHR-EHR-CLUSTER.person.v1.0.5; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.address.v0 not found; using openEHR-EHR-CLUSTER.address.v1
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with-address_2.v1.0.0: rule path /items[at0015] not found in openEHR-EHR-CLUSTER.address.v1.1.3; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with-address_2.v1.0.0: rule path /items[at0016] not found in openEHR-EHR-CLUSTER.address.v1.1.3; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with-address_2.v1.0.0: /items[at0001]: excluded values on no DV_CODED_TEXT
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with-address_2.v1.0.0: /items[at0005]: excluded values on no DV_CODED_TEXT
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with-address_2.v1.0.0: rule path /items[at0015] not found in openEHR-EHR-CLUSTER.address.v1.1.3; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with-address_2.v1.0.0: rule path /items[at0016] not found in openEHR-EHR-CLUSTER.address.v1.1.3; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with-address_2.v1.0.0: rule path /items[at0017] not found in openEHR-EHR-CLUSTER.address.v1.1.3; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ehr_person_with-address_2.v1.0.0: rule path /items[at0023] not found in openEHR-EHR-CLUSTER.address.v1.1.3; dropped
+CKM-mirror/local/templates/cluster/Embryo storage.oet
+    WARNING: archetype openEHR-EHR-CLUSTER.specimen_container.v0 not found; using openEHR-EHR-CLUSTER.specimen_container.v1
+    WARNING: openEHR-EHR-CLUSTER.t_embryo_storage.v1.0.0: rule path /items[at0033] not found in openEHR-EHR-CLUSTER.specimen_container.v1.0.1; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.specimen_container.v0 not found; using openEHR-EHR-CLUSTER.specimen_container.v1
+    WARNING: openEHR-EHR-CLUSTER.t_embryo_storage-specimen_container.v1.0.0: rule path /items[at0033] not found in openEHR-EHR-CLUSTER.specimen_container.v1.0.1; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.specimen_container.v0 not found; using openEHR-EHR-CLUSTER.specimen_container.v1
+    WARNING: openEHR-EHR-CLUSTER.t_embryo_storage-specimen_container_2.v1.0.0: rule path /items[at0033] not found in openEHR-EHR-CLUSTER.specimen_container.v1.0.1; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.specimen_container.v0 not found; using openEHR-EHR-CLUSTER.specimen_container.v1
+    WARNING: openEHR-EHR-CLUSTER.t_embryo_storage-specimen_container_3.v1.0.0: rule path /items[at0033] not found in openEHR-EHR-CLUSTER.specimen_container.v1.0.1; dropped
+CKM-mirror/local/templates/cluster/Middle name and nickname.oet
+    WARNING: openEHR-EHR-CLUSTER.t_middle_name_and_nickname.v1.0.0: rule path /items[at0002] not found in openEHR-EHR-CLUSTER.structured_name.v1.0.3; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_middle_name_and_nickname.v1.0.0: rule path /items[at0002] not found in openEHR-EHR-CLUSTER.structured_name.v1.0.3; dropped
+CKM-mirror/local/templates/composition/AU COVID-19 Likelihood Assessment.oet
+    WARNING: archetype openEHR-EHR-OBSERVATION.symptom_sign_screening.v0 not found; using openEHR-EHR-OBSERVATION.symptom_sign_screening.v1
+    WARNING: openEHR-EHR-OBSERVATION.t_au_covid_19-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022]/items[at0004] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_au_covid_19-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022]/items[at0005] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_au_covid_19-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022]/items[at0006] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_au_covid_19-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0025] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_au_covid_19-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022]/items[at0004] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_au_covid_19-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022]/items[at0005] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_au_covid_19-living_arrangement.v1.0.0: rule path /data[at0001]/items[at0009] not found in openEHR-EHR-EVALUATION.living_arrangement.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_au_covid_19-dwelling.v1.0.0: rule path /items[at0024] not found in openEHR-EHR-CLUSTER.dwelling.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_au_covid_19-dwelling.v1.0.0: rule path /items[at0042] not found in openEHR-EHR-CLUSTER.dwelling.v0.0.1-alpha; dropped
+CKM-mirror/local/templates/composition/COVID-19 Pneumonia Diagnosis and Treatment (7th edition).oet
+    WARNING: archetype openEHR-EHR-OBSERVATION.symptom_sign_screening.v0 not found; using openEHR-EHR-OBSERVATION.symptom_sign_screening.v1
+    WARNING: archetype openEHR-EHR-OBSERVATION.management_screening.v0 not found; using openEHR-EHR-OBSERVATION.management_screening.v2
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022 and name/value='Child specific symptom/sign']/items[at0004] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022 and name/value='Child specific symptom/sign']/items[at0035] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0025] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-management_screening.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022]/items[at0006] not found in openEHR-EHR-OBSERVATION.management_screening.v2.0.4; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-management_screening.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0025] not found in openEHR-EHR-OBSERVATION.management_screening.v2.0.4; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-body_temperature.v1.0.0: rule path /data[at0002]/events[at0003] not found in openEHR-EHR-OBSERVATION.body_temperature.v2.1.11; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-body_temperature.v1.0.0: rule path /data[at0002]/events[at0003]/data[at0001]/items[at0063] not found in openEHR-EHR-OBSERVATION.body_temperature.v2.1.11; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-body_temperature.v1.0.0: rule path /data[at0002]/events[at0003]/state[at0029]/items[at0030] not found in openEHR-EHR-OBSERVATION.body_temperature.v2.1.11; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-body_temperature.v1.0.0: rule path /data[at0002]/events[at0003]/state[at0029]/items[at0041] not found in openEHR-EHR-OBSERVATION.body_temperature.v2.1.11; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-body_temperature.v1.0.0: rule path /data[at0002]/events[at0003]/state[at0029]/items[at0065] not found in openEHR-EHR-OBSERVATION.body_temperature.v2.1.11; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-body_temperature.v1.0.0: rule path /data[at0002]/events[at0003]/state[at0029]/items[at0066] not found in openEHR-EHR-OBSERVATION.body_temperature.v2.1.11; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-respiration.v1.0.0: rule path /data[at0001]/events[at0002] not found in openEHR-EHR-OBSERVATION.respiration.v2.0.12; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-respiration.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0062] not found in openEHR-EHR-OBSERVATION.respiration.v2.0.12; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-respiration.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0005] not found in openEHR-EHR-OBSERVATION.respiration.v2.0.12; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-respiration.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0016] not found in openEHR-EHR-OBSERVATION.respiration.v2.0.12; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-respiration.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0024] not found in openEHR-EHR-OBSERVATION.respiration.v2.0.12; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-respiration.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0009] not found in openEHR-EHR-OBSERVATION.respiration.v2.0.12; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-respiration.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0070] not found in openEHR-EHR-OBSERVATION.respiration.v2.0.12; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-respiration.v1.0.0: rule path /data[at0001]/events[at0002]/state[at0022]/items[at0065] not found in openEHR-EHR-OBSERVATION.respiration.v2.0.12; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-respiration.v1.0.0: rule path /data[at0001]/events[at0002]/state[at0022]/items[at0056] not found in openEHR-EHR-OBSERVATION.respiration.v2.0.12; dropped
+    WARNING: archetype openEHR-EHR-OBSERVATION.pf_ratio.v0 not found; using openEHR-EHR-OBSERVATION.pf_ratio.v1
+    WARNING: openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_9.v1.0.0: /items[at0001]: types [Quantity] on an unconstrained value; not converted
+    WARNING: openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_10.v1.0.0: /items[at0001]: types [Quantity] on an unconstrained value; not converted
+    WARNING: archetype openEHR-EHR-OBSERVATION.imaging_exam_result.v0 not found; using openEHR-EHR-OBSERVATION.imaging_exam_result.v1
+    WARNING: archetype openEHR-EHR-OBSERVATION.imaging_exam_result.v0 not found; using openEHR-EHR-OBSERVATION.imaging_exam_result.v1
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Baseline']/data[at0003]/items[at0005] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Baseline']/data[at0003]/items[at0007] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Baseline']/data[at0003]/items[at0024] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0004] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0005] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0055] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0007] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0024] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0014] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0008] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0056] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0021] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0058] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0020] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0059] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0023] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/state[at0047]/items[at0048] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0: rule path /protocol[at0025]/items[at0057] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Baseline']/data[at0003]/items[at0005] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Baseline']/data[at0003]/items[at0007] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Baseline']/data[at0003]/items[at0024] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0004] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0005] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0055] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0007] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0024] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0014] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0008] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0056] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0021] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0058] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0020] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0059] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/data[at0003]/items[at0023] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /data[at0001]/events[at0002 and name/value='Follow up']/state[at0047]/items[at0048] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0: rule path /protocol[at0025]/items[at0057] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: archetype openEHR-EHR-EVALUATION.differential_diagnoses.v0 not found; using openEHR-EHR-EVALUATION.differential_diagnoses.v1
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk.v1.0.0: rule path /data[at0001]/items[at0016]/items[at0013] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk.v1.0.0: rule path /data[at0001]/items[at0016] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk.v1.0.0: rule path /data[at0001]/items[at0016]/items[at0013] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk.v1.0.0: rule path /data[at0001]/items[at0016]/items[at0014] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk.v1.0.0: rule path /data[at0001]/items[at0016]/items[at0029] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk.v1.0.0: rule path /data[at0001]/items[at0016]/items[at0028] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk.v1.0.0: rule path /data[at0001]/items[at0016]/items[at0012] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk.v1.0.0: rule path /data[at0001]/items[at0016]/items[at0030] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_2.v1.0.0: rule path /data[at0001]/items[at0016] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_2.v1.0.0: rule path /data[at0001]/items[at0016] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_2.v1.0.0: rule path /data[at0001]/items[at0016] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_2.v1.0.0: rule path /data[at0001]/items[at0016 and name/value='Child risk factors']/items[at0013] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_2.v1.0.0: rule path /data[at0001]/items[at0016 and name/value='Child risk factors']/items[at0014] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_2.v1.0.0: rule path /data[at0001]/items[at0016 and name/value='Child risk factors']/items[at0029] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_2.v1.0.0: rule path /data[at0001]/items[at0016 and name/value='Child risk factors']/items[at0028] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_2.v1.0.0: rule path /data[at0001]/items[at0016 and name/value='Child risk factors']/items[at0012] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_2.v1.0.0: rule path /data[at0001]/items[at0016 and name/value='Child risk factors']/items[at0030] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-differential.v1.0.0: rule path /data[at0001]/items[at0003]/items[at0007] not found in openEHR-EHR-EVALUATION.differential_diagnoses.v1.0.0; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-differential.v1.0.0: rule path /data[at0001]/items[at0003]/items[at0006] not found in openEHR-EHR-EVALUATION.differential_diagnoses.v1.0.0; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-differential.v1.0.0: rule path /data[at0001]/items[at0021] not found in openEHR-EHR-EVALUATION.differential_diagnoses.v1.0.0; dropped
+    WARNING: archetype openEHR-EHR-INSTRUCTION.medication_order.v2 not found; using openEHR-EHR-INSTRUCTION.medication_order.v3
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_3.v1.0.0: rule path /data[at0001]/items[at0016]/items[at0013] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_3.v1.0.0: rule path /data[at0001]/items[at0016] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_3.v1.0.0: rule path /data[at0001]/items[at0016]/items[at0013] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_3.v1.0.0: rule path /data[at0001]/items[at0016]/items[at0014] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_3.v1.0.0: rule path /data[at0001]/items[at0016]/items[at0029] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_3.v1.0.0: rule path /data[at0001]/items[at0016]/items[at0028] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_3.v1.0.0: rule path /data[at0001]/items[at0016]/items[at0012] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_3.v1.0.0: rule path /data[at0001]/items[at0016]/items[at0030] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_3.v1.0.0: rule path /data[at0001]/items[at0003] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+CKM-mirror/local/templates/composition/Demo with hide-on-form.oet
+    WARNING: archetype openEHR-EHR-SECTION.soap.v1 not found; using openEHR-EHR-SECTION.soap.v0
+    WARNING: openEHR-EHR-SECTION.t_demo_with_hide_on-soap.v1.0.0: inclusion of openEHR-EHR-OBSERVATION.story.v1: path /items[at0001]/items[at0006] not found; left out
+    WARNING: archetype openEHR-EHR-OBSERVATION.blood_pressure.v1 not found; using openEHR-EHR-OBSERVATION.blood_pressure.v2
+    WARNING: openEHR-EHR-SECTION.t_demo_with_hide_on-soap.v1.0.0: inclusion of openEHR-EHR-OBSERVATION.blood_pressure.v1: path /items[at0002]/items[at0008] not found; left out
+    WARNING: archetype openEHR-EHR-OBSERVATION.body_temperature.v1 not found; using openEHR-EHR-OBSERVATION.body_temperature.v2
+    WARNING: openEHR-EHR-SECTION.t_demo_with_hide_on-soap.v1.0.0: inclusion of openEHR-EHR-OBSERVATION.body_temperature.v1: path /items[at0002]/items[at0008] not found; left out
+    WARNING: archetype openEHR-EHR-OBSERVATION.respiration.v1 not found; using openEHR-EHR-OBSERVATION.respiration.v2
+    WARNING: openEHR-EHR-SECTION.t_demo_with_hide_on-soap.v1.0.0: inclusion of openEHR-EHR-OBSERVATION.respiration.v1: path /items[at0002]/items[at0008] not found; left out
+CKM-mirror/local/templates/composition/EAR Primary Hip Arthroplasty Report.oet
+    WARNING: openEHR-EHR-ACTION.t_ear_primary_hip-procedure.v1.0.0: rule path /description[at0001]/items[at0002] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_primary_hip-procedure.v1.0.0: rule path /description[at0001]/items[at0051] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_primary_hip-procedure.v1.0.0: rule path /description[at0001]/items[at0030] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_primary_hip-procedure.v1.0.0: rule path /description[at0001]/items[at0004] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_primary_hip-procedure.v1.0.0: rule path /description[at0001]/items[at0018] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_primary_hip-procedure.v1.0.0: rule path /description[at0001]/items[at0015] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_primary_hip-procedure.v1.0.0: rule path /description[at0001]/items[at0013] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_primary_hip-procedure_2.v1.0.0: rule path /description[at0001]/items[at0002] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_primary_hip-procedure_2.v1.0.0: rule path /description[at0001]/items[at0051] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_primary_hip-procedure_2.v1.0.0: rule path /description[at0001]/items[at0030] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_primary_hip-procedure_2.v1.0.0: rule path /description[at0001]/items[at0004] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_primary_hip-procedure_2.v1.0.0: rule path /description[at0001]/items[at0018] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_primary_hip-procedure_2.v1.0.0: rule path /description[at0001]/items[at0015] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_primary_hip-procedure_2.v1.0.0: rule path /description[at0001]/items[at0013] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.hip_arthroplasty_component.v1 not found; using openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0
+    WARNING: archetype openEHR-EHR-CLUSTER.hip_arthroplasty_component.v1 not found; using openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0
+    WARNING: archetype openEHR-EHR-CLUSTER.hip_arthroplasty_component.v1 not found; using openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0
+    WARNING: openEHR-EHR-CLUSTER.t_ear_primary_hip-anatomical_location.v1.0.0: rule path /items[at0005]/items[at0001] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ear_primary_hip-anatomical_location.v1.0.0: rule path /items[at0005]/items[at0002] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ear_primary_hip-anatomical_location.v1.0.0: rule path /items[at0005]/items[at0028] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ear_primary_hip-anatomical_location.v1.0.0: rule path /items[at0005]/items[at0024] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ear_primary_hip-anatomical_location.v1.0.0: rule path /items[at0020] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ear_primary_hip-anatomical_location.v1.0.0: rule path /items[at0052] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+CKM-mirror/local/templates/composition/EAR Revision Hip Arthroplasty Report.oet
+    WARNING: openEHR-EHR-ACTION.t_ear_revision_hip-procedure.v1.0.0: rule path /description[at0001]/items[at0002] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_revision_hip-procedure.v1.0.0: rule path /description[at0001]/items[at0051] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_revision_hip-procedure.v1.0.0: rule path /description[at0001]/items[at0030] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_revision_hip-procedure.v1.0.0: rule path /description[at0001]/items[at0004] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_revision_hip-procedure.v1.0.0: rule path /description[at0001]/items[at0018] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_revision_hip-procedure.v1.0.0: rule path /description[at0001]/items[at0015] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_revision_hip-procedure.v1.0.0: rule path /description[at0001]/items[at0013] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.hip_arthroplasty_component.v1 not found; using openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0
+    WARNING: archetype openEHR-EHR-CLUSTER.hip_arthroplasty_component.v1 not found; using openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0
+    WARNING: archetype openEHR-EHR-CLUSTER.hip_arthroplasty_component.v1 not found; using openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0
+    WARNING: openEHR-EHR-CLUSTER.t_ear_revision_hip-anatomical_location.v1.0.0: rule path /items[at0005]/items[at0001] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ear_revision_hip-anatomical_location.v1.0.0: rule path /items[at0005]/items[at0002] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ear_revision_hip-anatomical_location.v1.0.0: rule path /items[at0005]/items[at0028] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ear_revision_hip-anatomical_location.v1.0.0: rule path /items[at0005]/items[at0024] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ear_revision_hip-anatomical_location.v1.0.0: rule path /items[at0020] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ear_revision_hip-anatomical_location.v1.0.0: rule path /items[at0052] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_revision_hip-procedure_2.v1.0.0: rule path /description[at0001]/items[at0002] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_revision_hip-procedure_2.v1.0.0: rule path /description[at0001]/items[at0051] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_revision_hip-procedure_2.v1.0.0: rule path /description[at0001]/items[at0030] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_revision_hip-procedure_2.v1.0.0: rule path /description[at0001]/items[at0004] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_revision_hip-procedure_2.v1.0.0: rule path /description[at0001]/items[at0018] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_revision_hip-procedure_2.v1.0.0: rule path /description[at0001]/items[at0015] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_ear_revision_hip-procedure_2.v1.0.0: rule path /description[at0001]/items[at0013] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.hip_arthroplasty_component.v1 not found; using openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0
+    WARNING: archetype openEHR-EHR-CLUSTER.hip_arthroplasty_component.v1 not found; using openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0
+    WARNING: archetype openEHR-EHR-CLUSTER.hip_arthroplasty_component.v1 not found; using openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0
+    WARNING: openEHR-EHR-CLUSTER.t_ear_revision_hip-anatomical_location_2.v1.0.0: rule path /items[at0005] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ear_revision_hip-anatomical_location_2.v1.0.0: rule path /items[at0005]/items[at0001] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ear_revision_hip-anatomical_location_2.v1.0.0: rule path /items[at0005]/items[at0002] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ear_revision_hip-anatomical_location_2.v1.0.0: rule path /items[at0005]/items[at0028] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ear_revision_hip-anatomical_location_2.v1.0.0: rule path /items[at0005]/items[at0024] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ear_revision_hip-anatomical_location_2.v1.0.0: rule path /items[at0020] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_ear_revision_hip-anatomical_location_2.v1.0.0: rule path /items[at0052] not found in openEHR-EHR-CLUSTER.anatomical_location.v1.5.1; dropped
+CKM-mirror/local/templates/composition/Examination archetypes.oet
+    WARNING: archetype openEHR-EHR-CLUSTER.exam.v0 not found; using openEHR-EHR-CLUSTER.exam.v2
+CKM-mirror/local/templates/composition/Generic lab test result example simple.oet
+    WARNING: openEHR-EHR-OBSERVATION.t_generic_lab_test-laboratory_test.v1.0.0: rule path /protocol[at0004]/items[at0094]/items[at0106] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_generic_lab_test-laboratory_test.v1.0.0: rule path /protocol[at0004]/items[at0094]/items[at0062] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_generic_lab_test-laboratory_test.v1.0.0: rule path /protocol[at0004]/items[at0094]/items[at0063] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+CKM-mirror/local/templates/composition/Heart Failure Clinic First Visit Summary.oet
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis.v1.0.0: rule path /data[at0001]/items[at0004] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis.v1.0.0: rule path /data[at0001]/items[at0018] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis.v1.0.0: rule path /data[at0001]/items[at0027] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis.v1.0.0: rule path /data[at0001]/items[at0031] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis.v1.0.0: rule path /protocol[at0032]/items[at0035] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis_2.v1.0.0: rule path /data[at0001]/items[at0004] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis_2.v1.0.0: rule path /data[at0001]/items[at0018] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis_2.v1.0.0: rule path /data[at0001]/items[at0027] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis_2.v1.0.0: rule path /data[at0001]/items[at0031] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis_2.v1.0.0: rule path /protocol[at0032]/items[at0035] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-ACTION.t_heart_failure_clinic-procedure.v1.0.0: rule path /description[at0001]/items[at0051] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_heart_failure_clinic-procedure.v1.0.0: rule path /description[at0001]/items[at0030] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_heart_failure_clinic-procedure.v1.0.0: rule path /description[at0001]/items[at0004] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_heart_failure_clinic-procedure.v1.0.0: rule path /description[at0001]/items[at0018] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_heart_failure_clinic-procedure.v1.0.0: rule path /description[at0001]/items[at0015] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_heart_failure_clinic-procedure.v1.0.0: rule path /description[at0001]/items[at0013] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: archetype openEHR-EHR-OBSERVATION.body_weight.v1 not found; using openEHR-EHR-OBSERVATION.body_weight.v2
+    WARNING: archetype openEHR-EHR-OBSERVATION.pulse.v1 not found; using openEHR-EHR-OBSERVATION.pulse.v2
+    WARNING: archetype openEHR-EHR-OBSERVATION.height.v1 not found; using openEHR-EHR-OBSERVATION.height.v2
+    WARNING: archetype openEHR-EHR-OBSERVATION.blood_pressure.v1 not found; using openEHR-EHR-OBSERVATION.blood_pressure.v2
+    WARNING: openEHR-EHR-OBSERVATION.t_heart_failure_clinic-height.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0004] not found in openEHR-EHR-OBSERVATION.height.v2.1.1; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_heart_failure_clinic-blood_pressure.v1.0.0: rule path /protocol[at0011]/items[at1033] not found in openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.oedema.v1 not found; using openEHR-EHR-CLUSTER.oedema.v0
+    WARNING: openEHR-EHR-CLUSTER.t_heart_failure_clinic-oedema.v1.0.0: rule path /items[at0010] not found in openEHR-EHR-CLUSTER.oedema.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis_3.v1.0.0: rule path /data[at0001]/items[at0002] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis_3.v1.0.0: rule path /data[at0001]/items[at0004] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis_3.v1.0.0: rule path /data[at0001]/items[at0018] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis_3.v1.0.0: rule path /data[at0001]/items[at0027] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis_3.v1.0.0: rule path /data[at0001]/items[at0031] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal.v1.0.0: rule path /data[at0001]/items[at0011] not found in openEHR-EHR-EVALUATION.goal.v1.1.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal.v1.0.0: rule path /data[at0001]/items[at0005]/items[at0010] not found in openEHR-EHR-EVALUATION.goal.v1.1.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_2.v1.0.0: rule path /data[at0001]/items[at0011] not found in openEHR-EHR-EVALUATION.goal.v1.1.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_3.v1.0.0: rule path /data[at0001]/items[at0011] not found in openEHR-EHR-EVALUATION.goal.v1.1.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_3.v1.0.0: rule path /data[at0001]/items[at0005]/items[at0010] not found in openEHR-EHR-EVALUATION.goal.v1.1.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_4.v1.0.0: rule path /data[at0001]/items[at0011] not found in openEHR-EHR-EVALUATION.goal.v1.1.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_4.v1.0.0: rule path /data[at0001]/items[at0005]/items[at0010] not found in openEHR-EHR-EVALUATION.goal.v1.1.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_5.v1.0.0: rule path /data[at0001]/items[at0011] not found in openEHR-EHR-EVALUATION.goal.v1.1.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_5.v1.0.0: rule path /data[at0001]/items[at0005]/items[at0010] not found in openEHR-EHR-EVALUATION.goal.v1.1.2; dropped
+    WARNING: archetype openEHR-EHR-INSTRUCTION.medication_order.v1 not found; using openEHR-EHR-INSTRUCTION.medication_order.v3
+    WARNING: openEHR-EHR-INSTRUCTION.t_heart_failure_clinic-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0003] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_heart_failure_clinic-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0005] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_heart_failure_clinic-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0008] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_heart_failure_clinic-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0010] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_heart_failure_clinic-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0023] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_heart_failure_clinic-medication_order.v1.0.0: rule path /protocol[at0031] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_heart_failure_clinic-medication_order.v1.0.0: rule path /protocol[at0031]/items[at0038] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_heart_failure_clinic-medication_order.v1.0.0: rule path /protocol[at0031]/items[at0032] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_heart_failure_clinic-medication_order.v1.0.0: rule path /protocol[at0031]/items[at0042] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+CKM-mirror/local/templates/composition/International Patient Summary.oet
+    WARNING: openEHR-EHR-ACTION.t_international-medication.v1.0.0: rule path /ism_transition[at0015] not found in openEHR-EHR-ACTION.medication.v1.6.0; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.dosage.v1 not found; using openEHR-EHR-CLUSTER.dosage.v2
+    WARNING: archetype openEHR-EHR-CLUSTER.medication.v1 not found; using openEHR-EHR-CLUSTER.medication.v2
+    WARNING: openEHR-EHR-CLUSTER.t_international-dosage.v1.0.0: rule path /items[at0177] not found in openEHR-EHR-CLUSTER.dosage.v2.0.3; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-exclusion_global.v1.0.0: rule path /data[at0001]/items[at0002] not found in openEHR-EHR-EVALUATION.exclusion_global.v1.1.4; dropped
+    WARNING: archetype openEHR-EHR-EVALUATION.adverse_reaction_risk.v1 not found; using openEHR-EHR-EVALUATION.adverse_reaction_risk.v2
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /data[at0001]/items[at0009] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /data[at0001]/items[at0009]/items[at0027] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /data[at0001]/items[at0009]/items[at0089] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /data[at0001]/items[at0063] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /data[at0001]/items[at0058] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /data[at0001]/items[at0009]/items[at0010] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /data[at0001]/items[at0009]/items[at0021] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /data[at0001]/items[at0009]/items[at0011] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /data[at0001]/items[at0009]/items[at0012] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /data[at0001]/items[at0009]/items[at0028] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /data[at0001]/items[at0009]/items[at0089] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /data[at0001]/items[at0009]/items[at0020] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /data[at0001]/items[at0009]/items[at0025] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /data[at0001]/items[at0009]/items[at0106] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /data[at0001]/items[at0009]/items[at0018] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /data[at0001]/items[at0009]/items[at0040] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /data[at0001]/items[at0009]/items[at0032] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /protocol[at0042]/items[at0044] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-adverse_reaction.v1.0.0: rule path /protocol[at0042]/items[at0099] not found in openEHR-EHR-EVALUATION.adverse_reaction_risk.v2.0.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-exclusion_global_2.v1.0.0: rule path /data[at0001]/items[at0002] not found in openEHR-EHR-EVALUATION.exclusion_global.v1.1.4; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.problem_qualifier.v1 not found; using openEHR-EHR-CLUSTER.problem_qualifier.v2
+    WARNING: openEHR-EHR-EVALUATION.t_international-exclusion_global_3.v1.0.0: rule path /data[at0001]/items[at0002] not found in openEHR-EHR-EVALUATION.exclusion_global.v1.1.4; dropped
+    WARNING: openEHR-EHR-ACTION.t_international-medication_2.v1.0.0: rule path /ism_transition[at0109] not found in openEHR-EHR-ACTION.medication.v1.6.0; dropped
+    WARNING: openEHR-EHR-ACTION.t_international-medication_2.v1.0.0: rule path /ism_transition[at0009] not found in openEHR-EHR-ACTION.medication.v1.6.0; dropped
+    WARNING: openEHR-EHR-ACTION.t_international-medication_2.v1.0.0: rule path /ism_transition[at0015] not found in openEHR-EHR-ACTION.medication.v1.6.0; dropped
+    WARNING: openEHR-EHR-ACTION.t_international-medication_2.v1.0.0: rule path /ism_transition[at0007] not found in openEHR-EHR-ACTION.medication.v1.6.0; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-exclusion_global_4.v1.0.0: rule path /data[at0001]/items[at0002] not found in openEHR-EHR-EVALUATION.exclusion_global.v1.1.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-device_summary.v1.0.0: rule path /data[at0001]/items[at0020] not found in openEHR-EHR-EVALUATION.device_summary.v0.0.1-alpha; dropped
+    WARNING: archetype openEHR-EHR-OBSERVATION.imaging_exam_result.v0 not found; using openEHR-EHR-OBSERVATION.imaging_exam_result.v1
+    WARNING: openEHR-EHR-OBSERVATION.t_international-imaging_exam_result.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0024] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.problem_qualifier.v1 not found; using openEHR-EHR-CLUSTER.problem_qualifier.v2
+    WARNING: openEHR-EHR-EVALUATION.t_international-pregnancy_summary.v1.0.0: rule path /data[at0001]/items[at0141] not found in openEHR-EHR-EVALUATION.pregnancy_summary.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-pregnancy_summary.v1.0.0: rule path /data[at0001]/items[at0145]/items[at0146] not found in openEHR-EHR-EVALUATION.pregnancy_summary.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-pregnancy_summary.v1.0.0: rule path /data[at0001]/items[at0145]/items[at0104] not found in openEHR-EHR-EVALUATION.pregnancy_summary.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-pregnancy_summary.v1.0.0: rule path /data[at0001]/items[at0145]/items[at0105] not found in openEHR-EHR-EVALUATION.pregnancy_summary.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-pregnancy_summary.v1.0.0: rule path /data[at0001]/items[at0145]/items[at0007] not found in openEHR-EHR-EVALUATION.pregnancy_summary.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-pregnancy_summary.v1.0.0: rule path /data[at0001]/items[at0145]/items[at0008] not found in openEHR-EHR-EVALUATION.pregnancy_summary.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-pregnancy_summary.v1.0.0: rule path /data[at0001]/items[at0145]/items[at0096] not found in openEHR-EHR-EVALUATION.pregnancy_summary.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-pregnancy_summary.v1.0.0: rule path /data[at0001]/items[at0145]/items[at0097] not found in openEHR-EHR-EVALUATION.pregnancy_summary.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-pregnancy_summary.v1.0.0: rule path /data[at0001]/items[at0145]/items[at0022] not found in openEHR-EHR-EVALUATION.pregnancy_summary.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-pregnancy_summary.v1.0.0: rule path /data[at0001]/items[at0145]/items[at0065] not found in openEHR-EHR-EVALUATION.pregnancy_summary.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-pregnancy_summary.v1.0.0: rule path /data[at0001]/items[at0145]/items[at0016] not found in openEHR-EHR-EVALUATION.pregnancy_summary.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-pregnancy_summary.v1.0.0: rule path /data[at0001]/items[at0145]/items[at0118] not found in openEHR-EHR-EVALUATION.pregnancy_summary.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-pregnancy_summary.v1.0.0: rule path /data[at0001]/items[at0145]/items[at0119] not found in openEHR-EHR-EVALUATION.pregnancy_summary.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-pregnancy_summary.v1.0.0: rule path /data[at0001]/items[at0145]/items[at0028] not found in openEHR-EHR-EVALUATION.pregnancy_summary.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-pregnancy_summary.v1.0.0: rule path /data[at0001]/items[at0145]/items[at0109] not found in openEHR-EHR-EVALUATION.pregnancy_summary.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_international-pregnancy_summary.v1.0.0: rule path /data[at0001]/items[at0145]/items[at0083] not found in openEHR-EHR-EVALUATION.pregnancy_summary.v0.0.1-alpha; dropped
+    WARNING: archetype openEHR-EHR-EVALUATION.tobacco_smoking_summary.v1 not found; using openEHR-EHR-EVALUATION.tobacco_smoking_summary.v2
+    WARNING: archetype openEHR-EHR-CLUSTER.problem_qualifier.v1 not found; using openEHR-EHR-CLUSTER.problem_qualifier.v2
+    WARNING: archetype openEHR-EHR-EVALUATION.advance_care_directive.v1 not found; using openEHR-EHR-EVALUATION.advance_care_directive.v2
+CKM-mirror/local/templates/composition/Molecular Pathology Report.oet
+    WARNING: openEHR-EHR-OBSERVATION.t_molecular_pathology-laboratory_test.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0098] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_molecular_pathology-laboratory_test.v1.0.0: rule path /protocol[at0004]/items[at0068] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.specimen.v0 not found; using openEHR-EHR-CLUSTER.specimen.v1
+CKM-mirror/local/templates/composition/SARS event notification.oet
+    WARNING: archetype openEHR-EHR-OBSERVATION.symptom_sign_screening.v0 not found; using openEHR-EHR-OBSERVATION.symptom_sign_screening.v1
+    WARNING: archetype openEHR-EHR-OBSERVATION.imaging_exam_result.v0 not found; using openEHR-EHR-OBSERVATION.imaging_exam_result.v1
+    WARNING: archetype openEHR-EHR-EVALUATION.advance_care_directive.v1 not found; using openEHR-EHR-EVALUATION.advance_care_directive.v2
+    WARNING: archetype openEHR-EHR-CLUSTER.organisation.v0 not found; using openEHR-EHR-CLUSTER.organisation.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.symptom_sign.v1 not found; using openEHR-EHR-CLUSTER.symptom_sign.v2
+CKM-mirror/local/templates/composition/Slovenia RES Primary Hip Arthroplasty Report.oet
+    WARNING: archetype openEHR-EHR-ACTION.informed_consent.v1 not found; using openEHR-EHR-ACTION.informed_consent.v0
+    WARNING: archetype openEHR-EHR-OBSERVATION.height.v1 not found; using openEHR-EHR-OBSERVATION.height.v2
+    WARNING: archetype openEHR-EHR-OBSERVATION.body_weight.v1 not found; using openEHR-EHR-OBSERVATION.body_weight.v2
+CKM-mirror/local/templates/composition/Slovenia RES Revision Hip Arthroplasty Report.oet
+    WARNING: archetype openEHR-EHR-ACTION.informed_consent.v1 not found; using openEHR-EHR-ACTION.informed_consent.v0
+    WARNING: archetype openEHR-EHR-OBSERVATION.height.v1 not found; using openEHR-EHR-OBSERVATION.height.v2
+    WARNING: archetype openEHR-EHR-OBSERVATION.body_weight.v1 not found; using openEHR-EHR-OBSERVATION.body_weight.v2
+    WARNING: openEHR-EHR-ACTION.t_slovenia_res-procedure.v1.0.0: rule path /description[at0001]/items[at0051] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_slovenia_res-procedure.v1.0.0: rule path /description[at0001]/items[at0030] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_slovenia_res-procedure.v1.0.0: rule path /description[at0001]/items[at0004] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_slovenia_res-procedure.v1.0.0: rule path /description[at0001]/items[at0018] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_slovenia_res-procedure.v1.0.0: rule path /description[at0001]/items[at0015] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: openEHR-EHR-ACTION.t_slovenia_res-procedure.v1.0.0: rule path /description[at0001]/items[at0013] not found in openEHR-EHR-ACTION.procedure.v1.5.3; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.hip_arthroplasty_component.v1 not found; using openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0
+    WARNING: archetype openEHR-EHR-CLUSTER.hip_arthroplasty_component.v1 not found; using openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0
+    WARNING: archetype openEHR-EHR-CLUSTER.hip_arthroplasty_component.v1 not found; using openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0
+CKM-mirror/local/templates/composition/TREAT Registry report.oet
+    WARNING: openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis.v1.0.0: rule path /data[at0001]/items[at0004] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis.v1.0.0: rule path /data[at0001]/items[at0018] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis.v1.0.0: rule path /data[at0001]/items[at0027] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis.v1.0.0: rule path /data[at0001]/items[at0031] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis.v1.0.0: rule path /protocol[at0032]/items[at0035] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: archetype openEHR-EHR-INSTRUCTION.medication_order.v1 not found; using openEHR-EHR-INSTRUCTION.medication_order.v3
+    WARNING: openEHR-EHR-INSTRUCTION.t_treat_registry-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0010] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_treat_registry-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0035] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_treat_registry-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0023] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_treat_registry-medication_order.v1.0.0: rule path /protocol[at0031] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: archetype openEHR-EHR-OBSERVATION.blood_pressure.v1 not found; using openEHR-EHR-OBSERVATION.blood_pressure.v2
+    WARNING: archetype openEHR-EHR-OBSERVATION.height.v1 not found; using openEHR-EHR-OBSERVATION.height.v2
+    WARNING: archetype openEHR-EHR-OBSERVATION.body_weight.v1 not found; using openEHR-EHR-OBSERVATION.body_weight.v2
+    WARNING: archetype openEHR-EHR-OBSERVATION.fitzpatrick_skin_type.v1 not found; using openEHR-EHR-OBSERVATION.fitzpatrick_skin_type.v0
+    WARNING: openEHR-EHR-OBSERVATION.t_treat_registry-blood_pressure.v1.0.0: rule path /protocol[at0011]/items[at1033] not found in openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis_2.v1.0.0: rule path /data[at0001]/items[at0004] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis_2.v1.0.0: rule path /data[at0001]/items[at0018] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis_2.v1.0.0: rule path /data[at0001]/items[at0027] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis_2.v1.0.0: rule path /data[at0001]/items[at0031] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis_2.v1.0.0: rule path /protocol[at0032]/items[at0035] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis_3.v1.0.0: rule path /data[at0001]/items[at0004] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis_3.v1.0.0: rule path /data[at0001]/items[at0018] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis_3.v1.0.0: rule path /data[at0001]/items[at0027] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis_3.v1.0.0: rule path /data[at0001]/items[at0031] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: archetype openEHR-EHR-OBSERVATION.poem_score.v1 not found; using openEHR-EHR-OBSERVATION.poem_score.v0
+    WARNING: archetype openEHR-EHR-OBSERVATION.easi_score.v1 not found; using openEHR-EHR-OBSERVATION.easi_score.v0
+CKM-mirror/local/templates/composition/Vital signs.oet
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-blood_pressure.v1.0.0: rule path /data[at0001]/events[at1042]/data[at0003]/items[at0004] not found in openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-blood_pressure.v1.0.0: rule path /data[at0001]/events[at1042]/data[at0003]/items[at0005] not found in openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-blood_pressure.v1.0.0: rule path /data[at0001]/events[at1042]/data[at0003]/items[at1006] not found in openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-blood_pressure.v1.0.0: rule path /data[at0001]/events[at1042]/data[at0003]/items[at1007] not found in openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-blood_pressure.v1.0.0: rule path /data[at0001]/events[at1042]/data[at0003]/items[at1059] not found in openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-blood_pressure.v1.0.0: rule path /data[at0001]/events[at1042]/data[at0003]/items[at0033] not found in openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-blood_pressure.v1.0.0: rule path /data[at0001]/events[at1042]/state[at0007]/items[at0008] not found in openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-blood_pressure.v1.0.0: rule path /data[at0001]/events[at1042]/state[at0007]/items[at1052] not found in openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-blood_pressure.v1.0.0: rule path /data[at0001]/events[at1042]/state[at0007]/items[at1043] not found in openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-blood_pressure.v1.0.0: rule path /data[at0001]/events[at1042]/state[at0007]/items[at1005] not found in openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-height.v1.0.0: rule path /data[at0001]/events[at0021]/data[at0003]/items[at0018] not found in openEHR-EHR-OBSERVATION.height.v2.1.1; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-height.v1.0.0: rule path /data[at0001]/events[at0021]/state[at0013]/items[at0014] not found in openEHR-EHR-OBSERVATION.height.v2.1.1; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-height.v1.0.0: rule path /data[at0001]/events[at0021]/state[at0013]/items[at0019] not found in openEHR-EHR-OBSERVATION.height.v2.1.1; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-body_weight.v1.0.0: rule path /data[at0002]/events[at0026]/data[at0001]/items[at0024] not found in openEHR-EHR-OBSERVATION.body_weight.v2.1.12; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-body_weight.v1.0.0: rule path /data[at0002]/events[at0026]/state[at0008]/items[at0009] not found in openEHR-EHR-OBSERVATION.body_weight.v2.1.12; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-body_weight.v1.0.0: rule path /data[at0002]/events[at0026]/state[at0008]/items[at0025] not found in openEHR-EHR-OBSERVATION.body_weight.v2.1.12; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-pulse.v1.0.0: rule path /data[at0002]/events[at1036]/data[at0001]/items[at1005] not found in openEHR-EHR-OBSERVATION.pulse.v2.0.9; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-pulse.v1.0.0: rule path /data[at0002]/events[at1036]/data[at0001]/items[at0004] not found in openEHR-EHR-OBSERVATION.pulse.v2.0.9; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-pulse.v1.0.0: rule path /data[at0002]/events[at1036]/data[at0001]/items[at0005] not found in openEHR-EHR-OBSERVATION.pulse.v2.0.9; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-pulse.v1.0.0: rule path /data[at0002]/events[at1036]/data[at0001]/items[at1055] not found in openEHR-EHR-OBSERVATION.pulse.v2.0.9; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-pulse.v1.0.0: rule path /data[at0002]/events[at1036]/data[at0001]/items[at1030] not found in openEHR-EHR-OBSERVATION.pulse.v2.0.9; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-pulse.v1.0.0: rule path /data[at0002]/events[at1036]/data[at0001]/items[at1022] not found in openEHR-EHR-OBSERVATION.pulse.v2.0.9; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-pulse.v1.0.0: rule path /data[at0002]/events[at1036]/data[at0001]/items[at1023] not found in openEHR-EHR-OBSERVATION.pulse.v2.0.9; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-pulse.v1.0.0: rule path /data[at0002]/events[at1036]/data[at0001]/items[at1059] not found in openEHR-EHR-OBSERVATION.pulse.v2.0.9; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-pulse.v1.0.0: rule path /data[at0002]/events[at1036]/state[at0012]/items[at0013] not found in openEHR-EHR-OBSERVATION.pulse.v2.0.9; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_vital_signs-pulse.v1.0.0: rule path /data[at0002]/events[at1036]/state[at0012]/items[at1018] not found in openEHR-EHR-OBSERVATION.pulse.v2.0.9; dropped
+CKM-mirror/local/templates/composition/ePrescription (FHIR).oet
+    WARNING: archetype openEHR-EHR-INSTRUCTION.medication_order.v0 not found; using openEHR-EHR-INSTRUCTION.medication_order.v3
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_fhir-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056]/items[at0058]/items[at0144] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_fhir-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0109] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_fhir-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0055] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_fhir-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056]/items[at0057] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_fhir-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056]/items[at0058]/items[at0164] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_fhir-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0062]/items[at0051] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_fhir-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0044] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_fhir-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0018] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_fhir-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0133] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_fhir-medication_order.v1.0.0: rule path /protocol[at0005]/items[at0004] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_fhir-medication_order.v1.0.0: rule path /protocol[at0005]/items[at0135] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.timing_daily.v0 not found; using openEHR-EHR-CLUSTER.timing_daily.v1
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_fhir-medication_order.v1.0.0: inclusion of openEHR-EHR-CLUSTER.timing_daily.v0: path /activities[at0001]/description[at0002]/items[at0056]/items[at0058]/items[at0037] not found; left out
+    WARNING: openEHR-EHR-CLUSTER.t_eprescription_fhir-medication_supply.v1.0.0: rule path /items[at0160] not found in openEHR-EHR-CLUSTER.medication_supply_amount.v0.0.1-alpha; dropped
+CKM-mirror/local/templates/composition/ePrescription (epSoS_Contsys).oet
+    WARNING: openEHR-EHR-COMPOSITION.t_eprescription_epsos_contsys.v1.0.0: rule path /context/other_context[at0001]/items[at0008] not found in openEHR-EHR-COMPOSITION.prescription.v0.0.1-alpha; dropped
+    WARNING: archetype openEHR-EHR-INSTRUCTION.medication_order.v0 not found; using openEHR-EHR-INSTRUCTION.medication_order.v3
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056]/items[at0058] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056]/items[at0058]/items[at0144] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056]/items[at0066] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0091] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0109] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0055] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056]/items[at0057] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056]/items[at0058] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056]/items[at0058]/items[at0134] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056]/items[at0058]/items[at0102] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0105] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0129]/items[at0106] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0133] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1.0.0: rule path /protocol[at0005]/items[at0004] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1.0.0: rule path /protocol[at0005]/items[at0135] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.timing_daily.v0 not found; using openEHR-EHR-CLUSTER.timing_daily.v1
+    WARNING: openEHR-EHR-INSTRUCTION.t_eprescription_epsos-medication_order.v1.0.0: inclusion of openEHR-EHR-CLUSTER.timing_daily.v0: path /activities[at0001]/description[at0002]/items[at0056]/items[at0058]/items[at0037] not found; left out
+    WARNING: openEHR-EHR-CLUSTER.t_eprescription_epsos-medication_supply.v1.0.0: rule path /items[at0160] not found in openEHR-EHR-CLUSTER.medication_supply_amount.v0.0.1-alpha; dropped
+CKM-mirror/local/templates/composition/openEHR confirmed COVID-19 infection report.v0.oet
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0100] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0057] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0101] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0005] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0073] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0075] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0077] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0100] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0057] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0098] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0101] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test.v1.0.0: rule path /data[at0001]/events[at0002]/state[at0112]/items[at0113] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: archetype openEHR-EHR-OBSERVATION.symptom_sign_screening.v0 not found; using openEHR-EHR-OBSERVATION.symptom_sign_screening.v1
+    WARNING: archetype openEHR-EHR-OBSERVATION.procedure_screening.v0 not found; using openEHR-EHR-OBSERVATION.procedure_screening.v1
+    WARNING: archetype openEHR-EHR-OBSERVATION.management_screening.v0 not found; using openEHR-EHR-OBSERVATION.management_screening.v2
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022]/items[at0005] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0025] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0034] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0028] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0029] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0036] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022]/items[at0004] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0025] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-procedure_screening.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0034] not found in openEHR-EHR-OBSERVATION.procedure_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-procedure_screening.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0028] not found in openEHR-EHR-OBSERVATION.procedure_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-procedure_screening.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022]/items[at0004] not found in openEHR-EHR-OBSERVATION.procedure_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-procedure_screening.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0025] not found in openEHR-EHR-OBSERVATION.procedure_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-management_screening.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0025] not found in openEHR-EHR-OBSERVATION.management_screening.v2.0.4; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-management_screening.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0034] not found in openEHR-EHR-OBSERVATION.management_screening.v2.0.4; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-management_screening.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022]/items[at0004] not found in openEHR-EHR-OBSERVATION.management_screening.v2.0.4; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-management_screening.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022]/items[at0005] not found in openEHR-EHR-OBSERVATION.management_screening.v2.0.4; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-management_screening.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0025] not found in openEHR-EHR-OBSERVATION.management_screening.v2.0.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_openehr_confirmed-occupation_summary.v1.0.0: rule path /data[at0001]/items[at0004] not found in openEHR-EHR-EVALUATION.occupation_summary.v1.0.3; dropped
+    WARNING: archetype openEHR-EHR-OBSERVATION.symptom_sign_screening.v0 not found; using openEHR-EHR-OBSERVATION.symptom_sign_screening.v1
+    WARNING: archetype openEHR-EHR-OBSERVATION.procedure_screening.v0 not found; using openEHR-EHR-OBSERVATION.procedure_screening.v1
+    WARNING: archetype openEHR-EHR-OBSERVATION.management_screening.v0 not found; using openEHR-EHR-OBSERVATION.management_screening.v2
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0100] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0057] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0101] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0005] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0073] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0100] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0098] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0101] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-laboratory_test_2.v1.0.0: /protocol[at0004]/items[at0121]: types [Boolean, Identifier, MultiMedia, Quantity, Count, Date_Time, Date, Time, Duration, Ordinal, Proportion, URI, Text, Coded_text, Parsable, Interval, Interval, Interval, Interval, Interval, Interval, URI] on an unconstrained value; not converted
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0025] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0034] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0028] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0029] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0036] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022]/items[at0004] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0025] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-procedure_screening_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0034] not found in openEHR-EHR-OBSERVATION.procedure_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-procedure_screening_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0028] not found in openEHR-EHR-OBSERVATION.procedure_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-procedure_screening_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022]/items[at0004] not found in openEHR-EHR-OBSERVATION.procedure_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-procedure_screening_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0025] not found in openEHR-EHR-OBSERVATION.procedure_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-management_screening_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022]/items[at0006] not found in openEHR-EHR-OBSERVATION.management_screening.v2.0.4; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-management_screening_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0025] not found in openEHR-EHR-OBSERVATION.management_screening.v2.0.4; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-management_screening_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0034] not found in openEHR-EHR-OBSERVATION.management_screening.v2.0.4; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-management_screening_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022]/items[at0004] not found in openEHR-EHR-OBSERVATION.management_screening.v2.0.4; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-management_screening_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022]/items[at0005] not found in openEHR-EHR-OBSERVATION.management_screening.v2.0.4; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_confirmed-management_screening_2.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0025] not found in openEHR-EHR-OBSERVATION.management_screening.v2.0.4; dropped
+CKM-mirror/local/templates/composition/openEHR suspected COVID-19 risk assessment.v0.oet
+    WARNING: archetype openEHR-EHR-OBSERVATION.symptom_sign_screening.v0 not found; using openEHR-EHR-OBSERVATION.symptom_sign_screening.v1
+    WARNING: openEHR-EHR-OBSERVATION.t_openehr_suspected-symptom_sign.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0025] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_openehr_suspected-living_arrangement.v1.0.0: rule path /data[at0001]/items[at0009] not found in openEHR-EHR-EVALUATION.living_arrangement.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_openehr_suspected-dwelling.v1.0.0: rule path /items[at0024] not found in openEHR-EHR-CLUSTER.dwelling.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-CLUSTER.t_openehr_suspected-dwelling.v1.0.0: rule path /items[at0042] not found in openEHR-EHR-CLUSTER.dwelling.v0.0.1-alpha; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_openehr_suspected-health_risk.v1.0.0: rule path /data[at0001]/items[at0016] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_openehr_suspected-health_risk.v1.0.0: rule path /data[at0001]/items[at0016] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_openehr_suspected-health_risk.v1.0.0: rule path /data[at0001]/items[at0016] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_openehr_suspected-health_risk.v1.0.0: rule path /data[at0001]/items[at0016 and name/value='Other risk factors']/items[at0014] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_openehr_suspected-health_risk.v1.0.0: rule path /data[at0001]/items[at0016 and name/value='Other risk factors']/items[at0029] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_openehr_suspected-health_risk.v1.0.0: rule path /data[at0001]/items[at0016 and name/value='Other risk factors']/items[at0028] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_openehr_suspected-health_risk.v1.0.0: rule path /data[at0001]/items[at0016 and name/value='Other risk factors']/items[at0012] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_openehr_suspected-health_risk.v1.0.0: rule path /data[at0001]/items[at0016 and name/value='Other risk factors']/items[at0030] not found in openEHR-EHR-EVALUATION.health_risk.v1.2.2; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.problem_qualifier.v1 not found; using openEHR-EHR-CLUSTER.problem_qualifier.v2
+    WARNING: openEHR-EHR-INSTRUCTION.t_openehr_suspected-service_request.v1.0.0: rule path /activities[at0001]/description[at0009]/items[at0145] not found in openEHR-EHR-INSTRUCTION.service_request.v1.1.3-alpha; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_openehr_suspected-service_request.v1.0.0: rule path /activities[at0001]/description[at0009]/items[at0144] not found in openEHR-EHR-INSTRUCTION.service_request.v1.1.3-alpha; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_openehr_suspected-service_request.v1.0.0: rule path /activities[at0001]/description[at0009]/items[at0147] not found in openEHR-EHR-INSTRUCTION.service_request.v1.1.3-alpha; dropped
+CKM-mirror/local/templates/entry/evaluation/Cause of death.oet
+    WARNING: archetype openEHR-EHR-EVALUATION.cause_of_death.v0 not found; using openEHR-EHR-EVALUATION.cause_of_death.v1
+    WARNING: openEHR-EHR-EVALUATION.t_cause_of_death.v1.0.0: /data[at0001]/items[at0003]/items[at0009]: duration constraint with an open range not converted
+CKM-mirror/local/templates/entry/observation/Folliculometry.oet
+    WARNING: archetype openEHR-EHR-OBSERVATION.imaging_exam_result.v0 not found; using openEHR-EHR-OBSERVATION.imaging_exam_result.v1
+    WARNING: openEHR-EHR-OBSERVATION.t_folliculometry.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0024] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.imaging_exam-ovary.v0 not found; using openEHR-EHR-CLUSTER.imaging_exam-ovary.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.imaging_exam-ovary.v0 not found; using openEHR-EHR-CLUSTER.imaging_exam-ovary.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.imaging_exam-rectouterine_pouch.v0 not found; using openEHR-EHR-CLUSTER.imaging_exam-rectouterine_pouch.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.organisation.v0 not found; using openEHR-EHR-CLUSTER.organisation.v1
+    WARNING: openEHR-EHR-CLUSTER.t_folliculometry-imaging_exam-ovary.v1.0.0: /items[at0005]: slot not renamed ("Additional details"): a slot keeps its node id
+    WARNING: openEHR-EHR-CLUSTER.t_folliculometry-imaging_exam-ovary_2.v1.0.0: /items[at0005]: slot not renamed ("Additional details"): a slot keeps its node id
+    WARNING: openEHR-EHR-CLUSTER.t_folliculometry-imaging_exam.v1.0.0: /items[at0005]: slot not renamed ("Additional details"): a slot keeps its node id
+CKM-mirror/local/templates/entry/observation/Genomics example template.oet
+    WARNING: archetype openEHR-EHR-CLUSTER.genomic_variant_result.v0 not found; using openEHR-EHR-CLUSTER.genomic_variant_result.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.knowledge_base_reference.v0 not found; using openEHR-EHR-CLUSTER.knowledge_base_reference.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.knowledge_base_reference.v0 not found; using openEHR-EHR-CLUSTER.knowledge_base_reference.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.knowledge_base_reference.v0 not found; using openEHR-EHR-CLUSTER.knowledge_base_reference.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.knowledge_base_reference.v0 not found; using openEHR-EHR-CLUSTER.knowledge_base_reference.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.knowledge_base_reference.v0 not found; using openEHR-EHR-CLUSTER.knowledge_base_reference.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.genomic_conversion_variant.v0 not found; using openEHR-EHR-CLUSTER.genomic_conversion_variant.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.genomic_copy_number_variant.v0 not found; using openEHR-EHR-CLUSTER.genomic_copy_number_variant.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.genomic_deletion_variant.v0 not found; using openEHR-EHR-CLUSTER.genomic_deletion_variant.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.genomic_deletion_insertion_variant.v0 not found; using openEHR-EHR-CLUSTER.genomic_deletion_insertion_variant.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.genomic_duplication_variant.v0 not found; using openEHR-EHR-CLUSTER.genomic_duplication_variant.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.genomic_insertion_variant.v0 not found; using openEHR-EHR-CLUSTER.genomic_insertion_variant.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.genomic_inversion_variant.v0 not found; using openEHR-EHR-CLUSTER.genomic_inversion_variant.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.genomic_repeated_sequence_variant.v0 not found; using openEHR-EHR-CLUSTER.genomic_repeated_sequence_variant.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.genomic_substitution_variant.v0 not found; using openEHR-EHR-CLUSTER.genomic_substitution_variant.v1
+CKM-mirror/local/templates/entry/observation/Glucose test result example.oet
+    WARNING: openEHR-EHR-OBSERVATION.t_glucose_test_result_example.v1.0.0: rule path /data[at0001]/events[at0002] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_glucose_test_result_example.v1.0.0: rule path /data[at0001]/events[at0002, 'Baseline blood glucose, OGTT']/data[at0003]/items[at0005] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_glucose_test_result_example.v1.0.0: rule path /data[at0001]/events[at0002, '2h blood glucose, OGTT']/data[at0003]/items[at0005] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_glucose_test_result_example.v1.0.0: inclusion of openEHR-EHR-CLUSTER.specimen.v1: path /data[at0001]/events[at0002, 'Baseline blood glucose, OGTT']/data[at0003]/items[at0065] not found; left out
+    WARNING: openEHR-EHR-OBSERVATION.t_glucose_test_result_example.v1.0.0: inclusion of openEHR-EHR-CLUSTER.laboratory_test_analyte.v1: path /data[at0001]/events[at0002, 'Baseline blood glucose, OGTT']/data[at0003]/items[at0097] not found; left out
+    WARNING: openEHR-EHR-OBSERVATION.t_glucose_test_result_example.v1.0.0: inclusion of openEHR-EHR-CLUSTER.laboratory_test_analyte.v1: path /data[at0001]/events[at0002, 'Baseline blood glucose, OGTT']/data[at0003]/items[at0097] not found; left out
+    WARNING: openEHR-EHR-OBSERVATION.t_glucose_test_result_example.v1.0.0: inclusion of openEHR-EHR-CLUSTER.laboratory_test_analyte.v1: path /data[at0001]/events[at0002, '2h blood glucose, OGTT']/data[at0003]/items[at0097] not found; left out
+    WARNING: openEHR-EHR-OBSERVATION.t_glucose_test_result_example.v1.0.0: inclusion of openEHR-EHR-CLUSTER.specimen.v1: path /data[at0001]/events[at0002, '2h blood glucose, OGTT']/data[at0003]/items[at0065] not found; left out
+CKM-mirror/local/templates/entry/observation/Imaging examination result.oet
+    WARNING: archetype openEHR-EHR-OBSERVATION.imaging_exam_result.v0 not found; using openEHR-EHR-OBSERVATION.imaging_exam_result.v1
+    WARNING: openEHR-EHR-OBSERVATION.t_imaging_examination_result.v1.0.0: rule path /protocol[at0025]/items[at0042]/items[at0028] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_imaging_examination_result.v1.0.0: rule path /protocol[at0025]/items[at0042]/items[at0032] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_imaging_examination_result.v1.0.0: rule path /protocol[at0025]/items[at0042]/items[at0035] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_imaging_examination_result.v1.0.0: rule path /protocol[at0025]/items[at0042]/items[at0036] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_imaging_examination_result.v1.0.0: rule path /protocol[at0025]/items[at0042]/items[at0037] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_imaging_examination_result.v1.0.0: rule path /protocol[at0025]/items[at0042]/items[at0038] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_imaging_examination_result.v1.0.0: rule path /protocol[at0025]/items[at0042]/items[at0039] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_imaging_examination_result.v1.0.0: rule path /protocol[at0025]/items[at0042]/items[at0040] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+CKM-mirror/local/templates/entry/observation/Imaging.oet
+    WARNING: archetype openEHR-EHR-OBSERVATION.imaging_exam_result.v0 not found; using openEHR-EHR-OBSERVATION.imaging_exam_result.v1
+    WARNING: openEHR-EHR-OBSERVATION.t_imaging.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0024] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.imaging_exam-rectouterine_pouch.v0 not found; using openEHR-EHR-CLUSTER.imaging_exam-rectouterine_pouch.v1
+CKM-mirror/local/templates/entry/observation/Oocyte and Embryo assessment.oet
+    WARNING: archetype openEHR-EHR-OBSERVATION.embryo_assessment.v0 not found; using openEHR-EHR-OBSERVATION.embryo_assessment.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.exam_oocyte.v0 not found; using openEHR-EHR-CLUSTER.exam_oocyte.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.exam_zygote.v0 not found; using openEHR-EHR-CLUSTER.exam_zygote.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.exam_zygote.v0 not found; using openEHR-EHR-CLUSTER.exam_zygote.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.exam_embryo.v0 not found; using openEHR-EHR-CLUSTER.exam_embryo.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.exam_embryo.v0 not found; using openEHR-EHR-CLUSTER.exam_embryo.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.exam_embryo.v0 not found; using openEHR-EHR-CLUSTER.exam_embryo.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.exam_blastocyst.v0 not found; using openEHR-EHR-CLUSTER.exam_blastocyst.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.exam_blastocyst.v0 not found; using openEHR-EHR-CLUSTER.exam_blastocyst.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.exam_blastocyst.v0 not found; using openEHR-EHR-CLUSTER.exam_blastocyst.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.exam_blastocyst.v0 not found; using openEHR-EHR-CLUSTER.exam_blastocyst.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.exam_blastocyst.v0 not found; using openEHR-EHR-CLUSTER.exam_blastocyst.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.exam_blastocyst.v0 not found; using openEHR-EHR-CLUSTER.exam_blastocyst.v1
+CKM-mirror/local/templates/entry/observation/Pelvic ultrasound simple.oet
+    WARNING: archetype openEHR-EHR-OBSERVATION.imaging_exam_result.v0 not found; using openEHR-EHR-OBSERVATION.imaging_exam_result.v1
+    WARNING: openEHR-EHR-OBSERVATION.t_pelvic_ultrasound_simple.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0024] not found in openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.imaging_exam-ovary.v0 not found; using openEHR-EHR-CLUSTER.imaging_exam-ovary.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.imaging_exam-ovary.v0 not found; using openEHR-EHR-CLUSTER.imaging_exam-ovary.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.imaging_exam-rectouterine_pouch.v0 not found; using openEHR-EHR-CLUSTER.imaging_exam-rectouterine_pouch.v1
+    WARNING: archetype openEHR-EHR-CLUSTER.organisation.v0 not found; using openEHR-EHR-CLUSTER.organisation.v1
+    WARNING: openEHR-EHR-CLUSTER.t_pelvic_ultrasound-imaging_exam-ovary.v1.0.0: /items[at0005]: slot not renamed ("Additional details"): a slot keeps its node id
+    WARNING: openEHR-EHR-CLUSTER.t_pelvic_ultrasound-imaging_exam-ovary_2.v1.0.0: /items[at0005]: slot not renamed ("Additional details"): a slot keeps its node id
+    WARNING: openEHR-EHR-CLUSTER.t_pelvic_ultrasound-imaging_exam.v1.0.0: /items[at0005]: slot not renamed ("Additional details"): a slot keeps its node id
+CKM-mirror/local/templates/entry/observation/Pharmacogenetic test result.oet
+    WARNING: openEHR-EHR-OBSERVATION.t_pharmacogenetic_test_result.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0057] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_pharmacogenetic_test_result.v1.0.0: rule path /data[at0001]/events[at0002] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_pharmacogenetic_test_result.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0005] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_pharmacogenetic_test_result.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0073] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_pharmacogenetic_test_result.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0075] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_pharmacogenetic_test_result.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0077] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_pharmacogenetic_test_result.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0098] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_pharmacogenetic_test_result.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0101] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_pharmacogenetic_test_result.v1.0.0: rule path /data[at0001]/events[at0002]/state[at0112]/items[at0113] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_pharmacogenetic_test_result.v1.0.0: rule path /protocol[at0004]/items[at0094]/items[at0106] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_pharmacogenetic_test_result.v1.0.0: rule path /protocol[at0004]/items[at0094]/items[at0062] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_pharmacogenetic_test_result.v1.0.0: rule path /protocol[at0004]/items[at0094]/items[at0063] not found in openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8; dropped
+    WARNING: openEHR-EHR-OBSERVATION.t_pharmacogenetic_test_result.v1.0.0: inclusion of openEHR-EHR-CLUSTER.laboratory_test_analyte.v1: path /data[at0001]/events[at0002]/data[at0003]/items[at0097] not found; left out
+CKM-mirror/local/templates/entry/observation/Symptom_sign screening.oet
+    WARNING: archetype openEHR-EHR-OBSERVATION.symptom_sign_screening.v0 not found; using openEHR-EHR-OBSERVATION.symptom_sign_screening.v1
+    WARNING: openEHR-EHR-OBSERVATION.t_symptom_sign_screening.v1.0.0: rule path /data[at0001]/events[at0002]/data[at0003]/items[at0022, 'Specific symptom/sign']/items[at0004] not found in openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7; dropped
+CKM-mirror/local/templates/section/epSOS Active Problems Section 1.3.6.1.4.1.19376.1.5.3.1.3.6.oet
+    WARNING: openEHR-EHR-EVALUATION.t_epsos_active-problem_diagnosis.v1.0.0: rule path /data[at0001]/items[at0002] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_epsos_active-problem_diagnosis.v1.0.0: rule path /data[at0001]/items[at0004] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_epsos_active-problem_diagnosis.v1.0.0: rule path /data[at0001]/items[at0018] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_epsos_active-problem_diagnosis.v1.0.0: rule path /data[at0001]/items[at0027] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_epsos_active-problem_diagnosis.v1.0.0: rule path /data[at0001]/items[at0031] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_epsos_active-problem_diagnosis.v1.0.0: rule path /protocol[at0032]/items[at0035] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+CKM-mirror/local/templates/section/epSOS History of Past Illness Section   1.3.6.1.4.1.19376.1.5.3.1.3.8.oet
+    WARNING: openEHR-EHR-EVALUATION.t_epsos_history_of-problem_diagnosis.v1.0.0: rule path /data[at0001]/items[at0002] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_epsos_history_of-problem_diagnosis.v1.0.0: rule path /data[at0001]/items[at0004] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_epsos_history_of-problem_diagnosis.v1.0.0: rule path /data[at0001]/items[at0018] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_epsos_history_of-problem_diagnosis.v1.0.0: rule path /data[at0001]/items[at0027] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_epsos_history_of-problem_diagnosis.v1.0.0: rule path /data[at0001]/items[at0031] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+    WARNING: openEHR-EHR-EVALUATION.t_epsos_history_of-problem_diagnosis.v1.0.0: rule path /protocol[at0032]/items[at0035] not found in openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4; dropped
+CKM-mirror/local/templates/section/epSOS Medication Summary Section 1.3.6.1.4.1.12559.11.10.1.3.1.2.3.oet
+    WARNING: archetype openEHR-EHR-INSTRUCTION.medication_order.v0 not found; using openEHR-EHR-INSTRUCTION.medication_order.v3
+    WARNING: openEHR-EHR-INSTRUCTION.t_epsos_medication-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056]/items[at0058]/items[at0144] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_epsos_medication-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0109] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_epsos_medication-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0055] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_epsos_medication-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_epsos_medication-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056]/items[at0057] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_epsos_medication-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056]/items[at0058] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_epsos_medication-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056]/items[at0058]/items[at0164] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_epsos_medication-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056]/items[at0058]/items[at0134] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_epsos_medication-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056]/items[at0058]/items[at0102] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_epsos_medication-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0056]/items[at0066] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_epsos_medication-medication_order.v1.0.0: rule path /activities[at0001]/description[at0002]/items[at0133] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: openEHR-EHR-INSTRUCTION.t_epsos_medication-medication_order.v1.0.0: rule path /protocol[at0005]/items[at0135] not found in openEHR-EHR-INSTRUCTION.medication_order.v3.2.1; dropped
+    WARNING: archetype openEHR-EHR-CLUSTER.timing_daily.v0 not found; using openEHR-EHR-CLUSTER.timing_daily.v1
+    WARNING: openEHR-EHR-INSTRUCTION.t_epsos_medication-medication_order.v1.0.0: inclusion of openEHR-EHR-CLUSTER.timing_daily.v0: path /activities[at0001]/description[at0002]/items[at0056]/items[at0058]/items[at0037] not found; left out
+CKM-mirror/local/templates/section/epSOS Vital Signs Observations 1.3.6.1.4.1.19376.1.5.3.1.1.5.3.2.oet
+    WARNING: archetype openEHR-EHR-OBSERVATION.blood_pressure.v1 not found; using openEHR-EHR-OBSERVATION.blood_pressure.v2
+    WARNING: openEHR-EHR-OBSERVATION.t_epsos_vital_signs-blood_pressure.v1.0.0: rule path /protocol[at0011]/items[at1033] not found in openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17; dropped

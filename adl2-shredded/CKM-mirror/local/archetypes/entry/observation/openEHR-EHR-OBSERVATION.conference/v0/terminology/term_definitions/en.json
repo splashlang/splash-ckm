@@ -1,0 +1,198 @@
+{
+    "id1": {
+        "text": "Conference",
+        "description": "Text conversation, or video- or audio-conference recording, between two or more clinicians, captured as part of the record of health care.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Time",
+        "description": "Default, unspecified point in time recording which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Text record",
+        "description": "The text conversation between two or more healthcare providers.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Audio or video record",
+        "description": "The audio or video conversation between two or more healthcare providers.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Recording interval",
+        "description": "Default, unspecified interval recording event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Author",
+        "description": "The author of the chat or instigator of the recording.",
+        "adl14_code": "at0007"
+    },
+    "id10": {
+        "text": "Extension",
+        "description": "Additional information required to capture local context or to align with other reference models/formalisms.",
+        "comment": "For example: Local hospital departmental infomation or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0009"
+    },
+    "at9000": {
+        "text": "Term binding for openEHR::417, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::417, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "Term binding for openEHR::418, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::418, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "Term binding for openEHR::419, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::419, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "Term binding for openEHR::423, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::423, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "Term binding for openEHR::401, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::401, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "Term binding for openEHR::402, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::402, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "Term binding for openEHR::404, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::404, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "Term binding for openEHR::405, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::405, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9007"
+    },
+    "at9008": {
+        "text": "Term binding for openEHR::406, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::406, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9008"
+    },
+    "at9009": {
+        "text": "Term binding for openEHR::407, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::407, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9009"
+    },
+    "at9010": {
+        "text": "Term binding for openEHR::414, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::414, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9010"
+    },
+    "at9011": {
+        "text": "Term binding for openEHR::387, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::387, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9011"
+    },
+    "at9012": {
+        "text": "Term binding for openEHR::388, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::388, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9012"
+    },
+    "at9013": {
+        "text": "Term binding for openEHR::389, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::389, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9013"
+    },
+    "at9014": {
+        "text": "Term binding for openEHR::390, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::390, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9014"
+    },
+    "at9015": {
+        "text": "Term binding for openEHR::391, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::391, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9015"
+    },
+    "at9016": {
+        "text": "Term binding for openEHR::392, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::392, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9016"
+    },
+    "at9017": {
+        "text": "Term binding for openEHR::393, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::393, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9017"
+    },
+    "at9018": {
+        "text": "Term binding for openEHR::394, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::394, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9018"
+    },
+    "at9019": {
+        "text": "Term binding for openEHR::395, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::395, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9019"
+    },
+    "at9020": {
+        "text": "Term binding for openEHR::396, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::396, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9020"
+    },
+    "at9021": {
+        "text": "Term binding for openEHR::397, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::397, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9021"
+    },
+    "at9022": {
+        "text": "Term binding for openEHR::398, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::398, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9022"
+    },
+    "at9023": {
+        "text": "Term binding for openEHR::399, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::399, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9023"
+    },
+    "at9024": {
+        "text": "Term binding for openEHR::400, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::400, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9024"
+    },
+    "at9025": {
+        "text": "Term binding for openEHR::409, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::409, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9025"
+    },
+    "at9026": {
+        "text": "Term binding for openEHR::410, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::410, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9026"
+    },
+    "at9027": {
+        "text": "Term binding for openEHR::411, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::411, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9027"
+    },
+    "at9028": {
+        "text": "Term binding for openEHR::412, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::412, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9028"
+    },
+    "at9029": {
+        "text": "Term binding for openEHR::413, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::413, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9029"
+    },
+    "ac9030": {
+        "text": "Audio or video record (synthesised)",
+        "description": "The audio or video conversation between two or more healthcare providers. (synthesised)",
+        "adl14_code": "ac9030"
+    },
+    "at9031": {
+        "text": "actual",
+        "description": "actual",
+        "adl14_code": "at9031"
+    }
+}

@@ -1,0 +1,169 @@
+	OBSERVATION[id1] matches {
+		data matches {
+			HISTORY[id2] matches {
+				events cardinality matches {1..*; unordered} matches {
+					POINT_EVENT[id3] occurrences matches {0..1} matches {
+						data matches {
+							ITEM_TREE[id4] matches {
+								items cardinality matches {0..*; unordered} matches {
+									CLUSTER[id16] occurrences matches {0..1} matches {
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[id5] occurrences matches {0..1} matches {
+												value matches {
+													DV_CODED_TEXT[id9008] matches {
+														defining_code matches {[ac9000]}
+													}
+												}
+											}
+											CLUSTER[id55] occurrences matches {0..1} matches {
+												items cardinality matches {1..*; unordered} matches {
+													ELEMENT[id56] occurrences matches {0..1} matches {
+														value matches {
+															DV_QUANTITY[id9009] matches {
+																property matches {[at9001]}
+																[units] matches {
+																	[{"Hz"}],
+																	[{"kHz"}]
+																}
+															}
+														}
+													}
+													ELEMENT[id57] occurrences matches {0..1} matches {
+														value matches {
+															DV_QUANTITY[id9010] matches {
+																property matches {[at9002]}
+																units matches {"dB"}
+															}
+														}
+													}
+												}
+											}
+											CLUSTER[id59] occurrences matches {0..1} matches {
+												items cardinality matches {1..*; unordered} matches {
+													ELEMENT[id60] occurrences matches {0..1} matches {
+														value matches {
+															DV_QUANTITY[id9011] matches {
+																property matches {[at9001]}
+																[units] matches {
+																	[{"Hz"}],
+																	[{"kHz"}]
+																}
+															}
+														}
+													}
+													ELEMENT[id61] occurrences matches {0..1} matches {
+														value matches {
+															DV_QUANTITY[id9012] matches {
+																property matches {[at9002]}
+																units matches {"dB"}
+															}
+														}
+													}
+												}
+											}
+											ELEMENT[id17] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9013] matches {
+														value matches {true, false}
+													}
+												}
+											}
+											ELEMENT[id18] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9014] 
+												}
+											}
+											ELEMENT[id19] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9015] 
+												}
+											}
+										}
+									}
+									allow_archetype CLUSTER[id22] matches {
+										include
+											archetype_id/value matches {/openEHR-EHR-CLUSTER\.multimedia(-[a-zA-Z0-9_]+)*\.v1\..*/}
+									}
+									ELEMENT[id20] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9016] 
+										}
+									}
+									allow_archetype CLUSTER[id34] matches {
+										include
+											archetype_id/value matches {/openEHR-EHR-CLUSTER\.exclusion_exam(-[a-zA-Z0-9_]+)*\.v1\..*/}
+									}
+									ELEMENT[id21] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9017] 
+										}
+									}
+								}
+							}
+						}
+						state matches {
+							ITEM_TREE[id23] matches {
+								items cardinality matches {0..*; unordered} matches {
+									ELEMENT[id37] occurrences matches {0..1} matches {
+										value matches {
+											DV_CODED_TEXT[id9018] matches {
+												defining_code matches {[ac9003]}
+											}
+										}
+									}
+									ELEMENT[id33] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9019] 
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id35] matches {
+				items cardinality matches {0..*; unordered} matches {
+					allow_archetype CLUSTER[id36] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+					ELEMENT[id51] occurrences matches {0..1} matches {
+						value matches {
+							DV_CODED_TEXT[id9020] matches {
+								defining_code matches {[ac9004]}
+							}
+						}
+					}
+					ELEMENT[id41] occurrences matches {0..1} matches {
+						value matches {
+							DV_CODED_TEXT[id9021] matches {
+								defining_code matches {[ac9005]}
+							}
+						}
+					}
+					ELEMENT[id44] occurrences matches {0..1} matches {
+						value matches {
+							DV_CODED_TEXT[id9022] matches {
+								defining_code matches {[ac9006]}
+							}
+						}
+					}
+					ELEMENT[id47] occurrences matches {0..1} matches {
+						value matches {
+							DV_CODED_TEXT[id9023] matches {
+								defining_code matches {[ac9007]}
+							}
+						}
+					}
+					allow_archetype CLUSTER[id62] matches {
+						include
+							archetype_id/value matches {/openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*/}
+					}
+				}
+			}
+		}
+	}
+

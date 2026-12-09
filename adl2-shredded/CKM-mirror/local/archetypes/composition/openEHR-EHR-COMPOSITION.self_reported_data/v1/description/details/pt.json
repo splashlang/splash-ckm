@@ -1,0 +1,16 @@
+{
+    "language": "[ISO_639-1::pt]",
+    "purpose": "Um contentor para informações fornecidas por um indivíduo, para apoiar uma separação clara dos pacientes gerados a partir de dados de saúde gerados pelo médico.",
+    "use": "Utilização como contentor genérico para registar informações fornecidas por um indivíduo, para apoiar uma separação clara entre os dados de saúde gerados pelo paciente e os dados de saúde gerados pelo médico.\r\n\r\nO âmbito do conteúdo deste arquétipo pode ser muito amplo e incluir muitos contextos. O âmbito de conteúdo previsto inclui, mas não se limita a:\r\n- respostas auto-geradas a questionários, incluindo PREMs ou PROMs\r\n- diário da dor ou do humor\r\n- diário de tabagismo\r\n- resumo de saúde auto-gerada para partilha com outros\r\n- auto-controlo das medições e observações\r\n\r\nO uso antecipado deste arquétipo inclui, mas não está limitado a\r\n- apresentação de um questionário autodeclarado a um clínico antes de um contacto planeado\r\n- apresentação de um formulário de pedido de contacto\r\n- medições diárias dentro de um Registo de Saúde Pessoal\r\n- dados centrados no paciente num portal clínico partilhado\r\n- registos de informação gerados pelo paciente a partir de dispositivos pessoais ou médicos\r\n\r\nA componente principal das Secções/Conteúdo foi deliberadamente deixada sem constrangimentos. Isto permitirá que seja preenchida com qualquer arquétipo de SECÇÃO ou ENTRADA apropriado para o propósito clínico dentro de um modelo.",
+    "misuse": "Não deve ser utilizado para representar registos gerados por clínicos.",
+    "keywords": [
+        "questionário",
+        "auto-relatório",
+        "formulário",
+        "inquérito",
+        "PROM",
+        "PREM",
+        "PRO",
+        "diário"
+    ]
+}

@@ -1,0 +1,83 @@
+{
+    "id1": {
+        "text": "Flüssigkeitszufuhr",
+        "description": "Die Menge an aufgenommenen oder verabreichten Flüssigkeit bei einer Person.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beliebiges Ereignis",
+        "description": "Standardwert, ein undefinierter/s Zeitpunkt oder Intervallereignis, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "at18": {
+        "text": "Geschätzt",
+        "description": "Die Flüssigkeitsmenge wurde geschätzt.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Gemessen",
+        "description": "Die Flüssigkeitsmenge wurde direkt gemessen.",
+        "adl14_code": "at0019"
+    },
+    "id29": {
+        "text": "Messgerät",
+        "description": "Das Gerät zur Messung des Flüssigkeitsmenge.",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "Methode",
+        "description": "Die angewendete Vorgehensweise zur Quantifizierung der Flüssigkeitsmenge.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Informationen über die Flüssigkeit, die nicht in anderen Bereichen dargestellt wurden.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Zufuhrvorrichtung",
+        "description": "Die Vorrichtung zur Verabreichung oder Beförderung der Flüssigkeit.",
+        "comment": "Zum Beispiel: Eine Nasensonde oder ein Jejunalkatheter.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Verabreichungsweg",
+        "description": "Der Abgabeweg der Flüssigkeit.",
+        "comment": "Zum Beispiel: Magensonde; oral; intravenös oder intraossär. Der Verabreichungsweg kann manuell eingegeben oder vom klinischen System aus der Verordnung der Flüssigkeit abgeleitet werden.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Menge",
+        "description": "Die Menge der aufgenommenen oder verabreichten Flüssigkeit.",
+        "comment": "Die Menge kann manuell eingegeben oder vom klinischen System aus der Verordnung der Flüssigkeit abgeleitet werden.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Bezeichnung der Flüssigkeit",
+        "description": "Identifizierung der aufgenommenen oder verabreichten Flüssigkeit.",
+        "comment": "Zum Beispiel: 0,9% NaCl; Tee; oder parenterale Ernährung. Der Flüssigkeitsname kann manuell eingegeben oder vom klinischen System aus der Verordnung der Flüssigkeit abgeleitet werden.",
+        "adl14_code": "at0036"
+    },
+    "id40": {
+        "text": "Flüssigkeitsdetails",
+        "description": "Zusätzliche detaillierte Angaben zur Flüssigkeit.",
+        "comment": "Zum Beispiel: weitere Details zur Flüssigkeit, wie z. B. Nährwert.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen oder CIMI-Modelle.",
+        "adl14_code": "at0040"
+    },
+    "at9000": {
+        "text": "* Volume (en)",
+        "description": "* Volume (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Methode (synthesised)",
+        "description": "Die angewendete Vorgehensweise zur Quantifizierung der Flüssigkeitsmenge. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

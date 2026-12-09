@@ -1,0 +1,291 @@
+	OBSERVATION[id1] matches {
+		data matches {
+			HISTORY[id2] matches {
+				events cardinality matches {0..*; unordered} matches {
+					EVENT[id3] matches {
+						data matches {
+							ITEM_TREE[id4] matches {
+								items cardinality matches {0..*; unordered} matches {
+									ELEMENT[id133] occurrences matches {0..1} matches {
+										value matches {
+											DV_DATE_TIME[id9014] matches {
+												value matches {yyyy-mm-ddTHH:MM:SS}
+											}
+										}
+									}
+									ELEMENT[id100] matches {
+										value matches {
+											DV_CODED_TEXT[id9015] matches {
+												defining_code matches {[ac9000]}
+											}
+										}
+									}
+									ELEMENT[id105] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9016] 
+										}
+									}
+									CLUSTER[id107] occurrences matches {0..1} matches {
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[id131] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9017] matches {
+														magnitude matches {|0..120|}
+													}
+												}
+											}
+											ELEMENT[id108] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9018] 
+												}
+											}
+											ELEMENT[id109] occurrences matches {0..1} matches {
+												value matches {
+													DV_CODED_TEXT[id9019] matches {
+														defining_code matches {[ac9001]}
+													}
+												}
+											}
+											ELEMENT[id112] matches {
+												value matches {
+													DV_CODED_TEXT[id9020] matches {
+														defining_code matches {[ac9002]}
+													}
+												}
+											}
+										}
+									}
+									CLUSTER[id115] occurrences matches {0..1} matches {
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[id116] matches {
+												value matches {
+													DV_CODED_TEXT[id9021] matches {
+														defining_code matches {[ac9003]}
+													}
+												}
+											}
+											ELEMENT[id134] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9022] 
+												}
+											}
+											ELEMENT[id120] occurrences matches {0..1} matches {
+												value matches {
+													DV_CODED_TEXT[id9023] matches {
+														defining_code matches {[ac9004]}
+													}
+												}
+											}
+											ELEMENT[id123] occurrences matches {0..1} matches {
+												value matches {
+													DV_CODED_TEXT[id9024] matches {
+														defining_code matches {[ac9005]}
+													}
+												}
+											}
+											ELEMENT[id124] occurrences matches {0..1} matches {
+												value matches {
+													DV_CODED_TEXT[id9025] matches {
+														defining_code matches {[ac9006]}
+													}
+												}
+											}
+										}
+									}
+									CLUSTER[id8] occurrences matches {1} matches {
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[id21] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9026] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id15] matches {
+												value matches {
+													DV_CODED_TEXT[id9027] matches {
+														defining_code matches {[ac9007]}
+													}
+												}
+											}
+											ELEMENT[id20] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9028] 
+												}
+											}
+										}
+									}
+									CLUSTER[id9] occurrences matches {1} matches {
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[id60] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9029] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id61] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9030] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id23] occurrences matches {0..1} matches {
+												value matches {
+													DV_CODED_TEXT[id9031] matches {
+														defining_code matches {[at26]}
+													}
+												}
+											}
+											ELEMENT[id24] occurrences matches {0..1} matches {
+												value matches {
+													DV_CODED_TEXT[id9032] matches {
+														defining_code matches {[ac9008]}
+													}
+												}
+											}
+											ELEMENT[id59] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9033] 
+												}
+											}
+											ELEMENT[id32] occurrences matches {0..1} matches {
+												value matches {
+													DV_CODED_TEXT[id9034] matches {
+														defining_code matches {[ac9009]}
+													}
+												}
+											}
+										}
+									}
+									CLUSTER[id11] occurrences matches {1} matches {
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[id62] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9035] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id37] matches {
+												value matches {
+													DV_CODED_TEXT[id9036] matches {
+														defining_code matches {[ac9010]}
+													}
+												}
+											}
+											ELEMENT[id63] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9037] 
+												}
+											}
+										}
+									}
+									CLUSTER[id12] occurrences matches {1} matches {
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[id47] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9038] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id48] occurrences matches {0..1} matches {
+												value matches {
+													DV_CODED_TEXT[id9039] matches {
+														defining_code matches {[at49]}
+													}
+												}
+											}
+											ELEMENT[id49] matches {
+												value matches {
+													DV_CODED_TEXT[id9040] matches {
+														defining_code matches {[ac9011]}
+													}
+												}
+											}
+											ELEMENT[id64] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9041] 
+												}
+											}
+										}
+									}
+									CLUSTER[id13] occurrences matches {0..1} matches {
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[id65] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9042] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id66] matches {
+												value matches {
+													DV_CODED_TEXT[id9043] matches {
+														defining_code matches {[ac9012]}
+													}
+												}
+											}
+											ELEMENT[id76] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9044] 
+												}
+											}
+										}
+									}
+									CLUSTER[id14] occurrences matches {0..1} matches {
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[id77] matches {
+												value matches {
+													DV_CODED_TEXT[id9045] matches {
+														defining_code matches {[ac9013]}
+													}
+												}
+											}
+											ELEMENT[id86] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9046] 
+												}
+											}
+										}
+									}
+									ELEMENT[id87] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9047] matches {
+												[value, symbol] matches {
+													[{0}, {[at87]}],
+													[{1}, {[at89]}],
+													[{2}, {[at90]}],
+													[{3}, {[at91]}],
+													[{4}, {[at92]}],
+													[{5}, {[at93]}],
+													[{6}, {[at94]}],
+													[{7}, {[at95]}],
+													[{8}, {[at96]}],
+													[{9}, {[at97]}],
+													[{10}, {[at98]}]
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id5] matches {
+				items cardinality matches {0..*; unordered} matches {
+					allow_archetype CLUSTER[id135] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+

@@ -1,0 +1,55 @@
+{
+    "at0.1": {
+        "text": "Venstre hofteledd",
+        "description": "",
+        "adl14_code": "at0.1"
+    },
+    "at0.2": {
+        "text": "Høyre hofteledd",
+        "description": "",
+        "adl14_code": "at0.2"
+    },
+    "id0.3": {
+        "text": "Acetabular helningsvinkel",
+        "description": "Vinkelen formes av én linje som går mellom den mediale og den laterale acetabularkanten, og en annen linje som går gjennom bekkenets horisontale plan. Også kjent som acetabular index.",
+        "adl14_code": "at0.3"
+    },
+    "id0.4": {
+        "text": "Alfavinkel (DDH)",
+        "description": "Vinkelen dannes av acetabulartaket og den vertikale cortex av ilium og reflekterer dermed dybden av det benete acetabulartaket.",
+        "comment": "Alfavinkelen er en måling gjort med ultralyd for å vurdere hofteleddsdysplasi (DDH - Developmental Dysplasia of the Hip). Må ikke forveksles med alfavinkelen brukt i vurdering av femoroacetabular impingement.",
+        "adl14_code": "at0.4"
+    },
+    "id0.5": {
+        "text": "Betavinkel",
+        "description": "Vinkelen dannes av brusktaket til den vertikale cortex av ilium og reflekterer dermed femurhodets bruskdekning.",
+        "adl14_code": "at0.5"
+    },
+    "id0.6": {
+        "text": "Alfavinkel (cam-morfologi)",
+        "description": "Vinkelen dannes av en linje fra sentrum av femurhodet til sentrum av femurhalsens tynneste punkt, og en annen linje fra sentrum av femurhodet til et punkt hvor avstanden fra beinet til sentrum av hodet er større enn radiusen av det bruskdekkede femurhodet.",
+        "comment": "Alfavinkelen er måling for å påvise cam-morfologi, som kan være assosiert med femoroacetabular impingement (FAI). Må ikke forveksles med alfavinkelen brukt for å vurdere hofteleddsdysplasi.",
+        "adl14_code": "at0.6"
+    },
+    "id1.1": {
+        "text": "Bildediagnostisk undersøkelse - hofteledd",
+        "description": "Funn ved radiologisk undersøkelse av ett hofteledd.",
+        "adl14_code": "at0000.1"
+    },
+    "id2.1": {
+        "text": "Kroppsstruktur",
+        "description": "Identifisering av organet eller kroppsdelen som svaret gjelder.",
+        "comment": "For eksempel \"Lever\", \"Høyre ankel\" eller \"Lymfeknutegruppe\". Det er anbefalt å kode kroppsstruktur med en passende terminologi, som SNOMED CT. Dersom den aktuelle strukturen i kroppen er fullt ut angitt i dette \"Kroppsstruktur\"-elementet er det ikke nødvendig å bruke \"Anatomisk lokalisasjon\" eller \"Strukturert anatomisk lokalisasjon\".",
+        "adl14_code": "at0001.1"
+    },
+    "ac0.9000": {
+        "text": "Kroppsstruktur (synthesised)",
+        "description": "Identifisering av organet eller kroppsdelen som svaret gjelder. (synthesised)",
+        "adl14_code": "ac0.9000"
+    },
+    "at0.9001": {
+        "text": "* Angle, plane (en)",
+        "description": "* Angle, plane (en)",
+        "adl14_code": "at0.9001"
+    }
+}

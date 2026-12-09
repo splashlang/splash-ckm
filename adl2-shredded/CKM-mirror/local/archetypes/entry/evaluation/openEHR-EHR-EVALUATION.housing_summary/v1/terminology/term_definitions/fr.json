@@ -1,0 +1,38 @@
+{
+    "id1": {
+        "text": "Résumé du logement",
+        "description": "Informations sommaires ou persistantes sur la situation actuelle et passée d'une personne en matière de logement ou d'hébergement.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Description",
+        "description": "Description narrative de la situation générale de l'individu en matière de logement.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Détails supplémentaires",
+        "description": "Détails structurés sur la situation globale du logement d'un individu.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Commentaire",
+        "description": "Description supplémentaire de la situation générale du logement, qui n'a pas été saisie dans d'autres champs.",
+        "adl14_code": "at0005"
+    },
+    "id10": {
+        "text": "Fiche de logement",
+        "description": "Détails structurés sur chaque dossier de logement, actuel et passé.",
+        "adl14_code": "at0009"
+    },
+    "id14": {
+        "text": "Dernière mise à jour",
+        "description": "Date à laquelle le résumé du logement ou les dossiers de logement associés ont été mis à jour.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Extension",
+        "description": "Informations supplémentaires requises pour tenir compte du contenu local ou pour s'aligner sur d'autres modèles/formalismes de référence.",
+        "comment": "Par exemple : exigences locales en matière d'informations ou métadonnées supplémentaires pour s'aligner sur les équivalents FHIR ou CIMI.",
+        "adl14_code": "at0014"
+    }
+}

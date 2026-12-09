@@ -1,0 +1,50 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=b4a88b6a-33f1-45df-b961-75c3e7eca950; build_uid=f8729e5d-1312-43ef-9b96-217471876bed)
+	openEHR-EHR-OBSERVATION.t_imaging_examination_result.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.imaging_exam_result.v1.1.3
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"unmanaged">
+	original_author = <
+		["name"] = <"Heather Leslie">
+		["organisation"] = <"Atomica Informatics">
+		["email"] = <"heather.leslie@atomicainformatics.com">
+		["date"] = <"2020-03-06">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template 9bd29942-0390-4953-970d-34f385e44b44 (Imaging examination result)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"openEHR Foundation">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"org.openehr">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"Imaging examination result">
+			use = <"See purpose">
+		>
+	>
+
+definition
+	OBSERVATION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Imaging examination result">
+				description = <"The result of an imaging examination performed on an individual, using radiological techniques.">
+			>
+		>
+	>
+

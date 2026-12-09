@@ -1,0 +1,6 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record the physical and functional properties of a lumen within a catheter or tubular medical device.",
+    "use": "Use to record details about a lumen within a catheter or tube, whether single-lumen or multi-lumen.\r\n\r\nFor single-lumen devices, use this archetype once to capture the lumen properties. For multi-lumen devices, use this archetype multiple times, once for each lumen. This archetype is designed to be nested within the CLUSTER.device_catheter archetype or similar device property archetypes.",
+    "misuse": "Not to be used to document insertion techniques or procedural steps; use ACTION.procedure instead."
+}

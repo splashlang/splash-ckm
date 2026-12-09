@@ -1,0 +1,1533 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=52fa2b9c-ed55-4821-a300-1150fb382c05; build_uid=820ff293-1e51-478b-9694-a8fb43480cfe)
+	openEHR-EHR-COMPOSITION.t_heart_failure_clinic_first_visit_summary.v1.0.0
+
+specialize
+	openEHR-EHR-COMPOSITION.encounter.v1.0.12
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"Initial">
+	original_author = <
+		["name"] = <"????">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template 2460d1de-4376-4a02-84e8-de158a162c7a (Heart Failure Clinic First Visit Summary)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["MetaDataSet:Sample Set"] = <"Template metadata sample set">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"Represents a clinically-orientated summary of a first visit to a consultant-led heart failure clinic (e.g as a clinic visit record or letter to the GP) but meeting the needs of research / audit and care pathways where possible.">
+			use = <"See purpose">
+		>
+	>
+
+definition
+	COMPOSITION[at0000.1] matches {
+		content matches {
+			use_archetype SECTION[at0.9000, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9001, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_2.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9002, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_3.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9003, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_4.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9004, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_5.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9005, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_6.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9006, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_7.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9007, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_8.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9008, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_9.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9009, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_10.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9010, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_11.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9011, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_12.v1] occurrences matches {0..1} 
+		}
+	}
+
+rm_overlay
+	rm_visibility = <
+		["/content[at0.9001]/items[at0.9012]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9013]/items[at0.9015]/items[at0.9018]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9013]/items[at0.9015]/items[at0.9018]/protocol[at0032]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9013]/items[at0.9015]/items[at0.9018]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9013]/items[at0.9016]/items[at0.9019]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9013]/items[at0.9016]/items[at0.9019]/protocol[at0032]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9013]/items[at0.9016]/items[at0.9019]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9013]/items[at0.9016]/items[at0.9020]/description[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9013]/items[at0.9016]/items[at0.9020]/protocol[at0053]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9014]/items[at0.9021]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9014]/items[at0.9021]/data[at0001]/events[at0002]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9014]/items[at0.9021]/data[at0001]/events[at0002]/data[at0003]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9022]/data[at0002]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9022]/data[at0002]/events[at0003]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9022]/data[at0002]/events[at0003]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9022]/data[at0002]/events[at0003]/state[at0008]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9022]/protocol[at0015]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9022]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9023]/data[at0002]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9023]/data[at0002]/events[at0003]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9023]/data[at0002]/events[at0003]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9023]/data[at0002]/events[at0003]/state[at0012]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9023]/protocol[at0010]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9024]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9024]/data[at0001]/events[at0002]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9024]/data[at0001]/events[at0002]/data[at0003]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9024]/data[at0001]/events[at0002]/state[at0013]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9024]/protocol[at0007]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9024]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9025]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9025]/data[at0001]/events[at0006]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9025]/data[at0001]/events[at0006]/data[at0003]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9025]/data[at0001]/events[at0006]/state[at0007]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9025]/protocol[at0011]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9026]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9026]/data[at0001]/events[at0002]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9026]/data[at0001]/events[at0002]/data[at0003]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9026]/data[at0001]/events[at0002]/state[at0009]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9026]/protocol[at0007]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9026]/data[at0001]/events[at0002]/data[at0003]/items[at0005.1]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9008]/items[at0.9027]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9010]/items[at0.9028]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9010]/items[at0.9028]/protocol[at0032]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9010]/items[at0.9028]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9011]/items[at0.9029]/items[at0.9033]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9011]/items[at0.9029]/items[at0.9033]/data[at0001]/items[at0005]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9011]/items[at0.9029]/items[at0.9033]/data[at0001]/items[at0005]/items[at0006]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9011]/items[at0.9029]/items[at0.9034]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9011]/items[at0.9029]/items[at0.9035]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9011]/items[at0.9029]/items[at0.9035]/data[at0001]/items[at0005]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9011]/items[at0.9029]/items[at0.9035]/data[at0001]/items[at0005]/items[at0006]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9011]/items[at0.9029]/items[at0.9036]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9011]/items[at0.9029]/items[at0.9036]/data[at0001]/items[at0005]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9011]/items[at0.9029]/items[at0.9036]/data[at0001]/items[at0005]/items[at0006]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9011]/items[at0.9029]/items[at0.9037]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9011]/items[at0.9029]/items[at0.9037]/data[at0001]/items[at0005]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9011]/items[at0.9029]/items[at0.9037]/data[at0001]/items[at0005]/items[at0006]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9011]/items[at0.9032]/items[at0.9039]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+	>
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Heart Failure Clinic First Visit Summary">
+				description = <"Interaction, contact or care event between a subject of care and healthcare provider(s).">
+			>
+			["at0.9000"] = <
+				text = <"Risk Factors">
+				description = <"Risk Factors">
+			>
+			["at0.9001"] = <
+				text = <"3. Presentation and symptoms">
+				description = <"3. Presentation and symptoms">
+			>
+			["at0.9002"] = <
+				text = <"4. Physical Exam">
+				description = <"4. Physical Exam">
+			>
+			["at0.9003"] = <
+				text = <"5. Blood tests">
+				description = <"5. Blood tests">
+			>
+			["at0.9004"] = <
+				text = <"6. Electrocardiography">
+				description = <"6. Electrocardiography">
+			>
+			["at0.9005"] = <
+				text = <"7. Echocardiography">
+				description = <"7. Echocardiography">
+			>
+			["at0.9006"] = <
+				text = <"8. Other non-invasive Cardiac Imaging">
+				description = <"8. Other non-invasive Cardiac Imaging">
+			>
+			["at0.9007"] = <
+				text = <"9. Lung function">
+				description = <"9. Lung function">
+			>
+			["at0.9008"] = <
+				text = <"Patient and carer concerns">
+				description = <"Patient and carer concerns">
+			>
+			["at0.9009"] = <
+				text = <"10. Invasive investigation">
+				description = <"10. Invasive investigation">
+			>
+			["at0.9010"] = <
+				text = <"Assessment">
+				description = <"Assessment">
+			>
+			["at0.9011"] = <
+				text = <"Plan">
+				description = <"Plan">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Risk Factors">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_heart_failure_clinic-reason_for_encounter.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.reason_for_encounter.v1.0.3
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0002.1] 
+			ELEMENT[at0002] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Reason for Encounter">
+				description = <"The reason for initiation of any healthcare encounter or contact by the individual who is the subject of care.">
+			>
+			["at0002.1"] = <
+				text = <"Nature of Contact">
+				description = <"Identification of the type, or administrative category, of healthcare sought or required by the subject of care.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0002.1] 
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0012] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0030] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Details about a single identified health condition, injury, disability or any other issue which impacts on the physical, mental and/or social well-being of an individual.">
+			>
+			["at0002.1"] = <
+				text = <"Co-morbidity">
+				description = <"Identification of the problem or diagnosis, by name.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_15.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9018, openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Co-morbidity">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9018"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Problem/Diagnosis">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis_2.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0002.1] 
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0012] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0030] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Details about a single identified health condition, injury, disability or any other issue which impacts on the physical, mental and/or social well-being of an individual.">
+			>
+			["at0002.1"] = <
+				text = <"Past history">
+				description = <"Identification of the problem or diagnosis, by name.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-ACTION.t_heart_failure_clinic-procedure.v1.0.0
+
+specialize
+	openEHR-EHR-ACTION.procedure.v1.5.3
+
+definition
+	ACTION[at0000.1] matches {
+		/description[at0001]/items matches {
+			ELEMENT[at0049] occurrences matches {0} 
+			ELEMENT[at0058] occurrences matches {0} 
+			ELEMENT[at0048] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0014] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+		}
+		/protocol[at0053]/items matches {
+			ELEMENT[at0054] occurrences matches {0} 
+			ELEMENT[at0056] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Procedure undertaken">
+				description = <"A clinical activity carried out for screening, investigative, diagnostic, curative, therapeutic, evaluative or palliative purposes.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_16.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9019, openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis_2.v1] 
+			use_archetype ACTION[at0.9020, openEHR-EHR-ACTION.t_heart_failure_clinic-procedure.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Other medical history">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9019"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Problem/Diagnosis">
+			>
+			["at0.9020"] = <
+				text = <"Procedure undertaken">
+				description = <"Procedure undertaken">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_17.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Allergies and Other Adverse Reactions">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_13.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype SECTION[at0.9015, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_15.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9016, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_16.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9017, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_17.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Medical history">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9015"] = <
+				text = <"Co-morbidity">
+				description = <"Co-morbidity">
+			>
+			["at0.9016"] = <
+				text = <"Other medical history">
+				description = <"Other medical history">
+			>
+			["at0.9017"] = <
+				text = <"Allergies and Other Adverse Reactions">
+				description = <"Allergies and Other Adverse Reactions">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_heart_failure_clinic-story.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.story.v1.3.3
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0004] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Symptom">
+				description = <"The subjective clinical history of the subject of care as recorded directly by the subject, or reported to a clinician by the subject or a carer.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_14.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype OBSERVATION[at0.9021, openEHR-EHR-OBSERVATION.t_heart_failure_clinic-story.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Symptoms">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9021"] = <
+				text = <"Symptom">
+				description = <"Symptom">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_2.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9012, openEHR-EHR-EVALUATION.t_heart_failure_clinic-reason_for_encounter.v1] 
+			use_archetype SECTION[at0.9013, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_13.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9014, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_14.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"3. Presentation and symptoms">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9012"] = <
+				text = <"Reason for Encounter">
+				description = <"Reason for Encounter">
+			>
+			["at0.9013"] = <
+				text = <"Medical history">
+				description = <"Medical history">
+			>
+			["at0.9014"] = <
+				text = <"Symptoms">
+				description = <"Symptoms">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_heart_failure_clinic-body_weight.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.body_weight.v2.1.12
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0002]/events[at0003]/data[at0001]/items matches {
+			ELEMENT[at0024] occurrences matches {0} 
+		}
+		/data[at0002]/events[at0003]/state[at0008]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Body weight">
+				description = <"Measurement of the body weight of an individual.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_heart_failure_clinic-pulse.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.pulse.v2.0.9
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0002]/events[at0003]/data[at0001]/items matches {
+			ELEMENT[at1005] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at1030] occurrences matches {0} 
+			ELEMENT[at1022] occurrences matches {0} 
+			ELEMENT[at1023] occurrences matches {0} 
+		}
+		/data[at0002]/events[at0003]/state[at0012]/items matches {
+			ELEMENT[at0013] occurrences matches {0} 
+			ELEMENT[at1018] occurrences matches {0} 
+		}
+		/data[at0002]/events matches {
+			INTERVAL_EVENT[at1036] occurrences matches {0} 
+		}
+		/protocol[at0010]/items matches {
+			ELEMENT[at1019] occurrences matches {0} 
+			ELEMENT[at1037] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Pulse">
+				description = <"The rate and associated attributes for a pulse or heart beat.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_heart_failure_clinic-height.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.height.v2.1.1
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0004.1] 
+			ELEMENT[at0018] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0013]/items matches {
+			ELEMENT[at0014] occurrences matches {0} 
+			ELEMENT[at0019] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Height/Length">
+				description = <"Height, or body length, is measured from crown of head to sole of foot.">
+			>
+			["at0004.1"] = <
+				text = <"Height">
+				description = <"The length of the body from crown of head to sole of foot.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_heart_failure_clinic-blood_pressure.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0006]/data[at0003]/items matches {
+			ELEMENT[at0004.1] 
+			ELEMENT[at0005.1] 
+			ELEMENT[at1006] occurrences matches {0} 
+			ELEMENT[at1007] occurrences matches {0} 
+			ELEMENT[at0033] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0006]/state[at0007]/items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at1052] occurrences matches {0} 
+			ELEMENT[at1043] occurrences matches {0} 
+			ELEMENT[at1005] occurrences matches {0} 
+		}
+		/data[at0001]/events matches {
+			INTERVAL_EVENT[at1042] occurrences matches {0} 
+		}
+		/protocol[at0011]/items matches {
+			ELEMENT[at0013] occurrences matches {0} 
+			ELEMENT[at1035] occurrences matches {0} 
+			ELEMENT[at1038] occurrences matches {0} 
+			ELEMENT[at1010] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Blood Pressure">
+				description = <"The local measurement of arterial blood pressure which is a surrogate for arterial pressure in the systemic circulation.">
+			>
+			["at0004.1"] = <
+				text = <"Systolic Blood Pressure">
+				description = <"Peak systemic arterial blood pressure  - measured in systolic or contraction phase of the heart cycle.">
+			>
+			["at0005.1"] = <
+				text = <"Diastolic Blood Pressure">
+				description = <"Minimum systemic arterial blood pressure - measured in the diastolic or relaxation phase of the heart cycle.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_heart_failure_clinic-oedema.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.oedema.v0.0.1-alpha
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0012] occurrences matches {0} 
+			allow_archetype CLUSTER[at0005] occurrences matches {0} matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.media_file\.v1\..*/}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Oedema">
+				description = <"An excess of watery fluid collecting in the cavities or tissues of the body.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_heart_failure_clinic-exam.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.exam.v1.1.5
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0004] occurrences matches {0} 
+			use_archetype CLUSTER[at0005.1, openEHR-EHR-CLUSTER.t_heart_failure_clinic-oedema.v1] 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0011] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0009]/items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Oedema">
+				description = <"Findings observed during the physical examination of a subject of care.">
+			>
+			["at0005.1"] = <
+				text = <"Oedema">
+				description = <"Oedema">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_3.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype OBSERVATION[at0.9022, openEHR-EHR-OBSERVATION.t_heart_failure_clinic-body_weight.v1] 
+			use_archetype OBSERVATION[at0.9023, openEHR-EHR-OBSERVATION.t_heart_failure_clinic-pulse.v1] 
+			use_archetype OBSERVATION[at0.9024, openEHR-EHR-OBSERVATION.t_heart_failure_clinic-height.v1] 
+			use_archetype OBSERVATION[at0.9025, openEHR-EHR-OBSERVATION.t_heart_failure_clinic-blood_pressure.v1] 
+			use_archetype OBSERVATION[at0.9026, openEHR-EHR-OBSERVATION.t_heart_failure_clinic-exam.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"4. Physical Exam">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9022"] = <
+				text = <"Body weight">
+				description = <"Body weight">
+			>
+			["at0.9023"] = <
+				text = <"Pulse">
+				description = <"Pulse">
+			>
+			["at0.9024"] = <
+				text = <"Height/Length">
+				description = <"Height/Length">
+			>
+			["at0.9025"] = <
+				text = <"Blood Pressure">
+				description = <"Blood Pressure">
+			>
+			["at0.9026"] = <
+				text = <"Oedema">
+				description = <"Oedema">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_4.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"5. Blood tests">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_5.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"6. Electrocardiography">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_6.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"7. Echocardiography">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_7.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"8. Other non-invasive Cardiac Imaging">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_8.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"9. Lung function">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_heart_failure_clinic-clinical_synopsis.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.clinical_synopsis.v1.0.6
+
+definition
+	EVALUATION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Patient and carer concerns synopsis">
+				description = <"Narrative summary or overview about a patient, specifically from the perspective of a healthcare provider, and with or without associated interpretations.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_9.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9027, openEHR-EHR-EVALUATION.t_heart_failure_clinic-clinical_synopsis.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Patient and carer concerns">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9027"] = <
+				text = <"Patient and carer concerns synopsis">
+				description = <"Patient and carer concerns synopsis">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_10.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"10. Invasive investigation">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis_3.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0002.1] 
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0012] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0030] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Final Diagnosis">
+				description = <"Details about a single identified health condition, injury, disability or any other issue which impacts on the physical, mental and/or social well-being of an individual.">
+			>
+			["at0002.1"] = <
+				text = <"Final diagnosis">
+				description = <"Identification of the problem or diagnosis, by name.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_11.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9028, openEHR-EHR-EVALUATION.t_heart_failure_clinic-problem_diagnosis_3.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Assessment">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9028"] = <
+				text = <"Final Diagnosis">
+				description = <"Final Diagnosis">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.goal.v1.1.2
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0002]/value matches {
+			DV_TEXT[at9003] matches {}.default matches {
+				value matches {"Control blood pressure"}
+			}
+		}
+		/data[at0001]/items matches {
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0013] occurrences matches {0} 
+		}
+		/data[at0001]/items[at0005]/items[at0007]/value[at9020]/magnitude matches {|0..200|}
+		/data[at0001]/items[at0005]/items[at0007]/value[at9020]/units matches {"mm[Hg]"}
+		/data[at0001]/items[at0005]/items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0009] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Target Systolic BP">
+				description = <"A desired health, or well-being, outcome for the subject of care.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_2.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.goal.v1.1.2
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0002]/value matches {
+			DV_TEXT[at9003] matches {}.default matches {
+				value matches {"Minimise heart failure-related symptoms"}
+			}
+		}
+		/data[at0001]/items matches {
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0013] occurrences matches {0} 
+			CLUSTER[at0005] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Target symptom control">
+				description = <"A desired health, or well-being, outcome for the subject of care.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_3.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.goal.v1.1.2
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0002]/value matches {
+			DV_TEXT[at9003] matches {}.default matches {
+				value matches {"Control resting heart rate"}
+			}
+		}
+		/data[at0001]/items matches {
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0013] occurrences matches {0} 
+		}
+		/data[at0001]/items[at0005]/items[at0007]/value matches {
+			DV_INTERVAL<DV_COUNT>[at9013] occurrences matches {0} 
+			DV_INTERVAL<DV_QUANTITY>[at9016] occurrences matches {0} 
+			DV_DURATION[at9019] occurrences matches {0} 
+			DV_COUNT[at9021] occurrences matches {0} 
+			DV_PROPORTION[at9022] occurrences matches {0} 
+			DV_TEXT[at9023] occurrences matches {0} 
+		}
+		/data[at0001]/items[at0005]/items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0009] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Target Resting HR">
+				description = <"A desired health, or well-being, outcome for the subject of care.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_4.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.goal.v1.1.2
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0002]/value matches {
+			DV_TEXT[at9003] matches {}.default matches {
+				value matches {"Control dry weight"}
+			}
+		}
+		/data[at0001]/items matches {
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0013] occurrences matches {0} 
+		}
+		/data[at0001]/items[at0005]/items[at0007]/value[at9020]/magnitude matches {|>=0|}
+		/data[at0001]/items[at0005]/items[at0007]/value[at9020]/units matches {"kg"}
+		/data[at0001]/items[at0005]/items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0009] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Target Dry Weight">
+				description = <"A desired health, or well-being, outcome for the subject of care.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_5.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.goal.v1.1.2
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0002]/value matches {
+			DV_TEXT[at9003] matches {}.default matches {
+				value matches {"Control HBA1C"}
+			}
+		}
+		/data[at0001]/items matches {
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0013] occurrences matches {0} 
+		}
+		/data[at0001]/items[at0005]/items[at0007]/value matches {
+			DV_INTERVAL<DV_COUNT>[at9013] occurrences matches {0} 
+			DV_INTERVAL<DV_QUANTITY>[at9016] occurrences matches {0} 
+			DV_DURATION[at9019] occurrences matches {0} 
+			DV_QUANTITY[at9020] occurrences matches {0} 
+			DV_COUNT[at9021] occurrences matches {0} 
+			DV_TEXT[at9023] occurrences matches {0} 
+		}
+		/data[at0001]/items[at0005]/items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0009] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Target HBA1C">
+				description = <"A desired health, or well-being, outcome for the subject of care.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_18.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9033, openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9034, openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_2.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9035, openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_3.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9036, openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_4.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[at0.9037, openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_5.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Goals">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9033"] = <
+				text = <"Target Systolic BP">
+				description = <"Target Systolic BP">
+			>
+			["at0.9034"] = <
+				text = <"Target symptom control">
+				description = <"Target symptom control">
+			>
+			["at0.9035"] = <
+				text = <"Target Resting HR">
+				description = <"Target Resting HR">
+			>
+			["at0.9036"] = <
+				text = <"Target Dry Weight">
+				description = <"Target Dry Weight">
+			>
+			["at0.9037"] = <
+				text = <"Target HBA1C">
+				description = <"Target HBA1C">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-INSTRUCTION.t_heart_failure_clinic-medication_order.v1.0.0
+
+specialize
+	openEHR-EHR-INSTRUCTION.medication_order.v3.2.1
+
+definition
+	INSTRUCTION[at0000.1] matches {
+		/activities[at0001]/description[at0002]/items matches {
+			ELEMENT[at0044] occurrences matches {0} 
+			ELEMENT[at0018] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Medication order">
+				description = <"An order for a medication, vaccine, nutritional product or other therapeutic item for an identified individual.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_19.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype INSTRUCTION[at0.9038, openEHR-EHR-INSTRUCTION.t_heart_failure_clinic-medication_order.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Recommended medication">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9038"] = <
+				text = <"Medication order">
+				description = <"Medication order">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_20.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Requests">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_heart_failure_clinic-clinical_synopsis_2.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.clinical_synopsis.v1.0.6
+
+definition
+	EVALUATION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Information given synopsis">
+				description = <"Narrative summary or overview about a patient, specifically from the perspective of a healthcare provider, and with or without associated interpretations.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_21.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9039, openEHR-EHR-EVALUATION.t_heart_failure_clinic-clinical_synopsis_2.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Information given">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9039"] = <
+				text = <"Information given synopsis">
+				description = <"Information given synopsis">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_12.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype SECTION[at0.9029, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_18.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9030, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_19.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9031, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_20.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9032, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_21.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Plan">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9029"] = <
+				text = <"Goals">
+				description = <"Goals">
+			>
+			["at0.9030"] = <
+				text = <"Recommended medication">
+				description = <"Recommended medication">
+			>
+			["at0.9031"] = <
+				text = <"Requests">
+				description = <"Requests">
+			>
+			["at0.9032"] = <
+				text = <"Information given">
+				description = <"Information given">
+			>
+		>
+	>
+

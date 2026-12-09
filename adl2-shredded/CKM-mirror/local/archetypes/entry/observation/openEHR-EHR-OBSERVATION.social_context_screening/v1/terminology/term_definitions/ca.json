@@ -1,0 +1,107 @@
+{
+    "id1": {
+        "text": "Qüestionari de detecció del context social",
+        "description": "Sèrie de preguntes i respostes associades que s'utilitzen per avaluar l'entorn social i la situació social que poden afectar la salut i el benestar de l'individu, especialment per identificar possibles problemes o riscos.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Qualsevol esdeveniment",
+        "description": "Esdeveniment per defecte, d'un punt o interval de temps no especificat, que es pot definir explícitament en una plantilla o en temps d'execució.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Context",
+        "description": "Identificació d'una circumstància social, problema o preocupació específica rellevant per al qüestionari o agrupació d'aquests, pel seu nom.",
+        "comment": "Aquest element ofereix una opció entre text lliure i codificat. Es preveu que la llista de valors codificats creixi a mesura que s'identifiquin els requisits. Es prefereix la codificació del \"Context\" amb una terminologia, sempre que sigui possible; per exemple, termes rellevants dins de la jerarquia de cerca de context social a SNOMED CT (SCTID: 108329005). Alternativament, com a text lliure, per exemple, \"Aïllament social\", \"Discriminació\", \"Estrès de les minories\".",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Presència",
+        "description": "Hi ha hagut experiència amb el «context» especificat?",
+        "comment": "En una plantilla, l'element de dades normalment es rebatejarà amb el nom de la pregunta específica que es fa. El conjunt de valors proposat es pot adaptar per a ús local mitjançant l'opció de tipus de dades DV_TEXT o DV_BOOLEAN per adaptar-lo a cada cas d'ús específic.",
+        "adl14_code": "at0005"
+    },
+    "id22": {
+        "text": "Extensió",
+        "description": "Informació addicional necessària per ampliar el model amb contingut local o per alinear-lo amb altres models o formalismes de referència.",
+        "comment": "Per exemple: requisits d'informació local; o metadades addicionals per alinear-se amb FHIR.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Context social específic",
+        "description": "Detalls sobre un context o problema social especificat, o un grup d'aquests, rellevants per a la finalitat del cribratge.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Si",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Comentari",
+        "description": "Narrativa addicional sobre el context social específic, no recollida en altres camps.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Detalls addicionals",
+        "description": "Detalls o preguntes addicionals sobre el context social específic.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Desconegut",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "id35": {
+        "text": "Propòsit de cribratge",
+        "description": "El context o el motiu del cribratge.",
+        "comment": "Aquest element de dades té com a objectiu proporcionar un context de recopilació per als grups de preguntes/respostes quan es consultin posteriorment. No s'espera que aquest element de dades s'exposi a l'individu, sinó que només s'emmagatzemi a les dades. Per exemple: cribratge previ a l'ingrés o el nom del qüestionari real.",
+        "adl14_code": "at0034"
+    },
+    "id45": {
+        "text": "Detalls addicionals",
+        "description": "Detalls estructurats addicionals o preguntes sobre el cribratge d'elements de context social.",
+        "adl14_code": "at0044"
+    },
+    "at48": {
+        "text": "Sense llar",
+        "description": "La persona no té un lloc estable on viure.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Necessitat d'intèrpret",
+        "description": "La persona necessita ajuda amb la traducció d'idiomes.",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "Dubtós",
+        "description": "",
+        "adl14_code": "at0050"
+    },
+    "id52": {
+        "text": "Temps",
+        "description": "Indicació del temps relacionat amb el «Context» especificat.",
+        "comment": "L'element de dades \"Temps\" s'ha modelat deliberadament de manera flexible per donar suport a la infinitat de maneres en què es pot utilitzar en qüestionaris per capturar informació temporal relacionada amb el context social. La semàntica específica i prevista es pot aclarir més en una plantilla. Per exemple: la data i/o l'hora d'inici o finalització; l'edat de l'individu a l'inici; o la durada del temps des que el context social va tenir un impacte. Una data parcial és vàlida, utilitzant el tipus de dades DV_DATE_TIME, per registrar només un any.",
+        "adl14_code": "at0051"
+    },
+    "id53": {
+        "text": "Comentari general",
+        "description": "Narrativa addicional sobre la detecció per a qualsevol context social, no recollida en altres camps.",
+        "adl14_code": "at0052"
+    },
+    "ac9000": {
+        "text": "Context (synthesised)",
+        "description": "Identificació d'una circumstància social, problema o preocupació específica rellevant per al qüestionari o agrupació d'aquests, pel seu nom. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Presència (synthesised)",
+        "description": "Hi ha hagut experiència amb el «context» especificat? (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

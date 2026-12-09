@@ -1,0 +1,33 @@
+{
+    "id1": {
+        "text": "Temperatur",
+        "description": "Eine Messung der Temperatur eines bestimmten Objekts.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beliebiges Ereignis",
+        "description": "Standardwert, ein undefinierter/s Zeitpunkt oder Intervallereignis, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Temperatur",
+        "description": "Die gemessene Temperatur des Objekts.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Objekt",
+        "description": "Identifizieren Sie das Objekt, für das die Temperatur gemessen wird.",
+        "adl14_code": "at0006"
+    },
+    "id10": {
+        "text": "Gerät",
+        "description": "Details über das Gerät, das zur Temperaturmessung benutzt wurde.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen, die zur Erfassung lokaler Inhalte oder zur Abstimmung mit anderen Referenzmodellen/Formalismen erforderlich sind.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen oder Äquivalentes.",
+        "adl14_code": "at0010"
+    }
+}

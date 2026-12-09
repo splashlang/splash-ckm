@@ -1,0 +1,68 @@
+{
+    "id1": {
+        "text": "Person",
+        "description": "En mänsklig individ.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Namn",
+        "description": "Individens namn i ostrukturerad form.",
+        "comment": "Innehållet i detta dataelement kan exempelvis skapas genom en sammanslagning av en eller flera komponenter från CLUSTER.structured_name. Till exempel: 'John Markham', 'Professor Sir John Markham', 'John Markham Jnr MP'",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Strukturerat namn",
+        "description": "Alternativ representation av en individs fullständiga namn genom uppdelning i enskilda komponenter.",
+        "comment": "Några eller alla strukturerade namnelement kan kombineras som en textsträng och representeras i dataelementet 'Namn' i denna arketyp.\r\n",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Identifierare",
+        "description": "Identifierare förknippad med personen.",
+        "comment": "Förekomster för detta dataelement är satt till 0..* för att tillåta att mer än en identifierare kan registreras. Observera att DV_IDENTIFIER-datatypen innehåller flera underkomponenter för registrering av ID-värde, typ, utfärdare och tilldelad. Till exempel - personnummer; körkort; eller passnummer.\r\n",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Roll",
+        "description": "Personens relation eller roll till individen eller patienten.",
+        "comment": "Exempelvis: Person som har en fysisk kopia av patientens önskemål om vård i händelse av att patienten inte längre kan kommunicera; kontaktperson i en organisation; en släkting i en familjehistorik; provtagare; vittne till en fallolycka.\r\n\r\nOm individen som beskrivs med denna arketyp är den som själva journalen gäller, då är detta dataelement redundant/överflödigt.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Adress",
+        "description": "Detaljer om en adress för personen.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Elektronisk kommunikation",
+        "description": "Detaljer om en eller flera specifika typer av elektronisk kommunikation för personen.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Organisation",
+        "description": "Detaljer om det organisatoriska sammanhanget/kopplingen för denna person.",
+        "comment": "Exempelvis: Företaget eller organisationen som är kopplad till individens \"roll\".",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Ytterligare detaljer",
+        "description": "Ytterligare information om personen.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Foto",
+        "description": "Fotografi på individen.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Kommentar",
+        "description": "Ytterligare information om personen som inte rean beskrivits i andra fält.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Beskrivning",
+        "description": "Identifierande beskrivning av en person",
+        "comment": "Exempelvis: 'Granne i huset med den röda dörren'.",
+        "adl14_code": "at0011"
+    }
+}

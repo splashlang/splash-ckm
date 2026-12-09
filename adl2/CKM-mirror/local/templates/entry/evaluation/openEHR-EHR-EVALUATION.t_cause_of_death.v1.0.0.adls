@@ -1,0 +1,47 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=0dabe017-3bb4-4b2e-9714-047c0b0485e8; build_uid=57d38fbc-e198-4783-bb56-21c384fc271a)
+	openEHR-EHR-EVALUATION.t_cause_of_death.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.cause_of_death.v1.0.2
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"unmanaged">
+	original_author = <
+		["name"] = <"Mikkel Johan Gaup Grønmo">
+		["date"] = <"2021-08-05">
+		["organisation"] = <"Forvaltningssenter EPJ, Helse-Nord RHF">
+		["email"] = <"mikkel.johan.gaup.gronmo@helse-nord.no">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template f39f1217-6e71-469a-b3a0-2cfd839db4af (Cause of death)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["sem_ver"] = <"0.1.0">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"Example template for demonstrating how to use the EVALUATION.cause_of_death and CLUSTER.death_details archetype to record an individuals death.">
+			use = <"See purpose">
+			keywords = <"death certificate", ...>
+		>
+	>
+
+definition
+	EVALUATION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Cause of death">
+				description = <"Details about specific diseases, conditions or injuries that caused or contributed to the death of an individual.">
+			>
+		>
+	>
+

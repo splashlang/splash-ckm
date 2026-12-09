@@ -1,0 +1,553 @@
+{
+    "id1": {
+        "text": "EKG-resultat",
+        "description": "Måling av den elektriske aktiviteten generert av hjertet.",
+        "comment": "Også kjent som elektrokardiogram.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i en templat eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id8": {
+        "text": "Overordnet QT-intervall",
+        "description": "Måling av intervallet fra starten av QRS-komplekset til slutten av T-bølgen, over flere avledninger.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Overordnet QTc-intervall",
+        "description": "Korrigert overordnet QT-intervall.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Automatisk tolking",
+        "description": "Automatisk tolkning av EKG-undersøkelsen fra en maskin.",
+        "comment": "Elementet kan gjentas. Koding av tolkningen med en terminologi foretrekkes der det er mulig. For eksempel \"normal sinusrytme\", \"iskemiske ST-T endringer i fremre avledninger, \"dårlig R-progresjon i høyre prekordiale avledninger\".",
+        "adl14_code": "at0009"
+    },
+    "id13": {
+        "text": "Overordnet PR-intervall",
+        "description": "Måling av PR-intervallet over flere avledninger.",
+        "comment": "Også kalt PQ-tid. PR-intervallet måles fra starten av P-bølgen til starten av QRS-komplekset.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Ventrikkelfrekvens",
+        "description": "Måling av frekvens av elektriske ventrikkelsammentrekninger over flere avledninger.",
+        "comment": "Også kalt RR-frekvens, QRS-frekvens eller elektrisk hjertefrekvens. Ventrikkelfrekvensen måles fra R-bølge til R-bølge.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Overordnet QRS-varighet",
+        "description": "Varighet av QRS-komplekset over flere avledninger.",
+        "comment": "QRS-komplekset måles fra begynnelsen av QRS-komplekset til begynnelsen av ST-segmentet (J-punktet).",
+        "adl14_code": "at0014"
+    },
+    "id21": {
+        "text": "P-akse",
+        "description": "Gjennomsnittlig retning av elektrisk aktivitet når atriet depolariseres.",
+        "comment": "For eksempel \"normal akse\", \"avvik mot venstre\" eller antall grader.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "QRS-akse",
+        "description": "Gjennomsnittlig retning av elektrisk aktivitet når ventrikkelen depolariseres.",
+        "comment": "For eksempel \"normal akse\", \"avvik mot venstre\" eller antall grader.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "T-akse",
+        "description": "Gjennomsnittlig retning av elektrisk aktivitet når ventrikkelen repolariseres.",
+        "comment": "For eksempel \"normal akse\", \"avvik mot venstre\" eller antall grader.",
+        "adl14_code": "at0022"
+    },
+    "id26": {
+        "text": "QTc-algoritme",
+        "description": "Algoritme som ble brukt for å korrigere QT-intervallet.",
+        "adl14_code": "at0025"
+    },
+    "id28": {
+        "text": "Per avledning",
+        "description": "Detaljer om måleparametre for hver navngitte avledning, spesifisert i run-time name constraint.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "P-varighet",
+        "description": "Varighet av P-bølgen.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Avledning I",
+        "description": "Avledning I er spenningsforskjellen mellom elektrodene på venstre arm og på høyre arm, i retning mot venstre arm ved 0 grader.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Avledning II",
+        "description": "Avledning II er spenningsforskjellen mellom elektrodene på venstre bein og på høyre arm, i retning mot venstre bein ved +60 grader.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Avledning III",
+        "description": "Avledning III er spenningsforskjellen mellom elektrodene på venstre bein og på venstre arm, i retning mot venstre bein ved +120 grader.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Avledning aVR",
+        "description": "\"Lead augmented vector right\" (aVR) har den positive elektroden på høyre arm og den negative polen er en kombinasjon av elektrodene på venstre arm og venstre bein. Den har retning mot høyre arm ved -150 grader.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Avledning aVL",
+        "description": "\"Lead augmented vector left\" (aVL) har den positive elektroden på venstre arm og den negative polen er en kombinasjon av elektrodene på høyre arm og venstre bein. Den har retning mot venstre arm ved -30 grader.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Avledning aVF",
+        "description": "\"Lead augmented vector foot\" (aVF) har den positive elektroden på venstre bein og den negative polen er en kombinasjon av elektrodene på høyre arm og venstre arm. Den har retning mot venstre bein ved +90 grader.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Avledning V1",
+        "description": "En prekordial avledning, plassert til høyre for sternum i det fjerde interkostalrommet. Kalles også avledning V2R.",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Avledning V2",
+        "description": "En prekordial avledning, plassert til venstre for sternum i det fjerde interkostalrommet. Kalles også avledning V1R.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Avledning V3",
+        "description": "En prekordial avledning, plassert til midt mellom avledning V2 og V4.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Avledning V4",
+        "description": "En prekordial avledning, plassert i det venstre femte interkostalrommet på den midtklavikulære linjen.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "Avledning V5",
+        "description": "En prekordial avledning, plassert på nivå med avledning V4, på den venstre fremre aksillærlinjen.",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Avledning V6",
+        "description": "En prekordial avledning, plassert på nivå med avledning V5, på den venstre midtaksillære linjen.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "P-amplitude",
+        "description": "Amplituden av P-bølgen.",
+        "adl14_code": "at0041"
+    },
+    "id43": {
+        "text": "P-areal",
+        "description": "Areal av P-bølgen for monofasiske P-bolger, eller areal av første del av P-bølgen ved bifasisk P-bølge.",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "P'-amplitude",
+        "description": "Amplituden av P'-bølgen.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "P'-varighet",
+        "description": "Varighet av P'-bølgen.",
+        "adl14_code": "at0044"
+    },
+    "id47": {
+        "text": "P'-areal",
+        "description": "Areal av den siste delen av en bifasisk P-bølge.",
+        "adl14_code": "at0046"
+    },
+    "id49": {
+        "text": "Q-amplitude",
+        "description": "Amplitude av Q-bølgen.",
+        "adl14_code": "at0048"
+    },
+    "id50": {
+        "text": "Q-varighet",
+        "description": "Varighet av Q-bølgen.",
+        "adl14_code": "at0049"
+    },
+    "id51": {
+        "text": "R-amplitude",
+        "description": "Amplitude av R-bølgen.",
+        "adl14_code": "at0050"
+    },
+    "id52": {
+        "text": "R-varighet",
+        "description": "Varighet av R-bølgen.",
+        "adl14_code": "at0051"
+    },
+    "id54": {
+        "text": "S-amplitude",
+        "description": "Amplitude av S-bølgen.",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "S-varighet",
+        "description": "Varighet av S-bølgen.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "R'-amplitude",
+        "description": "Amplitude av R'-bølgen.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "R'-varighet",
+        "description": "Varighet av R'-bølgen.",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "S'-amplitude",
+        "description": "Amplitude av S'-bølgen.",
+        "adl14_code": "at0057"
+    },
+    "id59": {
+        "text": "S'-varighet",
+        "description": "Varighet av S'-bølgen.",
+        "adl14_code": "at0058"
+    },
+    "id60": {
+        "text": "Ventrikulær aktiveringstid (VAT)",
+        "description": "Intervallet fra starten på QRS-komplekset til det som kommer sist av enten den siste positive takken i komplekset, eller det siste vesentlige hakket på den siste toppen.",
+        "adl14_code": "at0059"
+    },
+    "id61": {
+        "text": "QRS p-p",
+        "description": "Amplituden av QRS-komplekset fra takk til takk (peak-to-peak).",
+        "adl14_code": "at0060"
+    },
+    "id62": {
+        "text": "QRS-varighet",
+        "description": "Varighet av QRS-komplekset.",
+        "comment": "Måles fra starten av QRS-komplekset til starten på ST-segmentet (J-punktet).",
+        "adl14_code": "at0061"
+    },
+    "id63": {
+        "text": "QRS-areal",
+        "description": "Arealet av QRS-komplekset.",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "ST start",
+        "description": "Elevasjon eller depresjon av starten på ST-segmentet (J-punktet).",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "ST midtpunkt",
+        "description": "Elevasjon eller depresjon av midtpunktet på ST-segmentet.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "ST 80 ms",
+        "description": "Elevasjon eller depresjon av ST-segmentet 80 ms etter slutten på QRS-komplekset (J-punktet).",
+        "adl14_code": "at0065"
+    },
+    "id67": {
+        "text": "ST slutt",
+        "description": "Elevasjon eller depresjon av slutten av ST-segmentet.",
+        "adl14_code": "at0066"
+    },
+    "id68": {
+        "text": "ST-varighet",
+        "description": "Varighet av ST-segmentet.",
+        "adl14_code": "at0067"
+    },
+    "id69": {
+        "text": "ST-stigningsgrad",
+        "description": "Stigningsgrad for ST-segmentet.",
+        "comment": "Stigningsgrad måles i grader, for 25 mm/s, 1 mV/cm skalering.",
+        "adl14_code": "at0068"
+    },
+    "id70": {
+        "text": "ST-form",
+        "description": "Formen av ST-segmentet.",
+        "comment": "Verdisettet hentet fra DICOM PS3.16 2018 c - Content Mapping Resource -http://dicom.nema.org/medical/dicom/current/output/html/part16.html#sect_CID_3233",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "ST-depresjon - horisontal",
+        "description": "ST-segmentet er depressert men ikke stigende eller synkende. Dette er en mer spesifikk form av \"ST-depresjon\".",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "ST-depresjon - oppadstigende",
+        "description": "ST-segmentet er depressert og oppadstigende. Dette er en mer spesifikk form av \"ST-depresjon\".",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "ST-depresjon - nedadstigende",
+        "description": "ST-segmentet er depressert og nedadstigende. Dette er en mer spesifikk form av \"ST-depresjon\".",
+        "adl14_code": "at0072"
+    },
+    "id74": {
+        "text": "T-amplitude",
+        "description": "Amplitude av T-bølgen.",
+        "adl14_code": "at0073"
+    },
+    "id75": {
+        "text": "T-varighet",
+        "description": "Varighet av T-bølgen.",
+        "adl14_code": "at0074"
+    },
+    "id76": {
+        "text": "T-areal",
+        "description": "Arealet av T-bølgen.",
+        "adl14_code": "at0075"
+    },
+    "id77": {
+        "text": "EKG-apparat",
+        "description": "Detaljer om EKG-apparat som ble brukt.",
+        "adl14_code": "at0076"
+    },
+    "id79": {
+        "text": "Tilt",
+        "description": "Kranio-caudal tilt av overflaten individet ligger på under EKG-målingen.",
+        "adl14_code": "at0078"
+    },
+    "id80": {
+        "text": "Konfunderende faktorer",
+        "description": "Fritekstbeskrivelse av problemer eller faktorer som kan ha påvirkning på EKG-målingen.",
+        "comment": "For eksempel \"ikke samarbeidende pasient\", \"vanskeligheter med plassering av avledninger\", \"fuktig hud\", \"muskeltremor\", eller \"avvikende plassering av elektroder på grunn av amputert bein\".",
+        "adl14_code": "at0079"
+    },
+    "id81": {
+        "text": "Fysisk anstrengelse",
+        "description": "Detaljer om anstrengelse/aktivitet hos individet da EKG-undersøkelsen ble utført.",
+        "adl14_code": "at0080"
+    },
+    "id82": {
+        "text": "EKG-diagnose",
+        "description": "Enkeltord, frase eller kort beskrivelse som representerer den overordnede kliniske betydningen og signifikansen av resultatet fra EKG-undersøkelsen.",
+        "comment": "For eksempel \"infarkt i bakre vegg\" eller \"supraventrikulær tachykardi\". Koding av diagnosen med en terminologi foretrekkes, der det er mulig. Diagnosen bør være i overensstemmelse med friteksten i elementet \"Konklusjon\".",
+        "adl14_code": "at0081"
+    },
+    "id83": {
+        "text": "Avlesningsenhet",
+        "description": "Detaljer om enheten som ble brukt for å vise den grafiske framstillingen av dataene generert av EKG-apparatet.",
+        "adl14_code": "at0082"
+    },
+    "id84": {
+        "text": "Multimediarepresentasjon",
+        "description": "Digital representasjon av EKG-resultatet.",
+        "comment": "Flere formater er tillatt, men de bør representere det samme kliniske innholdet.",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Avledning V7",
+        "description": "Avledning V7 er en bakre avledning, plassert i den bakre aksillærlinjen.",
+        "adl14_code": "at0084"
+    },
+    "at85": {
+        "text": "Avledning V8",
+        "description": "Avledning V8 er en bakre avledning, plassert i den midtskapulære regionen.",
+        "adl14_code": "at0085"
+    },
+    "at86": {
+        "text": "Avledning V9",
+        "description": "Avledning V9 er en bakre avledning, plassert i den paraspinale regionen.",
+        "adl14_code": "at0086"
+    },
+    "at87": {
+        "text": "Avledning V4R",
+        "description": "En prekordial avledning, plassert i det høyre femte interkostalrommet på den midtklavikulære linjen.",
+        "adl14_code": "at0087"
+    },
+    "id89": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at0088"
+    },
+    "id90": {
+        "text": "Konklusjon",
+        "description": "Fritekstsammendrag om alle de viktige funnene ved EKG-undersøkelsen.",
+        "comment": "Konklusjonen er tenkt å være en fritekstbasert og utvidet versjon av \"EKG-diagnose\". For eksempel \"Normal sinusrytme med iskemiske ST-T endringer i fremre avledninger og dårlig R-progresjon i høyre prekordiale avledninger\", eller sammenligninger med tidligere EKG-resultater.",
+        "adl14_code": "at0089"
+    },
+    "id91": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om EKG-resultatet, som ikke er omfattet av andre elementer.",
+        "adl14_code": "at0090"
+    },
+    "at91": {
+        "text": "Avledning V5R",
+        "description": "En prekordial avledning, plassert på nivå med avledning V4R, på den høyre fremre aksillærlinjen.",
+        "adl14_code": "at0091"
+    },
+    "at92": {
+        "text": "Avledning V6R",
+        "description": "En prekordial avledning, plassert på nivå med avledning V5R, på den høyre midtaksillære linjen.",
+        "adl14_code": "at0092"
+    },
+    "at93": {
+        "text": "Avledning V3R",
+        "description": "En prekordial avledning, plassert på høyre side av brystkassen midt mellom avledning V1 og V4R.",
+        "adl14_code": "at0093"
+    },
+    "id95": {
+        "text": "Atriefrekvens",
+        "description": "Måling av frekvens av elektriske atriesammentrekninger over flere avledninger.",
+        "comment": "Også kalt PP-frekvens. Atriefrekvensen måles fra P-bølge til P-bølge.",
+        "adl14_code": "at0094"
+    },
+    "id96": {
+        "text": "Kommentar om EKG-apparatets tolking",
+        "description": "Kommentarer om EKG-instrumentets eventuelle tolkning.",
+        "comment": "For eksempel angivelse av algoritmen som ble brukt, eller en beskrivelse av tekniske begrensninger.",
+        "adl14_code": "at0095"
+    },
+    "id97": {
+        "text": "Angitt klinisk informasjon",
+        "description": "Beskrivelse av klinisk informasjon som var tilgjengelig ved tidspunktet da resultatet ble tolket.",
+        "comment": "Dette dataelementet kan inneholde en lenke til den opprinnelige kliniske informasjonen fra forespørselen om å utføre EKG.",
+        "adl14_code": "at0096"
+    },
+    "id98": {
+        "text": "Plassering av avledninger",
+        "description": "Beskrivelse av plassering av avledninger for EKG-undersøkelsen.",
+        "comment": "For eksempel \"Standard 12-avledning utvidet mot høyre ved V5R, V4R, V3R\". Koding av plasseringen med en terminologi, som DICOM CID 3263/ISO 11073 MDC-koder, er foretrukket der det er mulig.",
+        "adl14_code": "at0097"
+    },
+    "id99": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse av funnene for den spesifiserte avledningen.",
+        "comment": "For eksempel funn i ST-segmentet.",
+        "adl14_code": "at0098"
+    },
+    "id101": {
+        "text": "EKG-type",
+        "description": "Type EKG som er utført.",
+        "comment": "Koding av undersøkelsesnavnet med en terminologi er foretrukket, hvis mulig. For eksempel \"Standard EKG\" eller \"15-avlednings EKG\".",
+        "adl14_code": "at0100"
+    },
+    "id102": {
+        "text": "Funn",
+        "description": "Enkeltord, frase eller kort beskrivelse som representerer et viktig funn i EKG-undersøkelsen.",
+        "comment": "For eksempel \"ST-depresjon\" eller \"atriefibrillering\". Koding av funn med en terminologi foretrekkes, der det er mulig.",
+        "adl14_code": "at0101"
+    },
+    "id103": {
+        "text": "Teknisk kvalitet",
+        "description": "Enkeltord, frase eller kort beskrivelse som representerer et signifikant problem med teknisk kvalitet, som påvirker EKG-resultatet.",
+        "comment": "For eksempel koder fra IHE EKG kodetabellen, som \"ikke komplett EKG\", \"ombytting av elektroder på lemmer\", eller \"muskeltremor\".",
+        "adl14_code": "at0102"
+    },
+    "at103": {
+        "text": "ST-elevasjon",
+        "description": "ST-segmentet er elevert.",
+        "adl14_code": "at0103"
+    },
+    "at104": {
+        "text": "ST-depresjon",
+        "description": "ST-segmentet er depressert.",
+        "adl14_code": "at0104"
+    },
+    "id106": {
+        "text": "Overordnet RR-intervall",
+        "description": "Intervallet mellom etterfølgende R-bølger over flere avledninger.",
+        "comment": "RR-intervallet måles som tidsintervallet mellom etterfølgende R-bølger.",
+        "adl14_code": "at0105"
+    },
+    "id107": {
+        "text": "ST 60ms",
+        "description": "Elevasjon eller depresjon av ST-segmentet 60 ms etter slutten på QRS-komplekset (J-punktet).",
+        "adl14_code": "at0106"
+    },
+    "id108": {
+        "text": "Kroppsstilling",
+        "description": "Individets kroppsstilling ved måletidspunktet.",
+        "adl14_code": "at0107"
+    },
+    "at108": {
+        "text": "Stående",
+        "description": "Stående ved tidspunktet for EKG-målingen.",
+        "adl14_code": "at0108"
+    },
+    "at109": {
+        "text": "Sittende",
+        "description": "Sittende, for eksempel på en seng eller stol, ved tidspunktet for EKG-målingen.",
+        "adl14_code": "at0109"
+    },
+    "at110": {
+        "text": "Tilbakelent",
+        "description": "Tilbakelent ved tidspunktet for EKG-målingen.",
+        "adl14_code": "at0110"
+    },
+    "at111": {
+        "text": "Liggende",
+        "description": "Liggende flatt ved tidspunktet for EKG-målingen.",
+        "adl14_code": "at0111"
+    },
+    "at112": {
+        "text": "Liggende lent mot venstre",
+        "description": "Liggende flatt med noe lateral tilt, som regel vinklet mot venstre side, ved tidspunktet for EKG-målingen.",
+        "adl14_code": "at0112"
+    },
+    "id114": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere strukturerte detaljer om EKG-resultatet.",
+        "adl14_code": "at0113"
+    },
+    "id115": {
+        "text": "Avledningsdetaljer",
+        "description": "Ytterligere strukturerte detaljer om den spesifikke avledningen.",
+        "adl14_code": "at0114"
+    },
+    "id116": {
+        "text": "Avledningskommentar",
+        "description": "Ytterligere fritekst om avledningsresultatene, som ikke omfattes av andre felt.",
+        "adl14_code": "at0115"
+    },
+    "id117": {
+        "text": "Pacemakerstimuli",
+        "description": "Fritekstbeskrivelse om pacemakeraktivitet.",
+        "comment": "Dette fritekstfeltet kan kodes i et templat for å tillate et verdisett med \"tilstede/fraværende\" dersom dette kreves for rapportering.",
+        "adl14_code": "at0116"
+    },
+    "at9000": {
+        "text": "* Frequency (en)",
+        "description": "* Frequency (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* Time (en)",
+        "description": "* Time (en)",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "* Angle, plane (en)",
+        "description": "* Angle, plane (en)",
+        "adl14_code": "at9002"
+    },
+    "ac9003": {
+        "text": "Per avledning (synthesised)",
+        "description": "Detaljer om måleparametre for hver navngitte avledning, spesifisert i run-time name constraint. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "at9004": {
+        "text": "* Electric potential (en)",
+        "description": "* Electric potential (en)",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "* Electric potential time (en)",
+        "description": "* Electric potential time (en)",
+        "adl14_code": "at9005"
+    },
+    "ac9006": {
+        "text": "ST-form (synthesised)",
+        "description": "Formen av ST-segmentet. (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "ac9007": {
+        "text": "Kroppsstilling (synthesised)",
+        "description": "Individets kroppsstilling ved måletidspunktet. (synthesised)",
+        "adl14_code": "ac9007"
+    }
+}

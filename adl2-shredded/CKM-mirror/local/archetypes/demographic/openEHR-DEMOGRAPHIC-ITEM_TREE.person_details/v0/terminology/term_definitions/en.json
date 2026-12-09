@@ -1,0 +1,352 @@
+{
+    "id1": {
+        "text": "Person data",
+        "description": "Demographic data about a person such as birth data, death data, sex, marital status, ethnic group and biometric identifier",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Birth data",
+        "description": "Birth demographic data",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Death data",
+        "description": "Death demographic data",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Biometric identifier",
+        "description": "A person's biometric identifier",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Other person identifiers",
+        "description": "Other person identifiers: ID cards, driver's lisence, etc",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Country specific birth data",
+        "description": "Additional birth data that are country specific",
+        "adl14_code": "at0006"
+    },
+    "id11": {
+        "text": "Birth date",
+        "description": "The date of birth of a person",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Date of birth follow-up indicator",
+        "description": "Flag that indicates when the current date of birth requires follow-up to obtain a more accurate date",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Country of birth",
+        "description": "The country where a person was born",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "State/territory/province",
+        "description": "The State/territory/province where the person was born",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "City/town/locality",
+        "description": "The city/town/locality where the person was born",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Birth plurality",
+        "description": "An indicator of multiple birth, showing the total number of births resulting from a single pregnancy",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Birth order",
+        "description": "The sequential order of this person in a multiple birth regardless of live or still birth",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Sex",
+        "description": "The sex of the subject.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Registry",
+        "description": "Registry office that issued the birth certificate",
+        "adl14_code": "at0018"
+    },
+    "id22": {
+        "text": "Death date",
+        "description": "The date of death of a person",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Source of notification",
+        "description": "Indicates the source of information about a subject of care’s death. This field provides an indication of the certainty of the information",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Country",
+        "description": "The country where a person  died",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "State/territory/province",
+        "description": "The state/territory/province where a person died",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "City/town/locality",
+        "description": "The city/town/locality where a person died",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Death certificate number",
+        "description": "The number of the death certificate",
+        "adl14_code": "at0026"
+    },
+    "id32": {
+        "text": "Gender",
+        "description": "The gender of the subject",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Mother's family name",
+        "description": "Mother's original family name",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Marital status",
+        "description": "Marital status.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Ethnic background",
+        "description": "The person's ethnic background",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Identification comment",
+        "description": "Comments recorded for a person registration to distinguish between two or more persons with the same or similar demographic information",
+        "adl14_code": "at0035"
+    },
+    "id42": {
+        "text": "Type of biometric",
+        "description": "Identification of the type of biometric identifier described by this set of data",
+        "adl14_code": "at0041"
+    },
+    "id43": {
+        "text": "Biometric data template",
+        "description": "The format for a BIR that is fully-defined by a CBEFF patron",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "Biometric enrolment quality",
+        "description": "A numeric indicator of the quality of the biometric object",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Biometric creating authority",
+        "description": "This indicates the organization that created the biometric",
+        "adl14_code": "at0044"
+    },
+    "id46": {
+        "text": "Location of biometric identifier",
+        "description": "Where the biometric could represent a number of alternative options, the specific location should be identified. If the biometric represents more than one, multiple locations should be indicated",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Biometric device identification",
+        "description": "An identifier assigned to a biometric product that unambiguously identifies the biometric product within the biometric products that have been assigned an identifier by a biometric product owner",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "Biometric version",
+        "description": "Version of the process used to produce this biometric. This relates to the software used, rather than the device specification. Abstract value(s) defined by the patron format specification that identify a version of the patron format",
+        "adl14_code": "at0047"
+    },
+    "id49": {
+        "text": "Biometric date of creation",
+        "description": "The date upon which the biometric identifier was created",
+        "adl14_code": "at0048"
+    },
+    "at220": {
+        "text": "Registry",
+        "description": "Indicate that the notification source is a registry",
+        "adl14_code": "at0220"
+    },
+    "at221": {
+        "text": "Healthcare provider",
+        "description": "Indicate that the notification source is a healthcare provider",
+        "adl14_code": "at0221"
+    },
+    "at222": {
+        "text": "Relative",
+        "description": "Indicate that the notification source is a relative",
+        "adl14_code": "at0222"
+    },
+    "at223": {
+        "text": "Other",
+        "description": "Indicate that the notification source is another source",
+        "adl14_code": "at0223"
+    },
+    "at224": {
+        "text": "Unknown",
+        "description": "Indicate that the notification source is unknown",
+        "adl14_code": "at0224"
+    },
+    "at310": {
+        "text": "Male",
+        "description": "Male",
+        "adl14_code": "at0310"
+    },
+    "at311": {
+        "text": "Female",
+        "description": "Female",
+        "adl14_code": "at0311"
+    },
+    "at312": {
+        "text": "Intersex or indeterminate",
+        "description": "is normally used for babies for whom sex has not been determined for whatever reason, should not generally be used on data collection forms completed by the respondent and should only be used if the person or respondent volunteers that the person is intersex or where it otherwise becomes clear during the collection process that the individual is neither male nor female",
+        "adl14_code": "at0312"
+    },
+    "at313": {
+        "text": "Not declared/inadequately described",
+        "description": "is not to be used on primary collection forms. It is primarily for use in administrative collections when transferring data from data sets where the item has not been collected.",
+        "adl14_code": "at0313"
+    },
+    "at410": {
+        "text": "Finger print—rolled",
+        "description": "Finger print—rolled",
+        "adl14_code": "at0410"
+    },
+    "at411": {
+        "text": "Finger print—flat",
+        "description": "Finger print—flat",
+        "adl14_code": "at0411"
+    },
+    "at412": {
+        "text": "Facial features",
+        "description": "Facial features",
+        "adl14_code": "at0412"
+    },
+    "at413": {
+        "text": "Voice",
+        "description": "Voice",
+        "adl14_code": "at0413"
+    },
+    "at414": {
+        "text": "Iris",
+        "description": "Iris",
+        "adl14_code": "at0414"
+    },
+    "at415": {
+        "text": "Retina",
+        "description": "Retina",
+        "adl14_code": "at0415"
+    },
+    "at416": {
+        "text": "Hand geometry",
+        "description": "Hand geometry",
+        "adl14_code": "at0416"
+    },
+    "at417": {
+        "text": "Signature dynamics",
+        "description": "Signature dynamics",
+        "adl14_code": "at0417"
+    },
+    "at418": {
+        "text": "Keystroke dynamics",
+        "description": "Keystroke dynamics",
+        "adl14_code": "at0418"
+    },
+    "at419": {
+        "text": "Lip movement",
+        "description": "Lip movement",
+        "adl14_code": "at0419"
+    },
+    "at420": {
+        "text": "Thermal face image",
+        "description": "Thermal face image",
+        "adl14_code": "at0420"
+    },
+    "at421": {
+        "text": "Thermal hand image",
+        "description": "Thermal hand image",
+        "adl14_code": "at0421"
+    },
+    "at422": {
+        "text": "Gait",
+        "description": "Gait",
+        "adl14_code": "at0422"
+    },
+    "at423": {
+        "text": "Blood type (including rh factor)",
+        "description": "Blood type (including rh factor)",
+        "adl14_code": "at0423"
+    },
+    "at424": {
+        "text": "DNA",
+        "description": "DNA",
+        "adl14_code": "at0424"
+    },
+    "at425": {
+        "text": "Unknown",
+        "description": "Unknown",
+        "adl14_code": "at0425"
+    },
+    "ac1": {
+        "text": "Country codes",
+        "description": "valid codes for countries",
+        "adl14_code": "ac0001"
+    },
+    "ac2": {
+        "text": "State codes",
+        "description": "valid codes for state/territory/province",
+        "adl14_code": "ac0002"
+    },
+    "ac3": {
+        "text": "City codes",
+        "description": "valid codes for city/town/locality",
+        "adl14_code": "ac0003"
+    },
+    "ac4": {
+        "text": "Birth plurality codes",
+        "description": "valid codes for birth plurality",
+        "adl14_code": "ac0004"
+    },
+    "ac5": {
+        "text": "Birth order codes",
+        "description": "valid codes for birth order",
+        "adl14_code": "ac0005"
+    },
+    "ac6": {
+        "text": "Marital status codes",
+        "description": "Valid codes for marital status",
+        "adl14_code": "ac0006"
+    },
+    "ac7": {
+        "text": "Ethnic background codes",
+        "description": "Valid codes for ethnic background",
+        "adl14_code": "ac0007"
+    },
+    "ac8": {
+        "text": "Localization code",
+        "description": "Valid codes for the biometric localization",
+        "adl14_code": "ac0008"
+    },
+    "ac9000": {
+        "text": "Sex (synthesised)",
+        "description": "The sex of the subject. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Source of notification (synthesised)",
+        "description": "Indicates the source of information about a subject of care’s death. This field provides an indication of the certainty of the information (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Type of biometric (synthesised)",
+        "description": "Identification of the type of biometric identifier described by this set of data (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

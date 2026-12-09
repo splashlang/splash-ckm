@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record ultrasound and doppler measurements of an embryo or fetus in utero.",
+    "use": "Use to record ultrasound and doppler measurements of an embryo or fetus in utero.\r\n\r\nThis archetype has been designed as one component of an imaging examination and will need to be added in a template alongside the OBSERVATION.imaging_exam_result and the imaging family of CLUSTERs..",
+    "misuse": "Not to be used to record direct measurements of an infant. Use OBSERVATION.height, OBSERVATION.head_circumference, OBSERVATION.body_segment_length and OBSERVATION.body_weight for equivalent measurements.\r\n\r\nNot to be used to record information about the gestational sac, use openEHR-EHR-CLUSTER.imaging_exam-gestational_sac.",
+    "keywords": [
+        "fetus, embryo, femur, humerus, crown-rump, head, abdomen, ultrasound, antenatal, obstetric, foetus"
+    ]
+}

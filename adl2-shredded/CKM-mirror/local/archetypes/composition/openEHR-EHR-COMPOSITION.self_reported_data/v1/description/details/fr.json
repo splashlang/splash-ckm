@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::fr]",
+    "purpose": "Un conteneur pour les informations fournies par un individu, pour bien distinguer entre des données de santé fournies par un patient et celles fournies par un clinicien.",
+    "use": "Ce conteneur est prévu pour enregistrer les informations fournies par un individu, pour bien distinguer entre des données de santé fournies par un patient et celles fournies par un clinicien. \r\n\r\nLe cadre du contenu de cet archetype peut être très vaste et peut inclure de nombreux contextes. Le cadre prévu pour le contenu inclut (liste non exhaustive) :\r\n- questionnaires auto-déclarés, dont des PREMs ou des PROMs\r\n- journal de consigne pour les douleurs ou les humeurs\r\n- journal de consommation de tabac\r\n- résumé de l'état de santé auto-déclaré pour un partage avec autrui\r\n- auto-surveillance d'observations et mesures\r\n\r\nLes usages prévus pour cet archetype incluent (liste non exhaustive) :\r\n- soumission d'un questionnaire auto-déclaré à un clinicien en amont d'un contact prévu\r\n- soumission d'un formulaire de demande de contact\r\n- mesures quotidiennes dans un carnet de santé personnel\r\n- données remplis par le patient dans un portail médical partagé\r\n- données patient provenant d'appareil personnels ou d'appareil médicaux\r\n\r\nLes sections/contenus principaux sont volontairement sans contraintes. Cela permet de remplir le contenu avec tout archetype de type SECTION ou ENTRY adapté au besoin clinique d'un template.",
+    "misuse": "Ne pas utiliser pour représenter des enregistrements générés par un clinicien.",
+    "keywords": [
+        "questionnaire, auto-déclaration, formulaire, enquête, PROM, PREM, PRO, carnet, journal"
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "id1": {
+        "text": "Recomendación",
+        "description": "Una sugerencia, consejo o propuesta de gestión clínica.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Recomendación",
+        "description": "Descripción narrativa de la recomendación.",
+        "comment": "Puede codificarse, utilizando una terminología, si es necesario.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Justificación",
+        "description": "Justificación de la recomendación.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Ampliación",
+        "description": "Información adicional necesaria para ampliar el modelo con contenido local o para alinearlo con otros modelos o formalismos de referencia.",
+        "comment": "Por ejemplo: requisitos locales de información; o metadatos adicionales para alinearse con FHIR.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Asunto",
+        "description": "El tema o asunto de la recomendación.",
+        "comment": "Útil si se hacen varios tipos de recomendaciones al mismo tiempo y dentro del mismo conjunto de datos.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Última actualización",
+        "description": "Fecha de la última actualización de esta recomendación.",
+        "adl14_code": "at0007"
+    }
+}

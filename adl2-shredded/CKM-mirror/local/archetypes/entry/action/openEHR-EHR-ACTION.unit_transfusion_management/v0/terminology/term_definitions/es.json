@@ -1,0 +1,256 @@
+{
+    "id1": {
+        "text": "Gestión de la unidad de transfusión",
+        "description": "Procedimiento para transferir una unidad de sangre o sus componentes de un donante a un receptor para reponer los elementos sanguíneos carentes.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Nombre de la unidad de producto sanguíneo",
+        "description": "Producto sanguíneo de la unidad transfundido.",
+        "comment": "Ejemplos: glóbulos rojos, plaquetas, plasma...",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Identificador de la unidad de producto sanguíneo",
+        "description": "Identificador único para la unidad de producto sanguíneo.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Volumen de la unidad",
+        "description": "Cantidad de producto sanguíneo contenido en cada unidad.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Fecha de caducidad",
+        "description": "La fecha efectiva después de la cual no debe transfundirse el producto sanguíneo.",
+        "adl14_code": "at0005"
+    },
+    "id14": {
+        "text": "Secuencia de administración de la unidad",
+        "description": "La secuencia de unidad transfundida durante los estados de la acción 'Administración de unidad empezada' o 'Administración unidad completada'.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Ubicación del producto",
+        "description": "La ubicación física del producto después de la entrega y antes de la administración.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Descripción",
+        "description": "Descripción narrativa sobre la transfusión de la unidad.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Volumen administrado",
+        "description": "El volumen total acumulado del producto sanguíneo administrado.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Comentario",
+        "description": "Comentarios adicionales sobre la actividad o estado de la acción no capturados en otros campos, incluyendo detalles de cualquier varianza entre la acción prevista y la acción realmente realizada.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Detalles adicionales",
+        "description": "Más detalles estructurados de la acción, posiblemente específicos de un estado de esa acción.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Reacción adversa",
+        "description": "Información adicional sobre un evento de reacción adversa específico causado por la exposición a una sustancia específica.",
+        "comment": "Se recomienda la utilización del CLUSTER \"Adverse reaction event\".",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Fecha/Hora programada",
+        "description": "La fecha y/u hora en la que se quiere realizar la transfusión de la unidad.",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Extensión",
+        "description": "Información adicional requerida para capturar contenido local o para alinearse con otros modelos de referencia/formalismos.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Identificador de orden del solicitante",
+        "description": "El ID local asignado a la orden por el proveedor sanitario o la organización que solicita el servicio.",
+        "comment": "Equivalente al Placer Order Number en las especificaciones HL7 v2.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Identificador de orden del receptor",
+        "description": "El identificador asignado a la orden por el proveedor sanitario o la organización que recibe la solicitud de servicio. También se denomina Identificador de Orden de Cumplimentación.",
+        "comment": "Equivalente al Placer Order Number en las especificaciones HL7 v2.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Solicitante",
+        "description": "Datos del profesional sanitario u organización que solicita el servicio.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Receptor",
+        "description": "Datos sobre el proveedor u organización sanitaria que recibe la solicitud de servicio.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Identificador de la transfusión",
+        "description": "Identificador único de la transfusión.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Unidad solicitada",
+        "description": "La unidad de productos sanguíneos ha sido solicitada.",
+        "adl14_code": "at0028"
+    },
+    "at28": {
+        "text": "Unidad solicitada",
+        "description": "La unidad de productos sanguíneos ha sido solicitada.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Unidad entregada",
+        "description": "La unidad de producto sanguíneo se ha entregado en el lugar físico donde se realizará la transfusión.",
+        "adl14_code": "at0029"
+    },
+    "at29": {
+        "text": "Unidad entregada",
+        "description": "La unidad de producto sanguíneo se ha entregado en el lugar físico donde se realizará la transfusión.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Administración de unidad agendada",
+        "description": "La transfusión de la unidad sanguínea se ha programado.",
+        "adl14_code": "at0030"
+    },
+    "at30": {
+        "text": "Administración de unidad agendada",
+        "description": "La transfusión de la unidad sanguínea se ha programado.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Administración de unidad pospuesta",
+        "description": "La transfusión de la unidad sanguínea se ha pospuesto.",
+        "adl14_code": "at0031"
+    },
+    "at31": {
+        "text": "Administración de unidad pospuesta",
+        "description": "La transfusión de la unidad sanguínea se ha pospuesto.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Administración de unidad cancelada",
+        "description": "La transfusión de la unidad sanguínea se ha cancelado.",
+        "adl14_code": "at0032"
+    },
+    "at32": {
+        "text": "Administración de unidad cancelada",
+        "description": "La transfusión de la unidad sanguínea se ha cancelado.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Verificación pre-transfusión",
+        "description": "El control pretransfusión de la unidad de producto sanguíneo se ha verificado.",
+        "adl14_code": "at0033"
+    },
+    "at33": {
+        "text": "Verificación pre-transfusión",
+        "description": "El control pretransfusión de la unidad de producto sanguíneo se ha verificado.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Administración de unidad iniciada",
+        "description": "La transfusión de la unidad sanguínea ha comenzado.",
+        "adl14_code": "at0034"
+    },
+    "at34": {
+        "text": "Administración de unidad iniciada",
+        "description": "La transfusión de la unidad sanguínea ha comenzado.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Administración unidad suspendida",
+        "description": "La administración de la unidad sanguínea se ha suspendido y es posible que se reinicie.",
+        "adl14_code": "at0035"
+    },
+    "at35": {
+        "text": "Administración unidad suspendida",
+        "description": "La administración de la unidad sanguínea se ha suspendido y es posible que se reinicie.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Administración unidad parada",
+        "description": "La transfusión de la unidad sanguínea en curso se ha interrumpido antes de su finalización.",
+        "adl14_code": "at0036"
+    },
+    "at36": {
+        "text": "Administración unidad parada",
+        "description": "La transfusión de la unidad sanguínea en curso se ha interrumpido antes de su finalización.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Administración unidad completada",
+        "description": "La unidad sanguínea completa ha sido administrada.",
+        "adl14_code": "at0037"
+    },
+    "at37": {
+        "text": "Administración unidad completada",
+        "description": "La unidad sanguínea completa ha sido administrada.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Detalles de la administración",
+        "description": "Detalles de la administración.",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Administración unidad reiniciada",
+        "description": "La transfusión de la unidad sanguínea se ha reiniciado.",
+        "adl14_code": "at0039"
+    },
+    "at39": {
+        "text": "Administración unidad reiniciada",
+        "description": "La transfusión de la unidad sanguínea se ha reiniciado.",
+        "adl14_code": "at0039"
+    },
+    "at9000": {
+        "text": "planificado",
+        "description": "planificado",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "coordinado",
+        "description": "coordinado",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "postpuesto",
+        "description": "postpuesto",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "cancelado",
+        "description": "cancelado",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "activo",
+        "description": "activo",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "suspendido",
+        "description": "suspendido",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "abortado",
+        "description": "abortado",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "completo",
+        "description": "completo",
+        "adl14_code": "at9007"
+    }
+}

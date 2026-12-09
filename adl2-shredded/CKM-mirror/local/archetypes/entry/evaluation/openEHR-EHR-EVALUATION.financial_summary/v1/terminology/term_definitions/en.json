@@ -1,0 +1,70 @@
+{
+    "id1": {
+        "text": "Financial summary",
+        "description": "Summary information about the financial situation of an individual.",
+        "adl14_code": "at0000"
+    },
+    "id8": {
+        "text": "Main source of income",
+        "description": "The main source of income for the individual.",
+        "comment": "For example: Paid employment; family support; student loan; and pension. Coding with a terminology is desirable, where possible.",
+        "adl14_code": "at0007"
+    },
+    "id3": {
+        "text": "Description",
+        "description": "Narrative description about the financial situation of the individual.",
+        "adl14_code": "at0002"
+    },
+    "id10": {
+        "text": "Comment",
+        "description": "Additional narrative about the Financial summary not captured in other fields.",
+        "adl14_code": "at0009"
+    },
+    "id9": {
+        "text": "Financial record",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "Last updated",
+        "description": "The date this Financial summary was last updated.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0012"
+    },
+    "id4": {
+        "text": "Financial security status",
+        "description": "Category describing the individual's perception about their income being adequate to cover their expenses.",
+        "comment": "This data element is intended to screen for situations of possible financial stress which may impact the health of the individual.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Secure",
+        "description": "The individual has a sense of certainty and peace of mind about their financial situation - their income is stable and/or adequate to cover their expenses.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "At risk",
+        "description": "The individual has a sense of uncertainty about their financial situation - their income may vary and/or sometimes may not be adequate to cover their expenses.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Insecure",
+        "description": "The individual has a sense of worry and concern about financial hardship - their income is not stable and/or not adequate to cover their expenses.",
+        "adl14_code": "at0006"
+    },
+    "id14": {
+        "text": "Financial security description",
+        "description": "Narrative description about the financial security status of the individual.",
+        "adl14_code": "at0013"
+    },
+    "ac9000": {
+        "text": "Financial security status (synthesised)",
+        "description": "Category describing the individual's perception about their income being adequate to cover their expenses. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

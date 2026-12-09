@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere detaljer om informasjons-, instruksjons- eller opplæringsmateriale formidlet til et enkelt individ, eller deres omsorgsperson, som en del av helsetjenesten.",
+    "use": "Brukes for å registrere detaljer om tekst, lyd, bilder, animasjoner, video og interaktivt innhold som er formidlet til et individ, eller deres omsorgsperson, som en del av helsetjenesten.\r\n\r\nEksempler på bruk:\r\n- En bok\r\n- Et hefte med pasientinformasjon\r\n- En applikasjon på mobiltelefon\r\n- En nettside, webportal eller web-basert plattform\r\n- En podkast\r\n- En instruksjonsvideo\r\n\r\nDataelementet \"Innhold\" tillater at media kan lagres ved hjelp av Multimedia datatypen, eller referere til andre steder ved hjelp av URI datatypen.\r\n\r\nDersom mer enn en informasjonsressurs er formidlet som en del av en enkel aktivitet, brukes en instans av denne arketypen for hver informasjonsressurs.\r\n\r\nKonteksten til hver enkelt informasjonsressurs ivaretas av hovedarketypen denne CLUSTER- arketypen er benyttet i. For eksempel: detaljer om helserelatert opplæringsmateriell som er utlevert som en del av et kurs, vil registreres i arketypen ACTION.health_education (Helseinformasjon/undervisning).",
+    "misuse": "Brukes ikke for å representere media (bilder, video og lydfiler) som genereres eller innhentes under utførelse av helsetjenester, for eksempel røntgenbilder eller bilder av et sår. Bruk arketypen CLUSTER.media_capture for dette formålet.",
+    "keywords": [
+        "bilde, lyd, tekst, video, applikasjon, fil, nettside, cd, dvd, compact disc, arkiv, skjema"
+    ]
+}

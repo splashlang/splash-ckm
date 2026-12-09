@@ -1,0 +1,19 @@
+{
+    "id1": {
+        "text": "Ausschluss einer Untersuchung",
+        "description": "Eine Aussage, dass eine körperliche Untersuchung oder ein klinischer Test nicht durchgeführt wurde.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Nicht durchgeführte Untersuchung",
+        "description": "Eine Aussage die ausdrücklich erfasst, dass die Untersuchung nicht durchgeführt wurde.",
+        "comment": "Die Aussage wird als \"wahr\" erfasst, wenn die Untersuchung nicht durchgeführt wurde.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Grund",
+        "description": "Begründung der Aussage \"nicht durchgeführt\".",
+        "comment": "Zum Beispiel: patientenbezogene Gründe, Ausstattungsgründe, zeitliche Beschränkungen.",
+        "adl14_code": "at0002"
+    }
+}

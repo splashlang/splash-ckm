@@ -1,0 +1,91 @@
+{
+    "id1": {
+        "text": "Precaución",
+        "description": "Una afección o estado del individuo que es clínicamente significativa y única o idiosincrática para con este individuo, y que se considera información vital al momento de la toma de decisiones.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Condición",
+        "description": "Identificación, por nombre, de la condición o estado.",
+        "comment": "La codificación de la 'condición' identificada mediante una terminología es deseable cuando sea posible.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Evidencia",
+        "description": "Descripción de la evidencia identificada que fundamenta la precaución.",
+        "comment": "Este elemento puede ser opcionalmente vinculado a un diagnóstico, resultado de prueba, orden de medicamento, etc., a través de una URI (conforme al Modelo de Referencia) a fin de proveer la base o evidencia para la precaución declarada. Se debe tener en cuenta que dado que este vínculo URI puede no ser accesible desde un mensaje o por el sistema clínico receptor, resulta deseable que se registre explícitamente una descripción narrativa de la evidencia.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Última actualización",
+        "description": "Fecha en la cual la información sobre la precaución fue actualizada por última vez.",
+        "adl14_code": "at0004"
+    },
+    "id9": {
+        "text": "Comentario",
+        "description": "Narrativa adicional acerca de la precaución, no registrada en otros campos.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Fecha de Revisión",
+        "description": "La fecha en la cual un clínico debe efectuar una revisión.",
+        "comment": "En circunstancias en las cuales las precauciones no son indefinidas o de por vida, se debe utilizar este elemento para registrar la fecha y hora en la cual esta precaución debe ser reevaluada en el contexto de las circunstancias clínicas imperantes en el momento.",
+        "adl14_code": "at0009"
+    },
+    "id14": {
+        "text": "Categoría",
+        "description": "Tipo de 'condición' identificada.",
+        "comment": "Este elemento ha sido incluido dado que esta siendo actualmente registrado en algunos sistemas clínicos. Esta información podrá ser derivada cuando se utilicen códigos terminológicos para representar la condición en sistemas clínicos y es efectivamente redundante en tales situaciones.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Estado",
+        "description": "Aserción acerca del estado actual de la 'Precaución' identificada.",
+        "comment": "El apoyo a la decisión típicamente producirá alertas para una precaución 'Activa' e ignorará las del tipo 'Resuelta' o 'Refutada'. Los sistemas clínicos podrían optar por no exhibir asientos con un estado 'Refutada' en la lista de Precauciones. No obstante, 'Refutada' puede resultar útil para la conciliación de la lista de Precauciones o en la comunicación entre sistemas. Algunas implementaciones podrían resolver hacer obligatorio este campo. 'Resuelta' puede ser utilizada en forma diversa dependiendo del uso clínico o del contexto. El tipo de dato de texto libre habilita a la adaptación a usos locales al permitir otros conjuntos de datos para este elemento en una plantilla. En tales casos se recomienda que los valores sean codificados mediante una terminología.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Activa",
+        "description": "La precaución se encuentra actualmente activa.",
+        "adl14_code": "at0015"
+    },
+    "at18": {
+        "text": "Resuelta",
+        "description": "La precaución previamente declarada ha sido reevaluada clínicamente y ya no es considerada como un riesgo activo.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Refutada",
+        "description": "La precaución previamente declarada ha sido reevaluada clínicamente o negada con un grado alto de certeza a través de pruebas.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Extensión",
+        "description": "Información adicional requerida para registrar contenido local o para el alineamiento con otros modelos de referencia o formalismos.",
+        "comment": "Por ejemplo: requerimientos locales de información o metadatos adicionales para el alineamiento con equivalentes FHIR o CIMI.",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Comienzo del período de validez",
+        "description": "Fecha y hora a partir de la cual la 'condición' debe considerarse activa.",
+        "comment": "Este elemento se utiliza cuando se pretende que una precaución tenga vigencia en algún momento futuro. Por ejemplo: la fecha de comienzo de un ensayo farmacológico.",
+        "adl14_code": "at0022"
+    },
+    "id25": {
+        "text": "Final del período de validez",
+        "description": "Fecha y hora a partir de la cual la 'condición' debe considerarse inactiva.",
+        "comment": "Este elemento se utiliza cuando una precaución tiene una fecha de finalización futura conocida. Por ejemplo: la fecha de finalización de un ensayo farmacológico.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "*Additional details (en)",
+        "description": "*Additional structured details about the precaution. (en)",
+        "comment": "*For example: clinical evidence supporting the precaution. (en)",
+        "adl14_code": "at0025"
+    },
+    "ac9000": {
+        "text": "Estado (synthesised)",
+        "description": "Aserción acerca del estado actual de la 'Precaución' identificada. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

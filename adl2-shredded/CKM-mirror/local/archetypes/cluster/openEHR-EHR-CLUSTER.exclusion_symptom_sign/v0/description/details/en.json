@@ -1,0 +1,8 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record a positive statement to explicitly record that a symptom or sign was reported as not present.",
+    "use": "Use to record a positive statement to explicitly record that a symptom or sign was reported as not present.\r\nUse to record exlicitly that a symptom or sign was absolutely not present. If this is not absolutely required, consider use of the 'Nil significant' data element within the CLUSTER.symptom_sign archetype.\r\n\r\nThis archetype has been specifically designed to be used in the 'Structured detail' SLOT within the OBSERVATION.story archetype, but can also be used within other OBSERVATION or CLUSTER archetypes, where clinically appropriate.",
+    "keywords": [
+        "symptom, absence, exclusion"
+    ]
+}

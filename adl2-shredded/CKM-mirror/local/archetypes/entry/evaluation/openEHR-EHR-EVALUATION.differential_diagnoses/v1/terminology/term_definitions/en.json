@@ -1,0 +1,81 @@
+{
+    "id1": {
+        "text": "Differential diagnoses",
+        "description": "One or more possible conditions, problems or diagnoses that may be responsible for a clinical presentation, examination findings and/or test results.",
+        "adl14_code": "at0000"
+    },
+    "id6": {
+        "text": "Status",
+        "description": "Likelihood of the differential diagnosis being responsible for the clinical situation.",
+        "comment": "If using the proposed value set, 'Possible' is considered as the default until each diagnosis is either accepted or excluded. If a diagnosis is regarded as 'Accepted' then it is likely that it will either be manually or automatically added to the health record using the EVALUATION.problem_diagnosis archetype.",
+        "adl14_code": "at0005"
+    },
+    "id10": {
+        "text": "Rationale",
+        "description": "Narrative description about the rationale for the diagnosis being accepted or excluded.",
+        "adl14_code": "at0009"
+    },
+    "id5": {
+        "text": "Diagnosis name",
+        "description": "Identification of the differential diagnosis, by name.",
+        "comment": "Coding with a terminology is preferred, where possible.",
+        "adl14_code": "at0004"
+    },
+    "at7": {
+        "text": "Accepted",
+        "description": "Accepted as a formal diagnosis.",
+        "adl14_code": "at0007"
+    },
+    "at6": {
+        "text": "Possible",
+        "description": "Under investigation; neither accepted as a formal diagnosis, nor excluded.",
+        "adl14_code": "at0006"
+    },
+    "id15": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0014"
+    },
+    "id11": {
+        "text": "Clinical evidence",
+        "description": "Structured details about clinical evidence supporting or excluding the differential diagnosis.",
+        "adl14_code": "at0010"
+    },
+    "id13": {
+        "text": "Comment",
+        "description": "Additional narrative about the differential diagnosis, not captured in other fields.",
+        "adl14_code": "at0012"
+    },
+    "at8": {
+        "text": "Excluded",
+        "description": "Ruled out as a formal diagnosis.",
+        "adl14_code": "at0008"
+    },
+    "id16": {
+        "text": "Last updated",
+        "description": "The date/time the differential diagnoses were last updated.",
+        "adl14_code": "at0015"
+    },
+    "id3": {
+        "text": "Overall description",
+        "description": "Narrative overview about all of the differential diagnoses identified.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Per differential",
+        "description": "Details about a single differential diagnosis.",
+        "adl14_code": "at0003"
+    },
+    "id12": {
+        "text": "Order",
+        "description": "Tag assigned to supporting ordering within a list of differential diagnoses.",
+        "comment": "For example: to prioritise the order of investigation of differential diagnoses.",
+        "adl14_code": "at0011"
+    },
+    "ac9000": {
+        "text": "Status (synthesised)",
+        "description": "Likelihood of the differential diagnosis being responsible for the clinical situation. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

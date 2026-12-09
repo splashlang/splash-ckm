@@ -1,0 +1,29 @@
+{
+    "id1": {
+        "text": "*Story/History(en)",
+        "description": "*The subjective clinical history of the subject of care as recorded directly by the subject, or reported to a clinician by the subject or a carer.(en)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "*Story(en)",
+        "description": "*Narrative description of the story or clinical history for the subject of care.(en)",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "*Structured detail(en)",
+        "description": "*Structured detail about the individual's story or patient's history.(en)",
+        "comment": "*For example: a specific symptom such as nausea or pain; an event such as a fall off a bicycle; or an issue such as a desire to quit using tobacco.(en)",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms.(en)",
+        "comment": "*For example: Local information requirements or additional metadata to align with FHIR equivalents. (en)",
+        "adl14_code": "at0008"
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "id1": {
+        "text": "Ethnic identity",
+        "description": "Affiliation, kinship or connection with one or more groupings of people, according to common origins or background.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Description",
+        "description": "Narrative description about the self-identified affiliations, kinship or connections with one or more groupings of people, by an individual.",
+        "comment": "For example: the context that influenced the individual to identify with each ethnicity.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Ethnicity",
+        "description": "Name of the ethnic or cultural grouping with whom the individual identifies an affiliation, kinship or connection.",
+        "comment": "For example: Australian; Torres Strait Islander; Maori; Roma Gypsy; Sikh, or Greek.\r\nCoding with a terminology is preferred, where possible - for example ABS 1249.0 - Australian Standard Classification of Cultural and Ethnic Groups (ASCCEG), 2019. The occurrences for this data element is set to multiple occurences to allow for more than one social grouping to be selected.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Ancestry",
+        "description": "The hereditary or genetic line origins of the individual.",
+        "comment": "For example: English; Irish; Chinese; Italian; Aboriginal; Torres Strait Islander; Maori; Inuit or Ashkenazi Jew. Coding with a terminology is preferred, where possible. The occurrences for this data element is set to multiple occurrences to allow for more than one social grouping to be selected.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Comment",
+        "description": "Additional narrative about the identified cultural and ethnic identity, not captured in other fields.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Last updated",
+        "description": "The date the cultural and ethnic identity details were last updated.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Additional details",
+        "description": "Additional details about the cultural and ethnic identity.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "National identity",
+        "description": "Self identification with an ethno-national group.",
+        "comment": "An ethno-national group may share a sense national or collective political identity. For example: Australians; Norwegians; Flemish in Belgium.",
+        "adl14_code": "at0010"
+    }
+}

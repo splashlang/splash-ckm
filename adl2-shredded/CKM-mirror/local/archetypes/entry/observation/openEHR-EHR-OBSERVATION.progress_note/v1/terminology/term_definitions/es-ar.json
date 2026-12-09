@@ -1,0 +1,23 @@
+{
+    "id1": {
+        "text": "Nota de evolución",
+        "description": "Descripción narrativa de un evento relacionado con la salud para un paciente en un punto especificado del tiempo y desde la perspectiva del proveedor de cuidados de la salud.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Cualquier evento",
+        "description": "Punto en el tiempo o intervalo no especificado que puede ser explícitamente definido en una plantilla o en tiempo de ejecución.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Nota de evolución",
+        "description": "Descripción narrativa de eventos relacionados con la salud, estado de salud, hallazgos u opiniones para un punto específico en el tiempo.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Extensión",
+        "description": "Información adicional requerida para el registro de contenidos locales o para el alineamiento con otros modelos o formalismos.",
+        "comment": "Por ejemplo: requerimientos de información local o metadatos adicionales para el alineamiento con equivalentes de FHIR o CIMI.",
+        "adl14_code": "at0006"
+    }
+}

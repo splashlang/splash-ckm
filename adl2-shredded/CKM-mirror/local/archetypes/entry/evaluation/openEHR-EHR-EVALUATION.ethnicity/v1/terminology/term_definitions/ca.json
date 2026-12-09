@@ -1,0 +1,52 @@
+{
+    "id1": {
+        "text": "Identitat ètnica",
+        "description": "Filiació, parentiu o connexió amb un o més grups de persones, d'acord amb orígens o antecedents comuns.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Descripció",
+        "description": "Descripció narrativa sobre les filiacions, parentiu o connexions autoidentificades per un pacient amb un o més grups de persones.",
+        "comment": "Exemple: el context que va influir en el pacient per identificar-se amb cada ètnia.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Ètnia",
+        "description": "Nom de l'agrupació ètnica o cultural amb la qual el pacient identifica una afiliació, parentiu o connexió.",
+        "comment": "Exemple: australià; Torres Strait Islander; Maori; gitano; sikh o grec.\r\nEs prefereix la codificació amb una terminologia, quan sigui possible - per exemple ABS 1249.0 - Classificació estàndard australiana de grups culturals i ètnics (ASCCEG), 2019. Les ocurrències d'aquest element de dades s'estableixen en múltiples ocurrències per permetre seleccionar més d'una agrupació social.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Ascendència",
+        "description": "Els orígens de la línia hereditària o genètica del pacient.",
+        "comment": "Per exemple: anglès; irlandès; xinès; italià; aborigen; Torres Strait Islander; maori; jueu inuit o asquenazita. Es prefereix la codificació amb una terminologia, sempre que sigui possible. Les ocurrències d'aquest element de dades s'estableixen en múltiples ocurrències per permetre seleccionar més d'una agrupació social.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Comentari",
+        "description": "Narrativa addicional sobre la identitat cultural i ètnica identificada, no capturada en altres camps.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Extensió",
+        "description": "Informació addicional necessària per ampliar el model amb contingut local o per alinear-se amb altres models de referència o formalismes.",
+        "comment": "Exemple: requisits d'informació local; o metadades addicionals per alinear-se amb FHIR.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Darrera actualització",
+        "description": "La data de la darrera actualització dels detalls d'identitat cultural i ètnica.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Dades addicionals",
+        "description": "Detalls addicionals sobre la identitat cultural i ètnica.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Identitat nacional",
+        "description": "Autoidentificació amb un grup etnonacional.",
+        "comment": "Un grup etnonacional pot compartir un sentit d'identitat política nacional o col·lectiva. Exemple: australians; noruecs; flamencs a Bèlgica.",
+        "adl14_code": "at0010"
+    }
+}

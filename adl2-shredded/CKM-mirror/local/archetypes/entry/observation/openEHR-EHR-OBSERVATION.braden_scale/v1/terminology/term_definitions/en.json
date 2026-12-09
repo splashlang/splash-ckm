@@ -1,0 +1,174 @@
+{
+    "id1": {
+        "text": "Braden scale",
+        "description": "The Braden scale is a tool used to assess the risk of pressure ulcer development in adults and children over the age of five years.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Sensory perception",
+        "description": "Ability to respond meaningfully to pressure-related discomfort.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Completely limited",
+        "description": "Unresponsive (does not moan, flinch, or grasp) to painful stimuli, due to diminished level of consciousness or sedation. OR limited ability to feel pain over most of body.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Very limited",
+        "description": "Responds only to painful stimuli. Cannot communicate discomfort except by moaning or restlessness. OR has a sensory impairment which limits the ability to feel pain or discomfort over 1/2 of body.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Slightly limited",
+        "description": "Responds to verbal commands, but cannot always communicate discomfort or the need to be turned. OR has some sensory impairment which limits ability to feel pain or discomfort in 1 or 2 extremities.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "No impairment",
+        "description": "Responds to verbal commands. Has no sensory deficit which would limit ability to feel or voice pain or discomfort.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Moisture",
+        "description": "Degree to which skin is exposed to moisture.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Activity",
+        "description": "Degree of physical ability.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Bedfast",
+        "description": "Confined to bed.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Chairfast",
+        "description": "Ability to walk severely limited or non-existent. Cannot bear own weight and/or must be assisted into chair or wheelchair.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Walks occasionally",
+        "description": "Walks occasionally during day, but for very short distances, with or without assistance. Spends majority of each shift in bed or chair. OR spends majority of each day at home in bed or chair.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Walks frequently",
+        "description": "Walks outside room at least twice a day and inside room at least once every two hours during waking hours.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Constantly moist",
+        "description": "Skin is kept moist almost constantly by perspiration, urine etc. Dampness is detected every time patient is moved or turned.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Very moist",
+        "description": "Skin is often, but not always moist. Linen must be changed as often as 3 times in 24 hours.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Occasionally moist",
+        "description": "Skin is occasionally moist, requiring an extra linen change approximately once a day.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Rarely moist",
+        "description": "Skin is usually dry, linen only requires changing at routine intervals.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Mobility",
+        "description": "Ability to change and control body position.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Nutrition",
+        "description": "Usual food intake pattern.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Friction and shear",
+        "description": "Friction occurs when skin moves against support surfaces. Shear occurs when skin and adjacent bony surface slide across one another.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Total score",
+        "description": "The sum of the ordinal scores recorded for each of the six component responses.",
+        "comment": "The assessment of risk of the patient to develop a pressure ulcer is inferred from the total score: No risk: >= 19, Low risk: 15-18, Medium risk: 13-14, High risk: 10-12, Severe risk: <= 9.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Problem",
+        "description": "Requires moderate to maximum assistance in moving. Complete lifting without sliding against sheets is impossible. Frequently slides down in bed or chair, requiring frequent repositioning with maximum assistance. Spasticity, contractures or agitation leads to almost constant friction.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Potential problem",
+        "description": "Moves feebly or requires minimum assistance. During a move skin probably slides to some extent against sheets, chair, restraints or other devices. Maintains relatively good position in chair or bed most of the time but occasionally slides down.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "No apparent problem",
+        "description": "Moves in bed and in chair independently and has sufficient muscle strength to lift up completely during move. Maintains good position in bed or chair.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Completely immobile",
+        "description": "Does not make even slight changes in body or extremity position without assistance.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Very limited",
+        "description": "Makes occasional slight changes in body or extremity position but unable to make frequent or significant changes independently.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Slightly limited",
+        "description": "Makes frequent though slight changes in body or extremity position independently.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "No limitation",
+        "description": "Makes major and frequent changes in position without assistance.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Very poor",
+        "description": "Never eats a complete meal. Rarely eats more than a 1/3 of any food offered. Eats 2 servings or less of protein (meat or dairy products) per day. Takes fluids poorly. Does not take a liquid dietary supplement. OR is NPO and/or maintained on clear liquids or IV's for more than 5 days.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Probably inadequate",
+        "description": "Rarely eats a complete meal and generally eats only about 1/2 of any food offered. Protein intake includes only 3 servings of meat or dairy products per day. Occasionally will take a dietary supplement. OR receives less than optimum amount of liquid diet or tube feeding.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Adequate",
+        "description": "Eats over half of most meals. Eats a total of 4 servings of protein (meat, dairy products per day. Occasionally will refuse a meal, but will usually take a supplement when offered OR is on a tube feeding or TPN regimen which probably meets most of their nutritional needs.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Excellent",
+        "description": "Eats most of every meal. Never refuses a meal. Usually eats a total of 4 or more servings of meat and dairy products. Occasionally eats between meals. Does not require supplementation.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Comment",
+        "description": "Additional narrative about the assessment of the Braden scale, not captured in other fields.",
+        "adl14_code": "at0034"
+    },
+    "id37": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0036"
+    }
+}

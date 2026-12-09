@@ -1,0 +1,125 @@
+{
+    "id1": {
+        "text": "Questionnaire d'évaluation de la procédure",
+        "description": "Série de questions et de réponses associées utilisées pour vérifier si des procédures ont été effectuées dans le passé.",
+        "comment": "Les réponses peuvent être autodéclarées.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Tout événement",
+        "description": "Par défaut, point dans le temps non spécifié ou événement d'intervalle qui peut être explicitement défini dans un modèle ou au moment de l'exécution.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Nom de la procédure",
+        "description": "Nom d'une procédure ou d'un groupe de procédures.",
+        "comment": "Dans la mesure du possible, il est préférable de coder le \"nom de la procédure\" à l'aide d'une terminologie.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "*Carried out? (en)",
+        "description": "*Is there a history of the identified procedure being done or carried out? (en)",
+        "comment": "Dans un modèle, l'élément de données est généralement renommé en fonction de la question spécifique posée. L'ensemble de valeurs proposé peut être adapté à un usage local en utilisant les types de données DV_TEXT ou DV_BOOLEAN pour répondre à chaque cas d'utilisation spécifique.",
+        "adl14_code": "at0005"
+    },
+    "id22": {
+        "text": "Extension",
+        "description": "Informations supplémentaires nécessaires pour étendre le modèle au contenu local ou pour l'aligner sur d'autres modèles de référence ou formalismes.",
+        "comment": "Par exemple : exigences locales en matière d'information ou métadonnées supplémentaires pour s'aligner sur FHIR.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Procédure spécifique",
+        "description": "Détails d'une procédure spécifique ou d'un groupe de procédures en rapport avec l'objectif de la sélection.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Oui",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Non",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Commentaire",
+        "description": "Description supplémentaire de la question de procédure spécifique, qui n'est pas saisie dans d'autres champs.",
+        "adl14_code": "at0025"
+    },
+    "id29": {
+        "text": "Y a-t-il eu des procédures antérieures ?",
+        "description": "Existe-t-il des antécédents de procédures antérieures en rapport avec l'objectif du dépistage ?",
+        "comment": "Dans un modèle, l'élément de données est généralement renommé en fonction de la question spécifique posée. L'ensemble de valeurs proposé peut être adapté à un usage local en utilisant les types de données DV_TEXT ou DV_BOOLEAN pour répondre à chaque cas d'utilisation spécifique.",
+        "adl14_code": "at0028"
+    },
+    "at31": {
+        "text": "Oui",
+        "description": "",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Non",
+        "description": "",
+        "adl14_code": "at0032"
+    },
+    "id35": {
+        "text": "Objectif du dépistage",
+        "description": "Le contexte ou la raison du dépistage.",
+        "comment": "Cet élément de données est destiné à fournir un contexte de collecte pour les groupes de questions/réponses lors d'une interrogation ultérieure. Il n'est pas prévu que cet élément de données soit exposé à l'individu, mais seulement stocké dans les données. Par exemple : la sélection préalable à l'admission ou le nom du questionnaire proprement dit.",
+        "adl14_code": "at0034"
+    },
+    "id37": {
+        "text": "Détails supplémentaires",
+        "description": "Détails structurés ou questions sur la procédure spécifique.",
+        "comment": "Par exemple : hôpital où le patient a été traité.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Timing",
+        "description": "Moment de la procédure.",
+        "comment": "Indication du moment de l'enquête Commentaire : L'élément de données \"Timing\" a été délibérément modélisé de manière souple afin de prendre en charge la myriade de façons dont il peut être utilisé dans les questionnaires pour saisir la date à laquelle une procédure a été effectuée. La sémantique spécifique et prévue peut être précisée dans un modèle. Par exemple : la date et/ou l'heure réelle ; l'heure de début et de fin de la procédure ; l'intervalle de temps pendant lequel la procédure a été effectuée ; la durée de la procédure ; l'âge de l'individu au moment de la procédure ; ou la durée écoulée depuis qu'elle a eu lieu. Une date partielle est valable, en utilisant le type de données DV_DATE_TIME, pour enregistrer seulement une année.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Inconnu",
+        "description": "",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "Inconnu",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Détails supplémentaires",
+        "description": "Détails ou questions structurées sur le dépistage des procédures.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Description",
+        "description": "Description narrative des antécédents de toute procédure antérieure pertinente pour l'objectif du dépistage.",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "*Unsure (en)",
+        "description": "",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "*Unsure (en)",
+        "description": "",
+        "adl14_code": "at0043"
+    },
+    "ac9000": {
+        "text": "Y a-t-il eu des procédures antérieures ? (synthesised)",
+        "description": "Existe-t-il des antécédents de procédures antérieures en rapport avec l'objectif du dépistage ? (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "*Carried out? (en) (synthesised)",
+        "description": "*Is there a history of the identified procedure being done or carried out? (en) (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

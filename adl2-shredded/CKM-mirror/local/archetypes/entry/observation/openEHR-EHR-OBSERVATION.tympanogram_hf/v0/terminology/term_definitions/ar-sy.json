@@ -1,0 +1,341 @@
+{
+    "id1": {
+        "text": "*Tympanogram Result - High Frequency(en)",
+        "description": "*Record of measurements of movement at the tympanic membrane in response to a multifrequency probe tone, or a probe tone higher than 226Hz, and changes in air pressure in the ear canal, and their clinical interpretation as an indication of middle ear function.(en)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "*Tympanogram Type(en)",
+        "description": "*Classification of the the shape of the tympanogram curve.(en)",
+        "comment": "*The Tympanogram Type value set is based on Liden and Jerger's classification for high frequency tympanograms.(en)",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "*Type 1(en)",
+        "description": "*Curve with a single peak and TPP around 0 daPa.(en)",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "*Type 2(en)",
+        "description": "*Flat sloping curve  with no distinct peak, Ypeak < 0.2 mmho and/or TW >= 200 daPa.(en)",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "*Type 4(en)",
+        "description": "*Double-peaked curve with TPP around 0 daPa.(en)",
+        "adl14_code": "at0007"
+    },
+    "id10": {
+        "text": "*Test Ear(en)",
+        "description": "*Identification of the ear being tested.(en)",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "*Left Ear(en)",
+        "description": "*The probe was in the left ear.(en)",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "*Right Ear(en)",
+        "description": "*The probe was in the right ear.(en)",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "*Result Details(en)",
+        "description": "*The tympanogram test result details, recorded per ear.(en)",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "*Peak Pressure(en)",
+        "description": "*Peak pressure (also called tympanometric peak pressure or middle ear pressure or MEP) is the ear canal pressure at which the peak(s) of the tympanogram occurs.(en)",
+        "comment": "*Also known as Middle Ear Pressure (MEP). It is plotted on the horizontal axis on a tympanogram.(en)",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "*Y Peak(en)",
+        "description": "*Peak compensated static admittance.(en)",
+        "comment": "*Also known as 'Static Admittance'. It is plotted on the verical axis of a tympanogram. The Y Peak is equal to the Hz value at which the peak Static Admittance is obtained.(en)",
+        "adl14_code": "at0014"
+    },
+    "id19": {
+        "text": "*Ear Canal Volume(en)",
+        "description": "*An estimate of the volume of air between the probe tip and the tympanic membrane if the tympanic membrane is intact, or the volume of the ear canal and the middle ear space if the tympanic membrane is perforated. (Fowler & Shanks, 2002, p. 180).(en)",
+        "adl14_code": "at0018"
+    },
+    "id21": {
+        "text": "*Test Result Image(en)",
+        "description": "*Digital representation of the entire result.(en)",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "*Comment(en)",
+        "description": "*Additional narrative about the test results and intepretation not captured in other fields.(en)",
+        "adl14_code": "at0021"
+    },
+    "id28": {
+        "text": "*Measurement Details(en)",
+        "description": "*Measurements derived from the tympanomgram.(en)",
+        "adl14_code": "at0027"
+    },
+    "id30": {
+        "text": "*Tympanometric Width(en)",
+        "description": "*The pressure interval corresponding to a 50% reduction in the peak static admittance.(en)",
+        "comment": "*This value is typically derived from the Tympanogram curve.(en)",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "*Tympanometric Gradient(en)",
+        "description": "*The steepness of the slope of the tympanogram near the peak.(en)",
+        "comment": "*This value is typically derived from the Tympanogram curve.(en)",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "*No Test Result(en)",
+        "description": "*No test result is available for the test ear.(en)",
+        "comment": "*Record as True if the clinician was unable to record a result for the test ear.(en)",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "*Reason for No Test Result(en)",
+        "description": "*Reason why no result is available for the test ear.(en)",
+        "comment": "*Coding with a terminology is preferred, where possible. For example, patient was not co-operative; patient was not capable; ran out of time; no seal; presence of  tympanic membrane perforation, impacted wax or discharge.(en)",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "*Clinical Interpretation(en)",
+        "description": "*Clinical interpretation of all measurements for the test ear.(en)",
+        "comment": "*Coding with a terminology is preferred, where possible.(en)",
+        "adl14_code": "at0033"
+    },
+    "at35": {
+        "text": "*Indeterminate(en)",
+        "description": "*It is not possible to classify the type of tympanogram.(en)",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "*Overall Interpretation(en)",
+        "description": "*Overall clinical interpretation of the measurements and related findings using an tympanometer.(en)",
+        "comment": "*Coding with a terminology is preferred, where possible. This data element is effectively an tympanometric diagnosis.(en)",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "*Baseline(en)",
+        "description": "*Measurement collection recorded as the basis for comparison with following measurement collections that may included other variables of time or patient state.(en)",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "*Post Valsalva(en)",
+        "description": "*Measurements are recorded after the patient has performed a valsalva manoeuvre.(en)",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "*Post Toynbee(en)",
+        "description": "*Measurements are recorded after the patient has performed a toynbee manoeuvre.(en)",
+        "adl14_code": "at0039"
+    },
+    "id47": {
+        "text": "*Rate of Pressure Change(en)",
+        "description": "*The rate of change of pressure used in tympanometry.(en)",
+        "adl14_code": "at0046"
+    },
+    "id51": {
+        "text": "*Multi-frequency(en)",
+        "description": "*Parameters used for multi-frequency tympanometry.(en)",
+        "comment": "*Multi-frequency tympanometry is sometimes also referred to as sweep frequency tympanometry.(en)",
+        "adl14_code": "at0050"
+    },
+    "id52": {
+        "text": "*Start Pressure(en)",
+        "description": "*The pressure value at which the pressure sweep for tympanometry begins.(en)",
+        "adl14_code": "at0051"
+    },
+    "id53": {
+        "text": "*Stop Pressure(en)",
+        "description": "*The pressure value at which the pressure sweep for tympanometry ends. It is a negative pressure if the direction of pressure change is descending and a positive pressure if the direction of pressure change is ascending.(en)",
+        "adl14_code": "at0052"
+    },
+    "id54": {
+        "text": "*Tympanometer(en)",
+        "description": "*Details of tympanometer used to conduct the test.(en)",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "*Comment(en)",
+        "description": "*Additional narrative about the protocol for the tympanogram not captured in other fields.(en)",
+        "adl14_code": "at0054"
+    },
+    "at57": {
+        "text": "*Type 3(en)",
+        "description": "*Curve with a single peak and TPP <-150 daPa.(en)",
+        "adl14_code": "at0057"
+    },
+    "id67": {
+        "text": "*Vanhuyse Classification Type(en)",
+        "description": "*Classification of tympanogram type based on Vanhuyse classification system.(en)",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "*1B1G(en)",
+        "description": "*The pattern of results showing 1 susceptance (B) peak and 1 conductance (G) peak.(en)",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "*3B1G(en)",
+        "description": "*The pattern of results showing 3 susceptance peaks and 1 conductance peak.(en)",
+        "adl14_code": "at0068"
+    },
+    "at70": {
+        "text": "*Type 4u(en)",
+        "description": "*Double-peaked curve with TPP <-150 daPa.(en)",
+        "adl14_code": "at0070"
+    },
+    "id75": {
+        "text": "*Y+200(en)",
+        "description": "*Admittance at +200 daPa.(en)",
+        "adl14_code": "at0074"
+    },
+    "id76": {
+        "text": "*Ear Baseline Value(en)",
+        "description": "*Derived ear canal volume.(en)",
+        "comment": "*EBV = 226/fp*Y+200 (where fp= applied probe tone frequency). May be used for babies under 3 months - see Alaerts et al 2007.(en)",
+        "adl14_code": "at0075"
+    },
+    "id77": {
+        "text": "*Resonant Frequency(en)",
+        "description": "*Frequency at which the total susceptance is zero.(en)",
+        "adl14_code": "at0076"
+    },
+    "id78": {
+        "text": "*F45 Degree(en)",
+        "description": "*The frequency corresponding to a 45° phase angle.(en)",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "*3B3G(en)",
+        "description": "*The pattern of results showing 3 susceptance (B) peaks and 3 conductance (G) peaks.(en)",
+        "adl14_code": "at0078"
+    },
+    "at79": {
+        "text": "*5B3G(en)",
+        "description": "*The pattern of results showing 5 susceptance (B) peaks and 3 conductance (G) peaks.(en)",
+        "adl14_code": "at0079"
+    },
+    "id81": {
+        "text": "*Probe Tone Frequency(en)",
+        "description": "*The frequency of the probe tone played into the ear canal for tympanometry measurement.(en)",
+        "comment": "*Usually set to 678, 900 or 1000Hz.(en)",
+        "adl14_code": "at0080"
+    },
+    "id82": {
+        "text": "*Pressure(en)",
+        "description": "*The fixed pressure in the ear canal.(en)",
+        "comment": "*This data element document the fixed pressure value while the probe tone frequency is varied over the test frequency range for each measurement.(en)",
+        "adl14_code": "at0081"
+    },
+    "id83": {
+        "text": "*Sweep Pressure(en)",
+        "description": "*Parameters used for Sweep Pressure high frequency probe tone tympanometry.(en)",
+        "comment": "*Direction of Pressure Change is assumed to be positive to negative.(en)",
+        "adl14_code": "at0082"
+    },
+    "id84": {
+        "text": "*Start Frequency(en)",
+        "description": "*The frequncy value at which the frequency sweep for tympanometry begins.(en)",
+        "adl14_code": "at0083"
+    },
+    "id85": {
+        "text": "*Stop Frequency(en)",
+        "description": "*The frequncy value at which the frequency sweep for tympanometry ends.(en)",
+        "adl14_code": "at0084"
+    },
+    "id86": {
+        "text": "*Rate of Frequency Change(en)",
+        "description": "*The rate of change of the probe tone frequency used in tympanometry.(en)",
+        "adl14_code": "at0085"
+    },
+    "id87": {
+        "text": "*Y-400(en)",
+        "description": "*Admittance at -400 daPa.(en)",
+        "adl14_code": "at0086"
+    },
+    "ac9000": {
+        "text": "*Test Ear(en) (synthesised)",
+        "description": "*Identification of the ear being tested.(en) (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Pressure (en)",
+        "description": "* Pressure (en)",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "* Electric conductance (en)",
+        "description": "* Electric conductance (en)",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "* Volume (en)",
+        "description": "* Volume (en)",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "* Frequency (en)",
+        "description": "* Frequency (en)",
+        "adl14_code": "at9004"
+    },
+    "ac9005": {
+        "text": "*Tympanogram Type(en) (synthesised)",
+        "description": "*Classification of the the shape of the tympanogram curve.(en) (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "*Vanhuyse Classification Type(en) (synthesised)",
+        "description": "*Classification of tympanogram type based on Vanhuyse classification system.(en) (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "at9007": {
+        "text": "Term binding for openEHR::425, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::425, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9007"
+    },
+    "at9008": {
+        "text": "Term binding for openEHR::426, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::426, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9008"
+    },
+    "at9009": {
+        "text": "Term binding for openEHR::427, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::427, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9009"
+    },
+    "at9010": {
+        "text": "Term binding for openEHR::428, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::428, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9010"
+    },
+    "at9011": {
+        "text": "Term binding for openEHR::429, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::429, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9011"
+    },
+    "ac9012": {
+        "text": "*Test Result Image(en) (synthesised)",
+        "description": "*Digital representation of the entire result.(en) (synthesised)",
+        "adl14_code": "ac9012"
+    },
+    "at9013": {
+        "text": "* Rate of change, pressure (en)",
+        "description": "* Rate of change, pressure (en)",
+        "adl14_code": "at9013"
+    },
+    "at9014": {
+        "text": "* Rate of change, frequency (en)",
+        "description": "* Rate of change, frequency (en)",
+        "adl14_code": "at9014"
+    }
+}

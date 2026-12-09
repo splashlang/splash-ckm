@@ -1,0 +1,138 @@
+{
+    "id1": {
+        "text": "Escala de valoración del dolor mediante la observación del paciente crítico(CPOT)",
+        "description": "Escala de dolor para pacientes no comunicativos y sedados en una unidad de cuidados intesivos (UCI), basada en observaciones clínicas.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Adaptación al respirador",
+        "description": "Utilizado en pacientes bajo asistencia resporatoria mecánica. Para pacientes no ventilados debe utilizarse el parametro Vocalización.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Bien adaptado al respirador",
+        "description": "No se activan las alarmas. Facil ventilación.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Tose pero tolera",
+        "description": "Las alarmas de detienen en forma espontanea.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Lucha con el respirador",
+        "description": "La ventilación de detiene. Las alarmas se activan con frecuencia.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Vocalización",
+        "description": "Utilizado en pacientes no ventilados. Para pacientes bajo asistencia resporatoria mecánica debe utilizarse el parametro Adaptación al respirador.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Habla en tono normal o en silencio",
+        "description": "Habla en tono normal o esta en silencio.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Suspiros, gemidos",
+        "description": "Suspiros y/o gemidos.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Gritos, sollozos",
+        "description": "Gritos y/o sollozos.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Expresión facial",
+        "description": "El estado y los cambios en las gestos faciales del paciente. La expresión facial es uno de los mejores indicadores conductuales para la evaluación del dolor.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Relajado, neutro",
+        "description": "No se observa tensión muscular.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Tenso",
+        "description": "Presencia de ceño fruncido, cejas bajas, ojos entrecerrados.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Muecas",
+        "description": "Todos los movimientos faciales anteriores, con los párpados fuertemente cerrados.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Movimientos corporales",
+        "description": "El patrón de movimientos del paciente. Los movimientos corporales son comportamientos menos específicos en relación al dolor pero pueden proveer información relevante.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Ausencia de movimientos",
+        "description": "No se observan movimiento. Esto no necesariamente indica ausencia de dolor.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Protección",
+        "description": "Movimientos lentos y cautelosos. Se toca o frota el sitio del dolor. Busca atención mediante movimientos.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Agitado",
+        "description": "Empuja el tubo. Intenta sentarse. Mueve los labios. No obedece órdenes. Molesta al personal. Trata de salir de la cama.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Tensión muscular",
+        "description": "Generalmente evaluada realizando flexión y extensión pasiva del brazo del paciente.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Relajado",
+        "description": "No se resiste a movimientos pasivos.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Tenso, rígido",
+        "description": "Se resiste a movimientos pasivos.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Muy tenso o muy rígido",
+        "description": "Fuerte resistencia a movimientos pasivos, incapacidad para finalizarlos.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Intubado?",
+        "description": "Verdadero si el paciente se encuentra intubado.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Puntaje total",
+        "description": "El valor resultante de la suma de las cinco variables evaluadas.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Comentario",
+        "description": "Información adicional acerca del dolor que no pudo capturarse en las variables estructuradas pero que podría ser de interés en la evaluación de un paciente individual.",
+        "adl14_code": "at0026"
+    },
+    "id34": {
+        "text": "Factores de confusión",
+        "description": "Todo factor incidental relacionado con el estado del sujeto y que pueda afectar la interpretación clínica de la medición. measurement. Por ejemplo, el delirio es una complicación común en las Unidades de Cuidados Intensivos y puede afectar los valores medidos.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local context or to align with other reference models/formalisms.(en)",
+        "comment": "*For example: Local hospital departmental infomation or additional metadata to align with FHIR or CIMI equivalents.(en)",
+        "adl14_code": "at0034"
+    }
+}

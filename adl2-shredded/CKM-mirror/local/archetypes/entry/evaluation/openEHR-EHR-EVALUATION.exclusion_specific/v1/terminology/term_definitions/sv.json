@@ -1,0 +1,60 @@
+{
+    "id1": {
+        "text": "Uteslutande - specifikt",
+        "description": "Ett uteslutande av specifikt problem/diagnoser, ärftlighet, läkemedel, ingrepp, biverkningar eller annat, som antingen inte föreligger nu eller som inte har uppträtt tidigare.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Specificering av uteslutande",
+        "description": "Ett klargörande angående uteslutandet av specifikt problem/diagnoser, ärftlighet, läkemedel, ingrepp, biverkningar eller annat.",
+        "comment": "Ska användas tillsammans med dataelementet \"Vad som uteslutits\".",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Vad som uteslutits",
+        "description": "Identifiering av det som specifikt har uteslutits.",
+        "comment": "Kan användas på två sätt.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Problem/diagnos",
+        "description": "Det problem eller den diagnos som åsyftas i \"Specificering av uteslutande\".",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Ärftligt problem/diagnos",
+        "description": "Det ärftliga problem eller diagnos som åsyftas i \"Specificering av uteslutande\".",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Läkemedel",
+        "description": "Det läkemedel som åsyftas i \"Specificering av uteslutande\".",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Ingrepp",
+        "description": "Det ingrepp som åsyftas i \"Specificering av uteslutande\".",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Substans som orsakat biverkning",
+        "description": "Den substans eller agent som orsakat den biverkning som åsyftas i \"Specificering av uteslutande\".",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "Tilläggsinformation",
+        "description": "Plats för att infoga tilläggsinformation som krävs för lokala anpassningar eller anpassning till andra referensmodeller eller formella krav.",
+        "comment": "Exempelvis lokala informationskrav eller metadata för anpassning till FHIR- eller CIMI-motsvarigheter.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Kommentar",
+        "description": "Kommentar avseende det specifika uteslutande som inte beskrivs i övriga fält.",
+        "adl14_code": "at0012"
+    },
+    "ac9000": {
+        "text": "Vad som uteslutits (synthesised)",
+        "description": "Identifiering av det som specifikt har uteslutits. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

@@ -1,0 +1,179 @@
+{
+    "id1": {
+        "text": "Температура тела",
+        "description": "Измерение температуры тела, которая является суррогатом температуры тела человека в целом.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "*Single(en)",
+        "description": "**(en)",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Температура(ru)",
+        "description": "*The measured temperature. (en)",
+        "adl14_code": "at0004"
+    },
+    "id22": {
+        "text": "*Location of measurement(en)",
+        "description": "*Simple description about the site of measurement. (en)",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Рот",
+        "description": "Температура измеряется в ротовой полости.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Наружный слуховой проход",
+        "description": "Температура измеряется в наружном слуховом проходе.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Подмышечная впадина",
+        "description": "Температура измеряется в кожной складке в подмышечной впадине, рука опущена вниз и прижата к туловищу.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Прямая кишка",
+        "description": "Температура измеряется внутри прямой кишки.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Носоглотка",
+        "description": "Температура измеряется в носоглотке.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Мочевой пузырь",
+        "description": "Температура измеряется внутри мочевого пузыря.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Внутрисосудистая",
+        "description": "Температура измеряется внутри сосоудистого русла.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Состояние",
+        "description": "Информация о состоянии пациента.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "*Body exposure(en)",
+        "description": "*The thermal situation of the person who is having the temperature taken(en)",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Обнажён",
+        "description": "Без одежды, ничем не укрыт.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Лёгкая одежда/постель",
+        "description": "На пациенте меньшее количество одежды / постельных принадлежностей, чем этого требуют условия внешней среды.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Соответствующая одежда/постель",
+        "description": "Одежда/постельные принадлежности пациента соответствуют условиям внешней среды.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Теплая одежда/постель",
+        "description": "На пациенте большее количество одежды / постельных принадлежностей, чем этого требуют условия внешней среды.",
+        "adl14_code": "at0034"
+    },
+    "id42": {
+        "text": "Тепловой стресс",
+        "description": "*Narrative description of the conditions applied to the subject that might influence their measured body temperature. (en)",
+        "adl14_code": "at0041"
+    },
+    "at43": {
+        "text": "Кожа",
+        "description": "Температура измеряется на поверхности кожи.",
+        "adl14_code": "at0043"
+    },
+    "at51": {
+        "text": "Влагалище",
+        "description": "Температура измеряется внутри влагвалища.",
+        "adl14_code": "at0051"
+    },
+    "at54": {
+        "text": "Пищевод",
+        "description": "Температура измеряется внитри пищевода.",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Паховая складка",
+        "description": "Температура измеряется в паховой складке кожи между ногой и передней брюшной стенкой.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "*Environmental conditions(en)",
+        "description": "*Details about the environmental conditions at the time of temperature measurement.(en)",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "Нагрузка",
+        "description": "Подробная информация о нагрузках в момент измерения температуры.",
+        "adl14_code": "at0057"
+    },
+    "id60": {
+        "text": "Устройство",
+        "description": "*Details about the device used to measure body temperature. (en)",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "*Tinning(en)",
+        "description": "*Temperatur målt i tinningen over arteria temporalis.(en)",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "*Panne(en)",
+        "description": "*Temperatur målt i pannen.(en)",
+        "adl14_code": "at0061"
+    },
+    "id63": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)",
+        "comment": "*For example: local information requirements; or additional metadata to align with FHIR. (en)",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "*Comment(en)",
+        "description": "*Additional comment about the body temperature measurement not captured in other fields.(en)",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "*Structured measurement location(en)",
+        "description": "*Structured details about the location of measurement. (en)",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "*Day of menstrual cycle(en)",
+        "description": "*Current day of the menstrual cycle.(en)",
+        "comment": "*The first day of menstruation is considered to be Day 1 of each menstrual cycle. (en)",
+        "adl14_code": "at0065"
+    },
+    "id67": {
+        "text": "*DV_TEXT (en)",
+        "description": "*Additional issues or factors that may impact on the measurement of body temperature, not captured in other fields. (en)",
+        "adl14_code": "at0066"
+    },
+    "ac9000": {
+        "text": "*Body exposure(en) (synthesised)",
+        "description": "*The thermal situation of the person who is having the temperature taken(en) (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "*Location of measurement(en) (synthesised)",
+        "description": "*Simple description about the site of measurement. (en) (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

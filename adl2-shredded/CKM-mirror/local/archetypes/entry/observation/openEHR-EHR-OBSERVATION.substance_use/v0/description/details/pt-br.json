@@ -1,0 +1,15 @@
+{
+    "language": "[ISO_639-1::pt-br]",
+    "purpose": "*To record the consumption of a specific substance or class of substances that may harm an individual's health or social well-being at a specific point or interval of time. (en)",
+    "use": "*Use to record the consumption of a specific substance or class of substances that may harm an individual's health or social well-being. This includes use at specific point or interval of time, and use of mathematical functions such as average or maximum consumption over a interval of time.\r\n\r\nThis archetype has been designed as a framework for objectively documenting the use or administration of a single substance. While it supports recognition of abuse and dependence, it is not intended exclusively for this purpose.\r\n\r\nA typical use of this archetype will be related to a diary record of use or consumption of substances.\r\n\r\nSubstances that fall within the scope of this archetype include harmful or potentially addictive substances, legal and illegal substances, as well as medications that are misused. Misuse may involve administration without clinical supervision, use for non-recommended purposes, or consumption in quantities or frequencies that exceed safe dosages. Examples of substances that may be recorded using this archetype include but are not limited to:\r\n- tobacco;\r\n- alcohol;\r\n- caffeine;\r\n- nicotine and other clinically significant components of vaping liquid;\r\n- psychostimulants;\r\n- barbiturates;\r\n- cannabis;\r\n- hallucinogens;\r\n- opioids;\r\n- GHB;\r\n- MDMA;\r\n- sniffing of hydrocarbons or other solvents;\r\n- \"bath salts\"; and\r\n- medication administration, such as a laxative for purposes other than relief of constipation, beta blockers to reduce the heart rate in elite athletes and anabolic steroids in weight lifters. (en)",
+    "misuse": "*Not to be used to record summary details about the use of the substance. Use EVALUATION.substance_use_summary for this purpose.\r\n\r\nNot to be used to record answers to pre-defined screening questions about substance use. Use OBSERVATION.substance_use_screening archetype for this purpose.\r\n  \r\nNot to be used to record use of consumption of tobacco or alcohol. Use a separate archetype for this purpose, or a specialisation of this archetype.\r\n\r\nNot to be used to record the summary or persistent information about, or monitor the cumulative dose of, a medication. Use EVALUATION.medication_summary for this purpose.\r\n\r\nNot to be used to record accidental administration of, or exposure to, a substance or medication, overdoses or poisonings, etc. Use an Adverse event archetype for this purpose.\r\n\r\nNot to be used to record information about appropriate medication use under clinical supervision, for recommended therapeutic intent and at appropriate dosages. Use an appropriate medication archetype for this purpose. (en)",
+    "keywords": [
+        "*drugs (en)",
+        "*addiction (en)",
+        "*abuse (en)",
+        "*doping (en)",
+        "*narcotics (en)",
+        "*performance enhancing (en)",
+        "*steroids (en)"
+    ]
+}

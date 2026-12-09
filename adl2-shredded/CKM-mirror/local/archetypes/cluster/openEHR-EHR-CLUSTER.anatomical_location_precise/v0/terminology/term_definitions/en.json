@@ -1,0 +1,32 @@
+{
+    "id1": {
+        "text": "Precise anatomical location",
+        "description": "Record details about precise anatomical location of a specimen or body part, including coordinates.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Position frame of reference",
+        "description": "Description of coordinate system and origin reference point used for localizing the object.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "X offset",
+        "description": "Location of object (nominal center) relative to the Position Frame Reference. Distance can be given in SI units or pixels. of ({pixel}, UCUM, “Pixels”).",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Y offset",
+        "description": "Location of object (nominal center) relative to the Position Frame Reference. Distance can be given in SI units or pixels. of ({pixel}, UCUM, “Pixels”).",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Z offset",
+        "description": "Location of object (nominal center) relative to the Position Frame Reference. Distance can be given in SI units or pixels. of ({pixel}, UCUM, “Pixels”).",
+        "adl14_code": "at0004"
+    },
+    "at9000": {
+        "text": "Length",
+        "description": "Length",
+        "adl14_code": "at9000"
+    }
+}

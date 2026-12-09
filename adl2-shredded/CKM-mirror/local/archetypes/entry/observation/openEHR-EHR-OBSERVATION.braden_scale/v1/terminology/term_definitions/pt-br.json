@@ -1,0 +1,174 @@
+{
+    "id1": {
+        "text": "*Braden scale (en)",
+        "description": "A Escala de Braden para Previsão do Risco de Feridas por Pressão é uma ferramenta utilizada para avaliar o risco de desenvolvimento de úlceras por pressão em adultos e crianças com idade superior a cinco anos.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Qualquer evento",
+        "description": "Padrão, ponto indeterminado no evento de tempo que pode ser definido explicitamente em um modelo ou em tempo de execução.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Percepção sensorial",
+        "description": "Capacidade de responder significativamente ao desconforto relacionado à pressão.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Completamente limitada",
+        "description": "Não responde (não geme, vacila ou compreende) a estímulos dolorosos, devido ao reduzido nível de consciência ou sedação. OU limitada capacidade de sentir dor na maior parte do corpo.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Muito limitada",
+        "description": "Responde apenas a estímulos dolorosos. Não pode comunicar o desconforto exceto por gemidos ou inquietação. OU tem uma deficiência sensorial que limita a capacidade de sentir dor ou desconforto em metade do corpo.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Um pouco limitada",
+        "description": "Responde a comandos verbais, mas não pode sempre comunicar o desconforto ou a necessidade de ser virado (mudança de decúbito). OU tem algum comprometimento sensorial que limita a capacidade de sentir dor ou desconforto em 1 ou 2 extremidades.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Sem prejuízo",
+        "description": "Responde aos comandos verbais. Não tem déficit sensorial que limite a capacidade de sentir ou verbalizar dor ou desconforto.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Umidade",
+        "description": "Grau ao qual a pele é exposta à umidade.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Atividade",
+        "description": "Grau de habilidade física.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Acamados",
+        "description": "Confinado na cama.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Cadeirante",
+        "description": "Habilidade para andar severamente limitada ou inexistente. Não pode sustentar o seu próprio peso e/ou deve ser assistido em cadeira ou cadeira de rodas.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Caminha ocasionalmente",
+        "description": "Caminha ocasionalmente durante o dia, mas para distâncias muito curtas, com ou sem assistência. Fica a maior parte do tempo na cama ou na cadeira. OU fica a maior parte do dia em casa na cama ou na cadeira.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Caminha frequentemente",
+        "description": "Caminha fora do quarto pelo menos duas vezes por dia e dentro do quarto pelo menos uma vez a cada duas horas durante o período que está em vigília.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Constantemente úmido",
+        "description": "A pele permanece úmida quase constantemente por suor, urina, etc.. A umidade é detectada sempre que o paciente é movido ou virado.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Muito úmido",
+        "description": "A pele fica frequentemente, mas não sempre úmida. Roupa de cama deve ser trocada aproximadamente 3 vezes em 24 horas.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Ocasionalmente úmido",
+        "description": "a pele fica ocasionalmente úmida, exigindo uma mudança da roupa de cama aproximadamente uma vez por dia.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Raramente úmido",
+        "description": "A pele fica geralmente seca, a troca da roupa de cama deve ser feita apenas em intervalos de rotina.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Mobilidade",
+        "description": "Capacidade de mudar e controlar a posição do corpo.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Nutrição",
+        "description": "Padrão de ingestão alimentar habitual.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Atrito e cisalhamento",
+        "description": "Fricção ocorre quando a pele se move contra superfícies de apoio. O cisalhamento ocorre quando a pele e a superfície óssea adjacente deslizam uma sobre a outra.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Score total",
+        "description": "A soma das pontuações registradas para cada uma das respostas dos seis componentes.",
+        "comment": "A avaliação de risco do paciente desenvolver uma úlcera por pressão é inferida a partir da pontuação total: sem risco: >=19; baixo risco: 15 -18; risco médio: 13 - 14; alto risco: 10 - 12; risco severo: <=9.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Problema",
+        "description": "Requer assistência de moderada a máxima em movimento. O levantamento completo sem deslizamento contra lençóis é impossível. Freqüentemente desliza para baixo na cama ou cadeira, exigindo freqüentes reposicionamentos com assistência máxima. Espasticidade, contraturas ou agitação levam a atritos quase constantes.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Problema potencial",
+        "description": "Move-se devagar ou requer assistência mínima. Durante um movimento de pele provavelmente desliza em certa medida contra lençóis, cadeira, restrições ou outros dispositivos. Mantêm a posição relativamente boa na cadeira ou na cama na maioria das vezes, mas ocasionalmente desliza para baixo.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Aparentemente sem problema",
+        "description": "Move-se na cama e na cadeira de forma independente e tem força muscular suficiente para levantar completamente durante o movimento. Mantêm boa posição na cama ou cadeira.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Completamente imóvel",
+        "description": "Não faz pequenas alterações na posição do corpo ou nas extremidades em auxílio.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Muito limitado",
+        "description": "Faz mudanças ocasionais na posição do corpo ou nas extremidades mas é incapaz de fazer mudanças frequentes ou significativas de forma independente.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Um pouco limitado",
+        "description": "Faz mudanças frequentes, embora sutis, na posição do corpo ou da extremidade de forma independente.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Sem limitação",
+        "description": "Faz mudanças importantes e frequentes na posição sem assistência.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Muito pobre",
+        "description": "Nunca come uma refeição completa. Raramente come mais do 1/3 de qualquer alimento oferecido. Come 2 porções ou menos de proteína (carne ou produtos lácteos) por dia. Dificuldade em ingerir fluídos. Não toma um suplemento dietético liquido. OU é não se alimenta por boca e/ou é mantido por líquidos ou endovenosa por mais de 5 dias.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Provavelmente inadequado",
+        "description": "Raramente come uma refeição completa e geralmente come somente metade de qualquer alimento oferecido. O consumo de proteínas inclui apenas 3 porções de carne ou de produtos lácteos por dia. Ocasionalmente toma um suplemento dietético. OU recebe uma quantidade inferior à quantidade ótima de dieta líquida ou alimentação por tubo.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Adequada",
+        "description": "Come mais da metade da maioria das refeições. come um total de 4 porções d proteína (carne, produtos lácteos por dia). Ocasionalmente, recusa uma refeição, mas geralmente toma um suplemento quando oferecido OU utiliza um tubo de alimentação ou regime de nutrição parenteral total (NPT) que provavelmente atende a maioria de suas necessidades nutricionais.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Excelente",
+        "description": "Come a maior parte da refeição. Nunca recusa uma refeição. Geralmente come um total de 4 ou mais porções de carne e produtos lácteos. Ocasionalmente come entre as refeições. Não requer suplementação.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Comentários",
+        "description": "Narrativa adicional sobre a avaliação da escala de Braden não informada nas avaliações estruturadas.",
+        "adl14_code": "at0034"
+    },
+    "id37": {
+        "text": "*Extension (en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms.\r\n\r\n (en)",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents. (en)",
+        "adl14_code": "at0036"
+    }
+}

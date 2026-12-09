@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere en selvrapportert vurdering av symptomer, vanligvis innenfor en palliativ omsorg.\r\n\r\n",
+    "use": "Brukes for å registrere en selvrapportert vurdering av symptomer, vanligvis innenfor en palliativ omsorg.\r\n\r\nESAS-r er ment for å følge pasientens perspektiv på symptomer, men i noen tilfeller der pasienten ikke er i stand til å selvrapportere, kan det være nødvendig å registrere en klinikers perspektiv. I slike tilfeller registreres klinikeren som kilden til informasjonen ved å benytte attributtet \"Information provider\" fra referansemodellen.\r\n\r\nHvert symptom er rangert på en skala fra 0 til 10, med 0 som representerer fravær av symptomet og 10 representerer den maksimale opplevelsen av symptomet. Hvis det ikke er mulig å vurdere et symptom, bruk nullverdien \"Not applicable\"' for å indikere \"Kan ikke vurdere\" på det aktuelle symptomet.",
+    "misuse": "Brukes ikke for å registrere et enkelt symptom eller sykdomstegn, bruk arketypen CLUSTER.symptom_sign (Symptom/Sykdomstegn) for dette formålet.",
+    "keywords": [
+        "palliativ"
+    ]
+}

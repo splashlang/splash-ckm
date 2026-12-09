@@ -1,0 +1,59 @@
+{
+    "id1": {
+        "text": "Hand dominance",
+        "description": "Hand dominance is an individual's natural preference for a specific hand for performing various motor tasks.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Dominant hand",
+        "description": "Which hand the individual typically uses for common tasks.",
+        "adl14_code": "at0002"
+    },
+    "at3": {
+        "text": "Right-handed",
+        "description": "The individual primarily uses their right hand.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Left-handed",
+        "description": "The individual primarily uses their left hand.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Ambidextrous",
+        "description": "The individual uses both hands equally.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Mixed-handed",
+        "description": "The individual prefers different hands for different tasks, such as writing with the right hand and using a hammer with the left.",
+        "adl14_code": "at0006"
+    },
+    "id14": {
+        "text": "Comment",
+        "description": "Additional narrative about the dominant hand, not captured in other fields.",
+        "adl14_code": "at0013"
+    },
+    "id16": {
+        "text": "Extension",
+        "description": "Additional information required to capture local context or to align with other reference models/formalisms.",
+        "comment": "For example, local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Assessment method",
+        "description": "The method used to acertain the individual's handedness.",
+        "comment": "For example, Edinburgh Handedness Inventory.",
+        "adl14_code": "at0016"
+    },
+    "id24": {
+        "text": "Last updated",
+        "description": "The date when the dominant hand was last updated.",
+        "adl14_code": "at0023"
+    },
+    "ac9000": {
+        "text": "Dominant hand (synthesised)",
+        "description": "Which hand the individual typically uses for common tasks. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

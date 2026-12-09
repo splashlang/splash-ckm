@@ -1,0 +1,430 @@
+{
+    "id1": {
+        "text": "Oxford Knee Questionnaire Score (OKS)",
+        "description": "Oxford Knee Questionnaire Score (OKS).",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Point in time",
+        "description": "A specific date and/or time which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id7": {
+        "text": "Extension",
+        "description": "Additional information required to capture local context or to align with other reference models/formalisms.",
+        "comment": "e.g. Local hospital departmental infomation or additional metadata to align with HL7 or CDISC equivalents.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "1 Usual pain",
+        "description": "Patient-reported extent of usual pain in knee during past 4 weeks.",
+        "comment": "Questionnaire wording: \r\n\r\nHow would you describe the pain you usually have from your knee?",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Moderate",
+        "description": "The patient has experienced moderate pain in knee during past 4 weeks.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Mild",
+        "description": "The patient has experienced mild pain in knee during past 4 weeks.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Very mild",
+        "description": "The patient has experienced very mild pain in knee during past 4 weeks.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "None",
+        "description": "The patient has experienced no pain in knee during past 4 weeks.",
+        "adl14_code": "at0012"
+    },
+    "id15": {
+        "text": "2 Washing and drying",
+        "description": "Patient-reported trouble washing and drying because of knee pain.",
+        "comment": "Questionnaire wording: \r\n\r\nHave you had any trouble with washing and drying yourself (all over) because of your knee?",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "All of the time",
+        "description": "The patient has trouble all the time washing and drying in the last 4 weeks because of pain in the knee.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "No trouble at all",
+        "description": "The patient has no trouble washing and drying in the last 4 weeks because of pain in the knee.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Little trouble",
+        "description": "The patient has little trouble washing and drying in the last 4 weeks because of pain in the knee.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Moderate trouble",
+        "description": "The patient has moderate trouble washing and drying in the last 4 weeks because of pain in the knee.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Extreme difficulty",
+        "description": "The patient has extreme difficulty trouble washing and drying in the last 4 weeks because of pain in the knee.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "3 Vehicle use",
+        "description": "Patient-reported extent to which they are able to access vehicles due to pain in their knee. ",
+        "comment": "Questionnaire wording:\r\nHave you had any trouble getting in and out of a car or using public transport because of your knee? (whichever you tend to use)",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Impossible to do",
+        "description": "The patient found it impossible to get into a vehicle during the past 4 weeks due to pain in knee.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Extreme difficulty",
+        "description": "The patient has extreme difficulty at all getting into a vehicle during the past 4 weeks due to pain in knee.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Moderate trouble",
+        "description": "The patient has moderate trouble at all getting into a vehicle during the past 4 weeks due to pain in knee.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Very little trouble",
+        "description": "The patient has very little trouble at all getting into a vehicle during the past 4 weeks due to pain in knee.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "No trouble at all",
+        "description": "The patient has no trouble at all getting into a vehicle during the past 4 weeks due to pain in knee.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "4 Walking duration",
+        "description": "Patient-reported extent of how long have they been able to walk before pain from their knee becomes severe? (with or without a stick)",
+        "comment": "Questionnaire wording:\r\nFor how long have you been able to walk before pain from your knee becomes severe? (with or without a stick)",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Not at all - pain severe when walking",
+        "description": "The patient cannot walk before pain from the knee becomes severe.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Around the house only",
+        "description": "The patient can walk around the house before pain from the knee becomes severe.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "5 to 15 minutes",
+        "description": "The patient can walk 5 to 15 minutes before pain from the knee becomes severe.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "16 to 30 minutes",
+        "description": "The patient can walk 16 to 30 minutes before pain from the knee becomes severe.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "No pain/More than 30 minutes",
+        "description": "The patient can walk without pain or for more than 30 minutes before pain from the knee becomes severe.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "5 Stand from table",
+        "description": "Patient-reported how painful it has been to stand up from a chair after a meal in the past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nAfter a meal (sat at a table), how painful has it been for you to stand up from a chair because of your knee?",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Unbearable",
+        "description": "The patient found it unbearable to stand up from a table after a meal in the past 4 weeks.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Very painful",
+        "description": "The patient found it very painful to stand up from a table after a meal in the past 4 weeks.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Moderately painful",
+        "description": "The patient found it moderately painful to stand up from a table after a meal in the past 4 weeks.",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Slightly painful",
+        "description": "The patient found it slightly painful to stand up from a table after a meal in the past 4 weeks.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Not at all painful",
+        "description": "The patient did not find it painful to stand up from a table after a meal in the past 4 weeks.",
+        "adl14_code": "at0037"
+    },
+    "id45": {
+        "text": "11 Shopping",
+        "description": "Patient-reported extent to which they could do the household shopping the past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nCould you do the household shopping on your own?",
+        "adl14_code": "at0044"
+    },
+    "id57": {
+        "text": "6 Limping",
+        "description": "Patient-reported extent to which they were limping when walking because of knee pain during past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nHave you been limping when walking, because of your knee?",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "All of the time",
+        "description": "The patient has been limping when walking all of the time, because of knee pain during past 4 weeks.",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Most of the time",
+        "description": "The patient has been limping when walking most of the time, because of knee pain during past 4 weeks.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Often, not just at first",
+        "description": "The patient has been limping when walking often, not just at first, because of knee pain during past 4 weeks.",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Sometimes, or just at first",
+        "description": "The patient has been limping when walking sometimes, or just at first, because of knee pain during past 4 weeks.",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Rarely / never",
+        "description": "The patient has been rarely / never been limping when walking, because of knee pain during past 4 weeks.",
+        "adl14_code": "at0061"
+    },
+    "id63": {
+        "text": "10 Sudden pain",
+        "description": "Patient-reported extent to they felt their knee would give way or let them down pain during past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nHave you felt that your knee might suddenly 'give way' or let you down?",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "All of the time",
+        "description": "The patient felt their knee might suddenly give way all of the time during past 4 weeks.",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Most of the time",
+        "description": "The patient felt their knee might suddenly give way most of the time during past 4 weeks.",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Often, not just at first",
+        "description": "The patient felt their knee might suddenly give way often, not just at first during past 4 weeks.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Sometimes, or just at first",
+        "description": "The patient felt their knee might suddenly give way sometimes, or just at first during past 4 weeks.",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "Rarely/never",
+        "description": "The patient felt their knee might suddenly give way rarely/never during past 4 weeks.",
+        "adl14_code": "at0067"
+    },
+    "id69": {
+        "text": "9 Interfered with work",
+        "description": "Patient-reported extent to which knee pain has interfered with work during past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nHow much has pain from your knee interfered with your usual work (including housework)?",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Totally",
+        "description": "The patient reports that knee pain has interfered totally with their work in last 4 weeks.",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "Greatly",
+        "description": "The patient reports that knee pain has interfered greatly with their work in last 4 weeks.",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "Moderately",
+        "description": "The patient reports that knee pain has interfered moderately with their work in last 4 weeks.",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "A little bit",
+        "description": "The patient reports that knee pain has interfered a little bit with their work in last 4 weeks.",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "Not at all",
+        "description": "The patient reports that knee pain has not interfered with their work in last 4 weeks.",
+        "adl14_code": "at0073"
+    },
+    "id75": {
+        "text": "8 Night pain",
+        "description": "Patient-reported extent of pain in knee at night during past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nHave you been troubled by pain from your knee in bed at night?",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "Every night",
+        "description": "The patient has experienced knee pain every night in past 4 weeks.",
+        "adl14_code": "at0075"
+    },
+    "at76": {
+        "text": "Most nights",
+        "description": "The patient has experienced knee pain most nights in past 4 weeks.",
+        "adl14_code": "at0076"
+    },
+    "at77": {
+        "text": "Some nights",
+        "description": "The patient has experienced knee pain some nights in past 4 weeks.",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "Only 1 or 2 nights",
+        "description": "The patient has experienced knee pain only 1 or 2 nights in past 4 weeks.",
+        "adl14_code": "at0078"
+    },
+    "at79": {
+        "text": "No nights",
+        "description": "The patient has experienced knee pain no nights in past 4 weeks.",
+        "adl14_code": "at0079"
+    },
+    "id105": {
+        "text": "Total score",
+        "description": "Total score from Questions 1 to 12.",
+        "adl14_code": "at0104"
+    },
+    "id106": {
+        "text": "Average score",
+        "description": "Average score from Questions 1-12.",
+        "adl14_code": "at0105"
+    },
+    "at109": {
+        "text": "Severe",
+        "description": "The patient has experienced severe pain in knee during past 4 weeks.",
+        "adl14_code": "at0109"
+    },
+    "at110": {
+        "text": "No, impossible",
+        "description": "The patient found it impossible to climb stairs due to knee pain during past 4 weeks.",
+        "adl14_code": "at0110"
+    },
+    "at111": {
+        "text": "With extreme difficulty",
+        "description": "The patient found it extremely difficult to climb stairs due to knee pain during past 4 weeks.",
+        "adl14_code": "at0111"
+    },
+    "at112": {
+        "text": "With moderate difficulty",
+        "description": "The patient found it moderately difficult to climb stairs due to knee pain during past 4 weeks.",
+        "adl14_code": "at0112"
+    },
+    "at113": {
+        "text": "With little difficulty",
+        "description": "The patient found it a little difficult to climb stairs due to knee pain during past 4 weeks.",
+        "adl14_code": "at0113"
+    },
+    "at114": {
+        "text": "Yes, easily",
+        "description": "The patient found it they could easily climb stairs due to knee pain during past 4 weeks.",
+        "adl14_code": "at0114"
+    },
+    "id116": {
+        "text": "Grading",
+        "description": "*",
+        "adl14_code": "at0115"
+    },
+    "at116": {
+        "text": "Severe",
+        "description": "May indicate severe hip arthritis.",
+        "adl14_code": "at0116"
+    },
+    "at117": {
+        "text": "Moderate to severe",
+        "description": "May indicate moderate to severe hip arthritis.",
+        "adl14_code": "at0117"
+    },
+    "at118": {
+        "text": "Moderate",
+        "description": "May indicate mild to moderate hip arthritis.",
+        "adl14_code": "at0118"
+    },
+    "at119": {
+        "text": "Satisfactory",
+        "description": "May indicate satisfactory joint function.",
+        "adl14_code": "at0119"
+    },
+    "id121": {
+        "text": "7 Kneeling",
+        "description": "Patient-reported extent to which they were able to kneel and get up again during past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nCould you kneel down and get up again afterwards?",
+        "adl14_code": "at0120"
+    },
+    "at121": {
+        "text": "No impossible",
+        "description": "The patient finds it impossible to kneel and get up again, because of knee pain during past 4 weeks.",
+        "adl14_code": "at0121"
+    },
+    "at122": {
+        "text": "With extreme difficulty",
+        "description": "The patient was able to kneel and get up again with extreme difficulty, because of knee pain during past 4 weeks.",
+        "adl14_code": "at0122"
+    },
+    "at123": {
+        "text": "With moderate difficulty",
+        "description": "The patient was able to kneel and get up again with moderate difficulty, because of knee pain during past 4 weeks.",
+        "adl14_code": "at0123"
+    },
+    "at124": {
+        "text": "With little difficulty",
+        "description": "The patient was able to kneel and get up again with little difficulty, because of knee pain during past 4 weeks.",
+        "adl14_code": "at0124"
+    },
+    "at125": {
+        "text": "Yes, easily",
+        "description": "The patient was able to kneel and get up again easily, because of knee pain during past 4 weeks.",
+        "adl14_code": "at0125"
+    },
+    "id127": {
+        "text": "12 Stairs",
+        "description": "Patient-reported extent to which they could walk down one flight of stairs during the past 4 weeks.",
+        "comment": "Questionnaire wording:\r\nCould you walk down one flight of stairs?",
+        "adl14_code": "at0126"
+    },
+    "at127": {
+        "text": "No, impossible",
+        "description": "The patient found it impossible to walk down stairs due to knee pain during past 4 weeks.",
+        "adl14_code": "at0127"
+    },
+    "at128": {
+        "text": "With extreme difficulty",
+        "description": "The patient found it extremely difficult to walk down stairs due to knee pain during past 4 weeks.",
+        "adl14_code": "at0128"
+    },
+    "at129": {
+        "text": "With moderate difficulty",
+        "description": "The patient found it moderately difficult to walk down stairs due to knee pain during past 4 weeks.",
+        "adl14_code": "at0129"
+    },
+    "at130": {
+        "text": "With little difficulty",
+        "description": "The patient found it a little difficult to walk down stairs due to knee pain during past 4 weeks.",
+        "adl14_code": "at0130"
+    },
+    "at131": {
+        "text": "Yes, easily",
+        "description": "The patient found it they could easily walk down stairs due to knee pain during past 4 weeks.",
+        "adl14_code": "at0131"
+    },
+    "ac9000": {
+        "text": "Grading (synthesised)",
+        "description": "* (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

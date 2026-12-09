@@ -1,0 +1,18 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Beschreibung der in einer Sequenz beobachteten \"Deletion-insertion variant\" menschlicher DNA.",
+    "use": "Verwenden Sie diesen Archetyp, um die Details einer Deletions-Insertions-Variante menschlicher DNA darzustellen, die in einer genomischen Sequenz beobachtet wurde.\r\n\r\nDieser Archetyp wurde speziell für die Verwendung im SLOT \"Structured variant\" innerhalb des Archetyps CLUSTER.genomic_variant_result entwickelt, kann jedoch auch in anderen ENTRY- oder CLUSTER-Archetypen verwendet werden, sofern dies klinisch angemessen ist.\r\n\r\nIn den Beispielen in diesem Archetyp sollen Nukleotide in Kleinbuchstaben nur die veränderten Positionen der DNA-Sequenz hervorheben.\r\n\r\nAlle Definitionen und Beispiele in diesem Archetyp folgen den HGVS-Standard.",
+    "misuse": "Nicht zur Darstellung von Informationen über Varianten nicht-menschlicher DNA oder jeglicher Art von RNA oder Protein verwenden.\r\n\r\nNicht zur Darstellung von Informationen über eine Variante verwenden, bei der ein Nukleotid durch ein anderes Nukleotid ersetzt wird. Dies ist eine Substitution und für diesen Zweck sollte der Archetyp CLUSTER.genomic_substitution_variant verwendet werden.\r\n\r\nNicht zur Darstellung von Informationen über zwei durch ein oder mehrere Nukleotide getrennte Varianten zu verwenden, es sei denn, die beiden Varianten sind durch ein Nukleotid getrennt und betreffen nur eine Aminosäure.",
+    "keywords": [
+        "Indel",
+        "Variation",
+        "genetisch",
+        "genomisch",
+        "Variante",
+        "Delins",
+        "DNA",
+        "Chromosom",
+        "Mutation",
+        "Nukleotid"
+    ]
+}

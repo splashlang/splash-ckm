@@ -1,0 +1,25 @@
+	EVALUATION[id1.1] matches {
+		/data[id2]/items[id3]/value matches {
+			DV_TEXT[id9003] matches {}.default matches {
+				value matches {"Control HBA1C"}
+			}
+		}
+		/data[id2]/items matches {
+			ELEMENT[id4] occurrences matches {0} 
+			ELEMENT[id5] occurrences matches {0} 
+			ELEMENT[id14] occurrences matches {0} 
+		}
+		/data[id2]/items[id6]/items[id8]/value matches {
+			DV_INTERVAL<DV_COUNT>[id9013] occurrences matches {0} 
+			DV_INTERVAL<DV_QUANTITY>[id9016] occurrences matches {0} 
+			DV_DURATION[id9019] occurrences matches {0} 
+			DV_QUANTITY[id9020] occurrences matches {0} 
+			DV_COUNT[id9021] occurrences matches {0} 
+			DV_TEXT[id9023] occurrences matches {0} 
+		}
+		/data[id2]/items[id6]/items matches {
+			ELEMENT[id9] occurrences matches {0} 
+			ELEMENT[id10] occurrences matches {0} 
+		}
+	}
+

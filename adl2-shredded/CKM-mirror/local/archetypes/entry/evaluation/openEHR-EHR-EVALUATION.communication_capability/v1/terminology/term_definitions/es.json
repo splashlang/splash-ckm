@@ -1,0 +1,76 @@
+{
+    "id1": {
+        "text": "Competencia comunicativa",
+        "description": "La capacidad de un individuo para comunicarse.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Descripción",
+        "description": "Descripción narrativa de la capacidad general de una persona para comunicarse, incluidas las deficiencias y la necesidad de apoyo a la comunicación.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Idioma",
+        "description": "Idioma y método de comunicación de un individuo.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Detalles adicionales",
+        "description": "Detalles estructurados adicionales sobre la competencia comunicativa general del individuo.",
+        "adl14_code": "at0005"
+    },
+    "id10": {
+        "text": "Observaciones generales",
+        "description": "Descripción general adicional sobre la competencia comunicativa de un individuo no recogida en otros campos.",
+        "adl14_code": "at0009"
+    },
+    "id13": {
+        "text": "Extensión",
+        "description": "Información adicional necesaria para captar el contenido local o para alinearse con otros modelos/formalismos de referencia.",
+        "comment": "*For example: local information requirements; or additional metadata to align with FHIR. (en)",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Última actualización",
+        "description": "Fecha de la última actualización de la competencia comunicativa.",
+        "adl14_code": "at0013"
+    },
+    "id16": {
+        "text": "Por idioma",
+        "description": "Detalles sobre las competencias de un individuo para un idioma concreto.",
+        "comment": "La restricción del nombre en tiempo de ejecución se puede utilizar para especificar si el idioma es el preferido para la comunicación del individuo, o una alternativa.",
+        "adl14_code": "at0015"
+    },
+    "id19": {
+        "text": "Detalles de la competencia",
+        "description": "Detalles estructurados adicionales sobre la competencia comunicativa para el idioma específico.",
+        "comment": "Por ejemplo: detalles sobre la competencia.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Idioma preferido",
+        "description": "Idioma y/o método de comunicación preferidos por una persona.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Idioma alternativo",
+        "description": "Otro idioma, y/o método de comunicación que podría utilizarse para un individuo.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Comentarios",
+        "description": "Información adicional sobre la competencia lingüística específica no recogida en otros campos.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Apoyo a la comunicación",
+        "description": "Identificación de una ayuda para mejora de la comunicación.",
+        "comment": "Por ejemplo: un audífono o un dispositivo de lectura táctil. Siempre que sea posible, es preferible codificar \"Apoyo a la comunicación\" con una terminología. Los detalles sobre el apoyo a la comunicación real deben registrarse preferiblemente utilizando el arquetipo EVALUATION.device_summary.",
+        "adl14_code": "at0022"
+    },
+    "ac9000": {
+        "text": "Por idioma (synthesised)",
+        "description": "Detalles sobre las competencias de un individuo para un idioma concreto. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

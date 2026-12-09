@@ -1,0 +1,89 @@
+{
+    "id1": {
+        "text": "Occupation record",
+        "description": "A single job or role carried out by an individual during a specified period of time.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Paid employment status",
+        "description": "The status of a worker in terms of being paid or unpaid.",
+        "comment": "For example: unpaid; paid; self-employed; or volunteer. Coding with a terminology is desirable, where possible.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Industry category",
+        "description": "The type of industry in which the individual works.",
+        "comment": "For example: Mining, manufacturing, construction. Coding with a terminology is desirable, where possible.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Organisation details",
+        "description": "Details about the employer or institution.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Job title/role",
+        "description": "The main job title or the role of the individual.",
+        "comment": "For example: Chief Executive Officer; Carer; or Student. Each of these job titles or roles may be comprised of multiple duties.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Job category",
+        "description": "The type of job undertaken by the individual.",
+        "comment": "Coding with a terminology is desirable, where possible, such as ISCO-08.\r\nFor example: Sales manager or software engineer.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Date commenced",
+        "description": "The date when an individual commenced the job or role.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Date ceased",
+        "description": "The date when an individual ceased working in a job or role.",
+        "adl14_code": "at0008"
+    },
+    "id14": {
+        "text": "Full time equivalent",
+        "description": "The time spent in this job or role relative to full-time.",
+        "comment": "Full time equivalent may also be known as 'FTE'. For example: 0.5; 50 %; or \"part time\".",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Comment",
+        "description": "Additional narrative about the occupation record not captured in other fields.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Description",
+        "description": "Narrative description about the job or role carried out by the individual.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Additional details",
+        "description": "Further detail about an occupation record.",
+        "comment": "For example: workplace location and conditions; or combat zone experience.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Time allocated",
+        "description": "The amount of time an individual is allocated to carry out the job or role per specified period of this occupation record.",
+        "comment": "For example: '3 days per week', '10 days per month' or '2 hours per day'.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Full-time",
+        "description": "The individual carries out this occupation for equal to or more than the amount of time that is officially regarded as 'full-time' for the occupation.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Part-time",
+        "description": "The individual carries out this occupation for less than the amount of time that is officially regarded as 'full-time' for the occupation.",
+        "adl14_code": "at0021"
+    },
+    "ac9000": {
+        "text": "Full time equivalent (synthesised)",
+        "description": "The time spent in this job or role relative to full-time. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

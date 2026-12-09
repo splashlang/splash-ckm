@@ -1,0 +1,15 @@
+	OBSERVATION[id1.1] matches {
+		/data[id2]/events[id3]/data[id4]/items matches {
+			ELEMENT[id35] occurrences matches {0} 
+		}
+		/data[id2]/events[id3]/data[id4]/items[id23]/items[id5]/value matches {
+			DV_CODED_TEXT[id9007.1] matches {
+				defining_code matches {[ac0.9023]}
+			}
+		}
+		/data[id2]/events[id3]/data[id4]/items[id23]/items matches {
+			ELEMENT[id6.1] 
+			ELEMENT[id36] occurrences matches {0} 
+		}
+	}
+

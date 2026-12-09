@@ -1,0 +1,318 @@
+{
+    "id1": {
+        "text": "Zusammenfassung des Alkoholkonsums",
+        "description": "Zusammenfassende oder fortdauernde Informationen über den typischen Alkoholkonsum einer Person.",
+        "adl14_code": "at0000"
+    },
+    "at3": {
+        "text": "Derzeitiger Trinker",
+        "description": "Die Person ist aktuell Alkoholkonsument.",
+        "adl14_code": "at0003"
+    },
+    "at5": {
+        "text": "Ehemaliger Trinker",
+        "description": "Die Person hat früher Alkohol konsumiert, ist aber aktuell kein Alkoholkonsument.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Lebenslanger Nicht-Konsument",
+        "description": "Die Person hat niemals Alkohol konsumiert.",
+        "adl14_code": "at0006"
+    },
+    "id14": {
+        "text": "Startdatum der Episode",
+        "description": "Datum, an dem die Episode begann.",
+        "comment": "Kann ein Teildatum sein, z.B. ein Jahr.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Datum des Aufhörens",
+        "description": "*Date when the individual last consumed alcohol. (en)",
+        "comment": "Kann ein Teildatum sein, z.B. nur ein Jahr. Die Definitionen für ein 'Allgemeiner Zeitpunkt des Aufhörens' sind sehr unterschiedlich und können über das Datenelement 'Definition des Aufhörens' im Protokollbereich dieses Archetyps definiert werden. Dieses Datum ist identisch mit dem Enddatum der Episode für die letzte Episode. Dieses Datum könnte von der Entscheidungsunterstützung genutzt werden, um festzustellen, ob die Person, zum Beispiel in den ersten 12 Monaten nach dem Aufhören, einem Rückfallrisiko ausgesetzt ist.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Beginn des regelmäßigen Alkoholkonsums",
+        "description": "Das Datum oder Teildatum, an dem die Person zum ersten Mal mit einem häufigen oder regelmäßigen, aber in der Regel nicht täglichen Alkoholkonsum begann.",
+        "comment": "Dieses Datenelement zeichnet auf, wenn ein regelmäßiges Trinkverhalten einsetzte, und nicht der erste Alkoholkonsum überhaupt. Der erste Konsum könnte in einem sehr jungen Alter sein und dann kein Konsum bis zum mittleren Teenageralter. In diesem Fall ist das Muster in den mittleren Teenagerjahren klinisch signifikant. Um zwischen Trinkmustern zu unterscheiden, die in anderen Elementen dieses Archetyps aufgezeichnet werden müssen, z.B. im Abschnitt \"Pro Episode\".\r\n\r\n",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Allgemeiner Zeitpunkt des Aufhörens",
+        "description": "Das Datum, an dem die Person zuletzt den Konsum von Alkohol jeglicher Art eingestellt hat.",
+        "comment": "Ein Teildatum kann z.B. nur ein Jahr sein. Dieses Datum könnte als Entscheidungshilfe verwendet werden, um festzustellen, ob die Person rückfallgefährdet ist, z.B. in den ersten 12 Monaten nach dem Aufhören.",
+        "adl14_code": "at0016"
+    },
+    "id20": {
+        "text": "Allgemeiner Kommentar",
+        "description": "Zusätzliche Informationen über den Konsum des angegebenen alkoholischen Getränks, die nicht in anderen Feldern erfasst wurde.",
+        "adl14_code": "at0019"
+    },
+    "id23": {
+        "text": "Zuletzt geändert",
+        "description": "Das Datum der letzten Aktualisierung dieser Zusammenfassung des Alkoholkonsums.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Typische Verwendung (Alkoholeinheiten)",
+        "description": "*Estimate of number of alcohol units consumed. (en)",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Anzahl der Aufhörversuche",
+        "description": "Gesamtanzahl der Versuche der Person, den Konsum des genannten Typs des alkoholischen Getränks innerhalb dieser Episode zu stoppen.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Details zur Episode",
+        "description": "Zusätzliche strukturierte Informationen über die angegebene Episode des Alkoholkonsums.",
+        "adl14_code": "at0026"
+    },
+    "id30": {
+        "text": "Pro Typ",
+        "description": "Details über den Konsum einer bestimmten Art von alkoholischen Getränken.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Muster des Alkoholkonsums",
+        "description": "Das typische Muster des Alkoholkonsums.\r\n",
+        "comment": "Das typische Muster des Alkoholkonsums kann durch die Codierung mit einer Terminologie oder einem lokalen Valueset in einem Template präzisiert werden.",
+        "adl14_code": "at0030"
+    },
+    "id44": {
+        "text": "Allgemeine Beschreibung",
+        "description": "Zusammenfassung des gesamten Alkoholkonsumverhaltens und der Vorgeschichte der Person.",
+        "comment": "Verwenden Sie dieses Datenelement, um eine Beschreibung der Alkoholtrinkgewohnheiten für diese Person aufzuzeichnen oder um unstrukturierte Informationen über den Alkoholkonsum aus bestehenden oder älteren klinischen Systemen in ein archetypisches Format zu integrieren.",
+        "adl14_code": "at0043"
+    },
+    "id53": {
+        "text": "Status",
+        "description": "Information zum aktuellen Alkoholkonsumverhalten.",
+        "adl14_code": "at0052"
+    },
+    "id54": {
+        "text": "Beschreibung",
+        "description": "Zusammenfassung des Alkoholkonsumverhaltens für die angegebene Art von Getränk.",
+        "adl14_code": "at0053"
+    },
+    "at61": {
+        "text": "*Drinker (en)",
+        "description": "Die Person konsumierte Alkohol in dieser Episode.",
+        "adl14_code": "at0061"
+    },
+    "id65": {
+        "text": "Pro Episode",
+        "description": "Angaben zu einem abgegrenzten Zeitraum des Konsums mit einem konsistenten Konsumverhalten.",
+        "adl14_code": "at0064"
+    },
+    "id70": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Informationen über den Konsum des angegebenen alkoholischen Getränks, die nicht in anderen Feldern erfasst wurde.",
+        "adl14_code": "at0069"
+    },
+    "id72": {
+        "text": "Definition Datum des Aufhörens",
+        "description": "Die verwendete Definition für die in diesem Archetyp verwendeten Datenelemente 'Datum des Aufhörens'.",
+        "adl14_code": "at0071"
+    },
+    "id74": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen oder CIMI-Modelle.",
+        "adl14_code": "at0073"
+    },
+    "id76": {
+        "text": "Definition Derzeitiger Trinker",
+        "description": "Die verwendete Definition des Werts \"Derzeitiger Trinker\" bei allen \"Status\" Datenelementen, die in diesem Archetyp verwendet werden.",
+        "adl14_code": "at0075"
+    },
+    "id77": {
+        "text": "Definition Ehemaliger Trinker",
+        "description": "Die verwendete Definition des Werts \"Ehemaliger Trinker\" bei allen \"Status\" Datenelementen, die in diesem Archetyp verwendet werden.",
+        "adl14_code": "at0076"
+    },
+    "id78": {
+        "text": "Details zum Typ",
+        "description": "Zusätzliche strukturierte Details über den Konsum des spezifischen Alkohols.",
+        "adl14_code": "at0077"
+    },
+    "id80": {
+        "text": "Definition Lebenslager Nicht-Konsument",
+        "description": "Die verwendete Definition des Werts \"Lebenlanger Nicht-Konsument\" bei allen \"Status\" Datenelementen, die in diesem Archetyp verwendet werden.",
+        "adl14_code": "at0079"
+    },
+    "id81": {
+        "text": "Beginn des täglichen Alkoholkonsums",
+        "description": "Das Datum oder Teildatum, an dem die Person zum ersten Mal mit dem täglichen Alkoholkonsum begonnen hat.",
+        "comment": "Kann ein Teildatum sein, z.B. ein Jahr.",
+        "adl14_code": "at0080"
+    },
+    "id82": {
+        "text": "Bezeichnung der Episode",
+        "description": "Identifizierung einer Episode des Alkoholkonsums - entweder als Zahl in einer Sequenz und/oder als benanntes Ereignis.",
+        "comment": "*For example: '2' as the second episode within a sequence of episodes; 'Life-long'; or 'Pregnancy with twins' if describing the alcohol consumption during a health event such as during a specific pregnancy. (en)",
+        "adl14_code": "at0081"
+    },
+    "id83": {
+        "text": "Enddatum der Episode",
+        "description": "Datum, an dem die Episode endete.",
+        "comment": "Kann ein Teildatum sein, z.B. ein Jahr. Das Datenelement bleibt leer wenn die Episode nicht beendet ist und aktuell noch läuft.",
+        "adl14_code": "at0082"
+    },
+    "at83": {
+        "text": "Täglich",
+        "description": "Das angegebene alkoholische Getränk wird mindestens einmal täglich konsumiert.",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Nicht-täglich",
+        "description": "Das alkoholische Getränk wird nicht jeden Tag konsumiert.",
+        "adl14_code": "at0084"
+    },
+    "id86": {
+        "text": "Definition Aufhörversuch",
+        "description": "Die verwendete Definition für einen Aufhörversuch, um den Wert für das in diesem Archetyp verwendete Datenelement 'Anzahl der Aufhörversuche' zu bestimmen.",
+        "comment": "Zum Beispiel: \"Konsumierte keinen Alkohol für einen Tag oder länger, mit der Absicht aufzuhören\".",
+        "adl14_code": "at0085"
+    },
+    "id87": {
+        "text": "Allgemeine Details",
+        "description": "Zusätzliche strukturierte Details über das gesamte Alkoholkonsumverhalten.",
+        "adl14_code": "at0086"
+    },
+    "id88": {
+        "text": "Kommentar zur Episode",
+        "description": "Zusätzliche Kommentare über den Alkoholkonsum während der angegebenen Episode, die nicht in anderen Feldern erfasst wurde.",
+        "comment": "Zum Beispiel: Alkohol, der als Katermittel konsumiert wird, z.B. \"Konterbier\".",
+        "adl14_code": "at0087"
+    },
+    "id90": {
+        "text": "Allgemeiner Status",
+        "description": "Information zum aktuellen Alkoholkonsumverhalten für alle Arten von Alkohol.",
+        "adl14_code": "at0089"
+    },
+    "at91": {
+        "text": "Nicht-Konsument",
+        "description": "Die Person hat keinen Alkohol in dieser Episode konsumiert.",
+        "adl14_code": "at0091"
+    },
+    "id98": {
+        "text": "Frequenz des Alkoholkonsums",
+        "description": "Die typische Häufigkeit von starkem Trinken über einen kurzen Zeitraum mit der Absicht, betrunken zu werden.",
+        "adl14_code": "at0097"
+    },
+    "id105": {
+        "text": "Definition Alkoholeinheit (Masse)",
+        "description": "Menge des Alkohols, die eine Alkoholeinheit definiert, wie sie im Element \"Typische Verwendung (Alkoholeinheiten)\" in diesem Archetyp verwendet wird.",
+        "adl14_code": "at0104"
+    },
+    "id109": {
+        "text": "Typ",
+        "description": "Der Name des spezifischen Typs oder Gruppe von Alkohol",
+        "comment": "Die Verwendung der Option \"CodedText\" ist nach Möglichkeit vorzuziehen. Alternativ ist es möglich, mit einem lokalen Valueset oder einer Terminologie bestimmte Arten von alkoholischen Getränken zu erfassen. Zum Beispiel: Rot- oder Weißwein; Brandy oder Whisky; normales oder alkoholreduziertes Bier; oder denaturierter Alkohol (methylierter Alkohol) als eine bestimmte Form von rektifiziertem Alkohol.\r\n\r\n",
+        "adl14_code": "at0108"
+    },
+    "id111": {
+        "text": "Alkoholfreie Tage",
+        "description": "Die Anzahl der Tage, an denen kein Alkohol in der spezifizierten Episode konsumiert wurde.",
+        "adl14_code": "at0110"
+    },
+    "id112": {
+        "text": "Typische Verwendung (Alkoholeinheiten)",
+        "description": "*Estimate of number of standard drinks of the specified type of alcohol consumed. (en)",
+        "comment": "Die Definition von Alkoholeinheiten kann im Protokoll aufgezeichnet werden.",
+        "adl14_code": "at0111"
+    },
+    "id113": {
+        "text": "Beschreibung der Episode",
+        "description": "Beschreibung des Gesamtmusters des Alkoholkonsums der Person während der angegebenen Episode.",
+        "comment": "Zum Beispiel: Details über Alkoholexzesse.",
+        "adl14_code": "at0112"
+    },
+    "id114": {
+        "text": "Beschreibung des Alkoholexzesses",
+        "description": "Beschreibung des typischen Musters eines Alkoholexzesses einer Person.",
+        "adl14_code": "at0113"
+    },
+    "id115": {
+        "text": "Datum des ersten Alkoholrausches",
+        "description": "Das Datum oder Teildatum, als die Person das erste Mal einen Alkoholrausch erlebte.",
+        "comment": "Dieser Datenpunkt dient nicht dazu, eine unbeabsichtigte Vergiftung aufzuzeichnen, sondern zu bestimmen, wann ein Verhaltensmuster des schädlichen Konsums begonnen haben könnte.",
+        "adl14_code": "at0114"
+    },
+    "at115": {
+        "text": "Bier",
+        "description": "Fermentiertes Getränk aus Getreidemaische.",
+        "adl14_code": "at0115"
+    },
+    "at116": {
+        "text": "Wein",
+        "description": "Fermentiertes Getränk aus Trauben und manchmal auch anderen Früchten.",
+        "adl14_code": "at0116"
+    },
+    "at117": {
+        "text": "Cider",
+        "description": "Fermentiertes Getränk aus einer beliebigen Art Fruchtsaft.",
+        "adl14_code": "at0117"
+    },
+    "at118": {
+        "text": "Met",
+        "description": "Fermentiertes Getränk aus Honig, manchmal mit verschiedenen Fruchtgewürzen, Getreide oder Hopfen.",
+        "adl14_code": "at0118"
+    },
+    "at119": {
+        "text": "Agavenwein",
+        "description": "Fermentiertes Getränk aus Honigwasser von Kakteen.",
+        "adl14_code": "at0119"
+    },
+    "at120": {
+        "text": "Spirituosen",
+        "description": "Fermentiertes Getränk, hergestellt durch ein Destillationsverfahren. Hat in der Regel einen Alkoholgehalt von >20%. Umfasst Liköre, Cocktails und rektifizierte Spirituosen.",
+        "adl14_code": "at0120"
+    },
+    "at121": {
+        "text": "Likörwein",
+        "description": "Wein mit hinzugefügten Spirituosen.",
+        "adl14_code": "at0121"
+    },
+    "id123": {
+        "text": "*Typical consumption (mass) (en)",
+        "description": "*Estimate of number of pure grams alcohol consumed. (en)",
+        "adl14_code": "at0122"
+    },
+    "id128": {
+        "text": "*Typical consumption (mass) (en)",
+        "description": "*Estimate of number of grams of pure alcohol the specified type of alcoholic beverage consumed. (en)",
+        "adl14_code": "at0127"
+    },
+    "ac9000": {
+        "text": "Allgemeiner Status (synthesised)",
+        "description": "Information zum aktuellen Alkoholkonsumverhalten für alle Arten von Alkohol. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Status (synthesised)",
+        "description": "Information zum aktuellen Alkoholkonsumverhalten. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Muster des Alkoholkonsums (synthesised)",
+        "description": "Das typische Muster des Alkoholkonsums.\r\n (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "at9003": {
+        "text": "* Frequency (en)",
+        "description": "* Frequency (en)",
+        "adl14_code": "at9003"
+    },
+    "ac9004": {
+        "text": "Typ (synthesised)",
+        "description": "Der Name des spezifischen Typs oder Gruppe von Alkohol (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "at9005": {
+        "text": "* Mass (en)",
+        "description": "* Mass (en)",
+        "adl14_code": "at9005"
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "id1": {
+        "text": "Social summary",
+        "description": "Summary information about social circumstances or experiences that may have a potential impact on an individual's health.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Summary",
+        "description": "Narrative description about social circumstances or experiences that may have a potential impact on an individual's health.",
+        "comment": "May be used to record a narrative summary of the complete social circumstances or experiences or key aspects of the social summary, which will be supported by additional structured data, or to import textual data from existing/legacy clinical systems. Details of specific structured findings can be included using CLUSTER archetypes in the 'Details' slot.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Details",
+        "description": "Structured detail about the social circumstances and experiences.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Last updated",
+        "description": "The date this social summary was last updated.",
+        "adl14_code": "at0006"
+    }
+}

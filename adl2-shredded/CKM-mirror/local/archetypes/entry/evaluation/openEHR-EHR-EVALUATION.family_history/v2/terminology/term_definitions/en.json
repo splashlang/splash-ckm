@@ -1,0 +1,234 @@
+{
+    "id1": {
+        "text": "Family history summary",
+        "description": "Summary information about the significant health-related problems found in genetic and non-genetic family members.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Summary",
+        "description": "Narrative overview about problems, diagnoses, psychosocial, environmental and genetic markers that have been identified in family members.",
+        "comment": "This field can be used to record a summary or the conclusion of all the findings, for unstructured family history information recorded in clinical records, or to import textual data from existing/legacy clinical systems.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Per family member",
+        "description": "Details about a specific family member.",
+        "comment": "The data elements in this cluster will relate to the individual identified either by name or by alias. Repeat the use of the cluster for other family members.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Family member name",
+        "description": "Name of family member.",
+        "comment": "For example: 'Aunt Susan' or 'Susan Smith'. However, for privacy reasons this may not be appropriate for recording, sharing or public display and in this situation the 'Alias' should be used.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Date of birth",
+        "description": "Full or partial date of birth of the family member.",
+        "adl14_code": "at0005"
+    },
+    "id9": {
+        "text": "Clinical history",
+        "description": "Detail about problems or diagnoses for the family member.",
+        "comment": "If more detail is required, suggest using EVALUATION.problem_diagnosis or the ACTION.procedure archetype and specifying the 'Subject of Care' as the family member, rather than the subject of the health record.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Problem/diagnosis name",
+        "description": "Identification of the significant problem or diagnosis in the identified family member.",
+        "comment": "Coding of the family member's problem or diagnosis with a terminology is preferred, where possible. May link from this data element to a detailed record of a Problem/Diagnosis using the EVALUATION.problem_diagnosis archetype with the Subject of Care set to the family member, not to the patient.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Age at onset",
+        "description": "Estimated or actual age of the family member when the problem/diagnosis was clinically recognised.",
+        "comment": "For health problems with multiple occurrences, this describes the first known occurrence.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Age at death",
+        "description": "Exact or estimated age of the family member at death.",
+        "comment": "Age of death can be useful if the problem/diagnosis which caused their death is being considered as a risk factor for the subject of the health record. For example: death of mother from breast cancer at young age significally increases the risk of breast cancer in a daughter.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Clinical description",
+        "description": "Narrative description or comments about clinical aspects of the family member's problem/diagnosis.",
+        "adl14_code": "at0012"
+    },
+    "id15": {
+        "text": "Cause of death?",
+        "description": "Relationship of the problem/diagnosis to the death of this family member.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Relationship",
+        "description": "The relationship of the family member to the subject of care.",
+        "comment": "For example: mother, step-father, maternal grandmother, or paternal uncle. Coding of the relationship with a terminology is preferred, where possible and including specification of maternal and paternal as required.",
+        "adl14_code": "at0016"
+    },
+    "id21": {
+        "text": "Alias",
+        "description": "An alternative name or label to uniquely identify a family member, without using a personal name which might publicly identify the individual.",
+        "comment": "To be used to assist in distinguishing one individual from multiple family members with identical relationships. For example, the label to distinguish one specific sister from three known sisters might be 'eldest sister' 'sister with the red hair' or 'sister #1'.",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Biomarker description",
+        "description": "Description of risk-related biological markers identified in this family member.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Deceased?",
+        "description": "Is the family member deceased?",
+        "comment": "Record as 'True' if family member is deceased.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Biomarkers",
+        "description": "Detailed information about measurable indicators of a biological state or condition of the family member.",
+        "comment": "For example: detailed information on BRCA mutations in family members. \r\nNote: More data elements will be needed in future to record detailed genetic marker information.",
+        "adl14_code": "at0024"
+    },
+    "id27": {
+        "text": "Last Updated",
+        "description": "The date this family history summary was last updated.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Biomarker details",
+        "description": "Structured details about biological markers.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Per problem",
+        "description": "Details about the presence of a specific problem or diagnosis in family members.",
+        "comment": "If the problem has a genetic predisposition within families, then only genetic relatives should be considered as part of this data. If the problem has psychosocial or environmental effects then non-genetic family members may also be included.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Problem/diagnosis name",
+        "description": "Identification of the significant problem or diagnosis in the family overall.",
+        "comment": "This is the problem for which aggregated data involving all family members will be collected. Coding of the index problem with a terminology is preferred, where possible.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Description",
+        "description": "Narrative description about occurrence of the problem or diagnosis in family members.",
+        "adl14_code": "at0030"
+    },
+    "id46": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Comment",
+        "description": "Additional narrative about the family member not captured in other fields.",
+        "adl14_code": "at0046"
+    },
+    "id49": {
+        "text": "Family member details",
+        "description": "Structured detail about the identified family member.",
+        "comment": "May include structured detail that identifies the family member more specifically or other details relevant to the family history of the family member.",
+        "adl14_code": "at0048"
+    },
+    "id54": {
+        "text": "Multimedia",
+        "description": "Multimedia representation of the family history.",
+        "comment": "For example: a pedigree chart.",
+        "adl14_code": "at0053"
+    },
+    "id59": {
+        "text": "Date of death",
+        "description": "Full or partial date of death of the family member.",
+        "comment": "Date of death may be useful in some situations in which the month of death may trigger decision support or identify groupings of disease. For example: environmental allergens triggering respiratory exaccerbations; or events such as Christmas.",
+        "adl14_code": "at0058"
+    },
+    "id60": {
+        "text": "Problem details",
+        "description": "Structured details about the identified problem or diagnosis.",
+        "comment": "For example: prevalence of the problem/diagnosis in the family.",
+        "adl14_code": "at0059"
+    },
+    "id61": {
+        "text": "Biological sex",
+        "description": "The family member's biological sex.",
+        "comment": "Coding of the sex with a terminology is preferred, where possible.",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Direct cause or closely related",
+        "description": "The problem or diagnosis was a direct cause or closely related to the direct cause of death.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Unrelated",
+        "description": "The problem or diagnosis was unrelated to the cause of death.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Indeterminate",
+        "description": "It is impossible to determine whether the problem or diagnosis was closely related to the direct cause of death.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "Relationship degree",
+        "description": "The degree of relationship between the subject of care and the family member.",
+        "comment": "If the 'Relationship' data element uses pre-coordinated terms that include the degree of relationship, then this data element is redundant.",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "First degree relative",
+        "description": "50% genetic share with the subject - for example, parent, sibling or child.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Second degree relative",
+        "description": "25% genetic share with the subject - for example, grandparent, aunt, uncle, niece, nephew, grandchildren and half siblings.",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "Third degree relative",
+        "description": "12.5% genetic share with the subject - for example, great grandparent, great aunt, great uncle, first cousin, children of nieces and nephews, and great grandchildren.",
+        "adl14_code": "at0067"
+    },
+    "id69": {
+        "text": "Family line",
+        "description": "Identification of the maternal or paternal family line in the relationship.",
+        "comment": "If the 'Relationship' data element uses pre-coordinated terms that include the family line, then this data element is redundant.",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Maternal line",
+        "description": "Related through the subject's mother.",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "Paternal line",
+        "description": "Related through the subject's father.",
+        "adl14_code": "at0070"
+    },
+    "id72": {
+        "text": "Impact",
+        "description": "Overall assessment of the impact on the subject of the health record, of a health problem present in family members. ",
+        "comment": "The same problem or diagnosis in family members, even with the same severity, can have a different impact in each subject of the health record. This relevance factor implies adjusting the overall impact of that health problem according to the characteristics of the subject of the health record.",
+        "adl14_code": "at0071"
+    },
+    "ac9000": {
+        "text": "Relationship degree (synthesised)",
+        "description": "The degree of relationship between the subject of care and the family member. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Family line (synthesised)",
+        "description": "Identification of the maternal or paternal family line in the relationship. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Cause of death? (synthesised)",
+        "description": "Relationship of the problem/diagnosis to the death of this family member. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

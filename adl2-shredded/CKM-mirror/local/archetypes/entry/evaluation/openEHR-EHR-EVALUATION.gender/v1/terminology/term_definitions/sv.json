@@ -1,0 +1,71 @@
+{
+    "id1": {
+        "text": "Kön",
+        "description": "Information om en individs kön.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Könsidentitet",
+        "description": "Individens uppfattning om sitt eget kön.",
+        "comment": "Till exempel \"man\"; \"kvinna\"; eller \"icke-binär\". Om möjligt, benämn med en terminologi.",
+        "adl14_code": "at0001"
+    },
+    "id5": {
+        "text": "Senast uppdaterad",
+        "description": "Datum då könet senast uppdaterades",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Tilläggsinformation",
+        "description": "Plats för att infoga tilläggsinformation som krävs för lokala anpassningar eller anpassning till andra referensmodeller eller formella krav.",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR equivalents. (en)",
+        "adl14_code": "at0005"
+    },
+    "id15": {
+        "text": "Kommentar",
+        "description": "Kommentarer avseende individens kön som inte beskrivs i övriga fält.",
+        "adl14_code": "at0014"
+    },
+    "id20": {
+        "text": "Kön tilldelat vid födsel",
+        "description": "Det kön som individen vid födseln blev tilldelad, baserat på anatomiska egenskaper.",
+        "comment": "Till exempel \"Man\", \"Kvinna\", \"Intersex\". Om möjligt, benämn med terminologi. Använd dataelementet \"Kommentar\" eller SLOT \"Ytterligare information\" om specifika detaljer om individens kön behöver registreras.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Föredraget pronomen",
+        "description": "Det pronomen som individen väljer att identifiera sig med och föredrar att andra använder när de pratar med eller om personen i fråga.",
+        "comment": "*For example: 'she/her'; 'he/him'; 'they/their'; or 'ze/zir'. (en)",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Administrativt kön",
+        "description": "Kön på en individ som används för administrativa ändamål.",
+        "comment": "Detta dataelement är vad de flesta system idag beskriver som \"Biologiskt kön\" eller \"Kön\". Till exempel \"Man\", \"Kvinna\", \"Annat\". Detta överensstämmer med HL7 FHIR \"Person.gender\". Om möjligt, benämn med terminologi.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Ytterligare information",
+        "description": "Ytterligare information om individens kön.",
+        "comment": "Ytterligare information om individens kön.",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Könsuttryck",
+        "description": "Könsuttryck hos individen som visas av i form av beteende, tal, kläder eller andra yttre egenskaper.",
+        "comment": "Till exempel \"Maskulin\", \"Feminin\", \"Androgyn\" eller \"Alternerande\". Alternativt en berättande beskrivning.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Juridiskt kön",
+        "description": "Kön på en individ som används för officiella eller juridiska ändamål.",
+        "comment": "Exempelvis identitetshandlingar så som födelsebevis eller pass.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Könskategori",
+        "description": "*Category describing the alignment of an individual's gender identity with their sex assigned at birth. (en)",
+        "comment": "*For example: cisgender; transgender. (en)",
+        "adl14_code": "at0027"
+    }
+}

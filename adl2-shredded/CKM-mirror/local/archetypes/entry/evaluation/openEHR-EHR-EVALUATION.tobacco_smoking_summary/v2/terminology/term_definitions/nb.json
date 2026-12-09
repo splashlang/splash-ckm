@@ -1,0 +1,339 @@
+{
+    "id1": {
+        "text": "Røykeanamnese",
+        "description": "Sammendrag eller detaljer om et individs tidligere og nåværende tobakksrøykevaner.",
+        "adl14_code": "at0000"
+    },
+    "at3": {
+        "text": "Røyker",
+        "description": "Individet er en nåværende tobakksrøyker.",
+        "adl14_code": "at0003"
+    },
+    "at5": {
+        "text": "Tidligere røyker",
+        "description": "Individet har tidligere røykt tobakk, men er ikke en nåværende røyker.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Aldri røykt",
+        "description": "Individet har aldri røykt tobakk.",
+        "adl14_code": "at0006"
+    },
+    "id14": {
+        "text": "Episodens startdato",
+        "description": "Dato da episoden startet.",
+        "comment": "Kan være en deldato, for eksempel kun årstall.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Sluttdato",
+        "description": "Datoen da individet sist røykte den spesifiserte tobakkstypen.",
+        "comment": "Kan være en deldato, for eksempel årstall. Definisjoner for \"Sluttdato\" varierer enormt og kan defineres ved å bruke datalementet \"Definisjon på Sluttdato\" i protokolldelen av denne arketypen. Denne datoen vil være identisk med \"Episodens sluttdato\" for den siste episoden. Denne datoen kan brukes av beslutningsstøttesystemer for å beregne om individet er i faresonen for tilbakefall, for eksempel i løpet av de først 12 månedene etter å ha sluttet.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Startet regelmessig røyking",
+        "description": "Dato eller deldato da individet for første gang begynte å røyke hyppig eller regelmessig, men ikke daglig.",
+        "comment": "Kan være en deldato, for eksempel kun årstall. For eksempel kan denne datoen representere tidspunktet da individet begynte å røyke hver fredagskveld eller på fest.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Samlet sluttdato",
+        "description": "Datoen da individet sist røykte en hvilken som helst type tobakk.",
+        "comment": "Kan være en deldato, for eksempel årstall. Denne datoen kan brukes av beslutningsstøttesystemer for å beregne om individet er i faresonen for tilbakefall, for eksempel i løpet av de først 12 månedene etter å ha sluttet.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Pakkeår",
+        "description": "Anslått kumulativ mengde tobakk røykt av den spesifiserte typen tobakk.",
+        "comment": "Vanligvis gjøres vurderingen på sigarettbruk. Den kalkuleres ved å multiplisere antall sigarettpakker røykt hver dag med antall år individet har røykt. Et pakkeår tilsvarer 365 pakker sigaretter. Detaljer om hvordan man kalkulerer pakkeår for andre typer tobakk kan finnes på http://smokingpackyears.com. Definisjonen på en pakke kan registreres i protokollen av denne arketypen, ved å bruke dataelementet \"Pakkedefinisjon\".",
+        "adl14_code": "at0017"
+    },
+    "id20": {
+        "text": "Samlet kommentar",
+        "description": "Ytterligere fritekst om tobakksrøyking som ikke er omfattet av andre felt.",
+        "comment": "For eksempel: Sluttet å røyke eller reduserte mengde ved graviditet.",
+        "adl14_code": "at0019"
+    },
+    "id23": {
+        "text": "Sist oppdatert",
+        "description": "Datoen da sammendraget av tobakksbruk sist ble oppdatert.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Typisk bruk (enheter)",
+        "description": "Anslått forbruk av spesifisert tobakkstype, antall enheter.",
+        "comment": "For eksempel: Antall sigaretter eller piper per dag eller per uke. Dette dataelementet er overflødig om verdien er registrert for \"Typisk bruk (vekt)\".",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Antall forsøk på å slutte",
+        "description": "Totalt antall ganger individet har forsøkt å slutte å røyke den spesifiserte typen tobakk innenfor denne episoden.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Episodedetaljer",
+        "description": "Ytterligere strukturerte detaljer om den spesifiserte episoden med tobakksrøyking.",
+        "adl14_code": "at0026"
+    },
+    "id30": {
+        "text": "Per type",
+        "description": "Detaljer om røyking for en spesifikk type røyketobakk.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Mønster",
+        "description": "Typisk røykemønster for den spesifiserte tobakkstypen.",
+        "comment": "Bruksmønster kan kodes med en terminologi eller med et lokalt verdisett i et templat.",
+        "adl14_code": "at0030"
+    },
+    "id44": {
+        "text": "Overordnet beskrivelse",
+        "description": "Fritekstsammendrag om individets overordnede røykemønster og historikk.",
+        "comment": "Bruk dette datalementet til å registrere en fritekstbeskrivelse av individets tobakksrøykevaner, eller for å overføre ustrukturert informasjon fra eksisterende eller tidligere kliniske systemer til arketypeformat.",
+        "adl14_code": "at0043"
+    },
+    "id53": {
+        "text": "Status",
+        "description": "Utsagn om nåværende røykeadferd for en spesifisert tobakkstype.",
+        "adl14_code": "at0052"
+    },
+    "id54": {
+        "text": "Beskrivelse",
+        "description": "Fritekstsammendrag om røykeadferden for den spesifiserte tobakkstypen.",
+        "adl14_code": "at0053"
+    },
+    "at54": {
+        "text": "Sigaretter",
+        "description": "Også kjent som ferdigsigaretter eller fabrikksigaretter. Fint skåret tobakk, rullet inn i en sylinder laget av papir eller en annen substans som ikke inneholder tobakk.",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Håndrullede sigaretter",
+        "description": "Også kjent som \"rullings\". Løs tobakk som rulles inn i sigarettpapir.",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Sigarer",
+        "description": "Tobakk som rulles i et tobakksblad eller i en substans som inneholder tobakk.",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Pipe",
+        "description": "Løs tobakk plassert i pipens hode.",
+        "adl14_code": "at0057"
+    },
+    "at59": {
+        "text": "Tidligere røykt",
+        "description": "Individet har tidligere røykt den spesifiserte typen tobakk, men er ikke en nåværende røyker.",
+        "adl14_code": "at0059"
+    },
+    "at61": {
+        "text": "Røyker",
+        "description": "Individet er en nåværende røyker av den spesifiserte typen tobakk.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Vannpipe",
+        "description": "Også kjent som \"hookah\", \"shisha\" og \"narguileh\". Tobakk som ofte er smaksatt brennes, for deretter å kjøles ned i en vannfylt beholder. Røyken inhaleres gjennom en slange og et munnstykke.",
+        "adl14_code": "at0062"
+    },
+    "id65": {
+        "text": "Per episode",
+        "description": "Detaljer om en avgrenset periode med røyking av den spesifiserte tobakkstypen.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Typisk bruk (vekt)",
+        "description": "Anslått forbruk av spesifisert tobakkstype, vekt.",
+        "comment": "Dette dataelementet vil vanligvis brukes for piper eller håndrullede sigaretter. For eksempel: Antall gram løstobakk per dag eller per uke. Dette dataelementet er overflødig om verdien er registrert for \"Typisk bruk (enheter)\".",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Cigarillos",
+        "description": "Også kjent som minisigar. Kort og smal sigar.",
+        "adl14_code": "at0066"
+    },
+    "id70": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om røyking av den spesifiserte tobakkstypen som ikke er omfattet av andre felt.",
+        "adl14_code": "at0069"
+    },
+    "id72": {
+        "text": "Definisjon på Sluttdato",
+        "description": "Den anvendte definisjonen på dataelementet \"Sluttdato\" benyttet i denne arketypen.",
+        "adl14_code": "at0071"
+    },
+    "id73": {
+        "text": "Pakkedefinisjon",
+        "description": "Definisjon for pakkestørrelse som brukes som en del av algoritmen for å kalkulere datelementene for \"Pakkeår\" benyttet i denne arketypen.",
+        "comment": "Definisjonen kan spesifiseres per tobakkstype. For eksempel, antall enheter i en pakke sigaretter kan være annerledes for sigarer; mengden løstobakk i en pakke som benyttes for håndrullede sigaretter eller piper.",
+        "adl14_code": "at0072"
+    },
+    "id74": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at0073"
+    },
+    "id75": {
+        "text": "Samlet pakkeår",
+        "description": "Anslått kumulativ mengde av alle tobakkstyper som er røykt.",
+        "comment": "Definisjonen på en pakke kan registreres i protokollen av denne arketypen, ved å bruke dataelementet \"Pakkedefinisjon\".",
+        "adl14_code": "at0074"
+    },
+    "id76": {
+        "text": "Definisjon på Røyker",
+        "description": "Den anvendte definisjonen på verdien \"Røyker\" i datalementet \"Status\" benyttet i denne arketypen.",
+        "comment": "Definisjonen kan spesifiseres per tobakkstype. Definisjon av nåværende røyker kan variere fra land til land. For eksempel refererer USAs Center for Disease Control til røyking den siste måneden, og New Zealand Ministry of Health til røyking i løpet av de siste 28 dagene.",
+        "adl14_code": "at0075"
+    },
+    "id77": {
+        "text": "Definisjon på Tidligere røyker",
+        "description": "Den anvendte definisjonen på verdien \"Tidligere røyker\" i dataelementet \"Status\" benyttet i denne arketypen.",
+        "comment": "Definisjon av verdien \"Tidligere røyker\" i dataelementet \"Status\" kan variere fra land til land. For eksempel refererer New Zealand Ministry of Health til at individet ikke har røkt i løpet av de siste 28 dagene.",
+        "adl14_code": "at0076"
+    },
+    "id78": {
+        "text": "Detaljer om tobakkstypen",
+        "description": "Ytterligere strukturerte detaljer om den spesifiserte typen tobakksrøyking.",
+        "adl14_code": "at0077"
+    },
+    "at78": {
+        "text": "Bidis",
+        "description": "Også kjent som Beedis. Tynne håndrullede sigaretter fylt med tobakk, pakket inn i et blad ofte bundet sammen med en fargerik tråd i en eller begge endene. Kan være både smaksatt og ikke smaksatt.",
+        "adl14_code": "at0078"
+    },
+    "id80": {
+        "text": "Definisjon på Aldri røykt",
+        "description": "Den anvendte definisjonen på verdien \"Aldri røykt\" i dataelementet \"Status\" benyttet i denne arketypen.",
+        "comment": "Definisjonen kan spesifiseres per tobakkstype. For eksempel kan definisjon være ikke null, men mindre enn en spesifisert mengde (som antall enheter eller vekt) røykt over et spesifisert tidsintervall.",
+        "adl14_code": "at0079"
+    },
+    "id81": {
+        "text": "Start daglig røyking",
+        "description": "Dato eller deldato individet begynte å røyke daglig.",
+        "comment": "Kan være en deldato, for eksempel kun årstall.",
+        "adl14_code": "at0080"
+    },
+    "id82": {
+        "text": "Episodenavn",
+        "description": "Identifisering av en episode med røyking, enten som et nummer i en sekvens eller som en navngitt hendelse.",
+        "comment": "For eksempel: \"2\" som den andre episoden i en serie av episoder, eller \"Gravid med tvillinger\" om en beskriver røyking under en helserelatert hendelse som for eksempel under graviditet.",
+        "adl14_code": "at0081"
+    },
+    "id83": {
+        "text": "Episodens sluttdato",
+        "description": "Datoen episoden opphørte.",
+        "comment": "Kan være en deldato, for eksempel årstall. Dette dataelementet vil være tomt om episoden er pågående.",
+        "adl14_code": "at0082"
+    },
+    "at83": {
+        "text": "Daglig",
+        "description": "Individet røyker den spesifiserte tobakkstypen minst en gang per dag.",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Ikke daglig",
+        "description": "Individet røyker ikke den spesifiserte tobakkstypen daglig.",
+        "adl14_code": "at0084"
+    },
+    "id86": {
+        "text": "Definisjon på Forsøk på å slutte",
+        "description": "Den anvendte definisjonen på dataelementet \"Antall forsøk på å slutte\" benyttet i denne arketypen.",
+        "comment": "For eksempel \"sluttet å røyke i en dag eller lenger, med den hensikt å slutte\".",
+        "adl14_code": "at0085"
+    },
+    "id87": {
+        "text": "Samlede detaljer",
+        "description": "Ytterligere strukturerte detaljer om overordnet røykeadferd.",
+        "adl14_code": "at0086"
+    },
+    "id88": {
+        "text": "Kommentar til episoden",
+        "description": "Ytterligere fritekst om tobakksrøyking innenfor den spesifiserte episoden, som ikke er omfattet av andre felt.",
+        "adl14_code": "at0087"
+    },
+    "at88": {
+        "text": "Kretek",
+        "description": "Sigaretter som inneholder en blanding av tobakk, nellik og andre tilsetningsstoffer.",
+        "adl14_code": "at0088"
+    },
+    "id90": {
+        "text": "Overordnet status",
+        "description": "Utsagn om nåværende røykeadferd for alle typer tobakk.",
+        "adl14_code": "at0089"
+    },
+    "at91": {
+        "text": "Aldri røykt",
+        "description": "Individet har aldri røykt den spesifiserte typen tobakk.",
+        "adl14_code": "at0091"
+    },
+    "id94": {
+        "text": "Antall år røkt",
+        "description": "Samlet antall år individet har røkt tobakk.",
+        "comment": "Dette dataelementet tar ikke høyde for mengden av tobakk som er røkt. Det kan brukes for å regne ut \"Røykeindeks\".",
+        "adl14_code": "at0093"
+    },
+    "id95": {
+        "text": "Røykeindeks",
+        "description": "En indikasjon på den samlede eksponeringen for tobakk.",
+        "comment": "Denne parameteren er liknende pakkeår, men baserer seg på antall sigaretter, bidis etc. røkt per dag, i stedet for pakker.",
+        "adl14_code": "at0094"
+    },
+    "id96": {
+        "text": "Type",
+        "description": "Typen røyketobakk indvidet røyker.",
+        "adl14_code": "at0095"
+    },
+    "id97": {
+        "text": "Status",
+        "description": "",
+        "adl14_code": "at0096"
+    },
+    "at97": {
+        "text": "Røykte",
+        "description": "Individet røykte tobakk i løpet av denne episoden.",
+        "adl14_code": "at0097"
+    },
+    "at98": {
+        "text": "Røykte ikke",
+        "description": "Individet røykte ikke tobakk i løpet av denne episoden.",
+        "adl14_code": "at0098"
+    },
+    "ac9000": {
+        "text": "Overordnet status (synthesised)",
+        "description": "Utsagn om nåværende røykeadferd for alle typer tobakk. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Type (synthesised)",
+        "description": "Typen røyketobakk indvidet røyker. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Status (synthesised)",
+        "description": "Utsagn om nåværende røykeadferd for en spesifisert tobakkstype. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Status (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Mønster (synthesised)",
+        "description": "Typisk røykemønster for den spesifiserte tobakkstypen. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "at9005": {
+        "text": "* Flow rate, mass (en)",
+        "description": "* Flow rate, mass (en)",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "* Mass (en)",
+        "description": "* Mass (en)",
+        "adl14_code": "at9006"
+    }
+}

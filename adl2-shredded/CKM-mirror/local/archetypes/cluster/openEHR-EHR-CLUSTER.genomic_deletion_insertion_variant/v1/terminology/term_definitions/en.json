@@ -1,0 +1,37 @@
+{
+    "id1": {
+        "text": "Genomic deletion-insertion variant",
+        "description": "A human genetic sequence change where, compared to a genomic reference sequence, one or more nucleotides are replaced by one or more other nucleotides and which is not a substitution, inversion or conversion.",
+        "comment": "For example: changing 'AGGCtcaTT' to 'AGGCcTT'.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Start position",
+        "description": "Position of the deleted nucleotide or the first nucleotide of the deleted range.",
+        "comment": "For example: for a variant where the reference sequence 'AGGCtcaTT' is changed to 'AGGCcTT', the start position is 5.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "End position",
+        "description": "Position of the last nucleotide of the deleted range.",
+        "comment": "For example: for a variant where the reference sequence 'AGGCtcaTT' is changed to 'AGGCcTT', the end position is 7.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Deleted sequence",
+        "description": "The deleted nucleotide or sequence.",
+        "comment": "For example: for a variant where the reference sequence 'AGGCtcaTT' is changed to 'AGGCcTT', the deleted sequence is 'TCA'.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Inserted sequence",
+        "description": "The inserted nucleotide or sequence.",
+        "comment": "For example: for a variant where the reference sequence 'AGGCtcaTT' is changed to 'AGGCcTT', the inserted nucleotide is 'C'.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Reference sequence",
+        "description": "The sequence file used as a reference to describe this variant.",
+        "adl14_code": "at0008"
+    }
+}

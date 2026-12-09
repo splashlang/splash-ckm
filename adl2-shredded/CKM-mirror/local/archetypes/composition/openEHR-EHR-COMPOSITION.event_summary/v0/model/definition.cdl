@@ -1,0 +1,22 @@
+	COMPOSITION[id1] matches {
+		category matches {
+			DV_CODED_TEXT[id9001] matches {
+				defining_code matches {[at9000]}
+			}
+		}
+		context matches {
+			EVENT_CONTEXT[id9002] matches {
+				other_context matches {
+					ITEM_TREE[id2] matches {
+						items cardinality matches {0..*; unordered} matches {
+							allow_archetype CLUSTER[id3] matches {
+								include
+									archetype_id/value matches {/.*/}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+

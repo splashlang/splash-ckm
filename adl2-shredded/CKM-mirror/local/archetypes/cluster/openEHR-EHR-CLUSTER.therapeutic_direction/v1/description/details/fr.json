@@ -1,0 +1,21 @@
+{
+    "language": "[ISO_639-1::fr]",
+    "purpose": "Pour enregistrer les détails structurés d’une instruction thérapeutique unique pour un produit thérapeutique / pour un produit soumis à prescription médicale.\r\n\r\nChaque instruction s’applique généralement pendant une durée déterminée ou pour un nombre fixe d’administrations.",
+    "use": "Une posologie décrit un ou plusieurs schémas d’administration thérapeutique séquentiels, associés à une durée globale de la posologie et aux détails de tout schéma répétitif d’administration prévu au-delà d’une seule journée.\r\n\r\nPar exemple : « 1 comprimé le matin, 1 comprimé le soir, pendant 3 semaines, les lundis, mercredis et vendredis ». Cet archétype de type cluster permet des occurrences multiples afin de représenter un ensemble complet de posologies pour une seule prescription médicamenteuse. Le cluster peut être renommé dans le template ou lors de l’exécution pour représenter un événement posologique spécifique tel qu’une « dose de charge » ou un « bolus ».\r\n\r\nCet archétype sera généralement utilisé dans le contexte d’un archétype parent INSTRUCTION. Il a été spécialement conçu pour être utilisé dans le cadre d’une prescription médicamenteuse complexe comprenant des médicaments administrés par voie intraveineuse, ou pour des prescriptions de liquides dans le cadre d’une transfusion ou d’une dialyse.",
+    "keywords": [
+        "médication",
+        "ordonnance",
+        "prescrire",
+        "thérapie",
+        "substance",
+        "médicament",
+        "thérapeutique",
+        "en vente libre",
+        "produit thérapeutique",
+        "pharmaceutique",
+        "produit",
+        "posologie",
+        "traitement",
+        "transfusion"
+    ]
+}

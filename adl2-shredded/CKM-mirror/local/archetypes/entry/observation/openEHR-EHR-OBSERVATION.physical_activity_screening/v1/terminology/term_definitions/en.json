@@ -1,0 +1,125 @@
+{
+    "id1": {
+        "text": "Physical activity screening questionnaire",
+        "description": "Series of questions and associated answers used to screen for physical activity.",
+        "comment": "The answers may be self-reported.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Physical activity name",
+        "description": "Name of a specific physical activity or grouping of physical activities.",
+        "comment": "For example: Plays football, mall walker. Coding of the 'Physical activity name' with a terminology is preferred, where possible.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Specific physical activity?",
+        "description": "Is there a history of the physical activity?",
+        "comment": "In a template, the data element would typically be renamed to match the specific question being asked. The proposed value set can be adapted for local use by using the DV_TEXT or the DV_BOOLEAN datatypes choice to match each specific use case.",
+        "adl14_code": "at0005"
+    },
+    "id22": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Physical activity",
+        "description": "Details about a specific physical activity or grouping of physical activities relevant for the screening purpose.",
+        "comment": "Use separate instances of this CLUSTER to differentiate between specific activities or groupings of activities.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Yes",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "at27": {
+        "text": "Unknown",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "id35": {
+        "text": "Screening purpose",
+        "description": "The context or reason for screening.",
+        "comment": "This data element is intended to provide collection context for the question/answer groups when queried at a later date. It is not expected that this data element will be exposed to the individual, but only stored in data.\r\nFor example: pre-admission screening or the name of the actual questionnaire.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Comment",
+        "description": "Additional narrative about a specific physical activity question, not captured in other fields.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Additional details",
+        "description": "Additional details or questions about the specific physical activity.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Timing",
+        "description": "Indication of timing related to the physical activity.",
+        "comment": "The 'Timing' data element has deliberately been loosely modelled to support the myriad of ways that it can be used in questionnaires to capture when an activity was performed. The specific and intended semantics can be further clarified in a template. For example: the actual date and/or time; the start and stop time for the physical activity; the interval of time during which the physical activity was carried out; the duration of the physical activity; the age of the individual at the time of the physical activity; or the duration of time since it occurred. A partial date is valid, using the DV_DATE_TIME data type, to record only a year.",
+        "adl14_code": "at0037"
+    },
+    "id40": {
+        "text": "Any physical activity?",
+        "description": "Is there a history of physical activity relevant for the screening purpose?",
+        "comment": "In a template, the data element would typically be renamed to match the specific question being asked. The proposed value set can be adapted for local use by using the DV_TEXT or the DV_BOOLEAN datatypes choice to match each specific use case.",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Yes",
+        "description": "",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Unknown",
+        "description": "",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "Additional details",
+        "description": "Structured details or questions about screening for physical activity.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Description",
+        "description": "Narrative description about the history of any physical activities relevant for the screening purpose.",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "Unsure",
+        "description": "",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "Unsure",
+        "description": "",
+        "adl14_code": "at0046"
+    },
+    "ac9000": {
+        "text": "Any physical activity? (synthesised)",
+        "description": "Is there a history of physical activity relevant for the screening purpose? (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Specific physical activity? (synthesised)",
+        "description": "Is there a history of the physical activity? (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

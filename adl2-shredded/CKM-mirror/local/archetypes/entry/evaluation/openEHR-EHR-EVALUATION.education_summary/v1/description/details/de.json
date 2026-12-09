@@ -1,0 +1,18 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Erfassung von Informationen über die derzeitige und frühere Bildung oder Ausbildung einer Person, die einen Überblick über ihren Bildungshintergrund geben.",
+    "use": "Der Archetyp wird verwendet, um zusammenfassende Informationen über die aktuelle und frühere Schulbildung oder Ausbildung einer Person aufzuzeichnen, die einen Überblick über ihren Bildungshintergrund geben. Im Rahmen dieses Archetyps umfasst die Schuldbildung alle Bildungsbereiche, die auf einem strukturierten Lehrplan beruhen und von ausgebildeten Fachkräften vermittelt werden.\r\n\r\nDieser Archetyp wurde entwickelt, um als eigenständiger Archetyp im Rahmen einer Vorlage für die Sozialgeschichte (oder einer ähnlichen Vorlage) verwendet zu werden. Er soll eine Zusammenfassung aller Bildungs- oder Ausbildungsgänge im weitesten Sinne bieten. Verwenden Sie für jede Bildung oder Ausbildung eine eigene Instanz des CLUSTER.education_record im SLOT für \"Education record\".",
+    "misuse": "Nicht zur Darstellung strukturierter Details über eine bestimmte Bildung oder Ausbildung. Zu diesem Zweck ist der Archetyp CLUSTER.education_record im SLOT \"Education record\" zu verwenden.\r\n\r\nNicht zur Aufzeichnung von Einzelheiten über den Unterricht an Personen, die zur Verbesserung ihrer Gesundheitskompetenz und ihrer Lebenskompetenzen zur Verfügung gestellt werden. Verwenden Sie zu diesem Zweck ACTION.health_education.",
+    "keywords": [
+        "Bildung",
+        "Schule",
+        "Universität",
+        "Sekundarstufe",
+        "Tertiärbereich",
+        "Hochschule",
+        "Berufsausbildung",
+        "Ausbildung",
+        "Bedürfnisse",
+        "Grundschule"
+    ]
+}

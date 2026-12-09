@@ -1,0 +1,942 @@
+{
+    "id1": {
+        "text": "Quality of recovery (QoR-15)",
+        "description": "Patient-reported recovery assessment.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "@ internal @",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "1. Able to breathe easily",
+        "description": "Self-rated perception of ability to breathe easily.",
+        "comment": "0 represents 'None of the time' [poor] and 10 represents 'All of the time' [excellent]. ",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "2. Been able to enjoy food",
+        "description": "Self-rated perception of ability to enjoy food.",
+        "comment": "0 represents 'None of the time' [poor] and 10 represents 'All of the time' [excellent]. ",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "3. Feeling rested",
+        "description": "Self-rated perception of feeling rested.",
+        "comment": "0 represents 'None of the time' [poor] and 10 represents 'All of the time' [excellent]. ",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "4. Have a good sleep",
+        "description": "Self-rated perception of ability to sleep well.",
+        "comment": "0 represents 'None of the time' [poor] and 10 represents 'All of the time' [excellent]. ",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "5. Able to look after personal toilet and hygiene unaided",
+        "description": "Self-rated perception of ability to look after personal toilet and hygiene unaided.",
+        "comment": "0 represents 'None of the time' [poor] and 10 represents 'All of the time' [excellent]. ",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "6. Able to communicate with family or friends",
+        "description": "Self-rated perception of ability to communicate with family or friends.",
+        "comment": "0 represents 'None of the time' [poor] and 10 represents 'All of the time' [excellent]. ",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "7. Getting support from hospital doctors and nurses",
+        "description": "Self-rated perception of getting support from hospital doctors and nurses.",
+        "comment": "0 represents 'None of the time' [poor] and 10 represents 'All of the time' [excellent]. ",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "8. Able to return to work or usual home activities",
+        "description": "Self-rated perception of ability to return to work or usual home activities.",
+        "comment": "0 represents 'None of the time' [poor] and 10 represents 'All of the time' [excellent]. ",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "9. Feeling comfortable and in control",
+        "description": "Self-rated perception of feeling comfortable and in control.",
+        "comment": "0 represents 'None of the time' [poor] and 10 represents 'All of the time' [excellent]. ",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "10. Having a feeling of general well-being",
+        "description": "Self-rated perception of general well-being.",
+        "comment": "0 represents 'None of the time' [poor] and 10 represents 'All of the time' [excellent]. ",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "11. Moderate pain",
+        "description": "Self-rated perception of moderate pain.",
+        "comment": "10 represents 'None of the time' [excellent] and 0 represents 'All of the time' [poor]. ",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "12. Severe pain",
+        "description": "Self-rated perception of severe pain.",
+        "comment": "10 represents 'None of the time' [excellent] and 0 represents 'All of the time' [poor]. ",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "13. Nausea or vomiting",
+        "description": "Self-rated perception of nausea or vomiting.",
+        "comment": "10 represents 'None of the time' [excellent] and 0 represents 'All of the time' [poor]. ",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "14. Feeling worried or anxious",
+        "description": "Self-rated perception of feeling worried or anxious.",
+        "comment": "10 represents 'None of the time' [excellent] and 0 represents 'All of the time' [poor]. ",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "15. Feeling sad or depressed",
+        "description": "Self-rated perception of feeling sad or depressed.",
+        "comment": "10 represents 'None of the time' [excellent] and 0 represents 'All of the time' [poor]. ",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Part A: How have you been feeling in the last 24 hours?",
+        "description": "",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Part B: Have you had any of the following in the last 24 hours?",
+        "description": "",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Total score",
+        "description": "",
+        "adl14_code": "at0022"
+    },
+    "at188": {
+        "text": "0 - None of the time",
+        "description": "",
+        "adl14_code": "at0188"
+    },
+    "at189": {
+        "text": "1",
+        "description": "",
+        "adl14_code": "at0189"
+    },
+    "at190": {
+        "text": "2",
+        "description": "",
+        "adl14_code": "at0190"
+    },
+    "at191": {
+        "text": "3",
+        "description": "",
+        "adl14_code": "at0191"
+    },
+    "at192": {
+        "text": "4",
+        "description": "",
+        "adl14_code": "at0192"
+    },
+    "at193": {
+        "text": "5",
+        "description": "",
+        "adl14_code": "at0193"
+    },
+    "at194": {
+        "text": "6",
+        "description": "",
+        "adl14_code": "at0194"
+    },
+    "at195": {
+        "text": "7",
+        "description": "",
+        "adl14_code": "at0195"
+    },
+    "at196": {
+        "text": "8",
+        "description": "",
+        "adl14_code": "at0196"
+    },
+    "at197": {
+        "text": "9",
+        "description": "",
+        "adl14_code": "at0197"
+    },
+    "at198": {
+        "text": "10 - All of the time",
+        "description": "",
+        "adl14_code": "at0198"
+    },
+    "at199": {
+        "text": "0 - None of the time",
+        "description": "",
+        "adl14_code": "at0199"
+    },
+    "at200": {
+        "text": "1",
+        "description": "",
+        "adl14_code": "at0200"
+    },
+    "at201": {
+        "text": "2",
+        "description": "",
+        "adl14_code": "at0201"
+    },
+    "at202": {
+        "text": "3",
+        "description": "",
+        "adl14_code": "at0202"
+    },
+    "at203": {
+        "text": "4",
+        "description": "",
+        "adl14_code": "at0203"
+    },
+    "at204": {
+        "text": "5",
+        "description": "",
+        "adl14_code": "at0204"
+    },
+    "at205": {
+        "text": "6",
+        "description": "",
+        "adl14_code": "at0205"
+    },
+    "at206": {
+        "text": "7",
+        "description": "",
+        "adl14_code": "at0206"
+    },
+    "at207": {
+        "text": "8",
+        "description": "",
+        "adl14_code": "at0207"
+    },
+    "at208": {
+        "text": "9",
+        "description": "",
+        "adl14_code": "at0208"
+    },
+    "at209": {
+        "text": "10 - All of the time",
+        "description": "",
+        "adl14_code": "at0209"
+    },
+    "at210": {
+        "text": "0 - None of the time",
+        "description": "",
+        "adl14_code": "at0210"
+    },
+    "at211": {
+        "text": "1",
+        "description": "",
+        "adl14_code": "at0211"
+    },
+    "at212": {
+        "text": "2",
+        "description": "",
+        "adl14_code": "at0212"
+    },
+    "at213": {
+        "text": "3",
+        "description": "",
+        "adl14_code": "at0213"
+    },
+    "at214": {
+        "text": "4",
+        "description": "",
+        "adl14_code": "at0214"
+    },
+    "at215": {
+        "text": "5",
+        "description": "",
+        "adl14_code": "at0215"
+    },
+    "at216": {
+        "text": "6",
+        "description": "",
+        "adl14_code": "at0216"
+    },
+    "at217": {
+        "text": "7",
+        "description": "",
+        "adl14_code": "at0217"
+    },
+    "at218": {
+        "text": "8",
+        "description": "",
+        "adl14_code": "at0218"
+    },
+    "at219": {
+        "text": "9",
+        "description": "",
+        "adl14_code": "at0219"
+    },
+    "at220": {
+        "text": "10 - All of the time",
+        "description": "",
+        "adl14_code": "at0220"
+    },
+    "at221": {
+        "text": "0 - None of the time",
+        "description": "",
+        "adl14_code": "at0221"
+    },
+    "at222": {
+        "text": "1",
+        "description": "",
+        "adl14_code": "at0222"
+    },
+    "at223": {
+        "text": "2",
+        "description": "",
+        "adl14_code": "at0223"
+    },
+    "at224": {
+        "text": "3",
+        "description": "",
+        "adl14_code": "at0224"
+    },
+    "at225": {
+        "text": "4",
+        "description": "",
+        "adl14_code": "at0225"
+    },
+    "at226": {
+        "text": "5",
+        "description": "",
+        "adl14_code": "at0226"
+    },
+    "at227": {
+        "text": "6",
+        "description": "",
+        "adl14_code": "at0227"
+    },
+    "at228": {
+        "text": "7",
+        "description": "",
+        "adl14_code": "at0228"
+    },
+    "at229": {
+        "text": "8",
+        "description": "",
+        "adl14_code": "at0229"
+    },
+    "at230": {
+        "text": "9",
+        "description": "",
+        "adl14_code": "at0230"
+    },
+    "at231": {
+        "text": "10 - All of the time",
+        "description": "",
+        "adl14_code": "at0231"
+    },
+    "at232": {
+        "text": "0 - None of the time",
+        "description": "",
+        "adl14_code": "at0232"
+    },
+    "at233": {
+        "text": "1",
+        "description": "",
+        "adl14_code": "at0233"
+    },
+    "at234": {
+        "text": "2",
+        "description": "",
+        "adl14_code": "at0234"
+    },
+    "at235": {
+        "text": "3",
+        "description": "",
+        "adl14_code": "at0235"
+    },
+    "at236": {
+        "text": "4",
+        "description": "",
+        "adl14_code": "at0236"
+    },
+    "at237": {
+        "text": "5",
+        "description": "",
+        "adl14_code": "at0237"
+    },
+    "at238": {
+        "text": "6",
+        "description": "",
+        "adl14_code": "at0238"
+    },
+    "at239": {
+        "text": "7",
+        "description": "",
+        "adl14_code": "at0239"
+    },
+    "at240": {
+        "text": "8",
+        "description": "",
+        "adl14_code": "at0240"
+    },
+    "at241": {
+        "text": "9",
+        "description": "",
+        "adl14_code": "at0241"
+    },
+    "at242": {
+        "text": "10 - All of the time",
+        "description": "",
+        "adl14_code": "at0242"
+    },
+    "at243": {
+        "text": "0 - None of the time",
+        "description": "",
+        "adl14_code": "at0243"
+    },
+    "at244": {
+        "text": "1",
+        "description": "",
+        "adl14_code": "at0244"
+    },
+    "at245": {
+        "text": "2",
+        "description": "",
+        "adl14_code": "at0245"
+    },
+    "at246": {
+        "text": "3",
+        "description": "",
+        "adl14_code": "at0246"
+    },
+    "at247": {
+        "text": "4",
+        "description": "",
+        "adl14_code": "at0247"
+    },
+    "at248": {
+        "text": "5",
+        "description": "",
+        "adl14_code": "at0248"
+    },
+    "at249": {
+        "text": "6",
+        "description": "",
+        "adl14_code": "at0249"
+    },
+    "at250": {
+        "text": "7",
+        "description": "",
+        "adl14_code": "at0250"
+    },
+    "at251": {
+        "text": "8",
+        "description": "",
+        "adl14_code": "at0251"
+    },
+    "at252": {
+        "text": "9",
+        "description": "",
+        "adl14_code": "at0252"
+    },
+    "at253": {
+        "text": "10 - All of the time",
+        "description": "",
+        "adl14_code": "at0253"
+    },
+    "at254": {
+        "text": "0 - None of the time",
+        "description": "",
+        "adl14_code": "at0254"
+    },
+    "at255": {
+        "text": "1",
+        "description": "",
+        "adl14_code": "at0255"
+    },
+    "at256": {
+        "text": "2",
+        "description": "",
+        "adl14_code": "at0256"
+    },
+    "at257": {
+        "text": "3",
+        "description": "",
+        "adl14_code": "at0257"
+    },
+    "at258": {
+        "text": "4",
+        "description": "",
+        "adl14_code": "at0258"
+    },
+    "at259": {
+        "text": "5",
+        "description": "",
+        "adl14_code": "at0259"
+    },
+    "at260": {
+        "text": "6",
+        "description": "",
+        "adl14_code": "at0260"
+    },
+    "at261": {
+        "text": "7",
+        "description": "",
+        "adl14_code": "at0261"
+    },
+    "at262": {
+        "text": "8",
+        "description": "",
+        "adl14_code": "at0262"
+    },
+    "at263": {
+        "text": "9",
+        "description": "",
+        "adl14_code": "at0263"
+    },
+    "at264": {
+        "text": "10 - All of the time",
+        "description": "",
+        "adl14_code": "at0264"
+    },
+    "at265": {
+        "text": "0 - None of the time",
+        "description": "",
+        "adl14_code": "at0265"
+    },
+    "at266": {
+        "text": "1",
+        "description": "",
+        "adl14_code": "at0266"
+    },
+    "at267": {
+        "text": "2",
+        "description": "",
+        "adl14_code": "at0267"
+    },
+    "at268": {
+        "text": "3",
+        "description": "",
+        "adl14_code": "at0268"
+    },
+    "at269": {
+        "text": "4",
+        "description": "",
+        "adl14_code": "at0269"
+    },
+    "at270": {
+        "text": "5",
+        "description": "",
+        "adl14_code": "at0270"
+    },
+    "at271": {
+        "text": "6",
+        "description": "",
+        "adl14_code": "at0271"
+    },
+    "at272": {
+        "text": "7",
+        "description": "",
+        "adl14_code": "at0272"
+    },
+    "at273": {
+        "text": "8",
+        "description": "",
+        "adl14_code": "at0273"
+    },
+    "at274": {
+        "text": "9",
+        "description": "",
+        "adl14_code": "at0274"
+    },
+    "at275": {
+        "text": "10 - All of the time",
+        "description": "",
+        "adl14_code": "at0275"
+    },
+    "at276": {
+        "text": "0 - None of the time",
+        "description": "",
+        "adl14_code": "at0276"
+    },
+    "at277": {
+        "text": "1",
+        "description": "",
+        "adl14_code": "at0277"
+    },
+    "at278": {
+        "text": "2",
+        "description": "",
+        "adl14_code": "at0278"
+    },
+    "at279": {
+        "text": "3",
+        "description": "",
+        "adl14_code": "at0279"
+    },
+    "at280": {
+        "text": "4",
+        "description": "",
+        "adl14_code": "at0280"
+    },
+    "at281": {
+        "text": "5",
+        "description": "",
+        "adl14_code": "at0281"
+    },
+    "at282": {
+        "text": "6",
+        "description": "",
+        "adl14_code": "at0282"
+    },
+    "at283": {
+        "text": "7",
+        "description": "",
+        "adl14_code": "at0283"
+    },
+    "at284": {
+        "text": "8",
+        "description": "",
+        "adl14_code": "at0284"
+    },
+    "at285": {
+        "text": "9",
+        "description": "",
+        "adl14_code": "at0285"
+    },
+    "at286": {
+        "text": "10 - All of the time",
+        "description": "",
+        "adl14_code": "at0286"
+    },
+    "at287": {
+        "text": "0 - None of the time",
+        "description": "",
+        "adl14_code": "at0287"
+    },
+    "at288": {
+        "text": "1",
+        "description": "",
+        "adl14_code": "at0288"
+    },
+    "at289": {
+        "text": "2",
+        "description": "",
+        "adl14_code": "at0289"
+    },
+    "at290": {
+        "text": "3",
+        "description": "",
+        "adl14_code": "at0290"
+    },
+    "at291": {
+        "text": "4",
+        "description": "",
+        "adl14_code": "at0291"
+    },
+    "at292": {
+        "text": "5",
+        "description": "",
+        "adl14_code": "at0292"
+    },
+    "at293": {
+        "text": "6",
+        "description": "",
+        "adl14_code": "at0293"
+    },
+    "at294": {
+        "text": "7",
+        "description": "",
+        "adl14_code": "at0294"
+    },
+    "at295": {
+        "text": "8",
+        "description": "",
+        "adl14_code": "at0295"
+    },
+    "at296": {
+        "text": "9",
+        "description": "",
+        "adl14_code": "at0296"
+    },
+    "at297": {
+        "text": "10 - All of the time",
+        "description": "",
+        "adl14_code": "at0297"
+    },
+    "at298": {
+        "text": "10 - None of the time",
+        "description": "",
+        "adl14_code": "at0298"
+    },
+    "at299": {
+        "text": "9",
+        "description": "",
+        "adl14_code": "at0299"
+    },
+    "at300": {
+        "text": "8",
+        "description": "",
+        "adl14_code": "at0300"
+    },
+    "at301": {
+        "text": "7",
+        "description": "",
+        "adl14_code": "at0301"
+    },
+    "at302": {
+        "text": "6",
+        "description": "",
+        "adl14_code": "at0302"
+    },
+    "at303": {
+        "text": "5",
+        "description": "",
+        "adl14_code": "at0303"
+    },
+    "at304": {
+        "text": "4",
+        "description": "",
+        "adl14_code": "at0304"
+    },
+    "at305": {
+        "text": "3",
+        "description": "",
+        "adl14_code": "at0305"
+    },
+    "at306": {
+        "text": "2",
+        "description": "",
+        "adl14_code": "at0306"
+    },
+    "at307": {
+        "text": "1",
+        "description": "",
+        "adl14_code": "at0307"
+    },
+    "at308": {
+        "text": "0 - All of the time",
+        "description": "",
+        "adl14_code": "at0308"
+    },
+    "at309": {
+        "text": "10 - None of the time",
+        "description": "",
+        "adl14_code": "at0309"
+    },
+    "at310": {
+        "text": "9",
+        "description": "",
+        "adl14_code": "at0310"
+    },
+    "at311": {
+        "text": "8",
+        "description": "",
+        "adl14_code": "at0311"
+    },
+    "at312": {
+        "text": "7",
+        "description": "",
+        "adl14_code": "at0312"
+    },
+    "at313": {
+        "text": "6",
+        "description": "",
+        "adl14_code": "at0313"
+    },
+    "at314": {
+        "text": "5",
+        "description": "",
+        "adl14_code": "at0314"
+    },
+    "at315": {
+        "text": "4",
+        "description": "",
+        "adl14_code": "at0315"
+    },
+    "at316": {
+        "text": "3",
+        "description": "",
+        "adl14_code": "at0316"
+    },
+    "at317": {
+        "text": "2",
+        "description": "",
+        "adl14_code": "at0317"
+    },
+    "at318": {
+        "text": "1",
+        "description": "",
+        "adl14_code": "at0318"
+    },
+    "at319": {
+        "text": "0 - All of the time",
+        "description": "",
+        "adl14_code": "at0319"
+    },
+    "at320": {
+        "text": "10 - None of the time",
+        "description": "",
+        "adl14_code": "at0320"
+    },
+    "at321": {
+        "text": "9",
+        "description": "",
+        "adl14_code": "at0321"
+    },
+    "at322": {
+        "text": "8",
+        "description": "",
+        "adl14_code": "at0322"
+    },
+    "at323": {
+        "text": "7",
+        "description": "",
+        "adl14_code": "at0323"
+    },
+    "at324": {
+        "text": "6",
+        "description": "",
+        "adl14_code": "at0324"
+    },
+    "at325": {
+        "text": "5",
+        "description": "",
+        "adl14_code": "at0325"
+    },
+    "at326": {
+        "text": "4",
+        "description": "",
+        "adl14_code": "at0326"
+    },
+    "at327": {
+        "text": "3",
+        "description": "",
+        "adl14_code": "at0327"
+    },
+    "at328": {
+        "text": "2",
+        "description": "",
+        "adl14_code": "at0328"
+    },
+    "at329": {
+        "text": "1",
+        "description": "",
+        "adl14_code": "at0329"
+    },
+    "at330": {
+        "text": "0 - All of the time",
+        "description": "",
+        "adl14_code": "at0330"
+    },
+    "at331": {
+        "text": "10 - None of the time",
+        "description": "",
+        "adl14_code": "at0331"
+    },
+    "at332": {
+        "text": "9",
+        "description": "",
+        "adl14_code": "at0332"
+    },
+    "at333": {
+        "text": "8",
+        "description": "",
+        "adl14_code": "at0333"
+    },
+    "at334": {
+        "text": "7",
+        "description": "",
+        "adl14_code": "at0334"
+    },
+    "at335": {
+        "text": "6",
+        "description": "",
+        "adl14_code": "at0335"
+    },
+    "at336": {
+        "text": "5",
+        "description": "",
+        "adl14_code": "at0336"
+    },
+    "at337": {
+        "text": "4",
+        "description": "",
+        "adl14_code": "at0337"
+    },
+    "at338": {
+        "text": "3",
+        "description": "",
+        "adl14_code": "at0338"
+    },
+    "at339": {
+        "text": "2",
+        "description": "",
+        "adl14_code": "at0339"
+    },
+    "at340": {
+        "text": "1",
+        "description": "",
+        "adl14_code": "at0340"
+    },
+    "at341": {
+        "text": "0 - All of the time",
+        "description": "",
+        "adl14_code": "at0341"
+    },
+    "at342": {
+        "text": "10 - None of the time",
+        "description": "",
+        "adl14_code": "at0342"
+    },
+    "at343": {
+        "text": "9",
+        "description": "",
+        "adl14_code": "at0343"
+    },
+    "at344": {
+        "text": "8",
+        "description": "",
+        "adl14_code": "at0344"
+    },
+    "at345": {
+        "text": "7",
+        "description": "",
+        "adl14_code": "at0345"
+    },
+    "at346": {
+        "text": "6",
+        "description": "",
+        "adl14_code": "at0346"
+    },
+    "at347": {
+        "text": "5",
+        "description": "",
+        "adl14_code": "at0347"
+    },
+    "at348": {
+        "text": "4",
+        "description": "",
+        "adl14_code": "at0348"
+    },
+    "at349": {
+        "text": "3",
+        "description": "",
+        "adl14_code": "at0349"
+    },
+    "at350": {
+        "text": "2",
+        "description": "",
+        "adl14_code": "at0350"
+    },
+    "at351": {
+        "text": "1",
+        "description": "",
+        "adl14_code": "at0351"
+    },
+    "at352": {
+        "text": "0 - All of the time",
+        "description": "",
+        "adl14_code": "at0352"
+    }
+}

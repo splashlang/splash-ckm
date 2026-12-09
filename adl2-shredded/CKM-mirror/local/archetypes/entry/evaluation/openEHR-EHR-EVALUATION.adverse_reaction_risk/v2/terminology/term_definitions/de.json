@@ -1,0 +1,187 @@
+{
+    "id1": {
+        "text": "Risiko einer unerwünschten Reaktion",
+        "description": "Klinische Beurteilung der Neigung einer Person, eine schädliche oder unerwünschte physiologische Reaktion zu erfahren, wenn sie einer Substanz ausgesetzt oder erneut ausgesetzt wird.",
+        "comment": "Zu den Substanzen gehören, ohne darauf beschränkt zu sein: eine therapeutische Substanz, die korrekt in einer für die Person geeigneten Dosierung verabreicht wird; Lebensmittel; pflanzliche oder tierische Rohstoffe; oder Gift von Insektenstichen.",
+        "source": "openEHR, FHIR",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Substanz",
+        "description": "Identifizierung einer Substanz oder Substanzklasse, von der angenommen wird, dass sie die Person einem Risiko für ein Auftreten von unerwünschter Reaktion aussetzt.",
+        "comment": "Sowohl ein einzelner Stoff als auch eine Stoffklasse sind gültige Einträge in „Stoff“. Ein Stoff kann eine Verbindung einfacherer Stoffe sein, beispielsweise ein Arzneimittel. Es wird dringend empfohlen, die „Substanz“ nach Möglichkeit mit einer Terminologie zu kodieren, die eine Entscheidungsunterstützung auslösen kann. Zum Beispiel: Snomed CT, DM+D, RxNorm, NDFRT, ATC, New Zealand Universal List of Medicines und Australian Medicines Terminology. Die Freitexteingabe sollte nur dann genutzt werden, wenn keine entsprechende Terminologie verfügbar ist.",
+        "source": "openEHR, FHIR, DAM",
+        "adl14_code": "at0002"
+    },
+    "id7": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Beschreibung ber die Tendenz zur Nebenwirkung, die in anderen Bereichen nicht erfasst wurde.",
+        "comment": "Zum Beispiel: einschließlich des Grundes für die Kennzeichnung des Risikos mit einer hohen \"Gefährlichkeit\" und Anweisungen in Bezug auf die zukünftige Exposition oder Verabreichung der Substanz, wie zum Beispiel die Verabreichung auf einer Intensivstation oder unter Kortikosteroidabdeckung.",
+        "source": "openEHR",
+        "adl14_code": "at0006"
+    },
+    "id48": {
+        "text": "Unterstützung von klinischen Informationen",
+        "description": "Link zu weiteren Informationen über die Präsentation und den Befunden, die an anderer Stelle in der Gesundheitsakte vorhanden sind, einschließlich Allergietestberichten.",
+        "comment": "Zum Beispiel Darstellung von Symptomen, Untersuchungsbefunden, Diagnose etc.",
+        "source": "FHIR, openEHR, DAM",
+        "adl14_code": "at0047"
+    },
+    "id59": {
+        "text": "Reaktionsmechanismus",
+        "description": "Identifizierung des zugrunde liegenden physiologischen Mechanismus für die Nebenwirkung.",
+        "comment": "Immunvermittelte Reaktionen wurden üblicherweise als Indikator für die Eskalation eines signifikanten künftigen Risikos betrachtet. Aktuelles Wissen führt zur Annahme, dass einige bisher als immun betrachteten Reaktionen, tatsächlich nicht immun sind und dennoch ein lebensbedrohliches Risiko bergen.\r\n\r\nImmunologische Tests können Belege für den Mechanismus und die verursachende Substanz liefern, aber keine Tests sind 100% sensitiv oder spezifisch für eine Sensitivität.\r\n\r\nEs wird anerkannt, dass die meisten Kliniker den Mechanismus einer bestimmten Reaktion NICHT unterscheiden können. Dieses Datenelement ist jedoch enthalten, da viele veraltete Systeme diese Eigenschaft erfasst haben.",
+        "source": "FHIR, DAM",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Immunvermittelt",
+        "description": "Immunvermittelte Reaktion, einschließlich allergischer Reaktionen und Überempfindlichkeit.",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Nicht-Immunvermittelt",
+        "description": "Eine nicht immunvermittelte Reaktion, die pseudoallergische Reaktionen, Nebenwirkungen, Unverträglichkeiten und Arzneimitteltoxizitäten (z. B. gegen Gentamicin) umfassen kann.",
+        "adl14_code": "at0060"
+    },
+    "id63": {
+        "text": "Letzte Aktualisierung",
+        "description": "Datum, an dem die Neigung zur Reaktion oder der Fall einer Reaktion aktualisiert wurde.",
+        "source": "openEHR, FHIR, DAM",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "Verifizierungsstatus",
+        "description": "Aussage zur Sicherheit über die Tendenz oder über das potenzielle zukünftige Risiko der identifizierten „Substanz“, eine Reaktion auszulösen.",
+        "comment": "Die Entscheidungsunterstützung löst in der Regel Warnungen für „Unbestätigt“ und „Bestätigt“ aus und ignoriert eine „Widerlegt“-Reaktion. Klinische Systeme können sich dafür entscheiden, Einträge zu unerwünschten Reaktionen mit dem Status „Widerlegt“ in der Liste der unerwünschten Reaktionen nicht anzuzeigen. „Widerlegt“ kann jedoch für den Abgleich der Liste oder bei der Kommunikation zwischen Systemen nützlich sein. Einige Implementierungen entscheiden sich möglicherweise dafür, dieses Feld obligatorisch zu machen. Der Freitext-Datentyp ermöglicht lokale Variationen, indem er die Anwendung anderer Wertesätze auf dieses Datenelement in einer Vorlage ermöglicht. In dieser Situation wird empfohlen, Werte mithilfe einer Terminologie zu codieren.",
+        "source": "FHIR, DAM",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Nicht bestätigt",
+        "description": "*The propensity for a reaction to the identified 'Substance' has not been objectively verified.(en)",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Bestätigt",
+        "description": "*The propensity for a reaction to the identified 'Substance' has been objectively verified. This may include clinical evidence by testing, re-challenge or observation.(en)",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Widerlegt",
+        "description": "*A propensity for a reaction to the identified 'Substance' has been disputed or disproven with a sufficient level of clinical certainty to justify invalidating the assertion. This may include clinical evidence by testing, re-challenge or observation.(en)",
+        "adl14_code": "at0066"
+    },
+    "id102": {
+        "text": "Kritikalität",
+        "description": "Ein Hinweis auf das Potenzial für kritische Systemorganschäden oder lebensbedrohliche Folgen.",
+        "comment": "Dies kann als vorausschauende Beurteilung eines „Worst-Case-Szenarios“ angesehen werden. In den meisten Zusammenhängen wird „Niedrig“ als Standardwert angesehen.",
+        "source": "DAM, openEHR",
+        "adl14_code": "at0101"
+    },
+    "at102": {
+        "text": "Niedrig",
+        "description": "Die Exposition gegenüber Substanzen führt wahrscheinlich nicht zu kritischen Schäden von Systemorganen oder zu lebensbedrohlichen Folgen. Eine künftige Exposition gegenüber der identifizierten „Substanz“ sollte unter normalen klinischen Umständen als relative Kontraindikation angesehen werden.",
+        "adl14_code": "at0102"
+    },
+    "at103": {
+        "text": "Hoch",
+        "description": "Die Exposition gegenüber Substanzen kann zu kritischen Schäden von Systemorganen oder zu lebensbedrohlichen Folgen führen. Eine künftige Exposition gegenüber der identifizierten „Substanz“ sollte unter normalen klinischen Umständen als absolute Kontraindikation angesehen werden.",
+        "adl14_code": "at0103"
+    },
+    "id118": {
+        "text": "Beginn der letzten Reaktion",
+        "description": "Datum und/ oder Uhrzeit des Beginns des letzten bekannten Auftretens eines Reaktionsereignisses.",
+        "comment": "Zum Beispiel: das tatsächliche Datum und/oder die tatsächliche Uhrzeit des Beginns; das Zeitintervall, in dem der Beginn erfolgte; das Alter der Person zum Zeitpunkt des Ausbruchs; oder die Zeitspanne seit dem Ausbruch. Bei Verwendung des Datentyps DV_DATE_TIME ist ein Teildatum gültig, um nur ein Jahr aufzuzeichnen.",
+        "source": "IMH",
+        "adl14_code": "at0117"
+    },
+    "id121": {
+        "text": "Kategorie",
+        "description": "Kategorie der identifizierten \"Substanz\".",
+        "comment": "Dieses Datenelement wurde aufgenommen, da es derzeit in einigen klinischen Systemen erfasst wird. Diese Daten können von der Substanz abgeleitet werden, in der Codierungssysteme verwendet werden und sind in dieser Situation effektiv redundant.",
+        "adl14_code": "at0120"
+    },
+    "at121": {
+        "text": "Lebensmittel",
+        "description": "Jede Substanz, die konsumiert wird, um dem Körper Nahrung zu liefern, wie Erdnuss oder Ei.",
+        "adl14_code": "at0121"
+    },
+    "at122": {
+        "text": "Medikament",
+        "description": "Jede Substanz, die verabreicht wird, um eine physiologische Wirkung zu erzielen.",
+        "adl14_code": "at0122"
+    },
+    "at123": {
+        "text": "Andere",
+        "description": "Alle anderen auftretende Substanzen, einschließlich Gift, Latex und anderer Substanzen aus der Umwelt.",
+        "adl14_code": "at0123"
+    },
+    "at124": {
+        "text": "Unbestimmt",
+        "description": "Eine Bewertung ist mit verfügbaren Informationen nicht möglich.",
+        "adl14_code": "at0124"
+    },
+    "at126": {
+        "text": "Unbestimmt",
+        "description": "Der physiologische Mechanismus konnte nicht bestimmt werden.",
+        "adl14_code": "at0126"
+    },
+    "id129": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: lokale Informationsanforderungen oder zusätzliche Metadaten zur Anpassung an FHIR-Äquivalente.",
+        "adl14_code": "at0128"
+    },
+    "id130": {
+        "text": "Zusammenfassung des Reaktionsereignis",
+        "description": "Zusammenfassende Details zu jedem Nebenwirkungsereignis im Zusammenhang mit der Exposition gegenüber dem identifizierten „Stoff“.",
+        "adl14_code": "at0129"
+    },
+    "id131": {
+        "text": "Aktiver/inaktiver Status",
+        "description": "Status darüber, ob die Risikoerklärung zu unerwünschten Reaktionen aktiv oder inaktiv ist.",
+        "adl14_code": "at0130"
+    },
+    "at131": {
+        "text": "Aktiv",
+        "description": "Bei der Person kommt es derzeit zu einer Reaktion auf die identifizierte Substanz oder es besteht die Gefahr einer solchen.",
+        "adl14_code": "at0131"
+    },
+    "at132": {
+        "text": "Inaktiv",
+        "description": "Für den Probanden besteht kein Risiko mehr, dass er auf den identifizierten Stoff reagiert.",
+        "adl14_code": "at0132"
+    },
+    "id134": {
+        "text": "Beginn der ersten Reaktion",
+        "description": "Der Beginn des ersten bekannten Auftretens eines Reaktionsereignisses.",
+        "comment": "Zum Beispiel: das tatsächliche Datum und/oder die tatsächliche Uhrzeit des Beginns; das Zeitintervall, in dem der Beginn erfolgte; das Alter der Person zum Zeitpunkt des Ausbruchs; oder die Zeitspanne seit dem Ausbruch. Bei Verwendung des Datentyps DV_DATE_TIME ist ein Teildatum gültig, um nur ein Jahr aufzuzeichnen.",
+        "adl14_code": "at0133"
+    },
+    "ac9000": {
+        "text": "Aktiver/inaktiver Status (synthesised)",
+        "description": "Status darüber, ob die Risikoerklärung zu unerwünschten Reaktionen aktiv oder inaktiv ist. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Verifizierungsstatus (synthesised)",
+        "description": "Aussage zur Sicherheit über die Tendenz oder über das potenzielle zukünftige Risiko der identifizierten „Substanz“, eine Reaktion auszulösen. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Kritikalität (synthesised)",
+        "description": "Ein Hinweis auf das Potenzial für kritische Systemorganschäden oder lebensbedrohliche Folgen. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Kategorie (synthesised)",
+        "description": "Kategorie der identifizierten \"Substanz\". (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Reaktionsmechanismus (synthesised)",
+        "description": "Identifizierung des zugrunde liegenden physiologischen Mechanismus für die Nebenwirkung. (synthesised)",
+        "adl14_code": "ac9004"
+    }
+}

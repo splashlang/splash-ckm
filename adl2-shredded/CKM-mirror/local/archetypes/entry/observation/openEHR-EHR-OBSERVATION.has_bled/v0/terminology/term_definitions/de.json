@@ -1,0 +1,81 @@
+{
+    "id1": {
+        "text": "HAS-BLED score",
+        "description": "Ein Risikobewertungsscore zur Einschätzung des Blutungsrisikos bei Personen mit Vorhofflimmern",
+        "comment": "Das HAS-BLED-Mnemonic steht für jeden Risikofaktor:\r\n\r\nHypertonie (Bluthochdruck),\r\n\r\nAbnorme Nieren- oder Leberfunktion,\r\n\r\nSchlaganfall,\r\n\r\nBlutungsanamnese oder Blutungsneigung,\r\n\r\nLabiler INR-Wert,\r\n\r\nÄltere (>65 Jahre), und\r\n\r\nGleichzeitige Einnahme von Medikamenten/Alkohol.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any point in time event",
+        "description": "Standardmäßig nicht spezifiziertes zeitpunktbezogenes Ereignis, das entweder explizit in einer Vorlage oder zur Laufzeit definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Bluthochdruck",
+        "description": "Der systolische Blutdruck liegt über 160 mmHg.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Abnorme Nierenfunktion",
+        "description": "Vorliegen einer chronischen Dialyse oder einer Nierentransplantation oder ein Serumkreatinin ≥200 µmol/L",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Abnorme Leberfunktion",
+        "description": "Chronische Lebererkrankung (z. B. Zirrhose) oder biochemischer Nachweis einer signifikanten Leberfunktionsstörung (z. B. Bilirubin >2-fach oberhalb des Normbereichs in Verbindung mit AST/ALT/ALP >3-fach oberhalb des Normbereichs usw.)",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Schlaganfall",
+        "description": "Eine frühere Vorgeschichte eines Schlaganfalls, insbesondere eines lakunären Schlaganfalls",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Blutungsanamnese oder Blutungsneigung",
+        "description": "Eine frühere Blutungsanamnese und/oder eine Blutungsneigung",
+        "comment": "Zum Beispiel: Blutungsneigung, Anämie usw.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Labiler INR",
+        "description": "Instabile/hohe INR-Werte oder schlechte Verweildauer im therapeutischen Bereich",
+        "comment": "Zum Beispiel: < 60 %.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Ältere",
+        "description": "Alter >65 Jahre",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Gleichzeitige Medikation",
+        "description": "Die gleichzeitige Einnahme von Medikamenten wie Thrombozytenaggregationshemmern, nichtsteroidalen Antirheumatika etc.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Gleichzeitiger Alkoholkonsum",
+        "description": "Alkoholkonsum ≥ 8 Einheiten pro Woche",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Total score",
+        "description": "Summe der für jeden der einzelnen Parameter vergebenen Punkte.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Nein",
+        "description": "Der Risikofaktor ist nicht vorhanden",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Ja",
+        "description": "Der Risikofaktor ist vorhanden",
+        "adl14_code": "at0015"
+    },
+    "id19": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Information, die für die Erfassung des lokalen Kontexts oder für die Anpassung an andere Referenzmodelle/Formalismen benötigt wird.",
+        "comment": "Zum Beispiel: lokale Informationsanforderungen oder zusätzliche Metadaten zur Anpassung an FHIR",
+        "adl14_code": "at0018"
+    }
+}

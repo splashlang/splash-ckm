@@ -1,0 +1,57 @@
+{
+    "id1": {
+        "text": "Ear Cleaning Details",
+        "description": "Details about method for cleaning the external ear canal.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Ear Cleaned",
+        "description": "Identification of the ear being cleaned.",
+        "adl14_code": "at0001"
+    },
+    "at2": {
+        "text": "Left Ear",
+        "description": "The left ear was cleaned.",
+        "adl14_code": "at0002"
+    },
+    "at3": {
+        "text": "Right Ear",
+        "description": "The right ear was cleaned.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Wash Agent",
+        "description": "Substance used for ear wash.",
+        "comment": "Coding with a terminology is preferred, if possible. For example: water, acetic acid or betadine 5%.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Method",
+        "description": "Method used for ear wash.",
+        "comment": "Coding with a terminology is preferred, if possible. For example: ear wash; suction; instrument; or tissue spears.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Instrument",
+        "description": "Instrument used to assist cleaning.",
+        "comment": "Coding with a terminology is preferred, if possible. For example Jobson Horne probe, or micro forceps.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Outcome",
+        "description": "Description of the outcome of ear cleaning.",
+        "comment": "Coding with a terminology is preferred, if possible. For example: attempted, partially completed or successful removal of ear wax, pus or a foreign body.",
+        "adl14_code": "at0007"
+    },
+    "id10": {
+        "text": "Description",
+        "description": "Narrative description of the ear cleaning activity.",
+        "comment": "For example, describing any difficulties encountered and/or the nature of the returned fluid.",
+        "adl14_code": "at0009"
+    },
+    "ac9000": {
+        "text": "Ear Cleaned (synthesised)",
+        "description": "Identification of the ear being cleaned. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

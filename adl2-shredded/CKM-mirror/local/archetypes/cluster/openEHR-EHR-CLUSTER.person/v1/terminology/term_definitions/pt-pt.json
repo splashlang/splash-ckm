@@ -1,0 +1,68 @@
+{
+    "id1": {
+        "text": "Pessoa",
+        "description": "Um ser humano individual.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Nome",
+        "description": "O nome informal do indivíduo.",
+        "comment": "O conteúdo deste elemento de dados pode ser derivado de um ou mais componentes de CLUSTER.structured_name combinados numa string de texto. Por exemplo: 'John Markham', 'Professor Sir John Markham', 'John Markham Jnr MP'.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Nome formal",
+        "description": "Representação alternativa do nome completo de um indivíduo por meio da separação em componentes estruturados e discretos.",
+        "comment": "Qualquer ou todos os elementos de nome estruturados podem ser combinados numa string de texto e representados no elemento de dados 'Name' neste arquétipo.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Identificador",
+        "description": "Identificador associado ao indivíduo.",
+        "comment": "As ocorrências para este elemento de dados estão definidas como 0..* para permitir que mais do que um Identificador seja registado. Note que o tipo de dados DV_IDENTIFIER contém vários sub-componentes para registrar o valor do ID, tipo, emissor e atribuição. Por exemplo - número de segurança social; carta de condução; ou número de passaporte.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Papel",
+        "description": "A relação ou papel do indivíduo em relação ao sujeito do registo de saúde.",
+        "comment": "Por exemplo - o detentor de uma cópia de um registo de cuidados avançados; pessoa de contacto numa organização; familiar num registo de histórico familiar; coletor de espécimes; ou testemunha de uma queda ou acidente. Se o indivíduo descrito usando este arquétipo é o sujeito do registo de saúde, então este elemento de dados é redundante.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Morada",
+        "description": "Detalhes sobre a morada do indivíduo.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Comunicação eletrónica",
+        "description": "Detalhes sobre um ou mais tipos de comunicação eletrónica para o indivíduo.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Organização",
+        "description": "Detalhes sobre o contexto organizacional do indivíduo.",
+        "comment": "Por exemplo: identificando o negócio ou organização comunitária associada ao 'Role' do indivíduo.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Detalhes adicionais",
+        "description": "Detalhes adicionais sobre o indivíduo",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Fotografia",
+        "description": "Fotografia do indivíduo",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Comentário",
+        "description": "Informação adicional acerca do indivíduo, que não pode ser extraída a partir de outros campos.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Rótulo",
+        "description": "Um rótulo para o indivíduo.",
+        "comment": "Por exemplo: 'Vizinho da casa com a porta vermelha'.",
+        "adl14_code": "at0011"
+    }
+}

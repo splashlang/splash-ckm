@@ -1,0 +1,116 @@
+	CLUSTER[id1] matches {
+		items cardinality matches {1..*; unordered} matches {
+			ELEMENT[id2] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9011] 
+				}
+			}
+			ELEMENT[id3] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9012] matches {
+						defining_code matches {[ac9000]}
+					}
+					DV_TEXT[id9013] 
+				}
+			}
+			ELEMENT[id10] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9014] matches {
+						defining_code matches {[ac9001]}
+					}
+				}
+			}
+			ELEMENT[id20] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id9015] matches {
+						property matches {[at9002]}
+						magnitude matches {|>=0.0|}
+						units matches {"mm"}
+						precision matches {1}
+					}
+				}
+				name matches {
+					DV_CODED_TEXT[id9016] matches {
+						defining_code matches {[ac9003]}
+					}
+				}
+			}
+			ELEMENT[id24] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id9017] matches {
+						magnitude matches {|>=0.0|}
+						units matches {"cm3"}
+					}
+				}
+			}
+			ELEMENT[id25] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9018] matches {
+						defining_code matches {[ac9004]}
+					}
+					DV_TEXT[id9019] 
+				}
+			}
+			ELEMENT[id28] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9020] matches {
+						defining_code matches {[ac9005]}
+					}
+				}
+			}
+			ELEMENT[id32] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9021] matches {
+						defining_code matches {[ac9006]}
+					}
+				}
+			}
+			ELEMENT[id35] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id9022] matches {
+						defining_code matches {[ac9007]}
+					}
+				}
+			}
+			allow_archetype CLUSTER[id39] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.vascularisation_ultrasound(-[a-zA-Z0-9_]+)*\.v0\..*/}
+			}
+			ELEMENT[id40] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9023] 
+				}
+			}
+			CLUSTER[id41] occurrences matches {0..1} matches {
+				items cardinality matches {1..*; unordered} matches {
+					ELEMENT[id42] occurrences matches {0..1} matches {
+						value matches {
+							DV_CODED_TEXT[id9024] matches {
+								defining_code matches {[ac9008]}
+							}
+						}
+					}
+					ELEMENT[id46] occurrences matches {0..1} matches {
+						value matches {
+							DV_CODED_TEXT[id9025] matches {
+								defining_code matches {[ac9009]}
+							}
+						}
+					}
+					ELEMENT[id49] occurrences matches {0..1} matches {
+						value matches {
+							DV_CODED_TEXT[id9026] matches {
+								defining_code matches {[ac9010]}
+							}
+						}
+					}
+				}
+			}
+			ELEMENT[id53] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9027] 
+				}
+			}
+		}
+	}
+

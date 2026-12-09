@@ -1,0 +1,148 @@
+{
+    "id1": {
+        "text": "AOS",
+        "description": "Ankle Osteoarthritis Score (AOS) questionnaire.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Point in time",
+        "description": "A specific date and/or time which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id6": {
+        "text": "Extension",
+        "description": "Additional information required to capture local context or to align with other reference models/formalisms.",
+        "comment": "e.g. Local hospital departmental infomation or additional metadata to align with HL7 or CDISC equivalents.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Confounding factors",
+        "description": "Record any issues or factors that may impact on the score or interpretation.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Pain",
+        "description": "Details of patient-reported extent of pain during past week.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "1 Pain at its worst",
+        "description": "Patient-reported estimation of pain at its worst during past week, on a scale of 0 to 100, where 0 indicates no pain and 100 indicates worst pain imaginable.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "2 Pain before getting up in the morning",
+        "description": "Patient-reported estimation of pain before getting up in the morning during past week, on a scale of 0 to 100, where 0 indicates no pain and 100 indicates worst pain imaginable.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "3 Pain when walking barefoot",
+        "description": "Patient-reported estimation of pain when walking barefoot during past week, on a scale of 0 to 100, where 0 indicates no pain and 100 indicates worst pain imaginable.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "4 Pain when standing barefoot",
+        "description": "Patient-reported estimation of pain when standing barefoot during past week, on a scale of 0 to 100, where 0 indicates no pain and 100 indicates worst pain imaginable.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "5 Pain when walking wearing shoes",
+        "description": "Patient-reported estimation of pain when walking wearing shoes during past week, on a scale of 0 to 100, where 0 indicates no pain and 100 indicates worst pain imaginable.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "6 Pain when standing wearing shoes",
+        "description": "Patient-reported estimation of pain when standing wearing shoes during past week, on a scale of 0 to 100, where 0 indicates no pain and 100 indicates worst pain imaginable.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "7 Pain when walking wearing shoe inserts or braces",
+        "description": "Patient-reported estimation of pain when walking wearing shoe inserts or braces during past week, on a scale of 0 to 100, where 0 indicates no pain and 100 indicates worst pain imaginable.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "8 Pain when standing wearing shoe inserts or braces",
+        "description": "Patient-reported estimation of pain when standing wearing shoe inserts or braces during past week, on a scale of 0 to 100, where 0 indicates no pain and 100 indicates worst pain imaginable.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "9 Pain at the end of the day",
+        "description": "Patient-reported estimation of pain at the end of the day during past week, on a scale of 0 to 100, where 0 indicates no pain and 100 indicates worst pain imaginable.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Total pain score",
+        "description": "Total score from questions 1 to 9, calculated as sum of 1 to 9 divided by 9.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Difficulty",
+        "description": "Details of patient-reported extent of difficulty performing activities.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "1 Walking around house",
+        "description": "Patient-reported estimation of difficulty walking around the house during past week, on a scale of 0 to 100, where 0 indicates no difficulty and 100 indicates so difficult unable.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "2 Walking outside on uneven ground",
+        "description": "Patient-reported estimation of difficulty walking outside on uneven ground during past week, on a scale of 0 to 100, where 0 indicates no difficulty and 100 indicates so difficult unable.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "3 Walking four blocks or more",
+        "description": "Patient-reported estimation of difficulty walking four blocks or more during past week, on a scale of 0 to 100, where 0 indicates no difficulty and 100 indicates so difficult unable.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "4 Climbing stairs",
+        "description": "Patient-reported estimation of difficulty climbing stairs during past week, on a scale of 0 to 100, where 0 indicates no difficulty and 100 indicates so difficult unable.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "5 Descending stairs",
+        "description": "Patient-reported estimation of difficulty descending stairs during past week, on a scale of 0 to 100, where 0 indicates no difficulty and 100 indicates so difficult unable.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "6 Standing on tip toes",
+        "description": "Patient-reported estimation of difficulty standing on tip toes during past week, on a scale of 0 to 100, where 0 indicates no difficulty and 100 indicates so difficult unable.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "7 Getting out of chair",
+        "description": "Patient-reported estimation of difficulty getting out of chair during past week, on a scale of 0 to 100, where 0 indicates no difficulty and 100 indicates so difficult unable.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "8 Climbing up or down curbs",
+        "description": "Patient-reported estimation of difficulty climbing up or down curbs during past week, on a scale of 0 to 100, where 0 indicates no difficulty and 100 indicates so difficult unable.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "9 Walking fast or running",
+        "description": "Patient-reported estimation of difficulty walking fast or running during past week, on a scale of 0 to 100, where 0 indicates no difficulty and 100 indicates so difficult unable.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Total difficulty score",
+        "description": "Total score from questions 1 to 9, calculated as sum of 1 to 9 divided by 9.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Total AOS score",
+        "description": "Total combined score for pain and difficulty, calculated as total (pain score + total difficulty score) / 2. ",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Total COFAS score",
+        "description": "Total score according to Canadian Orthopaedics Foot and Ankle Society.",
+        "adl14_code": "at0031"
+    },
+    "at9000": {
+        "text": "Qualified real",
+        "description": "Qualified real",
+        "adl14_code": "at9000"
+    }
+}

@@ -1,0 +1,98 @@
+{
+    "id1": {
+        "text": "4AT",
+        "description": "Et screeningsverktøy for å oppdage delirium og kognitiv svikt.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard uspesifisert tidspunkt- eller intervallhendelse som kan defineres mer eksplisitt i et templat eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Årvåkenhet (forholder seg normalt til omgivelsene)",
+        "description": "",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Normal (helt årvåken, ikke urolig ved undersøkelse)",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Lett søvnig <10 sekunder etter oppvåkning, deretter normal",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Tydelig unormal(t)",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "AMT4 (forkortet mental vurdering)",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Ingen feil",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "1 feil",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "2 feil eller flere/ikke testbar",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Oppmerksomhet",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Oppgir 7 måneder eller flere korrekt",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Begynner, men klarer <7 måneder/avslår å begynne",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Ikke testbar (er uvel, døsig, uoppmerksom)",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Akutt endring eller fluktuasjon i tilstand",
+        "description": "",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Nei",
+        "description": "",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Ja",
+        "description": "",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Totalskår",
+        "description": "Summen av hvert parameter i 4AT.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0021"
+    }
+}

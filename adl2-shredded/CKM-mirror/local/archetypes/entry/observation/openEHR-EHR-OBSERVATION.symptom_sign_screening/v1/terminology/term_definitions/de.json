@@ -1,0 +1,130 @@
+{
+    "id1": {
+        "text": "Screening-Fragebogen zur Symptomen/Anzeichen",
+        "description": "Eine Reihe von Fragen und zugehörigen Antworten, die zum Screening auf Symptome oder Anzeichen verwendet werden.",
+        "comment": "Die Antworten können selbst berichtet werden.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beliebiges Ereignis",
+        "description": "Standardwert, ein undefinierter/s Zeitpunkt oder Intervallereignis, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Name des Symptoms/Anzeichens",
+        "description": "Identifizierung eines bestimmten Symptoms oder Anzeichens oder einer Gruppe von Symptomen oder Anzeichen nach Namen.",
+        "comment": "Die Kodierung des „Name des Symptoms/Anzeichens“ mit einer Terminologie wird nach Möglichkeit bevorzugt.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Vorhanden?",
+        "description": "Gibt es eine Vorgeschichte, bei der das spezifische Symptom oder Anzeichen vorhanden war?",
+        "comment": "In einem Template würde das Datenelement normalerweise in die spezifisch gestellte Frage umbenannt. Der vorgeschlagene Wertesatz kann für die lokale Verwendung angepasst werden, indem der Choice-Datentyp DV_TEXT oder DV_BOOLEAN verwendet wird, um jedem spezifischen Anwendungsfall zu entsprechen.",
+        "adl14_code": "at0005"
+    },
+    "id22": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Spezifisches Symptom/Anzeichen",
+        "description": "Details zu einem bestimmten Symptom oder Anzeichen oder zu einer bestimmten Gruppe von Symptomen oder Anzeichen, die für das Screening relevant sind.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Ja",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Nein",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "id27": {
+        "text": "Zusätzliche Angaben",
+        "description": "Strukturierte Angaben oder Fragen zum konkreten Symptom oder Anzeichen.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Unbekannt",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Irgendwelche Symptome oder Anzeichen?",
+        "description": "Gibt es eine Vorgeschichte von Symptomen oder Anzeichen im Zusammenhang mit dem Screening-Zweck?",
+        "comment": "In einem Template würde das Datenelement normalerweise in die spezifisch gestellte Frage umbenannt. Der vorgeschlagene Wertesatz kann für die lokale Verwendung angepasst werden, indem der Choice-Datentyp DV_TEXT oder DV_BOOLEAN verwendet wird, um jedem spezifischen Anwendungsfall zu entsprechen.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Auftreten",
+        "description": "Zeitpunkt der erstmaligen Erkennung eines für das Screening relevanten Symptoms oder Anzeichens.",
+        "comment": "Das Datenelement „Auftreten“ wurde absichtlich locker modelliert, um die unzähligen Möglichkeiten zu unterstützen, wie es in Fragebögen verwendet werden können, um zu erfassen, wann ein Symptom oder Anzeichen aufgetreten war. Die spezifische und beabsichtigte Semantik kann in einem Template weiter präzisiert werden.\r\n\r\nZum Beispiel: \r\nDatum/Uhrzeit für Beginn des Symptoms. Intervall von Datum/Uhrzeit für einen Zeitraum, z. B. zwischen 1940 und 1942. Text für Beschreibungen wie \"Unmittelbar nach der Operation\" oder \"Bis vor einer Woche\", \"Bis vor zwei Wochen\", \"Vor drei Wochen\". Dauer für das Alter der Person zu Beginn. Intervall der Dauer für das ungefähre Alter der Person zum Zeitpunkt des Beginns.",
+        "adl14_code": "at0029"
+    },
+    "at31": {
+        "text": "Ja",
+        "description": "",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Nein",
+        "description": "",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Unbekannt",
+        "description": "",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Zweck des Screenings",
+        "description": "Der Kontext oder Grund für das Screening.",
+        "comment": "Dieses Datenelement soll bei einer späteren Abfrage den Erhebungskontext für die Frage/Antwort-Gruppen bereitstellen. Es wird nicht erwartet, dass dieses Datenelement der Person belichtet wird, sondern nur in Daten gespeichert wird. \r\nZum Beispiel: \"Screening vor der Aufnahme\" oder der Name des eigentlichen Fragebogens.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Beschreibung über die spezifische Frage zum Symptom/Anzeichen, die nicht in anderen Bereichen erfasst wird.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Beschreibung",
+        "description": "Beschreibung über die Geschichte der Symptome oder Anzeichen, die für das Screening relevant sind.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Zeitpunkt",
+        "description": "Angabe des Zeitpunkts im Zusammenhang mit dem spezifischen Symptom oder Zeichen.\r\n",
+        "comment": "Das Datenelement „Zeitpunkt“ wurde bewusst locker modelliert, um die unzähligen Möglichkeiten zu unterstützen, wie es in Fragebögen verwendet werden kann, um zu erfassen, wann das spezifische Symptom oder Zeichen aufgetreten ist. Die spezifische und beabsichtigte Semantik kann in einem Template weiter verdeutlicht werden. Zum Beispiel: das tatsächliche Datum und/oder die tatsächliche Uhrzeit; die Start- und Stoppzeit für das Auftreten eines bestimmten Symptoms oder Zeichens; der Zeitraum, in dem das spezifische Symptom oder Zeichen auftrat; die Dauer des spezifischen Symptoms oder Anzeichens; das Alter der Person zum Zeitpunkt des Auftretens des spezifischen Symptoms oder Anzeichens; oder die Zeitspanne, seit es aufgetreten ist. Bei Verwendung des Datentyps DV_DATE_TIME ist ein Teildatum gültig, um nur ein Jahr aufzuzeichnen.",
+        "adl14_code": "at0037"
+    },
+    "id40": {
+        "text": "Zusätzliche Angaben",
+        "description": "Strukturierte Angaben oder Fragen zum Screening von Symptomen/Anzeichen.",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Unsicher",
+        "description": "",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "Unsicher",
+        "description": "",
+        "adl14_code": "at0041"
+    },
+    "ac9000": {
+        "text": "Irgendwelche Symptome oder Anzeichen? (synthesised)",
+        "description": "Gibt es eine Vorgeschichte von Symptomen oder Anzeichen im Zusammenhang mit dem Screening-Zweck? (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Vorhanden? (synthesised)",
+        "description": "Gibt es eine Vorgeschichte, bei der das spezifische Symptom oder Anzeichen vorhanden war? (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

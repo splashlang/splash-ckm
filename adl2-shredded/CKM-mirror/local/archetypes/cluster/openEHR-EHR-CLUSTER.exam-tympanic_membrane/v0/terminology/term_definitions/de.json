@@ -1,0 +1,413 @@
+{
+    "id1.1": {
+        "text": "Untersuchungsergebnisse",
+        "description": "Während der körperlichen Untersuchung eines Körpersystems oder einer anatomischen Struktur beobachtete Befunde.",
+        "adl14_code": "at0000.1"
+    },
+    "id2.1": {
+        "text": "Untersuchtes System oder untersuchte Struktur",
+        "description": "Identifizierung des untersuchten Körpersystems oder der anatomischen Struktur.",
+        "comment": "Wenn möglich wird die Kodierung des untersuchten Systems oder der untersuchten Struktur mit einer Terminologie bevorzugt.",
+        "adl14_code": "at0001.1"
+    },
+    "at0.1": {
+        "text": "Left tympanic membrane",
+        "description": "The left ear drum was examined.",
+        "adl14_code": "at0.1"
+    },
+    "at0.2": {
+        "text": "Right tympanic membrane",
+        "description": "The right ear drum was examined.",
+        "adl14_code": "at0.2"
+    },
+    "id0.3": {
+        "text": "View",
+        "description": "Description about the examiner's view of the tympanic membrane.",
+        "adl14_code": "at0.3"
+    },
+    "at0.4": {
+        "text": "Adequate",
+        "description": "The tympanic membrane was clearly visualised and the duration of view was sufficient; the clinical opinion of the state of the tympanic membrane is based on adequate information.",
+        "adl14_code": "at0.4"
+    },
+    "at0.5": {
+        "text": "Compromised",
+        "description": "The tympanic membrane was not clearly visualised and/or the duration of view was limited; the clinical opinion of the state of the tympanic membrane is based on limited information.",
+        "adl14_code": "at0.5"
+    },
+    "at0.6": {
+        "text": "Total occlusion",
+        "description": "The tympanic membrane was not visualised; a clinical opinion of the state of the tympanic membrane could not be formed.",
+        "adl14_code": "at0.6"
+    },
+    "id0.7": {
+        "text": "Reason for occlusion",
+        "description": "Narrative description of the reason for occlusion of view of the tympanic membrane.",
+        "comment": "For example: soft wax or a foreign body was present.",
+        "adl14_code": "at0.7"
+    },
+    "id0.8": {
+        "text": "Ventilation tube present?",
+        "description": "Is a ventilation tube observed in the tympanic membrane?",
+        "comment": "There is value in identifying the presence or absence of ventilation tubes in all examinations if ventilation tubes have previously been inserted. Please note: there is little value in recording the absence of ventilation tubes if they have never been inserted, unless it is not known if there has been previous insertion of ventilation tubes.",
+        "adl14_code": "at0.8"
+    },
+    "at0.9": {
+        "text": "Present",
+        "description": "A ventilation tube is observed in the tympanic membrane or ear canal.",
+        "adl14_code": "at0.9"
+    },
+    "at0.10": {
+        "text": "Absent",
+        "description": "A ventilation tube is not observed in the tympanic membrane or ear canal.",
+        "adl14_code": "at0.10"
+    },
+    "id0.11": {
+        "text": "Ventilation tube placement",
+        "description": "Observed placement of the ventilation tube (or grommet) in the tympanic membrane or the auditory canal.",
+        "comment": "This data element is redundant if ventilation tubes have been recorded as absent.",
+        "adl14_code": "at0.11"
+    },
+    "at0.12": {
+        "text": "In situ",
+        "description": "The ventilation tube is located in situ in the tympanic membrane.",
+        "adl14_code": "at0.12"
+    },
+    "at0.13": {
+        "text": "Partially extruded",
+        "description": "The ventilation tube is partially extruded from it's original position in the tympanic membrane.",
+        "adl14_code": "at0.13"
+    },
+    "at0.14": {
+        "text": "Extruded - remains in canal",
+        "description": "The ventilation tube has been extruded from the tympanic membrane but is visualised within the external auditory canal.",
+        "adl14_code": "at0.14"
+    },
+    "id0.15": {
+        "text": "Membrane intact?",
+        "description": "Is the tympanic membrane intact?",
+        "adl14_code": "at0.15"
+    },
+    "at0.16": {
+        "text": "Intact",
+        "description": "The tympanic membrane appears intact.",
+        "adl14_code": "at0.16"
+    },
+    "at0.17": {
+        "text": "Indeterminate",
+        "description": "It is not possible to determine if the tympanic membrane is intact or perforated.",
+        "adl14_code": "at0.17"
+    },
+    "at0.18": {
+        "text": "Perforated",
+        "description": "A perforation is observed in the tympanic membrane.",
+        "adl14_code": "at0.18"
+    },
+    "id0.19": {
+        "text": "Appearance",
+        "description": "Category describing the appearance of the tympanic membrane.",
+        "comment": "In most situations, this data element would only be recorded if the tympanic membrane is intact.",
+        "adl14_code": "at0.19"
+    },
+    "at0.20": {
+        "text": "Translucent",
+        "description": "The tympanic membrane appears translucent and healthy.",
+        "adl14_code": "at0.20"
+    },
+    "at0.21": {
+        "text": "Opaque",
+        "description": "The tympanic membrane appears dull and opaque.",
+        "adl14_code": "at0.21"
+    },
+    "id0.22": {
+        "text": "Colour",
+        "description": "Description of the overall colour of the tympanic membrane.",
+        "comment": "For example: red, bluish, or yellow.",
+        "adl14_code": "at0.22"
+    },
+    "id0.23": {
+        "text": "Surface features",
+        "description": "Features observed on the surface of the tympanic membrane.",
+        "comment": "May be coded with an external terminology, if desired, and be expressed as multiple occurrences.",
+        "adl14_code": "at0.23"
+    },
+    "id0.24": {
+        "text": "Location of tympanosclerosis",
+        "description": "Description of the location of any tympanosclerosis observed on the tympanic membrane.",
+        "comment": "May be coded with an external terminology, if desired, and be expressed as multiple occurrences for multiple sites.",
+        "adl14_code": "at0.24"
+    },
+    "id0.25": {
+        "text": "Position of tympanic membrane",
+        "description": "Description of the position of the tympanic membrane.",
+        "adl14_code": "at0.25"
+    },
+    "at0.26": {
+        "text": "Neutral",
+        "description": "The tympanic membrane is in a normal, neutral position - neither bulging or retracted.",
+        "adl14_code": "at0.26"
+    },
+    "at0.27": {
+        "text": "Retracted",
+        "description": "The tympanic membrane appears to be retracted.",
+        "adl14_code": "at0.27"
+    },
+    "at0.28": {
+        "text": "Bulging",
+        "description": "The tympanic membrane appears to be bulging.",
+        "adl14_code": "at0.28"
+    },
+    "at0.29": {
+        "text": "Indeterminate",
+        "description": "The position of the tympanic membrane is is not able to be determined.",
+        "adl14_code": "at0.29"
+    },
+    "id0.30": {
+        "text": "Retraction description",
+        "description": "Narrative description of the retraction of the tympanic membrane.",
+        "adl14_code": "at0.30"
+    },
+    "id5.1": {
+        "text": "Untersuchungsergebnisse",
+        "description": "Strukturierte Angaben zu den Ergebnissen der körperlichen Untersuchung.",
+        "adl14_code": "at0004.1"
+    },
+    "id0.31": {
+        "text": "Fluid level presence",
+        "description": "Finding of a fluid level behind the tympanic membrane.",
+        "adl14_code": "at0.31"
+    },
+    "at0.32": {
+        "text": "Present",
+        "description": "A fluid level is observed behind the tympanic membrane.",
+        "adl14_code": "at0.32"
+    },
+    "at0.33": {
+        "text": "Absent",
+        "description": "A fluid level is not observed behind the tympanic membrane.",
+        "adl14_code": "at0.33"
+    },
+    "id0.34": {
+        "text": "Fluid level description",
+        "description": "Narrative description of the fluid level and other related features observed behind the tympanic membrane.",
+        "comment": "For example: presence of bubbles.",
+        "adl14_code": "at0.34"
+    },
+    "id0.35": {
+        "text": "Mobility",
+        "description": "Description of mobility of the tympanic membrane.",
+        "comment": "Occurrences has been set to 0..* to enable multiple methods of observing mobility to be recorded. For example: 'Mobility (Pneumatic Otoscopy'; or 'Mobility (Valsalva) with Mobile or Indeterminate as only appropriate value set.",
+        "adl14_code": "at0.35"
+    },
+    "at0.36": {
+        "text": "Immobile",
+        "description": "Minimal or no movement of the tympanic membrane is observed when positive pressure is applied.",
+        "adl14_code": "at0.36"
+    },
+    "at0.37": {
+        "text": "Hypomobile",
+        "description": "Less than 1mm inward (medial) movement of the tympanic membrane is observed when positive pressure is applied.",
+        "adl14_code": "at0.37"
+    },
+    "at0.38": {
+        "text": "Mobile",
+        "description": "Crisp, inward (medial) movement (approx 1mm) when positive pressure is applied.",
+        "adl14_code": "at0.38"
+    },
+    "at0.39": {
+        "text": "Hypermobile",
+        "description": "Exaggerated movement of the tympanic membrane is observed when positive pressure is applied.",
+        "adl14_code": "at0.39"
+    },
+    "at0.40": {
+        "text": "Indeterminate",
+        "description": "It is not possible to determine the amount of movement of the tympanic membrane.",
+        "adl14_code": "at0.40"
+    },
+    "id0.41": {
+        "text": "Perforation description",
+        "description": "Narrative description of the perforation of the tympanic membrane.",
+        "adl14_code": "at0.41"
+    },
+    "id0.42": {
+        "text": "Perforation size",
+        "description": "Estimation of the size of the tympanic membrane perforation, based on anatomical landmarks.",
+        "comment": "Many clinicians record perforations between the well defined 'pinhole' and 'subtotal' perforations using a variety of terms with inconsistent usage and definitions, such as small, medium and large. 'Intermediate' has been proposed as a means to minimise inter-clinician variability for documenting the size of all perforations falling between the 'pinhole' and 'subtotal' definitions. If more detail is required, then measurement of the perforation should be recorded.",
+        "adl14_code": "at0.42"
+    },
+    "at0.43": {
+        "text": "Pinhole",
+        "description": "The perforation is the size of a pinhole.",
+        "adl14_code": "at0.43"
+    },
+    "at0.44": {
+        "text": "Intermediate",
+        "description": "The perforation is larger than a pinhole but smaller than a subtotal perforation.",
+        "adl14_code": "at0.44"
+    },
+    "at0.45": {
+        "text": "Subtotal",
+        "description": "The perforation is subtotal: the pars tensa is absent but the perforation does not include the annulus.",
+        "adl14_code": "at0.45"
+    },
+    "at0.46": {
+        "text": "Total",
+        "description": "The tympanic membrane is essentially absent.",
+        "adl14_code": "at0.46"
+    },
+    "id0.47": {
+        "text": "Intermediate estimation",
+        "description": "Qualification about the size of an intermediate perforation.",
+        "adl14_code": "at0.47"
+    },
+    "at0.48": {
+        "text": "<40%",
+        "description": "The intermediate perforation is less than 40% of the area of the tympanic membrane.",
+        "adl14_code": "at0.48"
+    },
+    "at0.49": {
+        "text": ">40%",
+        "description": "The intermediate perforation is greater than 40% of the area of the tympanic membrane.",
+        "adl14_code": "at0.49"
+    },
+    "id0.50": {
+        "text": "Length of perforation",
+        "description": "Direct measurement of the longest axis of the perforation.",
+        "comment": "Usually measured from a photograph.",
+        "adl14_code": "at0.50"
+    },
+    "id0.51": {
+        "text": "Width of perforation",
+        "description": "Direct measurement of the shortest axis of the perforation.",
+        "comment": "Usually measured from a photograph.",
+        "adl14_code": "at0.51"
+    },
+    "id0.52": {
+        "text": "Pars flaccida vs pars tensa?",
+        "description": "Description of the region of the tympanic membrane perforation.",
+        "comment": "To document explicitly whether the perforation is located in the Pars flaccida and may be potentially unsafe. If 'Total' or 'Subtotal' is selected in 'Estimation of Size' data element then this data element becomes redundant.",
+        "adl14_code": "at0.52"
+    },
+    "at0.53": {
+        "text": "Pars flaccida",
+        "description": "The perforation is located in the pars flaccida.",
+        "adl14_code": "at0.53"
+    },
+    "at0.54": {
+        "text": "Pars tensa",
+        "description": "The perforation is located in the pars tensa.",
+        "adl14_code": "at0.54"
+    },
+    "id0.55": {
+        "text": "Marginal vs central?",
+        "description": "Location of the tympanic membrane perforation.",
+        "comment": "To document explicitly whether the perforation is located marginally, and therefore might be clinically unsafe. If 'Total' is selected in 'Estimation of Size' data element then this data element becomes redundant.",
+        "adl14_code": "at0.55"
+    },
+    "at0.56": {
+        "text": "Marginal",
+        "description": "The perforation involves the annulus of the tympanic membrane.",
+        "adl14_code": "at0.56"
+    },
+    "at0.57": {
+        "text": "Central",
+        "description": "The perforation is not involving the annulus and is bounded on all sides by the remnant of the tympanic membrane.",
+        "adl14_code": "at0.57"
+    },
+    "id0.58": {
+        "text": "Anterior?",
+        "description": "Is an anterior perforation present?",
+        "comment": "To document the presence of perforation in the anterior portions of the pars tensa, which can be more difficult to manage than perforations elsewhere. If 'Total' or 'Subtotal' is selected in 'Estimation of Size' data element then this data element becomes redundant.",
+        "adl14_code": "at0.58"
+    },
+    "at0.59": {
+        "text": "Present",
+        "description": "An anterior perforation is present in the pars tensa.",
+        "adl14_code": "at0.59"
+    },
+    "at0.60": {
+        "text": "Absent",
+        "description": "An anterior perforation is not present in the pars tensa.",
+        "adl14_code": "at0.60"
+    },
+    "id0.61": {
+        "text": "Edge",
+        "description": "Narrative description of the edge of the perforation.",
+        "adl14_code": "at0.61"
+    },
+    "ac0.9000": {
+        "text": "Untersuchtes System oder untersuchte Struktur (synthesised)",
+        "description": "Identifizierung des untersuchten Körpersystems oder der anatomischen Struktur. (synthesised)",
+        "adl14_code": "ac0.9000"
+    },
+    "ac0.9001": {
+        "text": "View (synthesised)",
+        "description": "Description about the examiner's view of the tympanic membrane. (synthesised)",
+        "adl14_code": "ac0.9001"
+    },
+    "ac0.9002": {
+        "text": "Appearance (synthesised)",
+        "description": "Category describing the appearance of the tympanic membrane. (synthesised)",
+        "adl14_code": "ac0.9002"
+    },
+    "ac0.9003": {
+        "text": "Membrane intact? (synthesised)",
+        "description": "Is the tympanic membrane intact? (synthesised)",
+        "adl14_code": "ac0.9003"
+    },
+    "ac0.9004": {
+        "text": "Ventilation tube present? (synthesised)",
+        "description": "Is a ventilation tube observed in the tympanic membrane? (synthesised)",
+        "adl14_code": "ac0.9004"
+    },
+    "ac0.9005": {
+        "text": "Ventilation tube placement (synthesised)",
+        "description": "Observed placement of the ventilation tube (or grommet) in the tympanic membrane or the auditory canal. (synthesised)",
+        "adl14_code": "ac0.9005"
+    },
+    "ac0.9006": {
+        "text": "Fluid level presence (synthesised)",
+        "description": "Finding of a fluid level behind the tympanic membrane. (synthesised)",
+        "adl14_code": "ac0.9006"
+    },
+    "ac0.9007": {
+        "text": "Mobility (synthesised)",
+        "description": "Description of mobility of the tympanic membrane. (synthesised)",
+        "adl14_code": "ac0.9007"
+    },
+    "ac0.9008": {
+        "text": "Position of tympanic membrane (synthesised)",
+        "description": "Description of the position of the tympanic membrane. (synthesised)",
+        "adl14_code": "ac0.9008"
+    },
+    "ac0.9009": {
+        "text": "Perforation size (synthesised)",
+        "description": "Estimation of the size of the tympanic membrane perforation, based on anatomical landmarks. (synthesised)",
+        "adl14_code": "ac0.9009"
+    },
+    "ac0.9010": {
+        "text": "Intermediate estimation (synthesised)",
+        "description": "Qualification about the size of an intermediate perforation. (synthesised)",
+        "adl14_code": "ac0.9010"
+    },
+    "at0.9011": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at0.9011"
+    },
+    "ac0.9012": {
+        "text": "Pars flaccida vs pars tensa? (synthesised)",
+        "description": "Description of the region of the tympanic membrane perforation. (synthesised)",
+        "adl14_code": "ac0.9012"
+    },
+    "ac0.9013": {
+        "text": "Marginal vs central? (synthesised)",
+        "description": "Location of the tympanic membrane perforation. (synthesised)",
+        "adl14_code": "ac0.9013"
+    },
+    "ac0.9014": {
+        "text": "Anterior? (synthesised)",
+        "description": "Is an anterior perforation present? (synthesised)",
+        "adl14_code": "ac0.9014"
+    }
+}

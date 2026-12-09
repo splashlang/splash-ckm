@@ -1,0 +1,89 @@
+{
+    "id1": {
+        "text": "Assessment of Blood Consumption (ABC) Score",
+        "description": "Tool used as a rapid and initial assessment of the need for massive transfusion in acutely injured patients.",
+        "comment": "ABC score was the simplest and the quickest, but least accurate (13.1%), in an efficiency assessment of massive transfusion scoring systems, when compared with trauma associated severe haemorrhage (TASH) and emergency transfusion score (ETS).",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Penetrating trauma",
+        "description": "Did the patient's trauma involve a penetrating mechanism?",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "No",
+        "description": "No penetrating injury at assessment.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Yes",
+        "description": "Penetrating injury present at assessment.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Systolic blood pressure (SBP)",
+        "description": "What was the systolic blood pressure at initial assessment?",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": ">90 mmHg",
+        "description": "SBP at initial assssment greater than 90 mmHg.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "≤90 mmHg",
+        "description": "SBP at initial assessment less than or equals 90 mmHg.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Heart rate",
+        "description": "What was the heart rate at initial assessment?",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "<120 /min",
+        "description": "Heart rate at initial assessment less than 120 /min.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "≥120 /min",
+        "description": "Heart rate at initial assessment greater than or equals 120 /min.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Focused assessment with sonography for trauma (FAST)",
+        "description": "What was the result of a FAST scan?",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Negative",
+        "description": "Negative FAST scan.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Positive",
+        "description": "Positive FAST scan.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Total score",
+        "description": "Sum of the individual scores assigned for each of the contributing variables.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Comment",
+        "description": "Additional narrative about the ABC score, not captured in other fields.",
+        "adl14_code": "at0017"
+    },
+    "id20": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0019"
+    }
+}

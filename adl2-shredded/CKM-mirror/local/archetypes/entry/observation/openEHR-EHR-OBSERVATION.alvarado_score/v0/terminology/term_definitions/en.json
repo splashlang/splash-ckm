@@ -1,0 +1,143 @@
+{
+    "id1": {
+        "text": "Alvarado score",
+        "description": "Clinical scoring system used to determine the likelihood of appendicitis based on symptoms, signs and laboratory test results.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Right lower quadrant tenderness?",
+        "description": "Score 2 if positive.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Elevated temperature (>37.3°C or 99.1°F)?",
+        "description": "Score 1 if positive.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Rebound tenderness?",
+        "description": "Score 1 if positive.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Migration of pain to the right lower quadrant?",
+        "description": "Score 1 if positive.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Anorexia?",
+        "description": "Score 1 if positive.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Nausea or vomiting?",
+        "description": "Score 1 if positive.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Leukocytosis > 10,000?",
+        "description": "Score 2 if positive.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Leukocyte left shift",
+        "description": "Score 1 if positive.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Total score",
+        "description": "The sum of each ordinal score recorded for each of the eight component responses.",
+        "adl14_code": "at0012"
+    },
+    "at14": {
+        "text": "No",
+        "description": "*",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Yes",
+        "description": "*",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "No",
+        "description": "*",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Yes",
+        "description": "*",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "No",
+        "description": "*",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Yes",
+        "description": "*",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "No",
+        "description": "*",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Yes",
+        "description": "*",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "No",
+        "description": "*",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Yes",
+        "description": "*",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "No",
+        "description": "*",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Yes",
+        "description": "*",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "No",
+        "description": "*",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Yes",
+        "description": "*",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "No",
+        "description": "*",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Yes",
+        "description": "*",
+        "adl14_code": "at0029"
+    },
+    "id32": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0031"
+    }
+}

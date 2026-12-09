@@ -1,0 +1,284 @@
+{
+    "id1": {
+        "text": "Pulso/Batimento Cardíaco",
+        "description": "*The rate and associated attributes for a pulse or heart beat. (en)",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Algum evento",
+        "description": "Predefinido, ponto não especificado ou evento de intervalo que pode ser explicitamente definido em um modelo ou em tempo de execução.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Frequência",
+        "description": "*The rate of the pulse or heart beat, measured in beats per minute. (en)",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Regular?",
+        "description": "O pulso ou frequência cardíaca é regular?",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Regular",
+        "description": "O padrão é regular.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Irregular regularmente",
+        "description": "O padrão é irregular em um padrão regular. Por exemplo: a cada \"n\" batimentos existe uma irregularidade.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Irregular irregularmente",
+        "description": "O padrão é irregular de forma caótica e imprevisível. Por exemplo, fibrilação atrial.",
+        "adl14_code": "at0008"
+    },
+    "id14": {
+        "text": "Posição",
+        "description": "A posição do corpo do sujeito da atenção durante a observação.",
+        "adl14_code": "at0013"
+    },
+    "at1000": {
+        "text": "Deitado",
+        "description": "O sujeito estava deitado.",
+        "adl14_code": "at1000"
+    },
+    "at1001": {
+        "text": "Sentado",
+        "description": "O sujeito estava sentado (por exemplo, na cama ou cadeira)",
+        "adl14_code": "at1001"
+    },
+    "at1002": {
+        "text": "Reclinado",
+        "description": "O sujeito estava reclinado em um ângulo aproximado de 45°, com as pernas elevadas ao nível da pelve.",
+        "adl14_code": "at1002"
+    },
+    "at1003": {
+        "text": "Em pé",
+        "description": "O sujeito estava em pé, andando ou correndo.",
+        "adl14_code": "at1003"
+    },
+    "id1005": {
+        "text": "Presença",
+        "description": "Presença de pulso ou batimento cardíaco.",
+        "comment": "*It can be implied that the pulse or heart beat is present if Rate >0 /min. (en)",
+        "adl14_code": "at1005"
+    },
+    "id1013": {
+        "text": "Dispositivo",
+        "description": "Detalhes sobre o dispositivo usado para mensurar a frequência do pulso ou frequência cardíaca.",
+        "adl14_code": "at1013"
+    },
+    "id1017": {
+        "text": "Esforço",
+        "description": "Detalhes sobre o esforço físico que está sendo realizado durante o exame.",
+        "adl14_code": "at1017"
+    },
+    "id1018": {
+        "text": "Fatores de confusão",
+        "description": "Descrição narrativa sobre quaisquer fatores incidentais que possam afetar a interpretação dos achados físicos.",
+        "comment": "Por exemplo, presença de marcapasso, nível de ansiedade, dor ou febre, etc.",
+        "adl14_code": "at1018"
+    },
+    "id1019": {
+        "text": "Método",
+        "description": "Método utilizado para observar o pulso ou frequência cardíaca.",
+        "comment": "Por exemplo, ausculta ou monitorização eletrônica.",
+        "adl14_code": "at1019"
+    },
+    "id1022": {
+        "text": "Descrição clínica",
+        "description": "Narrativa da descrição sobre o pulso ou batimento cardíaco.",
+        "adl14_code": "at1022"
+    },
+    "id1023": {
+        "text": "Interpretação clínica",
+        "description": "Palavra única, frase ou breve descrição que representa o significado clínico e significância do pulso ou batimento cardíaco, incluindo o ritmo.",
+        "comment": "A codificação com uma terminologia é preferida, quando possível. Por exemplo: bradicardia, extrassístoles ou ritmo sinusal. São permitidas várias afirmações.",
+        "adl14_code": "at1023"
+    },
+    "at1024": {
+        "text": "Presente",
+        "description": "Um pulso ou batimento cardíaco podem ser detectados.",
+        "adl14_code": "at1024"
+    },
+    "at1025": {
+        "text": "Não detectado",
+        "description": "Um pulso ou batimento cardíaco não podem ser detectados.",
+        "adl14_code": "at1025"
+    },
+    "at1028": {
+        "text": "Irregular",
+        "description": "O padrão é irregular.",
+        "adl14_code": "at1028"
+    },
+    "id1030": {
+        "text": "Característica",
+        "description": "Descrição da característica do pulso ou batimento cardíaco.",
+        "comment": "A codificação com uma terminologia é desejada, quando possível. Por exemplo: cheio, filiforme, delimitado, aumento lento ou em colapso. Múltiplos termos podem ser registrados.",
+        "adl14_code": "at1030"
+    },
+    "at1032": {
+        "text": "Palpação",
+        "description": "Os resultados são observados pelo toque físico no sujeito do cuidado pelo observador.",
+        "adl14_code": "at1032"
+    },
+    "at1033": {
+        "text": "Ausculta",
+        "description": "Os resultados são observados com a ajuda de um dispositivo, como um estetoscópio.",
+        "adl14_code": "at1033"
+    },
+    "at1034": {
+        "text": "Automática, não invasiva",
+        "description": "Os resultados são observados de forma não invasiva utilizando um dispositivo como um oxímetro de pulso ou um estetoscópio.",
+        "adl14_code": "at1034"
+    },
+    "id1036": {
+        "text": "Máximo",
+        "description": "Frequência de pulso ou frequência cardíaca máximos observados durante o período de esforço.",
+        "adl14_code": "at1036"
+    },
+    "id1037": {
+        "text": "Local do corpo",
+        "description": "Local do corpo onde o pulso ou batimento cardíaco foram observados.",
+        "adl14_code": "at1037"
+    },
+    "at1038": {
+        "text": "Artéria Radial - Esquerda",
+        "description": "A artéria radial esquerda.",
+        "adl14_code": "at1038"
+    },
+    "at1039": {
+        "text": "Artéria Radial Direita",
+        "description": "A artéria radial direita.",
+        "adl14_code": "at1039"
+    },
+    "at1040": {
+        "text": "Coração",
+        "description": "A região do coração.",
+        "adl14_code": "at1040"
+    },
+    "at1041": {
+        "text": "Artéria Carótida Esquerda",
+        "description": "A artéria carótida esquerda.",
+        "adl14_code": "at1041"
+    },
+    "at1042": {
+        "text": "Artéria Carótida Direita",
+        "description": "A artéria carótida direita.",
+        "adl14_code": "at1042"
+    },
+    "at1043": {
+        "text": "Artéria Femural Esquerda",
+        "description": "A artéria femural esquerda.",
+        "adl14_code": "at1043"
+    },
+    "at1044": {
+        "text": "Artéria femural Direita",
+        "description": "A artéria femural direita.",
+        "adl14_code": "at1044"
+    },
+    "at1047": {
+        "text": "Dedo",
+        "description": "Um dedo inespecífico.",
+        "adl14_code": "at1047"
+    },
+    "at1048": {
+        "text": "Artéria Braquial Esquerda",
+        "description": "A artéria braquial esquerda.",
+        "adl14_code": "at1048"
+    },
+    "at1049": {
+        "text": "Artéria Braquial Direita",
+        "description": "A artéria braquial direita.",
+        "adl14_code": "at1049"
+    },
+    "at1050": {
+        "text": "Automática, invasiva",
+        "description": "Os achados são observados de forma invasiva utilizando um dispositivo como um catéter arterial.",
+        "adl14_code": "at1050"
+    },
+    "at1051": {
+        "text": "Lobo da orelha",
+        "description": "Um lobo da orelha inespecífico.",
+        "adl14_code": "at1051"
+    },
+    "at1054": {
+        "text": "Dedo do pé",
+        "description": "Um dedo do pé inespecífico.",
+        "adl14_code": "at1054"
+    },
+    "id1055": {
+        "text": "Tipo irregular",
+        "description": "Padrão mais específico de um pulso ou batimento cardíaco irregular.",
+        "comment": "A seleção de um valor a partir deste conjunto de valores só é válida se 'Irregular' for selecionado a partir do elemento de dados 'Regularidade'.",
+        "adl14_code": "at1055"
+    },
+    "id1056": {
+        "text": "Extensão",
+        "description": "Informações adicionais necessárias para capturar conteúdo local ou alinhar com outros modelos/formalismos de referência.",
+        "comment": "Por exemplo: requisitos de informação local ou metadados adicionais para alinhar com equivalentes FHIR ou CIMI.",
+        "adl14_code": "at1056"
+    },
+    "at1057": {
+        "text": "Interpretação clínica",
+        "description": "Etiqueta genérica para permitir qualquer ou todas as declarações sobre o pulso ou batimento cardíaco.",
+        "adl14_code": "at1057"
+    },
+    "at1058": {
+        "text": "Ritmo",
+        "description": "Conclusão específica sobre o ritmo do pulso ou batimento cardíaco, extraído de uma combinação da freqüência cardíaca, padrão e outras características observadas no exame.",
+        "adl14_code": "at1058"
+    },
+    "id1059": {
+        "text": "Comentários",
+        "description": "Narrativa adicional sobre o pulso ou batimento cardíaco achados não capturados em outros campos.",
+        "adl14_code": "at1059"
+    },
+    "ac9000": {
+        "text": "Presença (synthesised)",
+        "description": "Presença de pulso ou batimento cardíaco. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Frequency (en)",
+        "description": "* Frequency (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Regular? (synthesised)",
+        "description": "O pulso ou frequência cardíaca é regular? (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Tipo irregular (synthesised)",
+        "description": "Padrão mais específico de um pulso ou batimento cardíaco irregular. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Interpretação clínica (synthesised)",
+        "description": "Palavra única, frase ou breve descrição que representa o significado clínico e significância do pulso ou batimento cardíaco, incluindo o ritmo. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "Posição (synthesised)",
+        "description": "A posição do corpo do sujeito da atenção durante a observação. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "at9006": {
+        "text": "* maximum (en)",
+        "description": "* maximum (en)",
+        "adl14_code": "at9006"
+    },
+    "ac9007": {
+        "text": "Método (synthesised)",
+        "description": "Método utilizado para observar o pulso ou frequência cardíaca. (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "Local do corpo (synthesised)",
+        "description": "Local do corpo onde o pulso ou batimento cardíaco foram observados. (synthesised)",
+        "adl14_code": "ac9008"
+    }
+}

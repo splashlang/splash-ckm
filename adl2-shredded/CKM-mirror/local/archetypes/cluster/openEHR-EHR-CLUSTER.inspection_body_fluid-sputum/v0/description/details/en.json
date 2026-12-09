@@ -1,0 +1,15 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record the findings observed during the macroscopic inspection (including odour) of sputum.",
+    "use": "Use to record a narrative description, structured details and clinical interpretation about findings observed during the inspection (including odour) of sputum.\r\n\r\nThis archetype has been specifically designed to be used as the framework for recording details about examination of sputum. It may be used:\r\n- in the 'Examination findings' SLOT within many of the CLUSTER.exam family of archetypes and related inspection archetypes;\r\n- in the 'Physical properties' SLOT within the CLUSTER.specimen archetype; and\r\n- within other OBSERVATION or CLUSTER archetypes, where clinically appropriate.\r\n\r\nThe CLUSTER.exclusion_exam archetype can be nested within the 'Examination not done' SLOT to optionally record explicit details about the examination not being performed.\r\n\r\nWhile this archetype will most likely be used in the context of a living subject, it is also appropriate to use in recording autopsy findings.\r\n\r\nUse to incorporate the narrative descriptions of clinical findings within existing or legacy clinical systems into an archetyped format, using the 'Clinical description' data element.",
+    "misuse": "Not to be used to record the inspection of body fluids other than sputum - use the parent CLUSTER.inspection_body_fluid or other appropriate specialisations for this purpose.\r\n\r\nNot to be used to record the inspection of blood or blood clots, but only to record the presence of blood or blood clots within sputum.\r\n\r\nNot to be used for recording measurements of sputum volume - use OBSERVATION archetypes for this purpose. For example: OBSERVATION.fluid_output.\r\n\r\nNot to be used to record details about a non-physiological fluid.\r\n\r\nNot to be used for recording the clinical history - use specific OBSERVATION and CLUSTER archetypes. For example: OBSERVATION.story and CLUSTER.symptom_sign.",
+    "keywords": [
+        "sputum",
+        "phlegm",
+        "mucus",
+        "airway",
+        "cough",
+        "haemoptysis",
+        "hemoptysis"
+    ]
+}

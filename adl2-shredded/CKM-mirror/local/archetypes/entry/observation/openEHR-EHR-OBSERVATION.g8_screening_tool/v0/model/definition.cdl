@@ -1,0 +1,127 @@
+	OBSERVATION[id1] matches {
+		data matches {
+			HISTORY[id2] matches {
+				events cardinality matches {1..*; unordered} matches {
+					EVENT[id3] matches {
+						data matches {
+							ITEM_TREE[id4] matches {
+								items cardinality matches {0..*; unordered} matches {
+									ELEMENT[id5] occurrences matches {0..1} matches {
+										value matches {
+											DV_SCALE[id9001] matches {
+												[value, symbol] matches {
+													[{0.0}, {[at38]}],
+													[{1.0}, {[at39]}],
+													[{2.0}, {[at40]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id9] occurrences matches {0..1} matches {
+										value matches {
+											DV_SCALE[id9002] matches {
+												[value, symbol] matches {
+													[{0.0}, {[at9]}],
+													[{1.0}, {[at10]}],
+													[{2.0}, {[at11]}],
+													[{3.0}, {[at12]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id14] occurrences matches {0..1} matches {
+										value matches {
+											DV_SCALE[id9003] matches {
+												[value, symbol] matches {
+													[{0.0}, {[at14]}],
+													[{1.0}, {[at15]}],
+													[{2.0}, {[at16]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id18] occurrences matches {0..1} matches {
+										value matches {
+											DV_SCALE[id9004] matches {
+												[value, symbol] matches {
+													[{0.0}, {[at18]}],
+													[{1.0}, {[at19]}],
+													[{2.0}, {[at20]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id22] occurrences matches {0..1} matches {
+										value matches {
+											DV_SCALE[id9005] matches {
+												[value, symbol] matches {
+													[{0.0}, {[at22]}],
+													[{1.0}, {[at23]}],
+													[{2.0}, {[at24]}],
+													[{3.0}, {[at25]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id27] occurrences matches {0..1} matches {
+										value matches {
+											DV_SCALE[id9006] matches {
+												[value, symbol] matches {
+													[{0.0}, {[at27]}],
+													[{1.0}, {[at28]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id30] occurrences matches {0..1} matches {
+										value matches {
+											DV_SCALE[id9007] matches {
+												[value, symbol] matches {
+													[{0.0}, {[at45]}],
+													[{0.5}, {[at46]}],
+													[{1.0}, {[at47]}],
+													[{2.0}, {[at48]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id32] occurrences matches {0..1} matches {
+										value matches {
+											DV_SCALE[id9008] matches {
+												[value, symbol] matches {
+													[{0.0}, {[at32]}],
+													[{1.0}, {[at33]}],
+													[{2.0}, {[at34]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id36] occurrences matches {0..1} matches {
+										value matches {
+											DV_QUANTITY[id9009] matches {
+												property matches {[at9000]}
+												magnitude matches {|0.0..17.0|}
+												units matches {"1"}
+												precision matches {1}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id50] matches {
+				items cardinality matches {0..*; unordered} matches {
+					allow_archetype CLUSTER[id52] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+

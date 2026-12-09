@@ -1,0 +1,63 @@
+{
+    "id1": {
+        "text": "Living arrangement",
+        "description": "The circumstances about an individual living alone or with others.",
+        "comment": "This information will provide a sense of the level of support, both physically and emotionally, to which an individual may have access.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Description",
+        "description": "Narrative description about the living arrangements.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Living arrangement",
+        "description": "Single word or phrase that describes if an individual usually resides alone or with others.",
+        "comment": "Coding of the living arrangement with a terminology is preferred, where possible. The value sets for this data element are likely to vary between jurisdictions - it is anticipated that they will usually be set within a use-case specific template. For example: 'lives alone'; 'lives with family'; or 'lives with others'.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Household type",
+        "description": "Single word or phrase that describes the composition or structure of the household.",
+        "comment": "Coding of the household composition with a terminology is preferred, where possible. For example: single; sole parent with children aged less than 16 years; couple; couple with children aged less than 16 years; family; family with other non-related members present; or group of unrelated adults.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Household description",
+        "description": "Narrative description about the individuals who reside together, including sharing meals, economic resources and/or living space.",
+        "comment": "For example: a nuclear family, varieties of blended families, a student share house, a group home, or a single person living alone.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Number of household members",
+        "description": "The number of individuals who belong to the household.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Additional details",
+        "description": "Further details about the living arrangement.",
+        "comment": "This SLOT may be used to nest additional archetypes describing additional details about living arrangements that may be local to a jurisdiction.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Comment",
+        "description": "Additional narrative about the living arrangement not captured in other fields.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Last updated",
+        "description": "The date this summary was last updated.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Houshold members",
+        "description": "Name of the members of the houshold.",
+        "adl14_code": "at0013"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record information about the nutrients consumed by an individual for nourishment.",
+    "use": "Use to record information about the nutrients consumed by an individual for nourishment.\r\n\r\nThis archetype has been designed to capture measurements about the consumption of the common groupings of nutrients. Add CLUSTER.macronutrients and CLUSTER.micronutrients into the 'Details' SLOT in a template in order to record consumption measurements for specific nutrients.",
+    "misuse": "No to be used to record measurements of vitamins and minerals in blood analyses - use the OBSERVATION.laboratory_test for this purpose.",
+    "keywords": [
+        "nutrients",
+        "diet"
+    ]
+}

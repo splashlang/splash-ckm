@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere patologisk klassifikasjon og gradering av maligne tumorer ved å bruke TNM-systemet.",
+    "use": "For å registrere patologisk klassifikasjon og gradering av maligne tumorer, ved å bruke TNM-systemet, betegnet som pTNM.\r\n\r\nArketypen er laget for å benyttes i en ENTRY arketype som vil gi den kliniske eller patologiske konteksten, samt typen tumor for TNM registreringen. For eksempel: I SLOTet \"Spesifikke detaljer\" i arketypen EVALUATION.problem_diagnose (Problem/diagnose), eller nøstet i en relevant patologirelatert CLUSTER-arketype som igjen nøstes i laboratoriesvar-arketypen. (OBSERVATION.laboratory_test_result).\r\n\r\nHver kreftform har et sett av unike TNM klassifikasjonsverdier. Det antas at denne arketypen blir tilpasset for å ivareta de unike kravene til hver tumortype i henhold til aktuell utgave av TNM-klassifikasjonen. Dette vil gjøres enten ved å bruke en spesialisering av arketypen eller i et templat.\r\n\r\nFor noen bestemte kreftformer, som Hodgkins eller non-Hodgkins lymfom vil andre klassifikasjonssystemer benyttes for å angi omfang av sykdom eller prognose. I disse tilfellene vil kun stadium defineres.",
+    "misuse": "Skal ikke brukes for å registrere klinisk TNM-klassifikasjon. Bruk arketypen CLUSTER.tnm (TNM-klassifikasjon klinisk) for dette formålet.",
+    "keywords": [
+        "TNM, kreft, svulst, tumor, cTNM, gradering, staging, malignitet, klassifikasjon, gruppering, stage, neoplasi, neoplastisk vekst, metastase, spredning, canser, cancer, malign tumor, stadie, stadium, carcinoma, karsinom"
+    ]
+}

@@ -1,0 +1,7 @@
+	SECTION[id1.1] matches {
+		items matches {
+			use_archetype OBSERVATION[id0.9004, openEHR-EHR-OBSERVATION.t_slovenia_res_primary-height.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[id0.9005, openEHR-EHR-OBSERVATION.t_slovenia_res_primary-body_weight.v1] occurrences matches {0..1} 
+		}
+	}
+

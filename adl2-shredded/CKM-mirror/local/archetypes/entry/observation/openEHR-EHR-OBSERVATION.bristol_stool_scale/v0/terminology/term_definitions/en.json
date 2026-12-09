@@ -1,0 +1,68 @@
+{
+    "id1": {
+        "text": "Bristol stool scale",
+        "description": "Classification of faeces characteristics according to the Bristol Stool Scale/Score.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Point-in-time",
+        "description": "Default, unspecified point in time event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Comment",
+        "description": "Additional narrative about the stool scale, not captured in other fields.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Bristol stool scale",
+        "description": "A score to assess the characteristics of faeces after defaecation.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Separate hard lumps, like nuts (hard to pass)",
+        "description": "Stool consists of separate hard lumps, like nuts (hard to pass).",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Sausage-shaped, but lumpy",
+        "description": "Stool is sausage-shaped, but lumpy.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Like a sausage but with cracks on its surface",
+        "description": "Stool is like a sausage but with cracks on its surface.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Like a sausage or snake, smooth and soft",
+        "description": "Stool is like a sausage or snake, smooth and soft.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Soft blobs with clear cut edges (passed easily)",
+        "description": "Stool consists of soft blobs with clear cut edges (passed easily).",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Fluffy pieces with ragged edges, a mushy stool",
+        "description": "Stool consists of fluffy pieces with ragged edges, a mushy stool.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Watery, no solid pieces. Entirely liquid",
+        "description": "Stool is watery, no solid pieces. Entirely liquid.",
+        "adl14_code": "at0012"
+    },
+    "id15": {
+        "text": "Confounding factors",
+        "description": "Record any issues or factors that may impact on the stool scale.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Extension",
+        "description": "Additional information required to capture local context or to align with other reference models/formalisms.",
+        "comment": "For example: Local hospital departmental infomation or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0016"
+    }
+}

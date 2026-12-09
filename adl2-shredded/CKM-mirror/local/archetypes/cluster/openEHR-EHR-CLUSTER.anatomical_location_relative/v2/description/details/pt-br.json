@@ -1,0 +1,18 @@
+{
+    "language": "[ISO_639-1::pt-br]",
+    "purpose": "Identificar and registras detalhes estruturados sobre um único local físico dentro ou fora do corpo humano, a partir das suas relações com outros pontos macroscópicos de referência anatômica.",
+    "use": "Utilizar para registrar os detalhes estruturados e consistentes sobre um único local físico identificado no corpo humano ou dentro dele, descrevendo sua localização em relação a marcos anatômicos macroscópicos identificados. Pode ser necessário descrever a localização física única usando mais de uma localização relativa - por exemplo, 2 cm inferior a \"marco A\" E 3 cm medial para 'marco B'.\r\n\r\nNa prática, alguns arquétipos possuem um único elemento de dados para representar uma descrição simples do local do corpo - por exemplo, OBSERVATION.blood_pressure e CLUSTER.smpto quando descreve a dor nos ouvidos. Nessa situação, onde o conjunto de valores é previsível e simples de definir, este elemento de dados único é uma maneira muito precisa e pragmática de gravar o local do corpo e consultar posteriormente. No entanto, na situação em que a localização anatômica não está bem definida ou precisa ser determinada em tempo de execução, pode ser mais flexível usar este arquétipo estruturado.\r\n\r\nEste arquétipo é projetado especificamente para ser usado no contexto de qualquer arquétipo ENTRY ou CLUSTER apropriado que forneça o contexto do local do corpo identificado, incluindo a inserção dentro da localização CLUSTER.anatomical se \"Nome do site do corpo\" ou outros elementos de dados também forem necessários.\r\n\r\nCasos de uso clínico:\r\n- 5 cm inferior à tuberosidade tibial esquerda\r\n- 2 cm medial ao mamilo direito\r\n- aspecto medial da unha do dedo indicador da mão.\r\n\r\nNa situação em que o CLUSTER.anatomical_location só pode ser usado para nomear uma parte do corpo grande e / ou não específica, o uso deste arquétipo dentro do SLOT 'Estrutura alternativa' suportará a gravação de uma localização mais precisa - por exemplo, 2 Cm anterior à fossa cubital do antebraço esquerdo ou 4 cm abaixo da margem costal R na parede torácica na linha médio clavicular.\r\n",
+    "misuse": "Não utilizar para especificar ocorrências de características anatômicas de lateralidade.\r\nNão utilizar para especificar um local simples de locais do corpo já nominados, tais como, femur esquerdo ou a fossa medial do nariz. Utilize neste caso o CLUSTER.anatomical_location.",
+    "keywords": [
+        "localização",
+        "local",
+        "anatômico",
+        "relativo",
+        "aproximado",
+        "região anatômica",
+        "Anatomia topográfica",
+        "Anatomia macroscópica",
+        "macroscópico",
+        "anatomia"
+    ]
+}

@@ -1,0 +1,179 @@
+{
+    "id1": {
+        "text": "Temperatura Corporal",
+        "description": "La medición de la temperatura corporal, que deriva en la temperatura de todo el cuerpo de una persona.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Aislado",
+        "description": "Registro aislado de la temperatura.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Temperatura",
+        "description": "*The measured temperature. (en)",
+        "adl14_code": "at0004"
+    },
+    "id22": {
+        "text": "*Location of measurement(en)",
+        "description": "*Simple description about the site of measurement. (en)",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Boca",
+        "description": "Temperatura bucal.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Canal auditivo",
+        "description": "La temperatura se mide en el canal auditivo externo.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Axila",
+        "description": "La temperatura se mide en el hueco axilar con el brazo posicionado al costado del cuerpo.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Recto",
+        "description": "Temperatura rectal.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Nasofaríngeo",
+        "description": "La temperatura se mide dentro de la nasofaringe.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Vejiga urinaria",
+        "description": "La temperatura se mide en la vejiga urinaria.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Intravascular",
+        "description": "La temperatura se mide dentro del sistema vascular.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Estado",
+        "description": "Estado de la información del paciente.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Exposición corporal",
+        "description": "La situación térmica de la persona al cual se le registra la temperatura.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Desnudo",
+        "description": "Sin ropas, sabanas o coberturas.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Ropas/lecho reducidas",
+        "description": "La persona esta cubierto por una cantidad menor de ropas o sabanas que lo considerado apropiado para las circunstancias ambientales.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Ropas/lecho apropiadas",
+        "description": "La persona esta cubierta por una adecuada cantidad de ropas o sabanas, que lo considerado apropiado para las circunstancias ambientales.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Ropas/lecho aumentado",
+        "description": "La persona se encuentra cubierto por una cantidad incrementada de ropas o sabanas que lo considerado apropiado para las circunstancias ambientales.",
+        "adl14_code": "at0034"
+    },
+    "id42": {
+        "text": "Descripción de estrés térmico",
+        "description": "*Narrative description of the conditions applied to the subject that might influence their measured body temperature. (en)",
+        "adl14_code": "at0041"
+    },
+    "at43": {
+        "text": "Piel",
+        "description": "La temperatura se mide sobre la piel expuesta.",
+        "adl14_code": "at0043"
+    },
+    "at51": {
+        "text": "Vagina",
+        "description": "Temperatura vaginal.",
+        "adl14_code": "at0051"
+    },
+    "at54": {
+        "text": "Esófago",
+        "description": "Temperatura se mide dentro del esófago.",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Pliegue inguinal",
+        "description": "La temperatura se mide en el pliegue inguinal entre el muslo y la pared abdominal.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "*Environmental conditions(en)",
+        "description": "*Details about the environmental conditions at the time of temperature measurement.(en)",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "Ejercicio",
+        "description": "Detalles sobre la actividad física de la persona al momento de la medición de la temperatura.",
+        "adl14_code": "at0057"
+    },
+    "id60": {
+        "text": "Dispositivo",
+        "description": "*Details about the device used to measure body temperature. (en)",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "*Tinning(en)",
+        "description": "*Temperatur målt i tinningen over arteria temporalis.(en)",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "*Panne(en)",
+        "description": "*Temperatur målt i pannen.(en)",
+        "adl14_code": "at0061"
+    },
+    "id63": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)",
+        "comment": "*For example: local information requirements; or additional metadata to align with FHIR. (en)",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "*Comment(en)",
+        "description": "*Additional comment about the body temperature measurement not captured in other fields.(en)",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "*Structured measurement location(en)",
+        "description": "*Structured details about the location of measurement. (en)",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Día del ciclo menstrual",
+        "description": "*Current day of the menstrual cycle.(en)",
+        "comment": "*The first day of menstruation is considered to be Day 1 of each menstrual cycle. (en)",
+        "adl14_code": "at0065"
+    },
+    "id67": {
+        "text": "*Confounding factors(en)",
+        "description": "*Additional issues or factors that may impact on the measurement of body temperature, not captured in other fields. (en)",
+        "adl14_code": "at0066"
+    },
+    "ac9000": {
+        "text": "Exposición corporal (synthesised)",
+        "description": "La situación térmica de la persona al cual se le registra la temperatura. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "*Location of measurement(en) (synthesised)",
+        "description": "*Simple description about the site of measurement. (en) (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

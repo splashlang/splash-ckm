@@ -1,0 +1,8 @@
+{
+    "language": "[ISO_639-1::nl]",
+    "purpose": "Generiek containerarchetype om informatie over te dragen die met anderen moet worden gedeeld.",
+    "use": "*Use as a generic archetype to carry information about the result of a stand-alone test or assessment, or a group of related results.\r\n\r\nIt is anticipated that each COMPOSITION.report-result archetype will contain at least one OBSERVATION archetype that will hold the test results, but depending on the complexity of the test or assessment other archetypes may also be included to provide the complete clinical context.\r\n\r\nCommon use cases are: \r\n- one or more specimen-related pathology/laboratory test results; \r\n- one or more time-related imaging examination test results;\r\n- an ECG result; or \r\n- an audiogram hearing assessment.\r\n\r\nThe main Sections/Content component has been deliberately left unconstrained. This will allow it to be populated with any SECTION or ENTRY archetypes appropriate for the clinical purpose within a template. (en)",
+    "keywords": [
+        "rapportage"
+    ]
+}

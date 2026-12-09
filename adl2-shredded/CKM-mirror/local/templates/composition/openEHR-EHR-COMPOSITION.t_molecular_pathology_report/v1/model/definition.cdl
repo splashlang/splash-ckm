@@ -1,0 +1,10 @@
+	COMPOSITION[id1.1] matches {
+		content matches {
+			use_archetype OBSERVATION[id0.9000, openEHR-EHR-OBSERVATION.t_molecular_pathology-laboratory_test.v1] 
+		}
+		/context[id9002]/other_context[id2]/items matches {
+			ELEMENT[id6] occurrences matches {0} 
+			use_archetype CLUSTER[id7.1, openEHR-EHR-CLUSTER.t_molecular_pathology-case_identification.v1] 
+		}
+	}
+

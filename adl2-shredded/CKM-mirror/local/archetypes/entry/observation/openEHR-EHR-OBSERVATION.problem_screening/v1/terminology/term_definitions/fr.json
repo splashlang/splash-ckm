@@ -1,0 +1,125 @@
+{
+    "id1": {
+        "text": "Questionnaire de dépistage des problèmes/diagnostics",
+        "description": "Série de questions et de réponses associées utilisées pour dépister des questions, des problèmes ou des diagnostics.",
+        "comment": "Les réponses peuvent être autodéclarées.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Tout événement",
+        "description": "Par défaut, point dans le temps non spécifié ou événement d'intervalle qui peut être explicitement défini dans un modèle ou au moment de l'exécution.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Nom du problème/diagnostic",
+        "description": "Identification d'une question, d'un problème ou d'un diagnostic, ou d'un groupe de questions, de problèmes ou de diagnostics, par leur nom.",
+        "comment": "Le codage du \"nom du problème/diagnostic\" à l'aide d'une terminologie est préférable, dans la mesure du possible.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Présence ?",
+        "description": "Existe-t-il des antécédents concernant la question, le problème ou le diagnostic en question ?",
+        "comment": "Dans un modèle, l'élément de données est généralement renommé en fonction de la question spécifique posée. L'ensemble de valeurs proposé peut être adapté à un usage local en utilisant les types de données DV_TEXT ou DV_BOOLEAN pour répondre à chaque cas d'utilisation spécifique.",
+        "adl14_code": "at0005"
+    },
+    "id22": {
+        "text": "Extension",
+        "description": "Informations supplémentaires nécessaires pour étendre le modèle au contenu local ou pour l'aligner sur d'autres modèles de référence ou formalismes.",
+        "comment": "Par exemple : exigences locales en matière d'information ou métadonnées supplémentaires pour s'aligner sur FHIR.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Problème ou diagnostic spécifique",
+        "description": "Détails sur une question, un problème ou un diagnostic spécifique ou un groupe de problèmes ou de diagnostics pertinents pour l'objectif du dépistage.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Oui",
+        "description": "",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Non",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Commentaire",
+        "description": "Description supplémentaire de la question spécifique, du problème ou de la question de diagnostic, qui n'a pas été saisie dans d'autres champs.",
+        "adl14_code": "at0025"
+    },
+    "at27": {
+        "text": "Inconnu",
+        "description": "",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Des problèmes ou des diagnostics ?",
+        "description": "Existe-t-il des antécédents de questions, de problèmes ou de diagnostics en rapport avec l'objectif du dépistage ?",
+        "comment": "Dans un modèle, l'élément de données est généralement renommé en fonction de la question spécifique posée. L'ensemble de valeurs proposé peut être adapté à un usage local en utilisant les types de données DV_TEXT ou DV_BOOLEAN pour répondre à chaque cas d'utilisation spécifique.",
+        "adl14_code": "at0028"
+    },
+    "at31": {
+        "text": "Oui",
+        "description": "",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Non",
+        "description": "",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Inconnu",
+        "description": "",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Objectif du dépistage",
+        "description": "Le contexte ou la raison du dépistage.",
+        "comment": "Cet élément de données est destiné à fournir un contexte de collecte pour les groupes de questions/réponses lors d'une interrogation ultérieure. Il n'est pas prévu que cet élément de données soit exposé à l'individu, mais seulement stocké dans les données.\r\nPar exemple : la sélection préalable à l'admission ou le nom du questionnaire proprement dit.",
+        "adl14_code": "at0034"
+    },
+    "id40": {
+        "text": "Détails supplémentaires",
+        "description": "Détails ou questions structurés sur la question, le problème ou le diagnostic spécifique.",
+        "comment": "Par exemple, l'hôpital où le patient a été traité.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Timing",
+        "description": "Indication du moment où la question, le problème ou le diagnostic se pose.",
+        "comment": "L'élément de données \"Moment\" a été délibérément modélisé de manière lâche afin de prendre en charge la myriade de façons dont il peut être utilisé dans les questionnaires pour saisir le moment où une question, un problème ou un diagnostic s'est produit. La sémantique spécifique et prévue peut être précisée dans un modèle. Par exemple : la date et/ou l'heure réelle ; l'heure de début et de fin de la question, du problème ou du diagnostic ; l'intervalle de temps pendant lequel la question, le problème ou le diagnostic s'est produit ; la durée de la question, du problème ou du diagnostic ; l'âge de la personne au moment de la question, du problème ou du diagnostic ; ou la durée écoulée depuis la survenue de la question, du problème ou du diagnostic. Une date partielle est valable, en utilisant le type de données DV_DATE_TIME, pour enregistrer seulement une année.",
+        "adl14_code": "at0040"
+    },
+    "id43": {
+        "text": "Détails supplémentaires",
+        "description": "Détails ou questions structurées sur le dépistage de problèmes ou de diagnostics.",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "Description",
+        "description": "Description narrative de l'historique des questions, problèmes ou diagnostics pertinents pour l'objectif du dépistage.",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "*Unsure (en)",
+        "description": "",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "*Unsure (en)",
+        "description": "",
+        "adl14_code": "at0045"
+    },
+    "ac9000": {
+        "text": "Des problèmes ou des diagnostics ? (synthesised)",
+        "description": "Existe-t-il des antécédents de questions, de problèmes ou de diagnostics en rapport avec l'objectif du dépistage ? (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Présence ? (synthesised)",
+        "description": "Existe-t-il des antécédents concernant la question, le problème ou le diagnostic en question ? (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

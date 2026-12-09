@@ -1,0 +1,22 @@
+{
+    "language": "[ISO_639-1::es-co]",
+    "purpose": "*To support the recording of an overview or summary record of an identified pregnancy and outcome, including the antenatal period, labor, birth and the immediate postnatal period. (en)",
+    "use": "*Use to record an overview or summary record of an identified pregnancy and outcome, including the antenatal period, labor, birth and the immediate postnatal period. \r\n\r\nDuring an active pregnancy, this archetype supports the evolution of a persistent pregnancy-related health summary record, with information gradually accumulated or updated, throughout the duration of the pregnancy, labour, birth and the immediate postnatal period. As the data is committed to the persistent health record, the date of the update is also recorded in the 'Last Updated' data element in Protocol, to ensure that if this pregnancy summary is taken out of context of the health record for other purposes, such as data exchange, the date of the latest update is kept with the clinical data.\r\n\r\nAfter birth, this summary record can be used to share essential information with other healthcare providers about the pregnancy, labour, birth and immediate postnatal period. \r\n\r\nEach completed pregnancy summary saved to the health record can be re-used to populate the Past Pregnancy History details in subsequent pregnancy records.\r\n\r\nIn situations where completed pregnancy summaries are not available for each previous pregnancy, this archetype can also be used to record a relevant subset of information that can be used to populate the Past Pregnancy History details with new or active pregnancy records. (en)",
+    "misuse": "No debe utilizarse para registrar información de eventos durante el embarazo, trabajo de parto y el período postnatal inmediato. Estos se registraran utilizando arquetipos de observación - por ejemplo, la información relacionada con la historia y examen durante las visitas prenatales o controles durante el parto.\r\n\r\nNo debe utilizarse para registrar la información de resumen sobre la historia obstétrica de la mujer - utilizar EVALUATION.obstetric_summary.\r\n\r\nNo debe utilizarse para registrar la información detallada sobre el ciclo menstrual de una mujer - OBSERVATION.menstrual_cycle uso.\r\n\r\nNo debe utilizarse para registrar información detallada acerca de la alimentación infantil - se utiliza un arquetipo diferente.\r\n\r\nNo debe utilizarse para registrar un resumen general de la historia menstrual o un diario - se utilizarán arquetipos distintos.\r\n",
+    "keywords": [
+        "Embarazo",
+        "Feto",
+        "Infantil",
+        "Recién nacido",
+        "Entrega",
+        "Concepción",
+        "Trabajo de parto",
+        "Labor de parto",
+        "Nacimiento",
+        "Bebé",
+        "Neonato",
+        "Fecha probable de parto",
+        "Fecha Última Mestruación",
+        "Fecha de Nacimiento"
+    ]
+}

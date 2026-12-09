@@ -1,0 +1,241 @@
+{
+    "id1": {
+        "text": "Infectious disease investigation classification",
+        "description": "Classification for an identified infectious disease as part of a disease surveillance investigation.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Initial classification",
+        "description": "Classification of the likelihood of the 'Index disease' as causal at the initiation of a case investigation.",
+        "comment": "Not to be used to record the 'Final classification' after completion of a case investigation.",
+        "adl14_code": "at0002"
+    },
+    "at3": {
+        "text": "Probable",
+        "description": "A case is 'Probable' when common, relevant symptoms and/or signs are exhibited and there is an epidemiological link.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Not suspected",
+        "description": "A case is 'Not suspected' if the clinical or laboratory findings do not meet the criteria to suspect disease.",
+        "adl14_code": "at0004"
+    },
+    "id8": {
+        "text": "Index disease",
+        "description": "The name of the infectious disease under investigation.",
+        "comment": "This data element may be redundant if the index disease has been identified elsewhere within a template.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Reason for classification",
+        "description": "The broad category of the reason for the classification.",
+        "comment": "For example: lost to follow-up, child of an infected mother.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Reason description",
+        "description": "Narrative description about the reason for the classification.",
+        "comment": "For example: description of clinical findings and/or conclusive laboratory test results; or alternate diagnosis made.",
+        "adl14_code": "at0009"
+    },
+    "id12": {
+        "text": "Aetiology category",
+        "description": "The category for the cause of infection.",
+        "comment": "For example: imported, import-related, endemic, vaccine-associated, congenital or unknown.",
+        "adl14_code": "at0011"
+    },
+    "id15": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Last updated",
+        "description": "The date when this infectious disease investigation classification was last updated.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Additional details",
+        "description": "Additional structured details about the classification.",
+        "comment": "For example: details about the clinical evidenct confirming or excluding this disease as the cause of the infection",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Comment",
+        "description": "Additional narrative about the classification, not captured in other fields.",
+        "adl14_code": "at0017"
+    },
+    "id22": {
+        "text": "Source country",
+        "description": "Country identified as the (likely or probable) source for an imported or import-related case.",
+        "adl14_code": "at0021"
+    },
+    "at35": {
+        "text": "Suspected",
+        "description": "A case is 'Suspected' when common, relevant symptoms and/or signs are exhibited.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Aetiology description",
+        "description": "Narrative description about the cause of infection.",
+        "adl14_code": "at0036"
+    },
+    "at45": {
+        "text": "Imported case",
+        "description": "Exposure occurred outside of the country.",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "Import-related case",
+        "description": "Exposure occurred locally, but is directly associated to an imported case.",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Endemic case",
+        "description": "Exposure occurred locally, as part of a chain of endemic transmission.",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Vaccine-associated case",
+        "description": "Exposure occurred as an adverse event following exposure to a vaccine.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Congenital case",
+        "description": "Exposure occurred during pregnancy.",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "Unknown",
+        "description": "The exposure event has not been identified.",
+        "adl14_code": "at0050"
+    },
+    "id52": {
+        "text": "Endemic source category",
+        "description": "The category for the source of an endemic case.",
+        "comment": "For example: household contact, community, or unknown.",
+        "adl14_code": "at0051"
+    },
+    "id53": {
+        "text": "Endemic source description",
+        "description": "Narrative description about the source of an endemic case.",
+        "adl14_code": "at0052"
+    },
+    "id55": {
+        "text": "Epidemiological link",
+        "description": "",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Animal to human transmission",
+        "description": "",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Exposure to a common source",
+        "description": "",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "Exposure to contaminated food/drinking water",
+        "description": "",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "Environmental exposure",
+        "description": "",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "Laboratory exposure",
+        "description": "",
+        "adl14_code": "at0059"
+    },
+    "id61": {
+        "text": "Final classification",
+        "description": "Classification of the likelihood of the 'Index disease' as causal after completion of a case investigation.",
+        "comment": "Not to be used to record the 'Initial classification' at the initiation of a case investigation.",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Pending",
+        "description": "A case is 'Pending' at the completion of an adequate investigation when it is not possible to confirm or discard due to inadequate information, and further information is anticipated. It is usually a temporary classification.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Probable",
+        "description": "A case is 'Probable' at the completion of an adequate investigation when clinical evidence criteria are met and/or an epidemiological link has been identified, with laboratory test results suggesting causality rather than being conclusive.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Laboratory confirmed",
+        "description": "A case is 'Laboratory confirmed' at the completion of an adequate investigation when positive laboratory test results confirm the clinical evidence and/or epidemiological link.",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Discarded",
+        "description": "A case is 'Discarded' or 'Excluded' at the completion of an adequate investigation due to negative laboratory test results that exclude causality.",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Inconclusive",
+        "description": "A case is 'Inconclusive' at the completion of an adequate investigation when it is not possible to confirm or discard due to inadequate information, and no further information is anticipated. It is not a temporary classification.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Clinically confirmed",
+        "description": "A case is 'Clinically confirmed' at the completion of an adequate investigation on the basis of clinical evidence alone.",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "Human to human transmission",
+        "description": "",
+        "adl14_code": "at0067"
+    },
+    "id69": {
+        "text": "Contribution to patient death",
+        "description": "",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Related",
+        "description": "The index disease was directly or indirectly related to the death of the infected individual.",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "Unrelated",
+        "description": "The index disease was not related to the death of the infected individual.",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "Unknown",
+        "description": "It is unknown if the index disease is related to the death of the individual or not.",
+        "adl14_code": "at0071"
+    },
+    "ac9000": {
+        "text": "Initial classification (synthesised)",
+        "description": "Classification of the likelihood of the 'Index disease' as causal at the initiation of a case investigation. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Final classification (synthesised)",
+        "description": "Classification of the likelihood of the 'Index disease' as causal after completion of a case investigation. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Epidemiological link (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Aetiology category (synthesised)",
+        "description": "The category for the cause of infection. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Contribution to patient death (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9004"
+    }
+}

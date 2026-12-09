@@ -1,0 +1,220 @@
+{
+    "id1": {
+        "text": "National Early Warning Score (NEWS)",
+        "description": "NEWS (National Early Warning Score) is a simple score used to provide an objective indication of a patient's degree of clinical deterioration. This version follows guidance issued by the UK Royal College of Physicians.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Point in time",
+        "description": "A specific date and/or time which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Systolic blood pressure",
+        "description": "Range category for the systolic blood pressure (SBP) measurement of a patient.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Heart rate",
+        "description": "Range category for the heart rate (HR) measurement of a patient.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Respiration rate",
+        "description": "Range category for the respiratory rate (RR) measurement of a patient.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Body temperature",
+        "description": "Range category for the body temperature (Temp) measurement of a patient.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Level of consciousness",
+        "description": "Observed category for the AVPU scale rating of a patient's conscious state.",
+        "adl14_code": "at0008"
+    },
+    "at10": {
+        "text": "<=40 or >=131",
+        "description": "The heart rate measurement is less than/equal to 40 beats/min or greater than/equal to 131 beats/min; scored as 3 points.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "111-130",
+        "description": "The heart rate measurement is between 111 and 130 beats/min; scored as 2 points.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "41-50 or 91-110",
+        "description": "The heart rate measurement is between 41 and 50 beats/min or between 91 and 110 beats/min; scored as 1 point.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "51-90",
+        "description": "The heart rate measurement is between 51 and 90 beats/min; scored as 0 points.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "111-219",
+        "description": "The systolic blood pressure measurement is between 111 and 219 mmHg; scored as 0 points.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "101-110",
+        "description": "The systolic blood pressure measurement is between 101 and 110 mmHg; scored as 1 point.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "91-100",
+        "description": "The systolic blood pressure measurement is between 91 and 100 mmHg; scored as 2 points.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "<=90 or >= 220",
+        "description": "The systolic blood pressure measurement is less than/equal to 90 mmHg or greater than/equal to 220 mmHg; scored as 3 points.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "12-20",
+        "description": "The respiratory rate measurement is between 12 and 20 breaths/min; scored as 0 points.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "9-11",
+        "description": "The respiratory rate measurement is between 9 and 11 breaths/min; scored as 1 point.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "21-24",
+        "description": "The respiratory rate measurement is between 21 and 24 breaths/min; scored as 2 points.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "<=8 or >=25",
+        "description": "The respiratory rate measurement is less than/equal to 8 breaths/min or greater than/equal to 25 breaths/min; scored as 3 points.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "36.1-38.0",
+        "description": "The body temperature measurement is between 36.1 and 38.0 degrees Celsius; scored as 0 points.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "35.1-36.0 or 38.1-39.0",
+        "description": "The body temperature measurement is between 35.1 and 36.0 degrees Celsius or between 38.1 and 39.0 degrees Celsius; scored as 1 point.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "A",
+        "description": "The patient is alert or awake; scored as 0 points.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "V, P or U",
+        "description": "The patient responds only to voice or pain, or is unresponsive; scored as 3 points.",
+        "adl14_code": "at0025"
+    },
+    "id29": {
+        "text": "Total score",
+        "description": "The total sum of all the NEWS parameter ordinals.",
+        "comment": "Total score may be generated at run-time.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Oxygen saturation",
+        "description": "Range category for the oxygen saturation measurement of a patient.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": ">= 96",
+        "description": "The oxygen saturation level is greater than/equal to 96%;scored as 0 points.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "94-95",
+        "description": "The oxygen saturation level is between 94% and 95%; scored as 1 point.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "92-93",
+        "description": "The oxygen saturation level is between 92% and 93%; scored as 2 points.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "<=91",
+        "description": "The oxygen saturation level is less than/equal to 91%; scored as 3 points.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Supplemental oxygen",
+        "description": "Range category depending on whether the patient is receiving supplemental oxygen.",
+        "adl14_code": "at0034"
+    },
+    "at36": {
+        "text": "No",
+        "description": "The patient is not receiving supplemental oxygen; scored as 0 points.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Yes",
+        "description": "The patient is receiving supplemental oxygen; scored as 2 points.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": ">=39.1",
+        "description": "The body temperature is greater than/equal to 39.1 degrees Celcius; scored as 2 points.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "<=35.0",
+        "description": "The body temperature is less than/equal to 35 degrees Celcius ; scored as 3 points.",
+        "adl14_code": "at0039"
+    },
+    "id44": {
+        "text": "Confounding factors",
+        "description": "Description of any incidental factors that may have contributed to the score.",
+        "comment": "For example: If the patient has COPD.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Comment",
+        "description": "Additional narrative about the overall NEWS score not captured in other fields.",
+        "adl14_code": "at0044"
+    },
+    "id47": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "e.g. Local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "Clinical risk category",
+        "description": "Overall category representing the urgency and scale of the clinical response required in response to the physiological parameters.",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Low",
+        "description": "Ward-based response.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Low-medium",
+        "description": "Urgent ward-based response.",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "Medium",
+        "description": "Key threshold for urgent response.",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "High",
+        "description": "Urgent or emergency response.",
+        "adl14_code": "at0051"
+    },
+    "ac9000": {
+        "text": "Clinical risk category (synthesised)",
+        "description": "Overall category representing the urgency and scale of the clinical response required in response to the physiological parameters. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

@@ -1,0 +1,94 @@
+{
+    "id1": {
+        "text": "Classificação funcional da New York Heart Association",
+        "description": "Um método simples de classificar o grau de insuficiência cardíaca, tal como definido pela New York Heart Association.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Qualquer evento",
+        "description": "Por predefinição, um ponto não especificado no tempo ou um evento de intervalo que pode ser explicitamente definido num template ou em tempo de execução.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Capacidade funcional",
+        "description": "Avaliação da insuficiência cardíaca com base na forma como um doente com doença cardíaca se sente durante a atividade física.",
+        "comment": "A classe III e os subtipos da classe III, IIIa e IIIb, destinam-se a ser mutuamente exclusivos, mas são incluídos neste conjunto de códigos internos para serem completos. Num template, apenas a classe III ou ambos os subtipos, IIIa e IIIb, devem ser definidos como inactivos.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Classe I",
+        "description": "Sem limitação da atividade física. A atividade física normal não provoca fadiga excessiva, palpitações, dispneia (falta de ar).",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Classe II",
+        "description": "Ligeira limitação da atividade física. Confortável em repouso. A atividade física normal resulta em fadiga, palpitações, dispneia (falta de ar).",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Classe III",
+        "description": "Limitação acentuada da atividade física. Confortável em repouso. Uma atividade menor que a atividade normal provoca fadiga, palpitações ou dispneia.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Classe IIIa",
+        "description": "De acordo com a Classe III; sem dispneia em repouso.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Classe IIIb",
+        "description": "De acordo com a Classe III; dispneia recente em repouso.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Classe IV",
+        "description": "Incapaz de realizar qualquer atividade física sem desconforto. Sintomas de insuficiência cardíaca em repouso. Se for realizada qualquer atividade física, o desconforto aumenta.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Avaliação objetiva",
+        "description": "Avaliação da insuficiência cardíaca com base na evidência de doença cardiovascular e sintomas.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Classe A",
+        "description": "Sem evidência objetiva de doença cardiovascular. Sem sintomas e sem limitação da atividade física normal.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Classe B",
+        "description": "Evidência objetiva de doença cardiovascular mínima. Sintomas ligeiros e ligeira limitação durante a atividade normal. Confortável em repouso.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Classe C",
+        "description": "Evidência objetiva de doença cardiovascular moderadamente grave. Limitação acentuada da atividade devido aos sintomas, mesmo durante uma atividade menos habitual. Confortável apenas em repouso.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Classe D",
+        "description": "Evidência objetiva de doença cardiovascular grave. Limitações graves. Sente sintomas mesmo quando está em repouso.",
+        "adl14_code": "at0015"
+    },
+    "id18": {
+        "text": "Fatores de confusão",
+        "description": "Descrição narrativa de quaisquer questões ou fatores que possam ter impacto na avaliação.",
+        "adl14_code": "at0017"
+    },
+    "id20": {
+        "text": "Extensão",
+        "description": "Informações adicionais necessárias para captar o contexto local ou para alinhar com outros modelos de referência/formalismos.",
+        "comment": "Por exemplo: Informação departamental do hospital local ou metadados adicionais para alinhar com os equivalentes FHIR ou CIMI.",
+        "adl14_code": "at0019"
+    },
+    "ac9000": {
+        "text": "Capacidade funcional (synthesised)",
+        "description": "Avaliação da insuficiência cardíaca com base na forma como um doente com doença cardíaca se sente durante a atividade física. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Avaliação objetiva (synthesised)",
+        "description": "Avaliação da insuficiência cardíaca com base na evidência de doença cardiovascular e sintomas. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

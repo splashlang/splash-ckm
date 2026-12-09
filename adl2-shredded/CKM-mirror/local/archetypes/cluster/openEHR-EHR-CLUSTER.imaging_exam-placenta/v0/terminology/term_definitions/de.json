@@ -1,0 +1,43 @@
+{
+    "id1.1": {
+        "text": "*Imaging examination of a placenta (en)",
+        "description": "*Findings on radiological examination of a placenta. (en)",
+        "adl14_code": "at0000.1"
+    },
+    "id2.1": {
+        "text": "Körperstruktur",
+        "description": "Identifizierung der untersuchten Körperstruktur oder Region.",
+        "comment": "*If the body structure has been fully identified in this 'Body structure' element, then the 'Body site' data element and 'Structured body site' SLOT becomes redundant. (en)",
+        "adl14_code": "at0001.1"
+    },
+    "at0.1": {
+        "text": "*Placenta (en)",
+        "description": "",
+        "adl14_code": "at0.1"
+    },
+    "id3.1": {
+        "text": "*Placental site (en)",
+        "description": "*Identification of the area of the uterus where the placenta/placental mass is located. (en)",
+        "adl14_code": "at0002.1"
+    },
+    "id4.1": {
+        "text": "*Structured placental site (en)",
+        "description": "*Structured details about the area of the uterus where the placenta/placental mass is located. (en)",
+        "adl14_code": "at0003.1"
+    },
+    "id0.2": {
+        "text": "*Thickness (en)",
+        "description": "*Measured thickness of the placenta. (en)",
+        "adl14_code": "at0.2"
+    },
+    "id0.3": {
+        "text": "*Umbilical cord findings (en)",
+        "description": "*Structured details about a single umbilical cord. (en)",
+        "adl14_code": "at0.3"
+    },
+    "at0.9000": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at0.9000"
+    }
+}

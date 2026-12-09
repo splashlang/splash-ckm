@@ -1,0 +1,55 @@
+{
+    "id1": {
+        "text": "Fichier multimédia",
+        "description": "Un fichier multimédia acquis ou utilisé dans le cadre du processus de soins, ainsi que les métadonnées associées.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Contenu",
+        "description": "Représentation numérique du fichier multimédia.",
+        "comment": "Si le fichier est stocké localement, son contenu réel sera capturé et stocké à l’aide du type de données « Multimédia ». Par exemple : RTF ou PDF pour un document ; JPG pour une image ; MP4 pour une vidéo ; ou WAV pour un fichier audio. Liste complète des types de fichiers multimédias disponibles : https://specifications.openehr.org/releases/TERM/latest/SupportTerminology.html#_media_types.  Si le fichier est stocké à un emplacement extérieur au dossier médical, le chemin d’accès détaillé vers le fichier est enregistré à l’aide de l’attribut URI du type de données « Multimédia ». Le type de données « Multimédia » comporte de nombreux attributs RM, tels que la taille du fichier et l’URI vers une source externe – voir https://specifications.openehr.org/releases/RM/latest/data_types.html#_dv_multimedia_class.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Nom du contenu",
+        "description": "Nom ou titre descriptif du fichier multimédia.",
+        "comment": "Une description du contenu du fichier multimédia. Utilisez une convention de nommage standardisée et convenue, le cas échéant. Par exemple : « Brûlure à la main droite n° 1 » ou « Consultation vidéo en cardiologie du 2 mai ».",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Créé",
+        "description": "La date/heure, une date partielle ou une période correspondant à la création ou à la production du fichier multimédia.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Description",
+        "description": "Description narrative du fichier multimédia.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Commentaire",
+        "description": "Informations supplémentaires concernant le fichier multimédia qui ne sont pas reprises dans d’autres champs.",
+        "adl14_code": "at0007"
+    },
+    "id11": {
+        "text": "Identifiant",
+        "description": "Identifiant unique du fichier multimédia.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Appareil source",
+        "description": "Informations détaillées sur le dispositif utilisé pour générer ou créer le fichier multimédia.",
+        "comment": "Par exemple : l'appareil photo utilisé pour prendre une photo.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Créateur",
+        "description": "Informations détaillées sur la personne ou l'organisme ayant généré ou créé le fichier multimédia.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Détails supplémentaires",
+        "description": "Détails supplémentaires concernant le fichier multimédia.",
+        "adl14_code": "at0013"
+    }
+}

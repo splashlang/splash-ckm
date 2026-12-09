@@ -1,0 +1,29 @@
+{
+    "id1": {
+        "text": "Zgodba/Anamneza",
+        "description": "Subjektivna klinična zgodovina subjekta oskrbe, kot jo neposredno zabeleži subjekt ali kot jo poroča subjektu oskrbe klinik, starš, skrbnik ali druga povezana stran.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Katerikoli dogodek",
+        "description": "Privzeta, nedoločena časovna točka ali dogodek intervala, ki je lahko eksplicitno določen v predlogi ali med izvajanjem.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Zgodba",
+        "description": "Pripovedni opis zgodbe ali klinične zgodovine za subjekt oskrbe.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Strukturirane podrobnosti",
+        "description": "Strukturirane podrobnosti o zgodbi posameznika ali zgodovini pacienta.",
+        "comment": "Na primer: specifičen simptom, kot sta slabost ali bolečina; dogodek, kot je padec s kolesa; ali težava, kot je želja po prenehanju uporabe tobaka.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Razširitev",
+        "description": "Dodatne informacije, potrebne za zajemanje lokalnih vsebin ali za uskladitev z drugimi referenčnimi modeli/formalizmi.",
+        "comment": "Na primer: lokalne informacijske zahteve ali dodatni metapodatki za uskladitev z ustrezniki FHIR.",
+        "adl14_code": "at0008"
+    }
+}

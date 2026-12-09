@@ -1,0 +1,16 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Att registrera information om individens alkoholvanor",
+    "use": "Används för att beskriva sammanfattad information om individens alkohol konsumtion\r\n\r\nDen här arketypen kan användas för att registrera information om både nuvarande och tidigare alkoholanvändning.\r\n\r\nDet specifika fokuset för denna arketyp är på dokumentation om användningen av alla typer av alkoholkonsumtion relaterad till hälsorisker.\r\n\r\nHistoriken om ökad och minskad konsumtion för varje typ av alkoholhaltig dryck över tiden kan fångas med hjälp av det repeterbara \"Per episod\" -klustret.\r\n\r\nAnledningar för att stänga en episod och starta en ny kommer i hög grad att återspegla lokala datainsamlingspreferenser, inklusive om individen:\r\n- slutar dricka under en speciell tidsperiod (vilket sannolikt kommer att vara lokalt definierat) eller\r\n- signifikant ändrar användningsgrad eller mönster för sin alkoholkonsumtion.\r\n\r\n\"Per typ\"-klustret av dataelement gör det möjligt att registrera specifika detaljer om varje typ av alkoholhaltig dryck som konsumeras och kan upprepas för varje typ av alkoholhaltig dryck som konsumeras i själva episoden. Elementet 'Typ' identifierar typen av alkohol, antingen som en fri text eller kodad text med en definierad värde.\r\n\r\nI vissa situationer kommer individen bara att konsumera en typ av alkoholhaltig dryck, till exempel öl. Om andra typer av alkoholhaltiga drycker används kommer detaljerna att registreras i en annan instans av klustret \"Per typ\".\r\n\r\nFör att införliva beskrivande information om alkoholvanor från befintliga eller gamla vård-IT-system till ett arketyp-baserade system använd dataelementet \"Övergripande beskrivning\".",
+    "misuse": "Används inte för att registrera händelse- eller periodbaserad information om alkoholanvändning, till exempel faktisk daglig användning eller genomsnittlig användning under en viss tidsperiod - använd då OBSERVATION.alcohol_intake-arketypen\r\n\r\nAtt inte användas för att registrera en bedömning om alkoholberoende. Använd specifika arketyper för detta ändamål.\r\n\r\nAnvänds inte för att registrera alkoholkonsumtion vid andra vägar, såsom inandning.",
+    "keywords": [
+        "alkohol",
+        "alkoholvanor",
+        "alkoholmönster",
+        "berusningsdrickande",
+        "alkoholintag",
+        "alkoholism",
+        "dryckesvanor",
+        "alkoholanamnes"
+    ]
+}

@@ -1,0 +1,107 @@
+{
+    "id1": {
+        "text": "*Estimated glomerular filtration rate (eGFR) (en)",
+        "description": "*Calculated estimate of glomerular filtration rate as an indicator of renal function. (en)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Any timed recording of Body Mass Index.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "*Relative eGFR (en)",
+        "description": "*Estimation of glomerular filtration rate normalised to a body surface area of 1.73m² (mL/min/1.73m²). (en)",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Method",
+        "description": "The method of entering the Estimated Glomerular Filtration Rate.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Automatic entry",
+        "description": "*Calculated and entered automatically by the clinical system. (en)",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Direct entry",
+        "description": "*Calculated and entered directly by user. (en)",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Formula",
+        "description": "Formula used to calculate the Estimated Glomerular Filtration Rate.",
+        "adl14_code": "at0010"
+    },
+    "at13": {
+        "text": "MDRD formula - non-IDMS-normalized serum Cr",
+        "description": "*Modification of Diet in Renal Disease study formula using standard creatinine measurement. (en)",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "MDRD formula - IDMS-normalized serum Cr",
+        "description": "*Modification of Diet in Renal Disease study formula using creatinine measured by an IDMS-calibrated assay. (en)",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "*CKD-EPI Creatinine (en)",
+        "description": "*Chronic Kidney Disease Epidemiology Collaboration formula using creatinine. (en)",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Cockcroft-Gault formula",
+        "description": "*Estimated creatinine clearance rate (eCCr) using Cockcroft-Gault formula. (en)",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Bedside Schwartz equation",
+        "description": "*Bedside IDMS-traceable Schwartz GFR Calculator for Children. (en)",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Comment",
+        "description": "*",
+        "adl14_code": "at0018"
+    },
+    "id21": {
+        "text": "*Absolute eGFR (en)",
+        "description": "*Estimation of glomerular filtration rate calculated using the relative eGFR, weight and height. (en)",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "*LM Revised(en)",
+        "description": "*Revised Lund-Malmö Study equation. (en)",
+        "adl14_code": "at0021"
+    },
+    "id25": {
+        "text": "*Extension (en)",
+        "description": "",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "*CKD-EPI Cystatin C (en)",
+        "description": "*Chronic Kidney Disease Epidemiology Collaboration formula using cystatin C. (en)",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "*CKD-EPI Creatinine-Cystatin C (en)",
+        "description": "*Chronic Kidney Disease Epidemiology Collaboration formula using creatinine and cystatin C. (en)",
+        "adl14_code": "at0026"
+    },
+    "at9000": {
+        "text": "* Flow rate, volume (en)",
+        "description": "* Flow rate, volume (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Formula (synthesised)",
+        "description": "Formula used to calculate the Estimated Glomerular Filtration Rate. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Method (synthesised)",
+        "description": "The method of entering the Estimated Glomerular Filtration Rate. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

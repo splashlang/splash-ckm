@@ -1,0 +1,198 @@
+{
+    "id1": {
+        "text": "Modified Braden Q scale",
+        "description": "The Modified Braden Q scale is a tool used to assess the risk of pressure ulcer development in children aged between 21 days and 5 years.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Sensory perception",
+        "description": "Ability to respond meaningfully to pressure-related discomfort.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Completely Limited",
+        "description": "Unresponsive (does not moan, flinch or grasp) to painful stimuli due to diminished level of consciousness or sedation. OR, limited ability to feel pain over most of body surface.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Very Limited",
+        "description": "Responds to only painful stimuli. Cannot communicate discomfort except by moaning or restlessness; OR has sensory impairment that limits the ability to feel pain or discomfort over half of body.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Slightly Limited",
+        "description": "Responds to verbal commands, but cannot always communicate discomfort or need to be turned; OR, has sensory impairment that limits the ability to feel pain or discomfort in one or two extremities.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "No Impairment",
+        "description": "Responds to verbal commands. Has no sensory deficit that would limit ability to feel or communicate pain or discomfort.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Moisture",
+        "description": "Degree to which skin is exposed to moisture.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Activity",
+        "description": "Degree of physical ability.",
+        "adl14_code": "at0010"
+    },
+    "at15": {
+        "text": "Constantly moist",
+        "description": "Skin is kept moist almost constantly by perspiration, urine, drainage etc. Dampness is detected every time patient is moved or turned.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Very moist",
+        "description": "Skin is often, but not always, moist. Linen must be changed at least every 8 hours.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Occasionally moist",
+        "description": "Skin is occasionally moist, requiring linen change every 12 hours.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Rarely moist",
+        "description": "Skin is usually dry, routine diaper changes; linen only requires changing every 24 hours.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Mobility",
+        "description": "Ability to change and control body position.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Nutrition",
+        "description": "Usual food intake pattern.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Friction and shear",
+        "description": "Friction occurs when skin moves against support surfaces. Shear occurs when skin and adjacent bony surface slide across one another.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Total score",
+        "description": "The sum of the ordinal scores recorded for each of the seven component responses.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Significant problem",
+        "description": "Spasticity, contractures, itching or agitation leads to almost constant thrashing and friction.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Problem",
+        "description": "Requires moderate to maximum assistance in moving. Complete lifting without sliding against sheets is impossible. Frequently slides down in bed or chair, requiring frequent repositioning with maximum assistance.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Potential problem",
+        "description": "Moves feebly or requires minimum assistance. During a move, skin probably slides to some extent against sheets, chair, restraint or other devices. Maintains relative good position in chair or bed most of the time but occasionally slides down.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Completely immobile",
+        "description": "Does not make even slight changes in body or extremity position without assistance.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Very limited",
+        "description": "Makes occasional slight changes in body or extremity position but unable to completely turn self independently.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Slightly limited",
+        "description": "Makes frequent though slight changes in body or extremity position independently.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "No limitations",
+        "description": "Makes major and frequent changes in position without assistance.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Very poor",
+        "description": "NPO and/or maintained on clear fluids, or IVs for more than 5 days OR albumin < 2.5 mg/dl OR never eats a complete meal. Rarely eats more than half of any food offered. Protein intake includes only 2 servings of meat or dairy products per day. Takes fluids poorly. Does not take a liquid dietary supplement.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Inadequate",
+        "description": "Is on a liquid diet or tube feedings/TPN, which provide inadequate calories and minerals for age OR albumin<3mg/dl OR rarely eats a complete meal and generally eats only half of any food offered. Protein intake includes only 3 servings of meat or dairy products per day. Occasionally will take a dietary supplement.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Adequate",
+        "description": "Is on tube feedings or TPN, which provides adequate calories and minerals for age OR eats over half of most meals. Eats a total of 4 servings of protein each day. Occasionally eats between meals. Does not require supplementation.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Excellent",
+        "description": "Is on a normal diet providing adequate calories for age. For example, eats most of every meal. Never refuses a meal. Usually eats a total of 4 or more servings of meat and dairy products. Occasionally eats between meals. Does not require supplementation.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Comment",
+        "description": "Additional narrative about the assessment of the Braden scale, not captured in other fields.",
+        "adl14_code": "at0034"
+    },
+    "id37": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Bedfast",
+        "description": "Confined to bed.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Chairfast",
+        "description": "Ability to walk severely limited or non-existent. Cannot bear own weight and/or must be assisted into chair or wheelchair.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "Walks occasionally",
+        "description": "Walks occasionally during day, but for very short distances, with or without assistance. Spends majority of each shift in bed or chair.",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "All patients too young to ambulate OR walks frequently",
+        "description": "Walks outside the room at least twice a day.",
+        "adl14_code": "at0040"
+    },
+    "id43": {
+        "text": "Tissue perfusion & oxygenation",
+        "description": "*",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "Extremely compromised",
+        "description": "Hypotensive (MAP<50mmHg; <40 in newborn) or the patient does not physiologicvally tolerate position changes.",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "Compromised",
+        "description": "Normotensive oxygen saturation may be <95%; haemoglobin may be <10mg/dl; capillary refill may be> 2 seconds; serum pH is < 7.40.",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "Adequate",
+        "description": "Normotensive oxygen saturation may be <95%; haemoglobin may be <10mg/dl; capillary refill may be 2 seconds; serum pH is normal.",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "Excellent",
+        "description": "Normotensive, oxygen saturation >95%; normal haemoglobin; capillary refill <2 seconds.",
+        "adl14_code": "at0046"
+    }
+}

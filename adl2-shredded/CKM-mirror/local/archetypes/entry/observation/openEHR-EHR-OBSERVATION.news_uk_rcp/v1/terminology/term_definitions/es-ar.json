@@ -1,0 +1,220 @@
+{
+    "id1": {
+        "text": "NEWS (UK RCP)",
+        "description": "NEWS (National Early Warning Score) es una escala simple utilizada para obtener una indicación objetiva del grado de deterioro clínico de un paciente. Esta versión se basa en las guías emitidas por el Royal College of Physicians del Reino Unido.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Point in time",
+        "description": "Fecha y/o hora que puede ser explícitamente definida en una plantilla o en tiempo de ejecución.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Tensión arterial sistólica",
+        "description": "Rangos de categoría para la tensión arterial sistólica de un paciente.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Frecuencia cardíaca",
+        "description": "Rangos de categoría para la frecuencia cardíaca de un paciente.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Frecuencia respiratoria",
+        "description": "Rangos de categoría de frecuencia respiratoria (FR) de un paciente.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Temperatura corporal",
+        "description": "Rangos de categoría para la temperatura corporal del paciente.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Nivel de consciencia",
+        "description": "Categoria AVPU del estado de consciencia del paciente.",
+        "adl14_code": "at0008"
+    },
+    "at10": {
+        "text": "<=40 or >=131",
+        "description": "La frecuencia cardíaca es menor o igual a 40 o mayor o igual a 131 latidos por minuto; recibe puntaje de 3.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "111-130",
+        "description": "La frecuencia cardíaca se encuentra entre 111 y 130 latidos por minuto; recibe puntaje de 2.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "41-50 o 91-110",
+        "description": "La frecuencia cardíaca se encuentra entre 41 y 50 o entre 91 y 110 latidos por minuto; recibe puntaje de 1.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "51-90",
+        "description": "La frecuencia cardíaca se encuentra entre 51 y 90 latidos por minuto; recibe puntaje de 0.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "111-219",
+        "description": "La tensión arterial sistólica se encuentra entre 111 y 219 mmHg; recibe puntaje de 0.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "101-110",
+        "description": "La tensión arterial sistólica se encuentra entre 101 y 110 mmHg; recibe puntaje de 1.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "91-100",
+        "description": "La tensión arterial sistólica se encuentra entre 91 y 100 mmHg; recibe puntaje de 2.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "<=90 or >= 220",
+        "description": "La tensión arterial sistólica es menor o igual a 90 o mayor o igual a 220 mmHg; recibe puntaje de 3.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "12-20",
+        "description": "La frecuencia respiratoria se encuentra entre 12 y 20 ciclos por minuto; recibe puntaje de 0.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "9-11",
+        "description": "La frecuencia respiratoria se encuentra entre 9 y 11 ciclos por minuto; recibe puntaje de 1.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "21-24",
+        "description": "La frecuencia respiratoria se encuentra entre 21 y 24 ciclos por minuto; recibe puntaje de 2.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "<=8 or >=25",
+        "description": "La frecuencia respiratoria es menor o igual a 8 o mayor o igual a 25 ciclos por minuto; recibe puntaje de 3.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "36.1-38.0",
+        "description": "La temperatura corporal del paciente se encuentra entre 36.1 y 38.0 grados centígrados; recibe un puntaje de 0.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "35.1-36.0 o 38.1-39.0",
+        "description": "La temperatura corporal del paciente se encuentra entre 36.1 y 38.0 o entre 38.1 y 39.0 grados centígrados; recibe un puntaje de 1.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "A",
+        "description": "El paciente se encuentra alerta o despierto; recibe puntaje de 0.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "*V, P or U(en)",
+        "description": "*The patient responds only to voice or pain, or is unresponsive; scored as 3 points.(en)",
+        "adl14_code": "at0025"
+    },
+    "id29": {
+        "text": "Puntaje total",
+        "description": "LA suma totoal de todos los parámetros ordinales del NEWS.",
+        "comment": "El puntaje total puede ser obtenido en tiempo de ejecución.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Saturación de oxígeno",
+        "description": "Rangos de categoría de saturación de oxígeno de un paciente.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": ">= 96",
+        "description": "La saturación de oxígeno es mayor o igual a 96%; recibe un puntaje de 0.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "94-95",
+        "description": "La saturación de oxígeno se encuentra entre 94 y 95 %; recibe un puntaje de 1.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "92-93",
+        "description": "La saturación de oxígeno se encuentra entre 92 y 93 %; recibe un puntaje de 2.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "<=91",
+        "description": "La saturación de oxígeno es menor o igual a 91%; recibe un puntaje de 3.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Oxígeno suplementario",
+        "description": "Rangos de categoría según el paciente recibe o no oxígeno suplementario.",
+        "adl14_code": "at0034"
+    },
+    "at36": {
+        "text": "No",
+        "description": "El paciente no esta recibiendo oxígeno suplementario; recibe puntaje de 0.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Si",
+        "description": "El paciente esta recibiendo oxígeno suplementario; recibe puntaje de 2.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": ">=39.1",
+        "description": "La temperatura corporal del paciente es mayor o igual a 39.1 grados centígrados; recibe un puntaje de 2.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "<=35.0",
+        "description": "La temperatura corporal del paciente es menor o igual a 35.0 grados centígrados; recibe un puntaje de 3.",
+        "adl14_code": "at0039"
+    },
+    "id44": {
+        "text": "Factores de confusiín",
+        "description": "Descripción de cualquier factor incidental que pueda haber contribuido al puntaje.",
+        "comment": "Por ejemplo: si el paciente padece EPOC.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Comentario",
+        "description": "Narrativa adicional general acerca del puntaje NEWS no cubierto en otros campos.",
+        "adl14_code": "at0044"
+    },
+    "id47": {
+        "text": "Extensión",
+        "description": "Información adicional requerida para contemplar contenidos locales o para alinear con otros modelos o formalismos de referencia",
+        "comment": "ejemplo: requerimientos locales de información o metadatos adicionales necesarios para el alineamiento con FHIR o equivalentes de CIMI.",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "*Clinical risk category(en)",
+        "description": "*Overall category representing the urgency and scale of the clinical response required in response to the physiological parameters.(en)",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "*Low(en)",
+        "description": "*Ward-based response.(en)",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "*Low-medium(en)",
+        "description": "*Urgent ward-based response.(en)",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "*Medium(en)",
+        "description": "*Key threshold for urgent response.(en)",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "*High(en)",
+        "description": "*Urgent or emergency response.(en)",
+        "adl14_code": "at0051"
+    },
+    "ac9000": {
+        "text": "*Clinical risk category(en) (synthesised)",
+        "description": "*Overall category representing the urgency and scale of the clinical response required in response to the physiological parameters.(en) (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

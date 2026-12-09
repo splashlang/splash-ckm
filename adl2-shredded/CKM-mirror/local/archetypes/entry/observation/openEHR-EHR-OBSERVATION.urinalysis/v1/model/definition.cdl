@@ -1,0 +1,199 @@
+	OBSERVATION[id1] matches {
+		data matches {
+			HISTORY[id2] matches {
+				events cardinality matches {1..*; unordered} matches {
+					POINT_EVENT[id3] matches {
+						data matches {
+							ITEM_TREE[id4] matches {
+								items cardinality matches {0..*; unordered} matches {
+									ELEMENT[id51] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9001] matches {
+												[value, symbol] matches {
+													[{1}, {[at115]}],
+													[{2}, {[at116]}],
+													[{3}, {[at117]}],
+													[{4}, {[at118]}],
+													[{5}, {[at119]}],
+													[{6}, {[at120]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id63] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9002] matches {
+												[value, symbol] matches {
+													[{1}, {[at121]}],
+													[{2}, {[at122]}],
+													[{3}, {[at123]}],
+													[{4}, {[at124]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id38] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9003] matches {
+												[value, symbol] matches {
+													[{1}, {[at109]}],
+													[{2}, {[at110]}],
+													[{3}, {[at111]}],
+													[{4}, {[at112]}],
+													[{5}, {[at113]}],
+													[{6}, {[at114]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id152] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9004] matches {
+												[value, symbol] matches {
+													[{1}, {[at152]}],
+													[{2}, {[at153]}],
+													[{3}, {[at154]}],
+													[{4}, {[at155]}],
+													[{5}, {[at156]}],
+													[{6}, {[at157]}],
+													[{7}, {[at158]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id33] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9005] matches {
+												[value, symbol] matches {
+													[{1}, {[at102]}],
+													[{2}, {[at103]}],
+													[{3}, {[at104]}],
+													[{4}, {[at105]}],
+													[{5}, {[at106]}],
+													[{6}, {[at107]}],
+													[{7}, {[at108]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id127] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9006] matches {
+												[value, symbol] matches {
+													[{1}, {[at127]}],
+													[{2}, {[at128]}],
+													[{3}, {[at129]}],
+													[{4}, {[at130]}],
+													[{5}, {[at131]}],
+													[{6}, {[at132]}],
+													[{7}, {[at133]}],
+													[{8}, {[at134]}],
+													[{9}, {[at176]}],
+													[{10}, {[at177]}],
+													[{11}, {[at179]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id96] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9007] matches {
+												[value, symbol] matches {
+													[{1}, {[at96]}],
+													[{2}, {[at97]}],
+													[{3}, {[at98]}],
+													[{4}, {[at99]}],
+													[{5}, {[at100]}],
+													[{6}, {[at101]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id57] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9008] matches {
+												[value, symbol] matches {
+													[{1}, {[at161]}],
+													[{2}, {[at162]}],
+													[{3}, {[at163]}],
+													[{4}, {[at164]}],
+													[{5}, {[at165]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id44] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9009] matches {
+												[value, symbol] matches {
+													[{1}, {[at159]}],
+													[{2}, {[at160]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id69] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9010] matches {
+												[value, symbol] matches {
+													[{1}, {[at135]}],
+													[{2}, {[at136]}],
+													[{3}, {[at137]}],
+													[{4}, {[at138]}],
+													[{5}, {[at139]}]
+												}
+											}
+										}
+									}
+									allow_archetype CLUSTER[id183] matches {
+										include
+											archetype_id/value matches {/openEHR-EHR-CLUSTER\.exam_body_fluid(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.specimen(-[a-zA-Z0-9_]+)*\.v0\..*/}
+									}
+									ELEMENT[id182] matches {
+										value matches {
+											DV_TEXT[id9011] 
+										}
+									}
+									ELEMENT[id31] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9012] 
+										}
+									}
+									allow_archetype CLUSTER[id186] matches {
+										include
+											archetype_id/value matches {/openEHR-EHR-CLUSTER\.exclusion_exam(-[a-zA-Z0-9_]+)*\.v1\..*/}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id80] matches {
+				items cardinality matches {0..*; unordered} matches {
+					allow_archetype CLUSTER[id181] occurrences matches {0..1} matches {
+						include
+							archetype_id/value matches {/openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*/}
+					}
+					ELEMENT[id187] occurrences matches {0..1} matches {
+						value matches {
+							DV_CODED_TEXT[id9013] matches {
+								defining_code matches {[ac9000]}
+							}
+						}
+					}
+					allow_archetype CLUSTER[id184] occurrences matches {0..1} matches {
+						include
+							archetype_id/value matches {/openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*/}
+					}
+					allow_archetype CLUSTER[id185] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+

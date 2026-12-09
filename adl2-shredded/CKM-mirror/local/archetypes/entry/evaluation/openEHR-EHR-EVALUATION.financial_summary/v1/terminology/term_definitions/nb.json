@@ -1,0 +1,70 @@
+{
+    "id1": {
+        "text": "Økonomisammendrag",
+        "description": "Sammendrag eller varig (persistent) informasjon om et individs økonomiske situasjon.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse om den økonomiske situasjonen til individet.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Økonomisk trygghet",
+        "description": "Kategori som beskriver individets egen oppfatning om inntekten er nok til å dekke utgiftene.",
+        "comment": "Dette dataelementet er ment for å finne ut om mulig økonomisk utrygghet kan påvirke helsen til individet.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Trygg",
+        "description": "Individet har en opplevelse av økonomisk sikkerhet/trygghet og er avslappet med hensyn til egen økonomi - inntekten er stabil og/eller nok til å dekke utgifter.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Vekslende",
+        "description": "Individet har en opplevelse av økonomisk usikkerhet - inntekten kan variere og/eller noen ganger ikke være nok til å dekke utgifter.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Utrygg",
+        "description": "Individet har en opplevelse av økonomisk bekymring - inntekten er ikke stabil og/eller er ikke nok til å dekke utgifter.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Hovedinntekstkilde",
+        "description": "Den viktigste inntektskilden til individet.",
+        "comment": "For eksempel: lønnet arbeid, forsørges av familie, studielån, uførepensjon. Koding av inntektskilde med en terminologi er foretrukket, dersom mulig.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Økonomi",
+        "description": "Strukturerte detaljer om tidligere og nåværende finansiell situasjon.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekstbeskrivelse om økonomisammendraget som ikke er dekket av andre felt.",
+        "adl14_code": "at0009"
+    },
+    "id12": {
+        "text": "Sist oppdatert",
+        "description": "Dato da dette økonomisammendraget ble oppdatert.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Beskrivelse av økonomisk trygghet",
+        "description": "Friteksbeskrivelse om individets økonomiske trygghet.",
+        "adl14_code": "at0013"
+    },
+    "ac9000": {
+        "text": "Økonomisk trygghet (synthesised)",
+        "description": "Kategori som beskriver individets egen oppfatning om inntekten er nok til å dekke utgiftene. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

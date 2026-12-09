@@ -1,0 +1,30 @@
+{
+    "id1": {
+        "text": "Problemliste",
+        "description": "Framework für die konsistente Modellierung von Inhalten in einem Template für eine Problemliste.",
+        "comment": "Für die Verwendung in der COMPOSITION.problem_list.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Probleme / Diagnosen / Bedenken oder Gesundheitsfragen",
+        "description": "Positive Aussagen über das Vorhandensein von Problemen, Diagnosen, Bedenken oder gesundheitlichen Fragen.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Prozeduren",
+        "description": "Positive Aussagen über das Vorhandensein von durchgeführten Prozeduren.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Ausschlusserklärung",
+        "description": "Eine positive Aussage über Ausschluss bekannter Probleme, Diagnosen und Prozeduren.",
+        "comment": "Zum Beispiel: \"Keine Probleme oder Diagnosen\" oder \"Keine Operationen oder Prozeduren\".",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Fehlende Information",
+        "description": "Bestätigte Aussage, dass keine Informationen über Probleme, Diagnosen oder Prozeduren verfügbar sind.",
+        "comment": "Zum Beispiel: \"Keine Informationen zu Prozeduren verfügbar\".",
+        "adl14_code": "at0004"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere detaljerte opplysninger om væskeinntak, ofte brukt som del av utregning av væskebalanse.",
+    "use": "Brukes for å registrere detaljer om væske som er drukket eller administrert.\r\n\r\nDenne arketypen er tenkt brukt for å gjenspeile nåværende klinisk praksis, der væskeinntak registreres som forordninger i kurve og i væskeoversikter, som drikkelister. I et klinisk system, kan man benytte denne arketypen sammen med forretningslogikk for å støtte automatisk registrering, slik at brukere slipper dobbeltregistrering. Denne arketypen vil også være basis for alt væskeinntak, inkludert væske som er ordinert eller som drikkes fritt, som ved måltider.\r\n\r\nDenne arketypen vil bli brukt for å registrere detaljer om:\r\n- hvert enkelt væskeinntak drukket eller administrert, for eksempel hver enkelt kopp te eller glass vann, eller\r\n- den totale mengden væskeinntak via en enkelt kilde i et spesifisert intervall, for eksempel den samlede mengden 0,9% NaCl i løpet av en vakt.\r\n\r\nFor hver enkelt måling man registrerer bør man bruke en separat instans av denne arketypen.\r\n\r\nDetaljene om væskeinntak fra denne arketypen kan benyttes til å fylle ut et væskeregnskap.\r\n\r\nEt væskeregnskap vil trenge data fra multiple instanser av denne arketypen og multiple instanser av OBSERVATION.fluid_output (Norsk: Væsketap) for å fange opp alt av væskeinntak og væsketap, i tillegg til en enkelt instans av OBSERVATION.fluid_balance (Norsk: Væskebalanse) til bruk i en overordnet væskebalanse.",
+    "misuse": "Skal ikke brukes for å registrere væsketap. Bruk OBSERVATION.fluid_output (Væsketap) til dette.\r\n\r\nSkal ikke brukes for å forordne væskeinntak. Bruk INSTRUCTION.medication (Legemiddelordinering) eller en spesifikk INTSTRUCTION-arketype for væskeinntak.\r\n\r\nSkal ikke brukes for å forordne endringer eller begrensninger i væskeinntak. Bruk en egnet INSTRUCTION-arketype til dette.\r\n\r\nSkal ikke brukes for å estimere væskebalanse. Bruk OBSERVATION.fluid_balance (Væskebalanse) til dette.",
+    "keywords": [
+        "væske",
+        "inn/ut",
+        "væskebalanse",
+        "inntak",
+        "væskeinntak",
+        "drikke",
+        "flytende",
+        "drikkemengde"
+    ]
+}

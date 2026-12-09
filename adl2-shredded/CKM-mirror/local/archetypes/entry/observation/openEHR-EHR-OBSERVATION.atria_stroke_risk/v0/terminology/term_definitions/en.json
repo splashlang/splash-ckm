@@ -1,0 +1,168 @@
+{
+    "id1": {
+        "text": "ATRIA stroke risk score",
+        "description": "An assessment tool used to determine the risk of stroke in patients with atrial fibrillation.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "*",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "History of stroke",
+        "description": "Does the individual have a history of cerebrovascular accident/stroke?",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Age",
+        "description": "What is the age and has the individual ever had a prior stroke?",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Sex",
+        "description": "Is the individual male or female?",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "History of diabetes mellitus",
+        "description": "Does the individual have a history of diabetes mellitus?",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "History of congestive heart failure",
+        "description": "Does the individual have a history of congestive heart failure?",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "History of hypertension",
+        "description": "Does the individual have a history of hypertension?",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Proteinuria",
+        "description": "Does the individual have proteinuria?",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "eGFR",
+        "description": "The estimated glomerular filtration rate (based on MDRD equation) or presence of end-stage renal disease (ESRD).",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Total score",
+        "description": "Sum of points assigned for each of the component parameters.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Age <65 years with no history of stroke.",
+        "description": "*",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Age 65-74 years with no history of stroke.",
+        "description": "*",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Age 75-84 years with no history of stroke.",
+        "description": "*",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Age ≥85 years with no history of stroke.",
+        "description": "*",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Age 65-84 years with a history of stroke.",
+        "description": "*",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Age <65 years with a history of stroke.",
+        "description": "*",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Age ≥85 years with a history of stroke.",
+        "description": "*",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Male",
+        "description": "Individual is male.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Female",
+        "description": "Individual is female.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "eGFR ≥45",
+        "description": "Estimated GFR equal or greater than 45 ml/min/1.73m2",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "eGFR <45",
+        "description": "Estimated GFR less than 45 ml/min/1.73m2 or presence of end-stage renal disease (ESRD)",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "No",
+        "description": "Proteinuria absent.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Yes",
+        "description": "Proteinuria present.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "No",
+        "description": "No history of hypertension.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Yes",
+        "description": "Positive history of hypertension.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "No",
+        "description": "No history of congestive heart failure.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Yes",
+        "description": "Positive history of congestive heart failure.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "No",
+        "description": "No history of diabetes mellitus.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Yes",
+        "description": "Positive history of diabetes mellitus.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "No",
+        "description": "No history of stroke.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Yes",
+        "description": "Has a history of stroke.",
+        "adl14_code": "at0033"
+    },
+    "id36": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0035"
+    }
+}

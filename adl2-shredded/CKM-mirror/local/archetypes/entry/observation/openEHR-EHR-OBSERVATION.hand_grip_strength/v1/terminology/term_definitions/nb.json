@@ -1,0 +1,120 @@
+{
+    "id1": {
+        "text": "Håndgrepsstyrke",
+        "description": "Den maksimale viljestyrte isometriske kraften som genereres av musklene i hånd og underarm under et håndgrep, vanligvis målt med et håndholdt dynamometer.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i en template eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Målt hånd",
+        "description": "Hånden som ble brukt ved måling av håndgrepsstyrke.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Høyre hånd",
+        "description": "",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Venstre hånd",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Gripestyrke",
+        "description": "Den målte kraften som genereres under et håndgrep.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om målingen, som ikke omfattes av andre felt.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Måleapparat",
+        "description": "Detaljer om utstyret som ble brukt til å måle håndgrepsstyrken.",
+        "adl14_code": "at0010"
+    },
+    "id20": {
+        "text": "Konfunderende faktorer",
+        "description": "Problemer eller faktorer som kan påvirke målingen av håndgrepsstyrke, som ikke fanges opp i andre felt.",
+        "comment": "For eksempel: smerte, muskel‑ og skjelettlidelser, tretthet eller avvik fra en måleprotokoll.",
+        "adl14_code": "at0019"
+    },
+    "id25": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at0024"
+    },
+    "id33": {
+        "text": "Protokoll for måling",
+        "description": "Spesifikasjon av protokollen eller den standardiserte metoden som ble brukt til å måle håndgrepsstyrke under vurderingen.",
+        "adl14_code": "at0032"
+    },
+    "at34": {
+        "text": "NIHR Southampton Biomedial Research Centre",
+        "description": "",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Maksimal håndgrepsstyrke",
+        "description": "Maksimal håndgrepsstyrke beregnet fra en serie målinger, registrert som den høyeste verdien oppnådd under standardiserte testforhold.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Gjennomsnittlig håndgrepsstyrke",
+        "description": "Gjennomsnittlig gripestyrke beregnet fra en serie målinger, registrert som gjennomsnittsverdien oppnådd under standardiserte testforhold.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Jamar Standard Position (American Society of Hand Therapists)",
+        "description": "",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "NIH Toolbox Grip Strength Test",
+        "description": "",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Gripespenn",
+        "description": "Den faktiske avstanden mellom håndtakene på dynamometeret ved måletidspunktet.",
+        "comment": "Kan registreres som en kontinuerlig lengde i centimeter eller millimeter, eller som en kodet produsentdefinert innstilling for instrumenter som ikke angir en numerisk avstand.",
+        "adl14_code": "at0039"
+    },
+    "ac9000": {
+        "text": "Målt hånd (synthesised)",
+        "description": "Hånden som ble brukt ved måling av håndgrepsstyrke. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Force (en)",
+        "description": "* Force (en)",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "* maximum (en)",
+        "description": "* maximum (en)",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "* mean (en)",
+        "description": "* mean (en)",
+        "adl14_code": "at9003"
+    },
+    "ac9004": {
+        "text": "Protokoll for måling (synthesised)",
+        "description": "Spesifikasjon av protokollen eller den standardiserte metoden som ble brukt til å måle håndgrepsstyrke under vurderingen. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "at9005": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9005"
+    }
+}

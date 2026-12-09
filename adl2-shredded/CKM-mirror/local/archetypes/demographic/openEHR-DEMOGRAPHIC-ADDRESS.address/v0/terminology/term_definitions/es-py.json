@@ -1,0 +1,177 @@
+{
+    "id1": {
+        "text": "Dirección",
+        "description": "Dirección.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Items de la dirección",
+        "description": "Items de la direccion.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Lineas de la dirección",
+        "description": "Una composición de uno o mas componentes patrones de dirección que provee una descripción geográfica/física de una localización y que, utilizada en conjunto con otros componentes de nivel mas alto de la dirección, esto es, \"Barrio/Ciudad/Localidad\",\"Codigo Postal\", \"Estado/Territorio/Provincia\", y \"Pais\", conforman una dirección geográfica/fisica completa.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Barrio",
+        "description": "Barrio de la calle.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Sector censario",
+        "description": "Código del sector censario",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Código postal",
+        "description": "Número único atribuido a una dirección postal conforme designación del servicio postal.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "CEP",
+        "description": "Código para un área de entrega postal, alineada con una localidad, barrio o local para la dirección, conforme definición del servicio postal.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Municipio",
+        "description": "El nombre completo de la localidad que contiene la dirección especifica de una persona/organización",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Estado",
+        "description": "Identificador de la Província, Estado o Território que contiene la dirección.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "País",
+        "description": "Código que representa el país correspondiente de la dirección.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "*Indicador de acurácia da data de início de validade do endereço(pt-br)",
+        "description": "*Uma indicação da acurácia da data de início de validade do endereço. Ela é expressa por meio de uma sequência de três caracteres com os valores possíveis A (acurada), E (estimada) ou U (desconhecida) cada um. Os caracteres representam a acurácia para o ano, mês e ano respectivamente. Este elemento foi introduzido para permitir a representação da acurácia de acordo com a norma ISO 22220, mas o modelo de referência do openEHR representa a acurácia da data de modo diferente (veja a especificação dos tipos de dados).(pt-br)",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "*Indicador de acurácia da data final de validade do endereço(pt-br)",
+        "description": "*Uma indicação da acurácia da data final de validade do endereço. Ela é expressa por meio de uma sequência de três caracteres com os valores possíveis A (acurada), E (estimada) ou U (desconhecida) cada um. Os caracteres representam a acurácia para o ano, mês e ano respectivamente. Este elemento foi introduzido para permitir a representação da acurácia de acordo com a norma ISO 22220, mas o modelo de referência do openEHR representa a acurácia da data de modo diferente (veja a especificação dos tipos de dados).(pt-br)",
+        "adl14_code": "at0011"
+    },
+    "id22": {
+        "text": "Abreviatura del tipo de sub-unidad",
+        "description": "Especificación del tipo de una parte identificada separadamente en un edificio/complejo, marina, etc, para distinguirla de otras.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Número de la sub-unidad",
+        "description": "Especificación del número de identificador de un edificio/complejo, marina, etc, para distinguirlo de otros.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Nombre del Edificio / Propiedad",
+        "description": "Nombre completo utilizado para identificar la propiedad física o un edificio como parte de su localización.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Piso nro / Nivel",
+        "description": "Descriptor utilizado para identificar el piso o nivel de un complejo/edificio de multiples niveles.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Tipo de piso/nivel",
+        "description": "Descripto utilizado para clasificar el tipo de piso o nivel de un completo/edificio de multiples niveles.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Número de Lote",
+        "description": "Sección, Número de Loteamiento",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Tipo de calle",
+        "description": "Código que identifica el tipo de espacio público.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Calle",
+        "description": "El nombre que identifica un espacio público y lo diferencia de otros en el mismo subúrbio/ciudad/localidad.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Número",
+        "description": "Número de referencia (numérico o cadena) de la residencia o propiedad que es único en un nombre de calle, subúrbio.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Sufijo de la calle",
+        "description": "Termino utilizado para calificar un nombre de calle adecuado para una referencia direccional.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Vizualización de la linea de la dirección",
+        "description": "Como la linea de la direccón es vizualizada por el usuario.",
+        "adl14_code": "at0031"
+    },
+    "at461": {
+        "text": "*Comercial(pt-br)",
+        "description": "*Usado para indicar um endereço que é a localização física de um escritório ou de um negócio no qual uma entidade pode ser contactada.(pt-br)",
+        "adl14_code": "at0461"
+    },
+    "at462": {
+        "text": "Correo o postal",
+        "description": "Usado para indicar una dirección que es utilizado para correspondencia yu/o cobranza",
+        "adl14_code": "at0462"
+    },
+    "at463": {
+        "text": "Ubización temporal",
+        "description": "Ubicación temporal (tal como una dirección de una persona que generalmente reside en el exterior o donde el proveedor de la dirección esta en una ubiicación temporal debido a renovación o tratamiento",
+        "adl14_code": "at0463"
+    },
+    "at464": {
+        "text": "Residencial",
+        "description": "Utilizado para indicar donde la persona este residiendo. Observa que este código no es válido para organizaciones.",
+        "adl14_code": "at0464"
+    },
+    "at465": {
+        "text": "Sin dirección fija",
+        "description": "Usado cuando la persona no posee dirección fija.",
+        "adl14_code": "at0465"
+    },
+    "at466": {
+        "text": "Desconocido/No declarado/Descripto inadecuadamente",
+        "description": "Desconocido/No declarado/Descripto inadecuadamente puede tambien ser utilizado cuando una persona no posee dirección fija o no desea tener su dirección residencial o para correspondiencia registrada.",
+        "adl14_code": "at0466"
+    },
+    "ac0": {
+        "text": "Código de tipos de edifício",
+        "description": "Códigos válidos para tipo de edificio.",
+        "adl14_code": "ac0000"
+    },
+    "ac1": {
+        "text": "Códigos de calles",
+        "description": "Códigos válidos para tipo de calles",
+        "adl14_code": "ac0001"
+    },
+    "ac2": {
+        "text": "Códigos de sufijos de calles",
+        "description": "Códigos válidos para sufijos de calles.",
+        "adl14_code": "ac0002"
+    },
+    "ac3": {
+        "text": "Códigos de estados",
+        "description": "Códigos válidos para estados.",
+        "adl14_code": "ac0003"
+    },
+    "ac4": {
+        "text": "Códigos de países",
+        "description": "Códigos válidos para países",
+        "adl14_code": "ac0004"
+    },
+    "ac9000": {
+        "text": "Dirección (synthesised)",
+        "description": "Dirección. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

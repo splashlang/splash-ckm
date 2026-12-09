@@ -1,0 +1,59 @@
+{
+    "id1.1": {
+        "text": "*Physical examination findings (en)",
+        "description": "Observerade fynd vid fysisk undersökning av system i kroppen, eller av anatomisk struktur",
+        "adl14_code": "at0000.1"
+    },
+    "id2.1": {
+        "text": "System eller struktur som undersökts",
+        "description": "Identifiering av systemet eller strukturen som undersökts.",
+        "comment": "Om möjligt, koda systemet eller strukturen med hjälp av ett terminologisystem.",
+        "adl14_code": "at0001.1"
+    },
+    "at0.1": {
+        "text": "Skin",
+        "description": "The skin was examined.",
+        "adl14_code": "at0.1"
+    },
+    "id5.1": {
+        "text": "Fynd vid undersökning",
+        "description": "Strukturerade detaljer om fynd vid den fysiska undersökningen.",
+        "adl14_code": "at0004.1"
+    },
+    "id0.2": {
+        "text": "Specific findings",
+        "description": "Details about specific findings about the skin.",
+        "adl14_code": "at0.2"
+    },
+    "id0.3": {
+        "text": "Finding name",
+        "description": "The name or category of clinical finding.",
+        "comment": "Coding with an external terminology is preferred, where possible.",
+        "adl14_code": "at0.3"
+    },
+    "id0.4": {
+        "text": "Presence",
+        "description": "The presence or absence of the specified finding.",
+        "adl14_code": "at0.4"
+    },
+    "at0.5": {
+        "text": "Present",
+        "description": "The specified finding is present.",
+        "adl14_code": "at0.5"
+    },
+    "at0.6": {
+        "text": "Absent",
+        "description": "The specified finding is not present.",
+        "adl14_code": "at0.6"
+    },
+    "id0.7": {
+        "text": "Clinical description",
+        "description": "Narrative description about the specified finding.",
+        "adl14_code": "at0.7"
+    },
+    "ac0.9000": {
+        "text": "Presence (synthesised)",
+        "description": "The presence or absence of the specified finding. (synthesised)",
+        "adl14_code": "ac0.9000"
+    }
+}

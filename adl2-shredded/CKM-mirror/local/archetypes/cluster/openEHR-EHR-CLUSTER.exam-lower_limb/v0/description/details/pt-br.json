@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::pt-br]",
+    "purpose": "*To record a narrative description, structured details and clinical interpretation of the findings observed during the physical examination of a lower limb. (en)",
+    "use": "*Use to record a narrative description, structured details and clinical interpretation of the findings observed during the physical examination of a lower limb.\r\n\r\nThis archetype has been specifically designed to be used in the 'Examination detail' SLOT within the OBSERVATION.exam or the 'Procedure detail' SLOT within ACTION.procedure archetype, but can also be used within other ENTRY or CLUSTER archetypes, where clinically appropriate.\r\n\r\nUse to provide a framework in which CLUSTER archetypes can be nested in the 'Examination findings' SLOT to record additional structured physical examination findings.\r\n\r\nThe CLUSTER.exclusion_exam archetype can be nested within the 'Examination not done' SLOT to optionally record explicit details about the examination not being performed.\r\n\r\nUse to incorporate the narrative descriptions of clinical findings within existing or legacy clinical systems into an archetyped format, using the 'Clinical Description' data element. (en)",
+    "misuse": "Não deve ser usado para registrar a história clínica - use arquétipos específicos de OBSERVAÇÃO e CLUSTER. Por exemplo, OBSERVATION.story e CLUSTER.symptom_sign.",
+    "keywords": [
+        "*leg, thigh, calf, knee, ankle, foot, upper leg, lower leg, lower limb (en)"
+    ]
+}

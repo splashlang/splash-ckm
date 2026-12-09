@@ -1,0 +1,19 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To identify and record structured details about a single physical site on, or within, the human body in terms of its relationship to other macroscopic anatomical landmarks.",
+    "use": "Use to record structured and consistent details about a single identified physical site on, or within, the human body by describing its location in relation to identified macroscopic anatomical landmarks. It may be necessary to describe the single physical location using more than one relative location - for example, 2 cm inferior to 'landmark A' AND 3 cm medial to 'landmark B'. \r\n\r\nIn practice, some archetypes carry a single data element for carrying a simple description of body site - for example, OBSERVATION.blood_pressure and CLUSTER.symptom when describing ear pain. In this situation, where the value set is predictable and simple to define, this single data element is a very accurate and pragmatic way to record the site in the body and to query at a later date. However in the situation where the anatomical location is not well defined or needs to be determined at run-time, it may be more flexible to use this structured archetype.\r\n\r\nThis archetype is specifically designed to be used within the context of any appropriate ENTRY or CLUSTER archetypes which supply the context of the identified body site, including insertion within the CLUSTER.anatomical_location if 'Body site name' or other data elements are also required.\r\n\r\nClinical use cases: \r\n- 5 cm inferior to the left tibial tuberosity;\r\n- 2 cm medial to the right nipple; and\r\n- 5 cm within the anal opening.\r\n\r\nIn the situation where the CLUSTER.anatomical_location can only be used to name a large and/or non-specific body part, the use of this archetype within the 'Alternative Structure' SLOT will support recording of a more precise location - for example, 2 cm anterior to the cubital fossa of the left forearm or 4 cm below R costal margin on the chest wall in the mid-clavicular line.",
+    "misuse": "Not to be used to record 'unilateral' and 'bilateral', as these terms are qualifiers for conclusions rather than anatomical locations.\r\n\r\nNot to be used to specify a simple location of a named physical site in the body.\r\n\r\nNot to be used to specify a simple location of a named physical site in the body, such as left femur or medial aspect of nose. Use the CLUSTER.anatomical_location archetype for this purpose.\r\n\r\nNot to be used to represent location of anatomical features at the microscopic level, for example in reporting histopathology. Use a CLUSTER archetype for histopathology nested within the OBSERVATION.laboratory_test_result archetype for this purpose.",
+    "keywords": [
+        "location",
+        "site",
+        "anatomical",
+        "relative",
+        "approximate",
+        "anatomic region",
+        "topographic anatomy",
+        "macroscopic anatomy",
+        "macroscopic",
+        "anatomic",
+        "anatomy"
+    ]
+}

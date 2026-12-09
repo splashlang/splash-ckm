@@ -1,0 +1,174 @@
+	ACTION[id1] matches {
+		ism_transition matches {
+			ISM_TRANSITION[id4] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9008] matches {
+						defining_code matches {[at9000]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9009] matches {
+						defining_code matches {[at3]}
+					}
+				}
+			}
+			ISM_TRANSITION[id9] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9010] matches {
+						defining_code matches {[at9000]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9011] matches {
+						defining_code matches {[at8]}
+					}
+				}
+			}
+			ISM_TRANSITION[id35] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9012] matches {
+						defining_code matches {[at9001]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9013] matches {
+						defining_code matches {[at34]}
+					}
+				}
+			}
+			ISM_TRANSITION[id34] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9014] matches {
+						defining_code matches {[at9002]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9015] matches {
+						defining_code matches {[at33]}
+					}
+				}
+			}
+			ISM_TRANSITION[id19] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9016] matches {
+						defining_code matches {[at9003]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9017] matches {
+						defining_code matches {[at18]}
+					}
+				}
+			}
+			ISM_TRANSITION[id7] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9018] matches {
+						defining_code matches {[at9004]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9019] matches {
+						defining_code matches {[at6]}
+					}
+				}
+			}
+			ISM_TRANSITION[id21] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9020] matches {
+						defining_code matches {[at9004]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9021] matches {
+						defining_code matches {[at20]}
+					}
+				}
+			}
+			ISM_TRANSITION[id36] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9022] matches {
+						defining_code matches {[at9005]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9023] matches {
+						defining_code matches {[at35]}
+					}
+				}
+			}
+			ISM_TRANSITION[id33] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9024] matches {
+						defining_code matches {[at9006]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9025] matches {
+						defining_code matches {[at32]}
+					}
+				}
+			}
+			ISM_TRANSITION[id11] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9026] matches {
+						defining_code matches {[at9006]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9027] matches {
+						defining_code matches {[at10]}
+					}
+				}
+			}
+			ISM_TRANSITION[id14] matches {
+				current_state matches {
+					DV_CODED_TEXT[id9028] matches {
+						defining_code matches {[at9007]}
+					}
+				}
+				careflow_step matches {
+					DV_CODED_TEXT[id9029] matches {
+						defining_code matches {[at13]}
+					}
+				}
+			}
+		}
+		description matches {
+			ITEM_TREE[id20] matches {
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[id3] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9030] 
+						}
+					}
+					ELEMENT[id22] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9031] 
+						}
+					}
+					ELEMENT[id26] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9032] 
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id16] matches {
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[id17] occurrences matches {0..1} matches {
+						value matches {
+							DV_IDENTIFIER[id9033] 
+						}
+					}
+					ELEMENT[id18] occurrences matches {0..1} matches {
+						value matches {
+							DV_DATE_TIME[id9034] 
+						}
+					}
+				}
+			}
+		}
+	}
+

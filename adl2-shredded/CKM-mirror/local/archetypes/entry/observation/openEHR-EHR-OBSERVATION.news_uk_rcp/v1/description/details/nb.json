@@ -1,0 +1,15 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere en sammensatt skåring, basert på kategoriserte fysiologiske målinger og observasjoner for å støtte vurderingen av klinisk forverring hos pasient over 16 år.",
+    "use": "Brukes for å registrere en sammensatt skåring for å støtte vurderingen av klinisk forverring hos pasient over 16 år.",
+    "misuse": "Anvendes ikke for registrering av hver enkelt fysiologisk parameter eller klinisk observasjon. Bruk spesifikke OBSERVATION-arketyper for dette formål - OBSERVATION.blood_pressure, OBSERVATION.pulse, OBSERVATION.respirations, OBSERVATION.body_temperature, OBSERVATION.avpu, CLUSTER.ambient_oxygen og OBSERVATION.indirect_oximetry.\r\n\r\nBenyttes ikke for barn under 16 år, bruk en egen arketype for dette formålet.\r\n\r\nBenyttes vanligvis ikke for gravide.",
+    "keywords": [
+        "varsling",
+        "triage",
+        "NEWS",
+        "sats",
+        "MEWS",
+        "TILT",
+        "forverring"
+    ]
+}

@@ -1,0 +1,203 @@
+{
+    "id1": {
+        "text": "Lymph node metastases",
+        "description": "To record findings of tumour metastases in lymph nodes.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Number of nodes examined",
+        "description": "Number of nodes examined.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Number of nodes with tumour",
+        "description": "Number of nodes which show tumour involvement.",
+        "adl14_code": "at0002"
+    },
+    "id10": {
+        "text": "Extent of tumour",
+        "description": "Extent of tumour expressed as a maximum length. Applies only to an individual node.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Lymph node site location",
+        "description": "The anatomical location of the lymph node or site being reported.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Nature of involvement",
+        "description": "Nature or grade of the tumour, if present.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Focal",
+        "description": "The tumour is of a focal nature.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Diffuse",
+        "description": "The tumour is of a diffuse nature.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Extent of extranodal tumour",
+        "description": "Extent of extranodal tumour expressed as a maximum length.",
+        "adl14_code": "at0014"
+    },
+    "at24": {
+        "text": "Complete",
+        "description": "The node is completely invaded by tumour.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Tumour involvement",
+        "description": "Findings of lymph node involvement with tumour.",
+        "adl14_code": "at0025"
+    },
+    "at29": {
+        "text": "Absent",
+        "description": "Tumour is absent from the lymph node site.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Equivocal",
+        "description": "Lymph node involvement by tumour is equivocal.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Indeterminate",
+        "description": "Lymph node involvement by tumour has not been determined.",
+        "adl14_code": "at0031"
+    },
+    "at33": {
+        "text": "Indeterminate",
+        "description": "The nature of tumour has not been determnined.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Extra-capsular extension",
+        "description": "Findings of extension of tumour beyond a node capsule.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Present",
+        "description": "Extra-capsular involvement by tumour is present.",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Absent",
+        "description": "Extra-capsular involvement by tumour is absent.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Equivocal",
+        "description": "Extra-capsular involvement by tumour is equivocal.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Indeterminate",
+        "description": "Extra-capsular involvement by tumour has not been determined.",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Extra-nodal extension",
+        "description": "Findings related to extension of tumour external to the nodal capsule.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Description",
+        "description": "A text description of lymph node involvement by tumour.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Lymph node site name",
+        "description": "The name for the lymph node site being reported.",
+        "comment": "This may be a general location e.g. 'Axillary nodes', a relative site e.g. 'Sentinel nodes', 'Apical node', 'Regional nodes' or a individual node.",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Present",
+        "description": "Lymph node involvement with tumour is present.",
+        "adl14_code": "at0042"
+    },
+    "id45": {
+        "text": "Tissue available",
+        "description": "Has the appropriate lymph node tissue been made available for examination?",
+        "adl14_code": "at0044"
+    },
+    "id46": {
+        "text": "Lymph node details",
+        "description": "Further details of lymph node metastasis at this site e.g individual nodes or further levels.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Route of involvement",
+        "description": "The route by which the tumour became involved in lymph node tissue.",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Direct spread",
+        "description": "The tumour involved the lymph node by direct spread.",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Metastasis",
+        "description": "The tumour involved the lymph node by metastasis.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "Present",
+        "description": "Lymph node tissue is present.",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "Absent",
+        "description": "Lymph node tissue is absent.",
+        "adl14_code": "at0050"
+    },
+    "id52": {
+        "text": "Marker dye uptake",
+        "description": "Findings of whether marker dye has been taken up by the lymph node or lymph node group.",
+        "adl14_code": "at0051"
+    },
+    "id53": {
+        "text": "Radioactivity count",
+        "description": "Radioactivity count measured after use of radiocolloid.",
+        "adl14_code": "at0052"
+    },
+    "ac9000": {
+        "text": "Tissue available (synthesised)",
+        "description": "Has the appropriate lymph node tissue been made available for examination? (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Tumour involvement (synthesised)",
+        "description": "Findings of lymph node involvement with tumour. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Nature of involvement (synthesised)",
+        "description": "Nature or grade of the tumour, if present. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Route of involvement (synthesised)",
+        "description": "The route by which the tumour became involved in lymph node tissue. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "at9004": {
+        "text": "Length",
+        "description": "Length",
+        "adl14_code": "at9004"
+    },
+    "ac9005": {
+        "text": "Extra-capsular extension (synthesised)",
+        "description": "Findings of extension of tumour beyond a node capsule. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "at9006": {
+        "text": "Frequency",
+        "description": "Frequency",
+        "adl14_code": "at9006"
+    }
+}

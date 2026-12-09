@@ -1,0 +1,326 @@
+{
+    "id1": {
+        "text": "Sintoma/sinal",
+        "description": "Observação de um distúrbio físico ou mental relatada em um indivíduo.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Nome do sintoma/sinal",
+        "description": "O nome do sintoma ou sinal relatado.",
+        "comment": "Nome do sintoma deve ser codificado com uma terminologia, se possível.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Descrição",
+        "description": "Descrição narrativa sobre o sintoma ou sinal relatado.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Padrão",
+        "description": "Descrição narrativa sobre o padrão do sintoma ou sinal durante este episódio.",
+        "comment": "Por exemplo: dor pode ser descrita como constante ou intermitente.",
+        "adl14_code": "at0003"
+    },
+    "id18": {
+        "text": "Efeito",
+        "description": "Efeito percebido do fator modificador sobre o sintoma ou sinal.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Fator modificador",
+        "description": "Detalhe sobre como um fator específico afeta o sintoma ou sinal identificado durante este episódio.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Fator",
+        "description": "Nome do fator modificador.",
+        "comment": "Exemplos de fatores modificadores: deitar sobre múltiplos travesseiros, comer ou administração de um medicamento específico.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Categoria de gravidade",
+        "description": "Categoria representando a gravidade geral do sintoma ou sinal.",
+        "comment": "*Defining values such as mild, moderate or severe in such a way that is applicable to multiple symptoms or signs plus allows multiple users to interpret and record them consistently is not easy. Some organisations extend the value set further with inclusion of additional values such as 'Trivial' and 'Very severe', and/or 'Mild-Moderate' and 'Moderate-Severe', adds to the definitional difficulty and may also worsen inter-recorder reliability issues. Use of 'Life-threatening' and 'Fatal' is also often considered as part of this value set, although from a pure point of view it may actually reflect an outcome rather than a severity. In view of the above, keeping to a well-defined but smaller list is preferred and so the mild/moderate/severe value set is offered, however the choice of other text allows for other value sets to be included at this data element in a template. (en)",
+        "adl14_code": "at0021"
+    },
+    "at23": {
+        "text": "Leve",
+        "description": "A intensidade do sintoma ou sinal não causa interferência com a atividade normal.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Moderada",
+        "description": "A intensidade do sintoma ou sinal causa interferência com a atividade normal.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Grave",
+        "description": "A intensidade do sintoma ou sinal impede a atividade normal.",
+        "adl14_code": "at0025"
+    },
+    "id29": {
+        "text": "*Episode duration (en)",
+        "description": "*The duration of this episode of the symptom or sign since initial onset. (en)",
+        "comment": "*If 'Date/time of onset' and 'Date/time of resolution' are used in systems, this data element may be calculated, or alternatively, be considered redundant in this scenario. The text data type is used for recording preset duration intervals such as '0-7 days, 1-2 weeks, 2 weeks or more'. (en)",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "Número de episódios prévios",
+        "description": "O número de vezes que este sintoma ou sinal cocorreu previamente.",
+        "adl14_code": "at0031"
+    },
+    "id38": {
+        "text": "Descrição do episódio",
+        "description": "Descrição narrativa sobre o curso do sintoma ou sinal durante o episódio.",
+        "comment": "Por exemplo: uma descrição em texto do início imediato do sintoma, atividades que pioram ou aliviam o sintoma, se está melhorando ou piorando e como se resolveu ao longo de semanas.",
+        "adl14_code": "at0037"
+    },
+    "id57": {
+        "text": "Descrição",
+        "description": "Descrição narrativa do efeito do fato modificador no sintoma ou sinal.",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "Descrição de episódios prévios",
+        "description": "Descrição narrativa de alguns ou todos os episódios prévios.",
+        "comment": "Por exemplo: frequência/periodicidade - por hora, dia, semana, mês, ano; e regularidade. Pode incluir uma comparação com o episódio atual.",
+        "adl14_code": "at0057"
+    },
+    "id64": {
+        "text": "Sintoma/sinal associado",
+        "description": "Detalhes estruturados sobre quaisquer sintomas ou sinais associados que sejam concorrentes.",
+        "comment": "Em sistemas clínicos concatenados, é possível que sintomas ou sinais associados já estejam registrados no PEP. O sistema pode permitir que o clínico relacione com sintomas e sinais associados. Entretanto em um sistema ou mensagem sem este relacionamento com dados existentes ou com um novo paciente, instâncias adicionais do arquétipo de sintoma podem ser incluídas para representar sintomas ou sinais associados.",
+        "adl14_code": "at0063"
+    },
+    "id147": {
+        "text": "Episódios prévios",
+        "description": "Detalhes estruturados do sintoma ou sinal durante um episódio prévio.",
+        "comment": "Em sistemas clínicos concatenados, é possível que episódios prévios já etejam registrados no PEP. O sistema pode permitir que o clínico relacione este a episódios relevantes prévios. Entretanto em um sistema ou mensagem sem este relacionamento com dados existentes ou com um novo paciente, instâncias adicionais do arquétipo de sintoma podem ser incluídas para representar episódios prévios. É recomendado que novas instâncias do arquétipo de Sintomas inseridas neste SLOT representem um ou vários episódios prévios relacionados à esta instância.",
+        "adl14_code": "at0146"
+    },
+    "id148": {
+        "text": "Parte do corpo estruturada",
+        "description": "Parte do corpo estruturada em que o sintoma ou sinal foi relatado.",
+        "comment": "Se a localização anatômica estiver incluída no nome do Sintoma através de códigos pré-coordenados, a utilização deste SLOT torna-se redundante. Se a localização anatômica for registrada utilizando o elemento de dado 'Parte do corpo', então o uso de arquétipos CLUSTER neste SLOT não é permitido - registre apenas o 'Parte do corpo' simples ou 'Parte do corpo estruturada' mas não ambos.",
+        "adl14_code": "at0147"
+    },
+    "id152": {
+        "text": "Parte do corpo",
+        "description": "Parte do corpo em que o sintoma ou sinal foi relatado.",
+        "comment": "Ocorrências deste elemento de dado são ajustadas de 0..* para permitir múltiplas partes do corpo para serem separadas num template se desejado. Isto permite a representação de cenários clínicos em que o sintoma ou sinal precise ser registrado em múltiplas localizações ou identificar tanto local original e local distante de irradiação de dor, mas em que todos os outros atributos como o impacto e duração são idênticos. Se os requerimntos para registro da parte do corpo for determinado em tempo real pela aplicação ou requeira modelagem mais complexa como localizações relativas então utilize CLUSTER.anatomical_location ou CLUSTER.relative_location no SLOT 'Localização anatômica detalhada' neste arquétipo.\r\nSe a localização anatômica estiver incluída no nome do Sintoma através de códigos pré-coordenados, este elemento de dado torna-se redundante. Se a localização anatômica for registrada utilizando o SLOT 'Parte do corpo estruturada', então a utilização deste elemento de dado não é permitida - registre apenas o 'Parte do corpo' simples ou 'Parte do corpo estruturada', mas não ambos.",
+        "adl14_code": "at0151"
+    },
+    "id153": {
+        "text": "Início do episódio",
+        "description": "O início para este epsiódio de sintoma ou sinal.",
+        "comment": "Datas parciais são permitidas, a data e hora exata do início pode ser registrada, se apropriado. Se este sintoma ou sinal for experimentado pela primeira ou se for uma recorrência, esta data é utilizada para representar o início deste episódio. Se o sintoma ou sinal estiver em curso, este elemento de dado pode ser redundante se já tiver sido registrado anteriormente.",
+        "adl14_code": "at0152"
+    },
+    "id154": {
+        "text": "Detalhes específicos",
+        "description": "Elementos de dados específicos que são necessários adicionar para registrar atributos exclusivos do sintoma ou sinal identificado.",
+        "comment": "Por exemplo: graduação CTCAE.",
+        "adl14_code": "at0153"
+    },
+    "id155": {
+        "text": "Dealhes do fator",
+        "description": "Detalhe estruturado sobre o fator associado com o sintoma ou sinal identificado.",
+        "adl14_code": "at0154"
+    },
+    "id156": {
+        "text": "Impacto",
+        "description": "Descrição do impacto deste sintoma ou sinal.",
+        "comment": "Avaliação do impacto pode considerar a gravidade, duração e frequência do sintoma ou sinal como também o tipo de impacto incluindo, mas limitado a, impacto funcional, social e emocional. Ocorrências deste elemento de dado são setadas para 0..* para permitir múltiplos tipos de impacto para serem separados no template se desejado. Exemplos de impacto funcional para perda auditiva podem incluir: 'Dificuldade de audição em ambiente quieto'; 'Dificuldade para ouvir rádio e TV'; 'Dificuldade de audição para conversa em grupo' e 'Dificuldade de audição ao telefone'.",
+        "adl14_code": "at0155"
+    },
+    "at156": {
+        "text": "Sem efeito",
+        "description": "O fator não tem impacto no sintoma ou sinal.",
+        "adl14_code": "at0156"
+    },
+    "at158": {
+        "text": "Piora",
+        "description": "O fator aumenta a gravidade ou impacto do sintoma ou sinal.",
+        "adl14_code": "at0158"
+    },
+    "at159": {
+        "text": "Alivia",
+        "description": "O fator diminui a gravidade ou impacto do sintoma ou sinal mas não resolve completamente.",
+        "adl14_code": "at0159"
+    },
+    "id162": {
+        "text": "Data/hora de resolução",
+        "description": "O momento de cessação deste episódio de sintoma ou sinal.",
+        "comment": "Se 'Data/hora de início' e 'Duração' são utilizados no sistema, este elemento de dado pode ser calculado, ou alternativamente, considerado redundante. Datas parciais são permitidas, a data e hora exatas de resolução podem ser registradas, se apropriado.",
+        "adl14_code": "at0161"
+    },
+    "id164": {
+        "text": "Comentários",
+        "description": "Narrativa adicional sobre o sintoma ou sinal não capturada em outros campos.",
+        "adl14_code": "at0163"
+    },
+    "id165": {
+        "text": "*Onset timing (en)",
+        "description": "*Timing of the onset and development of the symptom or sign. (en)",
+        "comment": "O tipo de início pode ser codificado utilizando uma terminologia, se desejado. Por exemplo: gradual; ou súbito.",
+        "adl14_code": "at0164"
+    },
+    "id166": {
+        "text": "*Precipitating factor (en)",
+        "description": "*Details about specified factors that are associated with the precipitation of the symptom or sign. (en)",
+        "comment": "*For example: lying down leads to heartburn; or walking up a hill leads to claudication. (en)",
+        "adl14_code": "at0165"
+    },
+    "id171": {
+        "text": "Fator",
+        "description": "Nome do evento de saúde, sintoma, sinal relatado ou outro fator.",
+        "comment": "*For example: onset of another symptom; lying down; or walking up a hill. (en)",
+        "adl14_code": "at0170"
+    },
+    "id172": {
+        "text": "Intervalo de tempo",
+        "description": "*The interval of time between the occurrence or onset of the factor and onset of the symptom or sign. (en)",
+        "adl14_code": "at0171"
+    },
+    "id176": {
+        "text": "Episodicidade",
+        "description": "Categoria deste episódio para o sintoma ou sinal identificado.",
+        "adl14_code": "at0175"
+    },
+    "at176": {
+        "text": "Novo",
+        "description": "Um episódio novo de sintoma ou sinal - tanto para primeira ocorrência como para uma reccorrência quando o episódio prévio estiver completamente resolvido.",
+        "adl14_code": "at0176"
+    },
+    "at177": {
+        "text": "Indeterminado",
+        "description": "Não é possível determinar se esta ocorrência de sintoma ou sinal é nova ou em curso.",
+        "adl14_code": "at0177"
+    },
+    "at178": {
+        "text": "Em curso",
+        "description": "O sintoma ou sinal está em curso, efetivamente um episódio único e contínuo.",
+        "adl14_code": "at0178"
+    },
+    "id181": {
+        "text": "Progressão",
+        "description": "Descrição da progressão do sintoma ou sinal no momento do relato.",
+        "comment": "*Occurrences of this data element are set to 0..* to allow multiple types of progression to be separated out in a template if desired - for example, severity or frequency. The Text data type is added as an option, to support other value sets than the ones included in the archetype. (en)",
+        "adl14_code": "at0180"
+    },
+    "at181": {
+        "text": "Melhorando",
+        "description": "O gravidade do sintoma ou sinal melhorou ao longo deste episódio.",
+        "adl14_code": "at0181"
+    },
+    "at182": {
+        "text": "Imutável",
+        "description": "O gravidade do sintoma ou sinal não mudou ao longo deste episódio.",
+        "adl14_code": "at0182"
+    },
+    "at183": {
+        "text": "Piorando",
+        "description": "O gravidade do sintoma ou sinal piorou ao longo deste episódio.",
+        "adl14_code": "at0183"
+    },
+    "at184": {
+        "text": "Resolvido",
+        "description": "A gravidade do sintoma ou sinal resolveu-se.",
+        "adl14_code": "at0184"
+    },
+    "id186": {
+        "text": "Descrição",
+        "description": "Descrição narrativa sobre o efeito do fator no sintoma ou sinal identificado.",
+        "adl14_code": "at0185"
+    },
+    "id187": {
+        "text": "*Occurrence (en)",
+        "description": "*Type of occurrence for this symptom or sign? (en)",
+        "adl14_code": "at0186"
+    },
+    "at187": {
+        "text": "*First occurrence (en)",
+        "description": "*This is the first ever occurrence of this symptom or sign. (en)",
+        "adl14_code": "at0187"
+    },
+    "at188": {
+        "text": "*Recurrence (en)",
+        "description": "*This is the first ever occurrence of this symptom or sign. (en)",
+        "adl14_code": "at0188"
+    },
+    "id190": {
+        "text": "*Character (en)",
+        "description": "*Word or short phrase describing the nature of the symptom or sign. (en)",
+        "comment": "*For example: pain could be described as 'gnawing', 'burning', or 'like an electric shock'; a headache could be 'throbbing' or 'constant'. Coding with an external terminology is preferred, where possible. (en)",
+        "adl14_code": "at0189"
+    },
+    "id191": {
+        "text": "*Resolving factor (en)",
+        "description": "*Details about specified factors that are associated with the resolution of the symptom or sign. (en)",
+        "comment": "*For example: upright posture stops heartburn; or resting stops claudication. (en)",
+        "adl14_code": "at0190"
+    },
+    "id194": {
+        "text": "Fator",
+        "description": "Nome do evento de saúde, sintoma, sinal relatado ou outro fator.",
+        "comment": "*For example: upright posture; or resting. (en)",
+        "adl14_code": "at0193"
+    },
+    "id195": {
+        "text": "Dealhes do fator",
+        "description": "Detalhe estruturado sobre o fator associado com o sintoma ou sinal identificado.",
+        "adl14_code": "at0194"
+    },
+    "id196": {
+        "text": "Intervalo de tempo",
+        "description": "*The interval of time between the occurrence or onset of the factor and resolution of the symptom or sign. (en)",
+        "adl14_code": "at0195"
+    },
+    "id197": {
+        "text": "Descrição",
+        "description": "Descrição narrativa sobre o efeito do fator no sintoma ou sinal identificado.",
+        "adl14_code": "at0196"
+    },
+    "id198": {
+        "text": "Dealhes do fator",
+        "description": "Detalhe estruturado sobre o fator associado com o sintoma ou sinal identificado.",
+        "adl14_code": "at0197"
+    },
+    "id199": {
+        "text": "*Severity rating (en)",
+        "description": "*Numerical rating scale representing the overall severity of the symptom or sign. (en)",
+        "comment": "*Symptom severity can be rated by the individual by recording a score for example from 0 (ie symptom not present) to 10 (ie symptom is as severe as the individual can imagine). (en)",
+        "adl14_code": "at0198"
+    },
+    "id201": {
+        "text": "*Nadir (en)",
+        "description": "*Date/time when a monophasic, progressive symptom or sign reached its' maximal intensity or functional impact. (en)",
+        "comment": "*For example: the date when neurological signs in Guillain-Barre disease was at its worst. (en)",
+        "adl14_code": "at0200"
+    },
+    "ac9000": {
+        "text": "Episodicidade (synthesised)",
+        "description": "Categoria deste episódio para o sintoma ou sinal identificado. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "*Occurrence (en) (synthesised)",
+        "description": "*Type of occurrence for this symptom or sign? (en) (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Categoria de gravidade (synthesised)",
+        "description": "Categoria representando a gravidade geral do sintoma ou sinal. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Progressão (synthesised)",
+        "description": "Descrição da progressão do sintoma ou sinal no momento do relato. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Efeito (synthesised)",
+        "description": "Efeito percebido do fator modificador sobre o sintoma ou sinal. (synthesised)",
+        "adl14_code": "ac9004"
+    }
+}

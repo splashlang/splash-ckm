@@ -1,0 +1,50 @@
+{
+    "id1": {
+        "text": "*Gait (en)",
+        "description": "Funn ved fysisk undersøkelse av et organsystem eller anatomisk struktur.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uten anmerkning",
+        "description": "Utsagn om at ingen avvik var oppdaget ved undersøkelsen (U.a.).",
+        "comment": "*Record as True if no abnormality was detected on examination. Specific statements about the examination can be included in the 'Clinical Interpretation' data element. If 'No abnormality detected' is selected, then recording of other examination data elements becomes redundant, with the exception of only the 'Clinical interpretation' data element, which may be useful if a normal statement is desired for recording, for example 'Normal examination'. (en)",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Klinisk beskrivelse",
+        "description": "Fritekstbeskrivelse av de overordnede funnene ved den fysiske undersøkelsen.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Spesifikke funn",
+        "description": "Ytterligere strukturerte detaljer om undersøkelsesfunnene.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Multimediarepresentasjon",
+        "description": "Digitale bilder, video eller diagram som representerer undersøkelsesfunnene.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Fortolkning",
+        "description": "Enkelt ord, setning, frase eller kort beskrivelse som representerer den kliniske betydning og viktigheten av funnene ved den kliniske undersøkelsen.",
+        "comment": "Koding med terminologi foretrekkes når mulig. For eksempel \"normal undersøkelse\" eller \"tympanisk membran perforasjon\".",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om funn ved undersøkelsen, som ikke dekkes av andre elementer.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Undersøkelse ikke utført",
+        "description": "Detaljer for å eksplisitt registrere at denne undersøkelsen ikke ble utført.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "*Character (en)",
+        "description": "*Description about the nature of the gait. (en)",
+        "comment": "*For example: wide-based; shuffling; high-stepping; antalgic, festinating; or ataxic. Coding with an external terminology is preferred, where possible. (en)",
+        "adl14_code": "at0009"
+    }
+}

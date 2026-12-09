@@ -1,0 +1,56 @@
+{
+    "id1": {
+        "text": "Nutrition intake",
+        "description": "The total intake of nutrients at a point in time or interval of time, such as a meal or a day.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "History",
+        "description": "*",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Any Event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Cumulative total",
+        "description": "Cumulative nutritional intake within a specified interval of time, which should be explicitly defined in a template or at run-time.",
+        "comment": "A common use case is to record the cumulative total nutritional intake from the start time of a \"nutritional day\" until the time of recording. The start time of the \"nutritional day\" will be the start time for this event – for example 06:00. It may be defined by the application or by the value recorded in the 'Nutritional day definition' element in the Protocol of this archetype.",
+        "adl14_code": "at0004"
+    },
+    "id11": {
+        "text": "Nutrients",
+        "description": "Details about the component nutrients for the event.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Comment",
+        "description": "Additional narrative about the nutrition intake not captured in other fields.",
+        "adl14_code": "at0011"
+    },
+    "id14": {
+        "text": "Nutritional day definition",
+        "description": "The applied definition for the starting time of the 'Cumulative total' event used in this archetype.",
+        "comment": "For example: 00:00 or 06:00.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: Local hospital departmental infomation or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Meal",
+        "description": "A unspecified meal, either as a point in time or interval event, which should be explicitly defined and renamed in a template or at run-time.",
+        "comment": "For example: Breakfast or lunch.",
+        "adl14_code": "at0015"
+    },
+    "at9000": {
+        "text": "total",
+        "description": "total",
+        "adl14_code": "at9000"
+    }
+}

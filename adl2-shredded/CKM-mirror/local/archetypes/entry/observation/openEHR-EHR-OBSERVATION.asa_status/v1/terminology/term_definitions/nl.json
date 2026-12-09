@@ -1,0 +1,60 @@
+{
+    "id1": {
+        "text": "ASA-classificatiesysteem fysieke status",
+        "description": "Classificatiesysteem van de American Society of Anesthesiologists (ASA) als onderdeel van een preoperatieve risicobeoordeling.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Classificatie",
+        "description": "Vastgestelde classificatie van een patiënt.",
+        "comment": "Voorbeelden voor elke klasse zijn te vinden in de ASA (2020)-referentie.",
+        "adl14_code": "at0001"
+    },
+    "at3": {
+        "text": "ASA 1",
+        "description": "Een normale, gezonde patiënt.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "ASA 2",
+        "description": "Een patiënt met een milde systemische aandoening.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "ASA 3",
+        "description": "Een patiënt met een ernstige systemische aandoening.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "ASA 4",
+        "description": "Een patiënt met een ernstige systemische aandoening die een constante bedreiging voor het leven vormt.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "ASA 5",
+        "description": "Een moribunde patiënt van wie niet verwacht wordt dat die zonder de operatie overleeft.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "ASA 6",
+        "description": "Een hersendode patiënt van wie organen worden uitgenomen voor donatie.",
+        "adl14_code": "at0008"
+    },
+    "id17": {
+        "text": "Willekeurig moment in de tijd",
+        "description": "Ongespecificeerd moment in de tijd dat expliciet gedefinieerd kan worden in een template of tijdens het vastleggen van de data.",
+        "adl14_code": "at0016"
+    },
+    "id20": {
+        "text": "Uitbreiding",
+        "description": "Aanvullende informatie die nodig is om het model uit te breiden met lokale inhoud of af te stemmen op andere referentiemodellen of formalismen.",
+        "comment": "Bijvoorbeeld: lokale informatiebehoeften; of aanvullende metadata voor afstemming met FHIR.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Spoed (E)",
+        "description": "Registreer als Waar als de operatie in een spoedsituatie werd uitgevoerd.",
+        "comment": "Weergegeven door het achtervoegsel 'E' achter de klasse. Bijvoorbeeld: '3E'. Klasse 5 is meestal een spoedsituatie en wordt daarom vrijwel altijd als '5E' aangeduid. De klasse '6E' is niet geldig en wordt eenvoudigweg als klasse '6' vastgelegd, omdat alle orgaanuitname bij hersendode patiënten met spoed plaatsvindt. De definitie van een spoedsituatie is te vinden in de ASA (2020)-referentie.",
+        "adl14_code": "at0020"
+    }
+}

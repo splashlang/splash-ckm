@@ -1,0 +1,33 @@
+	EVALUATION[id1] matches {
+		data matches {
+			ITEM_TREE[id2] matches {
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[id3] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id9000] 
+						}
+					}
+					allow_archetype CLUSTER[id4] matches {
+						include
+							archetype_id/value matches {/openEHR-EHR-CLUSTER\.education(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.housing(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.household(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.employment(-[a-zA-Z0-9_]+)*\.v0\..*/}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id5] matches {
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[id7] occurrences matches {0..1} matches {
+						value matches {
+							DV_DATE_TIME[id9001] 
+						}
+					}
+					allow_archetype CLUSTER[id6] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+

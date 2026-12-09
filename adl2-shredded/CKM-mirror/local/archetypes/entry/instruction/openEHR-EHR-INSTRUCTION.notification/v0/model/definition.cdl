@@ -1,0 +1,27 @@
+	INSTRUCTION[id1] matches {
+		activities cardinality matches {0..*; unordered} matches {
+			ACTIVITY[id2] occurrences matches {0..1} matches {
+				description matches {
+					ITEM_TREE[id3] matches {
+						items cardinality matches {0..*; unordered} matches {
+							ELEMENT[id4] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9000] 
+								}
+							}
+							allow_archetype CLUSTER[id6] matches {
+								include
+									archetype_id/value matches {/openEHR-EHR-CLUSTER\.timing_repetition(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.daily_timing(-[a-zA-Z0-9_]+)*\.v0\..*/}
+							}
+							ELEMENT[id5] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9001] 
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+

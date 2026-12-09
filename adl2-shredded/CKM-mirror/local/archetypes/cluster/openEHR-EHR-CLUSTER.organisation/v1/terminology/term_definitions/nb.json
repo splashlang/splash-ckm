@@ -1,0 +1,56 @@
+{
+    "id1": {
+        "text": "Organisasjon",
+        "description": "En entitet som består av ett eller flere mennesker med et bestemt formål.",
+        "comment": "For eksempel: Et firma, institusjon, selskap, forening, nettverk, avdeling, gruppe i nærmiljøet, forsikringsselskap, behandlingsteam eller en gruppe av naboer som opptrer som støtte.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Navn",
+        "description": "Ustrukturert navn for organisasjonen.",
+        "comment": "For eksempel: \"Haukeland Sykehus\", \"Årstad hjemmesykepleie\", \"YNWA Oslo\" eller \"JB Smith advokater\".",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Kontaktperson",
+        "description": "Detaljer om én eller flere personer i organisasjonen.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Identifikator",
+        "description": "Identifikator for organisasjonen.",
+        "comment": "Forekomster for dette dataelementet er satt til 0..* for å tillate at mer enn én identifikator kan registreres. Merk at ID-datatypen inneholder flere underkomponenter for registrering av ID-verdi, type, utsteder og tilordnet.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Rolle",
+        "description": "Forholdet eller rollen organisasjonen har til individet som pasientjournalen omhandler.",
+        "comment": "For eksempel: onkolog; palliativ hjemmetjeneste; eller uformelt støttenettverk.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Adresse",
+        "description": "Detaljer om organisasjonens adresse.",
+        "adl14_code": "at0005"
+    },
+    "id18": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere strukturerte detaljer om organisasjonen.",
+        "adl14_code": "at0017"
+    },
+    "id20": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om organisasjonen som ikke er registrert i andre felt.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Overordnet organisasjon",
+        "description": "En større organisasjon som denne organisasjonen er en del av.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Elektronisk kommunikasjon",
+        "description": "Detaljer om én eller flere former for elektronisk kommunikasjon med organisasjonen.",
+        "adl14_code": "at0022"
+    }
+}

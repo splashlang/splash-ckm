@@ -1,0 +1,77 @@
+{
+    "id1": {
+        "text": "Detaljer om klinisk kontakt",
+        "description": "Detaljer om en klinisk kontakt.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Lokasjon",
+        "description": "Den fysiske lokasjonen hvor den kliniske kontakten fant sted.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Strukturert lokasjon",
+        "description": "Strukturerte detaljer om den fysiske lokasjonen hvor den kliniske kontakten fant sted.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Årsak",
+        "description": "Årsaken for den kliniske kontakten.",
+        "comment": "Koding av årsak med en terminologi er foretrukket om mulig. For eksempel, diagnose, elektiv kirurgi, eller fødsel.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Start",
+        "description": "Dato eller dato og klokkeslett for når den kliniske kontakten startet.",
+        "comment": "For eksempel tidspunktet individet ble innlagt i døgninstitusjon eller overført til annen avdeling.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Stopp",
+        "description": "Dato eller dato og klokkeslett for når den kliniske kontakten sluttet.",
+        "adl14_code": "at0005"
+    },
+    "id20": {
+        "text": "Del-episode",
+        "description": "Detaljer om en del‑episode som utgjør en del av den opprinnelige kliniske kontakten.",
+        "comment": "Dette SLOT-et er ment for å registrere detaljer om del‑episoder ved å gjenbruke denne arketypen for underordnede episoder (nøsting). Eksempler på del‑episoder kan være overføringer til annen avdeling eller endringer av rom/seng.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om den kliniske kontakten som ikke er registrert/omfattet i andre felter.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Opphav",
+        "description": "Stedet/organisasjonen pasienten var før den kliniske kontakten.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Opphavskategori",
+        "description": "Type sted pasienten kom fra før den kliniske kontakten.",
+        "comment": "Koding av opphavskategori med en terminologi er foretrukket om mulig. For eksempel hjem, sykehjem, eller skadested.",
+        "adl14_code": "at0022"
+    },
+    "id46": {
+        "text": "Destinasjon",
+        "description": "Stedet/organisasjonen pasienten ble utskrevet/overflyttet til etter den kliniske kontakten.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Identifikator",
+        "description": "En identifikator for den kliniske kontakten.",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "Destinasjonskategori",
+        "description": "Typen sted pasienten ble utskrevet/overflyttet til etter den kliniske kontakten.",
+        "comment": "Koding av destinasjonskategori med en terminologi er foretrukket om mulig. For eksempel hjem, sykehjem, eller annen helseinstitusjon.",
+        "adl14_code": "at0047"
+    },
+    "id49": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere strukturerte detaljer om den kliniske kontakten.",
+        "adl14_code": "at0048"
+    }
+}

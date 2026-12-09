@@ -1,0 +1,149 @@
+{
+    "id1": {
+        "text": "Test de Apgar",
+        "description": "Una herramienta para evaluar el estado clínico del recién nacido inmediatamente después del nacimiento y su respuesta a la reanimación.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "1 minuto",
+        "description": "Puntuación de Apgar 1 minuto después del nacimiento.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Frecuencia cardíaca",
+        "description": "Registro de la frecuencia cardiaca del lactante.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Ausente",
+        "description": "No se ven, sienten ni oyen latidos cardíacos.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "<100 latidos por minuto",
+        "description": "Frecuencia cardíaca inferior a 100 latidos por minuto.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "≥100 latidos por minuto",
+        "description": "Frecuencia cardíaca mayor o igual a 100 latidos por minuto.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Esfuerzo respiratorio",
+        "description": "Observación del esfuerzo respiratorio del lactante.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Ausente",
+        "description": "Sin esfuerzo para respirar.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Débil o irregular",
+        "description": "Algún esfuerzo para respirar, moviendo el pecho.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Normal",
+        "description": "Respiración normal o llanto.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Tono muscular",
+        "description": "Observación del tono muscular del lactante.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Ausente (flácido)",
+        "description": "Sin movimiento espontáneo.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Tono reducido",
+        "description": "Alguna flexión de extremidades.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Tono normal",
+        "description": "Normal, movimientos vigorosos.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Reflejos e irritabilidad",
+        "description": "Observación de la respuesta del lactante a un estímulo irritante, por ejemplo, succión de la orofaringe y las narinas con una sonda de goma blanda.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Sin respuesta",
+        "description": "Sin respuesta a la estimulación.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Respuesta reducida",
+        "description": "Mueca o llanto débil al ser estimulado.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Respuesta normal",
+        "description": "Hace muecas, estornuda, tose o se aparta cuando se le estimula.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Color de la piel",
+        "description": "Observación del color de la piel del lactante.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Completamente azul",
+        "description": "Cuerpo y extremidades azules.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Cuerpo rosado; extremidades azules",
+        "description": "Cuerpo rosado; extremidades azules.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Completamente rosado",
+        "description": "Cuerpo y extremidades rosados, sin cianosis.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Total",
+        "description": "La suma total de cada parámetro componente para la puntuación de Apgar.",
+        "comment": "Para calcular el total, es necesario registrar los 5 valores de los componentes.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "2 minutos",
+        "description": "Puntuación de Apgar a los 2 minutos del nacimiento.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "3 minutos",
+        "description": "Puntuación de Apgar a los 3 minutos del nacimiento.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "5 minutos",
+        "description": "Puntuación de Apgar a los 5 minutos del nacimiento.",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "10 minutos",
+        "description": "Puntuación de Apgar a los 10 minutos del nacimiento.",
+        "adl14_code": "at0031"
+    },
+    "id38": {
+        "text": "Cualquier evento",
+        "description": "Puntuación de Apgar en cualquier momento adicional, según sea necesario.",
+        "adl14_code": "at0037"
+    },
+    "id41": {
+        "text": "Extensión",
+        "description": "Información adicional necesaria para ampliar el modelo con contenido local o para alinearlo con otros modelos de referencia o formalismos .",
+        "comment": "Por ejemplo: requisitos locales de información; o metadatos adicionales para alinearse con FHIR.",
+        "adl14_code": "at0040"
+    }
+}

@@ -1,0 +1,89 @@
+{
+    "id1": {
+        "text": "Surgical resection margins",
+        "description": "Details of tumour involvement at margins of surgical resections/biopsies.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Marginal involvement",
+        "description": "Evidence of tumour at a surgical resection margin.",
+        "adl14_code": "at0001"
+    },
+    "id7": {
+        "text": "Tumour present",
+        "description": "Details where tumour is present at the surgical resection margin.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Maximum linear involvement",
+        "description": "When tumour is present at surgical resection margin, the maximal length of involvement.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Tumour absent",
+        "description": "Details where tumour is absent from surgical resection margins.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Distance from resection margin",
+        "description": "When tumour is absent, the distance from tumour to the named surgical resection margin.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Description",
+        "description": "A text description of tumour involvement at the surgical resection margin.",
+        "adl14_code": "at0010"
+    },
+    "at14": {
+        "text": "Present",
+        "description": "Ttumour is present at the surgical resection margin.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Absent",
+        "description": "Tumour is absent from the surgical resection margin.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Indeterminate",
+        "description": "Presence of tumour at surgical resection margins has not been determined.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Equivocal",
+        "description": "Presence of tumour at the surgical resection margin is equivocal.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Margin name",
+        "description": "The name of the margin being described.",
+        "comment": "For example: 'closest margin', 'circumferential margin', 'deep margin', 'vascular margin' or 'bronchial margin'.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Margin location",
+        "description": "The location of the margin being described.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Nature of involvement",
+        "description": "The nature of involvement of the tumour with the surgical margin.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Tumour name",
+        "description": "Name of the tumour for which the 'Distance from resection margin' applies.",
+        "comment": "For example: 'Invasive tumour' or 'Cancer in situ'.",
+        "adl14_code": "at0021"
+    },
+    "ac9000": {
+        "text": "Marginal involvement (synthesised)",
+        "description": "Evidence of tumour at a surgical resection margin. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "Length",
+        "description": "Length",
+        "adl14_code": "at9001"
+    }
+}

@@ -1,0 +1,27 @@
+	OBSERVATION[id1.1] matches {
+		/data[id2]/events[id3]/data[id4]/items matches {
+			after [id12]
+			ELEMENT[id0.1] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id0.9003] matches {
+						defining_code matches {[ac0.9000]}
+					}
+				}
+			}
+			ELEMENT[id0.4] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id0.9004] matches {
+						defining_code matches {[ac0.9001]}
+					}
+				}
+			}
+			ELEMENT[id0.7] occurrences matches {0..1} matches {
+				value matches {
+					DV_CODED_TEXT[id0.9005] matches {
+						defining_code matches {[ac0.9002]}
+					}
+				}
+			}
+		}
+	}
+

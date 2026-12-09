@@ -1,0 +1,159 @@
+{
+    "id1": {
+        "text": "Intervensjonssammendrag",
+        "description": "Et sammendrag av en terapeutisk aktivitet som har til hensikt å forebygge, diagnostisere, behandle eller håndtere helsetilstander, støtte mental eller fysisk velvære, eller adressere sosiale og miljømessige faktorer som påvirker helseutfall.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Intervensjonsnavn",
+        "description": "Navnet på intervensjonen.",
+        "comment": "For eksempel: «Stråleterapi», «Kort intervensjon for røykeslutt» eller «Appendektomi». Koding med en ekstern terminologi er foretrukket der det er mulig.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Sluttdato",
+        "description": "Dato/tidspunkt da den identifiserte intervensjonen ble fullført, eller avsluttet før den ble fullført.",
+        "comment": "For eksempel datoen da den siste i en serie med cellegiftinfusjoner ble gitt.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Gjennomføringsresultat",
+        "description": "Resultatet av intervensjonen, basert på om den var gjennomført som opprinnelig tiltenkt.",
+        "comment": "Dette dataelementet bør bare bli brukt etter at intervensjonen har blitt fullført. \"Som opprinnelig tiltenkt\", som er omtalt i beskrivelsen av dette dataelementet kan bety alt fra en uuttalt hensikt hos en enkelt kliniker som respons til en akuttsituasjon, til en formell og evidensbasert klinisk protokoll eller behandlingslinje.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Begrunnelse for gjennomføringsresultat",
+        "description": "Beskrivelse av årsaken til gjennomføringsresultatet.",
+        "comment": "Koding med en terminologi er foretrukket, dersom det er mulig.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Terapeutisk resultat",
+        "description": "Resultatet av intervensjonen basert på terapeutisk effekt.",
+        "comment": "For eksempel: vellykket, ikke vellykket, usikker.\r\nKoding med en terminologi er foretrukket, dersom det er mulig.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Dato for siste kontakt",
+        "description": "Dato for den siste kontakten mellom individet og helsepersonell eller helsetjenesten, enten klinisk eller ikke-klinisk, inkludert innleggelse/poliklinisk kontakt, konsultasjoner, oppsøkende virksomhet eller andre former for kommunikasjon.",
+        "adl14_code": "at0010"
+    },
+    "id17": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om intervensjonen som ikke er fanget i andre felt.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Sist oppdatert",
+        "description": "Datoen da dette intervensjonssammendraget sist ble oppdatert.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere strukturerte detaljer relatert til intervensjonen.",
+        "comment": "For eksempel om legemiddelresistens eller klinisk grunnlag.",
+        "adl14_code": "at0019"
+    },
+    "at21": {
+        "text": "Gjennomført som tiltenkt",
+        "description": "Intervensjonen ble gjennomført i sin helhet og som opprinnelig tiltenkt.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Gjennomført med avvik",
+        "description": "Intervensjonen ble gjennomført i sin helhet, men ikke som opprinnelig tiltenkt.",
+        "adl14_code": "at0022"
+    },
+    "id28": {
+        "text": "Begrunnelse for terapeutisk resultat",
+        "description": "Beskrivelse av årsaken til terapeutisk resultat.",
+        "comment": "For eksempel: «Legemiddelresistens», «Tumor responderte på behandling» og «Tumor responderte ikke på behandling».",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Beskrivelse",
+        "description": "Fritekstlig beskrivelse om intervensjonen.",
+        "adl14_code": "at0028"
+    },
+    "id33": {
+        "text": "Startdato",
+        "description": "Dato/tidspunkt da den identifiserte intervensjonen først startet.",
+        "comment": "For eksempel datoen da den første i en serie med cellegiftinfusjoner startet.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Klinisk indikasjon",
+        "description": "Symptomet, sykdomstegnet, problemet eller diagnosen som gjør intervensjonen nødvendig.",
+        "comment": "Koding av \"Klinisk indikasjon\" med en terminologi er foretrukket, dersom det er mulig. Dette dataelementet tillater flere forekomster, slik at det kan registrere flere kliniske indikasjoner per intervensjon.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Intensjon",
+        "description": "Beskrivelse av intensjonen for intervensjonen.",
+        "comment": "For eksempel forebyggende, diagnostisk, kurativ eller ikke-kurativ hensikt. Koding av «Intensjon» med en ekstern terminologi anbefales, hvis tilgjengelig. Dette dataelementet tillater flere forekomster, slik at det er mulig å registrere flere behandlingshensikter.",
+        "adl14_code": "at0034"
+    },
+    "id52": {
+        "text": "Terapeutisk sekvens",
+        "description": "Posisjonen til denne intervensjonen innenfor en sekvens definert av en bredere behandlingsprotokoll.",
+        "comment": "For eksempel: Førstelinje-, andrelinje- eller rednings-/salvage-behandlinger.",
+        "adl14_code": "at0051"
+    },
+    "id55": {
+        "text": "Klinisk protokoll",
+        "description": "Identifikasjon av den kliniske protokollen, retningslinjen eller den autoritative referansen som støtter eller begrunner intervensjonen.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Terapeutisk rolle",
+        "description": "Den kliniske hensikten med en intervensjon innenfor rammen av en bredere behandlingsprotokoll, som spesifiserer dens tiltenkte tidspunkt eller funksjon i forhold til den overordnede terapeutiske strategien.",
+        "comment": "For eksempel hovedbehandling, neoadjuvant, samtidig (concomitant), adjuvant, preoperativ eller postoperativ, akutt, videreføring/oppfølging eller vedlikehold.",
+        "adl14_code": "at0055"
+    },
+    "id58": {
+        "text": "Intervensjons ID",
+        "description": "Identifiksjons-ID til intervensjonen.",
+        "comment": "Identifikatoren som er tildelt intervensjonen av det kliniske systemet som bestiller eller utfører intervensjonen. Dette kan komme fra den lokale elektroniske pasientjournalen (EPJ) i en INSTRUCTION- eller ACTION-arketype, eller fra en ekstern rekvirent eller helsetjenesteleverandør.",
+        "adl14_code": "at0057"
+    },
+    "id59": {
+        "text": "Intervensjonstype",
+        "description": "En mer spesifikk metode eller prosess for å gjennomføre intervensjonen identifisert i «Intervensjonsnavn».",
+        "comment": "For eksempel «Brakyterapi», «Motiverende intervju-teknikk» eller «Laparoskopisk».",
+        "adl14_code": "at0058"
+    },
+    "id60": {
+        "text": "Intervensjonskategori",
+        "description": "En overordnet gruppering for intervensjonen identifisert i «Intervensjonsnavn».",
+        "comment": "For eksempel «Kreftbehandling», «Psykososial» eller «Kirurgi».",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "Ukjent",
+        "description": "Det er ikke kjent om intervensjonen ble gjennomført som opprinnelig tiltenkt.",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Delvis gjennomført",
+        "description": "Intervensjonen var gjennomført, men ikke alle delene ble gjennomført som opprinnelig tiltenkt.",
+        "adl14_code": "at0061"
+    },
+    "id63": {
+        "text": "Innvirkning",
+        "description": "Vurdering av innvirkningen av en prosedyre eller dens utfall for en spesifikk pasient.\r\n",
+        "comment": "Den samme prosedyren, med samme alvorlighetsgrad eller utfall, kan ha ulik innvirkning på ulike pasienter. Denne relevanskvalifikatoren innebærer å justere den totale påvirkningen av prosedyren basert på pasientens individuelle medisinske og funksjonelle forutsetninger. \r\nTo pasienter har gjennomgått samme prosedyre med samme utfall: osteosyntese av lillefingeren på den ikke-dominante hånden. \r\nDen ene er gartner eller bygningsarbeider; den andre er pianist. Påvirkningen av prosedyren er STØRRE for pianisten (lengre sykefravær, behov for full funksjonell rehabilitering for å tilpasse seg de høye kravene til finmotorikk i arbeidet).\r\n\r\nDette elementet er ment å åpne for flere typer innvirkning, inkludert, men ikke begrenset til: klinisk behandling, funksjon i hjemmet eller arbeidssituasjon.",
+        "adl14_code": "at0062"
+    },
+    "ac9000": {
+        "text": "Gjennomføringsresultat (synthesised)",
+        "description": "Resultatet av intervensjonen, basert på om den var gjennomført som opprinnelig tiltenkt. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

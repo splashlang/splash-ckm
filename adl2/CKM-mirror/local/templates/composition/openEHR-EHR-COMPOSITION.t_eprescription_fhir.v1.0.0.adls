@@ -1,0 +1,218 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=dd3c4fc0-05cf-487e-b6e2-9b22d49489b0; build_uid=a686d8f6-84c3-41cf-96f2-8ece363ae217)
+	openEHR-EHR-COMPOSITION.t_eprescription_fhir.v1.0.0
+
+specialize
+	openEHR-EHR-COMPOSITION.prescription.v0.0.1-alpha
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"Initial">
+	original_author = <
+		["name"] = <"????">
+	>
+	conversion_details = <
+		["source"] = <"OET template 9019782e-eab1-49ce-a9b4-934bb33a8a2f (ePrescription (FHIR))">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["MetaDataSet:Sample Set"] = <"Template metadata sample set">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"Example of an openEHR Medication order, profiled to fit a FHIR Medication Order.">
+			use = <"See purpose">
+		>
+	>
+
+definition
+	COMPOSITION[at0000.1] matches {
+		content matches {
+			use_archetype INSTRUCTION[at0.9000, openEHR-EHR-INSTRUCTION.t_eprescription_fhir-medication_order.v1] 
+		}
+	}
+
+rm_overlay
+	rm_visibility = <
+		["/content[at0.9000]/activities[at0001]/description[at0002]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9000]/protocol[at0005]"] = <
+			visibility = <"hide">
+		>
+	>
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"ePrescription (FHIR)">
+				description = <"Set of medication orders communicated to pharmacy.">
+			>
+			["at0.9000"] = <
+				text = <"Medication order">
+				description = <"Medication order">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_eprescription_fhir-medication.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.medication_authorisation.v0.0.1-alpha
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0073] occurrences matches {0} 
+			ELEMENT[at0025.1] 
+			ELEMENT[at0078] occurrences matches {0} 
+			ELEMENT[at0079] occurrences matches {0} 
+			ELEMENT[at0046] occurrences matches {0} 
+			ELEMENT[at0072.1] 
+			ELEMENT[at0080] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Authorisation details">
+				description = <"Details of the authorisation of a medicine, vaccine or other therapeutic good.">
+			>
+			["at0025.1"] = <
+				text = <"numberOfRepeatsAllowed">
+				description = <"The number of times the expressed quantity of medicine, vaccine or other therapeutic good may be refilled or redispensed without a new prescription.">
+			>
+			["at0072.1"] = <
+				text = <"validityPeriod">
+				description = <"The repeat supply authorisation has expired after this date.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_eprescription_fhir-medication_supply.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.medication_supply_amount.v0.0.1-alpha
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0158] occurrences matches {0} 
+			ELEMENT[at0159] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Dispense amount">
+				description = <"Details related to the amount of a medication, vaccine or other therapeutic item to be supplied or supplied to the patient, as part of authorisation, dispensing or administration.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-INSTRUCTION.t_eprescription_fhir-medication_order.v1.0.0
+
+specialize
+	openEHR-EHR-INSTRUCTION.medication_order.v3.2.1
+
+definition
+	INSTRUCTION[at0000.1] matches {
+		/activities[at0001]/description[at0002]/items matches {
+			ELEMENT[at0009.1] 
+			ELEMENT[at0047] occurrences matches {0} 
+			ELEMENT[at0044.1] 
+			ELEMENT[at0105] occurrences matches {0} 
+			ELEMENT[at0107] occurrences matches {0} 
+			ELEMENT[at0018.1] 
+			ELEMENT[at0148] occurrences matches {0} 
+			use_archetype CLUSTER[at0069.1, openEHR-EHR-CLUSTER.t_eprescription_fhir-medication.v1] occurrences matches {0..1} 
+			ELEMENT[at0044] occurrences matches {0} 
+			ELEMENT[at0018] occurrences matches {0} 
+			allow_archetype CLUSTER[at0069] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.medication_authorisation(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.medication_authorisation(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+		/activities[at0001]/description[at0002]/items[at0062]/items matches {
+			ELEMENT[at0064] occurrences matches {0} 
+			CLUSTER[at0051.1] 
+			CLUSTER[at0150] occurrences matches {0} 
+			CLUSTER[at0051] occurrences matches {0} 
+		}
+		/activities[at0001]/description[at0002]/items[at0113]/items matches {
+			ELEMENT[at0012] occurrences matches {0} 
+			ELEMENT[at0013] occurrences matches {0} 
+			ELEMENT[at0011] occurrences matches {0} 
+			ELEMENT[at0016] occurrences matches {0} 
+			ELEMENT[at0060] occurrences matches {0} 
+			ELEMENT[at0050] occurrences matches {0} 
+		}
+		/activities[at0001]/description[at0002]/items[at0129]/items matches {
+			use_archetype CLUSTER[at0065.1, openEHR-EHR-CLUSTER.t_eprescription_fhir-medication_supply.v1] occurrences matches {0..1} 
+			ELEMENT[at0132] occurrences matches {0} 
+			ELEMENT[at0154] occurrences matches {0} 
+			ELEMENT[at0139] occurrences matches {0} 
+			ELEMENT[at0155] occurrences matches {0} 
+			ELEMENT[at0161] occurrences matches {0} 
+			allow_archetype CLUSTER[at0065] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.medication_supply_amount(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.medication_supply_amount(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+		/protocol[at0005]/items matches {
+			ELEMENT[at0004.1] 
+			ELEMENT[at0004] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Medication order">
+				description = <"An order for a medication, vaccine, nutritional product or other therapeutic item for an identified individual.">
+			>
+			["at0009.1"] = <
+				text = <"dosageInstructions">
+				description = <"Complete narrative description about how the ordered item is to be used.">
+			>
+			["at0051.1"] = <
+				text = <"maxDosePerPeriod">
+				description = <"Details about the maximum, cumulative dose allowed over a defined period for the ordered item.">
+			>
+			["at0044.1"] = <
+				text = <"additionalInstructions">
+				description = <"An additional instruction on how to use or store the ordered item.">
+			>
+			["at0018.1"] = <
+				text = <"reason">
+				description = <"The clinical reason for use of the ordered item.">
+			>
+			["at0004.1"] = <
+				text = <"identifier">
+				description = <"Unique identifier for the medication order.">
+			>
+			["at0069.1"] = <
+				text = <"Authorisation details">
+				description = <"Authorisation details">
+			>
+			["at0065.1"] = <
+				text = <"Dispense amount">
+				description = <"Dispense amount">
+			>
+		>
+	>
+

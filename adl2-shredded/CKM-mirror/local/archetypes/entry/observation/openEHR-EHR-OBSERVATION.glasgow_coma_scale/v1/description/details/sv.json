@@ -1,0 +1,24 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Att mäta patientens kliniska reaktion till definierad stimuli som en objektiv bedömning av medvetandegrad.",
+    "use": "Används för att registrera vuxna patienters kliniska reaktioner på stimuli. Det används vanligtvis för att fastställa medvetandegrad och neurologisk funktionsbedömning och/eller för att upptäcka patienter som kan kräva omedelbara medicinska insatser.\r\n\r\nGCS-skalan (Glasgow coma scale) har tre komponenter E (ögon), V (verbal) och M (motorisk). I klinisk praxis rapporteras alla tre komponenterna individuellt plus \"Totalpoäng\", om det är tillämpligt.\r\n\r\nEtt registrerat värde för varje E, V och är obligatorisk. Om ett värde inte kan testas, bör \"Ej tillämpligt\" registreras som nollvärde; använd inte värdet \"Ingen\" för att registrera en saknat värde. Detaljer om orsaken till att du inte kan testa ett svar kan registreras i fältet \"Påverkande faktorer\".\r\n\r\nTotalpoängen kan härledas som summan av mätta ögon-, motoriska- och verbala resultat. Det är inte lämpligt att rapportera \"Totalpoäng\" när en eller flera komponenter inte kan testas, eftersom poängen blir felaktigt låg - i sådana fall registrerar du EVM-profilen istället.\r\n\r\nDe tre svarsvärdena betraktas separat såväl som deras summa. \"EVM-profilen\" kan härledas som en sammanlänkning av varje registrerat ögon-, motorisk- och verbala responsresultat. E3 V4 M2 beskriver t.ex. ett medvetande tillstånd hos en patient som öppnar ögon för tal, uttalar obegripliga ljud och har en extensorreflex på stimulans.\r\n\r\nMinsta möjliga \"Totalpoäng\" -värde är 3 (motsvarar E1 V1 M1) och högsta möjliga är 15 (ekvivalent med E4 V5 M6).\r\n\r\nI praktisk användning registreras GCS-skalan som en del av den klinisk övervakning. Den använder sig av sekvensmätningar och upprepade tidpunkts mätningar. Datum och tid bör registreras för varje mätning, liksom eventuella faktorer som kan påverka tolkningen av förändringar. Förändringar i \"Totalpoäng\" eller E, V eller M-värden kan ha lika mycket klinisk signifikans som det värde som ursprungligen registrerades.\r\n",
+    "misuse": "Används inte för att bedöma spädbarn och småbarn. En Pediatrisk Glasgow koma-skala arketyp kommer att krävas för att säkerställa att ögon- motoriska- och verbala reaktionen är lämpliga för barnets ålder och förmåga.",
+    "keywords": [
+        "reaktion",
+        "motorisk",
+        "verbal",
+        "ögon",
+        "stimulans",
+        "glasgow",
+        "koma",
+        "skala",
+        "neurologisk",
+        "reaktionsförmåga",
+        "EMV",
+        "vid medvetande",
+        "GCS",
+        "trauma",
+        "centrala nervsystemet",
+        "medvetandegrad"
+    ]
+}

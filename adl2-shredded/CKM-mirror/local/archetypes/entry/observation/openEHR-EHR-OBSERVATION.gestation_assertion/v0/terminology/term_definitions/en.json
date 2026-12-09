@@ -1,0 +1,113 @@
+{
+    "id1": {
+        "text": "Gestation assertion",
+        "description": "A statement or declaration by a clinician about the estimated or known duration of an active pregnancy at a specific point-in-time, usually based on EDD estimations and used as the basis for clinical decision-making.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Date of measurement",
+        "description": "The date and time of the measurement of gestation.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Gestational age",
+        "description": "Estimated duration of an active pregnancy.",
+        "comment": "Commonly this is estimated using the same method used to calculate the agreed or active 'Estimated Date of Delivery (EDD)' - frequently using the onset of the last menstrual period (LMP), or calculated from the measurement of fetal parameters during a pregnancy ultrasound.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Fetal age",
+        "description": "Calculated duration of an active pregnancy based on a known date/time of conception.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Gestational age basis",
+        "description": "The rationale underpinning the calculation of gestational age.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Ultrasound - first trimester",
+        "description": "An ultrasound done before 14 weeks gestation.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Ultrasound - second trimester",
+        "description": "An ultrasound done between 14 and 28 weeks gestation.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Ultrasound - third trimester",
+        "description": "An ultrasound done greater than 28 weeks gestation.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Onset of Last Menstrual Period (LMP)",
+        "description": "The date of the first day of the last menstruation.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Date of conception",
+        "description": "The date of conception is known.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Uterine examination - first trimester",
+        "description": "The size of the uterus before 14 weeks gestation.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Uterine examination - second trimester",
+        "description": "The fundal height measured between 14 and 28 weeks gestation.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Uterine examination - third trimester",
+        "description": "The fundal height after 28 weeks gestation.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Date of first positive pregnancy test",
+        "description": "Date of first positive pregnancy test, ideally involving serial pregnancy tests with a known sensitivity.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Expected Date of Delivery (EDD)",
+        "description": "Calculated back from the agreed or active EDD.",
+        "adl14_code": "at0016"
+    },
+    "id20": {
+        "text": "Comment",
+        "description": "Narrative description about the assertion of gestation, not captured in other fields.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Trimester",
+        "description": "Duration of pregnancy grouped into 12-14 week intervals.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "First trimester",
+        "description": "First day of last normal menstrual period until the end of week 12 of a pregnancy.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Second trimester",
+        "description": "Beginning of week 13 to the end of week 28 of a pregnancy.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Third trimester",
+        "description": "Beginning of week 29 until birth.",
+        "adl14_code": "at0023"
+    },
+    "ac9000": {
+        "text": "Trimester (synthesised)",
+        "description": "Duration of pregnancy grouped into 12-14 week intervals. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Gestational age basis (synthesised)",
+        "description": "The rationale underpinning the calculation of gestational age. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

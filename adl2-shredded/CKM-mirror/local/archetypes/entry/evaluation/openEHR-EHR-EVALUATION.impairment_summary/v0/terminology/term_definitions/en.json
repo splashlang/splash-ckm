@@ -1,0 +1,144 @@
+{
+    "id1": {
+        "text": "Impairment summary",
+        "description": "Summary information about a deficit, excess or other alteration of a single physiological or psychological function that limits the individual's ability to perform an activity unaided.",
+        "comment": "Throughout this archetype, the phrase \"perform an activity\", or similar, refers to carrying out a single activity or a grouping of related activities, or participating in an everyday life situation.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Impaired function name",
+        "description": "Identification of the affected function.",
+        "comment": "For example: motor control; short-term memory; motivation; or hearing. The name may include the anatomical location, where relevant, such as right lower limb motor control. Coding with a terminology is preferred, where possible.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Severity",
+        "description": "The overall extent or magnitude of the impairment.",
+        "comment": "The value set is aligned with the ICF \"Extent or magnitude of impairment\" qualifier scale. Severity is a summary clinical judgement and may be informed by one or more observations recorded over time. In children, severity is assessed relative to the age-appropriate range. 'No impairment' is used to record the resolution of a previously identified impairment, together with the 'Date of resolution'.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "No impairment",
+        "description": "None, absent, or negligible (0–4%).",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Mild impairment",
+        "description": "Slight or low (5–24%).",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Moderate impairment",
+        "description": "Medium or fair (25–49%).",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Severe impairment",
+        "description": "High or extreme (50–95%).",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Complete impairment",
+        "description": "Total (96–100%).",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Impact",
+        "description": "Narrative description of the effect of the impairment on the individual.",
+        "comment": "For example: difficulty fastening buttons and writing; forgets to take medications without prompting; unable to sustain employment, and withdrawn from friends; or difficulty following instructions in the classroom.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Trajectory",
+        "description": "The overall observed trend in the severity or impact of the impairment.",
+        "comment": "Trajectory is a summary clinical judgement of the observed trend, based on previous observations. In children, it is assessed relative to the age-appropriate range. It is not a prediction of the future course of the impairment.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Stable",
+        "description": "The severity and impact of the impairment have not changed overall.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Improving",
+        "description": "The severity or impact of the impairment has decreased overall.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Worsening",
+        "description": "The severity or impact of the impairment has increased overall.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Fluctuating",
+        "description": "The severity or impact of the impairment has varied, with periods of improvement and worsening.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Unknown",
+        "description": "The overall trend in the severity or impact of the impairment cannot be determined.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Date of onset",
+        "description": "Estimated or actual date when the impairment began.",
+        "comment": "Can be a partial date, for example, only a year.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Date of resolution",
+        "description": "Estimated or actual date when the impairment ceased.",
+        "comment": "Can be a partial date, for example, only a year.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Clinical description",
+        "description": "Narrative description of the current characteristics of the impairment.",
+        "comment": "Describes the nature, extent and pattern of the impairment as currently understood. Changes over time are recorded in 'Course description'. For example: slow, imprecise hand movements with resting tremor; inability to recall new information after five minutes; marked loss of drive and initiative; or bilateral conductive hearing loss of 30–40 dB.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Additional details",
+        "description": "Additional structured details about the specified impairment.",
+        "comment": "For example: CLUSTER.anatomical_location, where the anatomical location of the affected function is not included in the 'Impairment name'.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Comment",
+        "description": "Additional narrative about the impairment not captured in other fields.",
+        "adl14_code": "at0020"
+    },
+    "id23": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Last updated",
+        "description": "The date when this impairment summary was last updated.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Contributing factor",
+        "description": "A clinical, social or environmental factor identified as contributing to the impairment.",
+        "comment": "Clinical factors include diagnoses, symptoms, findings, medications or other treatments, and procedures, for example Parkinson's disease or anticholinergic medication. Social and environmental factors include, for example, social isolation or exposure to cigarette smoke. Recording a diagnosis here links it to the impairment, which cannot be discerned from a separate problem list. This data element has multiple occurrences to allow the recording of more than one contributing factor per impairment. Coding with a terminology is preferred, where possible.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Course description",
+        "description": "Narrative description of the course of the impairment since onset.",
+        "comment": "Describes how the impairment has developed over time, including onset, progression, episodes, response to treatment, and any resolution or recurrence. The current characteristics are recorded in 'Clinical description'. For example: gradual worsening over four years; rapid decline after a hospital admission; partial improvement after starting treatment; or improvement after grommet insertion, with recurrence each winter.",
+        "adl14_code": "at0025"
+    },
+    "ac9000": {
+        "text": "Severity (synthesised)",
+        "description": "The overall extent or magnitude of the impairment. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Trajectory (synthesised)",
+        "description": "The overall observed trend in the severity or impact of the impairment. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

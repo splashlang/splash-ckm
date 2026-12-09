@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record the results for each of the component parameters and the risk category for GIST based on the Modified NIH Criteria.",
+    "use": "Use to record the results for each of the component parameters and the risk category for GIST based on the Modified NIH Criteria. \r\n\r\nThe archetype is designed to be used in an ENTRY archetype that will provide the clinical or pathological context. For example: In the \"Specific Details\" SLOT in the EVALUATION.problem_diagnosis archetype, or nested in a relevant pathology-related CLUSTER archetype that is again nested in the OBSERVATION.laboratory_test_result archetype. This will also allow for documentation of body site.\r\n\r\nWhen this archetype needs to be included within an non-OBSERVATION archetype such as EVALUATION.problem_diagnosis, it should first be nested within the CLUSTER.clinical_evidence to provide important context such as the date of the assessment.",
+    "misuse": "Not to be used for the primary recording of diameter and mitotic count of the tumour - use a relevant pathology-related archetype for this purpose.",
+    "keywords": [
+        "gastrointestinal stromal tumour, tumor, GIST, sarcoma, cancer, neoplasm, oncology, malignancy, risk, risk assessment, risk stratification, classification, categorisation"
+    ]
+}

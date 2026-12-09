@@ -1,0 +1,16 @@
+{
+    "language": "[ISO_639-1::ca]",
+    "purpose": "Registrar el pes corporal d'un pacient, tant real com aproximat.",
+    "use": "Utilitzar per a registrar la mesura real del pes corporal, fins i tot quan al pacient li manca una part del cos per causa congènita o després d'una extirpació quirúrgica. Es pot registrar una declaració que identifiqui la incompleció física del cos a l'element de dades «Factors de confusió», si fos necessari. Aquest és l'arquetip habitual que s'utilitza per a la mesura típica del pes; per exemple, el que realitza el propi pacient a casa, el que realitza un metge en una clínica o hospital o el que realitza un monitor de fitness en un gimnàs.\r\n\r\nTambé es pot utilitzar per a l’enregistrament del pes aproximat en un escenari clínic on no és possible mesurar amb precisió el pes corporal - per exemple, el pes d'un infant que no coopera, o l'estimació del pes d'un fetus nonat (on el «subjecte de les dades» és el Fetus i la gravació es produeix dins del registre de salut de la mare). Això no es modela de manera explícita a l'arquetip, ja que el model de Referència openEHR permet aproximacions per a qualsevol tipus de dades de Quantitat establint l'atribut Magnitude_status al valor «~». Al moment de la implementació; per exemple, una interfície d'usuari d’una aplicació podria permetre als metges seleccionar una casella de verificació degudament etiquetada al costat del camp de dades Pes per a indicar que el pes registrat és una aproximació, i no el pes real.\r\n\r\nUtilitzar per a registrar el canvi de pes; és a dir, augment o pèrdua de pes. Això es pot modelar limitant «qualsevol esdeveniment» a un interval amb una funció matemàtica d’increment o decrement associada, segons correspongui.",
+    "misuse": "No utilitzar per a registrar un pes corporal calculat, com una estimació del pes corporal d’un pacient a qui li manca una o més extremitats. Un pes corporal calculat es pot basar en una part o en tots els pesos corporals mesurats, altres mesures del cos i un algoritme. Utilitzar arquetips de tipus OBSERVATION per aquesta finalitat.",
+    "keywords": [
+        "pes",
+        "guany",
+        "pèrdua",
+        "augment",
+        "disminució",
+        "massa",
+        "estimació",
+        "real"
+    ]
+}

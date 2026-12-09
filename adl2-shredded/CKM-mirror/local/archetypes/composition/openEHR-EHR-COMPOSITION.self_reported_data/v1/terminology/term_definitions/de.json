@@ -1,0 +1,29 @@
+{
+    "id1": {
+        "text": "Selbstberichtete Daten",
+        "description": "Generischer Container für Informationen, die von einer Person bereitgestellt werden.",
+        "adl14_code": "at0000"
+    },
+    "id5": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Gerät",
+        "description": "Um das Gerät zu erfassen, das zum Berichten von Daten verwendet wird.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Informationsquelle",
+        "description": "Über eine oder mehrere Arten von Quelle für die im Bericht enthaltenen Informationen.",
+        "comment": "Dieses Datenelement kann verwendet werden, wenn sich die Informationsquelle vom Autor oder Verfasser unterscheidet. Zum Beispiel: \"Elternteil\" oder „Betreuer“.",
+        "adl14_code": "at0006"
+    },
+    "at9000": {
+        "text": "* event (en)",
+        "description": "* event (en)",
+        "adl14_code": "at9000"
+    }
+}

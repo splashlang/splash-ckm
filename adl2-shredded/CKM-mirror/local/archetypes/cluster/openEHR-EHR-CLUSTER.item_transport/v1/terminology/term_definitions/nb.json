@@ -1,0 +1,101 @@
+{
+    "id1": {
+        "text": "Transport av et objekt",
+        "description": "Detaljer om transportprosessen til et identifisert objekt mellom to eller flere destinasjoner.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Transportstatus",
+        "description": "Statusen i prosessen med å transportere objektet.",
+        "comment": "For eksempel: planlagt, under transport eller fullført,",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Transportør Id",
+        "description": "Identifikasjon til personen eller firmaet som er ansvarlig for å transporten av objektet.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Transport start",
+        "description": "Datoen/klokkeslettet da objektet forlot opprinnelsesstedet/hentestedet.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om transporten som ikke dekkes av andre felt.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Transport slutt",
+        "description": "Datoen/klokkeslettet da objektet ankom bestemmelsesstedet.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Hentested",
+        "description": "Fritekstbeskrivelse av lokalisasjonen til objektet før transporten startet.",
+        "comment": "For eksempel lokalisasjonen der prøven ble tatt, eller stedet hvor objektet har blitt lagret.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Leveringssted",
+        "description": "Fritekstbeskrivelse av lokalisasjonen til objektet etter at transporten sluttet.",
+        "comment": "Lokalisasjonen hvor objektet skal leveres eller har blitt levert.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Transportbeskrivelse",
+        "description": "Beskrivelse om selve transportprosessen og behandlingen av objektet som transporteres.",
+        "comment": "Registrer kun detaljer som kan påvirke kvaliteten for objektet. For eksempel: 'Organet ble oppbevart på is i en kjøleboks'; 'Prøven ble transportert i romtemperatur'; eller \"Prøvebeholderen sto flere timer i solen'.",
+        "adl14_code": "at0010"
+    },
+    "id16": {
+        "text": "Transportetappe",
+        "description": "Transportsekvens/trinn nummer.",
+        "comment": "For eksempel: 2 eller etappe 2 av 3. Hvis det kun er én transportetappe/sekvens eller hvis denne forekomsten er et sammendrag av alle transportetappene, så er dette dataelementet overflødig.",
+        "adl14_code": "at0015"
+    },
+    "id18": {
+        "text": "Transportør detaljer",
+        "description": "Strukturerte detaljer om transportøren.",
+        "adl14_code": "at0017"
+    },
+    "id23": {
+        "text": "Leveringsdetaljer",
+        "description": "Strukturerte detaljer om mottakeren av objektet.",
+        "comment": "For eksempel navnet til mottaker, eller en adresse til organisasjonen som mottok objektet.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Hentedetaljer",
+        "description": "Strukturerte detaljer om senderen av objektet.",
+        "comment": "For eksempel: navnet til avsenderen, eller en adresse til organisasjonen som sender objektet.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Ytterligere detaljer",
+        "description": "Ytterligere detaljer om transporten.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Transportsekvens",
+        "description": "",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Transportetappe detaljer",
+        "description": "Detaljer om en enkelt transportsekvens/etappe i en flertrinns transportprosess.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Transportinstruksjon",
+        "description": "Beskrivelse om den tiltenkte transportprosessen av objektet.",
+        "comment": "For eksempel instruksjon om behov for temperaturregulering.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Objekt transportert",
+        "description": "Typen eller navnet på objektet som transporteres.",
+        "comment": "For eksempel: en biologisk prøve, et organ eller en prøvebeholder. \r\n\r\nHvis \"Objekt transportert\" er idendifisert i den foreldrearketypen er dette dataelementet overflødig.",
+        "adl14_code": "at0028"
+    }
+}

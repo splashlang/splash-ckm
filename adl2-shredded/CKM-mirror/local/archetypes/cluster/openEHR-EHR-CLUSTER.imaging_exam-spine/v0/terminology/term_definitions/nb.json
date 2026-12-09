@@ -1,0 +1,54 @@
+{
+    "id0.1": {
+        "text": "Sagittal vertikal akse",
+        "description": "Den målte lengden av en horisontal linje som forbinder den bakre øvre sakrale endeplaten med en vertikal loddlinje fra C7.",
+        "comment": "Omtales også som SVA.\r\nPositive verdier uttrykker at den vertikale loddlinjen ligger anteriort for det posteosuperiore hjørnet av S1. Negative verdier uttrykker at loddlinjen ligger posteriort.",
+        "adl14_code": "at0.1"
+    },
+    "id0.2": {
+        "text": "C7 loddlinje",
+        "description": "Den vertikale linjen trukket fra midten av ryggvirvel C7 i kaudal retning.",
+        "adl14_code": "at0.2"
+    },
+    "at0.3": {
+        "text": "Positiv",
+        "description": "Loddlinjen passerer mer enn 2 cm foran det posterosuperiore hjørnet av S1 virvelen.",
+        "adl14_code": "at0.3"
+    },
+    "at0.4": {
+        "text": "Nøytral",
+        "description": "Loddlinjen passerer innenfor 2 cm fra det posterosuperiore hjørnet av S1 virvelen.",
+        "adl14_code": "at0.4"
+    },
+    "at0.5": {
+        "text": "Negativ",
+        "description": "Loddlinjen passerer mer enn 2 cm bak det posterosuperiore hjørnet av S1 virvelen.",
+        "adl14_code": "at0.5"
+    },
+    "at0.6": {
+        "text": "Ryggrad",
+        "description": "",
+        "adl14_code": "at0.6"
+    },
+    "id1.1": {
+        "text": "Bildediagnostisk undersøkelse - hele ryggraden",
+        "description": "Funn eller observasjoner ved radiologisk undersøkelse av hele ryggraden.",
+        "adl14_code": "at0000.1"
+    },
+    "id2.1": {
+        "text": "Kroppsstruktur",
+        "description": "Identifisering av organet eller kroppsdelen som svaret gjelder.",
+        "comment": "For eksempel \"Lever\", \"Høyre ankel\" eller \"Lymfeknutegruppe\". Det er anbefalt å kode kroppsstruktur med en passende terminologi, som SNOMED CT. Dersom den aktuelle strukturen i kroppen er fullt ut angitt i dette \"Kroppsstruktur\"-elementet er det ikke nødvendig å bruke \"Anatomisk lokalisasjon\" eller \"Strukturert anatomisk lokalisasjon\".",
+        "adl14_code": "at0001.1"
+    },
+    "at0.9000": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at0.9000"
+    },
+    "ac0.9001": {
+        "text": "C7 loddlinje (synthesised)",
+        "description": "Den vertikale linjen trukket fra midten av ryggvirvel C7 i kaudal retning. (synthesised)",
+        "adl14_code": "ac0.9001"
+    }
+}

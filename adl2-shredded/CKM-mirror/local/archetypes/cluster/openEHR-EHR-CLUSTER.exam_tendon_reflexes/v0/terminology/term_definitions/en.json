@@ -1,0 +1,153 @@
+{
+    "id1": {
+        "text": "Examination of deep tendon reflexes",
+        "description": "Findings observed during the physical examination of deep tendon reflexes in the limbs.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "No abnormality detected",
+        "description": "Statement that no abnormality was detected (NAD) on physical examination.",
+        "comment": "Record as True if no abnormality was detected on examination. Specific statements about the examination can be included in the 'Clinical Interpretation' data element.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Clinical description",
+        "description": "Narrative description of the overall findings observed during the physical examination.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Multimedia representation",
+        "description": "Digital image, video or diagram representing the physical examination findings.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Clinical interpretation",
+        "description": "Single word, phrase or brief description that represents the clinical meaning and significance of the physical examination findings.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Comment",
+        "description": "Additional narrative about the physical examination findings, not captured in other fields.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Examination not done",
+        "description": "Details to explicitly record that this examination was not performed.",
+        "adl14_code": "at0008"
+    },
+    "id13": {
+        "text": "Per reflex",
+        "description": "Details per reflex.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Response",
+        "description": "Strength of the reflex response.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "With recruitment?",
+        "description": "Record as true if muscle recruitment was used to accentuate the response.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Comment",
+        "description": "Additional narrative about the reflex response findings, not captured in other fields.",
+        "adl14_code": "at0015"
+    },
+    "at17": {
+        "text": "Left biceps",
+        "description": "Stretch reflex used to test the status of C5 & C6.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Left brachioradialis",
+        "description": "Stretch reflex used to test the status of C6. Also known as Supinator jerk.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Left triceps",
+        "description": "Stretch reflex used to test the status of C7.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Left patellar",
+        "description": "Stretch reflex used to test the status of L4. Also known as Knee jerk.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Left achilles",
+        "description": "Stretch reflex used to test the status of S1.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Absent",
+        "description": "Reflex not evident. May be recorded as '0'.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Equivocal",
+        "description": "Reflex possibly present. May be recorded as '+/-'.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Slight",
+        "description": "Reflex present but less than normal amplitude, or only seen with reinforcement. May be recorded as '+' or '1+'.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Normal",
+        "description": "Reflex present at normal amplitude. May be recorded as '++' or '2+'.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Brisk",
+        "description": "Reflex present at greater than normal amplitude. May be recorded as '+++' or '3+'.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Non-sustained clonus",
+        "description": "Reflex is repeating but not sustained. May be recorded as '++++' or '4+'.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Sustained clonus",
+        "description": "Reflex is repeating and sustained. May be recorded as '+++++' or '5+'.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Right biceps",
+        "description": "Stretch reflex used to test the status of C5 & C6.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Right brachioradialis",
+        "description": "Stretch reflex used to test the status of C6. Also known as Supinator jerk.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Right triceps",
+        "description": "Stretch reflex used to test the status of C7.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Right patellar",
+        "description": "Stretch reflex used to test the status of L4. Also known as Knee jerk.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Right achilles",
+        "description": "Stretch reflex used to test the status of S1.",
+        "adl14_code": "at0033"
+    },
+    "ac9000": {
+        "text": "Per reflex (synthesised)",
+        "description": "Details per reflex. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Response (synthesised)",
+        "description": "Strength of the reflex response. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

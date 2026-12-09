@@ -1,0 +1,127 @@
+{
+    "id1": {
+        "text": "Fosterhjärtfrekvens",
+        "description": "Observationer av fostrets hjärtfrekvens.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Ospecificerad händelse",
+        "description": "Ospecificerad standardhändelse vid en tidpunkt eller inom ett tidsintervall som explicit kan definieras i en template eller genereras automatiskt av vissa IT-system.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Förekomst",
+        "description": "Fosterhjärtslag kan detekteras.",
+        "comment": "Förekomst antas om fostrets hjärtfrekvens är > 0.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Hjärtfrekvens",
+        "description": "Fostrets observerade hjärtfrekvens.",
+        "adl14_code": "at0005"
+    },
+    "id10": {
+        "text": "Kommentar",
+        "description": "Kommentarer avseende fostrets hjärtfrekvens som inte beskrivs i övriga datafält.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Klinisk tolkning",
+        "description": "Enstaka ord, fras eller kort beskrivning som anger den kliniska innebörden och relevansen av fostrets hjärtfrekvens.",
+        "comment": "Exempelvis bradykardi eller takykardi.",
+        "adl14_code": "at0010"
+    },
+    "id13": {
+        "text": "Moderns kroppsställning",
+        "description": "Moderns kroppsställning när fostrets hjärtfrekvens mättes.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Stående",
+        "description": "Modern står vid mätningen av fostrets hjärtfrekvens.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Sittande",
+        "description": "Modern sitter vid mätningen av fostrets hjärtfrekvens.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Halvliggande",
+        "description": "Modern är halvliggande vid mätningen av fostrets hjärtfrekvens.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Liggande",
+        "description": "Modern ligger plant vid mätningen av fostrets hjärtfrekvens.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Liggande med vänsterlutning",
+        "description": "Modern ligger plant med viss sidolutning åt vänster.",
+        "adl14_code": "at0017"
+    },
+    "id21": {
+        "text": "Utrustning",
+        "description": "Uppgifter om den utrustning som används för att detektera fostrets hjärtfrekvens.",
+        "comment": "Exempelvis Pinardstetoskop eller dopplerultraljud.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Tilläggsinformation",
+        "description": "Plats för tilläggsinformation som krävs för lokala anpassningar eller anpassning till andra referensmodeller eller formella krav.",
+        "comment": "Exempelvis lokala informationskrav eller metadata för anpassning till FHIR.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Möjliga felkällor",
+        "description": "Beskrivning av faktorer och felkällor som inte registrerats i övriga datafält och som kan påverka mätningen av fostrets hjärtfrekvens.",
+        "comment": "Exempelvis feber hos modern eller fysisk ansträngning.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Pågående förlossning",
+        "description": "Är modern i aktiv förlossning under observationen?",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Pågående förlossning",
+        "description": "Modern är i förlossning när observationen görs.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Ingen pågående förlossning",
+        "description": "Modern är inte i förlossning när observationen görs.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Förekommer",
+        "description": "Fostrets hjärtslag kan detekteras.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Förekommer inte",
+        "description": "Fostrets hjärtslag kan inte detekteras.",
+        "adl14_code": "at0027"
+    },
+    "at9000": {
+        "text": "* foetus (en)",
+        "description": "* foetus (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Förekomst (synthesised)",
+        "description": "Fosterhjärtslag kan detekteras. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Moderns kroppsställning (synthesised)",
+        "description": "Moderns kroppsställning när fostrets hjärtfrekvens mättes. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Pågående förlossning (synthesised)",
+        "description": "Är modern i aktiv förlossning under observationen? (synthesised)",
+        "adl14_code": "ac9003"
+    }
+}

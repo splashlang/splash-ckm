@@ -1,0 +1,89 @@
+{
+    "id1": {
+        "text": "Yrkesregistrering",
+        "description": "Ett enskilt jobb eller en roll som en person utför under en viss tidsperiod.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Betald anställningsstatus",
+        "description": "Arbetarens status när det gäller att få betalt eller inte.",
+        "comment": "Till exempel: obetalt; betald; egenföretagare; eller volontär. Kodning med en terminologi är önskvärd, där det är möjligt.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Branschkategori",
+        "description": "Den typ av bransch där individen arbetar.",
+        "comment": "Till exempel: Gruvdrift, tillverkning, konstruktion. Kodning med en terminologi är önskvärd, där det är möjligt.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Organisationsinformation",
+        "description": "Detaljer om arbetsgivaren eller institutionen.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Jobbtitel / roll",
+        "description": "Individens jobbtitel eller arbetsroll.",
+        "comment": "Till exempel: verkställande direktör; Vårdgivare; eller student. Var och en av dessa jobbtitlar eller roller kan bestå av flera uppgifter.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Jobbkategori",
+        "description": "Typ av jobb som individen utför.",
+        "comment": "Kodning med en terminologi är önskvärt, där det är möjligt, såsom ISCO-08.\r\nTill exempel: försäljningschef eller programvarutekniker.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Startdatum",
+        "description": "Datumet då en person började jobbet eller rollen.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Upphörandedatum",
+        "description": "Datumet då en person slutade på ett jobb eller avslutade en roll.",
+        "adl14_code": "at0008"
+    },
+    "id14": {
+        "text": "Heltidsekvivalent",
+        "description": "Tiden i det här jobbet eller rollen i förhållande till heltid.",
+        "comment": "Heltidsekvivalent kan också kallas 'FTE'. Till exempel: 0,5; 50%; eller \"deltid\".",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Kommentar",
+        "description": "Ytterligare beskrivning om yrkesregistreringen som inte redan inkluderats.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Beskrivning",
+        "description": "Berättande beskrivning om jobbet eller rollen som utförs av individen.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Ytterligare detaljer",
+        "description": "Mer information om en yrkesregistrering.",
+        "comment": "Till exempel: arbetsplats och arbetsförhållanden; eller stridszonupplevelse.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Tilldelad tid",
+        "description": "Hur lång tid en individ har tilldelats för att utföra jobbet eller rollen per angiven period av detta yrkesregister.",
+        "comment": "Till exempel: \"3 dagar per vecka\", \"10 dagar per månad\" eller \"2 timmar per dag\".",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Heltid",
+        "description": "Individen utför ockupationen lika med eller mer än den tid som officiellt betraktas som ”heltid” för ockupationen.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Deltid",
+        "description": "Individen utför ockupationen under mindre tid än vad som officiellt betraktas som ”heltid” för ockupationen.",
+        "adl14_code": "at0021"
+    },
+    "ac9000": {
+        "text": "Heltidsekvivalent (synthesised)",
+        "description": "Tiden i det här jobbet eller rollen i förhållande till heltid. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

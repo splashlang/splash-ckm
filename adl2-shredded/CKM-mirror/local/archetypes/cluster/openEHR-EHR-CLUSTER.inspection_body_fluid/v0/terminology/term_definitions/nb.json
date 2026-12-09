@@ -1,0 +1,106 @@
+{
+    "id1": {
+        "text": "Undersøkelse av kroppsvæske",
+        "description": "Funn observert under makroskopisk inspeksjon av en ekstracellulær kroppsvæske.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Navn på kroppsvæske",
+        "description": "Navnet på kroppsvæsken som er undersøkt.",
+        "comment": "Bruk relevant kodeverk på \"Navn på kroppsvæske\" hvis mulig.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Beskrivelse",
+        "description": "Fritekstbeskrivelse av kroppsvæsken.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Spesifikke funn",
+        "description": "Ytterligere strukturerte detaljer om kroppsvæsken.",
+        "comment": "For eksempel: inkludering av detaljerte CLUSTER-arketyper for å dokumentere at kroppsvæsken er klar/gjennomsiktig eller har bunnfall. Eller ved å inkludere en ytterligere\r\nCLUSTER.exam_body_fluid-arketype som kan dokumentere komponenter av stoffer som kreves for å beskrive en blanding av blod og mekonium i fostervann etter fødselen.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Multimediafil",
+        "description": "Digitale bilder, video eller diagram som representerer funn ved undersøkelsen.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Klinisk fortolkning",
+        "description": "Enkelt ord, frase eller kort beskrivelse som representerer klinisk betydning og signifikans ved undersøkelsesfunnene.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om funn ved undersøkelsen ikke registrert i andre felt.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Undersøkelse ikke utført",
+        "description": "Detaljer for å eksplisitt registrere at denne undersøkelsen ikke ble utført.",
+        "adl14_code": "at0008"
+    },
+    "id18": {
+        "text": "Lukt",
+        "description": "Beskrivelse av kroppsvæskens lukt.",
+        "comment": "Hensikten med dette informasjonselementet er å kunne registrere enten en fritekstbeskrivelse av kroppsvæskens lukt, eller å kode den med et verdisett i en templat.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Farge",
+        "description": "Beskrivelse av fargen på kroppsvæsken.",
+        "comment": "Hensikten med dette informasjonselementet er å registrere enten en fritekstbeskrivelse av fargen, eller til å legge inn et verdisett i en templat.",
+        "adl14_code": "at0018"
+    },
+    "id22": {
+        "text": "Blodkoagler",
+        "description": "Blodkoagler observert i eller assosiert med kroppsvæsken.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Blod",
+        "description": "Den kvalitative mengden blod observert i kroppsvæsken.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Fraværende",
+        "description": "Det er ikke observert noe blod i væsken.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Lite",
+        "description": "En liten mengde blod er observert i væsken.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Moderat",
+        "description": "En moderat mengde blod er observert i væsken.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Mye",
+        "description": "En stor mengde blod er observert i væsken.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Tilstede",
+        "description": "Blodkoagler er tilstede i kroppsvæsken.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Fraværende",
+        "description": "Blodkoagler er ikke til stede i kroppsvæsken.",
+        "adl14_code": "at0028"
+    },
+    "ac9000": {
+        "text": "Blod (synthesised)",
+        "description": "Den kvalitative mengden blod observert i kroppsvæsken. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Blodkoagler (synthesised)",
+        "description": "Blodkoagler observert i eller assosiert med kroppsvæsken. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

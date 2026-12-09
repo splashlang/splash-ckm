@@ -1,0 +1,54 @@
+{
+    "id1": {
+        "text": "Exclusion - globale",
+        "description": "Une déclaration globale d'exclusion concernant tous les problèmes/diagnostics, les antécédents familiaux, les médicaments, les procédures, les effets indésirables ou autres éléments cliniques qui ne sont pas présents actuellement ou qui ne l'ont pas été dans le passé.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Déclaration sur l'exclusion globale",
+        "description": "Une déclaration globale d'exclusion concernant tous les problèmes/diagnostics, les antécédents familiaux, les médicaments, les procédures, les effets indésirables ou autres éléments cliniques.",
+        "comment": "Par exemple : \"Aucun diagnostic antérieur\", \"Aucun antécédent familial connu\", \"Aucun antécédent connu d'effets indésirables\", \"N'a jamais pris de médicaments\" ou \"Aucune opération connue ou procédure importante\".",
+        "adl14_code": "at0002"
+    },
+    "at3": {
+        "text": "Exclusion globale des problèmes/diagnostics",
+        "description": "Une déclaration globale d'exclusion de tous les problèmes ou diagnostics au moment de l'enregistrement.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "Exclusion globale de l'histoire familiale",
+        "description": "Déclaration globale d'exclusion de tous les problèmes de santé importants chez les parents ou les membres de la famille de la personne au moment de l'enregistrement.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Exclusion globale de la consommation de médicaments",
+        "description": "Déclaration globale d'exclusion concernant l'utilisation de tous les médicaments au moment de l'enregistrement.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Exclusion globale des procédures",
+        "description": "Déclaration globale d'exclusion concernant toutes les procédures au moment de l'enregistrement.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Exclusion globale des effets indésirables",
+        "description": "Déclaration globale d'exclusion concernant tous les effets indésirables au moment de l'enregistrement.",
+        "adl14_code": "at0007"
+    },
+    "id11": {
+        "text": "Extension",
+        "description": "Informations supplémentaires requises pour saisir le contenu local ou pour s'aligner sur d'autres modèles/formalismes de référence.",
+        "comment": "Par exemple : Exigences locales en matière d'information ou métadonnées supplémentaires pour s'aligner sur les équivalents FHIR ou CIMI.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Commentaire",
+        "description": "Commentaire supplémentaire non couvert dans d'autres domaines.",
+        "adl14_code": "at0011"
+    },
+    "ac9000": {
+        "text": "Déclaration sur l'exclusion globale (synthesised)",
+        "description": "Une déclaration globale d'exclusion concernant tous les problèmes/diagnostics, les antécédents familiaux, les médicaments, les procédures, les effets indésirables ou autres éléments cliniques. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

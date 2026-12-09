@@ -1,0 +1,55 @@
+{
+    "id1": {
+        "text": "Hallazgos del Examen Fisico",
+        "description": "Hallazgos observados durante el examen fisico de una persona",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "*Any event(en)",
+        "description": "*Unspecified point in time which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Descripcion",
+        "description": "Descripcion narrativa de los hallazgos generales observados durante un examen fisico de un paciente",
+        "comment": "Puede ser utilizado para registrar un resumen narrativo del examen clinico completo o aspectos claves de los hallazgos del examen clinico, que sera apoyado con data estructurada. Los detalles de hallazgos especificos estructurados pueden ser incluidos utilizando arquetipos CLUSTER en el espacio \"Detalles del Examen\". Este elemento de data puede ser utilizado para capturar data legada que no esta disponble en un formato estructurado.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "*Examination Detail(en)",
+        "description": "*Structured details of the physical examination.(en)",
+        "comment": "*Detailed clinical findings will be recorded as CLUSTER archetypes which can then be nested within this SLOT to represent the fractal nature of clinical examination and allow for variation in clinician's requirements for examination documentation. For example: CLUSTER.palpation_of_uterus, CLUSTER.palpation_of_cervix and CLUSTER.palpation_of_fetus can be nested in this slot or within each other to represent the specific  requirements of clinicians working in the obstetric domains - content, priorities and level of detail will differ depending on clinical context, professional background and specialty.(en)",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Interpretacion",
+        "description": "Palabra, frase o descripcion breve que represente el significado clinico e importancia de los hallazgos del examen fisico",
+        "comment": "Se prefiere la dodificacion con una terminologia. Por ejemplo, examen normal u otitis media cronica",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Factores de Confusion",
+        "description": "Descripcion de cualquier factor incidental que pueda haber contribuido a los hallazgos del examen físico",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Detalle del dispositivo",
+        "description": "Detalles acerca de cualquier dispositivo utilizado durante el examen fisico.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Comentario",
+        "description": "Cualquier comentario narrativo adicional no incluido por otros elementos",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "*Cluster(en)",
+        "description": "**(en)",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "*Position(en)",
+        "description": "*The position of the subject at the time of examination.(en)",
+        "adl14_code": "at0013"
+    }
+}

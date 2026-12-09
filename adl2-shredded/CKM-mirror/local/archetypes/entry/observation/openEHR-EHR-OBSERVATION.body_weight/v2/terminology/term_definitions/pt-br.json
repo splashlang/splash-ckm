@@ -1,0 +1,83 @@
+{
+    "id1": {
+        "text": "Peso corporal",
+        "description": "A medição do peso corporal de um indivíduo.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Qualquer evento",
+        "description": "Padrão, ponto específico no tempo ou intervalo que pode ser explicitamente definido em template ou em tempo de execução.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Peso",
+        "description": "O peso do indivíduo.",
+        "adl14_code": "at0004"
+    },
+    "id10": {
+        "text": "Situação do vestuário",
+        "description": "Descrição da situação do vestuário do indivíduo no momento da pesagem.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Totalmente vestida, incluindo sapatos",
+        "description": "Roupas que podem aumentar significativamente o peso, incluindo sapatos.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Levemente vestido / roupa íntimas",
+        "description": "Roupas que não irão acrescentar ao peso de forma significativa.",
+        "adl14_code": "at0011"
+    },
+    "at13": {
+        "text": "Despido",
+        "description": "Sem nenhuma roupa.",
+        "adl14_code": "at0013"
+    },
+    "at17": {
+        "text": "Fralda",
+        "description": "Vestindo apenas uma fralda - pode adicionar peso significativo.",
+        "adl14_code": "at0017"
+    },
+    "id21": {
+        "text": "Dispositivo",
+        "description": "Detalhes sobre o dispositivo de pesagem.",
+        "adl14_code": "at0020"
+    },
+    "id25": {
+        "text": "Comentário",
+        "description": "Narrativa adicional sobre a medida de peso corporal, não capturado em outros campos.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Fatores de confundimento",
+        "description": "Registra qualquer problemas ou fatores que impactam na medida do peso corporal pe período menstrual, período recente de movimento peristáltico e observação de amputação.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Nascimento",
+        "description": "Normalmente o primeiro peso, medido ao nascer.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Extensão",
+        "description": "Informação adicional requerida para capturar conteúdo local ou para alinhar a outros modelos de referência/formalismos.",
+        "comment": "Por exemplo: informações locais necessárias ou metadados adicionais para alinhamento ao FHIR ou outras iniciativas equivalentes de modelagem do conhecimento clínico.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Totalmente vestida, sem sapatos",
+        "description": "Roupas que podem aumentar significativamente o peso.",
+        "adl14_code": "at0028"
+    },
+    "at9000": {
+        "text": "* Mass (en)",
+        "description": "* Mass (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Situação do vestuário (synthesised)",
+        "description": "Descrição da situação do vestuário do indivíduo no momento da pesagem. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

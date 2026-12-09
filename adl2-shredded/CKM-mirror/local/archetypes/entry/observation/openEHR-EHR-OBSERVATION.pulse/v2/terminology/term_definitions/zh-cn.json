@@ -1,0 +1,284 @@
+{
+    "id1": {
+        "text": "脉搏/心跳",
+        "description": "脉搏或心跳的速率以及相关的特征属性/特性/属性。",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "任何事件",
+        "description": "可在模板之中或运行时明确定义的默认的、未明确指定的时间点型/时间型或时间区间型/时间间隔型事件。",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "速率",
+        "description": "脉搏或心跳的速率，且以每分钟脉搏搏动或心脏跳动的次数为单位。完整的名称分别为脉搏[速]率或心率",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "规律性",
+        "description": "脉搏或心跳的规律性。",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "规律",
+        "description": "脉搏或心跳的变化模式规律齐整。",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "规律性不齐",
+        "description": "模式属于是规律齐整的不齐/不规则。例如，每 'n' 次心跳会出现一次心跳脱漏（dropped beat）。",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "不规律性不齐",
+        "description": "模式不规则，混乱/杂乱且不可预测。例如，心房颤动（房颤）。",
+        "adl14_code": "at0008"
+    },
+    "id14": {
+        "text": "体位",
+        "description": "观察期间服务/记录对象（患者）的体位/身体姿势。",
+        "adl14_code": "at0013"
+    },
+    "at1000": {
+        "text": "平卧位",
+        "description": "服务/记录对象（患者）当时的体位为平卧/平躺。",
+        "adl14_code": "at1000"
+    },
+    "at1001": {
+        "text": "坐位",
+        "description": "服务/记录对象（患者）当时的体位为坐位/坐姿（如坐着床上或椅子上）。",
+        "adl14_code": "at1001"
+    },
+    "at1002": {
+        "text": "倾斜位",
+        "description": "服务/记录对象（患者）当时的体位是角度大约 45 度的身体倾斜，且双腿抬高至骨盆水平。",
+        "adl14_code": "at1002"
+    },
+    "at1003": {
+        "text": "站立位/直立位",
+        "description": "服务/记录对象（患者）当时的体位为站立、行走或跑步。",
+        "adl14_code": "at1003"
+    },
+    "id1005": {
+        "text": "存在情况",
+        "description": "脉搏或心跳的存在情况或者说存在与否。",
+        "comment": "如果脉搏[速]率或心率 > 0 /min，则可能暗示着存在脉搏或心跳。",
+        "adl14_code": "at1005"
+    },
+    "id1013": {
+        "text": "设备",
+        "description": "关于用来测量脉搏率或心率的设备/装置的详细信息。",
+        "adl14_code": "at1013"
+    },
+    "id1017": {
+        "text": "体力消耗",
+        "description": "关于检查期间所进行的体力消耗/用力[动作]的详细信息。",
+        "adl14_code": "at1017"
+    },
+    "id1018": {
+        "text": "干扰因素",
+        "description": "关于任何可能影响体格检查所见/结果解释的偶然因素的叙述性描述。又可称为“混杂因素”。",
+        "comment": "例如，存在起搏器、焦虑程度、疼痛或发烧等等。",
+        "adl14_code": "at1018"
+    },
+    "id1019": {
+        "text": "方法",
+        "description": "用于观察/测量/检测脉搏或心跳的方法。",
+        "comment": "例如，听诊或电子监测。",
+        "adl14_code": "at1019"
+    },
+    "id1022": {
+        "text": "临床描述",
+        "description": "关于脉搏或心跳的叙述性描述。",
+        "adl14_code": "at1022"
+    },
+    "id1023": {
+        "text": "临床解释",
+        "description": "用来表示脉搏或心跳结果（包括心律/节律）的临床含义和意义的单个单词、短语或简要描述。",
+        "comment": "尽可能采用术语标准来进行编码。例如：心动过缓（Bradycardia）、期外收缩（Extrasystoles）或窦性心律（Sinus rhythm）。允许同时采用多项陈述或者说多条术语。",
+        "adl14_code": "at1023"
+    },
+    "at1024": {
+        "text": "存在",
+        "description": "可以检测到脉搏或心跳。",
+        "adl14_code": "at1024"
+    },
+    "at1025": {
+        "text": "未检测到",
+        "description": "无法检测到脉搏或心跳。",
+        "adl14_code": "at1025"
+    },
+    "at1028": {
+        "text": "不规律",
+        "description": "脉搏或心跳的变化模式不规律/不齐整。",
+        "adl14_code": "at1028"
+    },
+    "id1030": {
+        "text": "特征",
+        "description": "关于脉搏或心跳特征/特点的描述。",
+        "comment": "尽可能采用术语标准来进行编码。例如：完整（full）、细小（thready）、跳跃性（bounding）、缓慢升高（slow rising）或 衰退（collapsing）。可以同时采用多条术语来记录。",
+        "adl14_code": "at1030"
+    },
+    "at1032": {
+        "text": "触诊",
+        "description": "观察者通过触摸服务/记录对象（患者）的身体来获得检查所见/观察结果。",
+        "adl14_code": "at1032"
+    },
+    "at1033": {
+        "text": "听诊",
+        "description": "在借助于听诊器等设备/装置的情况下来获得检查所见/观察结果。",
+        "adl14_code": "at1033"
+    },
+    "at1034": {
+        "text": "自动无创式",
+        "description": "利用脉搏血氧仪或听诊器等设备/装置进行无创式/非侵入式的观察所获得的所见/发现/结果。",
+        "adl14_code": "at1034"
+    },
+    "id1036": {
+        "text": "最大值",
+        "description": "关于特定的体力消耗/用力[动作]期间所观察到的最大脉搏[速]率或心率。",
+        "adl14_code": "at1036"
+    },
+    "id1037": {
+        "text": "身体部位",
+        "description": "观察脉搏或心跳时所采用的身体部位。",
+        "adl14_code": "at1037"
+    },
+    "at1038": {
+        "text": "桡动脉 - 左侧",
+        "description": "左侧桡动脉。",
+        "adl14_code": "at1038"
+    },
+    "at1039": {
+        "text": "桡动脉 - 右侧",
+        "description": "右侧桡动脉。",
+        "adl14_code": "at1039"
+    },
+    "at1040": {
+        "text": "心脏",
+        "description": "心脏区域。",
+        "adl14_code": "at1040"
+    },
+    "at1041": {
+        "text": "颈动脉 - 左侧",
+        "description": "左侧颈动脉。",
+        "adl14_code": "at1041"
+    },
+    "at1042": {
+        "text": "颈动脉 - 右侧",
+        "description": "右侧颈动脉。",
+        "adl14_code": "at1042"
+    },
+    "at1043": {
+        "text": "股动脉 - 左侧",
+        "description": "左侧股动脉。",
+        "adl14_code": "at1043"
+    },
+    "at1044": {
+        "text": "股动脉 - 右侧",
+        "description": "右侧股动脉。",
+        "adl14_code": "at1044"
+    },
+    "at1047": {
+        "text": "手指",
+        "description": "未明确说明的手指。",
+        "adl14_code": "at1047"
+    },
+    "at1048": {
+        "text": "肱动脉 - 左侧",
+        "description": "左侧肱动脉。",
+        "adl14_code": "at1048"
+    },
+    "at1049": {
+        "text": "肱动脉 - 右侧",
+        "description": "右侧肱动脉。",
+        "adl14_code": "at1049"
+    },
+    "at1050": {
+        "text": "自动有创式",
+        "description": "利用动脉导管等设备/装置进行有创式/侵入式的观察所获得的所见/发现/结果。",
+        "adl14_code": "at1050"
+    },
+    "at1051": {
+        "text": "耳垂",
+        "description": "未明确说明的耳朵的耳垂。",
+        "adl14_code": "at1051"
+    },
+    "at1054": {
+        "text": "脚趾",
+        "description": "未明确说明的脚趾。",
+        "adl14_code": "at1054"
+    },
+    "id1055": {
+        "text": "不齐类型",
+        "description": "不规则的脉搏或心跳的更为具体的模式。",
+        "comment": "只有当从规律性数据元“Regularity”之中选择了取值“不规律” （Irregular）时，才能合理有效地选择本取值集合当中的取值。",
+        "adl14_code": "at1055"
+    },
+    "id1056": {
+        "text": "扩展",
+        "description": "采集本地内容或与其他参考模型/形式保持一致时所需的其他信息。",
+        "comment": "例如：本地信息要求，或者是与 FHIR 等效项保持一致时所需的其他元数据。",
+        "adl14_code": "at1056"
+    },
+    "at1057": {
+        "text": "临床解释",
+        "description": "通用标签，旨在用于记录任何或所有关于脉搏或心跳的陈述。",
+        "adl14_code": "at1057"
+    },
+    "at1058": {
+        "text": "节律",
+        "description": "关于脉搏或心跳节律的具体结论，而其依据则是相应的心率、模式以及检查时所观察到的其他特征的组合。",
+        "adl14_code": "at1058"
+    },
+    "id1059": {
+        "text": "备注",
+        "description": "其他字段当中并未采集/记录的关于脉搏或心跳所见/发现的附加叙述。",
+        "adl14_code": "at1059"
+    },
+    "ac9000": {
+        "text": "存在情况 (synthesised)",
+        "description": "脉搏或心跳的存在情况或者说存在与否。 (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Frequency (en)",
+        "description": "* Frequency (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "规律性 (synthesised)",
+        "description": "脉搏或心跳的规律性。 (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "不齐类型 (synthesised)",
+        "description": "不规则的脉搏或心跳的更为具体的模式。 (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "临床解释 (synthesised)",
+        "description": "用来表示脉搏或心跳结果（包括心律/节律）的临床含义和意义的单个单词、短语或简要描述。 (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "体位 (synthesised)",
+        "description": "观察期间服务/记录对象（患者）的体位/身体姿势。 (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "at9006": {
+        "text": "* maximum (en)",
+        "description": "* maximum (en)",
+        "adl14_code": "at9006"
+    },
+    "ac9007": {
+        "text": "方法 (synthesised)",
+        "description": "用于观察/测量/检测脉搏或心跳的方法。 (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "身体部位 (synthesised)",
+        "description": "观察脉搏或心跳时所采用的身体部位。 (synthesised)",
+        "adl14_code": "ac9008"
+    }
+}

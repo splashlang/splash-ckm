@@ -1,0 +1,160 @@
+	OBSERVATION[id1] matches {
+		data matches {
+			HISTORY[id3] matches {
+				events cardinality matches {1..*; unordered} matches {
+					EVENT[id4] matches {
+						data matches {
+							ITEM_TREE[id2] matches {
+								items matches {
+									ELEMENT[id9] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9000] matches {
+												[value, symbol] matches {
+													[{0}, {[at37]}],
+													[{1}, {[at44]}],
+													[{2}, {[at38]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id5] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9001] matches {
+												[value, symbol] matches {
+													[{0}, {[at5]}],
+													[{1}, {[at6]}],
+													[{2}, {[at7]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id35] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9002] matches {
+												[value, symbol] matches {
+													[{0}, {[at35]}],
+													[{1}, {[at36]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id31] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9003] matches {
+												[value, symbol] matches {
+													[{0}, {[at31]}],
+													[{1}, {[at32]}],
+													[{2}, {[at33]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id27] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9004] matches {
+												[value, symbol] matches {
+													[{0}, {[at27]}],
+													[{1}, {[at28]}],
+													[{2}, {[at29]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id22] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9005] matches {
+												[value, symbol] matches {
+													[{0}, {[at22]}],
+													[{1}, {[at23]}],
+													[{2}, {[at24]}],
+													[{3}, {[at25]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id18] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9006] matches {
+												[value, symbol] matches {
+													[{0}, {[at18]}],
+													[{1}, {[at19]}],
+													[{2}, {[at20]}],
+													[{3}, {[at39]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id13] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9007] matches {
+												[value, symbol] matches {
+													[{0}, {[at13]}],
+													[{1}, {[at14]}],
+													[{2}, {[at11]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id41] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9008] matches {
+												[value, symbol] matches {
+													[{0}, {[at41]}],
+													[{1}, {[at42]}],
+													[{2}, {[at43]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id10] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9009] matches {
+												[value, symbol] matches {
+													[{0}, {[at10]}],
+													[{1}, {[at11]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id17] occurrences matches {0..1} matches {
+										value matches {
+											DV_COUNT[id9010] matches {
+												magnitude matches {|0..20|}
+											}
+										}
+									}
+									ELEMENT[id48] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9011] 
+										}
+									}
+								}
+							}
+						}
+						state matches {
+							ITEM_TREE[id49] matches {
+								items cardinality matches {0..*; unordered} matches {
+									ELEMENT[id50] occurrences matches {0..1} matches {
+										value matches {
+											DV_TEXT[id9012] 
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id46] matches {
+				items cardinality matches {0..*; unordered} matches {
+					allow_archetype CLUSTER[id47] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+

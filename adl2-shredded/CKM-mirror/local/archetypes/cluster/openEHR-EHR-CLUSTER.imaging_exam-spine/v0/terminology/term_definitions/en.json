@@ -1,0 +1,54 @@
+{
+    "id0.1": {
+        "text": "Sagittal vertical axis",
+        "description": "The measured length of a horizontal line connecting the posterior superior sacral endplate with a vertical plumb line from C7.",
+        "comment": "Positive values express that the vertical plumb line lies anterior to the posteosuperior corner of S1. Negative values express that the plumb line lies posteriorly.",
+        "adl14_code": "at0.1"
+    },
+    "id0.2": {
+        "text": "C7 Plumb Line",
+        "description": "The vertical line drawn from the center of the C7 vertebral body in a caudal direction.",
+        "adl14_code": "at0.2"
+    },
+    "at0.3": {
+        "text": "Positive",
+        "description": "The plumb line passes more than 2 cm in front of the posterosuperior corner of the S1 vertebral body.",
+        "adl14_code": "at0.3"
+    },
+    "at0.4": {
+        "text": "Neutral",
+        "description": "The plumb line passes within 2 cm of the posterosuperior corner of the S1 vertebral body.",
+        "adl14_code": "at0.4"
+    },
+    "at0.5": {
+        "text": "Negative",
+        "description": "The plumb line passes more than 2 cm behind the posterosuperior corner of the S1 vertebral body.",
+        "adl14_code": "at0.5"
+    },
+    "at0.6": {
+        "text": "Spine",
+        "description": "",
+        "adl14_code": "at0.6"
+    },
+    "id1.1": {
+        "text": "Imaging examination of the entire spine",
+        "description": "Findings on radiological examination of the entire spine.",
+        "adl14_code": "at0000.1"
+    },
+    "id2.1": {
+        "text": "Body structure",
+        "description": "Identification of the body structure or region examined.",
+        "comment": "For example: 'Liver', 'Right ankle' or 'Lymph node group'. Coding of the body structure with an appropriate terminology, such as SNOMED CT, is recommended. If the body structure has been fully identified in this 'Body structure' element, then the 'Body site' data element and 'Structured body site' SLOT become redundant.",
+        "adl14_code": "at0001.1"
+    },
+    "at0.9000": {
+        "text": "Length",
+        "description": "Length",
+        "adl14_code": "at0.9000"
+    },
+    "ac0.9001": {
+        "text": "C7 Plumb Line (synthesised)",
+        "description": "The vertical line drawn from the center of the C7 vertebral body in a caudal direction. (synthesised)",
+        "adl14_code": "ac0.9001"
+    }
+}

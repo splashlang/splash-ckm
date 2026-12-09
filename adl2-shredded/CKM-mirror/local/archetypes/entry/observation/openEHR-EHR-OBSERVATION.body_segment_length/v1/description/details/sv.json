@@ -1,0 +1,15 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Att mäta avståndet mellan två ytanatomiska punkter.",
+    "use": "Används för att mäta avståndet mellan två ytanatomiska punkter. \r\n\r\nMätningar av kroppssegment som ofta förekommer vid kartläggning av tillväxtsmönster hos barn har modellerats som separata arketyper. Avsikten med denna arketyp är att använda ett gemensamt förfarande för mätningar av flera olika kroppssegment, registrerade med dataelementet \"Benämning på kroppssegment\". På så vis undviks onödigt skapande av flera arketyper för respektive mätning. \r\n\r\nMätningar av detta slag kan registreras och observeras över tid. Till exempel för att övervaka barns tillväxt eller för att förse kliniska, antropometriska eller ergonomiska bedömningar med exempelvis kroppens form och proportioner. Arketypen kan även användas för att urskilja abnormala kliniska fynd vid uppföljning av sjukdomsprocess. \r\n\r\nParametrar vars avstånd mellan två punkter vanligen mäts, är tillagda som datatyp DV_CODED_TEXT i dataelementet \"Benämning på kroppssegment\". Vartefter ytterligare parametrar identifieras, kan dessa tilläggas i samma lista.",
+    "misuse": "Ska inte användas för att registrera mätningar för kroppssegment som har modellerats som separata arketyper. Dessa inkluderar bland annat: \r\n-för huvudomfång, använd OBSERVATION.head_circumference;\r\n-för höftomfång, använd OBSERVATION.hip_circumference;\r\n-för midjemått, använd OBSERVATION.waist_circumference; och\r\n-för bröstkorgsomfång, använd OBSERVATION.chest_circumference.\r\n\r\nSka inte användas för att registrera omkretsen för ett kroppssegment. Använd i stället OBSERVATION.body_segment_circumference.\r\n\r\nSka inte användas för att registrera dimensionerna för ett inre kroppsorgan eller lesion.\r\n\r\nSka inte användas för att registrera mätningar för hudveck. Använd i stället specifika arketyper. \r\n\r\nSka inte användas för att registrera Crown-rump length för ett foster med hjälp av bildteknik.",
+    "keywords": [
+        "antropometri",
+        "mätning",
+        "längd",
+        "höjd",
+        "bredd",
+        "spann",
+        "kroppssegment"
+    ]
+}

@@ -1,0 +1,10 @@
+	COMPOSITION[id1.1.1] matches {
+		content matches {
+			use_archetype OBSERVATION[id0.0.9000, openEHR-EHR-OBSERVATION.t_generic_lab_test-laboratory_test.v1] occurrences matches {0..1} 
+		}
+		/context[id9002]/other_context[id2]/items matches {
+			ELEMENT[id3] occurrences matches {0} 
+			ELEMENT[id6] occurrences matches {0} 
+		}
+	}
+

@@ -1,0 +1,104 @@
+{
+    "id1": {
+        "text": "Paced Auditory Serial Addition Test",
+        "description": "Der Paced Auditory Serial Addition Test (PASAT) misst die kognitive Verarbeitungsfähigkeit auditiver Informationen hinsichtlich Geschwindigkeit und Flexibilität, sowie die Fähigkeit zum Kopfrechnen eines Patienten. Er bildet die dritte Komponente des Multiple Sclerosis Functional Composite (MSFC), einer Serie von drei Tests zur Verlaufsdokumentation von Multipler Sklerose.",
+        "adl14_code": "at0000"
+    },
+    "id13": {
+        "text": "Verwendete Zahlensequenz",
+        "description": "Angabe mit welcher Zahlenfolge der Test durchgeführt wurde.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Form A",
+        "description": "Die Zahlensequenz von Form A wurde verwendet.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Form B",
+        "description": "Die Zahlensequenz von Form B wurde verwendet.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Anzahl korrekter Ergebnisse",
+        "description": "Die Anzahl der korrekt addierten Antworten.",
+        "comment": "Nur die Ergebnisse des erfolgreich abgeschlossenen Tests aufzeichnen.",
+        "adl14_code": "at0015"
+    },
+    "id30": {
+        "text": "Anzahl korrekter Ergebnisse in der ersten Hälfte",
+        "description": "Anzahl der korrekt addierten Antworten in der ersten Hälfte des Tests.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Anzahl korrekter Ergebnisse in der zweiten Hälfte",
+        "description": "Anzahl der korrekt addierten Antworten in der zweiten Hälfte des Tests.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Anzahl der Rechenfehler",
+        "description": "Die Anzahl der Fälle, in denen der Proband eine Antwort geben konnte, das Ergebnis jedoch fehlerhaft war.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Anzahl der Auslassungsfehler",
+        "description": "Die Anzahl der Fälle, in denen es dem Probanden nicht möglich war, die Berechnung auszuführen.",
+        "adl14_code": "at0032"
+    },
+    "id50": {
+        "text": "Grund für Nichtbeenden",
+        "description": "Wenn der Test vorzeitig abgebrochen wurde, jedwede Gründe angeben, die dazu geführt haben.",
+        "comment": "Beispielhafte Gründe für Nichtbeenden schließen ein (sind jedoch nicht beschränkt auf): \"Test konnte aufgrund geistiger/körperlicher Einschränkungen nicht beendet werden\" (bitte spezifizieren) oder \"Der Patient weigerte sich, den Test zu beenden\".",
+        "adl14_code": "at0049"
+    },
+    "id55": {
+        "text": "Begleitumstände",
+        "description": "Angabe jedweder Umstände, welche die Leistung des Patienten beeinflusst haben könnten.",
+        "comment": "Beispiele für Begleitumstände schließen ein (sind jedoch nicht beschränkt auf): \"Störende Geräusche außerhalb des Prüfraums\", \"Patient berichtet von Frust oder kleineren Leiden\" oder \"Patient sprach während des Tests (außer um Anworten zu geben)\".",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Test nicht beendet?",
+        "description": "Konnte der Test nicht beendet werden?",
+        "comment": "Als Wahr markieren, wenn der Test nicht nach Standardvorgehen abgeschlossen werden konnte. Gründe hierfür bitte gesondert angeben. Ein erfolgreicher Test muss nicht eigens gekennzeichnet werden.",
+        "adl14_code": "at0055"
+    },
+    "id64": {
+        "text": "Prozentwert korrekter Ergebnisse",
+        "description": "Prozentsatz der korrekt addierten Antworten.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "PASAT-3''",
+        "description": "PASAT bei dem die Stimuli dem Probanden alle drei Sekunden gegeben werden.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "PASAT-2''",
+        "description": "PASAT bei dem die Stimuli dem Probanden alle zwei Sekunden gegeben werden (nicht einsetzen, wenn der Patient beim PASAT-3'' keine einzige korrekte Antwort geben konnte).",
+        "adl14_code": "at0065"
+    },
+    "id69": {
+        "text": "Übungssequenz durchgeführt?",
+        "description": "Wurde eine Übungssequenz durchgeführt?",
+        "comment": "Die Übungssequenz (ohne Aufzeichnung der Ergebnisse) ist ein wichtiger Teil des PASAT und für das MSFC-Assessment vorgeschrieben, jedoch nicht in allen Varianten des Tests.",
+        "adl14_code": "at0068"
+    },
+    "id70": {
+        "text": "Zusätzliche Anläufe?",
+        "description": "Wurde mehr als ein Anlauf benötigt, um den Test erfolgreich abzuschließen?",
+        "comment": "Falls mehr als ein Anläuf benötigt wurde, bitte Gründe im Datenelement \"Grund für zusätzliche Anläufe\" angeben.",
+        "adl14_code": "at0069"
+    },
+    "id71": {
+        "text": "Grund für zusätzliche Anläufe",
+        "description": "Falls mehr als ein Anlauf benötigt wurde, um den Test erfolgreich abzuschließen, bitte Gründe angeben.",
+        "comment": "Mögliche Gründe für mehr als einen Anlauf schließen ein (sind jedoch nicht beschränkt auf): Testunterbrechung (jemand betrat den Raum oder eine andere größere Störung) oder Fehler durch den Prüfer (wie Starten des Bands an der falschen Stelle oder Verwenden der falschen Zahlenfolge).",
+        "adl14_code": "at0070"
+    },
+    "ac9000": {
+        "text": "Verwendete Zahlensequenz (synthesised)",
+        "description": "Angabe mit welcher Zahlenfolge der Test durchgeführt wurde. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

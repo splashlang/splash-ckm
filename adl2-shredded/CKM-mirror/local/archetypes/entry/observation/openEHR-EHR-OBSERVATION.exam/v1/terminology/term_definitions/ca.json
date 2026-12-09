@@ -1,0 +1,56 @@
+{
+    "id1": {
+        "text": "Troballes de l'exploració física",
+        "description": "Troballes observades durant l'examen físic del pacient.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Qualsevol esdeveniment",
+        "description": "Esdeveniment predeterminat, en un interval de temps o moment no específic, que es pot definir de forma expressa en una plantilla o en temps d'execució.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Descripció",
+        "description": "Descripció narrativa del total de les troballes durant l'examen físic del pacient.",
+        "comment": "Es pot fer servir per registrar un resum de l'examen clínic complet o aspectes clau de les troballes de l'examen clínic, que estarà recolzat per dades estructurades. Es poden incloure detalls de troballes estructurades específiques utilitzant arquetips CLUSTER a l'slot 'Detalls de l'examen'. Aquest element de dades es pot utilitzar per registrar dades heretades que no estan disponibles en un format estructurat.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Detalls de l'examen",
+        "description": "Detalls estructurats de l'examen físic.",
+        "comment": "Les troballes clíniques detallades es registraran com a arquetips de tipus CLUSTER que poden ser niats dins aquest SLOT per representar la naturalesa fractal de l'examen clínic, i permetre la variació en els requisits del metge per a la documentació de l'examen. Per exemple: CLUSTER.palpation_of_uterus, CLUSTER.palpation_of_cervix i CLUSTER.palpation_of_fetus es poden niar en aquest slot o entre ells per representar els requisits específics dels metges que treballen l'especilitat obstètrica; el contingut, les prioritats i el nivell de detall diferiran segons el context clínic, trajectòria professional i especialitat.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Interpretació",
+        "description": "Una sola paraula, frase o descripció breu que englobi el significat clínic i la importància de les troballes de l'examen físic.",
+        "comment": "Si és possible, es prefereix codificar amb una terminologia. Per exemple, \"examen normal\" o \"perforació de la membrana timpànica\".",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Factors de confusió",
+        "description": "Descripció dels factors que puguin haver obstruït o dificultat les troballes de l'examen físic.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Detalls del dispositiu",
+        "description": "Detalls sobre qualsevol dispositiu utilitzat durant l'examen físic.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Comentaris",
+        "description": "Informació narrativa addicional sobre les troballes durant l'examen físic no registrats a altres camps.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Ampliació",
+        "description": "Informació addicional requerida per registrar contingut local o alinear amb altres models o formalismes.",
+        "comment": "p.ex. Requisits d'informació local o metadades addicionals per alinear-se amb equivalents FHIR o CIMI.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Posició",
+        "description": "Posició del pacient durant l'examen.",
+        "adl14_code": "at0013"
+    }
+}

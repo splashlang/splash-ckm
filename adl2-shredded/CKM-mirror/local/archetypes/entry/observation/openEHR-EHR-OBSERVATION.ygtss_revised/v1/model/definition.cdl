@@ -1,0 +1,859 @@
+	OBSERVATION[id1] matches {
+		data matches {
+			HISTORY[id2] matches {
+				events cardinality matches {0..*; unordered} matches {
+					INTERVAL_EVENT[id3] matches {
+						data matches {
+							ITEM_TREE[id4] matches {
+								items cardinality matches {0..*; unordered} matches {
+									CLUSTER[id7] occurrences matches {0..1} matches {
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[id8] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9001] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id168] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9002] 
+												}
+											}
+											ELEMENT[id10] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9003] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id169] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9004] 
+												}
+											}
+											ELEMENT[id12] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9005] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id170] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9006] 
+												}
+											}
+											ELEMENT[id159] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9007] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id171] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9008] 
+												}
+											}
+											ELEMENT[id14] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9009] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id172] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9010] 
+												}
+											}
+											ELEMENT[id16] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9011] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id173] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9012] 
+												}
+											}
+											ELEMENT[id18] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9013] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id174] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9014] 
+												}
+											}
+											ELEMENT[id20] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9015] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id175] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9016] 
+												}
+											}
+											ELEMENT[id22] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9017] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id176] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9018] 
+												}
+											}
+											ELEMENT[id24] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9019] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id177] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9020] 
+												}
+											}
+											ELEMENT[id26] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9021] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id178] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9022] 
+												}
+											}
+											CLUSTER[id105] matches {
+												items cardinality matches {1..*; unordered} matches {
+													ELEMENT[id106] occurrences matches {0..1} matches {
+														value matches {
+															DV_TEXT[id9023] 
+														}
+													}
+													ELEMENT[id107] occurrences matches {0..1} matches {
+														value matches {
+															DV_TEXT[id9024] 
+														}
+													}
+												}
+											}
+										}
+									}
+									CLUSTER[id30] occurrences matches {0..1} matches {
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[id31] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9025] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id179] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9026] 
+												}
+											}
+											ELEMENT[id33] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9027] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id180] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9028] 
+												}
+											}
+											ELEMENT[id35] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9029] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id181] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9030] 
+												}
+											}
+											ELEMENT[id37] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9031] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id183] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9032] 
+												}
+											}
+											ELEMENT[id39] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9033] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id182] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9034] 
+												}
+											}
+											ELEMENT[id41] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9035] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id184] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9036] 
+												}
+											}
+											ELEMENT[id43] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9037] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id185] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9038] 
+												}
+											}
+											ELEMENT[id45] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9039] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id186] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9040] 
+												}
+											}
+											ELEMENT[id47] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9041] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id187] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9042] 
+												}
+											}
+											ELEMENT[id49] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9043] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id188] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9044] 
+												}
+											}
+											ELEMENT[id51] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9045] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id189] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9046] 
+												}
+											}
+											ELEMENT[id53] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9047] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id190] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9048] 
+												}
+											}
+											ELEMENT[id55] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9049] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id191] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9050] 
+												}
+											}
+											ELEMENT[id57] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9051] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id192] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9052] 
+												}
+											}
+											ELEMENT[id59] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9053] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id193] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9054] 
+												}
+											}
+											ELEMENT[id61] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9055] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id194] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9056] 
+												}
+											}
+											ELEMENT[id63] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9057] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id195] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9058] 
+												}
+											}
+											ELEMENT[id65] occurrences matches {0..1} matches {
+												value matches {
+													DV_DURATION[id9059] matches {
+														value matches {PTS/|>=PT0S|}
+													}
+												}
+											}
+											ELEMENT[id103] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9060] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id104] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9061] 
+												}
+											}
+											CLUSTER[id70] matches {
+												items cardinality matches {1..*; unordered} matches {
+													ELEMENT[id28] occurrences matches {0..1} matches {
+														value matches {
+															DV_TEXT[id9062] 
+														}
+													}
+													ELEMENT[id29] occurrences matches {0..1} matches {
+														value matches {
+															DV_TEXT[id9063] 
+														}
+													}
+												}
+											}
+										}
+									}
+									CLUSTER[id69] occurrences matches {0..1} matches {
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[id71] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9064] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id196] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9065] 
+												}
+											}
+											ELEMENT[id72] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9066] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id197] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9067] 
+												}
+											}
+											ELEMENT[id73] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9068] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id198] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9069] 
+												}
+											}
+											ELEMENT[id74] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9070] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id199] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9071] 
+												}
+											}
+											ELEMENT[id75] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9072] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id200] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9073] 
+												}
+											}
+											ELEMENT[id76] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9074] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id201] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9075] 
+												}
+											}
+											ELEMENT[id77] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9076] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id202] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9077] 
+												}
+											}
+											ELEMENT[id78] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9078] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id203] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9079] 
+												}
+											}
+											ELEMENT[id79] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9080] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id204] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9081] 
+												}
+											}
+											ELEMENT[id80] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9082] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id205] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9083] 
+												}
+											}
+											ELEMENT[id81] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9084] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id206] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9085] 
+												}
+											}
+											ELEMENT[id82] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9086] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id207] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9087] 
+												}
+											}
+											ELEMENT[id83] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9088] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id160] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9089] 
+												}
+											}
+											ELEMENT[id85] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9090] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id161] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9091] 
+												}
+											}
+											ELEMENT[id87] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9092] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id208] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9093] 
+												}
+											}
+											CLUSTER[id88] matches {
+												items cardinality matches {1..*; unordered} matches {
+													ELEMENT[id89] occurrences matches {0..1} matches {
+														value matches {
+															DV_TEXT[id9094] 
+														}
+													}
+													ELEMENT[id90] occurrences matches {0..1} matches {
+														value matches {
+															DV_TEXT[id9095] 
+														}
+													}
+												}
+											}
+										}
+									}
+									CLUSTER[id68] occurrences matches {0..1} matches {
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[id91] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9096] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id162] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9097] 
+												}
+											}
+											ELEMENT[id92] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9098] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id163] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9099] 
+												}
+											}
+											ELEMENT[id93] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9100] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id164] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9101] 
+												}
+											}
+											ELEMENT[id94] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9102] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id165] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9103] 
+												}
+											}
+											ELEMENT[id95] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9104] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id209] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9105] 
+												}
+											}
+											ELEMENT[id96] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9106] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id210] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9107] 
+												}
+											}
+											ELEMENT[id97] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9108] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id211] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9109] 
+												}
+											}
+											ELEMENT[id98] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9110] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id166] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9111] 
+												}
+											}
+											ELEMENT[id99] occurrences matches {0..1} matches {
+												value matches {
+													DV_BOOLEAN[id9112] matches {
+														value matches {true}
+													}
+												}
+											}
+											ELEMENT[id167] occurrences matches {0..1} matches {
+												value matches {
+													DV_TEXT[id9113] 
+												}
+											}
+											CLUSTER[id100] matches {
+												items cardinality matches {1..*; unordered} matches {
+													ELEMENT[id101] occurrences matches {0..1} matches {
+														value matches {
+															DV_TEXT[id9114] 
+														}
+													}
+													ELEMENT[id102] occurrences matches {0..1} matches {
+														value matches {
+															DV_TEXT[id9115] 
+														}
+													}
+												}
+											}
+										}
+									}
+									CLUSTER[id108] occurrences matches {0..2} matches {
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[id109] occurrences matches {0..1} matches {
+												value matches {
+													DV_ORDINAL[id9116] matches {
+														[value, symbol] matches {
+															[{0}, {[at109]}],
+															[{1}, {[at110]}],
+															[{2}, {[at111]}],
+															[{3}, {[at112]}],
+															[{4}, {[at113]}],
+															[{5}, {[at114]}]
+														}
+													}
+												}
+											}
+											ELEMENT[id116] occurrences matches {0..1} matches {
+												value matches {
+													DV_ORDINAL[id9117] matches {
+														[value, symbol] matches {
+															[{0}, {[at116]}],
+															[{1}, {[at117]}],
+															[{2}, {[at118]}],
+															[{3}, {[at119]}],
+															[{4}, {[at120]}],
+															[{5}, {[at121]}]
+														}
+													}
+												}
+											}
+											ELEMENT[id123] occurrences matches {0..1} matches {
+												value matches {
+													DV_ORDINAL[id9118] matches {
+														[value, symbol] matches {
+															[{0}, {[at123]}],
+															[{1}, {[at124]}],
+															[{2}, {[at125]}],
+															[{3}, {[at126]}],
+															[{4}, {[at127]}],
+															[{5}, {[at128]}]
+														}
+													}
+												}
+											}
+											ELEMENT[id130] occurrences matches {0..1} matches {
+												value matches {
+													DV_ORDINAL[id9119] matches {
+														[value, symbol] matches {
+															[{0}, {[at130]}],
+															[{1}, {[at131]}],
+															[{2}, {[at132]}],
+															[{3}, {[at133]}],
+															[{4}, {[at134]}],
+															[{5}, {[at135]}]
+														}
+													}
+												}
+											}
+											ELEMENT[id137] occurrences matches {0..1} matches {
+												value matches {
+													DV_ORDINAL[id9120] matches {
+														[value, symbol] matches {
+															[{0}, {[at137]}],
+															[{1}, {[at138]}],
+															[{2}, {[at139]}],
+															[{3}, {[at140]}],
+															[{4}, {[at141]}],
+															[{5}, {[at142]}]
+														}
+													}
+												}
+											}
+										}
+										name matches {
+											DV_CODED_TEXT[id9121] matches {
+												defining_code matches {[ac9000]}
+											}
+										}
+									}
+									ELEMENT[id144] occurrences matches {0..1} matches {
+										value matches {
+											DV_ORDINAL[id9122] matches {
+												[value, symbol] matches {
+													[{0}, {[at144]}],
+													[{10}, {[at145]}],
+													[{20}, {[at146]}],
+													[{30}, {[at147]}],
+													[{40}, {[at148]}],
+													[{50}, {[at149]}]
+												}
+											}
+										}
+									}
+									ELEMENT[id151] occurrences matches {0..1} matches {
+										value matches {
+											DV_COUNT[id9123] matches {
+												magnitude matches {|0..50|}
+											}
+										}
+									}
+									ELEMENT[id152] occurrences matches {0..1} matches {
+										value matches {
+											DV_COUNT[id9124] matches {
+												magnitude matches {|0..100|}
+											}
+										}
+									}
+								}
+							}
+						}
+						width matches {
+							DV_DURATION[id9125] matches {
+								value matches {P1W}
+							}
+						}
+					}
+					EVENT[id5] occurrences matches {0..1} matches {
+						data matches {
+							use_node ITEM_TREE[id9126] /data[id2]/events[id3]/data[id4]
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id153] matches {
+				items cardinality matches {0..*; unordered} matches {
+					allow_archetype CLUSTER[id154] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+

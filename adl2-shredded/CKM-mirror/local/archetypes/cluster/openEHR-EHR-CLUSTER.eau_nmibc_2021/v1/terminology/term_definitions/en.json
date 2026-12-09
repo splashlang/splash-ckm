@@ -1,0 +1,205 @@
+{
+    "id1": {
+        "text": "EAU NMIBC risk assessment (2021)",
+        "description": "The European Association of Urology (EAU) 2021 risk assessment for non–muscle-invasive bladder cancer (NMIBC) stratify patients based on the prognostic factors tumour characteristics, patient age, and WHO grading systems for urothelial neoplasms.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Risk group",
+        "description": "Risk of recurrence based on the component parameters.",
+        "comment": "Additional clinical risk factors are: age > 70; multiple papillary tumours; and tumour diameter > 3 cm.",
+        "adl14_code": "at0001"
+    },
+    "at2": {
+        "text": "Low Risk",
+        "description": "A primary, single, TaT1 LG/G1 tumour < 3 cm in diameter without CIS in a patient ≤ 70 years OR A primary Ta LG/G1 tumour without CIS with at most ONE of the additional clinical risk factors.",
+        "adl14_code": "at0002"
+    },
+    "at3": {
+        "text": "Intermediate Risk",
+        "description": "Patients without CIS who are not included in either the low-, high-, or very high-risk groups.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "High Risk",
+        "description": "All T1 HG/G3 without CIS, EXCEPT those included in the very high-risk group OR All CIS patients, EXCEPT those included in the very high-risk group OR Ta LG/G2 or T1G1, no CIS with all 3 risk factors OR Ta HG/G3 or T1 LG, no CIS with at least 2 risk factors OR T1G2 no CIS with at least 1 risk factor.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Very High Risk",
+        "description": "Ta HG/G3 and CIS with all 3 risk factors OR T1G2 and CIS with at least 2 risk factors OR T1 HG/G3 and CIS with at least 1 risk factor OR T1 HG/G3 no CIS with all 3 risk factors.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Age",
+        "description": "",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Tumor status",
+        "description": "",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Maximum tumor diameter",
+        "description": "",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Primary",
+        "description": "",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Recurrent",
+        "description": "",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "< 3 cm",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "≥ 3 cm",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "≤ 70 years",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "> 70 years",
+        "description": "",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Stage",
+        "description": "",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Ta",
+        "description": "Non-invasive papillary tumor confined to the urothelium.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "T1",
+        "description": "Tumor invasion into the lamina propria, sparing the muscularis propria.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Concomitant CIS",
+        "description": "",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Yes",
+        "description": "",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "WHO grade 2004/2016",
+        "description": "",
+        "comment": "Only one of the two classification systems (WHO 1973 or WHO 2004/2016) should be used at one time.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "LMP-LG",
+        "description": "Non-invasive papillary tumours with minimal atypia and orderly cells.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "HG",
+        "description": "Tumours with significant architectural and nuclear atypia, frequent mitoses, and loss of normal cell structure.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "WHO grade 1973",
+        "description": "",
+        "comment": "Only one of the two classification systems (WHO 1973 or WHO 2004/2016) should be used at one time.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "G1",
+        "description": "Well-differentiated tumours with minimal atypia and orderly architecture.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "G2",
+        "description": "Moderately differentiated tumours with intermediate atypia and architectural irregularities.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "G3",
+        "description": "Poorly differentiated tumours with marked atypia, disorganized structure, and frequent mitoses.\r\n\r\n",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Number of tumors",
+        "description": "",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Single",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Multiple",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "ac9000": {
+        "text": "Age (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Tumor status (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Number of tumors (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Maximum tumor diameter (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Stage (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "Concomitant CIS (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "WHO grade 2004/2016 (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "ac9007": {
+        "text": "WHO grade 1973 (synthesised)",
+        "description": " (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "Risk group (synthesised)",
+        "description": "Risk of recurrence based on the component parameters. (synthesised)",
+        "adl14_code": "ac9008"
+    }
+}

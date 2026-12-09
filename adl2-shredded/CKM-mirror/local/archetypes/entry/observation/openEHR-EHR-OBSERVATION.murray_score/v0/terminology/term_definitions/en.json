@@ -1,0 +1,175 @@
+{
+    "id1": {
+        "text": "Murray score",
+        "description": "Clinical tool used to estimate the severity of acute lung injury.",
+        "comment": "Also known as the 'Lung injury score'.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Consolidation on CXR",
+        "description": "Radiographic findings on Xray of the lung.",
+        "adl14_code": "at0004"
+    },
+    "at6": {
+        "text": "None",
+        "description": "No alveolar consolidation.",
+        "adl14_code": "at0006"
+    },
+    "at8": {
+        "text": "1 quadrant",
+        "description": "Alveolar consolidation confined to 1 quadrant.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "2 quadrants",
+        "description": "Alveolar consolidation confined to 2 quadrants.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "3 quadrants",
+        "description": "Alveolar consolidation confined to 3 quadrants.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "4 quadrants",
+        "description": "Alveolar consolidation in all 4 quadrants.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "PaO₂/FiO₂ ratio",
+        "description": "Index of oxygenation (PaO2/FIO2).",
+        "adl14_code": "at0012"
+    },
+    "at14": {
+        "text": "≥300",
+        "description": "Ratio is greater than or equal to 300.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "225-299",
+        "description": "Ratio is between 225 and 299.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "175-224",
+        "description": "Ratio is between 175 and 225.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "100-174",
+        "description": "Ratio is between 100 and 174.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "<100",
+        "description": "Ratio is less than 100.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "PEEP",
+        "description": "The Positive End Expiratory Pressure (PEEP), measured in cm H₂O.",
+        "adl14_code": "at0019"
+    },
+    "at21": {
+        "text": "≤5",
+        "description": "PEEP is less than or equal to 5 cmH₂O.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "6–8",
+        "description": "PEEP is between 6 and 8 cmH₂O.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "9–11",
+        "description": "PEEP is between 9 and 11 cmH₂O.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "12–14",
+        "description": "PEEP is between 12 and 14 cmH₂O.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "≥15",
+        "description": "PEEP is greater than or equal to 15 cmH₂O.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Compliance",
+        "description": "Lung compliance, calculated in ml/cm H₂O.",
+        "comment": "Calculated value, from VT / ( PIP – PEEP ).",
+        "adl14_code": "at0026"
+    },
+    "at28": {
+        "text": "≥80",
+        "description": "Compliance is greater than or equal to 80 ml/cmH₂O.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "60–79",
+        "description": "Compliance is between 60 and 79 ml/cmH₂O.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "40–59",
+        "description": "Compliance is between 40 and 59 ml/cmH₂O.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "20–39",
+        "description": "Compliance is between 20 and 39 ml/cmH₂O.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "≤19",
+        "description": "Compliance is less than or equal to 19 ml/cmH₂O.",
+        "adl14_code": "at0032"
+    },
+    "id40": {
+        "text": "Score",
+        "description": "Sum of points assigned for each of the component parameters divided by the number of parameters.",
+        "adl14_code": "at0039"
+    },
+    "id46": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Severity assessment",
+        "description": "The assessment about severity of the lung injury, based on the Murray score.",
+        "adl14_code": "at0046"
+    },
+    "at40": {
+        "text": "0",
+        "description": "No lung injury.",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "1–2.5",
+        "description": "Mild to moderate lung injury.",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": ">2.5",
+        "description": "Severe lung injury (ARDS).",
+        "adl14_code": "at0042"
+    },
+    "at9000": {
+        "text": "Qualified real",
+        "description": "Qualified real",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Severity assessment (synthesised)",
+        "description": "The assessment about severity of the lung injury, based on the Murray score. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

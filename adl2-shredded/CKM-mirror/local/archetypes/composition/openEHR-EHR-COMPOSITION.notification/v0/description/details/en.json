@@ -1,0 +1,10 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "Generic container archetype to carry information about a notification.",
+    "use": "Use as a generic container archetype to carry information about a notification. \r\n\r\nFor example: if a specified laboratory report is received by a clincal system, automated business rules could trigger a notification to be sent to a monitoring clinician for initiation of a task.\r\n\r\nBoth the notifier and the receiver could be either healthcare provider or a clinical system.",
+    "keywords": [
+        "notification",
+        "event",
+        "event notification"
+    ]
+}

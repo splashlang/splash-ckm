@@ -1,0 +1,10 @@
+	SECTION[id1.1] matches {
+		items matches {
+			use_archetype EVALUATION[id0.9033, openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[id0.9034, openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_2.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[id0.9035, openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_3.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[id0.9036, openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_4.v1] occurrences matches {0..1} 
+			use_archetype EVALUATION[id0.9037, openEHR-EHR-EVALUATION.t_heart_failure_clinic-goal_5.v1] occurrences matches {0..1} 
+		}
+	}
+

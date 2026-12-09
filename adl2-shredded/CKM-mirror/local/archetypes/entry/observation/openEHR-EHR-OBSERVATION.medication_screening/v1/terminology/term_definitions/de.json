@@ -1,0 +1,121 @@
+{
+    "id1": {
+        "text": "Fragebogen zum Medikamenten-Screening",
+        "description": "Eine Reihe von Fragen und zugehörigen Antworten, die zum Screening auf die Anwendung von Medikamenten verwendet werden.",
+        "comment": "Die Antworten können selbst berichtet werden.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Zeitangaben",
+        "description": "*Indication of timing related to the use of the medication or grouping of medications. (en)",
+        "comment": "*The 'Timing' data element has deliberately been loosely modelled to support the myriad of ways that it can be used in questionnaires to capture when the medication or grouping of medications were used. The specific and intended semantics can be further clarified in a template. For example: the actual date and/or time; the start and stop time for the use of the medication or grouping of medications; the interval of time during which the medication or grouping of medications were used; the duration of the medication or grouping of medications were used; the age of the individual at the time the medication or grouping of medications were used; or the duration of time since it were used. A partial date is valid, using the DV_DATE_TIME data type, to record only a year. (en)",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Letzte Dosis",
+        "description": "Das Datum und/oder die Uhrzeit der Verabreichung der letzten Dosis des Medikaments oder der Medikamentengruppe.",
+        "comment": "Kann ein Teildatum sein, zum Beispiel nur ein Jahr.",
+        "adl14_code": "at0003"
+    },
+    "id20": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Name des Medikaments",
+        "description": "Name des Medikaments oder Medikamentengruppe.",
+        "comment": "Zum Beispiel: „Alendronsäure“, „Medikamente gegen Osteoporose“ oder „Bisphosphonate“.\r\nDie Kodierung des „Name des Medikaments“ mit einer Terminologie wird nach Möglichkeit bevorzugt.",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "Beliebiges Ereignis",
+        "description": "Standardwert, ein undefinierter/s Zeitpunkt oder Intervallereignis, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Angewendet",
+        "description": "Gibt es eine Vorgeschichte der Verwendung eines bestimmten Medikaments oder einer Medikamentengruppe?",
+        "comment": "In einem Template würde das Datenelement normalerweise in die spezifische gestellte Frage umbenannt. Der vorgeschlagene Wertesatz kann für die lokale Verwendung angepasst werden, indem die Datentypauswahl DV_TEXT oder DV_BOOLEAN verwendet wird, um jedem spezifischen Anwendungsfall zu entsprechen.\r\nEin alternativer Wertesatz mit dem Datentyp DV_TEXT kann beispielsweise sein:\r\nDerzeitige Anwendung [Die Person wendet derzeit das spezifische Medikament entweder regelmäßig oder nach Bedarf an.]\r\nNie angewendet [Die Person hat das spezifische Medikament nie angewendet.]\r\nIn der Vergangenheit angewendet [Die Person hat das spezifische Medikament in der Vergangenheit angewendet, wendet es jedoch derzeit nicht an.]\r\nUnbekannt [Es ist nicht bekannt, ob die Person das spezifische Medikament anwendet oder angewendet hat.]",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Beschreibung über die spezifische Frage zum Medikament, die nicht in anderen Bereichen erfasst wird.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Spezifisches Medikament",
+        "description": "Details zu einem bestimmten Medikament oder einer Medikamentengruppe, die für das Screening relevant sind.",
+        "comment": "Verwenden Sie separate Instanzen dieses CLUSTERs, um zwischen bestimmten Medikamenten oder Medikamentengruppen zu unterscheiden.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Irgendwelche Medikamente angewendet?",
+        "description": "Gibt es eine Vorgeschichte der Anwendung von Medikamenten im Zusammenhang mit dem Screening-Zweck?",
+        "comment": "In einem Template würde das Datenelement normalerweise in die spezifische gestellte Frage umbenannt. Der vorgeschlagene Wertesatz kann für die lokale Verwendung angepasst werden, indem die Datentypauswahl DV_TEXT oder DV_BOOLEAN verwendet wird, um jedem spezifischen Anwendungsfall zu entsprechen.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Ja",
+        "description": "",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Nein",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Unbekannt",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "at36": {
+        "text": "Ja",
+        "description": "",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Nein",
+        "description": "",
+        "adl14_code": "at0037"
+    },
+    "at39": {
+        "text": "Unbekannt",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Zweck des Screenings",
+        "description": "Der Kontext oder Grund für das Screening.",
+        "comment": "Dieses Datenelement soll bei einer späteren Abfrage den Erhebungskontext für die Frage/Antwort-Gruppen bereitstellen. Es wird nicht erwartet, dass dieses Datenelement der Person belichtet wird, sondern nur in Daten gespeichert wird. Zum Beispiel: Screening vor der Aufnahme, der Name des eigentlichen Fragebogens oder Screening auf die frühere Anwendung einer Medikamentenklasse, wie z. B. Bisphosphonate.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Zusätzliche Angaben",
+        "description": "Strukturierte Angaben oder Fragen zum konkreten Medikament oder zur Medikamentengruppe.",
+        "adl14_code": "at0041"
+    },
+    "id43": {
+        "text": "Zusätzliche Angaben",
+        "description": "Strukturierte Angaben oder Fragen zum Medikamenten-Screening.",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "Beschreibung",
+        "description": "Beschreibung über die Geschichte der Anwendung von Medikamenten, die für das Screening relevant sind.",
+        "adl14_code": "at0043"
+    },
+    "ac9000": {
+        "text": "Irgendwelche Medikamente angewendet? (synthesised)",
+        "description": "Gibt es eine Vorgeschichte der Anwendung von Medikamenten im Zusammenhang mit dem Screening-Zweck? (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Angewendet (synthesised)",
+        "description": "Gibt es eine Vorgeschichte der Verwendung eines bestimmten Medikaments oder einer Medikamentengruppe? (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

@@ -1,0 +1,113 @@
+{
+    "id1": {
+        "text": "Gestasjonsalder",
+        "description": "*A statement or declaration by a clinician about the estimated or known duration of an active pregnancy at a specific point-in-time, usually based on EDD estimations and used as the basis for clinical decision-making. (en)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Dato for måling",
+        "description": "Dato eller Dato/Tid for målingen av gestasjonsalder.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Gestasjonsalder",
+        "description": "*Estimated duration of an active pregnancy. (en)",
+        "comment": "*Commonly this is estimated using the same method used to calculate the agreed or active 'Estimated Date of Delivery (EDD)' - frequently using the onset of the last menstrual period (LMP), or calculated from the measurement of fetal parameters during a pregnancy ultrasound. (en)",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "*Fetal age (en)",
+        "description": "*Calculated duration of an active pregnancy based on a known date/time of conception. (en)",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "*Gestational age basis (en)",
+        "description": "*The rationale underpinning the calculation of gestational age. (en)",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Ultralyd - første trimester",
+        "description": "En ultralydundersøkelse gjennomført før uke 14.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Ultralyd - andre trimester",
+        "description": "En ultralydundersøkelse gjennomført mellom uke 14 og 28.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Ultralyd - tredje trimester",
+        "description": "En ultralydundersøkelse gjennomført senere enn uke 28.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "*Onset of Last Menstrual Period (LMP) (en)",
+        "description": "Dato for den første dagen av siste menstruasjon.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Konsepsjonsdato",
+        "description": "Datoen fertiliseringen skjedde er kjent.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Livmorundersøkelse - første trimester",
+        "description": "Størrelsen av livmoren før uke 14.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Livmorundersøkelse - andre trimester",
+        "description": "Høyden på fundus målt mellom uke 14 og 28.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Livmorundersøkelse - tredje trimester",
+        "description": "Høyden på fundus målt etter uke 28.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Dato for første positive graviditetstest",
+        "description": "*Dato den første graviditetstesten var positiv, fortrinnsvis med en *serial?* graviditetstest med en kjent sensitivitet.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "*Expected Date of Delivery (EDD) (en)",
+        "description": "*Calculated back from the agreed or active EDD. (en)",
+        "adl14_code": "at0016"
+    },
+    "id20": {
+        "text": "Kommentar",
+        "description": "*Narrative description about the assertion of gestation, not captured in other fields. (en)",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Trimester",
+        "description": "Varighet av svangerskap, gruppert i intervaller av 12-14 uker.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Første trimester",
+        "description": "Første dag av siste normale menstruasjonsperiode fram til slutten av 12. uke i et svangerskap.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Andre trimester",
+        "description": "Begynnelsen av uke 13 til slutten av uke 28 i et svangerskap.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Tredje trimester",
+        "description": "Begynnelsen av uke 29 fram til fødsel.",
+        "adl14_code": "at0023"
+    },
+    "ac9000": {
+        "text": "Trimester (synthesised)",
+        "description": "Varighet av svangerskap, gruppert i intervaller av 12-14 uker. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "*Gestational age basis (en) (synthesised)",
+        "description": "*The rationale underpinning the calculation of gestational age. (en) (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

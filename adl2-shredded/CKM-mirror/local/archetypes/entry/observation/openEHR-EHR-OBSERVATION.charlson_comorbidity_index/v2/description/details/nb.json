@@ -1,0 +1,16 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere resultatet for hver komponentparameter i Charlson Comorbidity Index (CCI) og dens totale sum, og for å beregne estimert overlevelsesrate etter 10 år.",
+    "use": "Brukes for å registrere resultatet for hver komponentparameter i Charlson Comorbidity Index (CCI) og dens totale sum, og for å beregne estimert overlevelsesrate etter 10 år.\r\n\r\nDatasettet og tilhørende verdier er fra den opprinnelige Charlson-studien i 1987.\r\n\r\nI den originale artikkelen var det listet opp 19 tilstander, hvor flere hadde separate representasjoner av samme tilstand, men med ulik alvorlighetsgrad. I denne arketypen har disse tilstandene blitt gruppert sammen - for eksempel er de to tilstandene \"Mild leversykdom\" og \"Moderat til alvorlig leversykdom\" verdier gruppert under tilstanden \"Leversykdom\". Som et resultat er bare 16 tilstander representert i denne arketypen\r\n\r\nNotat: Per dags dato finnes det ingen validert norsk oversettelse av verktøyet. Denne oversettelsen av arketypen er basert på ordlyden i diverse skjema på norsk og ved bruk av medisinske ordbøker og tilbakemeldinger fra den norske høringen av arketypen.",
+    "keywords": [
+        "CCI",
+        "komorbiditet",
+        "samtidige tilstander",
+        "estimert overlevelse",
+        "dødelighet",
+        "multimorbiditet",
+        "risiko",
+        "prognose",
+        "risikovurdering"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record highly detailed anatomical location.",
+    "use": "Use where highly precise localisation information is required, using co-ordinates. This archetype has been designed to support DICOM based coordinate systems for accurate object localisation.\r\n\r\nDesigned to fit within appropriate ENTRY or CLUSTER archetypes, especially CLUSTER.anatomical_location.",
+    "misuse": "Not designed to be used as a standalone archetype.",
+    "keywords": [
+        "coordinates",
+        "specimen",
+        "DICOM"
+    ]
+}

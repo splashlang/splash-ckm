@@ -1,0 +1,27 @@
+	CLUSTER[id1.1] matches {
+		items matches {
+			ELEMENT[id3.1] 
+			after [id8]
+			allow_archetype CLUSTER[id0.3] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.imaging_exam-umbilical_cord(-[a-zA-Z0-9_]+)*\.v0\..*/}
+			}
+			ELEMENT[id0.2] occurrences matches {0..1} matches {
+				value matches {
+					DV_QUANTITY[id0.9001] matches {
+						property matches {[at0.9000]}
+						[magnitude, units] matches {
+							[{|0.0..100.0|}, {"mm"}],
+							[{|0.0..10.0|}, {"cm"}]
+						}
+					}
+				}
+			}
+		}
+		/items[id2.1]/value matches {
+			DV_CODED_TEXT[id9000.1] matches {
+				defining_code matches {[at0.1]}
+			}
+		}
+	}
+

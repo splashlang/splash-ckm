@@ -1,0 +1,274 @@
+{
+    "id1": {
+        "text": "Informert samtykke",
+        "description": "For å registrere status og detaljer av informert samtykke fra en person (ellers personens verge) for en foreslått prosedyre, klinisk utprøving eller annen helserelatert aktivitet (inkludert behandlinger eller undersøkelser), basert på en tilstrekkelig forståelse av fakta, implikasjoner og mulige fremtidige konsekvenser fra samtykkende part.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Prosedyre/utprøving/aktivitet",
+        "description": "Prosedyre, klinisk utprøving eller helserelatert aktivitet (inkludert riktig side/riktig sted, hvor aktuelt) som samtykkestatus og detaljene registreres for.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Detaljer",
+        "description": "Ytterligere strukturert detaljer om selve prosedyre/utprøving/aktivitet eller ytterligere strukturerte detaljer om samtykket.",
+        "comment": "For eksempel: intensjon/formål, anestesidetaljer, formidling av vesentlige risikoer og foreslåtte fordeler diskutert.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Type samtykke",
+        "description": "Type samtykke som spørres om eller avgis.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Skriftlig",
+        "description": "Type samtykke er skriftlig.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Muntlig",
+        "description": "Type samtykke er muntlig.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Årsak",
+        "description": "Årsak for at prosesstrinnet for prosedyre, klinisk utprøving eller helserelatert aktivitet var utført.",
+        "comment": "For eksempel: årsak for \"informert samtykke avslått\" eller \"informert samtykke tilbaketrukket\".",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Startdato",
+        "description": "Dato, og eventuelt klokkeslett, når gyldigheten for det informerte samtykket blir aktivt.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Sluttdato",
+        "description": "Dato, og eventuelt klokkeslett, da gyldigheten for det informerte samtykket opphørte.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Cave",
+        "description": "Detaljer om eventuelle kvalifikasjoner eller unntak for det informerte samtykket.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Beskrivelse samtykke",
+        "description": "Beskrivelse av det informerte samtykket som kreves eller registreres før utførelse av foreslått prosedyre, klinisk utprøving eller helserelatert aktivitet.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Lenke bevis",
+        "description": "Lenke til bevis på informert samtykke.",
+        "comment": "For eksempel: hyperkobling til bevis som finnes andre steder i pasientjournalen.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Planlagt",
+        "description": "Behov for informert samtykke er identifisert.",
+        "adl14_code": "at0013"
+    },
+    "at13": {
+        "text": "Planlagt",
+        "description": "Behov for informert samtykke er identifisert.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Informert samtykke forespurt",
+        "description": "Det er bedt om informert samtykke fra personen eller personens verge, men svaret er ikke mottatt.",
+        "adl14_code": "at0014"
+    },
+    "at14": {
+        "text": "Informert samtykke forespurt",
+        "description": "Det er bedt om informert samtykke fra personen eller personens verge, men svaret er ikke mottatt.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Informert samtykke avgitt",
+        "description": "Informert samtykke er avgitt av personen eller personens verge.",
+        "adl14_code": "at0015"
+    },
+    "at15": {
+        "text": "Informert samtykke avgitt",
+        "description": "Informert samtykke er avgitt av personen eller personens verge.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Informert samtykke avslått",
+        "description": "Som respons på en forespørsel om informert samtykke har det blitt avslått av personen eller personens verge.",
+        "adl14_code": "at0016"
+    },
+    "at16": {
+        "text": "Informert samtykke avslått",
+        "description": "Som respons på en forespørsel om informert samtykke har det blitt avslått av personen eller personens verge.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Informert samtykke tilbaketrukket",
+        "description": "Etter å ha initialt avgitt informert samtykke, har personen eller personens verge trukket det tilbake.",
+        "adl14_code": "at0017"
+    },
+    "at17": {
+        "text": "Informert samtykke tilbaketrukket",
+        "description": "Etter å ha initialt avgitt informert samtykke, har personen eller personens verge trukket det tilbake.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Kansellert",
+        "description": "Intensjon om å be om informert samtykke er kansellert før samtykke fra person eller personens verge er bedt om.",
+        "adl14_code": "at0018"
+    },
+    "at18": {
+        "text": "Kansellert",
+        "description": "Intensjon om å be om informert samtykke er kansellert før samtykke fra person eller personens verge er bedt om.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Utsatt",
+        "description": "Intensjon om å be om informert samtykke er utsatt.",
+        "adl14_code": "at0019"
+    },
+    "at19": {
+        "text": "Utsatt",
+        "description": "Intensjon om å be om informert samtykke er utsatt.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Informert samtykke ikke oppnådd",
+        "description": "Informert samtykke ikke oppnådd fra hverken personen ellers personens verge.",
+        "adl14_code": "at0021"
+    },
+    "at21": {
+        "text": "Informert samtykke ikke oppnådd",
+        "description": "Informert samtykke ikke oppnådd fra hverken personen ellers personens verge.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Fullført",
+        "description": "Informert samtykke er avgitt av personen eller personens verge, og aktiviteten er nå fullført.",
+        "adl14_code": "at0022"
+    },
+    "at22": {
+        "text": "Fullført",
+        "description": "Informert samtykke er avgitt av personen eller personens verge, og aktiviteten er nå fullført.",
+        "adl14_code": "at0022"
+    },
+    "id26": {
+        "text": "Samtykkeskjema brukt",
+        "description": "Skjemaet eller dokumentet som ble brukt for å innhente samtykke.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Vurderingssdato",
+        "description": "Dato for når samtykkestatus skal vurderes.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Time er planlagt",
+        "description": "En time er planlagt for å be om samtykke.",
+        "adl14_code": "at0027"
+    },
+    "at27": {
+        "text": "Time er planlagt",
+        "description": "En time er planlagt for å be om samtykke.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Anmoder av samtykke",
+        "description": "Detaljer om helsepersonell som ber om eller registrerer samtykket.",
+        "comment": "Sett inn arketypede demografiske detaljer i dette SLOTet dersom det ikke er mulig å bruke andre_deltakelser.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Samtykke avgiver",
+        "description": "Detaljer om personen eller personens verge som blir bedt om eller gir samtykke for prosedyre, klinisk utprøving eller helserelatert aktivitet.",
+        "comment": "Sett inn arketypede demografiske detaljer i dette SLOTet dersom det ikke er mulig å bruke andre_deltakelser.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Beskrivelse prosedyre/utprøving/aktivitet",
+        "description": "Beskrivelse av prosedyre, klinisk utprøving eller helserelatert aktivitet.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "Intensjon",
+        "description": "Beskrivelse av intensjonen med prosedyre, klinisk utprøving eller helserelatert aktivitet.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Navn",
+        "description": "Informasjonen som er gjort tilgjengelig.",
+        "comment": "For eksempel: navnet på informasjonsskrivet.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Pasientinformasjon",
+        "description": "Detaljer om pasientinformasjon gjort tilgjengelig for personen eller personens verge.",
+        "adl14_code": "at0033"
+    },
+    "id36": {
+        "text": "Beskrivelse",
+        "description": "Beskrivelse av pasientinformasjonen som er gjort tilgjengelig.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Kommentar",
+        "description": "Ytterligere detaljer om informert samtykke, ikke fanget opp i andre felt.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Detaljer bevis",
+        "description": "Digital representasjon av beviset på samtykke.",
+        "comment": "For eksempel: en PDF av et samtykkeautorisasjonsskjema eller en lydfil.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Multimediarepresentasjon",
+        "description": "Digital representasjon av beviset på samtykke.",
+        "adl14_code": "at0038"
+    },
+    "at9000": {
+        "text": "* planned (en)",
+        "description": "* planned (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* postponed (en)",
+        "description": "* postponed (en)",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "* cancelled (en)",
+        "description": "* cancelled (en)",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "* scheduled (en)",
+        "description": "* scheduled (en)",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "* active (en)",
+        "description": "* active (en)",
+        "adl14_code": "at9004"
+    },
+    "ac9005": {
+        "text": "Informert samtykke forespurt (synthesised)",
+        "description": "Det er bedt om informert samtykke fra personen eller personens verge, men svaret er ikke mottatt. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "at9006": {
+        "text": "* aborted (en)",
+        "description": "* aborted (en)",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "* complete (en)",
+        "description": "* complete (en)",
+        "adl14_code": "at9007"
+    },
+    "ac9008": {
+        "text": "Type samtykke (synthesised)",
+        "description": "Type samtykke som spørres om eller avgis. (synthesised)",
+        "adl14_code": "ac9008"
+    }
+}

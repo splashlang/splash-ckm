@@ -1,0 +1,149 @@
+{
+    "id1": {
+        "text": "Escala Apgar",
+        "description": "*A tool to assess the clinical status of the newborn infant immediately after birth and their response to resuscitation. (en)",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "1 minuto",
+        "description": "Escore Apgar obtido 1 minuto apóss o nascimento.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "*Heart rate (en)",
+        "description": "Registro da frequência cardíaca do recém-nascido.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Ausente",
+        "description": "Nenhum batimento cardíaco é visto, sentido ou escutado.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "<100 batimentos por minuto",
+        "description": "Frequência cardíaca inferior a 100 batimentos por minuto.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "≥100 batimentos por minuto",
+        "description": "Frequência cardíaca superior a 100 batimentos por minuto.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Esforço respiratório",
+        "description": "Observação do esforço respiratório do recém-nascido.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Ausente",
+        "description": "Nenhum  esforço para respirar.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Fraco ou irregular",
+        "description": "Algum esforço para respirar, movimento do peito.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Normal",
+        "description": "Respirando normalmente ou chorando.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Tônus muscular",
+        "description": "Observação do tônus muscular do recém-nascido.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Atônico ou flácido",
+        "description": "Sem movimento espontâneo.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Tônus reduzido",
+        "description": "Alguma flexão de extremidades.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Tônus normal",
+        "description": "Movimentos normais, vigorosos.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Reflexo de irritabilidade",
+        "description": "Observação da resposta a um estímulo irritativo, por exemplo, sucção da orofaringe e narinas com um cateter de borracha macia.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Nenhuma resposta",
+        "description": "Nenhuma resposta ao estímulo.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Resposta reduzida",
+        "description": "Careta ou choro débil quando estimulado.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Resposta normal",
+        "description": "Careta, espirro, tosse ou tenta se afastar quando estimulado.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Cor da pele",
+        "description": "Observação da cor da pele do recém-nascido.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Completamente azul",
+        "description": "Corpo e extremidades estão azuis",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Corpo cor de rosa; extremiddades azuis",
+        "description": "Corpo está cor de  rosa, extremidades estão azuis.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Completamente cor de rosa",
+        "description": "Corpo e extremidade estão cor de  rosa, ausência de cianose.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Total",
+        "description": "*The total sum of each component parameter for the Apgar score. (en)",
+        "comment": "*If the total is to be calculated, it is necessary for all 5 component values to be recorded. (en)",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "2 minutos",
+        "description": "Escore Apgar 2 minutos após o nascimento.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "3 minutos",
+        "description": "escore Apgar 3 minutos após o nascimento.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "5 minutos",
+        "description": "Escore Apgar 5 minutos após o nascimento.",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "10 minutos",
+        "description": "escore Apgar 10 minutos após o nascimento",
+        "adl14_code": "at0031"
+    },
+    "id38": {
+        "text": "Qualquer evento",
+        "description": "Escore Apgar em qualquer tempo adicional, se requerido.",
+        "adl14_code": "at0037"
+    },
+    "id41": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)",
+        "comment": "*For example: local information requirements; or additional metadata to align with FHIR. (en)",
+        "adl14_code": "at0040"
+    }
+}

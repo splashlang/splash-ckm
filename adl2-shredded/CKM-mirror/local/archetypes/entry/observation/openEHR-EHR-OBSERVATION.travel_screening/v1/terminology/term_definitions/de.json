@@ -1,0 +1,139 @@
+{
+    "id1": {
+        "text": "Fragebogen zum Reise-Screening",
+        "description": "Eine Reihe von Fragen und dazugehörigen Antworten, die zur Überprüfung der Reiseaktivität verwendet werden.",
+        "comment": "Die Antworten können als Selbstauskunft gegeben werden.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Zeitpunkt",
+        "description": "Angabe des mit der Reise verbundenen Zeitpunkts.",
+        "comment": "Das Datenelement „Zeitpunkt“ wurde bewusst offener modelliert, um die unzähligen Möglichkeiten zu unterstützen, wie es in Fragebögen zur Erfassung des Zeitpunkts einer Untersuchung verwendet werden kann. Die spezifische und beabsichtigte Semantik kann in einer Vorlage weiter verdeutlicht werden. Zum Beispiel: das tatsächliche Datum und/oder die tatsächliche Uhrzeit der Reise; die Abfahrts- und Rückkehrzeit der Reise; die Zeitspanne, in der die Person unterwegs war; die Dauer der Reise; das Alter der Person zum Zeitpunkt der Reise; oder die Zeitspanne seit der Reise. Bei Verwendung des Datentyps DV_DATE_TIME ist ein Teildatum gültig, um nur ein Jahr aufzuzeichnen.",
+        "adl14_code": "at0003"
+    },
+    "id20": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen, die erforderlich sind, um das Modell um lokale Inhalte zu erweitern oder es an andere Referenzmodelle oder Formalismen anzupassen.",
+        "comment": "Zum Beispiel: lokale Informationsanforderungen; oder zusätzliche Metadaten zur Anpassung an FHIR.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Reiseaktivität",
+        "description": "Bezeichnung der Reiseart.",
+        "comment": "Zum Beispiel: \"Lokal\", \"National\", \"Übersee\", \"Kreuzfahrtschiff\" oder \"Kriegsgebiet\".\r\nWenn möglich, wird die Kodierung des Elementes \"Bezeichnung der Reiseart\" mit einer Terminologie bevorzugt.",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "Beliebiges Ereignis",
+        "description": "Standard, nicht spezifizierter Zeitpunkt oder Intervallereignis, das explizit in einer Vorlage oder zur Laufzeit definiert werden kann.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Auftreten?",
+        "description": "Gibt es eine Vorgeschichte zur identifizierten \"Reiseaktivität\"?",
+        "comment": "In einer Vorlage würde das Datenelement in der Regel in die spezifische Frage umbenannt, die gestellt wird. Der vorgeschlagene Wertesatz kann für die lokale Verwendung angepasst werden, indem zwischen den Datentypen DV_TEXT oder DV_BOOLEAN gewählt wird, um jedem spezifischen Anwendungsfall gerecht zu werden.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Angaben über die konkrete Reiseaktivität, dei in anderen Bereichen nicht erfasst wird.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Spezifische Reise",
+        "description": "Angaben zu einer bestimmten Reiseaktivität, die für den Untersuchungszweck relevant ist.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Irgendeine Reise?",
+        "description": "Gibt es eine Vorgeschichte der Reiseaktivität im Zusammenhang mit dem Untersuchungszweck?",
+        "comment": "In einer Vorlage würde das Datenelement in der Regel in die spezifische Frage umbenannt, die gestellt wird. Der vorgeschlagene Wertesatz kann für die lokale Verwendung angepasst werden, indem zwischen den Datentypen DV_TEXT oder DV_BOOLEAN gewählt wird, um jedem spezifischen Anwendungsfall gerecht zu werden.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Ja",
+        "description": "",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Nein",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Unbekannt",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "at36": {
+        "text": "Ja",
+        "description": "",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Nein",
+        "description": "",
+        "adl14_code": "at0037"
+    },
+    "at39": {
+        "text": "Unbekannt",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Zweck des Screenings",
+        "description": "Der Kontext oder Grund für das Screening.",
+        "comment": "Dieses Datenelement soll bei einer späteren Abfrage den Erfassungskontext für die Frage-/Antwortgruppen liefern. Es wird nicht erwartet, dass dieses Datenelement der Person offengelegt wird, sondern nur in den Daten gespeichert wird. Zum Beispiel: Screening vor der Aufnahme, der Name des eigentlichen Fragebogens oder Screening für frühere Untersuchungen.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Zusätzliche Angaben",
+        "description": "Strukturierte Angaben oder Fragen zur konkreten Reiseaktivität.",
+        "adl14_code": "at0041"
+    },
+    "id44": {
+        "text": "Beschreibung",
+        "description": "Narrative Beschreibung der Geschichte jeglicher Reiseaktivität, die für den Zweck des Screenings relevant ist.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Zusätzliche Angaben",
+        "description": "Strukturierte Angaben oder Fragen zum Screening für alle Reiseaktivitäten.",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "Nationale Reise",
+        "description": "Die Reisen erfolgten in Orte oder Regionen innerhalb des Landes, in dem der gewöhnliche Wohnsitz liegt.",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "Internationale Reisen",
+        "description": "Die Reisen erfolgten in andere Orte oder Regionen innerhalb von Ländern als das Land des gewöhnlichen Wohnsitzes.",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Unsicher",
+        "description": "",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Unsicher",
+        "description": "",
+        "adl14_code": "at0048"
+    },
+    "ac9000": {
+        "text": "Irgendeine Reise? (synthesised)",
+        "description": "Gibt es eine Vorgeschichte der Reiseaktivität im Zusammenhang mit dem Untersuchungszweck? (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Reiseaktivität (synthesised)",
+        "description": "Bezeichnung der Reiseart. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Auftreten? (synthesised)",
+        "description": "Gibt es eine Vorgeschichte zur identifizierten \"Reiseaktivität\"? (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

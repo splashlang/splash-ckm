@@ -1,0 +1,92 @@
+{
+    "id1": {
+        "text": "Healthcare provider identifier",
+        "description": "Healthcare provider identifier",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Identifier designation",
+        "description": "A number or code assigned to a healthcare provider in order to identify that provider",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Geographic area",
+        "description": "Indicates the geographic area within which the identifier is used",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Issuer",
+        "description": "Identifier issuer",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Identifier Usage",
+        "description": "The purpose or intended use of this unique identifier",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Duplicate resolution",
+        "description": "This group of data allow users to identify where they have determined that two identifiers which appears to be duplicates are not duplicated, or to indicate that where they are discovered to be duplicates -  which number is retired and no longer used, and which is retained",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Other data",
+        "description": "Other data about a specific identifier",
+        "adl14_code": "at0006"
+    },
+    "at10": {
+        "text": "Local",
+        "description": "Indicates that this identifier is used locally",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Area/Regional/District",
+        "description": "Indicates that this identifier is used within a specific area",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "State/Province/Territory",
+        "description": "Indicates that this identifier is used within a political boundary such as a state or territory or province",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "National",
+        "description": "Indicates that this identifier is used nationally",
+        "adl14_code": "at0013"
+    },
+    "id21": {
+        "text": "Not a duplicate of",
+        "description": "The identifier entered into this field is not a duplicate entry of this identifier",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Duplicate of",
+        "description": "The identifier entered into this field is a duplicate entry of this identifier",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Confirmed by organisation",
+        "description": "The organisation that has confirmed the duplicate or not duplicate status of this identifier",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Date confirmed",
+        "description": "The date upon which this identifier was determined as a duplicate or not a duplicate",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Retired identifider",
+        "description": "For a duplicate identifier set this field indicates if this number is the one retired (nor for further use) or not",
+        "adl14_code": "at0024"
+    },
+    "ac0": {
+        "text": "Identifier usage code",
+        "description": "Valid codes for usage of identifiers",
+        "adl14_code": "ac0000"
+    },
+    "ac9000": {
+        "text": "Geographic area (synthesised)",
+        "description": "Indicates the geographic area within which the identifier is used (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

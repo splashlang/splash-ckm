@@ -1,0 +1,19 @@
+{
+    "id1": {
+        "text": "Motivo para o encontro",
+        "description": "O motivo de início de qualquer encontro em saúde ou contato pelo indivíduo que é sujeito do cuidado.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Tipo de contato",
+        "description": "Identificação do tipo, ou categoria administrativa, ou cuidado em saúde procurado ou exigido pelo sujeito do cuidado.",
+        "comment": "Codificação do \"tipo de contato\" com uma terminologia é desejável, quando possível. Exemplos incluem: Exame pré-admissional, visita pré-natal de rotina, saúde da mulher, risco cirúrgico, ou avaliação médica anual.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Problema apresentado",
+        "description": "Identificação do problema clínico ou social que motiva o sujeito do cuidado a procurar cuidado em saúde.",
+        "comment": "\r\nCodificação do \"Problema apresentado\" com uma terminologia é desejável, quando possível. Razões clínicas ou sociais na busca de cuidado em saúde podem incluir problemas de saúde, sintomas ou sinais físicos. Exemplos: problemas de saúde - desejo de parar de fumar, violência doméstica; sintomas - dor abdominal, falta de ar; sinais físicos - um estado de consciência alterado. \"Queixa principal\" pode ser usada como um sinônimo válido para \"Problema apresentado\" nos modelos.",
+        "adl14_code": "at0004"
+    }
+}

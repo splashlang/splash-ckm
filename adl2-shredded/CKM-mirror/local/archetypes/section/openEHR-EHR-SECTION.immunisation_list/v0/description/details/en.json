@@ -1,0 +1,13 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To provide a framework and design guidance for consistent modelling of content within a template for a Vaccination list.",
+    "use": "Use as a framework and suggested design guidance for consistent modelling of content within a template for a Vaccination list.\r\n\r\nThis archetype is intended to be used within the COMPOSITION.vaccination_list or as one component of other COMPOSITION archetypes. For example: complex documents, such as a referral.\r\n\r\nThis list can be comprised of three types of statements, each represented by specific archetypes:\r\n- statements about the positive presence of vaccinations administered are recorded using the ACTION.medication OR\r\n- statements about the positive exclusion of vaccinations administered can be recorded using the specific EVALUATION.exclusion-global; OR\r\n- statements about no information being available - neither a positive presence of an administered vaccination nor a positive exclusion - can be recorded using the EVALUATION.absence archetype.",
+    "misuse": "Not to be used to record the actual administration of a vaccination. Use ACTION.medication for this purpose.",
+    "keywords": [
+        "immunisation",
+        "vaccination",
+        "exclusion",
+        "absence",
+        "list"
+    ]
+}

@@ -1,0 +1,70 @@
+{
+    "id1": {
+        "text": "Größe/Länge",
+        "description": "Größe bzw. Körperlänge wird vom Scheitel bis zur Fußsohle gemessen.",
+        "comment": "Die Größe wird bei der Person in stehender Position und die Körperlänge in liegender Position gemessen.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beliebiges Ereignis",
+        "description": "Standardwert, ein undefinierter/s Zeitpunkt oder Intervallereignis, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Größe/Länge",
+        "description": "Die Länge des Körpers vom Scheitel bis zur Fußsohle.",
+        "adl14_code": "at0004"
+    },
+    "id12": {
+        "text": "Gerät",
+        "description": "Beschreibung des Geräts, das zur Messung der Größe oder Länge verwendet wurde.",
+        "adl14_code": "at0011"
+    },
+    "id15": {
+        "text": "Position",
+        "description": "Position des Individiums bei der Messung.",
+        "adl14_code": "at0014"
+    },
+    "at16": {
+        "text": "Stehend",
+        "description": "Die Größe wird auf beiden Füßen stehend gemessen, wobei das Gewicht gleichmäßig verteilt ist, die Fersen zusammen und sowohl das Gesäß als auch die Fersen in Kontakt mit einem vertikalen Rückenbrett.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Darstellung der Messung, die in anderen Bereichen nicht erfasst wurde.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Einflussfaktoren",
+        "description": "Beschreibung aller Probleme oder Faktoren, die sich auf die Messung auswirken können.",
+        "comment": "Zum Beispiel: Feststellung einer Amputation.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Liegend",
+        "description": "Länge wird in einer voll ausgestreckten, liegenden Position gemessen. Hierbei wird das Becken flach gehalten, die Beine ausgestreckt und die Füße gebeugt.\r\n",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Geburt",
+        "description": "Normalerweise wird die erste Längenmessung kurz nach der Geburt aufgezeichnet. Dieses Ereignis wird nur einmal pro Gesundheitsakte verwendet.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen oder CIMI-Modelle.",
+        "adl14_code": "at0022"
+    },
+    "at9000": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Position (synthesised)",
+        "description": "Position des Individiums bei der Messung. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

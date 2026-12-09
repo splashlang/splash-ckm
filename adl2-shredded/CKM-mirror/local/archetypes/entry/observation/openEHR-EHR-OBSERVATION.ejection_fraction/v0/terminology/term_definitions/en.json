@@ -1,0 +1,56 @@
+{
+    "id1": {
+        "text": "Ejection fraction",
+        "description": "The calculation of the volumetric fraction of fluid volume ejected from a chamber when it contracts.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Chamber",
+        "description": "The organ or part of organ where the volumes were measured.",
+        "comment": "For example: atrium; left ventricle; gall bladder; leg vein",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Specific site",
+        "description": "Specific anatomical location of volume measurements when identification of the 'Chamber' is not sufficient.",
+        "comment": "For example: identification of specific leg veins.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Ejection fraction",
+        "description": "The calculated volumetric fraction based on volume measurements taken from the identified chamber or specific site.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Confounding factors",
+        "description": "Issues or factors that may impact on the calculation of ejection fraction, not captured in other fields.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Modality",
+        "description": "The modality used to measure the ejection fraction volumes.",
+        "comment": "For example: echocardiography; MRI; or nuclear medicine scan. Measurements by different modalities are usually not interchangeable.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Equation",
+        "description": "The equation used to calculate the ejection fraction.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0012"
+    },
+    "at9000": {
+        "text": "Proportion",
+        "description": "Proportion",
+        "adl14_code": "at9000"
+    }
+}

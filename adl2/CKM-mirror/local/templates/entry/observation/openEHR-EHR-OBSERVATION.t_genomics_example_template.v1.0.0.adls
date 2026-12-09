@@ -1,0 +1,197 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=90225e36-20a8-403a-8172-77e53b9990b2; build_uid=f4a7641f-8b09-4a06-b0d8-306eaa56b9af)
+	openEHR-EHR-OBSERVATION.t_genomics_example_template.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.laboratory_test_result.v1.2.8
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"unmanaged">
+	original_author = <
+		["name"] = <"Silje Ljosland Bakke">
+		["date"] = <"2019-04-25">
+		["organisation"] = <"Nasjonal IKT HF">
+		["email"] = <"silje.ljosland.bakke@nasjonalikt.no">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template 71194c4f-28ad-44fd-834a-484a3eed2507 (Genomics example template)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 3.0 License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/3.0/.">
+		["custodian_organisation"] = <"openEHR Foundation">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"org.openehr">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"Example of how the genomics archetypes are intended to be used together and within the OBSERVATION.laboratory_test_result archetype.">
+			use = <"Only for example use.">
+		>
+	>
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			use_archetype CLUSTER[at0097.1, openEHR-EHR-CLUSTER.t_genomics_example-genomic_variant.v1] occurrences matches {0..1} 
+			allow_archetype CLUSTER[at0097] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.laboratory_test_analyte(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.laboratory_test_panel(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-CLUSTER\.laboratory_test_panel(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Genomics example template">
+				description = <"The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.">
+			>
+			["at0097.1"] = <
+				text = <"Genomic variant result">
+				description = <"Genomic variant result">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_genomics_example-genomic_variant.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.genomic_variant_result.v1.1.1
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			use_archetype CLUSTER[at0001.1, openEHR-EHR-CLUSTER.knowledge_base_reference.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0102.1, openEHR-EHR-CLUSTER.knowledge_base_reference.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0045.1, openEHR-EHR-CLUSTER.genomic_conversion_variant.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0045.2, openEHR-EHR-CLUSTER.genomic_copy_number_variant.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0045.3, openEHR-EHR-CLUSTER.genomic_deletion_variant.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0045.4, openEHR-EHR-CLUSTER.genomic_deletion_insertion_variant.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0045.5, openEHR-EHR-CLUSTER.genomic_duplication_variant.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0045.6, openEHR-EHR-CLUSTER.genomic_insertion_variant.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0045.7, openEHR-EHR-CLUSTER.genomic_inversion_variant.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0045.8, openEHR-EHR-CLUSTER.genomic_repeated_sequence_variant.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0045.9, openEHR-EHR-CLUSTER.genomic_substitution_variant.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0045.10, openEHR-EHR-CLUSTER.translocation_variant.v0] occurrences matches {0..1} 
+			allow_archetype CLUSTER[at0001] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.knowledge_base_reference(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+			allow_archetype CLUSTER[at0102] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.knowledge_base_reference(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+		/items[at0008]/items[at0015]/items matches {
+			use_archetype CLUSTER[at0016.1, openEHR-EHR-CLUSTER.knowledge_base_reference.v1] occurrences matches {0..1} 
+			allow_archetype CLUSTER[at0016] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.knowledge_base_reference(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+		/items[at0008]/items[at0052]/items matches {
+			use_archetype CLUSTER[at0053.1, openEHR-EHR-CLUSTER.citation.v0] occurrences matches {0..1} 
+			allow_archetype CLUSTER[at0053] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.citation(-[a-zA-Z0-9_]+)*\.v0\..*/}
+			}
+		}
+		/items[at0024]/items matches {
+			use_archetype CLUSTER[at0025.1, openEHR-EHR-CLUSTER.knowledge_base_reference.v1] occurrences matches {0..1} 
+			allow_archetype CLUSTER[at0025] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.knowledge_base_reference(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+		/items[at0029]/items matches {
+			use_archetype CLUSTER[at0030.1, openEHR-EHR-CLUSTER.knowledge_base_reference.v1] occurrences matches {0..1} 
+			allow_archetype CLUSTER[at0030] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.knowledge_base_reference(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Genomic variant result">
+				description = <"Findings and annotations related to one variant found in a human individual by a sequencing test.">
+			>
+			["at0016.1"] = <
+				text = <"Knowledge base reference">
+				description = <"Knowledge base reference">
+			>
+			["at0053.1"] = <
+				text = <"Citation">
+				description = <"Citation">
+			>
+			["at0025.1"] = <
+				text = <"Knowledge base reference">
+				description = <"Knowledge base reference">
+			>
+			["at0030.1"] = <
+				text = <"Knowledge base reference">
+				description = <"Knowledge base reference">
+			>
+			["at0001.1"] = <
+				text = <"Knowledge base reference">
+				description = <"Knowledge base reference">
+			>
+			["at0102.1"] = <
+				text = <"Knowledge base reference (2)">
+				description = <"Knowledge base reference (2)">
+			>
+			["at0045.1"] = <
+				text = <"Genomic conversion variant">
+				description = <"Genomic conversion variant">
+			>
+			["at0045.2"] = <
+				text = <"Genomic copy number variant">
+				description = <"Genomic copy number variant">
+			>
+			["at0045.3"] = <
+				text = <"Genomic deletion variant">
+				description = <"Genomic deletion variant">
+			>
+			["at0045.4"] = <
+				text = <"Genomic deletion-insertion variant">
+				description = <"Genomic deletion-insertion variant">
+			>
+			["at0045.5"] = <
+				text = <"Genomic duplication variant">
+				description = <"Genomic duplication variant">
+			>
+			["at0045.6"] = <
+				text = <"Genomic insertion variant">
+				description = <"Genomic insertion variant">
+			>
+			["at0045.7"] = <
+				text = <"Genomic inversion variant">
+				description = <"Genomic inversion variant">
+			>
+			["at0045.8"] = <
+				text = <"Genomic repeated sequence variant">
+				description = <"Genomic repeated sequence variant">
+			>
+			["at0045.9"] = <
+				text = <"Genomic substitution variant">
+				description = <"Genomic substitution variant">
+			>
+			["at0045.10"] = <
+				text = <"Genetic translocation variant">
+				description = <"Genetic translocation variant">
+			>
+		>
+	>
+

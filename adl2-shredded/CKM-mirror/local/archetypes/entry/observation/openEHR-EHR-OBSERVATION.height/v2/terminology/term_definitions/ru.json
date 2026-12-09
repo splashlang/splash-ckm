@@ -1,0 +1,69 @@
+{
+    "id1": {
+        "text": "Рост/длина тела",
+        "description": "Рост или длина тела. Измеряется от макушки до пяток, стоя, или в вытянутом положении.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Рост/длина тела",
+        "description": "Рост или длина тела. Измеряется от макушки до пяток, стоя, или в вытянутом положении.",
+        "adl14_code": "at0004"
+    },
+    "id12": {
+        "text": "Устройство",
+        "description": "Описание устройства для измерения роста и длины тела.",
+        "adl14_code": "at0011"
+    },
+    "id15": {
+        "text": "Положение",
+        "description": "Положение человека при измерении",
+        "adl14_code": "at0014"
+    },
+    "at16": {
+        "text": "Стоя",
+        "description": "Рост измеряется стоя на двух ногах с равномерно распределённым весом, пятки вместе, обе ягодицы и пятки в прижаты к вертикальной поверхности.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "*Comment(en)",
+        "description": "*Additional narrative about the measurement, not captured in other fields.(en)",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "*Confounding factors(en)",
+        "description": "*Narrative description of any issues or factors that may impact on the measurement. (en)",
+        "comment": "*For example: noting of amputation.(en)",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Лёжа",
+        "description": "Длина тела измеряется в полностью вытянутом положении лежа, таз находится на плоскости, ноги вытянуты и ноги согнуты .",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "*Birth(en)",
+        "description": "*Usually the first length measurement, recorded soon after birth. This event will only be used once per health record\r\n.(en)",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms.(en)",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)",
+        "adl14_code": "at0022"
+    },
+    "at9000": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Положение (synthesised)",
+        "description": "Положение человека при измерении (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

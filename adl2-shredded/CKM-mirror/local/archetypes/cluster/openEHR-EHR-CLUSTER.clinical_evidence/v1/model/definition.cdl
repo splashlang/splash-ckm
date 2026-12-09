@@ -1,0 +1,57 @@
+	CLUSTER[id1] matches {
+		items cardinality matches {1..*; unordered} matches {
+			ELEMENT[id4] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9000] 
+				}
+			}
+			ELEMENT[id5] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9001] 
+				}
+			}
+			ELEMENT[id6] 
+			allow_archetype CLUSTER[id26] matches {
+				include
+					archetype_id/value matches {/.*/}
+			}
+			ELEMENT[id7] occurrences matches {0..1} matches {
+				value matches {
+					DV_DATE_TIME[id9002] 
+				}
+			}
+			ELEMENT[id27] occurrences matches {0..1} matches {
+				value matches {
+					DV_DATE_TIME[id9003] 
+				}
+			}
+			allow_archetype CLUSTER[id8] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.citation(-[a-zA-Z0-9_]+)*\.v1\..*/}
+			}
+			ELEMENT[id23] matches {
+				value matches {
+					DV_TEXT[id9004] 
+				}
+			}
+			ELEMENT[id2] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9005] 
+				}
+			}
+			allow_archetype CLUSTER[id19] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.media_file\.v1\..*/}
+			}
+			allow_archetype CLUSTER[id25] matches {
+				include
+					archetype_id/value matches {/.*/}
+			}
+			ELEMENT[id24] occurrences matches {0..1} matches {
+				value matches {
+					DV_TEXT[id9006] 
+				}
+			}
+		}
+	}
+

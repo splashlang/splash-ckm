@@ -1,0 +1,52 @@
+{
+    "id1": {
+        "text": "Datos del nacimiento",
+        "description": "Datos demográficos del nacimiento",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Fecha de nacimiento",
+        "description": "La fecha de nacimiento de la persona",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "País de nacimiento",
+        "description": "El país donde la persona nació.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Nacimiento múltiple",
+        "description": "Un indicador de nacimiento múltiple, mostrando el número total de nacimiento resultates de una única gestación",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Orden de Nacimiento",
+        "description": "El orden secuencia de la persona un un nacimiento multiple, no importanto si fue un nacido vivo o muerto",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Indicador de seguimiento de la fecha de nacimiento",
+        "description": "Indicador que informa cuando la fecha de nacimiento corriente necesita ser acompañada para obtener una fecha mas precisa.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Datos específicos de un país",
+        "description": "Datos adicionales del nacimiento que son específicos de cada país.",
+        "adl14_code": "at0006"
+    },
+    "ac0": {
+        "text": "Código de paises",
+        "description": "códigos válidos para paises",
+        "adl14_code": "ac0000"
+    },
+    "ac1": {
+        "text": "Códigos para nacimiento múltiple",
+        "description": "Códigos válidos para nacimiento múltiple",
+        "adl14_code": "ac0001"
+    },
+    "ac2": {
+        "text": "Códigos para orden de nacimiento",
+        "description": "códigos válidos para orden de nacimiento",
+        "adl14_code": "ac0002"
+    }
+}

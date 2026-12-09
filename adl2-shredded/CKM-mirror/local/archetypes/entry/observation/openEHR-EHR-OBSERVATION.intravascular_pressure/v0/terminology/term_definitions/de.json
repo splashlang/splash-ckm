@@ -1,0 +1,113 @@
+{
+    "id1": {
+        "text": "Intravaskulärer Druck",
+        "description": "Der gemessene Druck an einer bestimmten Stelle, in einem Blutgefäß oder einer Herzhöhle, in einer bestimmten Phase des Herzschlags oder als Durchschnitt über den gesamten Herzzyklus.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beliebiges Ereignis",
+        "description": "Standardmäßiger, nicht näher beschriebener Zeitpunkt oder Intervall Ereignis welches in einem Template oder bei der Anwendung genauer definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Durchschnitt über den Herzzyklus",
+        "description": "Der Durchschnitt über einen Herzzyklus.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Druck",
+        "description": "Der gemessene intravaskuläre Druck.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Phase des Herzzyklus",
+        "description": "Die Phase des Herzzyklus zum Zeitpunkt der Messung.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Systolisch",
+        "description": "Während der Kontraktion des Herzens.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Diastolisch",
+        "description": "Während der Entspannung des Herzens.",
+        "adl14_code": "at0009"
+    },
+    "at23": {
+        "text": "Präsystolisch",
+        "description": "Phase des Herzens unmittelbar vor der Kontraktion des Herzens.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Prädiastolisch",
+        "description": "Die Phase des Herzens unmittelbar vor der Füllung der Herzkammer.",
+        "adl14_code": "at0024"
+    },
+    "at27": {
+        "text": "Ganzer Zyklus",
+        "description": "Der gemessene Druck erstreckt sich über den gesamten Herzzyklus.",
+        "adl14_code": "at0027"
+    },
+    "id31": {
+        "text": "Gerät",
+        "description": "Details über das Gerät, dass zur Messung verwendet wird.",
+        "adl14_code": "at0030"
+    },
+    "id34": {
+        "text": "Multimediale Darstellung",
+        "description": "Digitales Bild, Video, Wellenform oder Diagramm zur Darstellung der Ergebnisse.",
+        "adl14_code": "at0033"
+    },
+    "id36": {
+        "text": "Kommentar",
+        "description": "Zusätzlicher Freitext über die intravaskulären Druckmessung, der nicht in anderen Felder erfasst werden konnte.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Strukturierte Stelle der Messung",
+        "description": "Strukturierte Körperstelle an der der Blutdruck gemessen wurde.",
+        "adl14_code": "at0036"
+    },
+    "id40": {
+        "text": "Position",
+        "description": "Die Position der untersuchten Person während der Messung.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Einflussfaktoren",
+        "description": "Kommentar und Aufzeichung anderer Faktoren die ggf. zu dem Ergebnis des intravaskulären Drucks beitragen.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Erweiterungen",
+        "description": "Zusätzliche Information, die für die Erfassung des lokalen Kontexts oder für die Anpassung an andere Referenzmodelle/Formalismen benötigt wird.\r\n",
+        "comment": "Comment: Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen oder CIMI-Modelle.",
+        "adl14_code": "at0041"
+    },
+    "id43": {
+        "text": "Klinische Interpretation",
+        "description": "Einzelnes Wort, Ausdruck oder Kurzbeschreibung der klinischen Bedeutung und Aussagekraft des intravaskulären Drucks.",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "Stelle der Messung",
+        "description": "Einfache Körperstelle an der der Blutdruck gemessen wurde.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Methode",
+        "description": "Beschreibung der Methode zur Messung des intravaskulären Drucks.",
+        "adl14_code": "at0044"
+    },
+    "ac9000": {
+        "text": "Phase des Herzzyklus (synthesised)",
+        "description": "Die Phase des Herzzyklus zum Zeitpunkt der Messung. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* mean (en)",
+        "description": "* mean (en)",
+        "adl14_code": "at9001"
+    }
+}

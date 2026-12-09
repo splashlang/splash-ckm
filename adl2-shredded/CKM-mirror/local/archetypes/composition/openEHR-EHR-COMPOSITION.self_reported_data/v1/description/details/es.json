@@ -1,0 +1,9 @@
+{
+    "language": "[ISO_639-1::es]",
+    "purpose": "Contenedor genérico para información aportada por una persona.",
+    "use": "Utilizar como un contenedor genérico para registrar información aportada por una persona, con el fin de mantener una separación clara entre los datos de salud generados por el paciente y aquellos generados por profesionales sanitarios.\r\n\r\nEl alcance del contenido de este arquetipo puede ser muy amplio e incluir numerosos contextos. El alcance previsto del contenido incluye, entre otros:\r\n- respuestas autogeneradas a cuestionarios, incluidos PREMs o PROMs\r\n- diario de dolor o de estado de ánimo\r\n- diario de consumo de tabaco\r\n- resumen de salud autogenerado para compartir con otras personas\r\n- automonitorización de mediciones y observaciones\r\n\r\nEl uso previsto de este arquetipo incluye, pero no se limita a:\r\n- envío de un cuestionario autodeclarado a un profesional sanitario antes de un contacto planificado\r\n- envío de un formulario de solicitud de contacto\r\n- registro diario de mediciones en una Historia Personal de Salud\r\n- datos introducidos por el paciente en un portal clínico compartido\r\n- registros generados por el paciente con información procedente de dispositivos personales o médicos\r\n\r\nEl componente principal de Secciones/Contenido se ha dejado deliberadamente sin restricciones. Esto permitirá que pueda completarse con cualquier arquetipo de SECTION o ENTRY que sea adecuado para el propósito clínico dentro de una plantilla.",
+    "misuse": "No debe utilizarse para representar registros generados por profesionales sanitarios.",
+    "keywords": [
+        "cuestionario, autodeclaración, formulario, encuesta, PROM, PREM, PRO, diario, registro"
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "id0.1": {
+        "text": "Sentinel node (sn)",
+        "description": "Record as True if presence of metastasis within one or more sentinel node(s).",
+        "comment": "Represented by the suffix 'sn' added to the 'TNM assessment'.",
+        "adl14_code": "at0.1"
+    },
+    "id0.2": {
+        "text": "Micrometastases (mi)",
+        "description": "Record as True if presence of micrometastases in the regional lymph drainage area of the primary tumour.",
+        "comment": "Represented by the suffix 'mi' added to the 'TNM assessment'.",
+        "adl14_code": "at0.2"
+    },
+    "id0.3": {
+        "text": "Regional lymph node ITC",
+        "description": "Presence of isolated tumour cells (ITC) detected by H&E stains or immunohistochemistry in regional lymph nodes.",
+        "comment": "For example 'pN0(i-) No regional lymph node metastasis histologically, negative morphological findings for ITC'; 'pN0(mol+) No regional lymph node metastasis histologically, positive non morphological findings for ITC'; or 'pN0(i+)(sn) No sentinel lymph node metastasis histologically, positive morphological findings for ITC'.",
+        "adl14_code": "at0.3"
+    },
+    "at0.4": {
+        "text": "i-",
+        "description": "Negative morphological findings for ITC.",
+        "adl14_code": "at0.4"
+    },
+    "at0.5": {
+        "text": "i+",
+        "description": "Positive morphological findings for ITC.",
+        "adl14_code": "at0.5"
+    },
+    "at0.6": {
+        "text": "mol-",
+        "description": "Negative non-morphological findings for ITC.",
+        "adl14_code": "at0.6"
+    },
+    "at0.7": {
+        "text": "mol+",
+        "description": "Positive non-morphological findings for ITC.",
+        "adl14_code": "at0.7"
+    },
+    "id0.8": {
+        "text": "Distant metastasis ITC",
+        "description": "Presence of isolated tumour cells (ITC) detected by H&E stains or immunohistochemistry as distant metastases, such as bone marrow.",
+        "comment": "For example: 'pM0(i+)' or 'pM0(mol+)'.",
+        "adl14_code": "at0.8"
+    },
+    "id1.1": {
+        "text": "TNM pathological classification",
+        "description": "A framework for the pathological classification and stage grouping of malignancies using the TNM system.",
+        "comment": "Designated as pTNM.",
+        "adl14_code": "at0000.1"
+    },
+    "id4.1": {
+        "text": "Primary tumour (pT)",
+        "description": "Assessment of the extent of the primary tumour.",
+        "comment": "Coding with a T code appropriate for the tumour type and anatomical site is expected. For example: 'pT1'; or 'pT3'. Represented as 'pT' in the 'TNM assessment'.",
+        "adl14_code": "at0003.1"
+    },
+    "id5.1": {
+        "text": "Regional lymph nodes (pN)",
+        "description": "Assessment of the absence or presence and extent of regional lymph node metastasis.",
+        "comment": "Coding with an N code appropriate for the tumour type and anatomical site is expected. For example: 'pNX'; or 'pN2'. Represented as 'pN' in the 'TNM assessment'.",
+        "adl14_code": "at0004.1"
+    },
+    "id6.1": {
+        "text": "Distant metastasis (pM)",
+        "description": "Assessment of the absence or presence of distant metastasis.",
+        "comment": "Coding with an M code appropriate for the tumour type and anatomical site is expected. For example: 'pM1'. Represented as 'pM' in the 'TNM assessment'.",
+        "adl14_code": "at0005.1"
+    },
+    "id26.1": {
+        "text": "Multiple primary tumours (m)",
+        "description": "Presence of multiple simultaneous primary tumours at a single site.",
+        "comment": "Represented by the suffix, either as '(m)' or the number of primary tumours added to the T code. For example: 'pT2(m)' or 'pT2(4)'. Represented as 'pm' within the 'TNM assessment'.",
+        "adl14_code": "at0025.1"
+    },
+    "id31.1": {
+        "text": "pTNM assessment",
+        "description": "Concatenation of 'pT', 'pN' and 'pM' assessments plus any optional assessments of 'G', 'R', 'L', 'V', prefixes and/or suffixes, as applicable.",
+        "adl14_code": "at0030.1"
+    },
+    "id32.1": {
+        "text": "Stage grouping",
+        "description": "The categorisation of the anatomical stage of the tumour, usually based on pTNM assessment.",
+        "comment": "For example: carcinoma in situ is categorised as stage 0; or tumours with distant metastasis are categorised as stage IV.",
+        "adl14_code": "at0031.1"
+    },
+    "ac0.9000": {
+        "text": "Regional lymph node ITC (synthesised)",
+        "description": "Presence of isolated tumour cells (ITC) detected by H&E stains or immunohistochemistry in regional lymph nodes. (synthesised)",
+        "adl14_code": "ac0.9000"
+    }
+}

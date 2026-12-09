@@ -1,0 +1,290 @@
+{
+    "id1": {
+        "text": "Dwelling",
+        "description": "An overview about the properties of a single structure, or a discrete space within a structure, and associated spaces in which an individual lives.",
+        "comment": "The intended scope of dwelling includes, but is not limited to: a building; part of a building; house; apartment; prison; houseboat; mobile home; or vehicle. It can also include the spaces associated with a structure or property, including the basement or yard.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Overall description",
+        "description": "Narrative description about all aspects of the dwelling.",
+        "comment": "For example: if basic living facilities are located on the same level.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Type",
+        "description": "The type of dwelling in which an individual lives.",
+        "comment": "Coding of the dwelling type with a terminology is preferred, where possible. The value sets for this data element are likely to vary between jurisdictions - it is anticipated that they will usually be set within a use-case specific template. For example: 'separate house'; 'flat, unit or apartment'; 'caravan or tent'; or 'house or flat attached to a shop or office'.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Additional details",
+        "description": "Further structured details about the dwelling.",
+        "comment": "This SLOT may be used to nest additional archetypes describing additional details about the dwelling that may be local to a jurisdiction.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Comment",
+        "description": "Additional narrative about the dwelling, not captured in other fields.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Access/egress",
+        "description": "Description about physical access to, and egress from, the dwellling.",
+        "comment": "Multiple occurrences will allow details for each access to be recorded. For example: driveway; path; fencing and gates; external stairs or lifts; doorsteps; electric door opener; rails; front access; rear access; or ramps for wheelchairs. For example: floor level of the entrance to the dwelling.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Entrance",
+        "description": "Description about an entrance to the dwelling.",
+        "comment": "Multiple occurrences will allow details for each entrance to be recorded. For example: weight and type of door; door handle; lock mechanism; or threshold step.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Parking",
+        "description": "Description about vehicle parking at or near the dwelling.",
+        "comment": "Multiple occurrences will allow details for each parking area to be recorded. The scope for this data element includes cars, motor scooters and other vehicles that require dedicated space or storage outside the home. For example: single/double car park; space to transfer in/out of car; protection from weather; overhead clearance; or garage door details.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Hallway",
+        "description": "Description about the hallway within the dwelling.",
+        "comment": "Multiple occurrences will allow details for each hallway to be recorded. For example: width.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Internal stairs/lifts",
+        "description": "Description about internal steps and lifts within the dwelling.",
+        "comment": "Multiple occurrences will allow details for each set of internal stairs or lifts to be recorded. For example: number of steps; condition; banister; or open/closed risers.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Living room",
+        "description": "Description about a living room within the dwelling.",
+        "comment": "Multiple occurrences will allow details for each living room to be recorded. For example: chair height.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Kitchen",
+        "description": "Description about a kitchen within the dwelling.",
+        "comment": "Multiple occurrences will allow details for each kitchen to be recorded. For example: storage space; bench heights; or appliances.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Bedroom",
+        "description": "Description about a bedroom within the dwelling.",
+        "comment": "Multiple occurrences will allow details for each bedroom to be recorded. For example: bed size and type; bed height; bedside light; or telephone.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Toilet accessibility",
+        "description": "Description about accsessibility to a toilet.",
+        "comment": "Multiple occurrences will allow details for each toilet  to be recorded. The toilet could be located within a separate toilet room, within a bathroom or within another space in the dwelling or property. For example: location; emergency access; height of seat pan and distance from walls; or grab rails.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Bathroom",
+        "description": "Description about a bathroom within the dwelling.",
+        "comment": "Multiple occurrences will allow details for each bathroom to be recorded. For example: location; type of bathing facility - shower/bath/shower over bath; bath height; recess size; screen; taps; or grab rails.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Laundry facilities",
+        "description": "Description about a laundry facility within, or associated with, the dwelling.",
+        "comment": "Multiple occurrences will allow details for each space with laundry facilities to be recorded. The laundry facilities could be located within a separate laundry room or within another space in the dwelling or property. For example: clothes line location and height.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Outdoor space",
+        "description": "Description about an outdoor space associated with the the dwelling.",
+        "comment": "Multiple occurrences will allow details for each outdoor space to be recorded. The intended scope of an outdoor space includes, but is not limited to: a yard; rooftop terrace; balcony; porch; garage; or shed. For example: current condition; size; slope; surface; stairs; or maintenance needs.",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Emergency communication access",
+        "description": "Description about the emergency communication access.",
+        "comment": "Multiple occurrences will allow details for each emergency communication device to be recorded. For example: physical location of fixed phone or base stations; or presence of mobile handsets; personal safety alarms.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Fire protection",
+        "description": "Description about fire protection within the dwelling.",
+        "comment": "Multiple occurrences will allow details for each fire protection system to be recorded. The intended scope for a fire protection system includes, but is not limited to: smoke and carbon monoxide detectors; fire extinguishers; or sprinklers. For example: location; in working order; maintenance needs; central monitoring; or serial connections.",
+        "adl14_code": "at0018"
+    },
+    "id21": {
+        "text": "Doorbell",
+        "description": "Description about a doorbell or alert system within the dwelling.",
+        "comment": "Multiple occurrences will allow details for each doorbell to be recorded. For example: vibrating, flashing or audible; pitch; or volume.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Rubbish collection",
+        "description": "Description about rubbish bins and waste collection at the dwelling.",
+        "comment": "Multiple occurrences will allow details for each type of rubbish collection to be recorded. For example: location of rubbish bins or chute; or type of bins.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Mail",
+        "description": "Description about mail delivery and collection at the dwelling.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Water supply",
+        "description": "Description about how water is delivered into the dwelling.",
+        "comment": "Multiple occurrences will allow details for each water supply to be recorded. For example: piped water (in house); stand pipe; or yard pipe.",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Water storage",
+        "description": "Description about the storage of potable water at the dwelling.",
+        "comment": "Multiple occurrences will allow details for each water storage to be recorded. For example: none; tank; or drum.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Toilet type",
+        "description": "Description about the type of toilet fixture at the dwelling.",
+        "comment": "Multiple occurrences will allow details for each toilet fixture to be recorded. For example: flush toilet; or pit latrine.",
+        "adl14_code": "at0026"
+    },
+    "id29": {
+        "text": "Number of bedrooms",
+        "description": "The number of bedrooms in the dwelling.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Number of bathrooms",
+        "description": "The number of bathrooms in the dwelling.",
+        "adl14_code": "at0029"
+    },
+    "id34": {
+        "text": "Water source",
+        "description": "Description about the source of water used at the dwelling.",
+        "comment": "Multiple occurrences will allow details for each water source to be recorded. This data element may be used to differentiate between public and private sources as well as the type of source. For example: public; lake; private well; borehole; rain; or water vendors.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Sewage disposal",
+        "description": "Description about the disposal of sewage from the dwelling.",
+        "comment": "Multiple occurrences will allow details for each type of sewage disposal to be recorded. For example: septic tank or cesspit; or public sewage system.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Number of toilets",
+        "description": "The number of toilet fixtures in the dwelling.",
+        "comment": "The toilet fixture could be located within a bathroom or similar space, or a separate toilet room. For example: toilet suite; urinal, pit latrine.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Condition",
+        "description": "Narrative description about the overall condition of the dwelling.",
+        "comment": "For example: leaking roof; rising damp; mould in the bathroom; broken floorboards; or holes in the walls.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Heating",
+        "description": "Description about how the dwelling is heated.",
+        "comment": "Multiple occurrences will allow details for each heating source to be recorded. For example: central heating; open fire.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Energy supply",
+        "description": "Description about sources of power to the dwelling.",
+        "comment": "Multiple occurrences will allow details for each energy supply to be recorded. For example: mains electricity; solar power; bottle gas; home generator; or fire wood.",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Security and safety",
+        "description": "Description about security and safety measures within the dwelling.",
+        "comment": "Multiple occurrences will allow details for each security and safety measure to be recorded.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Connectivity",
+        "description": "Description about the internet and other forms of connectivity and communication. For example for home monitoring or other medical devices.",
+        "comment": "Multiple occurrences will allow details for each form of connectivity to be recorded. For example: internet access; cable; or PSTN line; mobile coverage.\r\n",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Number of floors",
+        "description": "The number of floors within the dwelling.",
+        "adl14_code": "at0041"
+    },
+    "id44": {
+        "text": "Appliance",
+        "description": "Description about an appliance at the dwelling.",
+        "comment": "Multiple occurrences will allow details for each appliance to be recorded. For example: refrigerator; hot water boiler; clothes washer/dryer or dishwasher.",
+        "adl14_code": "at0043"
+    },
+    "id47": {
+        "text": "Cooling",
+        "description": "Description about how the dwelling is cooled.",
+        "comment": "Multiple occurrences will allow details for cooling source to be recorded. For example: air conditioning; fan.",
+        "adl14_code": "at0046"
+    },
+    "id49": {
+        "text": "Critical features",
+        "description": "Availability of critical appliances or services at the dwelling, which may support use of clinical decision support.",
+        "comment": "For example: hot water for hygiene; a refrigerator for food hygiene and safe medication storage.",
+        "adl14_code": "at0048"
+    },
+    "id50": {
+        "text": "Feature name",
+        "description": "The name of the feature.",
+        "comment": "Coding with a terminology is desirable, where possible. For example: refrigerator; hot running water; backup generator; food cooking facilities; ",
+        "adl14_code": "at0049"
+    },
+    "id51": {
+        "text": "Presence",
+        "description": "Presence of any relevant feature.",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "Present",
+        "description": "",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "Absent",
+        "description": "",
+        "adl14_code": "at0052"
+    },
+    "at53": {
+        "text": "Unknown",
+        "description": "",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "Number of rooms",
+        "description": "The number of rooms within the dwelling.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Number of people",
+        "description": "The total number of people living in the dwelling.",
+        "comment": "The number of people in the household will be a subset of the people living in a shared dwelling.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "Ventilation",
+        "description": "Description about the ventilation within the dwelling.",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "Persons per bedroom",
+        "description": "Number of household members sharing bedroom.",
+        "comment": "While this data element will usually record the number of people sleeping in the room where the index patient sleeps, this data element has multiple occurrences to allow for more than one bedroom to be recorded, if necessary.",
+        "adl14_code": "at0057"
+    },
+    "id59": {
+        "text": "Cleanliness",
+        "description": "Description about the level of cleanliness of the dwelling.",
+        "comment": "For example: Adequate or Inadequate.\r\n",
+        "adl14_code": "at0058"
+    },
+    "ac9000": {
+        "text": "Presence (synthesised)",
+        "description": "Presence of any relevant feature. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

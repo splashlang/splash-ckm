@@ -1,0 +1,485 @@
+{
+    "id1": {
+        "text": "Gestión de la medicación",
+        "description": "Cualquier actividad relacionada con la planificación, programación, gestión de prescripciones, dispensación, administración, cese y otro uso de un medicamento, vacuna, producto nutricional u otro elemento terapéutico.",
+        "comment": "No se limita a actividades realizadas en base a órdenes de medicación de los clínicos, sino que también podría incluir, por ejemplo, el uso de medicamentos de venta libre.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Prescripción emitida",
+        "description": "Se ha emitido una receta médica para el medicamento.",
+        "adl14_code": "at0002"
+    },
+    "at2": {
+        "text": "Prescripción emitida",
+        "description": "Se ha emitido una receta médica para el medicamento.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Prescripción dispensada",
+        "description": "Se ha dispensado la medicación solicitada, por ejemplo, desde una farmacia al paciente.",
+        "adl14_code": "at0003"
+    },
+    "at3": {
+        "text": "Prescripción dispensada",
+        "description": "Se ha dispensado la medicación solicitada, por ejemplo, desde una farmacia al paciente.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Curso de medicación iniciado",
+        "description": "El paciente ha tomado o se le ha administrado el medicamento por primera vez. Aunque en algunos entornos esta fecha significativa puede ser calculada como la primera de varias administraciones, en otros contextos, como la atención primaria, las fechas específicas de administración no están fácilmente disponibles.",
+        "adl14_code": "at0004"
+    },
+    "at4": {
+        "text": "Curso de medicación iniciado",
+        "description": "El paciente ha tomado o se le ha administrado el medicamento por primera vez. Aunque en algunos entornos esta fecha significativa puede ser calculada como la primera de varias administraciones, en otros contextos, como la atención primaria, las fechas específicas de administración no están fácilmente disponibles.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Medicación reevaluada",
+        "description": "Se ha reevaluado la medicación individual, por ejemplo, si debe seguir tomándose. No se trata de revisar la lista de medicamentos.",
+        "adl14_code": "at0005"
+    },
+    "at5": {
+        "text": "Medicación reevaluada",
+        "description": "Se ha reevaluado la medicación individual, por ejemplo, si debe seguir tomándose. No se trata de revisar la lista de medicamentos.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Dosis administrada",
+        "description": "Se ha realizado una única administración del medicamento.",
+        "adl14_code": "at0006"
+    },
+    "at6": {
+        "text": "Dosis administrada",
+        "description": "Se ha realizado una única administración del medicamento.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Curso de medicación completado",
+        "description": "El curso de medicación se ha completado según lo previsto.",
+        "adl14_code": "at0007"
+    },
+    "at7": {
+        "text": "Curso de medicación completado",
+        "description": "El curso de medicación se ha completado según lo previsto.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Retraso en el suministro de prescripciones",
+        "description": "La receta no se ha dispensado debido a un problema técnico o de suministro farmacéutico.",
+        "adl14_code": "at0008"
+    },
+    "at8": {
+        "text": "Retraso en el suministro de prescripciones",
+        "description": "La receta no se ha dispensado debido a un problema técnico o de suministro farmacéutico.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Administración suspendida",
+        "description": "La administración del medicamento ha sido suspendida hasta nuevo aviso. No deben administrarse más dosis hasta que se haya restablecido la fecha de reinicio o se hayan cumplido las condiciones necesarias. Al establecer la fecha/condiciones de reinicio tras la suspensión, debe realizarse un paso desde 'Administración suspendida' y volver a 'Fecha de inicio de la medicación/condición establecida'.",
+        "adl14_code": "at0009"
+    },
+    "at9": {
+        "text": "Administración suspendida",
+        "description": "La administración del medicamento ha sido suspendida hasta nuevo aviso. No deben administrarse más dosis hasta que se haya restablecido la fecha de reinicio o se hayan cumplido las condiciones necesarias. Al establecer la fecha/condiciones de reinicio tras la suspensión, debe realizarse un paso desde 'Administración suspendida' y volver a 'Fecha de inicio de la medicación/condición establecida'.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Prescripción reexpedida",
+        "description": "Se ha vuelto a emitir una receta para una orden de medicación existente.",
+        "adl14_code": "at0010"
+    },
+    "at10": {
+        "text": "Prescripción reexpedida",
+        "description": "Se ha vuelto a emitir una receta para una orden de medicación existente.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Reautorización de prescripción pendiente",
+        "description": "La emisión de la receta médica está pendiente de reautorización por parte de un clínico.",
+        "adl14_code": "at0011"
+    },
+    "at11": {
+        "text": "Reautorización de prescripción pendiente",
+        "description": "La emisión de la receta médica está pendiente de reautorización por parte de un clínico.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Curso de medicación cancelado",
+        "description": "Se ha cancelado la medicación prevista antes de su administración.",
+        "adl14_code": "at0012"
+    },
+    "at12": {
+        "text": "Curso de medicación cancelado",
+        "description": "Se ha cancelado la medicación prevista antes de su administración.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Curso de medicación pospuesto",
+        "description": "Se ha pospuesto el curso de medicación programado antes de cualquier administración.",
+        "adl14_code": "at0013"
+    },
+    "at13": {
+        "text": "Curso de medicación pospuesto",
+        "description": "Se ha pospuesto el curso de medicación programado antes de cualquier administración.",
+        "adl14_code": "at0013"
+    },
+    "id16": {
+        "text": "Interrupción de la medicación",
+        "description": "Se ha interrumpido la administración del medicamento durante el período del curso previsto.",
+        "adl14_code": "at0015"
+    },
+    "at15": {
+        "text": "Interrupción de la medicación",
+        "description": "Se ha interrumpido la administración del medicamento durante el período del curso previsto.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Fecha de inicio de la medicación/condición establecida",
+        "description": "Se ha establecido el momento para comenzar la medicación, o cualquier otra condición de inicio.",
+        "adl14_code": "at0016"
+    },
+    "at16": {
+        "text": "Fecha de inicio de la medicación/condición establecida",
+        "description": "Se ha establecido el momento para comenzar la medicación, o cualquier otra condición de inicio.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Administración de dosis omitida",
+        "description": "Se ha retenido y no administrado una dosis del medicamento. No se espera que se administre más tarde, aunque la siguiente dosis (si la hubiera) debe administrarse de acuerdo con la orden original.",
+        "adl14_code": "at0018"
+    },
+    "at18": {
+        "text": "Administración de dosis omitida",
+        "description": "Se ha retenido y no administrado una dosis del medicamento. No se espera que se administre más tarde, aunque la siguiente dosis (si la hubiera) debe administrarse de acuerdo con la orden original.",
+        "adl14_code": "at0018"
+    },
+    "id21": {
+        "text": "Medicamento",
+        "description": "Nombre del medicamento, vacuna u otro elemento terapéutico/prescribible foco de la actividad.",
+        "comment": "Por ejemplo: \"Atenolol 100 mg\" o \"Tenormin comprimidos 100 mg\". \r\nSe recomienda encarecidamente que 'Medicamento' se codifique con una terminología capaz de activar el apoyo a la toma de decisiones, siempre que sea posible. El grado de codificación puede variar desde el simple nombre del medicamento hasta detalles estructurados sobre el envase utilizado. La entrada de texto libre sólo debe utilizarse si no se dispone de la terminología adecuada.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Motivo",
+        "description": "Motivo por el que se llevó a cabo la fase de la ruta para el medicamento identificado.",
+        "comment": "Por ejemplo: \"Aplazado - Paciente no disponible en el momento de la administración\", \"Cancelado - Reacción adversa\". Nota: No se trata del motivo de la instrucción de medicación, sino de la razón específica por la que se llevó a cabo un paso asistencial, y a menudo se utilizará para documentar alguna desviación de la orden original.",
+        "adl14_code": "at0021"
+    },
+    "id25": {
+        "text": "Comentarios",
+        "description": "Información adicional sobre la actividad o fase del proceso no recogida en otros campos, incluidos los detalles de cualquier variación entre la acción prevista y la acción realmente realizada.",
+        "comment": "Por ejemplo: \"El paciente estaba en el servicio de radiología\", \"Inyección accidental en un vaso sanguíneo durante la administración de IM\".",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Secuencia numérica",
+        "description": "La secuencia numérica específica de la fase del proceso que se está registrando.",
+        "comment": "Por ejemplo: Número de secuencia de la vacuna.",
+        "adl14_code": "at0025"
+    },
+    "id34": {
+        "text": "Orientación al paciente",
+        "description": "Cualquier orientación, instrucción o consejo que se haya dado al sujeto de asistencia o al cuidador personal en el momento de la fase del proceso.",
+        "comment": "Por ejemplo: \"Evitar el pomelo\", \"Tomar al menos 2 horas antes de acostarse\", \"Tomar con comida\". Puede codificarse con una terminología cuando sea clínicamente apropiado.",
+        "adl14_code": "at0033"
+    },
+    "id40": {
+        "text": "Cambio importante en la orden médica",
+        "description": "Fue necesario introducir un cambio importante en la orden, lo que obligó a interrumpirlo e iniciar una orden de reemplazo.",
+        "adl14_code": "at0039"
+    },
+    "at39": {
+        "text": "Cambio importante en la orden médica",
+        "description": "Fue necesario introducir un cambio importante en la orden, lo que obligó a interrumpirlo e iniciar una orden de reemplazo.",
+        "adl14_code": "at0039"
+    },
+    "id42": {
+        "text": "Cambio menor en la orden",
+        "description": "La orden de medicación se ha modificado de manera que no requiere emitir una nueva instrucción/orden, de acuerdo con las normas clínicas locales.",
+        "adl14_code": "at0041"
+    },
+    "at41": {
+        "text": "Cambio menor en la orden",
+        "description": "La orden de medicación se ha modificado de manera que no requiere emitir una nueva instrucción/orden, de acuerdo con las normas clínicas locales.",
+        "adl14_code": "at0041"
+    },
+    "id44": {
+        "text": "Fecha/hora programada original",
+        "description": "La fecha en la que estaba programada la acción de medicación.",
+        "comment": "Se utiliza para comparar la desviación del tiempo de acción real cuando no se puede calcular fácilmente a partir de la instrucción original.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Administración de dosis aplazada",
+        "description": "Se ha retrasado la administración de una dosis del medicamento, pero se espera que se administre lo antes posible.",
+        "adl14_code": "at0044"
+    },
+    "at44": {
+        "text": "Administración de dosis aplazada",
+        "description": "Se ha retrasado la administración de una dosis del medicamento, pero se espera que se administre lo antes posible.",
+        "adl14_code": "at0044"
+    },
+    "id54": {
+        "text": "Detalles adicionales",
+        "description": "Detalles más estructurados de la acción, posiblemente específicos de una etapa del proceso.",
+        "adl14_code": "at0053"
+    },
+    "id86": {
+        "text": "Ampliación",
+        "description": "Información adicional necesaria para registrar el contenido local o para alinearse con otros modelos/formalismos de referencia.",
+        "comment": "Por ejemplo: requisitos de información local o metadatos adicionales para alinearse con los equivalentes de FHIR o CIMI.",
+        "adl14_code": "at0085"
+    },
+    "id104": {
+        "text": "ID de la orden",
+        "description": "Identificador único de la orden de medicación.",
+        "comment": "Este elemento de datos permite definir múltiples ocurrencias de forma más explícita en tiempo de ejecución, si es necesario.",
+        "adl14_code": "at0103"
+    },
+    "id105": {
+        "text": "Detalles del medicamento",
+        "description": "Detalles estructurados sobre el medicamento, incluida la concentración, la forma y las sustancias que lo componen.",
+        "comment": "Utilice este SLOT donde se requiera una descripción detallada del producto dispensado, autorizado o administrado de forma explícita. Por ejemplo: la forma, concentración, diluyentes o mezcla de ingredientes, entre otros detalles.",
+        "adl14_code": "at0104"
+    },
+    "id107": {
+        "text": "Prescripción reautorizada",
+        "description": "La orden de medicación original ha sido reautorizada para permitir la repetición de la prescripción o dispensación. En algunas jurisdicciones, en estas circunstancias debe emitirse una orden completamente nueva.",
+        "adl14_code": "at0106"
+    },
+    "at106": {
+        "text": "Prescripción reautorizada",
+        "description": "La orden de medicación original ha sido reautorizada para permitir la repetición de la prescripción o dispensación. En algunas jurisdicciones, en estas circunstancias debe emitirse una orden completamente nueva.",
+        "adl14_code": "at0106"
+    },
+    "id110": {
+        "text": "Medicación recomendada",
+        "description": "La medicación ha sido recomendada, pero no se han tomado medidas para iniciar la prescripción.",
+        "adl14_code": "at0109"
+    },
+    "at109": {
+        "text": "Medicación recomendada",
+        "description": "La medicación ha sido recomendada, pero no se han tomado medidas para iniciar la prescripción.",
+        "adl14_code": "at0109"
+    },
+    "id132": {
+        "text": "Cantidad",
+        "description": "Detalles específicos sobre la cantidad de medicamento.",
+        "comment": "CLUSTER.dosage está pensado para llevar detalles de cambios en la orden de medicación o administraciones de dosis, mientras que CLUSTER.medication_supply_amount está pensado para detalles de actividad relacionada con la dispensación.",
+        "adl14_code": "at0131"
+    },
+    "id133": {
+        "text": "Sustitución",
+        "description": "Medidas de sustitución adoptadas por la persona que administra o dispensa el medicamento.",
+        "comment": "En muchas jurisdicciones, se permite la sustitución de un artículo solicitado como forma genérica o con una marca diferente, que se haya determinado como bioequivalente, en el punto de dispensación o suministro. En otros casos, la sustitución se da por supuesta y el médico debe solicitar explícitamente que no se sustituya.",
+        "adl14_code": "at0132"
+    },
+    "id134": {
+        "text": "Motivo de la sustitución",
+        "description": "Motivo o justificación de la medida de sustitución adoptada.",
+        "comment": "Por ejemplo: \"La alternativa genérica contiene una sustancia que el paciente no tolera\". Puede codificarse con una terminología cuando sea clínicamente apropiado.",
+        "adl14_code": "at0133"
+    },
+    "at138": {
+        "text": "Sustitución realizada",
+        "description": "Se sustituyó por un medicamento bioequivalente al solicitado.",
+        "adl14_code": "at0138"
+    },
+    "at139": {
+        "text": "Sustitución no realizada",
+        "description": "Aunque la orden de medicación lo permitía, no se sustituyó por un medicamento bioequivalente.",
+        "adl14_code": "at0139"
+    },
+    "id141": {
+        "text": "Detalles de la administración",
+        "description": "Datos sobre la localización corporal y la administración de la medicación.",
+        "adl14_code": "at0140"
+    },
+    "id142": {
+        "text": "Zona corporal",
+        "description": "Descripción estructurada del lugar de administración del producto solicitado.",
+        "comment": "Por ejemplo: \"brazo izquierdo\", \"catéter intravenoso mano derecha\". \r\nSiempre que sea posible, es preferible codificar el lugar del cuerpo con una terminología.",
+        "adl14_code": "at0141"
+    },
+    "id143": {
+        "text": "Zona corporal estructurada",
+        "description": "Descripción estructurada del lugar de administración del medicamento, vacuna o bien terapéutico.",
+        "comment": "Por ejemplo: \"En la superficie cutánea medial del antebrazo izquierdo, de 10 cm a 20 cm distalmente desde la punta del codo\".",
+        "adl14_code": "at0142"
+    },
+    "id144": {
+        "text": "Método de administración",
+        "description": "La técnica o el dispositivo mediante el cual se administró o se administrará el artículo solicitado.",
+        "comment": "Por ejemplo: 'mediante inyección de vía Z'; 'a través de nebulizador'. Es preferible codificar el método con una terminología, siempre que sea posible.",
+        "adl14_code": "at0143"
+    },
+    "id145": {
+        "text": "Dispositivo de administración",
+        "description": "Detalles del dispositivo médico utilizado para ayudar a la administración de la medicación.",
+        "adl14_code": "at0144"
+    },
+    "id146": {
+        "text": "Prescripción pendiente de autorización",
+        "description": "Se ha preparado una receta provisional y está pendiente de confirmación por parte de un clínico autorizado. Puede ser utilizada cuando se realicen reautorizaciones de forma conjunta. Este careflow_step puede tener un estado de \"planificado\" o \"activo\", reflejando la necesidad de manejar tanto órdenes nuevas como órdenes reautorizadas.",
+        "adl14_code": "at0145"
+    },
+    "at145": {
+        "text": "Prescripción pendiente de autorización",
+        "description": "Se ha preparado una receta provisional y está pendiente de confirmación por parte de un clínico autorizado. Puede ser utilizada cuando se realicen reautorizaciones de forma conjunta. Este careflow_step puede tener un estado de \"planificado\" o \"activo\", reflejando la necesidad de manejar tanto órdenes nuevas como órdenes reautorizadas.",
+        "adl14_code": "at0145"
+    },
+    "id148": {
+        "text": "Vía de administración",
+        "description": "La vía por la que se ha administrado o se va a administrar el producto solicitado al cuerpo del sujeto.",
+        "comment": "Por ejemplo: \"oral\", \"intravenosa\" o \"tópica\". Es preferible codificar la vía con una terminología, siempre que sea posible. Pueden especificarse múltiples vías potenciales.",
+        "adl14_code": "at0147"
+    },
+    "id149": {
+        "text": "Medicación preparada",
+        "description": "*The medication has been physically prepared. (en)",
+        "comment": "*For example: preparation of an intravenous mixture. (en)",
+        "adl14_code": "at0148"
+    },
+    "at148": {
+        "text": "Medicación preparada",
+        "description": "*The medication has been physically prepared. (en)",
+        "comment": "*For example: preparation of an intravenous mixture. (en)",
+        "adl14_code": "at0148"
+    },
+    "id150": {
+        "text": "¿Doble comprobación?",
+        "description": "La fase del proceso ha sido comprobada por otra persona.",
+        "comment": "Los datos de la persona que realiza el doble control pueden figurar en el elemento \"Participación\" del Modelo de Referencia.",
+        "adl14_code": "at0149"
+    },
+    "id151": {
+        "text": "Prescripción anulada",
+        "description": "La receta fue anulada antes de ser emitida.",
+        "adl14_code": "at0150"
+    },
+    "at150": {
+        "text": "Prescripción anulada",
+        "description": "La receta fue anulada antes de ser emitida.",
+        "adl14_code": "at0150"
+    },
+    "id152": {
+        "text": "Prescripción no válida o caducada",
+        "description": "La receta ha sido invalidada o ha caducado sin ser cumplida.",
+        "adl14_code": "at0151"
+    },
+    "at151": {
+        "text": "Prescripción no válida o caducada",
+        "description": "La receta ha sido invalidada o ha caducado sin ser cumplida.",
+        "adl14_code": "at0151"
+    },
+    "id153": {
+        "text": "Prescripción cumplida",
+        "description": "La prescripción ha sido cumplida con éxito.",
+        "adl14_code": "at0152"
+    },
+    "at152": {
+        "text": "Prescripción cumplida",
+        "description": "La prescripción ha sido cumplida con éxito.",
+        "adl14_code": "at0152"
+    },
+    "id154": {
+        "text": "Medicación autorizada",
+        "description": "Se ha autorizado formalmente el uso del medicamento.",
+        "adl14_code": "at0153"
+    },
+    "at153": {
+        "text": "Medicación autorizada",
+        "description": "Se ha autorizado formalmente el uso del medicamento.",
+        "adl14_code": "at0153"
+    },
+    "id155": {
+        "text": "Fecha/hora de reinicio",
+        "description": "La fecha/hora en la que el curso de medicación está programado para reiniciarse, según la fase del proceso \"Administración suspendida\".",
+        "comment": "Por ejemplo: 29/10/2017",
+        "adl14_code": "at0154"
+    },
+    "id156": {
+        "text": "Criterio de reinicio",
+        "description": "El criterio que desencadena el reinicio del curso de medicación, según la fase del proceso \"Administración suspendida\".",
+        "comment": "Por ejemplo: \"El día 2 después de la operación\".",
+        "adl14_code": "at0155"
+    },
+    "id157": {
+        "text": "Indicación clínica",
+        "description": "Motivo clínico de la actividad medicamentosa.",
+        "comment": "Por ejemplo: \"Angina\" o \"Dolor\". Siempre que sea posible, se prefiere codificar la indicación con una terminología. Este dato permite múltiples ocurrencias. Si sólo se utiliza una ACTION para registrar una indicación de medicación, este elemento de datos puede utilizarse sin consideración adicional. Sin embargo, si se registra una indicación clínica tanto para la INSTRUCTION de orden de medicación como para esta ACTION de gestión de la medicación, tenga en cuenta que estas indicaciones podrían no ser coherentes.",
+        "adl14_code": "at0156"
+    },
+    "id158": {
+        "text": "*Medication double checked (en)",
+        "description": "*The prepared medication has been double checked. (en)",
+        "adl14_code": "at0157"
+    },
+    "at157": {
+        "text": "*Medication double checked (en)",
+        "description": "*The prepared medication has been double checked. (en)",
+        "adl14_code": "at0157"
+    },
+    "id159": {
+        "text": "*Dose administration aborted (en)",
+        "description": "*An administration of a dose of the medication was started but was subsequently aborted. (en)",
+        "adl14_code": "at0158"
+    },
+    "at158": {
+        "text": "*Dose administration aborted (en)",
+        "description": "*An administration of a dose of the medication was started but was subsequently aborted. (en)",
+        "adl14_code": "at0158"
+    },
+    "at9000": {
+        "text": "planificado",
+        "description": "planificado",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "activo",
+        "description": "activo",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Prescripción pendiente de autorización (synthesised)",
+        "description": "Se ha preparado una receta provisional y está pendiente de confirmación por parte de un clínico autorizado. Puede ser utilizada cuando se realicen reautorizaciones de forma conjunta. Este careflow_step puede tener un estado de \"planificado\" o \"activo\", reflejando la necesidad de manejar tanto órdenes nuevas como órdenes reautorizadas. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "at9003": {
+        "text": "postpuesto",
+        "description": "postpuesto",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "cancelado",
+        "description": "cancelado",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "coordinado",
+        "description": "coordinado",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "suspendido",
+        "description": "suspendido",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "abortado",
+        "description": "abortado",
+        "adl14_code": "at9007"
+    },
+    "at9008": {
+        "text": "completo",
+        "description": "completo",
+        "adl14_code": "at9008"
+    },
+    "ac9009": {
+        "text": "Sustitución (synthesised)",
+        "description": "Medidas de sustitución adoptadas por la persona que administra o dispensa el medicamento. (synthesised)",
+        "adl14_code": "ac9009"
+    }
+}

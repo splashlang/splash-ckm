@@ -1,0 +1,106 @@
+{
+    "id1": {
+        "text": "*Oedema (en)",
+        "description": "Funn ved fysisk undersøkelse av et organsystem eller anatomisk struktur.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Klinisk beskrivelse",
+        "description": "*Narrative description of the oedema findings observed during the physical examination. (en)",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Spesifikke funn",
+        "description": "Ytterligere strukturerte detaljer om undersøkelsesfunnene.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Multimediarepresentasjon",
+        "description": "Digitale bilder, video eller diagram som representerer undersøkelsesfunnene.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Fortolkning",
+        "description": "Enkelt ord, setning, frase eller kort beskrivelse som representerer den kliniske betydning og viktigheten av funnene ved den kliniske undersøkelsen.",
+        "comment": "Koding med terminologi foretrekkes når mulig. For eksempel \"normal undersøkelse\" eller \"tympanisk membran perforasjon\".",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om funn ved undersøkelsen, som ikke dekkes av andre elementer.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Undersøkelse ikke utført",
+        "description": "Detaljer for å eksplisitt registrere at denne undersøkelsen ikke ble utført.",
+        "adl14_code": "at0008"
+    },
+    "id12": {
+        "text": "Strukturert anatomisk lokalisasjon",
+        "description": "Angivelse av en strukturert anatomisk lokalisering av det undersøkte organsystemet eller anatomiske strukturen.",
+        "comment": "Hvis anatomisk lokalisasjon er entydig identifisert i elementet \"Undersøkt organsystem eller struktur\" er dette SLOTet ikke nødvendig å benytte.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Anatomisk lokalisasjon",
+        "description": "Identifisering av et enkelt fysisk sted enten på eller i menneskekroppen.",
+        "comment": "*If the body site has been fully identified in the parent archetype in which this archetype is nested, this data element becomes redundant. (en)",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "*Severity (en)",
+        "description": "*Estimation of the severity of oedema. (en)",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "*None (en)",
+        "description": "*No oedema is present. (en)",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "*Mild (+) (en)",
+        "description": "*The oedema is mild. (en)",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "*Moderate (++) (en)",
+        "description": "*The oedema is moderate. (en)",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "*Severe (+++) (en)",
+        "description": "*The oedema is severe. (en)",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "*Character (en)",
+        "description": "*",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "*Pitting (en)",
+        "description": "*Pitting of the skin on finger pressure. (en)",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "*Non-pitting (en)",
+        "description": "*No pitting of the skin on finger pressure. (en)",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "*Extent (en)",
+        "description": "*Description of the extent of the oedema. (en)",
+        "comment": "*For example: to mid calf; or to L2 level. (en)",
+        "adl14_code": "at0021"
+    },
+    "ac9000": {
+        "text": "*Severity (en) (synthesised)",
+        "description": "*Estimation of the severity of oedema. (en) (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "*Character (en) (synthesised)",
+        "description": "* (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

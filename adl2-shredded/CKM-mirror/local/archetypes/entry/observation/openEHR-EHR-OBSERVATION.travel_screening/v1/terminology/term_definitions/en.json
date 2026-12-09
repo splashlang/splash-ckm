@@ -1,0 +1,139 @@
+{
+    "id1": {
+        "text": "Travel screening questionnaire",
+        "description": "Series of questions and associated answers used to screen for movement to or from one or more geographic locations outside of the individual’s usual place of residence.",
+        "comment": "The answers may be self-reported.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Timing",
+        "description": "Timing information related to the identified 'Travel activity'.",
+        "comment": "The 'Timing' data element has deliberately been loosely modelled to support the myriad of ways that it can be used in questionnaires to capture when an investigation was carried out. The specific and intended semantics can be further clarified in a template. For example: the actual date and/or time of travel; the departure and return time for the trip; the interval of time during which the individual was travelling; the duration of the trip; the age of the individual at the time of the trip; or the duration of time since the trip occurred. A partial date is valid, using the DV_DATE_TIME data type, to record only a year.",
+        "adl14_code": "at0003"
+    },
+    "id20": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Travel activity",
+        "description": "Name of the type of travel.",
+        "comment": "For example: 'Local', 'National', 'International', 'Cruise ship'; or 'War zone'.\r\nCoding of the 'Travel activity' with a terminology is preferred, where possible.",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Occurred?",
+        "description": "Is there a history of the identified 'Travel activity'?",
+        "comment": "In a template, the data element would usually be renamed to the specific question asked. The proposed value set can be adapted for local use by choosing between the DV_TEXT or the DV_BOOLEAN datatypes to match each specific use case.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Comment",
+        "description": "Additional narrative about the travel activity not captured in other fields.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Specific travel",
+        "description": "Details about a specified travel activity relevant for the screening purpose.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Any travel?",
+        "description": "Is there a history of any travel activity related to the screening purpose?",
+        "comment": "In a template, the data element would usually be renamed to the specific question asked. The proposed value set can be adapted for local use by choosing between the DV_TEXT or the DV_BOOLEAN datatypes to match each specific use case.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Yes",
+        "description": "",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Unknown",
+        "description": "",
+        "adl14_code": "at0030"
+    },
+    "at36": {
+        "text": "Yes",
+        "description": "",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0037"
+    },
+    "at39": {
+        "text": "Unknown",
+        "description": "",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Screening purpose",
+        "description": "The context or reason for screening.",
+        "comment": "This data element is intended to provide collection context for the question/answer groups when queried at a later date. It is not expected that this data element will be exposed to the individual, but only stored in data. For example: pre-admission screening, the name of the actual questionnaire or screening for potential exposures.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Additional details",
+        "description": "Structured details or questions about the specific travel activity.",
+        "adl14_code": "at0041"
+    },
+    "id44": {
+        "text": "Description",
+        "description": "Narrative description about the history of any travel activity relevant for the screening purpose.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Additional details",
+        "description": "Structured details or questions about screening for all travel activities.",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "National travel",
+        "description": "Travel occurred to places or regions within the usual country of residence.",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "International travel",
+        "description": "Travel occurred to places or regions within countries other than the usual country of residence.",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Unsure",
+        "description": "",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Unsure",
+        "description": "",
+        "adl14_code": "at0048"
+    },
+    "ac9000": {
+        "text": "Any travel? (synthesised)",
+        "description": "Is there a history of any travel activity related to the screening purpose? (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Travel activity (synthesised)",
+        "description": "Name of the type of travel. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Occurred? (synthesised)",
+        "description": "Is there a history of the identified 'Travel activity'? (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

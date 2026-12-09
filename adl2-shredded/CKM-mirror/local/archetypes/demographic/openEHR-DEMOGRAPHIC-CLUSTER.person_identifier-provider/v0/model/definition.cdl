@@ -1,0 +1,43 @@
+	CLUSTER[id1.1] matches {
+		items matches {
+			after [id7]
+			ELEMENT[id0.2] occurrences matches {1..*} matches {
+				value matches {
+					DV_TEXT[id0.9000] 
+					DV_CODED_TEXT[id0.9001] matches {
+						defining_code matches {[ac0.1]}
+					}
+				}
+			}
+			CLUSTER[id0.3] matches {
+				items cardinality matches {3..*; ordered} matches {
+					ELEMENT[id0.30] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id0.9002] 
+						}
+					}
+					ELEMENT[id0.31] occurrences matches {0..1} matches {
+						value matches {
+							DV_TEXT[id0.9003] 
+						}
+					}
+					ELEMENT[id0.32] occurrences matches {1..*} matches {
+						value matches {
+							DV_TEXT[id0.9004] 
+						}
+					}
+					ELEMENT[id0.33] occurrences matches {1..*} matches {
+						value matches {
+							DV_DATE[id0.9005] 
+						}
+					}
+					ELEMENT[id0.34] occurrences matches {1..*} matches {
+						value matches {
+							DV_TEXT[id0.9006] 
+						}
+					}
+				}
+			}
+		}
+	}
+

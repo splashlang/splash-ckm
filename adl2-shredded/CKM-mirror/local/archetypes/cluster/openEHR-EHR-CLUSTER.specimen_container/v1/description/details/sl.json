@@ -1,0 +1,21 @@
+{
+    "language": "[ISO_639-1::sl]",
+    "purpose": "*To record details of a container used to hold, transport and/or archive a specimen for laboratory examination. (en)",
+    "use": "*Use to record details of a container used to hold transport and/or archive a specimen for laboratory examination.\r\n\r\nThis archetype has been designed to be used within OBSERVATION.laboratory test_result, CLUSTER.specimen, CLUSTER.biobank_storage, CLUSTER.biospecimen_summary and other clinically appropriate archetypes. Commonly the CLUSTER.specimen and the CLUSTER.specimen_container will be used as a pair, with order of nesting varying as appropriate for the use case.\r\nFor example: \r\n-\tThe ‘Specimen container’ can be nested within 'Specimen'; for example, when a venous blood specimen is divided between two vials, or a whole large intestine is divided into three buckets. \r\n-\tThe 'Specimen' can be nested within 'Specimen container'; for example, when a bucket of formalin contains a section of large intestine and a rectum, or a jar contains five individually marked moles. (en)",
+    "keywords": [
+        "*specimen (en)",
+        "*lab (en)",
+        "*laboratory (en)",
+        "*pathology (en)",
+        "*transport medium (en)",
+        "*swab (en)",
+        "*vial (en)",
+        "*vacuum tube (en)",
+        "*slide (en)",
+        "*additive (en)",
+        "*sample (en)"
+    ],
+    "other_details": {
+        "notes": "Generated automatically by Adl Designer"
+    }
+}

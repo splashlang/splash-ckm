@@ -1,0 +1,12 @@
+{
+    "language": "[ISO_639-1::nl]",
+    "purpose": "Om een omschrijving van de typische fysieke activiteit van een individu vast te leggen.",
+    "use": "Gebruik om een overzicht vast te leggen van typische of gebruikelijke fysieke activiteit bij kinderen of volwassenen.\r\n\r\nMerk op: er is enige overlap tussen het 'Physical activity level (PAL) status' data element in dit archetype en het 'Physical activity category' data element in het OBSERVATION.physical_activity archetype.\r\nBeiden gebruiken dezelfde waardenset. Gebruik dit archetype voor het vastleggen van de typische activiteit als een opbouwende uitspraak. Als de intentie is om activiteit vast te leggen op een moment of periode, gebruik dan een data point in OBSERVATION.physical_activity.",
+    "misuse": "Niet te gebruiken om fysieke activiteit op een bepaald moment of tijdens een bepaalde periode vast te leggen - gebruik hiervoor OBSERVATION.physical_activity.",
+    "keywords": [
+        "Activiteit",
+        "Lichaamsbeweging",
+        "Fysiek",
+        "Fitness"
+    ]
+}

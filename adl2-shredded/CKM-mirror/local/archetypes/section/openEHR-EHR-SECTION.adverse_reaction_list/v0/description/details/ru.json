@@ -1,0 +1,14 @@
+{
+    "language": "[ISO_639-1::ru]",
+    "purpose": "*To provide a framework and design guidance for consistent modelling of content within a template for an Adverse reaction list. (en)",
+    "use": "*Use as a framework and suggested design guidance for consistent modelling of content within a template for an Adverse reaction list.\r\n\r\nThis archetype is intended to be used within the COMPOSITION.adverse_reaction_list or as one component of other COMPOSITION archetypes. For example: complex documents, such as a discharge summary or referral.\r\n\r\nThis list can be comprised of three types of statements, each represented by specific archetypes:\r\n- statements about the positive presence of adverse reactions can be recorded using multiple instances of the EVALUATION.adverse_reaction_risk, one instance of the archetype per substance; OR\r\n- statements about the positive exclusion of adverse reactions can be recorded using the specific EVALUATION.exclusion-global  - for example: 'No known adverse reactions'; OR\r\n- statements about no information being available - neither a positive presence of adverse reactions nor a positive exclusion - can be recorded using the EVALUATION.absence archetype. (en)",
+    "keywords": [
+        "список",
+        "реакция",
+        "побочная",
+        "известная",
+        "исключение",
+        "осложнение",
+        "неблагоприятная"
+    ]
+}

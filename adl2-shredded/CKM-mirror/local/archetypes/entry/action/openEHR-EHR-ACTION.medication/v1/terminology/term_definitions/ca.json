@@ -1,0 +1,485 @@
+{
+    "id1": {
+        "text": "Gestió de la medicació",
+        "description": "Qualsevol activitat relacionada amb la planificació, programació, gestió de prescripció, dispensació, administració, cessació i l’ús alternatiu d’una medicació, vacuna, producte nutricional o altre element terapèutic.",
+        "comment": "Això no es limita a activitats dutes a terme basades en prescripcions de medicacions per part de metges, sinó que també pot incloure, per exemple, prendre medicació sense recepta.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Prescripció emesa",
+        "description": "S’ha emès una prescripció per a la medicació.",
+        "adl14_code": "at0002"
+    },
+    "at2": {
+        "text": "Prescripció emesa",
+        "description": "S’ha emès una prescripció per a la medicació.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Prescripció dispensada",
+        "description": "S’ha dispensat la medicació prescrita; per exemple, des d’una farmàcia al pacient.",
+        "adl14_code": "at0003"
+    },
+    "at3": {
+        "text": "Prescripció dispensada",
+        "description": "S’ha dispensat la medicació prescrita; per exemple, des d’una farmàcia al pacient.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Curs de la medicació iniciat",
+        "description": "El pacient ha pres o se li ha administrat la medicació per primera vegada. Encara que en alguns entorns es pugui computar aquesta data significativa com la primera de diverses administracions, en altres entorns, com atenció primària, les dates d’administració específiques no són fàcilment accessibles.",
+        "adl14_code": "at0004"
+    },
+    "at4": {
+        "text": "Curs de la medicació iniciat",
+        "description": "El pacient ha pres o se li ha administrat la medicació per primera vegada. Encara que en alguns entorns es pugui computar aquesta data significativa com la primera de diverses administracions, en altres entorns, com atenció primària, les dates d’administració específiques no són fàcilment accessibles.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Medicació reavaluada",
+        "description": "S’ha reavaluat la medicació concreta; per exemple, si s’ha de continuar prenent. Això no pretén recollir una revisió de la llista de medicació.",
+        "adl14_code": "at0005"
+    },
+    "at5": {
+        "text": "Medicació reavaluada",
+        "description": "S’ha reavaluat la medicació concreta; per exemple, si s’ha de continuar prenent. Això no pretén recollir una revisió de la llista de medicació.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Dosi administrada",
+        "description": "S’ha realitzat una única administració de la medicació.",
+        "adl14_code": "at0006"
+    },
+    "at6": {
+        "text": "Dosi administrada",
+        "description": "S’ha realitzat una única administració de la medicació.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Curs de la medicació completat",
+        "description": "El curs de medicació s'ha completat segons allò previst.",
+        "adl14_code": "at0007"
+    },
+    "at7": {
+        "text": "Curs de la medicació completat",
+        "description": "El curs de medicació s'ha completat segons allò previst.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Abastiment retardat de la prescripció",
+        "description": "No s’ha dispensat la prescripció a causa d'un problema d’abastiment tècnic o farmacèutic.",
+        "adl14_code": "at0008"
+    },
+    "at8": {
+        "text": "Abastiment retardat de la prescripció",
+        "description": "No s’ha dispensat la prescripció a causa d'un problema d’abastiment tècnic o farmacèutic.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Administració suspesa",
+        "description": "S’ha suspès l’administració de la medicació fins a nou avís. No s’han d’administrar més dosis fins que no es compleixin la data o les condicions de reinici. Quan s’estableixin les condicions/data de reinici després de la suspensió, cal realitzar una fase des d'«Administració suspesa» i tornar a «Data d’inici de la medicació/condicions establertes».",
+        "adl14_code": "at0009"
+    },
+    "at9": {
+        "text": "Administració suspesa",
+        "description": "S’ha suspès l’administració de la medicació fins a nou avís. No s’han d’administrar més dosis fins que no es compleixin la data o les condicions de reinici. Quan s’estableixin les condicions/data de reinici després de la suspensió, cal realitzar una fase des d'«Administració suspesa» i tornar a «Data d’inici de la medicació/condicions establertes».",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Prescripció reemesa",
+        "description": "S’ha reemès una prescripció per a una prescripció existent.",
+        "adl14_code": "at0010"
+    },
+    "at10": {
+        "text": "Prescripció reemesa",
+        "description": "S’ha reemès una prescripció per a una prescripció existent.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Reautorització de la prescripció pendent",
+        "description": "L'expedició de la prescripció està pendent d'una reautorització per part d'un metge.",
+        "adl14_code": "at0011"
+    },
+    "at11": {
+        "text": "Reautorització de la prescripció pendent",
+        "description": "L'expedició de la prescripció està pendent d'una reautorització per part d'un metge.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Curs de la medicació cancel·lat",
+        "description": "S'ha cancel·lat el curs de la medicació previst abans de qualsevol administració.",
+        "adl14_code": "at0012"
+    },
+    "at12": {
+        "text": "Curs de la medicació cancel·lat",
+        "description": "S'ha cancel·lat el curs de la medicació previst abans de qualsevol administració.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Curs de la medicació posposat",
+        "description": "S'ha posposat el curs de la medicació programat abans de qualsevol administració.",
+        "adl14_code": "at0013"
+    },
+    "at13": {
+        "text": "Curs de la medicació posposat",
+        "description": "S'ha posposat el curs de la medicació programat abans de qualsevol administració.",
+        "adl14_code": "at0013"
+    },
+    "id16": {
+        "text": "Interrupció de la medicació",
+        "description": "S'ha interromput l'administració de la medicació durant el període del curs previst.",
+        "adl14_code": "at0015"
+    },
+    "at15": {
+        "text": "Interrupció de la medicació",
+        "description": "S'ha interromput l'administració de la medicació durant el període del curs previst.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Data d’inici de la medicació/condició establerta",
+        "description": "S'ha fixat l'hora d'inici de la medicació o una altra condició d'inici.",
+        "adl14_code": "at0016"
+    },
+    "at16": {
+        "text": "Data d’inici de la medicació/condició establerta",
+        "description": "S'ha fixat l'hora d'inici de la medicació o una altra condició d'inici.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Administració de dosi omesa",
+        "description": "S’ha retingut i no s’ha administrat un torn d’administració de la medicació. No s’espera que s’administri més tard, encara que la dosi següent (si n’hi hagués) s’ha d’administrar d’acord amb l’ordre original.",
+        "adl14_code": "at0018"
+    },
+    "at18": {
+        "text": "Administració de dosi omesa",
+        "description": "S’ha retingut i no s’ha administrat un torn d’administració de la medicació. No s’espera que s’administri més tard, encara que la dosi següent (si n’hi hagués) s’ha d’administrar d’acord amb l’ordre original.",
+        "adl14_code": "at0018"
+    },
+    "id21": {
+        "text": "Medicament",
+        "description": "Nom del medicament, vacuna o altre element terapèutic/prescriptible en què es va centrar l'activitat.",
+        "comment": "Per exemple: «Atenolol 100 mg» o «Tenormin comprimits 100 mg». \r\n\r\nEs recomana encaridament que l'«Element terapèutic» es programi amb una terminologia capaç d'activar el suport de la presa de decisions, sempre que sigui possible. L'extensió del codi pot variar des del nom del medicament fins a les dades estructurades sobre l’envàs de la medicació utilitzat. L'entrada de text lliure només caldrà utilitzar-la si no es disposa de la terminologia adequada.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Motiu",
+        "description": "Motiu pel qual es va realitzar la fase de l’itinerari per a la medicació identificada.",
+        "comment": "Per exemple: «Posposat - Pacient no disponible al moment de l'administració», «Cancel·lat - Reacció adversa». Nota: aquest no és el motiu de la instrucció de la medicació, sinó del motiu específic pel qual es va fer una fase de cuidats, i sovint s'utilitzarà per a documentar alguna variació de la prescripció original.",
+        "adl14_code": "at0021"
+    },
+    "id25": {
+        "text": "Observacions",
+        "description": "Informació addicional sobre l'activitat o la fase d’itinerari no recollida en altres caselles, inclosos els detalls de qualsevol variació entre l'acció prevista i l'acció que es va realitzar realment.",
+        "comment": "Per exemple: «El pacient estava al servei de radiologia», «Injecció accidental en un vas sanguini durant l'administració d'un IM».",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Nombre de la seqüència",
+        "description": "El nombre de la seqüència específic de la fase d’itinerari que s'està registrant.",
+        "comment": "Per exemple: Nombre de la seqüència de la vacuna.",
+        "adl14_code": "at0025"
+    },
+    "id34": {
+        "text": "Orientació al pacient",
+        "description": "Qualsevol orientació, instrucció o consell que s’ha donat al subjecte d'assistència o al cuidador personal al moment de la fase d’itinerari.",
+        "comment": "Per exemple: «Evitar menjar pomelo», «Prendre almenys 2 hores abans d'anar al llit», «Prendre amb menjar». Es pot programar amb una terminologia quan sigui clínicament apropiat.",
+        "adl14_code": "at0033"
+    },
+    "id40": {
+        "text": "Canvi important a la prescripció",
+        "description": "Es va requerir un canvi important en la prescripció, raó per la qual es va interrompre aquesta prescripció i es va iniciar una prescripció substituta.",
+        "adl14_code": "at0039"
+    },
+    "at39": {
+        "text": "Canvi important a la prescripció",
+        "description": "Es va requerir un canvi important en la prescripció, raó per la qual es va interrompre aquesta prescripció i es va iniciar una prescripció substituta.",
+        "adl14_code": "at0039"
+    },
+    "id42": {
+        "text": "Canvi menor a la prescripció",
+        "description": "La prescripció s’ha modificat de manera que no requereixi l’emissió d’una nova prescripció/instrucció, d’acord amb les normes clíniques locals.",
+        "adl14_code": "at0041"
+    },
+    "at41": {
+        "text": "Canvi menor a la prescripció",
+        "description": "La prescripció s’ha modificat de manera que no requereixi l’emissió d’una nova prescripció/instrucció, d’acord amb les normes clíniques locals.",
+        "adl14_code": "at0041"
+    },
+    "id44": {
+        "text": "Data/hora programada original",
+        "description": "La data o hora en què estava programat que ocorreguera l’acció de medicació.",
+        "comment": "Utilitzar per a comparar la diferència del temps real d’acció quan no es pot calcular fàcilment a partir de les instruccions originals.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Administració de dosi ajornada",
+        "description": "S’ha ajornat l’administració d’una dosi de la medicació, però s’espera que s’administri com més aviat millor.",
+        "adl14_code": "at0044"
+    },
+    "at44": {
+        "text": "Administració de dosi ajornada",
+        "description": "S’ha ajornat l’administració d’una dosi de la medicació, però s’espera que s’administri com més aviat millor.",
+        "adl14_code": "at0044"
+    },
+    "id54": {
+        "text": "Dades addicionals",
+        "description": "Dades estructurades complementàries de l'acció, específics possiblement d'una fase d’itinerari.",
+        "adl14_code": "at0053"
+    },
+    "id86": {
+        "text": "Extensió",
+        "description": "Informació addicional necessària per a recollir el contingut local o per alinear-se amb altres models/formalismes de referència.",
+        "comment": "Per exemple: requisits locals d'informació o metadades addicionals per alinear-se amb equivalents de FHIR o CIMI.",
+        "adl14_code": "at0085"
+    },
+    "id104": {
+        "text": "Identificació de la prescripció",
+        "description": "Identificador únic per a la prescripció.",
+        "comment": "Observació: Aquest element de dades permet definir diversos esdeveniments de manera més explícita en el temps d'execució, si cal.",
+        "adl14_code": "at0103"
+    },
+    "id105": {
+        "text": "Dades de la medicació",
+        "description": "Dades estructurades sobre la medicació, incloses la concentració, forma i substàncies que la componen.",
+        "comment": "Utilitzar aquest SLOT quan s'hagi d'explicitar la descripció detallada del producte dispensat, autoritzat o administrat. Per exemple: la forma, la concentració, qualsevol diluent o la mescla d'ingredients.",
+        "adl14_code": "at0104"
+    },
+    "id107": {
+        "text": "Prescripció reautoritzada",
+        "description": "S’ha reautoritzat la prescripció original per a permetre que es repeteixin tant la prescripció com la dispensació. En algunes jurisdiccions, s’ha d’emetre una prescripció nova en aquestes circumstàncies.",
+        "adl14_code": "at0106"
+    },
+    "at106": {
+        "text": "Prescripció reautoritzada",
+        "description": "S’ha reautoritzat la prescripció original per a permetre que es repeteixin tant la prescripció com la dispensació. En algunes jurisdiccions, s’ha d’emetre una prescripció nova en aquestes circumstàncies.",
+        "adl14_code": "at0106"
+    },
+    "id110": {
+        "text": "Medicació recomanada",
+        "description": "S’ha recomanat la medicació, però no s’ha iniciat cap procés per a començar la prescripció.",
+        "adl14_code": "at0109"
+    },
+    "at109": {
+        "text": "Medicació recomanada",
+        "description": "S’ha recomanat la medicació, però no s’ha iniciat cap procés per a començar la prescripció.",
+        "adl14_code": "at0109"
+    },
+    "id132": {
+        "text": "Quantitat",
+        "description": "Dades específiques sobre la quantitat de l’element de medicació.",
+        "comment": "CLUSTER.dosage pretén recollir dades de canvis en les prescripcions o administracions de dosis, mentre que CLUSTER.medication_supply_amount pretén recollir dades de l'activitat relacionada amb la dispensació.",
+        "adl14_code": "at0131"
+    },
+    "id133": {
+        "text": "Substitució",
+        "description": "Acció de substitució adoptada per la persona que administra o dispensa el medicament.",
+        "comment": "En moltes jurisdiccions, es permet la substitució d'un element prescrit com a forma genèrica o amb una marca diferent, que s'hagi determinat com a bioequivalent, al punt de dispensació o abastiment. En altres casos, la substitució s’assumeix i el metge ha de sol·licitar explícitament que no es substitueixi.",
+        "adl14_code": "at0132"
+    },
+    "id134": {
+        "text": "Motiu de la substitució",
+        "description": "Motiu o justificació de l'acció de substitució adoptada.",
+        "comment": "Per exemple: «L'alternativa genèrica conté una substància que el pacient no tolera». Es pot programar amb una terminologia quan sigui clínicament apropiat.",
+        "adl14_code": "at0133"
+    },
+    "at138": {
+        "text": "Substitució realitzada",
+        "description": "Una medicació es va substituir per una altra bioequivalent a la prescrita.",
+        "adl14_code": "at0138"
+    },
+    "at139": {
+        "text": "Substitució no realitzada",
+        "description": "Encara que la prescripció ho permetia, no es va substituir una medicació bioequivalent.",
+        "adl14_code": "at0139"
+    },
+    "id141": {
+        "text": "Dades de l'administració",
+        "description": "Dades sobre la zona del cos i l'administració de la medicació.",
+        "adl14_code": "at0140"
+    },
+    "id142": {
+        "text": "Zona del cos",
+        "description": "Descripció estructurada de la zona d'administració de l’element prescrit.",
+        "comment": "Per exemple: «part superior del braç esquerre», «catèter intravenós a la mà dreta». Es recomana programar la zona del cos amb una terminologia, sempre que sigui possible.",
+        "adl14_code": "at0141"
+    },
+    "id143": {
+        "text": "Zona del cos estructurada",
+        "description": "Descripció estructurada de la zona d'administració de la medicació, vacuna o producte terapèutic.",
+        "comment": "Per exemple: «En la superfície cutània medial de l'avantbraç esquerre, de 10 cm a 20 cm de manera distal des de la punta del colze».\r\n",
+        "adl14_code": "at0142"
+    },
+    "id144": {
+        "text": "Mètode d'administració",
+        "description": "Tècnica o dispositiu mitjançant el qual es va administrar o administrarà l’element prescrit.",
+        "comment": "Observació. Per exemple: «mitjançant la tècnica d’injecció Z»; «mitjançant un nebulitzador». Es recomana programar el mètode amb una terminologia, sempre que sigui possible.",
+        "adl14_code": "at0143"
+    },
+    "id145": {
+        "text": "Dispositiu d'administració",
+        "description": "Dades del dispositiu mèdic utilitzat per ajudar a administrar la medicació.",
+        "adl14_code": "at0144"
+    },
+    "id146": {
+        "text": "Prescripció en espera per autorització",
+        "description": "S’ha preparat un esborrany de la prescripció i està pendent de confirmació per part d’un metge autoritzat. Es pot utilitzar quan les reautoritzacions es fan per lots. Aquest careflow_step pot tenir un estat «planificat» o «actiu», cosa que reflecteix la necessitat de gestionar tant prescripcions noves com prescripcions reautoritzades.",
+        "adl14_code": "at0145"
+    },
+    "at145": {
+        "text": "Prescripció en espera per autorització",
+        "description": "S’ha preparat un esborrany de la prescripció i està pendent de confirmació per part d’un metge autoritzat. Es pot utilitzar quan les reautoritzacions es fan per lots. Aquest careflow_step pot tenir un estat «planificat» o «actiu», cosa que reflecteix la necessitat de gestionar tant prescripcions noves com prescripcions reautoritzades.",
+        "adl14_code": "at0145"
+    },
+    "id148": {
+        "text": "Via d'administració",
+        "description": "Via per la qual l’element prescrit s'ha administrat o s'administrarà en el cos del subjecte.",
+        "comment": "Observació. Per exemple: «oral», «intravenosa» o «tòpica». Es recomana programar la via amb una terminologia sempre que sigui possible. Es poden especificar múltiples vies possibles.",
+        "adl14_code": "at0147"
+    },
+    "id149": {
+        "text": "Medicació preparada",
+        "description": "S’ha preparat la medicació físicament.",
+        "comment": "Per exemple: la preparació d’una mescla intravenosa.",
+        "adl14_code": "at0148"
+    },
+    "at148": {
+        "text": "Medicació preparada",
+        "description": "S’ha preparat la medicació físicament.",
+        "comment": "Per exemple: la preparació d’una mescla intravenosa.",
+        "adl14_code": "at0148"
+    },
+    "id150": {
+        "text": "Verificació",
+        "description": "La fase d’itinerari s'ha comprovat per una persona diferent.",
+        "comment": "Dades de la persona que realitza la verificació es poden recollir a l'element de Model de Referència «Participació».",
+        "adl14_code": "at0149"
+    },
+    "id151": {
+        "text": "Prescripció cancel·lada",
+        "description": "La prescripció es cancel·là abans de ser emesa.",
+        "adl14_code": "at0150"
+    },
+    "at150": {
+        "text": "Prescripció cancel·lada",
+        "description": "La prescripció es cancel·là abans de ser emesa.",
+        "adl14_code": "at0150"
+    },
+    "id152": {
+        "text": "Prescripció no vàlida o caducada",
+        "description": "S’ha invalidat la prescripció o ha caducat sense completar-se.",
+        "adl14_code": "at0151"
+    },
+    "at151": {
+        "text": "Prescripció no vàlida o caducada",
+        "description": "S’ha invalidat la prescripció o ha caducat sense completar-se.",
+        "adl14_code": "at0151"
+    },
+    "id153": {
+        "text": "Prescripció finalitzada",
+        "description": "La prescripció s'ha finalitzat correctament.",
+        "adl14_code": "at0152"
+    },
+    "at152": {
+        "text": "Prescripció finalitzada",
+        "description": "La prescripció s'ha finalitzat correctament.",
+        "adl14_code": "at0152"
+    },
+    "id154": {
+        "text": "Medicació autoritzada",
+        "description": "S’ha autoritzat formalment l’ús de la medicació.",
+        "adl14_code": "at0153"
+    },
+    "at153": {
+        "text": "Medicació autoritzada",
+        "description": "S’ha autoritzat formalment l’ús de la medicació.",
+        "adl14_code": "at0153"
+    },
+    "id155": {
+        "text": "Data/hora de reinici",
+        "description": "Data/hora en què el curs de medicació està programat per reiniciar-se, segons la fase de l’itinerari «Administració suspesa».",
+        "comment": "Per exemple: 29-10-2017.",
+        "adl14_code": "at0154"
+    },
+    "id156": {
+        "text": "Criteri de reinici",
+        "description": "El criteri que provoca el reinici del curs de la medicació, segons la fase de l’itinerari «Administració suspesa».",
+        "comment": "Per exemple: «El segon dia després de l'operació».",
+        "adl14_code": "at0155"
+    },
+    "id157": {
+        "text": "Indicació clínica",
+        "description": "Motiu clínic de l'activitat de medicació.",
+        "comment": "Per exemple: «Angina» o «Dolor». Es recomana programar la indicació clínica amb una terminologia quan sigui possible. Aquest element de dades permet múltiples esdeveniments. Si només s'utilitza una ACTION per a registrar una indicació de medicació, aquest element de dades es pot registrar sense més consideració. No obstant això, si una indicació clínica es registra tant per a la INSTRUCTION de Prescripció com per a aquesta ACTION de la Gestió de medicació, s'ha de tindre en compte que aquestes indicacions poden no ser congruents.",
+        "adl14_code": "at0156"
+    },
+    "id158": {
+        "text": "Medicació verificada",
+        "description": "S’ha comprovat la medicació preparada amb minuciositat.",
+        "adl14_code": "at0157"
+    },
+    "at157": {
+        "text": "Medicació verificada",
+        "description": "S’ha comprovat la medicació preparada amb minuciositat.",
+        "adl14_code": "at0157"
+    },
+    "id159": {
+        "text": "*Dose administration aborted (en)",
+        "description": "*An administration of a dose of the medication was started but was subsequently aborted. (en)",
+        "adl14_code": "at0158"
+    },
+    "at158": {
+        "text": "*Dose administration aborted (en)",
+        "description": "*An administration of a dose of the medication was started but was subsequently aborted. (en)",
+        "adl14_code": "at0158"
+    },
+    "at9000": {
+        "text": "* planned (en)",
+        "description": "* planned (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* active (en)",
+        "description": "* active (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Prescripció en espera per autorització (synthesised)",
+        "description": "S’ha preparat un esborrany de la prescripció i està pendent de confirmació per part d’un metge autoritzat. Es pot utilitzar quan les reautoritzacions es fan per lots. Aquest careflow_step pot tenir un estat «planificat» o «actiu», cosa que reflecteix la necessitat de gestionar tant prescripcions noves com prescripcions reautoritzades. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "at9003": {
+        "text": "* postponed (en)",
+        "description": "* postponed (en)",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "* cancelled (en)",
+        "description": "* cancelled (en)",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "* scheduled (en)",
+        "description": "* scheduled (en)",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "* suspended (en)",
+        "description": "* suspended (en)",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "* aborted (en)",
+        "description": "* aborted (en)",
+        "adl14_code": "at9007"
+    },
+    "at9008": {
+        "text": "* complete (en)",
+        "description": "* complete (en)",
+        "adl14_code": "at9008"
+    },
+    "ac9009": {
+        "text": "Substitució (synthesised)",
+        "description": "Acció de substitució adoptada per la persona que administra o dispensa el medicament. (synthesised)",
+        "adl14_code": "ac9009"
+    }
+}

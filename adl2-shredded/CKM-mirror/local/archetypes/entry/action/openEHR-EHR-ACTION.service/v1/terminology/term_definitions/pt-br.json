@@ -1,0 +1,252 @@
+{
+    "id1": {
+        "text": "Serviço",
+        "description": "*A health-related service or activity delivered by a clinician, organisation or agency. (en)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Serviço planejado",
+        "description": "A solicitação de serviço para o provedor de serviços de saúde está planejada.",
+        "adl14_code": "at0002"
+    },
+    "at2": {
+        "text": "Serviço planejado",
+        "description": "A solicitação de serviço para o provedor de serviços de saúde está planejada.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Serviço agendado",
+        "description": "*An appointment for the service has been made. (en)",
+        "adl14_code": "at0003"
+    },
+    "at3": {
+        "text": "Serviço agendado",
+        "description": "*An appointment for the service has been made. (en)",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Serviço prestado",
+        "description": "*The service, or a subactivity in a multicomponent service, has been delivered. (en)",
+        "adl14_code": "at0004"
+    },
+    "at4": {
+        "text": "Serviço prestado",
+        "description": "*The service, or a subactivity in a multicomponent service, has been delivered. (en)",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Atividade de serviço concluída",
+        "description": "Todas as atividades de serviço foram concluídas.",
+        "adl14_code": "at0005"
+    },
+    "at5": {
+        "text": "Atividade de serviço concluída",
+        "description": "Todas as atividades de serviço foram concluídas.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Serviço abandonado",
+        "description": "O encaminhamento foi encerrado antes que o serviço estivesse concluído.",
+        "adl14_code": "at0006"
+    },
+    "at6": {
+        "text": "Serviço abandonado",
+        "description": "O encaminhamento foi encerrado antes que o serviço estivesse concluído.",
+        "adl14_code": "at0006"
+    },
+    "id9": {
+        "text": "Serviço adiado",
+        "description": "O serviço planejado foi adiado.",
+        "adl14_code": "at0008"
+    },
+    "at8": {
+        "text": "Serviço adiado",
+        "description": "O serviço planejado foi adiado.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Serviço cancelado",
+        "description": "O serviço planejado foi cancelado antes do início.",
+        "adl14_code": "at0009"
+    },
+    "at9": {
+        "text": "Serviço cancelado",
+        "description": "O serviço planejado foi cancelado antes do início.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Serviço suspenso",
+        "description": "O serviço foi suspenso sem conclusão.",
+        "adl14_code": "at0010"
+    },
+    "at10": {
+        "text": "Serviço suspenso",
+        "description": "O serviço foi suspenso sem conclusão.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Nome do serviço",
+        "description": "*Identification of the clinical service carried out. (en)",
+        "comment": "*For example: 'Sarcoma MDT meeting' or 'Physiotherapy referral'. Coding of the specific service name with a terminology is preferred, where possible. (en)",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Razão",
+        "description": "Motivo pelo qual a atividade ou a etapa do caminho do cuidado para o serviço identificado foi realizada.\r\n\r\n",
+        "comment": "*For example: the reason for the cancellation or suspension of the service. It is not necessary to record the reason for each pathway step that is expected. Rather this data element is intended to capture the reason for any divergence from a typical service provision process, such as 'Postponed' due to 'Patient had a fever', or a scheduled provision as part of a series may be 'Cancelled' due to 'Patient changed their mind'. Note: The clinical indication for triggering the service provision process may be recorded using the INSTRUCTION.service_request archetype. (en)",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Descrição",
+        "description": "Descrição narrativa sobre o serviço, conforme apropriado para a etapa do percurso.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Tipo do serviço",
+        "description": "*Type of service carried out. (en)",
+        "comment": "*For example: 'MDT meeting' or 'Referral' (en)",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Identificador do solicitante",
+        "description": "*The local ID assigned to the order by the healthcare provider or organisation requesting the service. (en)",
+        "comment": "*This is equivalent to Placer Identifier in FHIR. (en)",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "Solicitante",
+        "description": "Detalhes sobre o prestador de cuidados de saúde ou organização que solicita o serviço.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "*Service provider identifier (en)",
+        "description": "*The ID assigned to the order by the provider fulfilling the service. (en)",
+        "comment": "*This is equivalent to Filler Identifier in FHIR. (en)",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Receptor",
+        "description": "*Details about the healthcare provider or organisation receiving the service request. (en)",
+        "adl14_code": "at0019"
+    },
+    "id22": {
+        "text": "Sequência",
+        "description": "A sequência do serviço clínico especificado.",
+        "comment": "Apenas para uso em associação com a etapa 'Serviço entregue'. Por exemplo: registre que esta é a terceira consulta de fisioterapia em uma seqüência planejada.",
+        "adl14_code": "at0021"
+    },
+    "id24": {
+        "text": "Serviço expirado",
+        "description": "O encaminhamento expirou antes do episódio de encaminhamento ter sido concluído.",
+        "adl14_code": "at0023"
+    },
+    "at23": {
+        "text": "Serviço expirado",
+        "description": "O encaminhamento expirou antes do episódio de encaminhamento ter sido concluído.",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Data/hora agendada",
+        "description": "A data e/ou hora em que o serviço deve ser executado.",
+        "comment": "Apenas para uso em associação com a etapa 'Serviço agendado'.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Solicitação de serviço enviada",
+        "description": "Solicitação de serviço enviada.",
+        "adl14_code": "at0026"
+    },
+    "at26": {
+        "text": "Solicitação de serviço enviada",
+        "description": "Solicitação de serviço enviada.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Detalhes do serviço",
+        "description": "Informações estruturadas sobre o serviço.",
+        "comment": "Use para capturar informações detalhadas e estruturadas sobre aspectos específicos do serviço.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Comentário",
+        "description": "Narrativa adicional sobre a atividade ou o caminho da assistência não capturado em outros campos.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "*Multimedia representation (en)",
+        "description": "*Digital image, video, diagram or other media representing the service. (en)",
+        "adl14_code": "at0029"
+    },
+    "id32": {
+        "text": "*Extension (en)",
+        "description": "*Additional information required to capture local content or to align with other reference models/formalisms. (en)",
+        "comment": "*For example: local information requirements or additional metadata to align with FHIR equivalents. (en)",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "*Planned date/time (en)",
+        "description": "*The estimated date and/or time on which the service is intended to be performed. (en)",
+        "comment": "*The planned date/time can be expressed as a date/time, interval of date/time, duration or interval of duration from the time of planning, or free or coded text. Only for use in association with the 'Service planned' pathway step. (en)",
+        "adl14_code": "at0032"
+    },
+    "id36": {
+        "text": "*Service request received (en)",
+        "description": "*Request for service received by the service provider. (en)",
+        "adl14_code": "at0035"
+    },
+    "at35": {
+        "text": "*Service request received (en)",
+        "description": "*Request for service received by the service provider. (en)",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "*Additional details (en)",
+        "description": "*Additional structured details about the service. (en)",
+        "adl14_code": "at0036"
+    },
+    "at9000": {
+        "text": "* planned (en)",
+        "description": "* planned (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* postponed (en)",
+        "description": "* postponed (en)",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "* cancelled (en)",
+        "description": "* cancelled (en)",
+        "adl14_code": "at9002"
+    },
+    "at9003": {
+        "text": "* scheduled (en)",
+        "description": "* scheduled (en)",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "* active (en)",
+        "description": "* active (en)",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "* suspended (en)",
+        "description": "* suspended (en)",
+        "adl14_code": "at9005"
+    },
+    "at9006": {
+        "text": "* aborted (en)",
+        "description": "* aborted (en)",
+        "adl14_code": "at9006"
+    },
+    "at9007": {
+        "text": "* expired (en)",
+        "description": "* expired (en)",
+        "adl14_code": "at9007"
+    },
+    "at9008": {
+        "text": "* complete (en)",
+        "description": "* complete (en)",
+        "adl14_code": "at9008"
+    }
+}

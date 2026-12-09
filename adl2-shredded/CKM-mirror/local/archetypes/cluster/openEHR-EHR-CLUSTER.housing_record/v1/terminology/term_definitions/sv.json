@@ -1,0 +1,56 @@
+{
+    "id1": {
+        "text": "Bostadsregistrering",
+        "description": "Detaljer om ett enskilt hem eller annan bostadsmiljö för en individ under en viss tidsperiod.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Bostadsmiljö",
+        "description": "Kategorin som beskriver platsen där en individ bor.",
+        "comment": "Kodning av bostadsmiljön med en terminologi är att föredra, där det är möjligt. Värdeuppsättningarna för detta dataelement kommer sannolikt att variera mellan jurisdiktioner - det förväntas att de vanligtvis kommer att ställas in i en användningsspecifik mall. Till exempel: \"privat bostad\"; stödbostadsanläggning\";'' vårdinrättning för åldershem''; \"kortvarig krisboende; eller \"allmän plats / tillfälligt skydd\".",
+        "adl14_code": "at0001"
+    },
+    "id5": {
+        "text": "Adressuppgifter",
+        "description": "Adressen till bostaden.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Namn / etikett",
+        "description": "Ett namn eller etikett som är associerat med denna hem- eller bostadsmiljö, så att den kan särskiljas från andra bostäder.",
+        "comment": "Till exempel: \"Semesterhus\"; <institutionens namn>; \"Första hem\"; eller 'Hemlösa'.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Startdatum",
+        "description": "Datumet då en person började bo i hemmet eller i bostadsmiljön.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Upphörandedatum",
+        "description": "Datumet då en person slutade att bo i hemmet eller i bostadsmiljön.",
+        "adl14_code": "at0008"
+    },
+    "id14": {
+        "text": "Tidsperiod",
+        "description": "Den enskildes lagliga rätt att ockupera hemmet eller bostadsmiljön.",
+        "comment": "Kodning av tidsperiod med en terminologi är att föredra, om möjligt. Värdeuppsättningarna för detta dataelement kommer sannolikt att variera mellan jurisdiktioner - det förväntas att de vanligtvis kommer att ställas in i en användningsspecifik mall. Till exempel: \"ägare med inteckning\"; 'hyresgäst'; eller 'ingen tjänstgöringstid'.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Kommentar",
+        "description": "Ytterligare beskrivning om hemmet eller bostadsmiljön som inte redan inkluderats.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Beskrivning",
+        "description": "Berättande beskrivning om hemmet eller bostadsmiljön.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Ytterligare detaljer",
+        "description": "Mer information om hemmet eller bostadsmiljön.",
+        "comment": "Till exempel: detaljer om en bostads struktur, inklusive trappor, hiss, el eller källare; eller personer som bor på samma plats, såsom familjemedlemmar och antalet barn som bor i lägenheten.",
+        "adl14_code": "at0018"
+    }
+}

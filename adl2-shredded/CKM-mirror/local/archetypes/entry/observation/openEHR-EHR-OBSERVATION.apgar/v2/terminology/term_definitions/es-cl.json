@@ -1,0 +1,149 @@
+{
+    "id1": {
+        "text": "*Apgar score(en)",
+        "description": "*A tool to assess the clinical status of the newborn infant immediately after birth and their response to resuscitation. (en)",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "*1 minute(en)",
+        "description": "*Apgar score 1 minute after birth(en)",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "*Heart rate (en)",
+        "description": "Valoración de la función cardíaca en el recién nacido.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Sin latido cardíaco",
+        "description": "No presenta latidos cardíacos (palpación en la base del cordón umbilical).",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Menos de 100 latidos por minuto",
+        "description": "Frecuencia cardíaca menor a 100 latidos por minuto.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Mayor o igual a 100 latidos por minutos",
+        "description": "Frecuencia cardíaca mayor o igual a 100 latidos por minuto.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Respiración",
+        "description": "Valoración del esfuerzo respiratorio del neonato.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Sin esfuerzo",
+        "description": "Sin esfuerzo respiratorio.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Esfuerzo moderado",
+        "description": "Esfuerzo respiratorio debil e irregular.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Llorando",
+        "description": "Llorando o respirando normalmente.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "*Muscle tone(en)",
+        "description": "*Observation of the infant's muscle tone(en)",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Flacido",
+        "description": "Flacido y sin movimientos espontáneos.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "*Reduced tone(en)",
+        "description": "*Some flexion of extremities(en)",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "*Normal tone(en)",
+        "description": "*Normal, vigorous movements(en)",
+        "adl14_code": "at0016"
+    },
+    "id18": {
+        "text": "*Reflex irritability(en)",
+        "description": "*Observation of the response of the infant to an irritant stimulation, for example, suctioning the oropharynx and nares with a soft rubber catheter.(en)",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Ninguna respuesta a la aspiración de la vía aérea",
+        "description": "Ninguna mueca o respuesta a la aspiración de la vía aérea.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Mueca durante aspiración de la vía aérea",
+        "description": "Sólo mueca como reacción a la aspiración de la vía aérea.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Mueca y tos/estornudo durante la aspiración de la vía aérea",
+        "description": "Mueca y tos, estornudo o gag como respuesta a la aspiración de la vía aérea.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "*Skin colour(en)",
+        "description": "*Observation of the skin colour of the infant(en)",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "*Completely blue(en)",
+        "description": "*Body and extremities are blue(en)",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "*Body pink; extremities blue(en)",
+        "description": "*Body is pink; extremities are blue(en)",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "*Completely pink(en)",
+        "description": "*Body and extremities are pink; no cyanosis(en)",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Total",
+        "description": "*The total sum of each component parameter for the Apgar score. (en)",
+        "comment": "*If the total is to be calculated, it is necessary for all 5 component values to be recorded. (en)",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "*2 minute(en)",
+        "description": "*Apgar score 2 minutes after birth(en)",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "*3 minute(en)",
+        "description": "*Apgar score 3 minutes after birth(en)",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "*5 minute(en)",
+        "description": "*Apgar score 5 minutes after birth(en)",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "*10 minute(en)",
+        "description": "*Apgar score 10 minutes after birth(en)",
+        "adl14_code": "at0031"
+    },
+    "id38": {
+        "text": "*Any event(en)",
+        "description": "*Apgar score at any additional time, as required.(en)",
+        "adl14_code": "at0037"
+    },
+    "id41": {
+        "text": "*Extension(en)",
+        "description": "*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)",
+        "comment": "*For example: local information requirements; or additional metadata to align with FHIR. (en)",
+        "adl14_code": "at0040"
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "language": "[ISO_639-1::sv]",
+    "purpose": "Registrera att en fysisk undersökning eller kliniskt test inte utfördes.",
+    "use": "Används för att registrera att en fysisk undersökning eller ett kliniskt test inte har utförts, med ett valfritt uttalande om orsaken till bristen på prestanda.\r\n\r\nDenna arketyp har utformats för att användas för att möjliggöra registrering av \"ingen undersökning gjordes\" på flera nivåer av undersökningsprocessen. Den kommer aldrig att användas som en fristående arketyp utan alltid i en undersökningsarketyp som ger sammanhanget för den undersökning som utförs. Till exempel kan infogning av denna arketyp i undersökningsdetaljens SLOT i OBSERVATION.exam möjliggöra registrering av att ingen fysisk undersökning utfördes. På samma sätt möjliggör införandet av denna arketyp i Detaljer-SLOTEN av någon undersökningsrelaterad CLUSTER-arketyp, såsom CLUSTER.exam_eye_pupil, registrering att ingen fysisk undersökning utfördes endast för undersökning av en specifik elev, kanske för att en ansiktsskada förhindrade att eleven kunde visualiseras .\r\n\r\nDenna arketyp kan också användas inom andra OBSERVATIONER eller relevanta CLUSTER-arketyper för att möjliggöra registrering av oförmågan att testa eller mäta andra kliniska resultat. Till exempel: OBSERVATION.audiogram eller OBSERVATION.cgas.\r\n\r\nI synnerhet har denna arketyp specifikt utformats för att undvika behovet av att använda flaggor eller terminologi för att uttrycka negation om ett register över fysisk undersökning eller kliniska fynd inom hälsojournalen.\r\n\r\nDet är rimligt att anta att om undersökningen eller den kliniska bedömningen delvis utfördes, registreras endast data om den framgångsrika komponenten.",
+    "misuse": "Är inte utformad för att registrera detaljer om kliniska fynd som observerats vid fysisk undersökning eller under klinisk testning. Använd specifika arketyper för dessa ändamål.\r\n\r\nÄr inte utformad för att registrera uteslutning eller frånvaro av biverkningar, familjehistoria, läkemedelsanvändning, procedurer, problem eller diagnoser - använd EVALUATION.exclusion_global eller EVALUATION.exclusion_specific för detta ändamål.",
+    "keywords": [
+        "uteslutning",
+        "examen",
+        "undersökning",
+        "klar",
+        "genomförde"
+    ]
+}

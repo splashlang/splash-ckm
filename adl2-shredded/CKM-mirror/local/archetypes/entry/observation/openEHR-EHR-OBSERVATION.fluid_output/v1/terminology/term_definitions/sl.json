@@ -1,0 +1,83 @@
+{
+    "id1": {
+        "text": "*Fluid output(en)",
+        "description": "*The measurement of fluid lost or excreted from the body via any mechanism.(en)",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "*Any event(en)",
+        "description": "*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)",
+        "adl14_code": "at0002"
+    },
+    "at18": {
+        "text": "*Estimated(en)",
+        "description": "*The fluid volume has been estimated.(en)",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "*Measured(en)",
+        "description": "*The fluid volume has been directly measured.(en)",
+        "adl14_code": "at0019"
+    },
+    "id29": {
+        "text": "*Measurement device(en)",
+        "description": "*Details of device used to measure the fluid output.(en)",
+        "comment": "*For example: Urinary drainage bag.(en)",
+        "adl14_code": "at0028"
+    },
+    "id32": {
+        "text": "*Method(en)",
+        "description": "*The approach used to quantify the volume of fluid.(en)",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "*Comment(en)",
+        "description": "*Additional narrative about the fluid output not captured in other fields.(en)",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "*Output device(en)",
+        "description": "*Details of the device that was used to collect the fluid.(en)",
+        "comment": "*For example: a urinary catheter or a drain tube.(en)",
+        "adl14_code": "at0033"
+    },
+    "id36": {
+        "text": "*Volume(en)",
+        "description": "*The volume of fluid.(en)",
+        "comment": "*If absorbant material, such as diapers and dressings, are weighed as part of managing fluid loss estimates, the weight will need to be converted to a volume for recording.(en)",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "*Fluid name(en)",
+        "description": "*Identification of the fluid lost or excreted.(en)",
+        "comment": "*For example: urine or vomit.(en)",
+        "adl14_code": "at0036"
+    },
+    "id39": {
+        "text": "*Fluid details(en)",
+        "description": "*Additional details about the fluid, including macroscopic appearance or other tests not currently captured in the structured data.(en)",
+        "comment": "*For example: the colour of the urine.\r\n(en)",
+        "adl14_code": "at0038"
+    },
+    "id41": {
+        "text": "*Cluster(en)",
+        "description": "**(en)",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "*Source(en)",
+        "description": "*The source from which the fluid is lost or excreted.(en)",
+        "comment": "*For example: drain tube; urinary catheter or nasopharyngal tube. In a clinical application, if the same type of fluid is being observed from two or more sources such as multiple drains from the same wound, the source may be described as “Drain tube 1” and “Drain tube 2”. Coding of the source with a terminology is preferred, where possible. (en)",
+        "adl14_code": "at0041"
+    },
+    "at9000": {
+        "text": "* Volume (en)",
+        "description": "* Volume (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "*Method(en) (synthesised)",
+        "description": "*The approach used to quantify the volume of fluid.(en) (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

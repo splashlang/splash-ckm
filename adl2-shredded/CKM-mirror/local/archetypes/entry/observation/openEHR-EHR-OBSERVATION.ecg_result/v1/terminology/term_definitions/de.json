@@ -1,0 +1,553 @@
+{
+    "id1": {
+        "text": "EKG Ergebnis",
+        "description": "Messung der vom Herzen erzeugten elektrischen Aktivität.",
+        "comment": "Auch als Elektrokardiogramm oder ECG bezeichnet.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Beliebiges Ereignis",
+        "description": "Standardmäßiger, nicht näher beschriebener Zeitpunkt oder Intervall Ereignis, welches in einem Template oder bei der Anwendung genauer definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id8": {
+        "text": "Globale QT-Zeit",
+        "description": "Zeitintervall vom Anfang des QRS Komplexes bis zum Ende der T-Welle über mehrere Ableitungen hinweg.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Globale QTc-Zeit",
+        "description": "Frequenzkorrigierte QT-Zeit.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Geräteinterpretation",
+        "description": "Ein vom EKG Gerät interpretiertes EKG-Ergebnis.",
+        "comment": "Es können mehrere Kommentare sein. Die Kodierung der Interpretation mittels einer Terminologie ist, falls möglich, bevorzugt. Zum Beispiel: Normaler Sinusrhythmus; ischämische ST-T-Strecken-Veränderungen in den anterioren Ableitungen; und/oder schlechte R-Progression in der rechten präkordialen Ableitung.",
+        "adl14_code": "at0009"
+    },
+    "id13": {
+        "text": "Globale PQ-Zeit",
+        "description": "Intervalmessung vom Beginn der P-Welle bis zum Beginn des QRS-Komplex im EKG als Ganzes (Mehrere Ableitungen).",
+        "comment": "Die PQ-Zeit wird vom Beginn der P-Welle bis zum Beginn des QRS-Komplex gemessen.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Herzfrequenz",
+        "description": "Die Frequenz der elektrischen Kontraktionen des Ventrikels im EKG als Ganzes (mehrere Ableitungen).",
+        "comment": "Auch bekannt als Kammerfrequenz, QRS-Frequenz oder elektrische Herzfrequenz. Die Herzfrequenz wird von R-Welle zu R-Welle gemessen.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Globale QRS-Dauer",
+        "description": "Dauer des QRS Komplex, gemessen von dessen Beginn bis zum Anfang des ST Segments (J-Punkt) über mehrere Ableitungen hinweg.",
+        "comment": "Die QRS-Dauer wird vom Beginn des QRS Komplexes bis zum Beginn des ST Segments (J-Punkt) gemessen.",
+        "adl14_code": "at0014"
+    },
+    "id21": {
+        "text": "P-Achse",
+        "description": "Durchschnittliche Ausrichtung der elektrischen Aktivität während der atriellen Depolarisation.",
+        "comment": "Zum Beispiel: Normale Achse oder Linksabweichung; oder Gradzahl.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "QRS-Achse",
+        "description": "Durchschnittliche Ausrichtung der elektrischen Aktivität während der ventrikulären Depolarisation.",
+        "comment": "Zum Beispiel: Normale Achse oder Linksabweichung; oder Gradzahl.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "T-Achse",
+        "description": "Durchschnittliche Ausrichtung der elektrischen Aktivität während der atriellen Repolarisation.",
+        "comment": "Zum Beispiel: Normale Achse oder Linksabweichung; oder Gradzahl.",
+        "adl14_code": "at0022"
+    },
+    "id26": {
+        "text": "QTc Algorithmus",
+        "description": "Algorithmus, der verwendet wurde um das QT-Interval zu korrigieren.",
+        "adl14_code": "at0025"
+    },
+    "id28": {
+        "text": "Pro Ableitung",
+        "description": "Details zu den gemessenen Parametern für jede genannte Ableitung (angegeben in der Einschränkung des Laufzeitnamens).",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "P-Dauer",
+        "description": "Dauer der P-Welle.",
+        "adl14_code": "at0028"
+    },
+    "at29": {
+        "text": "Ableitung I",
+        "description": "Ableitung I ist die Spannungsdifferenz zwischen der linken Armelektrode und der rechten Armelektrode, die bei Null Grad auf den linken Arm gerichtet ist.",
+        "adl14_code": "at0029"
+    },
+    "at30": {
+        "text": "Ableitung II",
+        "description": "Ableitung II ist die Spannungsdifferenz zwischen der linken Beinelektrode und der rechten Armelektrode, die bei +60 Grad auf das linke Bein gerichtet ist.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Ableitung III",
+        "description": "Ableitung III ist die Spannungsdifferenz zwischen der linken Beinelektrode und der linken Armelektrode, die bei +120 Grad auf das linke Bein gerichtet ist.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Ableitung aVR",
+        "description": "Die aVR Ableitung hat die positive Elektrode am rechten Arm und der negative Pol ist eine Kombination aus der linken Armelektrode und der linken Beinelektrode. Sie ist bei -150 Grad auf den rechten Arm gerichtet.",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Ableitung aVL",
+        "description": "Die aVL Ableitung hat die positive Elektrode am linken Arm und der negative Pol ist eine Kombination aus der rechten Armelektrode und der linken Beinelektrode. Sie ist bei -30 Grad auf die linke Armelektrode ausgerichtet.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Ableitung aVF",
+        "description": "Die aVF Ableitung hat die positive Elektrode am linken Bein und der negative Pol ist eine Kombination aus rechter Armelektrode und linker Armelektrode. Sie ist bei +90 Grad richtung linker Beinelektrode ausgerichtet.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Ableitung V1",
+        "description": "Eine präkordiale Ableitung, die rechts vom Sternum im vierten Interkostalraum platziert wird. Sie wird auch als Ableitung V2R bezeichnet.",
+        "adl14_code": "at0035"
+    },
+    "at36": {
+        "text": "Ableitung V2",
+        "description": "Eine präkordiale Ableitung, die links vom Sternum im vierten Interkostalraum platziert wird. Sie wird auch als Ableitung V1R bezeichnet.",
+        "adl14_code": "at0036"
+    },
+    "at37": {
+        "text": "Ableitung V3",
+        "description": "Eine präkordiale Ableitung, die zwischen Ableitung V2 und V4 platziert wird.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Ableitung V4",
+        "description": "Eine präkordiale Ableitung, die im linken fünften Interkostalraum auf der Midklavikularlinie platziert wird.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "Ableitung V5",
+        "description": "Eine präkordiale Ableitung, die auf gleicher Höhe wie Ableitung V4 auf der linken anterioren Axillarlinie platziert wird.",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Ableitung V6",
+        "description": "Eine präkordiale Ableitung, die auf gleicher Höhe wie Ableitung V5 auf der linken Midaxillarlinie platziert wird.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "P-Amplitude",
+        "description": "Amplitude der P-Welle.",
+        "adl14_code": "at0041"
+    },
+    "id43": {
+        "text": "P-Fläche",
+        "description": "Fläche einer monophasischen P-Welle oder die Fläche des initialen Anteils einer biphasischen P-Welle.",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "P'-Amplitude",
+        "description": "Amplitude der P'-Welle.",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "P'-Dauer",
+        "description": "Dauer der P'-Welle.",
+        "adl14_code": "at0044"
+    },
+    "id47": {
+        "text": "P'-Fläche",
+        "description": "Fläche des terminalen Anteils einer biphasischen P-Welle.",
+        "adl14_code": "at0046"
+    },
+    "id49": {
+        "text": "Q-Amplitude",
+        "description": "Amplitude der Q-Welle.",
+        "adl14_code": "at0048"
+    },
+    "id50": {
+        "text": "Q-Dauer",
+        "description": "Dauer der Q-Welle.",
+        "adl14_code": "at0049"
+    },
+    "id51": {
+        "text": "R-Amplitude",
+        "description": "Amplitude der R-Welle.",
+        "adl14_code": "at0050"
+    },
+    "id52": {
+        "text": "R-Dauer",
+        "description": "Dauer der R-Welle.",
+        "adl14_code": "at0051"
+    },
+    "id54": {
+        "text": "S-Amplitude",
+        "description": "Amplitude der S-Welle.",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "S-Dauer",
+        "description": "Dauer der S-Welle.",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "R'-Amplitude",
+        "description": "Amplitude der R'-Welle.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "R'-Dauer",
+        "description": "Dauer der R'-Welle.",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "S'-Amplitude",
+        "description": "Amplitude der S'-Welle.",
+        "adl14_code": "at0057"
+    },
+    "id59": {
+        "text": "S'-Dauer",
+        "description": "Dauer der S'-Welle.",
+        "adl14_code": "at0058"
+    },
+    "id60": {
+        "text": "Ventrikuläre Aktivierungszeit",
+        "description": "Interval vom Anfang des QRS Komplex bis zum letzten positiven Peak im Komplex oder der letzten wesentlichen Kerbe des letzten Peaks (Je nachdem was später kommt).",
+        "adl14_code": "at0059"
+    },
+    "id61": {
+        "text": "QRS p-p",
+        "description": "Amplitude von Peak zu Peak der QRS-Dauer.",
+        "adl14_code": "at0060"
+    },
+    "id62": {
+        "text": "QRS-Dauer",
+        "description": "Dauer des QRS-Komplexes.",
+        "comment": "Gemessen vom dessen Anfang bis zum Anfang des ST-Segments (J-Punkt).",
+        "adl14_code": "at0061"
+    },
+    "id63": {
+        "text": "QRS-Fläche",
+        "description": "Fläche des QRS-Komplexes.",
+        "adl14_code": "at0062"
+    },
+    "id64": {
+        "text": "ST-Amplitude am J-Punkt.",
+        "description": "Erhebung oder Vertiefung am Beginn (J-Punkt) des ST-Segments.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "ST-Mittelpunkt",
+        "description": "Erhebung oder Vertiefung in der Mitte des ST-Segments.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "ST 80ms",
+        "description": "Erhebung oder Vertiefung des ST-Segments 80 ms nach Ende des QRS-Komplexes (J-Punkt).",
+        "adl14_code": "at0065"
+    },
+    "id67": {
+        "text": "ST-Ende",
+        "description": "Erhebung oder Vertiefung am Ende des ST-Segments.",
+        "adl14_code": "at0066"
+    },
+    "id68": {
+        "text": "ST-Dauer",
+        "description": "Dauer des ST-Segments.",
+        "adl14_code": "at0067"
+    },
+    "id69": {
+        "text": "ST-Steigung",
+        "description": "Steigung des ST-Segments.",
+        "comment": "Die Steigung wird in Grad gemessen, bei einer Schreibgeschwindigkeit von 25 mm/sec und einer Skalierung von 1mV/cm.",
+        "adl14_code": "at0068"
+    },
+    "id70": {
+        "text": "ST-Segment Morphologie",
+        "description": "Form des ST-Segments.",
+        "comment": "Das Valueset stammt von DICOM PS3.16 2018 c - Content Mapping Resource -http://dicom.nema.org/medical/dicom/current/output/html/part16.html#sect_CID_3233",
+        "adl14_code": "at0069"
+    },
+    "at70": {
+        "text": "ST-Senkung - horizontal",
+        "description": "Die ST-Strecke weist eine Absenkung auf, jedoch keine fallende Steigung. Dies ist eine spezifischere Form der \"ST-Senkung\".",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "ST-Senkung - aszendierend",
+        "description": "Die ST-Strecke weist eine aszendierende (aufsteigende) Absenkung auf. Dies ist eine spezifischere Form der \"ST-Senkung\".",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "ST-Senkung - deszendierend",
+        "description": "Die ST-Strecke weist eine deszendierende (absteigende) Absenkung auf. Dies ist eine spezifischere Form der \"ST-Senkung\".",
+        "adl14_code": "at0072"
+    },
+    "id74": {
+        "text": "T-Amplitude",
+        "description": "Amplitude der T-Welle.",
+        "adl14_code": "at0073"
+    },
+    "id75": {
+        "text": "T-Dauer",
+        "description": "Dauer der T-Welle.",
+        "adl14_code": "at0074"
+    },
+    "id76": {
+        "text": "T-Fläche",
+        "description": "Fläche der T-Welle.",
+        "adl14_code": "at0075"
+    },
+    "id77": {
+        "text": "Aufnahmegerät",
+        "description": "Details über das Elektrokardiografiegerät, welches zur Aufnahme des EKG verwendet wurde.",
+        "adl14_code": "at0076"
+    },
+    "id79": {
+        "text": "Neigung",
+        "description": "Die kraniokaudale Neigung der Oberfläche auf der die Person während des EKGs liegt.",
+        "adl14_code": "at0078"
+    },
+    "id80": {
+        "text": "Störfaktoren",
+        "description": "Kommentar und Aufzeichnung zu anderen Faktoren, welche die Messung beeinflussen können.",
+        "comment": "Zum Beispiel: Unkooperativer Patient; Schwierigkeiten bei der Platzierung der Elektrode; oder feuchte Haut.",
+        "adl14_code": "at0079"
+    },
+    "id81": {
+        "text": "Grad der Anstrengung",
+        "description": "Details über die körperliche Aktivität während der EKG-Aufzeichnung.",
+        "adl14_code": "at0080"
+    },
+    "id82": {
+        "text": "EKG Diagnose",
+        "description": "Einzelnes Wort, Satz oder kurze Beschreibung, welche die übergreifende klinische Bedeutung und Signifikanz des EKG Ergebnisses darstellt.",
+        "comment": "Zum Beispiel: 'Posteriorer Myokardinfarkt' oder 'supraventrikuläre Tachykardie'. Die Kodierung der Diagnose mit einer Terminologie ist, falls möglich, bevorzugt. Die Diagnose sollte mit dem Text des Datenpunkt 'Schlussfolgerung' abgestimmt sein.",
+        "adl14_code": "at0081"
+    },
+    "id83": {
+        "text": "Anzeigegerät",
+        "description": "Details des Gerätes, welches zur Anzeige der EKG Ausgabe verwendet wurde.",
+        "adl14_code": "at0082"
+    },
+    "id84": {
+        "text": "Multimedia Repräsentation",
+        "description": "Digitale Darstellung des Ergebnisses.",
+        "comment": "Das EKG kann als Bilddaten oder anderen multimedia/binären Formaten repräsentiert werden. Mehrere Formate sind zulässig, sollten aber gleichwertige klinische Inhalte darstellen.",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Ableitung V7",
+        "description": "Ableitung V7 ist eine posteriore Ableitung, die in der posterioren Axillarlinie platziert wird.",
+        "adl14_code": "at0084"
+    },
+    "at85": {
+        "text": "Ableitung V8",
+        "description": "Ableitung V8 ist eine posteriore Ableitung, die in der Midskapularregion platziert wird.",
+        "adl14_code": "at0085"
+    },
+    "at86": {
+        "text": "Ableitung V9",
+        "description": "Ableitung V9 ist eine posteriore Ableitung, die in der Paraspinalregion platziert wird.",
+        "adl14_code": "at0086"
+    },
+    "at87": {
+        "text": "Ableitung V4R",
+        "description": "Eine präkordiale Ableitung, die im rechten fünften Interkostalraum an der Mittelklavikularlinie platziert wird.",
+        "adl14_code": "at0087"
+    },
+    "id89": {
+        "text": "Erweiterung",
+        "description": "Weitere Informationen, die benötigt werden um lokale Inhalte abzubilden oder zur Anpassung an andere Referenzmodelle.",
+        "comment": "Zum Beispiel: Lokale Informationsanforderungen oder weitere Metadaten zur Anpassung an FHIR oder CIMI Äquivalente.",
+        "adl14_code": "at0088"
+    },
+    "id90": {
+        "text": "Schlussfolgerung",
+        "description": "Schlussfolgernder Text über alle wichtigen Befunde im EKG Ergebnis.",
+        "comment": "Die Schlussfolgerung soll eine erweiterte Version des Datenfeldes 'EKG Diagnose' sein. Zum Beispiel: 'Normaler Sinusrhythmus mit ischämischen ST-T-Strecken Veränderungen in der anterioren Ableitung und schlechte R-Progression in den rechten präkordialen Ableitungen'; oder Vergleich mit früheren EKG Ergebnissen.",
+        "adl14_code": "at0089"
+    },
+    "id91": {
+        "text": "Kommentar",
+        "description": "Zusätzlicher Text über das EKG Ergebnis, der Sachverhalte beschreibt, die noch nicht durch andere Datenfelder abgedeckt wurden.",
+        "adl14_code": "at0090"
+    },
+    "at91": {
+        "text": "Ableitung V5R",
+        "description": "Eine präkordiale Ableitung, die auf gleicher Höhe mit der Ableitung V4R an der rechten vorderen Axillarlinie platziert wird.",
+        "adl14_code": "at0091"
+    },
+    "at92": {
+        "text": "Ableitung V6R",
+        "description": "Eine präkordiale Ableitung, die auf gleicher Höhe mit der Ableitung V5R in der rechten Midaxillarlinie platziert wird.",
+        "adl14_code": "at0092"
+    },
+    "at93": {
+        "text": "Ableitung V3R",
+        "description": "Eine präkordiale Ableitung, die direkt auf der rechten Seite der Brust zwischen den Ableitungen V1 und V4R angebracht wird.",
+        "adl14_code": "at0093"
+    },
+    "id95": {
+        "text": "Atriale Frequenz",
+        "description": "Die Frequenz der elektrischen atrialen Kontraktionen im EKG als Ganzes (mehrere Ableitungen).",
+        "comment": "Auch bekannt als Vorhoffrequenz oder PP-Intervall. Sie wird von P-Welle zu P-Welle gemessen.",
+        "adl14_code": "at0094"
+    },
+    "id96": {
+        "text": "Kommentar zur Geräteinterpretation",
+        "description": "Kommentar zur Geräteinterpretation",
+        "comment": "Zum Beispiel: Identifikation des verwendeten Algorithmus; oder Beschreibung der technischen Einschränkungen",
+        "adl14_code": "at0095"
+    },
+    "id97": {
+        "text": "Bereitgestellte klinische Informationen",
+        "description": "Beschreibung der klinischen Informationen, die zum Zeitpunkt der Interpretation des Ergebnisses zur Verfügung stehen.",
+        "comment": "Dieses Datenelement kann einen Link zu den ursprünglichen klinischen Informationen, die in der ECG Anfrage zur Verfügung gestellt wurden, beinhalten.",
+        "adl14_code": "at0096"
+    },
+    "id98": {
+        "text": "EKG Elektrodenplatzierung",
+        "description": "Elektrodenplatzierung zur EKG Aufnahme.",
+        "comment": "Die Kodierung der Elektrodenplatzierung mit einer Terminologie ist, falls möglich, bevorzugt. Zum Beispiel: ISO/IEEE 11073 MDC codes.",
+        "adl14_code": "at0097"
+    },
+    "id99": {
+        "text": "Beschreibung",
+        "description": "Beschreibender Text über die Befunde der angegebenen Ableitung.",
+        "comment": "Zum Beispiel: ST-Segment Befunde.",
+        "adl14_code": "at0098"
+    },
+    "id101": {
+        "text": "EKG-Typ",
+        "description": "Art des durchgeführten EKGs.",
+        "comment": "Kodierung des EKG-Typs mit einer Terminologie ist, falls möglich, bevorzugt. Zum Beispiel: 'Standard EKG' oder '15-Kanal EKG'.",
+        "adl14_code": "at0100"
+    },
+    "id102": {
+        "text": "Befund",
+        "description": "Einzelnes Wort, Satz oder kurze Beschreibung die einen signifikanten Befund des EKG Ergebnisses darstellt.",
+        "comment": "Zum Beispiel: 'Normales EKG', 'Mehrdeutiges EKG' oder 'Abnormes EKG'; 'Spikes von Schrittmacher Signal'; 'ST-Senkung'; oder 'Vorhofflimmern'. Die Kodierung des Befundes mit einer Terminologie ist, falls möglich, bevorzugt.",
+        "adl14_code": "at0101"
+    },
+    "id103": {
+        "text": "Technische Qualität",
+        "description": "Einzelnes Wort, Satz oder kurze Beschreibung, die ein signifikantes technisches Qualitätsproblem darstellt, welches das EKG Ergebnis beeinträchtigt.",
+        "comment": "Zum Beispiel: Kodierung aus der IHE EKG Codetabelle, wie 'Unvollständiges EKG'; 'Gliedmaßenelektroden vertauscht'; oder 'Muskeltremor'",
+        "adl14_code": "at0102"
+    },
+    "at103": {
+        "text": "ST-Hebung",
+        "description": "Die ST-Strecke weist eine Anhebung auf.",
+        "adl14_code": "at0103"
+    },
+    "at104": {
+        "text": "ST-Senkung",
+        "description": "Die ST-Strecke weist eine Absenkung auf.",
+        "adl14_code": "at0104"
+    },
+    "id106": {
+        "text": "Globaler RR-Abstand",
+        "description": "Der RR-Abstand ist der Abstand zwischen aufeinanderfolgenden R-Wellen im EKG as Ganzes (mehrere Ableitungen).",
+        "comment": "Der RR-Abstand wird als der zeitliche Abstand zwischen aufeinanderfolgenden R-Wellen gemessen.",
+        "adl14_code": "at0105"
+    },
+    "id107": {
+        "text": "ST 60ms",
+        "description": "Erhebung oder Vertiefung des ST-Segments 80 ms nach Ende des QRS-Komplexes (J-Punkt).",
+        "adl14_code": "at0106"
+    },
+    "id108": {
+        "text": "Position",
+        "description": "Die Position des Patienten zum Zeitpunkt der Messung.",
+        "adl14_code": "at0107"
+    },
+    "at108": {
+        "text": "Stehend",
+        "description": "Stehend zum Zeitpunkt der EKG Messung.",
+        "adl14_code": "at0108"
+    },
+    "at109": {
+        "text": "Sitzend",
+        "description": "Sitzend (zum Beispiel auf einem Stuhl oder Bett) zum Zeitpunkt der EKG Messung.",
+        "adl14_code": "at0109"
+    },
+    "at110": {
+        "text": "Angelehnt",
+        "description": "Angelehnte Position zum Zeitpunkt der EKG Messung.",
+        "adl14_code": "at0110"
+    },
+    "at111": {
+        "text": "Liegend",
+        "description": "Flach liegend zum Zeitpunkt der EKG Messung.",
+        "adl14_code": "at0111"
+    },
+    "at112": {
+        "text": "Liegend mit Neigung nach links",
+        "description": "Flach liegend mit einer bestimmten Neigung, meist in Richtung der linken Körperseite.",
+        "adl14_code": "at0112"
+    },
+    "id114": {
+        "text": "Weitere Details",
+        "description": "Weitere struktukturierte Details über das EKG Ergebnis.",
+        "adl14_code": "at0113"
+    },
+    "id115": {
+        "text": "Ableitungsdetails",
+        "description": "Weitere strukturierte Details über die jeweilige Ableitung.",
+        "adl14_code": "at0114"
+    },
+    "id116": {
+        "text": "Kommentar zur Ableitung",
+        "description": "Weitere Informationen über die Ergebnisse der Ableitung, die noch nicht in anderen Feldern erfasst wurden.",
+        "adl14_code": "at0115"
+    },
+    "id117": {
+        "text": "Schrittmacher Stimulation",
+        "description": "Beschreibung der Schrittmacher Aktivität.",
+        "comment": "Dieser Freitext kann im Template weiter kodiert werden um einen Vorhandensein/Nicht-Vorhandensein Wert zu ermöglichen, wenn dies für Reporting Zwecke notwendig ist.",
+        "adl14_code": "at0116"
+    },
+    "at9000": {
+        "text": "* Frequency (en)",
+        "description": "* Frequency (en)",
+        "adl14_code": "at9000"
+    },
+    "at9001": {
+        "text": "* Time (en)",
+        "description": "* Time (en)",
+        "adl14_code": "at9001"
+    },
+    "at9002": {
+        "text": "* Angle, plane (en)",
+        "description": "* Angle, plane (en)",
+        "adl14_code": "at9002"
+    },
+    "ac9003": {
+        "text": "Pro Ableitung (synthesised)",
+        "description": "Details zu den gemessenen Parametern für jede genannte Ableitung (angegeben in der Einschränkung des Laufzeitnamens). (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "at9004": {
+        "text": "* Electric potential (en)",
+        "description": "* Electric potential (en)",
+        "adl14_code": "at9004"
+    },
+    "at9005": {
+        "text": "* Electric potential time (en)",
+        "description": "* Electric potential time (en)",
+        "adl14_code": "at9005"
+    },
+    "ac9006": {
+        "text": "ST-Segment Morphologie (synthesised)",
+        "description": "Form des ST-Segments. (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "ac9007": {
+        "text": "Position (synthesised)",
+        "description": "Die Position des Patienten zum Zeitpunkt der Messung. (synthesised)",
+        "adl14_code": "ac9007"
+    }
+}

@@ -1,0 +1,114 @@
+{
+    "id1": {
+        "text": "Lenke classification system",
+        "description": "A system for classification of adolescent idiopathic scoliosis.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Curve type",
+        "description": "Based on evaluation of each of the three major spinal column regions; Proximal Thoracic, Main Thoracic, and Thoracolumbar/Lumbar.",
+        "adl14_code": "at0004"
+    },
+    "id12": {
+        "text": "Lumbar spine modifier",
+        "description": "Based on the position of the center sacral vertical line (CSVL) to the apex of the lumbar curve.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "A",
+        "description": "Between pedicles.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "B",
+        "description": "Touches apical body(ies).",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "C",
+        "description": "Completly medial.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Thoracic sagittal modifier",
+        "description": "Based on the T5–T12 sagittal Cobb measurement on the standing lateral radiograph.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "-",
+        "description": "(Hypo), < 10°.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "N",
+        "description": "(Normal), 10° - 40°.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "+",
+        "description": "(Hyper), < 40°.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Classification",
+        "description": "Concatenation of the three discrete components.",
+        "comment": "For example: 1B+.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR equivalents.",
+        "adl14_code": "at0020"
+    },
+    "at22": {
+        "text": "1",
+        "description": "Main Thoracic.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "2",
+        "description": "Double Thoracic.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "3",
+        "description": "Double Major.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "4",
+        "description": "Triple Major.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "5",
+        "description": "Thoracolumbar/Lumbar.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "6",
+        "description": "Thoracolumbar/Lumbar-Main Thoracic.",
+        "adl14_code": "at0027"
+    },
+    "ac9000": {
+        "text": "Curve type (synthesised)",
+        "description": "Based on evaluation of each of the three major spinal column regions; Proximal Thoracic, Main Thoracic, and Thoracolumbar/Lumbar. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Lumbar spine modifier (synthesised)",
+        "description": "Based on the position of the center sacral vertical line (CSVL) to the apex of the lumbar curve. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Thoracic sagittal modifier (synthesised)",
+        "description": "Based on the T5–T12 sagittal Cobb measurement on the standing lateral radiograph. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

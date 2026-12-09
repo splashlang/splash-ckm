@@ -1,0 +1,12 @@
+{
+    "language": "[ISO_639-1::ca]",
+    "purpose": "Identificar individus amb patrons perillosos i perjudicials de consum d'alcohol, indicadors de dependència de l'alcohol i algunes conseqüències del consum perjudicial.",
+    "use": "S'utilitza per registrar els resultats de la prova de cribratge AUDIT (o del subconjunt AUDIT-C) com a mitjà per identificar persones amb patrons perillosos i perjudicials de consum d'alcohol, indicadors de dependència de l'alcohol i algunes conseqüències del consum perjudicial. La prova es pot dur a terme durant una entrevista oral o com a qüestionari autoinformat.\r\n\r\nCadascuna de les preguntes de la prova AUDIT es registrarà com un element de dades independent. Per raons pragmàtiques, en aquest arquetip, cada element de dades no s'etiqueta com a pregunta completa, sinó com un resum del tema de la pregunta. La pregunta completa a què es refereix cada element de dades s'identifica a la 'Descripció' de cada element de dades. Per exemple: \"Durant el darrer any, amb quina freqüència va consumir sis o més copes en la mateixa ocasió?\" es representa com a element de dades 'Consum excessiu'.\r\n\r\nEl test AUDIT-C és una versió reduïda del test AUDIT complet, on només s'utilitzen les tres primeres preguntes relacionades amb el consum.",
+    "misuse": "No s'ha d'utilitzar per registrar un diari de consum d'alcohol: utilitzeu OBSERVATION.alcohol_use.\r\n\r\nNo s'ha d'utilitzar per registrar una visió general del patró de consum d'alcohol de l'individu; per fer-ho, utilitzeu EVALUATION.alcohol_consumption_summary.",
+    "keywords": [
+        "AUDIT",
+        "AUDIT-C",
+        "alcohol",
+        "embriaguesa"
+    ]
+}

@@ -1,0 +1,71 @@
+{
+    "id1": {
+        "text": "Klinische Evidenz",
+        "description": "Details über Befunde, die eine klinische Feststellung stützen.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Beschreibung der Methode",
+        "description": "Narrative Beschreibung der Methode(n), die zur Festellung der Evidenz verwendet wurde(n).",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Befund",
+        "description": "Identifizierung des Befundes, der die Feststellung stützt",
+        "comment": "Es wird nach Möglichkeit empfohlen den Befund mit einer Terminologie zu kodieren.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Befundbeschreibung",
+        "description": "Narrative Beschreibung des Befundes.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Ergebnis",
+        "description": "Messung oder Wert, der mit dem Befund verbunden ist.",
+        "comment": "Zum Beispiel: Mantoux-Testergebnis.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Feststellungsdatum",
+        "description": "Das Datum, an dem der Befund klinisch festgestellt wurde.",
+        "comment": "Zum Beispiel: Das Datum, an dem der Befund vom Arzt gemacht oder ihm zur Verfügung gestellt wurde.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Zitat",
+        "description": "Detaillierte Daten über die in einem anderen Teil der Gesundheitsakte enthaltenen Beweise sind verfügbar.",
+        "adl14_code": "at0007"
+    },
+    "id19": {
+        "text": "Multimediale Darstellung",
+        "description": "Digitales Bild, Video oder Diagramm, welches die klinischen Evidenz darstellt.",
+        "adl14_code": "at0018"
+    },
+    "id23": {
+        "text": "Methode",
+        "description": "Art der Untersuchung oder Recherche, die zur Feststellung der Evidenz verwendet wird.",
+        "comment": "Erwägen Sie 'Methode' mit einer Terminologie zu kodieren, wenn möglich. Zum Beispiel: Körperliche Untersuchung, Röntgenaufnahme der Brust, Ergebnis der Histopathologie, Koloskopie.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Informationen über die Befunde, welche noch nicht an anderer Stelle dokumentiert wurden.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Zusätzliche Angaben",
+        "description": "Zusätzliche strukturierte Angaben zu den Ergebnissen.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Strukturiertes Ergebnis",
+        "description": "Strukturierte Angaben über das Ergebnis.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Klinisch relevantes Datum/Uhrzeit",
+        "description": "Das Datum/Uhrzeit, zu der das Ergebnis als Beweis für die Feststellung aufgenommen wurde.",
+        "adl14_code": "at0026"
+    }
+}

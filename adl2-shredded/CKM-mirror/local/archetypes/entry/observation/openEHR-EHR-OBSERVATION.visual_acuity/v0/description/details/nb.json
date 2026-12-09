@@ -1,0 +1,28 @@
+{
+    "language": "[ISO_639-1::nb]",
+    "purpose": "For å registrere resultatet av visusundersøkelser, som vanligvis utføres ved å tallfeste individets evne til å oppdage, skille eller gjenkjenne visuelle forskjeller eller symboler.",
+    "use": "Brukes for å registrere én enkelt visusundersøkelse per hendelse.\r\n\r\nBrukes både for undersøkelser som søker å finne den høyest oppnåelige visus, og for undersøkelser der visus under spesielle betingelser er av interesse.\r\n\r\nBruk clusteret 'Resultat' for å registrere undersøkelsens primære notasjon, vanligvis ved å fylle ut kun ett av de underliggende elementene per hendelse.\r\n\r\nBruk clusteret 'Avledet resultat' for å registrere et vilkårlig antall omregninger eller avledninger til andre notasjoner.\r\n\r\nBruk SLOT-en 'Supplerende resultater' for strukturerte resultater som ikke dekkes av andre elementer.\r\n\r\nBruk SLOT-en 'Synshjelpemiddel per øye' for å registrere hva som var plassert foran øyet eller øynene under undersøkelsen.\r\nDette gjør det mulig å registrere fleksible kombinasjoner av hjelpemidler, inkludert flere korreksjoner foran samme øye.\r\n\r\nDet anbefales å fylle ut elementet 'Type synshjelpemiddel' i alle tilfeller.\r\nBruk verdien \"uten korreksjon\" for ukorrigerte undersøkelser der ingenting var plassert foran øyet eller øynene som ble undersøkt.\r\n\r\nBruk denne arketypen for undersøkelser av minste synbare, oppløsbare eller gjenkjennbare visus, så vel som lesevisus, men vurder å angi dette ved hjelp av elementet 'Perseptuell oppgave'.",
+    "misuse": "Brukes ikke for å registrere flere visusundersøkelser i én hendelse.\r\n\r\nClusteret \"Resultat\" skal ikke brukes for å registrere den samme visusundersøkelsen i flere omregnede enheter - kun den primære notasjonen skal dokumenteres der. Dersom det samme resultatet skal omregnes til andre enheter, brukes clusteret \"Avledet resultat\" for alle omregnede resultater.\r\n\r\nBrukes ikke for å registrere vurdering av fikseringsatferd eller observasjon av øyebevegelser (for eksempel fikserer og følger, sentral stabil vedvarende fiksering). Det finnes ingen egnet arketype for dette i skrivende stund.\r\n\r\nBrukes ikke for å registrere vurdering av lysprojeksjon; bruk 'OBSERVATION.light_projection_test' i stedet.",
+    "keywords": [
+        "øye",
+        "syn",
+        "synsstyrke",
+        "visus",
+        "VA",
+        "oftalmologisk",
+        "visuell",
+        "Snellen",
+        "lav kontrast",
+        "defokus",
+        "pinhole",
+        "lyssans",
+        "gitter",
+        "BCVA",
+        "BRVA",
+        "EDTRS",
+        "logMAR",
+        "desimal",
+        "logRAD",
+        "lesing"
+    ]
+}

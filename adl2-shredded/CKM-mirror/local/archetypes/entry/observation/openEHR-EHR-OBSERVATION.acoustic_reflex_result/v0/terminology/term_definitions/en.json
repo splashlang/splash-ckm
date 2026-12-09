@@ -1,0 +1,396 @@
+{
+    "id1": {
+        "text": "Acoustic reflex test result",
+        "description": "Record of measurements from an acoustic reflex test, and their clinical interpretation.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any Point-in-time Event",
+        "description": "Default, unspecified point in time event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Test Result Name",
+        "description": "Identification of the acoustic reflex test performed.",
+        "comment": "The name of the test identifies the of type of stimulus used - either an acoustic or non acoustic stimulus.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "Acoustic Reflex Test",
+        "description": "Test of the reflex elicited from the stapedius muscle in response to an acoustic stimulus.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Non Acoustic Reflex Test",
+        "description": "Test of the reflex elicited from the stapedius muscle in response to a non-acoustic stimulus e.g. tactile or orbital air-jet.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Result Details",
+        "description": "The test measurements and interpretations which can be recorded per ear, and includes ipsilateral and contralateral testing.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Test Ear Configuration",
+        "description": "Identification of the ear to which the stimulus is presented and the ear where the probe is situated.",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "Left Ipsilateral",
+        "description": "Stimulus presented to the left ear; probe is situated in left ear.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Right Ipsilateral",
+        "description": "Stimulus presented to the right ear; probe is situated in right ear.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Left Contralateral",
+        "description": "Stimulus presented to the left ear; probe is situated in right ear.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Right Contralateral",
+        "description": "Stimulus presented to the right ear; probe is situated in left ear.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Diagnostic Test",
+        "description": "Reflex test that measures threshold levelss, reflex latency, reflex amplitude and reflex decay.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Screening Result",
+        "description": "Reflex test that identifies the presence or absence of a reflex at a predetermined stimulation level.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Result",
+        "description": "Result of the test.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Present",
+        "description": "The reflex has been observed as present.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Absent",
+        "description": "The reflex has not been observed.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "No Screening Result",
+        "description": "No screening test result is available for the test ear configuration.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Reason For No Test Result",
+        "description": "Reason why no screening test result is available for the test ear configuration.",
+        "comment": "For example: ran out of time.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Threshold Level",
+        "description": "The lowest stimulation level at which a reflex could be measured by the probe.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Clinical Interpretation",
+        "description": "Clinical interpretation of all diagnostic results for the specified test ear configuration.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Test Signal",
+        "description": "Identification of the stimulation signal used for the test.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Broad Band Noise",
+        "description": "Noise with components over a wide range of frequencies.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Narrow Band Noise",
+        "description": "Noise centred on a specified frequency.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Pure Tone - 500 Hz",
+        "description": "A pure tone signal set at 500Hz.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Pure Tone - 1000 Hz",
+        "description": "A pure tone signal set at 1000Hz.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Pure Tone - 2000Hz",
+        "description": "A pure tone signal set at 2000Hz.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Pure Tone - 4000Hz",
+        "description": "A pure tone signal set at 4000Hz.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Reflex Latency",
+        "description": "Length of time from onset of the stimulation tone to the onset of the middle ear muscle reflex.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Reflex Decay",
+        "description": "Length of time that the reflex amplitude can be sustained.",
+        "adl14_code": "at0030"
+    },
+    "id32": {
+        "text": "No Diagnostic Result",
+        "description": "No diagnostic test result is available for the test ear configuration.",
+        "adl14_code": "at0031"
+    },
+    "id33": {
+        "text": "Reason For No Test Result",
+        "description": "Reason why no diagnostic test result is available for the test ear configuration.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Overall Interpretation",
+        "description": "Overall clinical interpretation of all of the results.",
+        "comment": "Coding with a terminology is preferred, where possible.",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Intensity",
+        "description": "Clinical interpretation of reflex threshold during diagnostic testing, based on intensity.",
+        "adl14_code": "at0034"
+    },
+    "id36": {
+        "text": "Result",
+        "description": "The result of the test.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Comment",
+        "description": "Additional narrative about the test results and intepretation not captured in other fields.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Test Result Image",
+        "description": "Digital representation of the entire result.",
+        "comment": "Note: Multiple images can be recorded.",
+        "adl14_code": "at0037"
+    },
+    "at38": {
+        "text": "Normal Range",
+        "description": "The intensity range in dB at which a reflex is expected in a normal hearing ear.",
+        "adl14_code": "at0038"
+    },
+    "at39": {
+        "text": "Absent",
+        "description": "No reflex was elicited in response to a stimulation tone.",
+        "adl14_code": "at0039"
+    },
+    "at40": {
+        "text": "Elevated",
+        "description": "Reflex was elicited at an elevated stimulation level.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Sensation Level",
+        "description": "Clinical interpretation of reflex Threshold Level result based on sensation level.",
+        "comment": "Sensation level is the difference between the intensity of the stimulation tone and the patient's hearing threshold as measured on the audiogram.",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Normal",
+        "description": "The reflex was observed at a sensation level expected in a normal hearing ear.",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "Reduced",
+        "description": "The reflex was observed at a reduced sensation level compared to a normal hearing ear.",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "Elevated",
+        "description": "The reflex was observed at a higher sensation level than expected for a normal hearing ear.",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "Absent",
+        "description": "No reflex was elecited in response to a stimulation tone.",
+        "adl14_code": "at0045"
+    },
+    "id47": {
+        "text": "Clinical Interpretation",
+        "description": "Clinical interpretation of the screening test result.",
+        "adl14_code": "at0046"
+    },
+    "id49": {
+        "text": "Calibration Reference dB",
+        "description": "Scale used for acoustic calibration of the test signal.",
+        "adl14_code": "at0048"
+    },
+    "at49": {
+        "text": "dB SPL",
+        "description": "The test stimuli are calibrated using the sound pressure level scale.",
+        "adl14_code": "at0049"
+    },
+    "at50": {
+        "text": "dB HL",
+        "description": "The test stimuli are calibrated using the hearing level scale.",
+        "adl14_code": "at0050"
+    },
+    "id52": {
+        "text": "Criteria for Screening Assessment Pass",
+        "description": "The criteria by which the Screening Assessment is passed.",
+        "comment": "These criteria are usually defined by authoritative guidelines, a central authority or by the local hearing program.",
+        "adl14_code": "at0051"
+    },
+    "id53": {
+        "text": "Intensity",
+        "description": "The loudness of the screening stimulus.",
+        "adl14_code": "at0052"
+    },
+    "id54": {
+        "text": "Frequency",
+        "description": "The frequency of the test signal.",
+        "adl14_code": "at0053"
+    },
+    "id55": {
+        "text": "Test Signal Type",
+        "description": "The type of stimulation used to elicit a reflex.",
+        "comment": "For example: Pure Tone",
+        "adl14_code": "at0054"
+    },
+    "id56": {
+        "text": "Immittance Machine",
+        "description": "Details of immittance machine used to conduct the test.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "Confounding Factors",
+        "description": "Description of incidental factors that may be contributing to the test result.",
+        "comment": "For example: The infant was crying at the time of testing.",
+        "adl14_code": "at0056"
+    },
+    "id58": {
+        "text": "Comment",
+        "description": "Additional narrative about the method of testing not captured in other fields.",
+        "adl14_code": "at0057"
+    },
+    "id59": {
+        "text": "Probe Tone Frequency",
+        "description": "The frequency of the probe tone.",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "226Hz",
+        "description": "The probe tone frequency was set at 226Hz.",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "1000Hz",
+        "description": "The probe tone frequency was set at 1000Hz.",
+        "adl14_code": "at0060"
+    },
+    "id62": {
+        "text": "Normal Range Definition",
+        "description": "Definition of the 'Normal Range' value specified within the Intensity data element used for Clinical Interpretation of the Diagnostic Test.",
+        "adl14_code": "at0061"
+    },
+    "id64": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.",
+        "adl14_code": "at0063"
+    },
+    "ac9000": {
+        "text": "Test Result Name (synthesised)",
+        "description": "Identification of the acoustic reflex test performed. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Test Ear Configuration (synthesised)",
+        "description": "Identification of the ear to which the stimulus is presented and the ear where the probe is situated. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Test Signal (synthesised)",
+        "description": "Identification of the stimulation signal used for the test. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "at9003": {
+        "text": "Loudness",
+        "description": "Loudness",
+        "adl14_code": "at9003"
+    },
+    "at9004": {
+        "text": "Time",
+        "description": "Time",
+        "adl14_code": "at9004"
+    },
+    "ac9005": {
+        "text": "Intensity (synthesised)",
+        "description": "Clinical interpretation of reflex threshold during diagnostic testing, based on intensity. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "Sensation Level (synthesised)",
+        "description": "Clinical interpretation of reflex Threshold Level result based on sensation level. (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "ac9007": {
+        "text": "Result (synthesised)",
+        "description": "Result of the test. (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "at9008": {
+        "text": "Term binding for openEHR::425, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::425, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9008"
+    },
+    "at9009": {
+        "text": "Term binding for openEHR::426, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::426, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9009"
+    },
+    "at9010": {
+        "text": "Term binding for openEHR::427, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::427, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9010"
+    },
+    "at9011": {
+        "text": "Term binding for openEHR::428, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::428, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9011"
+    },
+    "at9012": {
+        "text": "Term binding for openEHR::429, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::429, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9012"
+    },
+    "at9013": {
+        "text": "Term binding for openEHR::518, translation not known in ADL 1.4 -> ADL 2 converter",
+        "description": "Term binding for openEHR::518, translation not known in ADL 1.4 -> ADL 2 converter",
+        "adl14_code": "at9013"
+    },
+    "ac9014": {
+        "text": "Test Result Image (synthesised)",
+        "description": "Digital representation of the entire result. (synthesised)",
+        "adl14_code": "ac9014"
+    },
+    "ac9015": {
+        "text": "Calibration Reference dB (synthesised)",
+        "description": "Scale used for acoustic calibration of the test signal. (synthesised)",
+        "adl14_code": "ac9015"
+    },
+    "ac9016": {
+        "text": "Probe Tone Frequency (synthesised)",
+        "description": "The frequency of the probe tone. (synthesised)",
+        "adl14_code": "ac9016"
+    }
+}

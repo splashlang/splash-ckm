@@ -1,0 +1,92 @@
+{
+    "id1": {
+        "text": "Zeitablauf - täglich",
+        "description": "Strukturierte Informationen über den geplanten Zeitablauf einer therapeutischen oder diagnostischen Aktivität innerhalb eines Zeitraums von 24 Stunden.",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Frequenz",
+        "description": "Die Häufigkeit, mit der die Aktivität pro ein Zeitraum durchgeführt werden soll.",
+        "comment": "Zum Beispiel: \"4 mal pro Tag\" oder \"3 bis 4 mal pro Stunde\".",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Bestimmte Uhrzeit",
+        "description": "Eine bestimmte Uhrzeit oder ein bestimmtes Zeitintervall für das Stattfinden der Aktivität.",
+        "comment": "Zum Beispiel: \"08:00\" oder \"15:00 - 16:00\".",
+        "adl14_code": "at0004"
+    },
+    "id15": {
+        "text": "Intervall",
+        "description": "Das Zeitintervall oder der minimale und maximale Zeitspanne zwischen jeder geplanten Aktivität.",
+        "comment": "Zum Beispiel: \"Alle 4 Stunden\" oder \"Alle 4 bis 6 Stunden\".",
+        "adl14_code": "at0014"
+    },
+    "id24": {
+        "text": "Ist der genaue Zeitablauf entscheidend?",
+        "description": "Ist der genaue Zeitablauf der Aktivität entscheidend für die Wirksamkeit oder für die Sicherheit oder das Wohlbefinden des Patienten?",
+        "comment": "Zum Beispiel bei der Verabreichung von Antiparkinson-Medikamenten.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Bei Bedarf",
+        "description": "Als \"Wahr\" darstellen, wenn die Aktivität nur ausgeführt werden soll, wenn das \"Kriterium \"Bei Bedarf\"\" erfüllt ist.",
+        "comment": "In einigen Kulturen als \"PRN\" (\"pro re nata\", lateinisch: \"unter den gegenwärtigen Umständen\") oder \"PN\" (\"per necessare\", lateinisch: \"wenn erforderlich\") bezeichnet.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Kriterium \"Bei Bedarf\"",
+        "description": "Die Bedingung, die eine Aktivität \"Bei Bedarf\" auslöst.",
+        "comment": "Zum Beispiel: \"bei Schmerzen\".",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Name des Ereignisses",
+        "description": "Der Name des Ereignisses, das die Aktivität auslöst.",
+        "comment": "Zum Beispiel: \"Vor jeder Mahlzeit\", \"vor dem Schlafengehen\", \"am Morgen\". Es versteht sich, dass diese Begriffe in verschiedenen Kulturen möglicherweise nicht unbedingt den gleichen Zeiten entsprechen. Gegebenenfalls wird die Kodierung mit einer Terminologie empfohlen, z. B. mit HL7 Named Events.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Beschreibung des Zeitablaufs",
+        "description": "Beschreibung des täglichen Zeitablaufs. Dieses Element soll es ermöglichen, die Strukturen für verschiedene Zeitabläufe zu verwenden, ohne notwendigerweise die Struktur der Zeitabläufe zu spezifizieren.",
+        "comment": "Zum Beispiel: \"Morgens und abends nehmen\".",
+        "adl14_code": "at0027"
+    },
+    "id36": {
+        "text": "Ein/Aus-Zyklus",
+        "description": "Ein Aktivitätszyklus, bei dem ein Ein/Aus-Zyklus erforderlich ist.",
+        "comment": "Zum Beispiel: \"Einen Eisbeutel 20 Minuten lang auflegen, eine Stunde lang weglassen, wiederholen\".",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Ein",
+        "description": "Der Zeitraum, in dem die Aktivität ausgeführt werden soll.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Aus",
+        "description": "Der Zeitraum, in dem die Aktivität NICHT stattfinden soll.",
+        "adl14_code": "at0037"
+    },
+    "id39": {
+        "text": "Wiederholungen",
+        "description": "Die Häufigkeit, mit der der Ein/Aus-Zyklus wiederholt werden soll.",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Bestimmtes Ereignis",
+        "description": "Ein bestimmtes, benanntes Zeitereignis, auf das sich die Aktivität bezieht und stattfinden soll.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Zeitspanne",
+        "description": "Das Zeitintervall vor oder nach dem Ereignis, in dem die Aktivität ausgeführt werden soll. Negative Intervalle können verwendet werden, um anzugeben, dass die Aktivität vor dem genannten Ereignis ausgeführt werden soll.",
+        "comment": "Zum Beispiel: \"30 Minuten nach dem Essen = Mahlzeit + 30 Minuten\", \"2 Stunden vor dem Schlafengehen = Schlafenszeit - 2 Stunden\".",
+        "adl14_code": "at0040"
+    },
+    "at9000": {
+        "text": "* Frequency (en)",
+        "description": "* Frequency (en)",
+        "adl14_code": "at9000"
+    }
+}

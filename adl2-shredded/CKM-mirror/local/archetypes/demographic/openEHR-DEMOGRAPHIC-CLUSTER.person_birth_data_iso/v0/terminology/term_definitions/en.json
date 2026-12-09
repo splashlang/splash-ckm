@@ -1,0 +1,52 @@
+{
+    "id1": {
+        "text": "Birth data",
+        "description": "Birth demographic data.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Birth date",
+        "description": "The date of birth of a person.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Country of birth",
+        "description": "The country where a person was born.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Birth plurality",
+        "description": "An indicator of multiple birth, showing the total number of births resulting from a single pregnancy.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Birth order",
+        "description": "The sequential order of this person in a multiple birth regardless of live or still birth.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Date of birth follow-up indicator",
+        "description": "Flag that indicates when the current date of birth requires follow-up to obtain a more accurate date.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Country specific data",
+        "description": "Additional birth data that are country specific.",
+        "adl14_code": "at0006"
+    },
+    "ac0": {
+        "text": "Country codes",
+        "description": "valid codes for countries.",
+        "adl14_code": "ac0000"
+    },
+    "ac1": {
+        "text": "Birth plurality codes",
+        "description": "valid codes for birth plurality.",
+        "adl14_code": "ac0001"
+    },
+    "ac2": {
+        "text": "Birth order codes",
+        "description": "valid codes for birth order.",
+        "adl14_code": "ac0002"
+    }
+}

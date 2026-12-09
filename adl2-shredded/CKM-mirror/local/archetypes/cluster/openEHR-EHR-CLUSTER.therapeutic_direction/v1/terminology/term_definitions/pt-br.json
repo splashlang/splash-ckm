@@ -1,0 +1,73 @@
+{
+    "id1": {
+        "text": "Orientação terapêutica",
+        "description": "Detalhes estruturados de uma única orientação terapêutica para um item prescrito, como um medicamento ou uma solicitação de transfusão de sangue.",
+        "adl14_code": "at0000"
+    },
+    "id58": {
+        "text": "Ordem de execução da Orientação",
+        "description": "A posição desta orientação na sequência geral de orientações.",
+        "comment": "Por exemplo: '' 1 '' 2 ',' 3 '.\r\nQuando múltiplas orientações de dosagem são expressas, a \"seqüência de instruções\" torna a ordem na qual estas devem ser executados explicitas. Por exemplo: (1) 1 comprimido diariamente por 3 dias, (2) 1 comprimido duas vezes ao dia por 4 dias, (3) 1 comprimido por 7 dias.",
+        "adl14_code": "at0057"
+    },
+    "id67": {
+        "text": "Duração da Instrução",
+        "description": "Período de tempo no qual esta orientação se aplica.",
+        "comment": "Por exemplo: 'por 7 dias', 'uso contínuo'. Um exemplo de um conjunto de múltiplas orientações, com diferentes durações, pode ser ... 1 comprimido por dia durante 3 dias, 2 comprimidos por dia durante 4 dias e depois 3 comprimidos de uso contínuo.",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "Uso contínuo",
+        "description": "Esta instrução indica que trata-se de uso contínuo, ou seja que deve ser seguida indefinidamente.",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "Uso contínuo - não deve ser descontinuado.",
+        "description": "A orientação deve ser continuada indefinidamente com uma recomendação forte que não seja interrompida.",
+        "adl14_code": "at0068"
+    },
+    "id91": {
+        "text": "Orientações de repetição",
+        "description": "Detalhes estruturados sobre o padrão de repetição para cada conjunto de orientações diárias.",
+        "comment": "Por exemplo: 'a cada 3 dias', 'às quintas-feiras e domingos', '3 dias após o início da menstruação'.",
+        "adl14_code": "at0090"
+    },
+    "id157": {
+        "text": "Detalhes adicionais",
+        "description": "Detalhes adicionais sobre uma orientação a respeito de um tem prescrito.",
+        "comment": "Por exemplo, instruções condicionais, tais como taxas de infusão de insulina / glicose dependentes da glicemia, ou instruções detalhadas de administração para preparações específicas.",
+        "adl14_code": "at0156"
+    },
+    "id173": {
+        "text": "*Number of administrations (en)",
+        "description": "*The number of administrations to be given for this direction. (en)",
+        "comment": "Exemplo: 'Administrar uma vez somente = 1 ou '400mg a cada 12h por 3 doses' = 3",
+        "adl14_code": "at0172"
+    },
+    "id177": {
+        "text": "*Dosage(en)",
+        "description": "*The combination of a medication dose and administration timing for a single day.(en)",
+        "adl14_code": "at0176"
+    },
+    "id178": {
+        "text": "*Review criterion (en)",
+        "description": "*After a number of administrations for when a review is required. (en)",
+        "comment": "*For example: '3 administrations' or 'Two weeks'. (en)",
+        "adl14_code": "at0177"
+    },
+    "id179": {
+        "text": "*Order start date/time (en)",
+        "description": "*The date and optional time to commence the administration. (en)",
+        "adl14_code": "at0178"
+    },
+    "id180": {
+        "text": "*Order stop date/time (en)",
+        "description": "*The date and optional time when it is planned to cease the administration. (en)",
+        "adl14_code": "at0179"
+    },
+    "ac9000": {
+        "text": "Duração da Instrução (synthesised)",
+        "description": "Período de tempo no qual esta orientação se aplica. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

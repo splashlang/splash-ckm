@@ -1,0 +1,31 @@
+{
+    "id1": {
+        "text": "Genomic inversion variant",
+        "description": "Eine menschliche genetische Sequenzänderung, bei der mehr als ein Nukleotid die ursprüngliche Sequenz durch das umgekehrte Komplement der ursprünglichen Sequenz ersetzt, verglichen mit einer genomischen Referenzsequenz.",
+        "comment": "For example: changing \"TCAG\" to \"CTGA\".",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Start position",
+        "description": "Position of the first nucleotide of the inverted range.",
+        "comment": "For example: for a variant where the reference sequence \"CAtcagCCT\" is changed to \"CActgaCCT\", the start position is 3.",
+        "adl14_code": "at0001"
+    },
+    "id5": {
+        "text": "End position",
+        "description": "Position of the last nucleotide of the inverted range.",
+        "comment": "For example: for a variant where the reference sequence \"CAtcagCCT\" is changed to \"CActgaCCT\", the end position is 6.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Inverted sequence",
+        "description": "The inverted sequence.",
+        "comment": "For example: for a variant where the reference sequence \"CAtcagCCT\" is changed to \"CActgaCCT\", the inverted sequence is \"TCAG\".",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Reference sequence",
+        "description": "The sequence file used as a reference to describe this variant.",
+        "adl14_code": "at0007"
+    }
+}

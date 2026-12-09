@@ -1,0 +1,195 @@
+{
+    "id1": {
+        "text": "Serviceverzoek",
+        "description": "Verzoek om een gezondheidsgerelateerde dienst of activiteit te leveren door een arts, organisatie of instantie.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Huidige Activity",
+        "description": "Huidige Activity",
+        "adl14_code": "at0001"
+    },
+    "id11": {
+        "text": "Identificatie verzoeksaanvrager",
+        "description": "De lokale identificatie die is toegewezen door het aanvragende klinische systeem.",
+        "comment": "Meestal gelijk aan de HL7 Placer Order Identifier.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Identificatie verzoek ontvanger",
+        "description": "De lokale identificatie die aan het verzoek is toegewezen door de zorgverlener of organisatie die het verzoek voor service ontvangt.",
+        "comment": "Meestal gelijk aan de HL7 Filler Order Identifier.",
+        "adl14_code": "at0011"
+    },
+    "id41": {
+        "text": "*Service due (en)",
+        "description": "*The date/time or description about timing for provision of the requested service/s. (en)",
+        "comment": "*This data element allows for recording of the timing for the service/s, either as a date and time, an interval of date and time, or a text descriptor. In practice, clinicians will often think in terms of ordering services as relative or approximate timing, for example: 'next available', or  in '3 months'. As clinical systems need more exact parameters to operate on, this '3 months' will usually be converted to an exact date 3 months from the date of recording and stored using this data element. If complex timing or sequences of timings are required, use the CLUSTER.service_direction archetype within the 'Complex timing' SLOT and this data element becomes redundant. (en)",
+        "adl14_code": "at0040"
+    },
+    "id63": {
+        "text": "Reden voor aanvraag",
+        "description": "*The specific problem needing attention or the clinical question that requires investigation. (en)",
+        "comment": "*Coding of the 'Reason for request' with an external terminology is desirable, if available. This data element allows multiple occurrences to enable the user to record a multiple responses, if required. (en)",
+        "adl14_code": "at0062"
+    },
+    "id65": {
+        "text": "Omschrijving van de reden",
+        "description": "*Narrative description about the issue or clinical query that needs resolution.  (en)",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Bedoeling",
+        "description": "*Description of the intended outcome of the request. (en)",
+        "comment": "*Coding of the 'Intent' with an external terminology is recommended, if available. This data element allows multiple occurrences to enable the user to record a multiple responses, if required. (en)",
+        "adl14_code": "at0065"
+    },
+    "id69": {
+        "text": "Urgentie",
+        "description": "Urgentie van het verzoek om service.",
+        "comment": "*Specific definitions of emergency and urgent will vary between clinical contexts, clinical systems and the nature of the request itself, so have not been defined in this archetype. More precise timing requirements should be specified using the 'Service due' data element or the CLUSTER.service_direction archetype within the 'Complex timing' SLOT. (en)",
+        "adl14_code": "at0068"
+    },
+    "id77": {
+        "text": "Aanvullende informatie",
+        "description": "Aanvullende informatie volgt op dit verzoek.",
+        "comment": "Noteer als TRUE als aanvullende informatie is geïdentificeerd en wordt doorgestuurd wanneer deze beschikbaar is. Bijvoorbeeld: in afwachting van testresultaten.",
+        "adl14_code": "at0076"
+    },
+    "id79": {
+        "text": "Informatiebeschrijving",
+        "description": "Beschrijving van de aanvullende informatie.",
+        "adl14_code": "at0078"
+    },
+    "id113": {
+        "text": "Uitbreiding",
+        "description": "*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)",
+        "comment": "*For example: local information requirements; or additional metadata to align with FHIR. (en)",
+        "adl14_code": "at0112"
+    },
+    "id117": {
+        "text": "Vereisten voor patiënt",
+        "description": "Taal, vervoer of andere persoonlijke vereisten ter ondersteuning van de aanwezigheid of deelname van de patiënt aan de dienstverlening.",
+        "adl14_code": "at0116"
+    },
+    "id122": {
+        "text": "Servicenaam",
+        "description": "*The name of the service/s requested. (en)",
+        "comment": "*Coding of the 'Service name' with an external terminology is strongly recommended, if available. This data element allows multiple occurrences to enable the user to record a multiple services as part of a single request, if required. (en)",
+        "adl14_code": "at0121"
+    },
+    "id128": {
+        "text": "Status van verzoek",
+        "description": "De status van het serviceverzoek zoals aangegeven door de aanvrager.",
+        "comment": "*Status is used to denote whether this is the initial request, or a follow-up request to change or provide supplementary information. Coding with a terminology is preferred, where possible. (en)",
+        "adl14_code": "at0127"
+    },
+    "id129": {
+        "text": "Distributielijst",
+        "description": "Details van aanvullende clinici, organisaties of instanties die kopieën van communicatie nodig hebben.",
+        "adl14_code": "at0128"
+    },
+    "id133": {
+        "text": "Specifieke details",
+        "description": "Aanvullende details over de gevraagde service.",
+        "adl14_code": "at0132"
+    },
+    "id136": {
+        "text": "Omschrijving",
+        "description": "Narratieve beschrijving van de gevraagde dienst.",
+        "comment": "Dit gegevenspunt moet worden gebruikt om de genoemde service in meer detail te beschrijven, inclusief hoe deze moet worden geleverd, de zorgen van de patiënt en problemen die kunnen optreden bij het leveren van de service.",
+        "adl14_code": "at0135"
+    },
+    "at136": {
+        "text": "Acuut",
+        "description": "Het verzoek vereist onmiddellijke aandacht.",
+        "adl14_code": "at0136"
+    },
+    "at137": {
+        "text": "Urgent",
+        "description": "Het verzoek vereist geprioriteerde aandacht.",
+        "adl14_code": "at0137"
+    },
+    "at138": {
+        "text": "Routine",
+        "description": "Het verzoek vereist geen planning met prioriteit.",
+        "adl14_code": "at0138"
+    },
+    "id142": {
+        "text": "Aanvrager",
+        "description": "Details over de zorgverlener of organisatie die de service aanvraagt.",
+        "adl14_code": "at0141"
+    },
+    "id143": {
+        "text": "Ontvanger",
+        "description": "Details over de arts of organisatie die het serviceverzoek ontvangt.",
+        "adl14_code": "at0142"
+    },
+    "id149": {
+        "text": "*Service type (en)",
+        "description": "Categorie van de gevraagde service.",
+        "comment": "*Coding of the 'Service type' with an external terminology is desirable, if available. If the 'Service name' was coded, it is possible for this data point to be derived from the code. (en)",
+        "adl14_code": "at0148"
+    },
+    "id150": {
+        "text": "Ondersteunende informatie",
+        "description": "Digital document, image, video or diagram supplied as additional information to support or inform the request.",
+        "adl14_code": "at0149"
+    },
+    "id151": {
+        "text": "Opmerking",
+        "description": "Aanvullende opmerking over het serviceverzoek dat niet in andere velden is vastgelegd.",
+        "adl14_code": "at0150"
+    },
+    "id152": {
+        "text": "Complexe timing",
+        "description": "Details over een complexe serviceaanvraag die een reeks timings vereist.",
+        "comment": "*For example: 'hourly vital signs observations for 4 hours, then 4 hourly for 20 hours' or 'every third Wednesday for 3 visits' or 'Day 14-16 of the menstrual cycle'. If complex timing or sequences of timings are required using the CLUSTER.service_direction archetype in this SLOT, the 'Service due' data element becomes redundant. (en)",
+        "adl14_code": "at0151"
+    },
+    "id153": {
+        "text": "Klinische indicatie",
+        "description": "*The symptom, sign or diagnosis that necessitates the requested service. (en)",
+        "comment": "*Coding of the 'Clinical indication' with an external terminology is recommended, if available.  This data element allows multiple occurrences to enable the user to record a multiple responses, if required. (en)",
+        "adl14_code": "at0152"
+    },
+    "id154": {
+        "text": "*Order detail (en)",
+        "description": "*Additional details and instructions about how the services are to be delivered. (en)",
+        "comment": "*Coding of the 'Order detail' with an external terminology is desirable, if available. This data element allows multiple occurrences to enable the user to record a multiple responses, if required. (en)",
+        "adl14_code": "at0153"
+    },
+    "id155": {
+        "text": "*Clinical context (en)",
+        "description": "*Narrative information about the individual and their situation, providing relevant context for the request. (en)",
+        "adl14_code": "at0154"
+    },
+    "id156": {
+        "text": "*Urgent contact (en)",
+        "description": "*Details about the designated contact person or organisation and preferred mode of contact for urgent or emergency notifications related to this request. (en)",
+        "comment": "*For example: if the outcome of the request requires an urgent or emergency response by the requester. (en)",
+        "adl14_code": "at0155"
+    },
+    "id157": {
+        "text": "*Billing guidance (en)",
+        "description": "*A recommendation from the requester to the receiver about the method of payment for the service. (en)",
+        "comment": "*For example: 'Private'; 'Government insurance scheme'; or 'Private insurance'.  (en)",
+        "adl14_code": "at0156"
+    },
+    "id158": {
+        "text": "*Responsible payer (en)",
+        "description": "*Details about the individual or organisation who will assume responsibility for payment of the service. (en)",
+        "comment": "*This data element will only be used if a known payer has been identified. For example: an individual, such as a parent on behalf of a child; or an organisation such as a workplace or government insurance scheme. (en)",
+        "adl14_code": "at0157"
+    },
+    "id159": {
+        "text": "*Eligibility guidance (en)",
+        "description": "*Advice from the requester to the receiver about the individual's eligibility for the requested service. (en)",
+        "adl14_code": "at0158"
+    },
+    "ac9000": {
+        "text": "Urgentie (synthesised)",
+        "description": "Urgentie van het verzoek om service. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

@@ -1,0 +1,874 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=1b7dc82e-55a1-4033-b5ab-67e3194772f9; build_uid=c0d724e8-a2a9-487b-a8b9-57158ea96131)
+	openEHR-EHR-COMPOSITION.t_slovenia_res_revision_hip_arthroplasty_report.v1.0.0
+
+specialize
+	openEHR-EHR-COMPOSITION.report.v1.3.1
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"Initial">
+	original_author = <
+		["name"] = <"????">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template 6ba95d64-2a50-4a0e-bc7f-a022cd456329 (Slovenia RES Revision Hip Arthroplasty Report)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["MetaDataSet:Sample Set"] = <"Template metadata sample set">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"To capture Revision Hip arthroplasty details consistent with the National Arthroplasty Registry of Slovenia (RES).">
+			use = <"See purpose">
+		>
+	>
+
+definition
+	COMPOSITION[at0000.1] matches {
+		content matches {
+			use_archetype SECTION[at0.9000, openEHR-EHR-SECTION.t_slovenia_res-adhoc.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9001, openEHR-EHR-SECTION.t_slovenia_res-adhoc_2.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9002, openEHR-EHR-SECTION.t_slovenia_res-adhoc_3.v1] occurrences matches {0..1} 
+		}
+		/context[at9002]/other_context[at0001]/items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+		}
+	}
+
+rm_overlay
+	rm_visibility = <
+		["/context[at9002]/other_context[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9003]/description[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9003]/protocol[at0024]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9004]/items[at0.9005]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9004]/items[at0.9005]/data[at0001]/events[at0002]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9004]/items[at0.9005]/data[at0001]/events[at0002]/data[at0003]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9004]/items[at0.9005]/data[at0001]/events[at0002]/state[at0013]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9004]/items[at0.9005]/protocol[at0007]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9004]/items[at0.9006]/data[at0002]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9004]/items[at0.9006]/data[at0002]/events[at0003]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9004]/items[at0.9006]/data[at0002]/events[at0003]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9004]/items[at0.9006]/data[at0002]/events[at0003]/state[at0008]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9001]/items[at0.9004]/items[at0.9006]/protocol[at0015]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9007]/protocol[at0053]"] = <
+			visibility = <"hide">
+		>
+	>
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Slovenia RES Revision Hip Arthroplasty Report">
+				description = <"Document to communicate information to others, commonly in response to a request from another party.">
+			>
+			["at0.9000"] = <
+				text = <"Previous procedure details">
+				description = <"Previous procedure details">
+			>
+			["at0.9001"] = <
+				text = <"Revision procedure details">
+				description = <"Revision procedure details">
+			>
+			["at0.9002"] = <
+				text = <"Components removed">
+				description = <"Components removed">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_slovenia_res-adhoc.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Previous procedure details">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-ACTION.t_slovenia_res-informed_consent.v1.0.0
+
+specialize
+	openEHR-EHR-ACTION.informed_consent.v0.0.1-alpha
+
+definition
+	ACTION[at0000.1] matches {
+		/description[at0001]/items[at0002]/value matches {
+			DV_TEXT[at9029] matches {}.default matches {
+				value matches {"Consent to share arthroplasty report"}
+			}
+		}
+		/description[at0001]/items matches {
+			ELEMENT[at0030] occurrences matches {0} 
+			ELEMENT[at0031] occurrences matches {0} 
+			ELEMENT[at0011] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0010] occurrences matches {0} 
+			ELEMENT[at0012] occurrences matches {0} 
+		}
+		/protocol[at0024]/items matches {
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0026] occurrences matches {0} 
+			CLUSTER[at0033] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Consent to share information">
+				description = <"Record of status and details of informed consent from an individual (or the individual's agent/proxy) for a proposed procedure, trial or other healthcare-related activity (including treatments and investigations), based upon a clear appreciation and understanding of the facts, implications, and possible future consequences by the consenting party.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_slovenia_res-height.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.height.v2.1.1
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0018] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0013]/items matches {
+			ELEMENT[at0014] occurrences matches {0} 
+			ELEMENT[at0019] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Height/Length">
+				description = <"Height, or body length, is measured from crown of head to sole of foot.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_slovenia_res-body_weight.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.body_weight.v2.1.12
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0002]/events[at0003]/data[at0001]/items matches {
+			ELEMENT[at0024] occurrences matches {0} 
+		}
+		/data[at0002]/events[at0003]/state[at0008]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Body weight">
+				description = <"Measurement of the body weight of an individual.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_slovenia_res-adhoc_4.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype OBSERVATION[at0.9005, openEHR-EHR-OBSERVATION.t_slovenia_res-height.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9006, openEHR-EHR-OBSERVATION.t_slovenia_res-body_weight.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Patient state (Valdoltra only)">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9005"] = <
+				text = <"Height/Length">
+				description = <"Height/Length">
+			>
+			["at0.9006"] = <
+				text = <"Body weight">
+				description = <"Body weight">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_slovenia_res-adhoc_2.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype ACTION[at0.9003, openEHR-EHR-ACTION.t_slovenia_res-informed_consent.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9004, openEHR-EHR-SECTION.t_slovenia_res-adhoc_4.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Revision procedure details">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9003"] = <
+				text = <"Consent to share information">
+				description = <"Consent to share information">
+			>
+			["at0.9004"] = <
+				text = <"Patient state (Valdoltra only)">
+				description = <"Patient state (Valdoltra only)">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_slovenia_res-hip_arthroplasty.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0.0.1-alpha
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Acetabular component details">
+				description = <"Additional details of hip arthropasty component.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_slovenia_res-device_2.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001.1] 
+			ELEMENT[at0002] occurrences matches {0} 
+			use_archetype CLUSTER[at0009.1, openEHR-EHR-CLUSTER.t_slovenia_res-hip_arthroplasty.v1] occurrences matches {0..1} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020.1] 
+			ELEMENT[at0022.1] 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			allow_archetype CLUSTER[at0009] matches {
+				include
+					archetype_id/value matches {/.*/}
+			}
+		}
+		/items[at0003]/value[at9001]/value matches {preferred "standard", "revision"}
+		/items[at0004]/value[at9004]/value matches {"Zimmer", "Endoplus - S&N", "Link", "Lima", "Cremascoli - Wright", "Biomet", "J&J", "Protek", "Mathys", "Medacta International", "Unior", "Helipro", "Unknown"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Acetabular component">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+			["at0001.1"] = <
+				text = <"Manufacturer device name">
+				description = <"Identification of the medical device, preferably by a common name, a formal fully descriptive name or, if required, by class or category of device.">
+			>
+			["at0020.1"] = <
+				text = <"Barcode number">
+				description = <"Number assigned by the manufacturer which can be found on the device, and should be specific to each device., its label, or accompanying packaging.">
+			>
+			["at0022.1"] = <
+				text = <"Ref number">
+				description = <"The exact number assigned by the manufacturer, as it appears in the manufacturer's catalogue, device labeling, or accompanying packaging.">
+			>
+			["at0009.1"] = <
+				text = <"Acetabular component details">
+				description = <"Acetabular component details">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_slovenia_res-hip_arthroplasty_2.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0.0.1-alpha
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+		}
+		/items[at0008]/value[at9002]/value matches {"Polyethilen", "Cross-linked polyethilen", "Ceramic", "Metal"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Inlay details">
+				description = <"Additional details of hip arthropasty component.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_slovenia_res-device_3.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001.1] 
+			ELEMENT[at0002] occurrences matches {0} 
+			use_archetype CLUSTER[at0009.1, openEHR-EHR-CLUSTER.t_slovenia_res-hip_arthroplasty_2.v1] occurrences matches {0..1} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020.1] 
+			ELEMENT[at0022.1] 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			allow_archetype CLUSTER[at0009] matches {
+				include
+					archetype_id/value matches {/.*/}
+			}
+		}
+		/items[at0003]/value[at9001]/value matches {"Standard", "Anti-luxation"}
+		/items[at0004]/value[at9004]/value matches {"Zimmer", "Endoplus - S&N", "Link", "Lima", "Cremascoli - Wright", "Biomet", "J&J", "Protek", "Mathys", "Medacta International", "Unior", "Helipro", "Unknown"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Inlay">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+			["at0001.1"] = <
+				text = <"Manufacturer device name">
+				description = <"Identification of the medical device, preferably by a common name, a formal fully descriptive name or, if required, by class or category of device.">
+			>
+			["at0020.1"] = <
+				text = <"Barcode number">
+				description = <"Number assigned by the manufacturer which can be found on the device, and should be specific to each device., its label, or accompanying packaging.">
+			>
+			["at0022.1"] = <
+				text = <"Ref. number">
+				description = <"The exact number assigned by the manufacturer, as it appears in the manufacturer's catalogue, device labeling, or accompanying packaging.">
+			>
+			["at0009.1"] = <
+				text = <"Inlay details">
+				description = <"Inlay details">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_slovenia_res-device_4.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001.1] 
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020.1] 
+			ELEMENT[at0022.1] 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+		}
+		/items[at0004]/value[at9004]/value matches {"Zimmer", "Endoplus - S&N", "Link", "Lima", "Cremascoli - Wright", "Biomet", "J&J", "Protek", "Mathys", "Medacta International", "Unior", "Helipro", "Unknown"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Acetabular ring component">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+			["at0001.1"] = <
+				text = <"Manufacturer's device name">
+				description = <"Identification of the medical device, preferably by a common name, a formal fully descriptive name or, if required, by class or category of device.">
+			>
+			["at0020.1"] = <
+				text = <"Barcode number">
+				description = <"Number assigned by the manufacturer which can be found on the device, and should be specific to each device., its label, or accompanying packaging.">
+			>
+			["at0022.1"] = <
+				text = <"Ref number">
+				description = <"The exact number assigned by the manufacturer, as it appears in the manufacturer's catalogue, device labeling, or accompanying packaging.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_slovenia_res-device_5.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001.1] 
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0022] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+		}
+		/items[at0003]/value[at9001]/value matches {preferred "Standard", "Revision"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Head component">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+			["at0001.1"] = <
+				text = <"Manufacturer device name">
+				description = <"Identification of the medical device, preferably by a common name, a formal fully descriptive name or, if required, by class or category of device.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_slovenia_res-device_6.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001.1] 
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020.1] 
+			ELEMENT[at0022.1] 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+		}
+		/items[at0003]/value[at9001]/value matches {"Neck alone", "Neck extended to proximal stem"}
+		/items[at0004]/value[at9004]/value matches {"Zimmer", "Endoplus - S&N", "Link", "Lima", "Cremascoli - Wright", "Biomet", "J&J", "Protek", "Mathys", "Medacta International", "Unior", "Helipro", "Unknown"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Femoral Neck component">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+			["at0001.1"] = <
+				text = <"Manufacturer device name">
+				description = <"Identification of the medical device, preferably by a common name, a formal fully descriptive name or, if required, by class or category of device.">
+			>
+			["at0020.1"] = <
+				text = <"Barcode number">
+				description = <"Number assigned by the manufacturer which can be found on the device, and should be specific to each device., its label, or accompanying packaging.">
+			>
+			["at0022.1"] = <
+				text = <"Ref number">
+				description = <"The exact number assigned by the manufacturer, as it appears in the manufacturer's catalogue, device labeling, or accompanying packaging.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_slovenia_res-hip_arthroplasty_3.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0.0.1-alpha
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Femoral component details">
+				description = <"Additional details of hip arthropasty component.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_slovenia_res-device_7.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001.1] 
+			ELEMENT[at0002] occurrences matches {0} 
+			use_archetype CLUSTER[at0009.1, openEHR-EHR-CLUSTER.t_slovenia_res-hip_arthroplasty_3.v1] occurrences matches {0..1} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020.1] 
+			ELEMENT[at0022.1] 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+			allow_archetype CLUSTER[at0009] matches {
+				include
+					archetype_id/value matches {/.*/}
+			}
+		}
+		/items[at0003]/value[at9001]/value matches {preferred "Standard", "Modular", "Revision", "Reconstruction", "Resurfacing"}
+		/items[at0004]/value[at9004]/value matches {"Zimmer", "Endoplus - S&N", "Link", "Lima", "Cremascoli - Wright", "Biomet", "J&J", "Protek", "Mathys", "Medacta International", "Unior", "Helipro", "Unknown"}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Femoral component">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+			["at0001.1"] = <
+				text = <"Manufacturer device name">
+				description = <"Identification of the medical device, preferably by a common name, a formal fully descriptive name or, if required, by class or category of device.">
+			>
+			["at0020.1"] = <
+				text = <"Barcode number">
+				description = <"Number assigned by the manufacturer which can be found on the device, and should be specific to each device., its label, or accompanying packaging.">
+			>
+			["at0022.1"] = <
+				text = <"Ref number">
+				description = <"The exact number assigned by the manufacturer, as it appears in the manufacturer's catalogue, device labeling, or accompanying packaging.">
+			>
+			["at0009.1"] = <
+				text = <"Femoral component details">
+				description = <"Femoral component details">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_slovenia_res-device_8.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0001.1] 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020.1] 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			ELEMENT[at0008] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Medical Device">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+			["at0001.1"] = <
+				text = <"Other device">
+				description = <"Identification of the medical device, preferably by a common name, a formal fully descriptive name or, if required, by class or category of device.">
+			>
+			["at0020.1"] = <
+				text = <"Barcode number">
+				description = <"Number assigned by the manufacturer which can be found on the device, and should be specific to each device., its label, or accompanying packaging.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-CLUSTER.t_slovenia_res-device.v1.0.0
+
+specialize
+	openEHR-EHR-CLUSTER.device.v1.1.6
+
+definition
+	CLUSTER[at0000.1] matches {
+		items matches {
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0021] occurrences matches {0} 
+			ELEMENT[at0004] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0020] occurrences matches {0} 
+			ELEMENT[at0022] occurrences matches {0} 
+			ELEMENT[at0023] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+			ELEMENT[at0007] occurrences matches {0} 
+			ELEMENT[at0024] occurrences matches {0} 
+			use_archetype CLUSTER[at0018.1, openEHR-EHR-CLUSTER.t_slovenia_res-device_2.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0018.2, openEHR-EHR-CLUSTER.t_slovenia_res-device_3.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0018.3, openEHR-EHR-CLUSTER.t_slovenia_res-device_4.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0018.4, openEHR-EHR-CLUSTER.t_slovenia_res-device_5.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0018.5, openEHR-EHR-CLUSTER.t_slovenia_res-device_6.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0018.6, openEHR-EHR-CLUSTER.t_slovenia_res-device_7.v1] occurrences matches {0..1} 
+			use_archetype CLUSTER[at0018.7, openEHR-EHR-CLUSTER.t_slovenia_res-device_8.v1] 
+			ELEMENT[at0008] occurrences matches {0} 
+		}
+		/items[at0001]/value matches {
+			DV_TEXT[at9000] matches {}.default matches {
+				value matches {"Hip implant"}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Hip device components">
+				description = <"An instrument, apparatus, implant, material or similar, used in the provision of healthcare. In this context, a medical device includes a broad range of devices which act through a variety of physical, mechanical, thermal or similar means but specifically excludes devices which act through medicinal means such as pharmacological, metabolic or immunological methods.  The scope is inclusive of disposable devices as well as durable or persisting devices that require tracking, maintenance activities or regular calibration, recognising that each type of device has specific data recording requirements.">
+			>
+			["at0018.1"] = <
+				text = <"Acetabular component">
+				description = <"Acetabular component">
+			>
+			["at0018.2"] = <
+				text = <"Inlay">
+				description = <"Inlay">
+			>
+			["at0018.3"] = <
+				text = <"Acetabular ring component">
+				description = <"Acetabular ring component">
+			>
+			["at0018.4"] = <
+				text = <"Head component">
+				description = <"Head component">
+			>
+			["at0018.5"] = <
+				text = <"Femoral Neck component">
+				description = <"Femoral Neck component">
+			>
+			["at0018.6"] = <
+				text = <"Femoral component">
+				description = <"Femoral component">
+			>
+			["at0018.7"] = <
+				text = <"Medical Device">
+				description = <"Medical Device">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-ACTION.t_slovenia_res-procedure.v1.0.0
+
+specialize
+	openEHR-EHR-ACTION.procedure.v1.5.3
+
+definition
+	ACTION[at0000.1] matches {
+		/description[at0001]/items[at0002]/value matches {
+			DV_TEXT[at9033] matches {}.default matches {
+				value matches {"Device components removed"}
+			}
+		}
+		/description[at0001]/items matches {
+			ELEMENT[at0058] occurrences matches {0} 
+			use_archetype CLUSTER[at0003.1, openEHR-EHR-CLUSTER.t_slovenia_res-device.v1] occurrences matches {0..1} 
+			ELEMENT[at0048] occurrences matches {0} 
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0014] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			allow_archetype CLUSTER[at0003] matches {
+				include
+					archetype_id/value matches {/openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.anatomical_location(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.anatomical_location_circle(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-CLUSTER\.anatomical_location_relative(-[a-zA-Z0-9_]+)*\.v2\..*/}
+			}
+		}
+		/protocol[at0053]/items matches {
+			ELEMENT[at0054] occurrences matches {0} 
+			ELEMENT[at0056] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Device component removal">
+				description = <"A clinical activity carried out for screening, investigative, diagnostic, curative, therapeutic, evaluative or palliative purposes.">
+			>
+			["at0003.1"] = <
+				text = <"Hip device components">
+				description = <"Hip device components">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_slovenia_res-adhoc_3.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype ACTION[at0.9007, openEHR-EHR-ACTION.t_slovenia_res-procedure.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Components removed">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9007"] = <
+				text = <"Device component removal">
+				description = <"Device component removal">
+			>
+		>
+	>
+

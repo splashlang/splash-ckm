@@ -1,0 +1,56 @@
+{
+    "id1": {
+        "text": "Wohnorteintrag",
+        "description": "Details eines Wohnsitzes oder einer anderen Wohnumgebung einer Person während eines bestimmten Zeitraums.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Wohnsituation",
+        "description": "Eine Kategorie, die den Ort beschreibt, an dem eine Person lebt.",
+        "comment": "Kodierung der Wohnsituation mit einer Terminologie ist, wo möglich, zu bevorzugen. Die Wertemengen für dieses Datenelement können zwischen Zuständigkeitsbereichen variieren - es wird erwartet, dass diese üblicherweise innerhalb Use-Case spezifischer Templates platziert werden. Zum Beispiel: \"privater Wohnsitz\", \"betreute Wohneinrichtung\", \"Altenpflegeeinrichtung\", \"kurzfristige Krisenunterbringung\" oder \"öffentlicher Ort / vorübergehende Unterkunft\".",
+        "adl14_code": "at0001"
+    },
+    "id5": {
+        "text": "Adressdetails",
+        "description": "Die Adresse des Wohnsitzes.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Name / Bezeichnung",
+        "description": "Ein Name oder eine Bezeichnung, die mit einem Wohnsitz oder einer Wohnsituation verknüpft ist, um diesen bzw. diese von anderen Wohnungseinträgen unterscheiden zu können.",
+        "comment": "Zum Beispiel: \"Ferienhaus\", <Name einer Institution>, \"erstes Zuhause\" oder \"Obdachlos\".",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Startdatum",
+        "description": "Das Datum, an dem eine Person begonnen hat an diesem Wohnort oder in dieser Wohnumgebung zu leben.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Enddatum",
+        "description": "Das Datum, an dem eine Person aufgehört hat an diesem Wohnort oder in dieser Wohnumgebung zu leben.",
+        "adl14_code": "at0008"
+    },
+    "id14": {
+        "text": "Besitzverhältnis",
+        "description": "Der Rechtsanspruch einer Person, den Wohnsitz oder die Wohnumgebung zu bewohnen.",
+        "comment": "Kodierung der Wohnsituation mit einer Terminologie ist, wo möglich, zu bevorzugen. Die Wertemengen für dieses Datenelement können zwischen Zuständigkeitsbereichen variieren - es wird erwartet, dass diese üblicherweise innerhalb Use-Case spezifischer Templates platziert werden. Zum Beispiel: \"Eigentümer mit Hypothek\", \"Mieter\" oder \"ohne Besitz\".",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Kommentar",
+        "description": "Ergänzende Informationen zum Wohnsitz oder zur Wohnsituation, die nicht in anderen Bereichen erfasst wurden.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Beschreibung",
+        "description": "Narrative Beschreibung des Wohnsitzes oder der Wohnumgebung.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Zusätzliche Details",
+        "description": "Weitere Details zum Wohnsitz oder zur Wohnumgebung.",
+        "comment": "Zum Beispiel: Angaben zur Struktur einer Wohnung oder eines Hauses, einschließlich Treppen, Aufzug, Stromversorgung, Keller, oder die Personen, die am selben Ort wohnen, wie z. B. Familienmitglieder und die Anzahl der in der Wohnung lebenden Kinder.",
+        "adl14_code": "at0018"
+    }
+}

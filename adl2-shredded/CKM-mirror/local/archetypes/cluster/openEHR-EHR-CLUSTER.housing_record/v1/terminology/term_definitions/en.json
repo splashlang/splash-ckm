@@ -1,0 +1,56 @@
+{
+    "id1": {
+        "text": "Housing record",
+        "description": "Details about a single home or other residential setting of an individual during a specified period of time.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Residential setting",
+        "description": "The category that describes the place where an individual lives.",
+        "comment": "Coding of the residential setting with a terminology is preferred, where possible. The value sets for this data element are likely to vary between jurisdictions - it is anticipated that they will usually be set within a use-case specific template. For example: 'private residence'; supported accommodation facility'; 'residential aged care facility'; 'short term crisis accommodation facility; or 'public place/temporary shelter'.",
+        "adl14_code": "at0001"
+    },
+    "id5": {
+        "text": "Address details",
+        "description": "The address of the residential setting.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Name/label",
+        "description": "A name or label associated with this home or residential setting, to allow it to be distinguished from other housing records.",
+        "comment": "For example: 'Holiday house'; <name of institution>; 'First home'; or 'Homeless'.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Date commenced",
+        "description": "The date when an individual commenced living in the home or residential setting.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Date ceased",
+        "description": "The date when an individual ceased living in the home or residential setting.",
+        "adl14_code": "at0008"
+    },
+    "id14": {
+        "text": "Tenure",
+        "description": "The legal right of the individual to occupy the home or residential setting.",
+        "comment": "Coding of tenure with a terminology is preferred, where possible. The value sets for this data element are likely to vary between jurisdictions - it is anticipated that they will usually be set within a use-case specific template. For example: 'owner with a mortgage'; 'renter'; or 'no tenure'.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Comment",
+        "description": "Additional narrative about the home or residential setting not captured in other fields.",
+        "adl14_code": "at0014"
+    },
+    "id17": {
+        "text": "Description",
+        "description": "Narrative description about the home or residential setting.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Additional details",
+        "description": "Further details about the home or residential setting.",
+        "comment": "For example: details about the structure of a dwelling, including stairs, elevator, electricity or cellar; or the people who reside in the same place such as members of family and the number of children living in the apartment.",
+        "adl14_code": "at0018"
+    }
+}

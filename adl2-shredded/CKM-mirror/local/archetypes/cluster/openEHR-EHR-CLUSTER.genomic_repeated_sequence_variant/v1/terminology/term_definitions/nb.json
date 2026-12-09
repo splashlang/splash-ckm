@@ -1,0 +1,49 @@
+{
+    "id1": {
+        "text": "Genetisk variant- repetert sekvens",
+        "description": "En genetisk variant hvor et segment med en eller flere nukleotider (den repeterte sekvensen) blir gjentatt flere ganger, sammenliknet med referansesekvensen. Engelsk: repeated sequence.",
+        "comment": "For eksempel: endring fra 'CACGGCCT' til 'CACGGcggcggCCT'",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Startposisjon",
+        "description": "Posisjonen til det første nukleotidet i det området som har blitt repetert/gjentatt, sammenliknet med referansesekvensen.",
+        "comment": "For eksempel: for en variant hvor en referansesekvens 'CACGGCCT' har blitt endret til 'CACGGcggcggCCT', er startposisjonen 3.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Sluttposisjonen",
+        "description": "Posisjonen til det siste nukleotidet i det området som har blitt repetert/gjentatt, sammenliknet med referansesekvensen.",
+        "comment": "For eksempel: for en variant hvor en referansesekvens 'CACGGCCT' er blitt endret til 'CACGGcggcggCCT', er sluttposisjonen 5.",
+        "adl14_code": "at0003"
+    },
+    "id6": {
+        "text": "Repetert sekvens",
+        "description": "Nukleotidesekvensen som har blitt repetert.",
+        "comment": "For eksempel: for en variant, hvor referansesekvensen 'CACGGCCT' er blitt endret til 'CACGGcggcggCT', vil den repeterte sekvensen være 'CGG'.",
+        "adl14_code": "at0005"
+    },
+    "id8": {
+        "text": "Kopitall",
+        "description": "Det totale antallet ganger den \"repeterte sekvensen\" har blitt gjentatt/repetert.",
+        "comment": "For eksempel: for en variant, hvor referansesekvensen 'CACGGCCT' er blitt endret til 'CACGGCGGCGGCCT', vil kopitallet være 3.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Referansesekvens",
+        "description": "Sekvensfilen som har blitt brukt som en referanse for å beskrive varianten.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Repeterende sekvensenhet",
+        "description": "En repeterende sekvensenhet består av den repeterte sekvensen samt et kopitall.",
+        "comment": "Dette clusteret kan gjentas for å kunne rapportere flere tilfeller av ulike repeterende sekvenser. For eksempel: for en variant, der referansesekvensen er 'GGC[9]GGA[1]GGC[10]', kan de ulike repeterende sekvensenhetene skrives som 'GGC [10] GGA [1] GGC [9] GGA [1] GGC [10]'. Tallet i hakeparentesen representerer kopinummeret.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Repeteringsrekkefølgen",
+        "description": "Hvilken posisjon dette repeterende sekvenselementet er ment å ha innenfor den totale sekvensen av repeterende sekvenselementer.",
+        "comment": "Dette elementet er bare relevant der man har flere ulike/forskjellige repeterende sekvenser.\r\n\r\nFor eksempel: for en variant, der referansesekvensen er 'GGC[9]GGA[1]GGC[10]' og de forskjellige repeterte sekvenselementene er 'GGC[10]GGA[1]GGC[9]GGA[2]GGC[11]', vil repeteringsrekkefølgen for 'GGC[10]' være 1, for 'GGA[1]' være 2, for 'GGC[9]' være 3 og så videre.",
+        "adl14_code": "at0010"
+    }
+}

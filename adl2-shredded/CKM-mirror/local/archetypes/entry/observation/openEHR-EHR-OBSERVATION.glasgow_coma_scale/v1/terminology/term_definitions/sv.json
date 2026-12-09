@@ -1,0 +1,141 @@
+{
+    "id1": {
+        "text": "Glasgow Coma Scale (GCS)",
+        "description": "Femton poängs-skala som används för att bedöma nedsatt medvetandegrad av reaktion på definierade stimuli.",
+        "comment": "Mer korrekt känd som den Modifierade Glasgow koma-skalan.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Tidpunkt",
+        "description": "Ospecificerad tidpunkt som tydligt kan definieras i en mall eller vid körning av program.",
+        "adl14_code": "at0002"
+    },
+    "id8": {
+        "text": "Bästa verbala reaktion",
+        "description": "Bästa verbala reaktion till stimulanstest.",
+        "comment": "Oftast kommer poängen för verbal reaktion att väljas från ett av klassificeringstalen, men om en reaktion inte kan undersökas, t.ex. om patienten är intuberad, bör \"Ej tillämpligt\" registreras som nollvärde.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Bästa motoriska reaktion",
+        "description": "Bästa motoriska reaktion på stimuleringstest.",
+        "comment": "Vanligtvis kommer poängen för motorisk reaktion att väljas från ett av klassificeringsvärdena, men om en reaktion inte kan testas, t.ex. om patienten inte kan flytta sina ben pga. skada eller förlamning, då bör nollvärdet \"Ej tillämpligt\" registreras.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Bästa förmåga att öppna ögonen",
+        "description": "Bäst ögonreaktion efter stimulansundersökning.",
+        "comment": "Oftast kommer poängen för ögonreaktion att väljas från ett av klassificeringsvärdena, men om en reaktion inte kan undersökas, t.ex. om patienten inte fysiskt kan öppna sina ögon på grund av andra skador, bör \"Ej tillämpligt\" registreras som nollvärde.",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "Ingen",
+        "description": "Ingen ögonöppning vid någon tidpunkt, ingen störande faktor, t.ex. stängda ögon p.g.a. lokal svullnad.",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Till tryck",
+        "description": "Ögonöppning efter fingertoppstimulans.",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Till ljud",
+        "description": "Ögonöppning efter talad eller ropad uppmaning. Bör inte förväxlas med väckning av en sovande person.",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Spontan",
+        "description": "Ögonöppning före stimulans.",
+        "adl14_code": "at0013"
+    },
+    "at14": {
+        "text": "Ingen",
+        "description": "Ingen hörbar reaktion, ingen störande faktor, t.ex. intubation eller total dövhet.",
+        "adl14_code": "at0014"
+    },
+    "at15": {
+        "text": "Ljud",
+        "description": "Bara stönar/jämrar sig.",
+        "adl14_code": "at0015"
+    },
+    "at16": {
+        "text": "Ord",
+        "description": "Uttrycker enstaka begripliga ord.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Desorienterad",
+        "description": "Desorienterad men kommunicerar sammanhängande.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Fullt orienterad",
+        "description": "Återger namn, plats och datum korrekt.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Ingen",
+        "description": "Ingen rörelse i armar/ben, ingen störande faktor, t.ex. förlamad.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Utsträckning",
+        "description": "Decerebrat utsträckning av armar och/eller ben som reaktion på stimulering, t.ex. sträcker ut armen från armbågen.",
+        "adl14_code": "at0020"
+    },
+    "at21": {
+        "text": "Onormal böjning",
+        "description": "Långsam, dekortikeringsstelhet vid böjning av armar och/eller ben, t.ex. böjer armen i armbågen, men funktionen är huvudsakligen onormal.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Normal böjning",
+        "description": "Snabb böjning som reaktion på stimulering, men som har ett övervägande normalt utseende. T.ex.: böjning av handleden vid tillämpning av supra-orbitaltryck: drar sig undan när fingernagelbädden nyps.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Lokalisering",
+        "description": "Ändamålsenlig böjning efter smärtstimulering, t.ex. lägger handen över nyckelbenet vid supra-orbitaltryck.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Lyder kommando",
+        "description": "Lyder uppmaning om rörelse.",
+        "adl14_code": "at0024"
+    },
+    "id27": {
+        "text": "Totalpoäng",
+        "description": "Poängsumman av klassificeringstalen som registrerats av reaktionen för var och en av de tre komponenterna.",
+        "comment": "Totalpoängen kan härledas som summan av de tre svarskomponenterna och i så fall bör det valideras av det kliniska informationssystemet mot de individuella poängen som matats in av behandlande läkare för att säkerställa att det inte finns någon konflikt eller inkonsekvens. Rapportera inte en totalpoäng när en eller flera komponenter inte kan testas eftersom poängen blir artificiellt låg – om så är fallet, registrera EVM-profilen.",
+        "adl14_code": "at0026"
+    },
+    "id31": {
+        "text": "EVM-profil",
+        "description": "Alternativ bedömning till \"Totalpoäng\" där Ögon-, Verbala- och Motoriska- profilen uttrycks som tre separata komponenter.",
+        "comment": "EMV-poängen kan automatiskt härledas som en sammanlänkning av de tre svarskomponenterna och om så är fallet, bör valideras av det kliniska informationssystemet mot de individuella poängen som matats in av behandlande läkare för att säkerställa att det inte finns någon konflikt eller inkonsekvens. \"Ej tillämpligt\" nollvärdet bör registreras som \"NT\", för \"ej testat\" enligt http://www.glasgowcomascale.org/.",
+        "adl14_code": "at0030"
+    },
+    "id38": {
+        "text": "Kommentarer",
+        "description": "Ytterligare beskrivning om mätningen av skalan som inte beskrivits i andra fält.",
+        "comment": "Beskriv orsakerna till oförmåga att undersöka i fältet \"Påverkande faktorer\".",
+        "adl14_code": "at0037"
+    },
+    "id40": {
+        "text": "Övrig information",
+        "description": "Ytterligare information krävs för att fånga upp lokalt innehåll eller att anpassa sig till andra referensmodeller/formalismer.",
+        "comment": "T.ex. lokala informationskrav eller ytterligare metadata för att anpassa sig till FHIR- eller CIMI-ekvivalenter.",
+        "adl14_code": "at0039"
+    },
+    "id42": {
+        "text": "Påverkande faktorer",
+        "description": "Beskrivning av faktorer som kan ha påverkat till GCS-poängen under mätningen.",
+        "comment": "Exempelvis: dövhet, afasi, språkproblem, användning av lugnande medel, hypotermi, eller förlamning, svår ansikts-/ögonsvullnad eller trakeal intubation som orsaker till oförmåga att registrera något av klassificeringstalen från E-, V- eller M-bedömningarna.",
+        "adl14_code": "at0041"
+    },
+    "at9000": {
+        "text": "* not applicable (en)",
+        "description": "* not applicable (en)",
+        "adl14_code": "at9000"
+    }
+}

@@ -1,0 +1,123 @@
+{
+    "id1": {
+        "text": "Functional ability",
+        "description": "An assessment of an individual’s ability to perform an activity safely and consistently without human assistance.",
+        "comment": "Throughout this archetype, the phrase ‘perform an activity’, or similar, refers to carrying out a single activity or a grouping of related activities, or participating in an everyday life situation.\r\n",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point-in-time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Activity name",
+        "description": "The name of the activity being assessed.",
+        "comment": "Coding with an external terminology is recommended. Free text entry should only be permitted where no appropriate coded value is available. For example: rolling over in bed, transferring from bed to chair, walking; climbing stairs; brushing teeth, putting on shoes, menstrual care; reading, speaking, writing; preparing meals, doing housework; using public transport, seeking a job withdraw money from an ATM; attending school, play sport, join a club, attend the theatre.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Ability",
+        "description": "The assessed ability to perform the identified activity independently.",
+        "comment": "Coding with a terminology is recommended.  Free text entry should only be permitted if no appropriate coded value is available.\r\nAn individual may be able to independently perform the activity and still experience difficulty. The degree of difficulty is recorded separately using the ‘Difficulty’ data element. \r\n‘Ability’ and ‘Difficulty’ represent complementary components of the functional ability assessment. Recording a value for ‘Difficulty’ is not applicable where ‘Ability’ has been recorded as ‘Unable’.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Clinical description",
+        "description": "Narrative description of the individual's assessed ability to independently perform the identified activity.",
+        "comment": "For example: problems completing the activity, safety concerns, or consistency issues.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Difficulty",
+        "description": "The degree of difficulty experienced by the individual when performing the activity independently.",
+        "comment": "Coding with a terminology is recommended.  Free text entry should only be permitted if no appropriate coded value is available.\r\nDifficulty may be self-reported and/or clinically observed during the assessment.\r\nIncreased time or effort beyond that typically required to independently perform the activity may indicate difficulty, even where assistive devices are used.\r\nAny degree of difficulty may affect the completeness, safety, or consistency of performance of the activity.\r\nRecording the degree of difficulty may support assessment of functional support or adaptation requirements.\r\n‘Ability’ and ‘Difficulty’ represent complementary components of the functional ability assessment. Recording a value for ‘Difficulty’ is not applicable where ‘Ability’ has previously been recorded as ‘Unable’.\r\n",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Reason for difficulty",
+        "description": "Narrative description of the factors contributing to difficulty performing the activity.",
+        "comment": "For example: impairment, symptoms, environmental or contextual barriers, equipment availability, communication issues, training, or other relevant circumstances.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Comment",
+        "description": "Additional narrative about the performance of the activity, not captured in other fields.",
+        "adl14_code": "at0010"
+    },
+    "id15": {
+        "text": "Assessment conditions description",
+        "description": "Narrative description of the circumstances under which an assessment is performed, to support interpretation of the observed assessment results.",
+        "comment": "For example: describing the environment, method, or situation in which the assessment was carried out. This may include whether the assessment occurred in a clinic, hospital, or home setting; whether the individual was in their usual or an unfamiliar environment; any specific conditions that may influence performance, such as noise, lighting, and time of day; use of an unfamiliar assistive device for the assessment; and adherence to or deviation from a defined assessment protocol.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Assistive device",
+        "description": "Structured detail about one or more tools, aids, or technologies used by an individual while performing the activity.",
+        "comment": "For example: smartphone reminders, modified cutlery, reading glasses, hearing aids, mobility aids, prostheses, self-care aids, communication aids, or an assistance animal.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Able",
+        "description": "The individual can independently perform the entire activity at the time of assessment.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Partially able",
+        "description": "The individual can independently perform part, but not all, of the activity at the time of assessment.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Unable",
+        "description": "The individual cannot independently perform any part of the activity at the time of assessment.",
+        "adl14_code": "at0019"
+    },
+    "at22": {
+        "text": "No difficulty",
+        "description": "The individual experiences no difficulty when performing the activity.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Mild difficulty",
+        "description": "The individual experiences a low degree of difficulty when performing the activity.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Moderate difficulty",
+        "description": "The individual experiences a significant degree of difficulty when performing the activity.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Severe difficulty",
+        "description": "The individual experiences a high degree of difficulty when performing the activity.",
+        "adl14_code": "at0025"
+    },
+    "id30": {
+        "text": "Assistive devices description",
+        "description": "Narrative description about any tools, aids, or technologies used by the individual while performing the activity.",
+        "comment": "For example: smartphone reminders, modified cutlery, reading glasses, hearing aids, mobility aids, prostheses, self-care aids, communication aids, or an assistance animal.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Confounding factors",
+        "description": "Issues or contextual factors that may impact on functional ability, not captured in other fields.",
+        "comment": "For example: fatigue, diurnal variation, recent exertion, medication effect, sleep status, mood, situational anxiety.",
+        "adl14_code": "at0030"
+    },
+    "ac9000": {
+        "text": "Ability (synthesised)",
+        "description": "The assessed ability to perform the identified activity independently. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Difficulty (synthesised)",
+        "description": "The degree of difficulty experienced by the individual when performing the activity independently. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

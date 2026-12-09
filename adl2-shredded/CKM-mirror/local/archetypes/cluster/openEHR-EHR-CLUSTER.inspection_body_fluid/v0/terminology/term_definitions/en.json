@@ -1,0 +1,106 @@
+{
+    "id1": {
+        "text": "Inspection of a body fluid",
+        "description": "Findings observed during the macroscopic inspection of an extracellular body fluid.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Fluid name",
+        "description": "The name of the body fluid being examined.",
+        "comment": "Coding of the 'Fluid name' with a coding system is desirable, if available.",
+        "adl14_code": "at0001"
+    },
+    "id4": {
+        "text": "Description",
+        "description": "Narrative description about the fluid.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Specific findings",
+        "description": "Additional structured details about the body fluid.",
+        "comment": "For example: inclusion of detailed CLUSTER archetypes to record details about specific fluids such as clear fluids; or inclusion of further CLUSTER.exam_body_fluid archetypes could describe components of substances such as required to describe a mixture of blood and meconium post childbirth.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Multimedia representation",
+        "description": "Digital image, video or diagram representing the inspection findings.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Clinical interpretation",
+        "description": "Single word, phrase or brief description that represents the clinical meaning and significance of the examination findings.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Comment",
+        "description": "Additional narrative about the inspection findings, not captured in other fields.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Examination not done",
+        "description": "Details to explicitly record that this examination was not performed.",
+        "adl14_code": "at0008"
+    },
+    "id18": {
+        "text": "Odour",
+        "description": "The smell of the body fluid.",
+        "comment": "The intent of this data element is to record either a narrative description of the odour, or to code with a value set where appropriate in a template.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Colour",
+        "description": "The colour of the body fluid.",
+        "comment": "The intent of this data element is to record either a narrative description of the colour or to select one or more codes from a value set, appropriate to the body fluid, in a template.",
+        "adl14_code": "at0018"
+    },
+    "id22": {
+        "text": "Blood clots",
+        "description": "Blood clots are observed within or associated with the body fluid.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Blood",
+        "description": "The qualitative amount of blood observed in the body fluid.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Absent",
+        "description": "No blood is observed in the fluid.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "Slight",
+        "description": "There is a slight amount of blood observed.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Moderate",
+        "description": "There is a moderate amount of blood observed.",
+        "adl14_code": "at0025"
+    },
+    "at26": {
+        "text": "Large",
+        "description": "There is a large amount of blood observed.",
+        "adl14_code": "at0026"
+    },
+    "at27": {
+        "text": "Present",
+        "description": "Blood clots are present.",
+        "adl14_code": "at0027"
+    },
+    "at28": {
+        "text": "Absent",
+        "description": "Blood clots are absent.",
+        "adl14_code": "at0028"
+    },
+    "ac9000": {
+        "text": "Blood (synthesised)",
+        "description": "The qualitative amount of blood observed in the body fluid. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Blood clots (synthesised)",
+        "description": "Blood clots are observed within or associated with the body fluid. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

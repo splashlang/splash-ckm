@@ -1,0 +1,60 @@
+{
+    "id1": {
+        "text": "Sistema de la ASA para la clasificación del estado físico.",
+        "description": "Sistema de clasificación adoptado por la Sociedad Americana de Anestesiólogos (ASA) como parte de una evaluación de riesgo prequirúrgico.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Clasificación",
+        "description": "Clasificación evaluada de un paciente.",
+        "comment": "Se pueden encontrar ejemplos para cada clase en la referencia de la ASA (2020).",
+        "adl14_code": "at0001"
+    },
+    "at3": {
+        "text": "ASA 1",
+        "description": "Paciente sano.",
+        "adl14_code": "at0003"
+    },
+    "at4": {
+        "text": "ASA 2",
+        "description": "Paciente con enfermedad sistémica leve.",
+        "adl14_code": "at0004"
+    },
+    "at5": {
+        "text": "ASA 3",
+        "description": "Paciente con enfermedad sistémica grave.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "ASA 4",
+        "description": "Paciente con enfermedad sistémica grave que es una amenaza constante pasa su vida.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "ASA 5",
+        "description": "Paciente moribundo que no se espera que sobreviva sin la operación.",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "ASA 6",
+        "description": "Paciente en muerte cerebral cuyos órganos están siendo extraídos para donación.",
+        "adl14_code": "at0008"
+    },
+    "id17": {
+        "text": "En cualquier momento de un evento temporal.",
+        "description": "Evento en un punto no especificado en el tiempo que puede ser definido explícitamente en una plantilla o durante la ejecución.",
+        "adl14_code": "at0016"
+    },
+    "id20": {
+        "text": "Extensión",
+        "description": "Se requiere información adicional para ampliar el modelo con contenido local o para alinearlo con otros modelos de referencia o formalismos.",
+        "comment": "Por ejemplo: requisitos de información local; o metadatos adicionales para alinearse con FHIR.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Emergencia (E)",
+        "description": "Registra como Verdadero si la cirugía se llevó a cabo en una situación de emergencia.",
+        "comment": "Representado por el sufijo 'E' añadido a la clase. Por ejemplo: '3E'. La Clase 5 suele ser una emergencia y por lo tanto casi siempre se designa solo como '5E'. La clase '6E' no es válida y simplemente se registra como clase '6', ya que la extracción de órganos en pacientes en estado de muerte cerebral se realiza en la urgencia. La definición de una emergencia se puede encontrar en la referencia de la ASA (2020).",
+        "adl14_code": "at0020"
+    }
+}

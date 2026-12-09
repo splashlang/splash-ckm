@@ -1,0 +1,45 @@
+{
+    "id1": {
+        "text": "Health certificate",
+        "description": "A formal statement about the health status or situation related to an individual.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Coded text",
+        "description": "",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Event Context",
+        "description": "",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Individual",
+        "description": "Identification of the subject of the certificate.",
+        "comment": "This SLOT identifies the subject of the certificate. In comprehensive openEHR EHRs this may be redundant if the formal demographics service or master patient index supplies details about the subject of the certificate. If the subject of the certificate is not the subject of care, this information may need to be entered manually, for example a parent of the child patient. In addition, when creating a screen layout or template for printing, a subset of the CLUSTER.person could be constrained to represent the precise details appropriate for the use case.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Certificate ID",
+        "description": "Identification information about the certificate.",
+        "adl14_code": "at0006"
+    },
+    "id10": {
+        "text": "Extension",
+        "description": "Additional information required to capture local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements or additional metadata to align with FHIR.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Certificate type",
+        "description": "Type of certificate.",
+        "comment": "For example: Vaccination status; Fitness for flying; Medical certificate.",
+        "adl14_code": "at0010"
+    },
+    "at9000": {
+        "text": "event",
+        "description": "event",
+        "adl14_code": "at9000"
+    }
+}

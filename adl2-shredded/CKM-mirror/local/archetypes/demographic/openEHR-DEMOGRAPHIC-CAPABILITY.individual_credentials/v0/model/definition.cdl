@@ -1,0 +1,96 @@
+	CAPABILITY[id1] matches {
+		credentials matches {
+			ITEM_TREE[id2] matches {
+				items cardinality matches {1..*; ordered} matches {
+					ELEMENT[id11] occurrences matches {1} matches {
+						value matches {
+							DV_TEXT[id9001] 
+							DV_CODED_TEXT[id9002] matches {
+								defining_code matches {[ac1]}
+							}
+						}
+					}
+					ELEMENT[id21] occurrences matches {1} matches {
+						value matches {
+							DV_BOOLEAN[id9003] 
+						}
+					}
+					CLUSTER[id31] occurrences matches {1..*} matches {
+						items cardinality matches {4..5; ordered} matches {
+							ELEMENT[id32] occurrences matches {1} matches {
+								value matches {
+									DV_TEXT[id9004] 
+								}
+							}
+							ELEMENT[id33] occurrences matches {1} matches {
+								value matches {
+									DV_TEXT[id9005] 
+								}
+							}
+							ELEMENT[id34] occurrences matches {1} matches {
+								value matches {
+									DV_CODED_TEXT[id9006] matches {
+										defining_code matches {[ac9000]}
+									}
+								}
+							}
+							ELEMENT[id35] occurrences matches {1} matches {
+								value matches {
+									DV_INTERVAL<DV_DATE>[id9007] 
+								}
+							}
+							ELEMENT[id36] occurrences matches {0..1} matches {
+								value matches {
+									DV_CODED_TEXT[id9008] matches {
+										defining_code matches {[ac2]}
+									}
+								}
+							}
+							ELEMENT[id37] occurrences matches {1} matches {
+								value matches {
+									DV_CODED_TEXT[id9009] matches {
+										defining_code matches {[ac3]}
+									}
+								}
+							}
+						}
+					}
+					CLUSTER[id41] matches {
+						items cardinality matches {3..5; ordered} matches {
+							ELEMENT[id42] occurrences matches {1} matches {
+								value matches {
+									DV_TEXT[id9010] 
+								}
+							}
+							ELEMENT[id43] occurrences matches {0..1} matches {
+								value matches {
+									DV_TEXT[id9011] 
+									DV_CODED_TEXT[id9012] matches {
+										defining_code matches {[ac4]}
+									}
+								}
+							}
+							ELEMENT[id44] occurrences matches {1} matches {
+								value matches {
+									DV_TEXT[id9013] 
+								}
+							}
+							ELEMENT[id45] occurrences matches {1} matches {
+								value matches {
+									DV_CODED_TEXT[id9014] matches {
+										defining_code matches {[ac3]}
+									}
+								}
+							}
+							ELEMENT[id46] occurrences matches {0..1} matches {
+								value matches {
+									DV_DATE[id9015] 
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+

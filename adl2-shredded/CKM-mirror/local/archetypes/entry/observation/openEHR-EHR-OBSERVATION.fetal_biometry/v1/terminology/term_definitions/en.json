@@ -1,0 +1,98 @@
+{
+    "id1": {
+        "text": "Fetal biometry",
+        "description": "Ultrasound and Doppler measurements of the dimensions of an embryo or fetus.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Crown-rump length (CRL)",
+        "description": "The length of the embryo or fetus from the top of its head to bottom of its rump.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Biparietal diameter (BPD)",
+        "description": "The maximum diameter of a transverse section of the fetal skull.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Occipito-frontal diameter (OFD)",
+        "description": "The maximal diameter from the occiput to the frontal bone in the midline of the fetal skull.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Head circumference (HC)",
+        "description": "The distance around the fetal head.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Trans-cerebellar diameter (TCD)",
+        "description": "The maximum transverse diameter of the fetal cerebellum.",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Interocular distance (IOD)",
+        "description": "The distance between medial osseous structures of the two orbitae.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Binocular distance (BOD)",
+        "description": "The distance between lateral osseous structures of the two orbitae.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Abdominal circumference (AC)",
+        "description": "The distance around the fetal abdomen.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Femur length (FL)",
+        "description": "The length of the diaphysis of the femur.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Humeral length (HL)",
+        "description": "The length of the diaphysis of the humerus.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Comment",
+        "description": "Additional narrative about the fetal biometry, not captured in other fields.",
+        "adl14_code": "at0015"
+    },
+    "id18": {
+        "text": "BPD method",
+        "description": "The method of measuring the biparietal diameter.",
+        "adl14_code": "at0017"
+    },
+    "at19": {
+        "text": "Outer-to-outer",
+        "description": "From the leading edge of the near‐field parietal bone to the far edge of the far‐sided parietal bone.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Outer-to-inner",
+        "description": "From the leading edge of the near‐field parietal bone to the leading edge of the far‐sided parietal bone.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models/formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0021"
+    },
+    "at9000": {
+        "text": "Length",
+        "description": "Length",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "BPD method (synthesised)",
+        "description": "The method of measuring the biparietal diameter. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

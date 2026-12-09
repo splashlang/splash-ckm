@@ -1,0 +1,157 @@
+{
+    "id1": {
+        "text": "*Relative anatomical location(en)",
+        "description": "*A physical site on or within the human body that is described in terms of its relationship to other body parts.(en)",
+        "adl14_code": "at0000"
+    },
+    "id7": {
+        "text": "*Direction(en)",
+        "description": "*Detail about the relative direction of the body site to the landmark.(en)",
+        "comment": "*Common aspects have been included as a value set, which can be extended over time, plus a free text option. Assumes that the body is being described while in the anatomical position. Occurrences are set to allow for a maximum of six directions to be recorded. Within this value set, clinicians will recognise that there are eight mutually exclusive directional pairs - for example, a body site cannot be simultaneously 'medial to' and 'lateral to' an identical landmark. Other mutually exclusive pairs are 'Superior to' and 'Inferior to'; 'Anterior to' and 'Posterior to'; 'Proximal to' and 'Distal to'; 'Superficial to' and 'Deep to'; 'Cranial to' and 'Caudal to'; 'Rostral to' and Caudal to'; and 'Within' and 'External to'. Combinations made from one selection from within each of the eight pair sets is potentially valid, although in clinical practice it will be very unlikely to need to simultaneously record more than two directions to describe a specified body site.(en)",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Srednji",
+        "description": "*Relative location medial to the landmark.(en)",
+        "adl14_code": "at0007"
+    },
+    "at8": {
+        "text": "Stranski",
+        "description": "*Relative location lateral to the landmark.(en)",
+        "adl14_code": "at0008"
+    },
+    "at9": {
+        "text": "*Superior to(en)",
+        "description": "*Above the landmark.(en)",
+        "adl14_code": "at0009"
+    },
+    "at10": {
+        "text": "*Inferior to(en)",
+        "description": "*Below the landmark.(en)",
+        "adl14_code": "at0010"
+    },
+    "at12": {
+        "text": "Spredaj",
+        "description": "*Relative location anterior to the landmark.(en)",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Zadaj",
+        "description": "*Relative location posterior to the landmark.(en)",
+        "adl14_code": "at0013"
+    },
+    "id21": {
+        "text": "*Relative location(en)",
+        "description": "*Detail to identify a single physical site either on, or within, the human body in terms of its relationship to other macroscopic anatomical landmarks.(en)",
+        "comment": "*More than one relative location may be required to provide an accurate cross reference.(en)",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "*Landmark name(en)",
+        "description": "*Identified body site used as a reference point for the actual body site.(en)",
+        "comment": "*'Landmark name' can identify an anatomical structure (such as the umbilicus), an anatomical line (such as the mid-clavicular line), a well defined anatomical point (such as McBurney's point). This data element should be coded with a terminology capable of triggering decision support, where possible - an appropriate termset for use here could comprise individual concepts or a list of precoordinated terms. Free text should be used only if there is no appropriate terminology available. It is strongly recommended that 'Landmark name' be recorded as specifically as is anatomically possible. For example: record 'upper eyelid' rather than recording 'eyelid' with 'upper' as a qualifier; 'fifth rib' rather than 'rib' with a numeric qualifier.(en)",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "*Distance from landmark(en)",
+        "description": "*Distance of location from the identified landmark.(en)",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "*Description(en)",
+        "description": "*Narrative description that can be used to further refine and support the relative location structured data.(en)",
+        "comment": "*For example: a tattoo covers the bottom half of this area.(en)",
+        "adl14_code": "at0023"
+    },
+    "id55": {
+        "text": "*Cluster(en)",
+        "description": "**(en)",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "*Proximal to(en)",
+        "description": "**(en)",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "*Distal to(en)",
+        "description": "**(en)",
+        "adl14_code": "at0056"
+    },
+    "at57": {
+        "text": "*Superficial to(en)",
+        "description": "**(en)",
+        "adl14_code": "at0057"
+    },
+    "at58": {
+        "text": "*Deep to(en)",
+        "description": "**(en)",
+        "adl14_code": "at0058"
+    },
+    "at59": {
+        "text": "*Within(en)",
+        "description": "*Inwards from the outer opening of a body cavity, for example outer ear canal, fistula or wound, relative to the landmark.(en)",
+        "adl14_code": "at0059"
+    },
+    "at60": {
+        "text": "*External to(en)",
+        "description": "*Outwards from the inner opening of a body cavity, for example anal fistula or nasal cavity, relative to the landmark.(en)",
+        "adl14_code": "at0060"
+    },
+    "id63": {
+        "text": "*Laterality(en)",
+        "description": "*The side of the body on which the identified landmark is located.(en)",
+        "comment": "*If the identified landmark has no laterality, this data element should not have a value. If the 'Landmark name' data element uses pre-coordinated terms that include laterality, then this data element is redundant.(en)",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "*Oral to(en)",
+        "description": "*Towards the mouth, relative to the landmark. Usually used to describe locations within the digestive system.(en)",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "*Anal to(en)",
+        "description": "*Towards the anus, relative to the landmark. Usually used to describe locations within the digestive system.(en)",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "*Caudal to(en)",
+        "description": "*Towards the tail, relative to the landmark.(en)",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "*Cranial to(en)",
+        "description": "*Towards the head, relative to the landmark.(en)",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "*Rostral to(en)",
+        "description": "*Towards the front of the head, relative to the landmark.(en)",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "*Left(en)",
+        "description": "*Left side of the body.(en)",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "*Right(en)",
+        "description": "*Right side of the body.(en)",
+        "adl14_code": "at0069"
+    },
+    "ac9000": {
+        "text": "*Laterality(en) (synthesised)",
+        "description": "*The side of the body on which the identified landmark is located.(en) (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "*Direction(en) (synthesised)",
+        "description": "*Detail about the relative direction of the body site to the landmark.(en) (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

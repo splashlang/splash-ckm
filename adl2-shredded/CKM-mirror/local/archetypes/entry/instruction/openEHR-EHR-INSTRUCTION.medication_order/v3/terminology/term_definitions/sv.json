@@ -1,0 +1,322 @@
+{
+    "id1": {
+        "text": "Läkemedelsbeställning",
+        "description": "En beställning av ett läkemedel, vaccin, näringspreparat eller annat terapeutiskt produkt för en identifierad individ.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Order",
+        "description": "Information om den begärda ordern.",
+        "adl14_code": "at0001"
+    },
+    "id5": {
+        "text": "Beställnings-ID",
+        "description": "Unik identifikator för läkemedelsbeställningen.",
+        "comment": "Detta dataelement möjliggör exakt identifiering av flera ordrar samtidigt.",
+        "adl14_code": "at0004"
+    },
+    "id9": {
+        "text": "Tilläggsinformation",
+        "description": "Plats för att infoga tilläggsinformation som krävs för lokala anpassningar eller anpassning till andra referensmodeller eller formella krav.",
+        "comment": "Exempelvis lokala informationskrav eller metadata för anpassning till FHIR- eller CIMI-motsvarigheter.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Fullständig beskrivning av anvisningar",
+        "description": "Komplett beskrivning om hur den beställda artikeln ska användas.",
+        "comment": "Beskrivningen ska normalt sammanfoga data som registrerats i \"Dosmängd\", \"Tidpunkt för dos\" och eventuella ytterligare bruksanvisningar. Where the medication dose directions are fully carried by the structured, computable dose directions, this element should carry the narrative equivalent, generally auto-generated. If it is not possible to represent the intended 'Dose direction' fully in computable form, partial representation is not recommended, and the directions should be only recorded in narrative form using this data element.",
+        "adl14_code": "at0009"
+    },
+    "id12": {
+        "text": "Startkriterium för order",
+        "description": "Det villkor som måste vara uppfyllt innan administrering eller användning påbörjas.",
+        "comment": "Till exempel: \"Påbörja om symptomen återkommer\". Detta är ett generellt förhandsvillkor som bör leda till att hela läkemedelsbehandlingen startar, och inte för \"vid behov\"-administreringar av en pågående order.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Datum/tid för påbörjad order",
+        "description": "Datum och tid (valfritt) då användning av den beställda artikeln planeras påbörja.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Datum/tid för avslutad order",
+        "description": "Datum och tid (valfritt) då användning av den beställda artikeln planeras upphöra.",
+        "adl14_code": "at0013"
+    },
+    "id17": {
+        "text": "Stoppkriterium för order",
+        "description": "Det villkor som måste vara uppfyllt innan administrering eller användning upphör.",
+        "comment": "Till exempel: \"Stoppa efter att symptomen försvinner\".",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Klinisk indikation",
+        "description": "Klinisk orsak till användning av den beställda artikeln.",
+        "comment": "Till exempel: \"Angina pectoris\". Om möjligt, benämn den kliniska indikationen med en terminologi. Dataelementet tillåter flera förekomster. Är dock ej avsedd att innehålla indikation för administrativa tillståndsändamål.",
+        "adl14_code": "at0018"
+    },
+    "id45": {
+        "text": "Ytterligare instruktioner",
+        "description": "Ytterligare instruktioner för hur beställd produkt ska brukas.",
+        "comment": "Exempelvis försiktighetsåtgärder som \"Ta med mat\", \"Undvik grapefrukt\", \"Lös upp i vatten\", \"Förvara på en sval, torr plats\". Detta dataelement tillåter flera förekomster och bör kodas med en referensterminologi där det är möjligt.",
+        "adl14_code": "at0044"
+    },
+    "id48": {
+        "text": "Tolkningsanvisningar",
+        "description": "En tolkbar, computable textrepresentation av anvisningarna.",
+        "comment": "Generellt används detta endast när information skickas mellan äldre system. Till exempel: \"10 mg bd; 20 mg n\" som används av NHS dos-syntax (under utveckling).",
+        "adl14_code": "at0047"
+    },
+    "id51": {
+        "text": "Varaktighet för slutförd order",
+        "description": "Den tidsperiod under vilken individen/patienten redan har använt den beställda artikeln. Detta är en del av den avsedda totala beställningen, men före utfärdandet av denna beställning.",
+        "comment": "Exempelvis för att registrera att patienten hade tagit antibiotika tre dagar före inskrivning på sjukhus i samband med en 7-dagarskur.",
+        "adl14_code": "at0050"
+    },
+    "id52": {
+        "text": "Maximal dos",
+        "description": "Detaljer om den maximala, kumulativa dosen av den beställda artikeln som tillåts under en definierad period.",
+        "comment": "Till exempel: \"upp till 1 gram per dag\". För att möjliggöra representation av flera maximala doser som gäller för olika tidsperioder, tillåts flera dosvärden i detta kluster. Maximal dos under en livstid bör inte tas till hänsyn här eftersom det hänvisar till flera beställningar över tiden.",
+        "adl14_code": "at0051"
+    },
+    "id54": {
+        "text": "Tillåten period",
+        "description": "Tidsperioden under vilken den maximala dosen är beräknad.",
+        "comment": "Exempelvis 24 timmar.",
+        "adl14_code": "at0053"
+    },
+    "id61": {
+        "text": "Slutförda administrationer",
+        "description": "Antalet slutförda administrationer av den beställda artikeln. Detta är en del av den avsedda totala beställningen, men före utfärdandet av denna beställning.",
+        "comment": "Exempelvis för att registrera att patienten har tagit de två första antibiotikatabletterna under en 3-dagarskur före utskrivning från sjukhuset till ett vårdhem.",
+        "adl14_code": "at0060"
+    },
+    "id63": {
+        "text": "Läkemedelssäkerhet",
+        "description": "Detaljer om medicinsk säkerhet för den beställda artikeln.",
+        "adl14_code": "at0062"
+    },
+    "id65": {
+        "text": "Säkerhet åsidosatt?",
+        "description": "Bekräftelse från ordineraren att normal dos eller annan säkerhetsgräns har åsidosatts på grund av exceptionella omständigheter.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Dispenseringsmängd",
+        "description": "Detaljer om den mängden av beställd artikel som ska dispenseras.",
+        "comment": "Denna SLOT gör det möjligt att hantera lokal variation i olika jurisdiktioner angående läkemedelsdispensering.",
+        "adl14_code": "at0065"
+    },
+    "id70": {
+        "text": "Anvisningar om auktorisering",
+        "description": "Detaljer om auktorisering av den beställda artikeln, inklusive stöd för lokal självadministrering, utförda och godkännandepolicyer.",
+        "comment": "Exempelvis information om upprepning/påfyllning. Denna SLOT gör det möjligt att hantera lokal variation i de olika jurisdiktionerna med avseende på medicineringstillstånd och återbehörighet.",
+        "adl14_code": "at0069"
+    },
+    "id71": {
+        "text": "Läkemedelsartikel",
+        "description": "Benämning på det läkemedel, vaccin eller annan terapeutisk/ordinerbar artikel som beställs.\r\n",
+        "comment": "Beroende på ordinationstyp, kan detta fält användas för antingen generisk eller produktbaserad ordination. Detta datafält kan användas för att registrera relaterade beställningar av olika läkemedel när de ordineras som enpack. Om möjligt, benämn läkemedelsartikeln med en terminologi. Omfattningen av benämningen kan variera från namn på läkemedelsartikeln till detaljer om själva läkemedelspaketet. Fri textinmatning bör endast användas om det inte finns någon lämplig terminologi tillgänglig.",
+        "adl14_code": "at0070"
+    },
+    "id92": {
+        "text": "Administreringsväg",
+        "description": "Sättet genom vilken den beställda artikeln ska administreras i patientens kropp.",
+        "comment": "Till exempel: \"oralt\", \"intravenöst\" eller \"lokalt\". Om möjligt, benämn administreringsvägen med en terminologi. Flera potentiella administreringsvägar kan specificeras.",
+        "adl14_code": "at0091"
+    },
+    "id93": {
+        "text": "Kroppsområde",
+        "description": "Beskrivning av administrationsstället för den beställda artikeln.",
+        "comment": "Till exempel: \"vänster överarm\", \"intravenös kateter, höger hand\". Om möjligt, benämn den anatomiska lokaliseringen med en terminologi.",
+        "adl14_code": "at0092"
+    },
+    "id94": {
+        "text": "Strukturerat kroppsområde",
+        "description": "Strukturerad beskrivning av administrationsstället för den beställda produkten.",
+        "adl14_code": "at0093"
+    },
+    "id95": {
+        "text": "Administreringsmetod",
+        "description": "Den teknik eller utrustning med vilken den beställda artikeln ska administreras.",
+        "comment": "Till exempel: \"via Z-teknik\"; \"via nebulisator\". Om möjligt, benämn metoden med en terminologi.",
+        "adl14_code": "at0094"
+    },
+    "id96": {
+        "text": "Administreringsutrustning",
+        "description": "Information om den medicinska utrustning som används vid administrering av läkemedlet.",
+        "adl14_code": "at0095"
+    },
+    "id106": {
+        "text": "Patientinformation",
+        "description": "Ytterligare instruktion främst riktad till vårdtagaren eller vårdgivaren.",
+        "comment": "Till exempel: \"Att sänka ditt blodtryck\", \"Att tona ut ditt blod\". Detta dataelement tillåter flera förekomster och bör kodas med en referensterminologi där det är möjligt. Vid behov är det även möjligt att använda ett LINK-attribut för att associera detta element till exempelvis den ''ursprungliga diagnosen'' i en separat komposition. En indikation bör dock explicit registreras här, eftersom lLINK-attributet kan förändras över tiden.",
+        "adl14_code": "at0105"
+    },
+    "id107": {
+        "text": "Instruktion för dispensering",
+        "description": "Ytterligare instruktion riktad främst till den individ som ska dispensera den beställda artikeln.",
+        "comment": "Exempelvis detaljerade instruktioner för fasvis dosering av opiater.",
+        "adl14_code": "at0106"
+    },
+    "id108": {
+        "text": "Övervakningsinstruktioner",
+        "description": "Ytterligare instruktion om rekommenderad eller begärd övervakning av den beställda artikeln.",
+        "comment": "Till exempel: \"Kontrollera njurfunktionen om två veckor\". Detta dataelement tillåter flera förekomster.",
+        "adl14_code": "at0107"
+    },
+    "id113": {
+        "text": "Ordersammanfattning",
+        "description": "Sammanfattad information om användning av den beställda artikeln, såsom aktuell status eller nyckeldatum som vanligtvis används i receptfria sammanhang.",
+        "comment": "Översikt av kuren kan krävas vid överföring av läkemedelsinformation mellan system eller vid representation av ett FHIR-läkemedelsuttalande. Exempelvis som en del av en remiss, översikt av patient på akutavdelning eller utskrivning.",
+        "adl14_code": "at0112"
+    },
+    "id114": {
+        "text": "Orderdetaljer",
+        "description": "Detaljer om läkemedelsbeställningen.",
+        "adl14_code": "at0113"
+    },
+    "id130": {
+        "text": "Anvisningar för dispensering",
+        "description": "Anvisningar för dispensering av den beställda artikeln.",
+        "adl14_code": "at0129"
+    },
+    "id131": {
+        "text": "Maximal dosmängd",
+        "description": "*The maximum, cumulative amount of medication which should be administered within the allowed period.(en)",
+        "comment": "*For example: 1 ml, 1.5 mg, 0.125 g.(en)",
+        "adl14_code": "at0130"
+    },
+    "id133": {
+        "text": "Anvisningar för substitution",
+        "description": "Tillstånd för att ersätta en bioekvivalent artikel.",
+        "comment": "I många jurisdiktioner är det möjligt att vid dispenseringstillfället ersätta en beställd artikel med en generisk sort eller med ett annat varumärke, förutsatt att bioekvivalens är uppnått. I andra fall antas substitution vara tillåtet, såvida en kliniker explicit inte begär annat.",
+        "adl14_code": "at0132"
+    },
+    "id140": {
+        "text": "Prioritet",
+        "description": "Indikation på hur brådskande den beställda artikeln ska dispenseras.",
+        "comment": "Till exempel \"Brådskande\". Detta ska modelleras eller specialiseras enligt lokala värdesatser. Vissa jurisdiktioner tillåter att instruktioner om dispensering markeras som ”brådskande” så att apoteket hanterar dem snabbt.",
+        "adl14_code": "at0139"
+    },
+    "id144": {
+        "text": "Läkemedelsdetaljer",
+        "description": "Strukturerade detaljer på övergripande nivå inklusive styrka, beredningsform och beståndsdelar.",
+        "comment": "Använd denna SLOT om beskrivningen av den beställda artikeln måste anges explicit. Till exempel: formen, styrkan, eventuella utspädningsmedel eller blandning av ingredienser.",
+        "adl14_code": "at0143"
+    },
+    "id149": {
+        "text": "Behandlingsavsikt",
+        "description": "Den övergripande behandlingsavsikten med den beställda artikeln.",
+        "comment": "Till exempel: \"smärtlindring\"; \"palliativ vård\"; \"lågdosprofylakse\"; \"rehydrering\"; \"näringsinfusion\".",
+        "adl14_code": "at0148"
+    },
+    "id151": {
+        "text": "Total daglig effektiv dos",
+        "description": "Detaljer om den totala mängden per dag för den beställda artikeln som förväntas administreras.",
+        "comment": "Den totala dagliga dosen registrerar den förväntade effektiva dosen. På så vis stödjs titrering av en initial låg dos mot den effektiva dosen över viss tidsperiod. Detta är inte måldosen i sig, utan den effektiva dagliga dosen som resulterar i måldosen. Under vissa omständigheter kan den totala dagliga dosen beräknas från beräkningsbara anvisningar, i andra fall kan den behöva anges manuellt.",
+        "adl14_code": "at0150"
+    },
+    "id152": {
+        "text": "Total daglig dos",
+        "description": "Mängd av beställd produkt som kommer att tas varje dag om avsedda administreringsanvisningar följs.",
+        "comment": "*For example '20 mg'.(en)",
+        "adl14_code": "at0151"
+    },
+    "id155": {
+        "text": "Skäl till ej tillåten substitution",
+        "description": "Anledningen till att en beställd artikel inte ska ersättas vid dispensering.",
+        "comment": "Till exempel \"Generisk beredning inte bioekvivalent\".",
+        "adl14_code": "at0154"
+    },
+    "id156": {
+        "text": "Startdatum för dispensering",
+        "description": "Det datum från vilket den beställda artikeln får dispenseras för första gången.",
+        "comment": "Kan användas för att kontrollera tidpunkten för dispensering av läkemedel med risk för missbruk. Exempelvis bensodiazepiner eller analgetika.",
+        "adl14_code": "at0155"
+    },
+    "id162": {
+        "text": "Utgångsdatum för dispensering",
+        "description": "Datumet efter det att den beställda artikeln inte längre är giltig för laglig dispensering",
+        "comment": "I vissa jurisdiktioner kan ordrar om utdelning ha ett utgångsdatum efter vilket receptet kanske inte ges ut.",
+        "adl14_code": "at0161"
+    },
+    "id163": {
+        "text": "Anledning för åsidosättning",
+        "description": "Anledningen till åsidosättning av en klinisk säkerhet eller överskridande av maximal dos.",
+        "comment": "Till exempel: \"Inte mottaglig för maximal rekommenderad dos. Kritisk situation.\", \"Peniciilin är endast giltig behandling, sannolikheten för sann penicillinallergi är låg\".",
+        "adl14_code": "at0162"
+    },
+    "id166": {
+        "text": "Syfte",
+        "description": "Beskrivning av anledningen till registrering av en total daglig effektiv dos.",
+        "comment": "Till exempel: \"Hypertonikontroll\", \"Måldos 20 mg dagligen\". Beskrivningen kan användas för att identifiera ett namn, en fras eller ett stycke om syftet med att registrera den totala dagliga effektiva dosen, vanligtvis för att möjliggöra titrering mot en specifik måldos. Målet eller måldosen kan registreras här eller som en del av bifogad EVALUATION \"Mål\"-arketyp.",
+        "adl14_code": "at0165"
+    },
+    "id167": {
+        "text": "Ytterligare information",
+        "description": "Ytterligare strukturerad information om den beställda artikeln som inte fångats i andra fält.",
+        "adl14_code": "at0166"
+    },
+    "id168": {
+        "text": "Kommentar",
+        "description": "Kommentarer avseende läkemedelsbeställningen som inte beskrivs i övriga fält.",
+        "adl14_code": "at0167"
+    },
+    "at168": {
+        "text": "Tillåtet",
+        "description": "Ersättning av läkemedlet med ett bioekvivalent alternativ är tillåtet.",
+        "adl14_code": "at0168"
+    },
+    "at169": {
+        "text": "Ej tillåtet",
+        "description": "Ersättning av läkemedlet med ett bioekvivalent alternativ är inte tillåtet.",
+        "adl14_code": "at0169"
+    },
+    "id171": {
+        "text": "Detaljer om dispensering",
+        "description": "Ytterligare information om dispenseringsanvisningar.",
+        "comment": "Denna SLOT möjliggör lokal variation i de olika jurisdiktionerna när det gäller läkemedelsdispensering.",
+        "adl14_code": "at0170"
+    },
+    "id172": {
+        "text": "Åsidosatta säkerhetsanvisningar",
+        "description": "En känd säkerhetsfråga som gäller för vårdtagaren och den beställda artikeln, såsom en allergi, varning om läkemedel eller kontraindikation. Detta element registreras normalt bara när säkerhetsanvisningarna åsidosätts.",
+        "comment": "Till exempel: \"Allergiskt mot penicillin\", \"Atenolol duplicerat\".",
+        "adl14_code": "at0171"
+    },
+    "id174": {
+        "text": "Specifika anvisningar",
+        "description": "Beskrivning av en specifik del av de övergripande anvisningarna.",
+        "comment": "I vissa fall är det vanligt att fördela övergripande anvisningar i mer specifika segment. I exempelvis sjukhussammanhang kan det vara vanligt att dela upp anvisningarna i \"Dosmängd\" och \"Tidpunkt för dos\", båda som berättande text. These terms can be applied at template or run-time.",
+        "adl14_code": "at0173"
+    },
+    "id175": {
+        "text": "Motivering till dos",
+        "description": "Motivering till beräkning av dosmängd eller administreringshastighet där detta är beroende av utomstående faktor.",
+        "comment": "Till exempel: \"Justerad för amputation\".",
+        "adl14_code": "at0174"
+    },
+    "id178": {
+        "text": "Strukturerad dos och tidsanvisningar",
+        "description": "Detaljer om strukturerad dos och tidsanvisningar.",
+        "comment": "*This SLOT has been designed to be used with the CLUSTER.therapeutic_direction archetype to enable recording of a complex set of dosage and timing directions. While it's possible to use other CLUSTER archetypes within this SLOT, it's strongly advised to do so only when predictable queryability is not a priority.(en)",
+        "adl14_code": "at0177"
+    },
+    "id179": {
+        "text": "Åsidosättande av säkerhet",
+        "description": "Åsidosättande av en känd säkerhetsfråga som gäller för vårdtagaren och den beställda artikeln, såsom en allergi, varning om läkemedelsdubblering eller kontraindikation.",
+        "adl14_code": "at0178"
+    },
+    "id180": {
+        "text": "*Clinician guidance(en)",
+        "description": "*Advice to future prescribers/dispensers about the ongoing, long term order.(en)",
+        "comment": "*For example: 'don't allow brand substitution' or advice regarding using a specific brand to avoid fillers that cause reactions.(en)",
+        "adl14_code": "at0179"
+    },
+    "ac9000": {
+        "text": "Anvisningar för substitution (synthesised)",
+        "description": "Tillstånd för att ersätta en bioekvivalent artikel. (synthesised)",
+        "adl14_code": "ac9000"
+    }
+}

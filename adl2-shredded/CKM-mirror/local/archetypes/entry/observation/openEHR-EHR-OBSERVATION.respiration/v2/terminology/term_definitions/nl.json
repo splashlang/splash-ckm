@@ -1,0 +1,169 @@
+{
+    "id1": {
+        "text": "Ademhaling",
+        "description": "Observaties van de spontane ademhaling, zoals deze meestal geregistreerd worden als onderdeel van de observatie van de vitale functies",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Elke gebeurtenis",
+        "description": "Standaard, ongespecificeerd moment in de tijd of interval gebeurtenis dat/die nader gespecificeerd kan worden in een template of terwijl de applicatie draait.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Frequentie",
+        "description": "De frequentie van spontane ademhaling.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Regelmatigheid",
+        "description": "De regelmatigheid van de spontane ademhaling.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Normaal",
+        "description": "Er is een normaal ademhalingsritme.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Abnormaal",
+        "description": "Er is een abnormaal ademhalingsritme.",
+        "adl14_code": "at0007"
+    },
+    "id10": {
+        "text": "Klinische interpretatie",
+        "description": "Enkel woord, frase of korte beschrijving die de klinische betekenis of significantie weergeeft van de bevindingen van de ademhaling.",
+        "comment": "Coderen met een terminologiestelsel verdient, waar mogelijk, de voorkeur. \r\nBijvoorbeeld: normale ademhaling, aanwijzingen voor ademnood, Kussmaul-ademhaling, Cheyne-Stokes ademhaling, apneu episodes. Meerdere toegestaan.",
+        "adl14_code": "at0009"
+    },
+    "id17": {
+        "text": "Diepte",
+        "description": "De diepte van de spontane ademhaling.",
+        "adl14_code": "at0016"
+    },
+    "at17": {
+        "text": "Normaal",
+        "description": "Normale diepte van de ademhaling.",
+        "adl14_code": "at0017"
+    },
+    "at18": {
+        "text": "Oppervlakkig",
+        "description": "Oppervlakkige ademhaling.",
+        "adl14_code": "at0018"
+    },
+    "at19": {
+        "text": "Diep",
+        "description": "Diepe ademhaling.",
+        "adl14_code": "at0019"
+    },
+    "id25": {
+        "text": "Klinische beschrijving",
+        "description": "Een verhalende beschrijving van de spontane ademhaling van het individu.",
+        "comment": "Bijvoorbeeld: er valt respiratoire nood op, gebruik van hulpademhalingsspieren, intermitterende ademhalingsstops; opvallende eigenschappen zoals: stridor, knorrend, kreunend, gaspend.\r\nIn het geval van het uitvoeren van een volledig respiratoir onderzoek kunnen deze bevindingen beter geregistreerd worden als onderdeel van onderzoeksresultaten.",
+        "adl14_code": "at0024"
+    },
+    "at25": {
+        "text": "Variërend",
+        "description": "Variërende diepte van de ademhaling.",
+        "adl14_code": "at0025"
+    },
+    "id38": {
+        "text": "Inspanning",
+        "description": "Gegevens over de fysieke inspanning tijdens het onderzoek.",
+        "comment": "Het niveau van inspanning tijdens, of net voor de observatie.",
+        "adl14_code": "at0037"
+    },
+    "id56": {
+        "text": "Toegevoerde zuurstof",
+        "description": "Gegevens over de hoeveelheid zuurstof die toegediend werd aan het individu op moment van observatie.",
+        "comment": "Veronderstelde waardes van 21% zuurstofconcentratie, FiO2 van 0,21 en zuurstofstroom van 0 l/min 0 ml/min.",
+        "adl14_code": "at0055"
+    },
+    "id57": {
+        "text": "Beïnvloedende factoren",
+        "description": "Identificatie van problemen of beïnvloedende factoren die invloed hebben op interpretatie van de observatie.",
+        "comment": "Bijvoorbeeld, niveau van angst, pijn, voeding bij kinderen of tracheostomy.",
+        "adl14_code": "at0056"
+    },
+    "id59": {
+        "text": "Uitbreiding",
+        "description": "Aanvullende informatie benodigd voor het ondervangen van lokale eisen of om te verbinden met andere referentiemodellen/formalismen",
+        "comment": "Bijvoorbeeld: lokale informatie-eisen of extra metadata om te verbinden met FHIR.",
+        "adl14_code": "at0058"
+    },
+    "id63": {
+        "text": "Aanwezigheid",
+        "description": "Observatie van spontane ademhaling.",
+        "comment": "Dit data element kan van pas komen in extreme situaties wanneer een formele meting van de ademhalingsfrequentie niet mogelijk is. Bijvoorbeeld: een individu is buiten bewustzijn en op afstand van de observator, bijvoorbeeld, gevangen in een auto, of van een klif gevallen. Aanwezigheid van ademhaling kan verondersteld worden als de ademhalingsfrequentie > 0/min.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Aanwezig",
+        "description": "Ademhalingsbewegingen zijn waargenomen.",
+        "adl14_code": "at0063"
+    },
+    "at64": {
+        "text": "Niet waargenomen",
+        "description": "Ademhalingsbewegingen zijn niet waargenomen bij observatie.",
+        "adl14_code": "at0064"
+    },
+    "id66": {
+        "text": "Lichaamspositie",
+        "description": "De lichaamspositie van het individu tijdens de observatie.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Staand/rechtop",
+        "description": "Het individu stond, liep, of was aan het rennen.",
+        "adl14_code": "at0066"
+    },
+    "at67": {
+        "text": "Zittend",
+        "description": "Het individu zat (bijvoorbeeld op bed of in een stoel).",
+        "adl14_code": "at0067"
+    },
+    "at68": {
+        "text": "Achterleunend",
+        "description": "Het individu leunde achterover in een hoek van ongeveer 45 graden, met de benen omhoog op het niveau van het bekken.",
+        "adl14_code": "at0068"
+    },
+    "at69": {
+        "text": "Liggend",
+        "description": "Het individu lag op de rug.",
+        "adl14_code": "at0069"
+    },
+    "id71": {
+        "text": "Opmerking",
+        "description": "Extra verhalende beschrijving van de ademhaling, die niet past in andere velden.",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "Vooroverliggend",
+        "description": "Het individu lag op de buik.",
+        "adl14_code": "at0071"
+    },
+    "ac9000": {
+        "text": "Aanwezigheid (synthesised)",
+        "description": "Observatie van spontane ademhaling. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "* Frequency (en)",
+        "description": "* Frequency (en)",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Regelmatigheid (synthesised)",
+        "description": "De regelmatigheid van de spontane ademhaling. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Diepte (synthesised)",
+        "description": "De diepte van de spontane ademhaling. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Lichaamspositie (synthesised)",
+        "description": "De lichaamspositie van het individu tijdens de observatie. (synthesised)",
+        "adl14_code": "ac9004"
+    }
+}

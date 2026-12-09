@@ -1,0 +1,12 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record details about the preparation aspects for a procedure.",
+    "use": "Use to record details about the preparation aspects for a procedure.\r\n\r\nThis archetype is designed to be nested within the 'Procedure detail' SLOT within the ACTION or INSTRUCTION.procedure archetype or similar, which will identify the name of the procedure and information that is common to all types of procedures. \r\n\r\nOther CLUSTER archetypes can be inserted into the SLOTs to extend this generic archetype to catpure further details about the preparative aspects for a specific procedure for example shaving. \r\n\r\nScope: This archetype is specifically designed to be used to capture deails about physiological preparation of the human body in readiness for a procedure.",
+    "misuse": "Not to be used to capture psychological or educational information provided to the patient about the procedure - use ACTION.health_education or INSTRUCTION.health_education_request for this purpose. \r\n\r\nNot to be used to record details of preoperative medications - use ACTION.medication or INSTRUCTION_medication order for this purpose.",
+    "keywords": [
+        "cleaning",
+        "shaving",
+        "sterilisation",
+        "disinfection"
+    ]
+}

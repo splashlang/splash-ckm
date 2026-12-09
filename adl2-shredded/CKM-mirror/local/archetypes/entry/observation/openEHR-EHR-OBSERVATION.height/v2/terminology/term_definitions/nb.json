@@ -1,0 +1,70 @@
+{
+    "id1": {
+        "text": "Høyde/Lengde",
+        "description": "Individets høyde eller lengde målt fra isse til fotsåle.",
+        "comment": "Høyde måles stående og lengde liggende.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Uspesifisert hendelse",
+        "description": "Standard, uspesifisert tidspunkt eller tidsintervall som kan defineres mer eksplisitt i et templat eller i en applikasjon.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Høyde/lengde",
+        "description": "Høyde/lengde fra isse til fotsåle.",
+        "adl14_code": "at0004"
+    },
+    "id12": {
+        "text": "Måleutstyr",
+        "description": "Beskrivelse av måleutstyret brukt til måling av høyde eller lengde.",
+        "adl14_code": "at0011"
+    },
+    "id15": {
+        "text": "Kroppsstilling",
+        "description": "Individets kroppsstilling på måletidspunktet.",
+        "adl14_code": "at0014"
+    },
+    "at16": {
+        "text": "Stående",
+        "description": "Høyde måles optimalt uten sko, uten sokker (for å se fotstillingen skikkelig), rumpen inntil veggen, skuldrene inntil veggen, hodet i Frankfurt stilling (nedre orbitalkant horisontalt med ytre øregang). En skal si til vedkommende \"stå rett\", men ikke skyve opp hodet.",
+        "adl14_code": "at0016"
+    },
+    "id19": {
+        "text": "Kommentar",
+        "description": "Ytterligere beskrivelse av målingen av høyde/lengde som ikke dekkes i andre felt.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Konfunderende faktorer",
+        "description": "Registrering av faktorer som kan ha innflytelse på måling av kroppslengden.",
+        "comment": "For eksempel: Notat om amputasjon, lue, håroppsett, klemmer eller lignende.",
+        "adl14_code": "at0019"
+    },
+    "at20": {
+        "text": "Liggende",
+        "description": "Lengde måles i en helt utstrakt, liggende posisjon med bekkenet flatt, beina strekte og føtter verken flektert eller ekstendert.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Fødsel",
+        "description": "Den første lengden målt etter fødselen. Denne hendelsen skal kun benyttes én gang per journal.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Tilleggsinformasjon",
+        "description": "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+        "comment": "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.",
+        "adl14_code": "at0022"
+    },
+    "at9000": {
+        "text": "* Length (en)",
+        "description": "* Length (en)",
+        "adl14_code": "at9000"
+    },
+    "ac9001": {
+        "text": "Kroppsstilling (synthesised)",
+        "description": "Individets kroppsstilling på måletidspunktet. (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

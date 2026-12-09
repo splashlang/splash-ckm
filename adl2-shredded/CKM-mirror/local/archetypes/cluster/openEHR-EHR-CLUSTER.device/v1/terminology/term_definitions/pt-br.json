@@ -1,0 +1,110 @@
+{
+    "id1": {
+        "text": "Dispositivos médicos",
+        "description": "Um instrumento, aparelho, implante, material ou similares para a prestação de cuidados de saúde . Neste contexto, um dispositivo médico inclui uma ampla variedade de dispositivos que atuem através de uma variedade de meios físicos, mecânicos , térmicos ou semelhantes, mas exclui especificamente os dispositivos que atuem através de meios farmacológicos tais como medicamentos, metabólicos ou métodos imunológicos. O escopo é inclusive de dispositivos descartáveis​​, bem como dispositivos duráveis ​​ou permanentes que requerem seguimento, atividades de manutenção ou calibração regular, reconhecendo que cada tipo de dispositivo tem requisitos de registro de dados específicos.",
+        "adl14_code": "at0000"
+    },
+    "id2": {
+        "text": "Prótese/órtese",
+        "description": "Identificação do dispositivo médico, de preferência por um nome comum, um nome totalmente descritivo formal ou, se necessário, por classe ou categoria de dispositivo.",
+        "comment": "Este elemento de dados deve capturar o termo, frase ou categoria usados na prática clínica. Por exemplo: <nome da marca><equipamento>(XYZ audiômetro); <tamanho> <nome da marca> ; ou <nome da marca/tipo> <implante>. Codificação com uma terminologia é desejável, sempre que possível, embora isso possa ser local e depender de fornecimentos locais disponíveis.",
+        "adl14_code": "at0001"
+    },
+    "id3": {
+        "text": "Descrição",
+        "description": "Descrição sobre o dispositivo médico.",
+        "adl14_code": "at0002"
+    },
+    "id4": {
+        "text": "Tipo",
+        "description": "Categoria ou tipo do dispositivo.",
+        "comment": "*Not applicable if a category is already recorded in 'Device name'.\r\n Example: if the 'Device' is named as a 'urinary catheter'; the 'Type' may be recorded as 'indwelling' or 'condom'.Coding with a terminology is desirable, where possible. This may include use of GTIN or EAN numbers.(en)\r\nNão se aplica se uma categoria já está registrado em \"Nome do dispositivo\". Exemplo: se o 'Dispositivo' é nomeado como um \"catéter urinário ';o 'Tipo' pode ser registrado como \"interno\" ou \"sonda de camisinha\". Codificação com uma terminologia é desejável, sempre que possível. Isso pode incluir o uso de GTIN (Número Global de Item Comercial) ou números EAN.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Fabricante",
+        "description": "Nome do fabricante.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Data de fabricação",
+        "description": "Data da fabricação do dispositivo.",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Número do Lote",
+        "description": "O número atribuído pelo fabricante, que identifica um grupo de artigos fabricados ao mesmo tempo, normalmente encontrado no material de etiqueta ou embalagem.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Data de validade",
+        "description": "Data após o qual o dispositivo/produto não está mais apto para uso, normalmente encontrado no próprio dispositivo ou impressa na embalagem que o acompanha.",
+        "comment": "*This date usually applies only to single use or disposable devices.(en)\r\nEsta data geralmente se aplica apenas para dispositivos de uso único ou descartáveis.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Comentários",
+        "description": "Comentários adicionais sobre o dispositivo não realizados em outros campos.",
+        "adl14_code": "at0008"
+    },
+    "id10": {
+        "text": "Propriedades",
+        "description": "Mais detalhes sobre as propriedades específicas do dispositivo médico.",
+        "adl14_code": "at0009"
+    },
+    "id19": {
+        "text": "Componentes",
+        "description": "Informações adicionais sobre componentes estruturados identificados do dispositivo.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Manutenção",
+        "description": "Mais detalhes sobre a gestão e manutenção do dispositivo.",
+        "comment": "Por exemplo: proprietário, detalhes de contato, localização, endereço de correiro eletrônico, data de vencimento para a substituição, detalhes de calibração, etc.",
+        "adl14_code": "at0019"
+    },
+    "id21": {
+        "text": "Número de Série",
+        "description": "Número atribuído pelo fabricante que deve ser específico para acompanhamento de cada dispositivo. Pode ser encontrado no dispositivo, no seu rótulo ou embalagem.",
+        "adl14_code": "at0020"
+    },
+    "id22": {
+        "text": "Identificador unívoco do dispositivo (UDI)",
+        "description": "Uma cadeia numérica ou alfanumérica, que está associado com esse dispositivo dentro de um determinado sistema.",
+        "comment": "Código de barras frequentemente utilizado para o dispositivo.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Número do catálogo",
+        "description": "O número exato atribuído pelo fabricante, tal como aparece no catálogo do fabricante, rotulagem do dispositivo ou embalagem que o acompanha.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Número do modelo",
+        "description": "O número exato do modelo atribuído pelo fabricante e encontrado no rótulo do dispositivo ou na embalagem que o acompanha.",
+        "adl14_code": "at0023"
+    },
+    "id25": {
+        "text": "Outros identificadores",
+        "description": "Identificador não especificado, que pode ainda ser especificado em um modelo ou em tempo de execução.",
+        "comment": "Utilização da codificação com nome do identificador por um sistema de codificação é desejável, se disponível.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Versão do software",
+        "description": "Identificação da versão do software a ser utilizado no dispositivo médico.",
+        "comment": "Quando o dispositivo médico é uma aplicação de software, gravar a versão do software usando estes elementos de dados. Quando o dispositivo médico tem múltiplas aplicações de software embutidas dentro dela, registre cada componente de software em um arquétipo CLUSTER separadamente dentro do SLOT Components - quer como uma instância aninhada de outro arquétipo CLUSTER.device ou usando um arquétipo CLUSTER projetado especificamente para a gravação de detalhes do software (mas ainda não disponível no momento do desenvolvimento desse arquétipo).",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Extensão",
+        "description": "Informações adicionais requeridas para capturar contexto local ou para se alinhar com outros modelos/formalismos de referência.",
+        "adl14_code": "at0026"
+    },
+    "id28": {
+        "text": "Multimidia",
+        "description": "Representação digital do dispositivo.",
+        "comment": "Por exemplo: um diagrama técnico de um dispositivo, ou uma imagem digital.",
+        "adl14_code": "at0027"
+    }
+}

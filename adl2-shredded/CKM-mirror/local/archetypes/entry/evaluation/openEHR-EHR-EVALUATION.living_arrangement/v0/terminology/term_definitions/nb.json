@@ -1,0 +1,63 @@
+{
+    "id1": {
+        "text": "Borarrangement",
+        "description": "Under hvilke omstendigheter individet bor - sammen med andre eller alene.",
+        "comment": "Denne informasjonen kan gi opplysninger om hvilke nivå av hjelp og støtte, både fysisk og følelsesmessig, et individ har tilgang på i sin husholdning.\r\n",
+        "adl14_code": "at0000"
+    },
+    "id4": {
+        "text": "Beskrivelse",
+        "description": "Fritekst som beskriver boarrangementet.",
+        "adl14_code": "at0003"
+    },
+    "id5": {
+        "text": "Boarrangement",
+        "description": "Et enkelt ord eller uttrykk som beskriver om et individ vanligvis bor alene eller med andre.",
+        "comment": "Koding av boarrangementet med terminologi foretrekkes der det er mulig. Verdisettene for dette dataelementet vil sannsynligvis variere mellom jurisdiksjoner og det antas at det vil bli brukt brukerspesifikke verdisett. For eksempel: 'bor alene'; \"bor med familien\"; eller 'lever med andre'.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Husholdningstype",
+        "description": "Enkelt ord eller setning som beskriver sammensetningen eller strukturen til husholdningen.",
+        "comment": "Koding av husholdningssammensetningen med en terminologi er å foretrekke, der det er mulig. For eksempel: enslig; eneforsørger med barn under 18 år; par; par med barn under 18 år; kjernefamilie; familie med andre ikke-relaterte medlemmer til stede; eller gruppe av ikke-nærstående voksne (bokollektiv).",
+        "adl14_code": "at0005"
+    },
+    "id7": {
+        "text": "Beskrivelse av husholdningen",
+        "description": "Fritekstbeskrivelse om individene som bor sammen, inkludert dele måltid, økonomiske ressurser og/eller boareal.",
+        "comment": "For eksempel: en kjernefamilie, varianter av blandede familier, et studentkollektiv, en gruppebolig eller en enslig person som bor alene.",
+        "adl14_code": "at0006"
+    },
+    "id8": {
+        "text": "Antall medlemmer av husholdningen",
+        "description": "Antall individer som tilhører husholdningen.",
+        "adl14_code": "at0007"
+    },
+    "id9": {
+        "text": "Ytterligere detaljer",
+        "description": "Flere detaljer om boarrangementet.",
+        "comment": "Dette SLOTet kan bli brukt til å nøste ytterligere arketyper som beskriver flere detaljer om boarrangement, for eksempel lokale varianter.",
+        "adl14_code": "at0008"
+    },
+    "id11": {
+        "text": "Kommentar",
+        "description": "Ytterligere fritekst om boarrangementet som ikke fanges opp i andre felt.",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Tilleggsinformasjon",
+        "description": "Tilleggsinformasjon som kreves for å utvide modellen med lokalt innhold eller for å samkjøre med andre referansemodeller / formaliteter.",
+        "comment": "For eksempel: lokale informasjonskrav; eller eventuelt ytterligere metadata for å samkjøre med FHIR.",
+        "adl14_code": "at0011"
+    },
+    "id13": {
+        "text": "Sist oppdatert",
+        "description": "Datoen som denne registreringen sist ble oppdatert.",
+        "adl14_code": "at0012"
+    },
+    "id14": {
+        "text": "Husholdningsmedlemmer",
+        "description": "Navnet til medlemmene av husholdningen.",
+        "adl14_code": "at0013"
+    }
+}

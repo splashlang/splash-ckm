@@ -1,0 +1,13 @@
+{
+    "language": "[ISO_639-1::en]",
+    "purpose": "To record the characteristics of spontaneous breathing by an individual.",
+    "use": "Use to record the observed and measured characteristics of spontaneous breathing by an individual, including respiratory rate, depth and rhythm.\r\n\r\nRespirations are commonly recorded as one component of vital signs.",
+    "misuse": "Not to be used to record the physical examination of the respiratory system - use the physical examination family of archetypes for this purpose, such as CLUSTER.exam-chest or CLUSTER.exam-lung.\r\n\r\nNot to be used to record other measurements related to breathing - use specific archetypes for the purpose, for example OBSERVATION.pulse_oximetry. \r\n\r\nNot to be used to record functional assessments of breathing - use specific archetypes for the purpose, for example OBSERVATION.pulmonary_function.\r\n\r\nNot to be used for recording details about individuals who are undergoing assisted ventilation.",
+    "keywords": [
+        "respirations",
+        "breathing",
+        "breath",
+        "resps",
+        "respiration"
+    ]
+}

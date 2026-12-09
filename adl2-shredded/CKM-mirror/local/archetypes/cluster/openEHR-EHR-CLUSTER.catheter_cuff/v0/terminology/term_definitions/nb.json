@@ -1,0 +1,63 @@
+{
+    "id1": {
+        "text": "Kateter mansjett/ballong",
+        "description": "Detaljer om en oppblåsbar mansjett eller ballong på et kateter eller tubulært medisinsk utstyr.",
+        "adl14_code": "at0000"
+    },
+    "id31": {
+        "text": "Mansjetttype",
+        "description": "Klassifiseringen av mansjetten basert på trykk- og volumkarakteristika.",
+        "adl14_code": "at0030"
+    },
+    "at31": {
+        "text": "Høyt trykk/lavt volum (HPLV)",
+        "description": "En høyttrykk, lavvolum mansjettdesign.",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "Lavt trykk/høyt volum (LPHV)",
+        "description": "En lavttrykk, høytvolum mansjettdesign.",
+        "adl14_code": "at0032"
+    },
+    "id34": {
+        "text": "Mansjettposisjon",
+        "description": "Den anatomiske posisjonen på mansjetten på enheten.",
+        "adl14_code": "at0033"
+    },
+    "at34": {
+        "text": "Proksimal",
+        "description": "Mansjetten er plassert nær innsettelsesenden av enheten.",
+        "adl14_code": "at0034"
+    },
+    "at35": {
+        "text": "Distal",
+        "description": "Mansjetten er plassert bort fra innsettelsesenden av enheten.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Mansjettkapasitet",
+        "description": "Volumet av luft eller væske som kreves for fullstendig oppblåsing av mansjetten.",
+        "adl14_code": "at0036"
+    },
+    "id38": {
+        "text": "Oppblåsingstrykksområde",
+        "description": "Det anbefalte trykksområde for oppblåsing av mansjett.",
+        "comment": "For eksempel '20-30 cmH₂O'.",
+        "adl14_code": "at0037"
+    },
+    "ac9000": {
+        "text": "Mansjetttype (synthesised)",
+        "description": "Klassifiseringen av mansjetten basert på trykk- og volumkarakteristika. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Mansjettposisjon (synthesised)",
+        "description": "Den anatomiske posisjonen på mansjetten på enheten. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "at9002": {
+        "text": "* Volume (en)",
+        "description": "* Volume (en)",
+        "adl14_code": "at9002"
+    }
+}

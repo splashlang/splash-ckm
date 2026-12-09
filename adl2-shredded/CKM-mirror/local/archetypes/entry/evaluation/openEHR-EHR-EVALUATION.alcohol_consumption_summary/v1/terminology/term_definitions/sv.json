@@ -1,0 +1,318 @@
+{
+    "id1": {
+        "text": "Sammanfattning av konsumtion av alkohol",
+        "description": "Sammanfattning eller beständig information om den enskilda personens typiska alkoholkonsumtion.",
+        "adl14_code": "at0000"
+    },
+    "at3": {
+        "text": "Dricker alkohol",
+        "description": "Individen är konsument av alkohol",
+        "adl14_code": "at0003"
+    },
+    "at5": {
+        "text": "Har slutat dricka alkohol",
+        "description": "Individen har tidigare konsumerat alkohol men har slutat.",
+        "adl14_code": "at0005"
+    },
+    "at6": {
+        "text": "Har aldrig druckit alkohol",
+        "description": "Individen har aldrig konsumerat alkohol",
+        "adl14_code": "at0006"
+    },
+    "id14": {
+        "text": "Episodens startdatum",
+        "description": "Datum när den här episoden startade.",
+        "comment": "Kan vara del av ett datum, till exempel bara ett år.",
+        "adl14_code": "at0013"
+    },
+    "id15": {
+        "text": "Slutdatum",
+        "description": "*Date when the individual last consumed alcohol. (en)",
+        "comment": "Kan vara del av ett datum, till exempel bara ett år. Definitioner för ett \"Slutdatum\" varierar enormt och kan definieras med dataelementet \"Avsluta data definition\" i protokolldelen i den här arketypen. Detta datum kommer att vara identiskt med \"Episodslutdatum\" för den senaste episoden. Detta datum kan användas av beslutsstödsguiden för att avgöra om individen är i riskzonen för återfall, till exempel under de första 12 månaderna sedan hen slutade.",
+        "adl14_code": "at0014"
+    },
+    "id16": {
+        "text": "Började konsumera regelbundet",
+        "description": "Datum eller del av datum när individen först började att konsumera alkohol frekvent eller regelbundet, men inte dagligen.",
+        "comment": "Detta dataelement registreras när ett vanligt förbrukningsmönster började, snarare än den första smaken av alkohol. Den första smaken kan vara i mycket ung ålder och då ingen dricka till mitten av tonåren. I detta fall är det mönstret i mitten av tonåren som är kliniskt signifikant. För att skilja mellan konsumtionsmönster, måste det registreras i andra delar i den här arketypen, till exempel i avsnittet 'Per episod'.",
+        "adl14_code": "at0015"
+    },
+    "id17": {
+        "text": "Övergripande slutdatum",
+        "description": "Datum då individen helt slutade använda alkohol, oavsett typ.",
+        "comment": "Kan vara ett del av datum, till exempel bara ett årtal. Detta datum kan användas av för att avgöra om individen är i riskzonen för återfall, till exempel under de första 12 månaderna sedan hen slutade.",
+        "adl14_code": "at0016"
+    },
+    "id20": {
+        "text": "Övergripande kommentar",
+        "description": "Ytterligare beskrivande information om all alkoholanvändning som inte har fångats i andra fält.",
+        "adl14_code": "at0019"
+    },
+    "id23": {
+        "text": "Senaste uppdatering",
+        "description": "Datum när denna sammanfattning av individens alkoholvanor uppdaterades senast.",
+        "adl14_code": "at0022"
+    },
+    "id24": {
+        "text": "Typisk konsumtion (alkoholenheter)",
+        "description": "*Estimate of number of alcohol units consumed. (en)",
+        "adl14_code": "at0023"
+    },
+    "id26": {
+        "text": "Antal försök att sluta",
+        "description": "Totalt antal gånger som individen har försökt sluta konsumera alkoholhaltig dryck inom denna episod.",
+        "adl14_code": "at0025"
+    },
+    "id27": {
+        "text": "Episoddetaljer",
+        "description": "Ytterligare strukturerad information om den angivna episoden av alkoholkonsumtion",
+        "adl14_code": "at0026"
+    },
+    "id30": {
+        "text": "Per typ",
+        "description": "Detaljer om konsumtion av en viss typ av alkoholhaltig dryck.",
+        "adl14_code": "at0029"
+    },
+    "id31": {
+        "text": "Mönster",
+        "description": "Det typiska mönstret för konsumtion av alkohol.",
+        "comment": "Det typiska mönstret för konsumtion kan göras mer granulärt genom kodning med en terminologi eller ett lokalt värde som anges i en mall.",
+        "adl14_code": "at0030"
+    },
+    "id44": {
+        "text": "Övergripande beskrivning",
+        "description": "Beskrivande sammanfattning om individens övergripande alkoholvanor och historik.",
+        "comment": "Använd det här fältet endast för att ge en beskrivande sammanfattning om de strukturerade fälten inte ger en adekvat bild av individens alkoholvanor, eller att införliva ostrukturerad information om alkoholvanor från befintliga eller gamla vård-IT-system till ett arketyp-baserade system.",
+        "adl14_code": "at0043"
+    },
+    "id53": {
+        "text": "Status",
+        "description": "Uttalande om aktuell alkoholvana.",
+        "adl14_code": "at0052"
+    },
+    "id54": {
+        "text": "Beskrivning",
+        "description": "Beskrivande sammanfattning om alkohol konsumtion för det specificerade typen av alkohol.",
+        "adl14_code": "at0053"
+    },
+    "at61": {
+        "text": "*Drinker (en)",
+        "description": "Individen har konsumerat alkohol under denna episod.",
+        "adl14_code": "at0061"
+    },
+    "id65": {
+        "text": "Per episod",
+        "description": "Detaljer om en separat konsumtionstid med ett konsekvent mönster av typisk förbrukning.",
+        "adl14_code": "at0064"
+    },
+    "id70": {
+        "text": "Kommentar",
+        "description": "Ytterligare beskrivande information om den specificerat typ av alkohol som inte är fångat i andra fält.",
+        "adl14_code": "at0069"
+    },
+    "id72": {
+        "text": "Definition av slutdatum",
+        "description": "Den tillämpade definitionen för \"Slutdatum\" som används i den här arketypen.",
+        "adl14_code": "at0071"
+    },
+    "id74": {
+        "text": "Utökning",
+        "description": "Plats för att infoga ytterligare information krävs för att fånga upp lokalt innehåll eller för att anpassa sig till andra referensmodeller / format.",
+        "comment": "Till exempel: Lokala informationskrav eller ytterligare metadata för att anpassa sig till FHIR- eller CIMI-motsvarigheter.",
+        "adl14_code": "at0073"
+    },
+    "id76": {
+        "text": "Definition av \"Dricker alkohol\"",
+        "description": "Den tillämpade definitionen för \"Dricker alkohol\" -värdet i varje \"Status\" som används i den här arketypen.",
+        "adl14_code": "at0075"
+    },
+    "id77": {
+        "text": "Definition av \"Slutat dricka alkohol\"",
+        "description": "Den tillämpade definitionen för \"Slutat dricka alkohol\" -värdet i varje \"Status\" som används i den här arketypen.",
+        "adl14_code": "at0076"
+    },
+    "id78": {
+        "text": "Typdetaljer",
+        "description": "Ytterligare strukturerade detaljer om konsumtionen av den specificerat alkoholhaltiga drycken",
+        "adl14_code": "at0077"
+    },
+    "id80": {
+        "text": "Definition av \"Dricker inte alkohol\"",
+        "description": "Den tillämpade definitionen för \"Dricker inte alkohol\" -värdet i varje \"Status\" som används i den här arketypen.",
+        "adl14_code": "at0079"
+    },
+    "id81": {
+        "text": "Började konsumera dagligen",
+        "description": "Datum eller del av datum när individen först började att konsumera alkohol dagligen.",
+        "comment": "Det kan vara del av ett datum, till exempel bara ett årtal.",
+        "adl14_code": "at0080"
+    },
+    "id82": {
+        "text": "Episodbeteckning",
+        "description": "Identifiering av en episod av alkoholkonsumtion - antingen som ett tal i en sekvens och/eller en namngiven händelse.",
+        "comment": "*For example: '2' as the second episode within a sequence of episodes; 'Life-long'; or 'Pregnancy with twins' if describing the alcohol consumption during a health event such as during a specific pregnancy. (en)",
+        "adl14_code": "at0081"
+    },
+    "id83": {
+        "text": "Episodens slutdatum",
+        "description": "Datum när den här episoden slutade.",
+        "comment": "Kan vara del av ett datum, till exempel bara ett år. Det här fältet kommer att vara tomt om epsioden är aktuell och pågående.",
+        "adl14_code": "at0082"
+    },
+    "at83": {
+        "text": "Dagligen",
+        "description": "Konsumerar alkoholhaltig dryck minst en gång varje dag.",
+        "adl14_code": "at0083"
+    },
+    "at84": {
+        "text": "Inte dagligen",
+        "description": "Konsumerar inte alkoholhaltig dryck varje dag.",
+        "adl14_code": "at0084"
+    },
+    "id86": {
+        "text": "Definition av \"Försök att sluta\"",
+        "description": "Den tillämpade definitionen för Försök att sluta som används för att bestämma värdet för det antal dataelementet \"Antal försök att sluta\" som används i den här arketypen.",
+        "comment": "Till exempel: \"slutat konsumera alkohol för en dag eller längre med avsikt att sluta\".",
+        "adl14_code": "at0085"
+    },
+    "id87": {
+        "text": "Övergripande detaljer",
+        "description": "Ytterligare strukturerade detaljer om individens övergripande alkoholvanor.",
+        "adl14_code": "at0086"
+    },
+    "id88": {
+        "text": "Episodkommentar",
+        "description": "Ytterligare beskrivande information om alkoholkonsumtion under det angivna episoden som inte är fångat i andra fält.",
+        "comment": "Till exempel: alkohol som förbrukas som botemedel för baksmälla, t.ex. återställare",
+        "adl14_code": "at0087"
+    },
+    "id90": {
+        "text": "Övergripande status",
+        "description": "Beskrivning av aktuellt konsumtion för alla typer av alkohol.",
+        "adl14_code": "at0089"
+    },
+    "at91": {
+        "text": "Dricker inte alkohol",
+        "description": "Individen har inte konsumerat alkohol under denna episod.",
+        "adl14_code": "at0091"
+    },
+    "id98": {
+        "text": "Berusningsdrickande frekvens",
+        "description": "Individens typiska frekvens av stort alkoholintag, med avsikt att bli berusad, under en kort tidsperiod.",
+        "adl14_code": "at0097"
+    },
+    "id105": {
+        "text": "Definition av Alkoholenhet (mass)",
+        "description": "Massalkohol som definierar en alkoholenhet som används i elementet Typisk användning (alkoholenheter) i denna arketyp.",
+        "adl14_code": "at0104"
+    },
+    "id109": {
+        "text": "Typ",
+        "description": "Namnet på den specifika typen eller grupp av alkoholdryck.",
+        "comment": "Använd det kodade textalternativet (coded text) när det är möjligt. Alternativt är det möjligt att använda ett lokalt kodverk eller terminologisystem för att registrera specifika typer av alkoholhaltiga drycker. Till exempel: rött eller vitt vin; brandy eller whisky; starköl eller lättöl; eller denaturerad alkohol (ex rödsprit) eller annan form av renad sprit.",
+        "adl14_code": "at0108"
+    },
+    "id111": {
+        "text": "Alkoholfria dagar",
+        "description": "Antalet dagar när ingen alkohol konsumerats under den angivna episoden.",
+        "adl14_code": "at0110"
+    },
+    "id112": {
+        "text": "Typisk konsumtion (alkoholenheter)",
+        "description": "*Estimate of number of standard drinks of the specified type of alcohol consumed. (en)",
+        "comment": "Definitionen av en alkoholenhet kan registreras i protokollet.",
+        "adl14_code": "at0111"
+    },
+    "id113": {
+        "text": "Episodbeskrivning",
+        "description": "Beskrivande sammanfattning om individens övergripande alkoholvanor under den angivna episoden.",
+        "comment": "Till exempel: detaljer om mönster för berusningsdrickande.",
+        "adl14_code": "at0112"
+    },
+    "id114": {
+        "text": "Berusningsdrickandebeskrivning",
+        "description": "Beskrivande sammanfattning om individens typiska mönster av berusningsdrickande.",
+        "adl14_code": "at0113"
+    },
+    "id115": {
+        "text": "Datum först berusad",
+        "description": "Datum eller del av datum när individen blev berusad för första gången.",
+        "comment": "Denna datapunkt är inte avsedd att registrera en oavsiktlig berusning men att identifiera när ett beteendemönster av skadlig konsumtion kan ha påbörjats.",
+        "adl14_code": "at0114"
+    },
+    "at115": {
+        "text": "Öl",
+        "description": "Jäst dryck gjord av spannmålsmäsk.",
+        "adl14_code": "at0115"
+    },
+    "at116": {
+        "text": "Vin",
+        "description": "Jäst dryck gjord av druvor och ibland andra frukter.",
+        "adl14_code": "at0116"
+    },
+    "at117": {
+        "text": "Cider",
+        "description": "Jäst dryck gjord av fruktjuice.",
+        "adl14_code": "at0117"
+    },
+    "at118": {
+        "text": "Mjöd",
+        "description": "Jäst dryck gjord av honung, ibland med olika frukter, kryddor, spannmål eller humle.",
+        "adl14_code": "at0118"
+    },
+    "at119": {
+        "text": "Pulque",
+        "description": "Jäst dryck gjord på växtsaft från arter i agavesläktet.",
+        "adl14_code": "at0119"
+    },
+    "at120": {
+        "text": "Sprit",
+        "description": "Jäst dryck gjord genom en destillationsprocess. Har vanligtvis en alkoholhalt >20%.",
+        "adl14_code": "at0120"
+    },
+    "at121": {
+        "text": "Starkvin",
+        "description": "Vin med tillsatt sprit, till exempel portvin, sherry, madeira och marsala.",
+        "adl14_code": "at0121"
+    },
+    "id123": {
+        "text": "*Typical consumption (mass) (en)",
+        "description": "*Estimate of number of pure grams alcohol consumed. (en)",
+        "adl14_code": "at0122"
+    },
+    "id128": {
+        "text": "*Typical consumption (mass) (en)",
+        "description": "*Estimate of number of grams of pure alcohol the specified type of alcoholic beverage consumed. (en)",
+        "adl14_code": "at0127"
+    },
+    "ac9000": {
+        "text": "Övergripande status (synthesised)",
+        "description": "Beskrivning av aktuellt konsumtion för alla typer av alkohol. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Status (synthesised)",
+        "description": "Uttalande om aktuell alkoholvana. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Mönster (synthesised)",
+        "description": "Det typiska mönstret för konsumtion av alkohol. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "at9003": {
+        "text": "* Frequency (en)",
+        "description": "* Frequency (en)",
+        "adl14_code": "at9003"
+    },
+    "ac9004": {
+        "text": "Typ (synthesised)",
+        "description": "Namnet på den specifika typen eller grupp av alkoholdryck. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "at9005": {
+        "text": "* Mass (en)",
+        "description": "* Mass (en)",
+        "adl14_code": "at9005"
+    }
+}

@@ -1,0 +1,971 @@
+template (adl_version=2.4.0; rm_release=1.1.0; generated; uid=1b7dc82e-55a1-4033-b5ab-67e3194772f9; build_uid=c0d724e8-a2a9-487b-a8b9-57158ea96131)
+	openEHR-EHR-COMPOSITION.t_treat_registry_report.v1.0.0
+
+specialize
+	openEHR-EHR-COMPOSITION.report.v1.3.1
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	lifecycle_state = <"Initial">
+	original_author = <
+		["name"] = <"????">
+	>
+	copyright = <"© openEHR Foundation">
+	conversion_details = <
+		["source"] = <"OET template 36ed314f-4d93-47ec-b56a-4d42952090a3 (TREAT Registry report)">
+		["tool"] = <"SPLASH amm-tools ADL 1.4 converter">
+	>
+	other_details = <
+		["MetaDataSet:Sample Set"] = <"Template metadata sample set">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"T o record details of a TREAT registry report for Atopic Dermatitis.">
+			use = <"See purpose">
+		>
+	>
+
+definition
+	COMPOSITION[at0000.1] matches {
+		content matches {
+			use_archetype SECTION[at0.9000, openEHR-EHR-SECTION.t_treat_registry-adhoc.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9001, openEHR-EHR-SECTION.t_treat_registry-adhoc_2.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9002, openEHR-EHR-SECTION.t_treat_registry-adhoc_3.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9003, openEHR-EHR-SECTION.t_treat_registry-adhoc_4.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9004, openEHR-EHR-SECTION.t_treat_registry-adhoc_5.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9005, openEHR-EHR-SECTION.t_treat_registry-adhoc_6.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9006, openEHR-EHR-SECTION.t_treat_registry-adhoc_7.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9007, openEHR-EHR-SECTION.t_treat_registry-adhoc_8.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9008, openEHR-EHR-SECTION.t_treat_registry-adhoc_9.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9009, openEHR-EHR-SECTION.t_treat_registry-adhoc_10.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9010, openEHR-EHR-SECTION.t_treat_registry-adhoc_11.v1] occurrences matches {0..1} 
+		}
+		/context[at9002]/other_context[at0001]/items matches {
+			ELEMENT[at0002] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+		}
+	}
+
+rm_overlay
+	rm_visibility = <
+		["/context[at9002]/other_context[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9000]/items[at0.9011]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9000]/items[at0.9011]/protocol[at0032]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9013]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9013]/data[at0001]/events[at0006]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9013]/data[at0001]/events[at0006]/data[at0003]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9013]/data[at0001]/events[at0006]/state[at0007]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9013]/protocol[at0011]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9014]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9014]/data[at0001]/events[at0002]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9014]/data[at0001]/events[at0002]/data[at0003]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9014]/data[at0001]/events[at0002]/state[at0013]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9014]/protocol[at0007]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9015]/data[at0002]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9015]/data[at0002]/events[at0003]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9015]/data[at0002]/events[at0003]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9015]/data[at0002]/events[at0003]/state[at0008]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9016]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9016]/data[at0001]/events[at0002]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9016]/data[at0001]/events[at0002]/data[at0003]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9016]/data[at0001]/events[at0002]/state[at0009]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9016]/protocol[at0007]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9017]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9017]/data[at0001]/events[at0002]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9018]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9018]/data[at0001]/events[at0002]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9018]/data[at0001]/events[at0002]/data[at0003]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9018]/data[at0001]/events[at0002]/state[at0009]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9018]/protocol[at0007]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9019]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9019]/data[at0001]/events[at0002]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9019]/data[at0001]/events[at0002]/data[at0003]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9019]/data[at0001]/events[at0002]/state[at0009]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9002]/items[at0.9019]/protocol[at0007]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9003]/items[at0.9020]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9003]/items[at0.9020]/protocol[at0032]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9008]/items[at0.9023]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9008]/items[at0.9024]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9008]/items[at0.9024]/data[at0001]/events[at0002]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9008]/items[at0.9024]/data[at0001]/events[at0002]/data[at0003]"] = <
+			visibility = <"hide">
+		>
+		["/content[at0.9010]/items[at0.9025]/data[at0001]"] = <
+			visibility = <"hide">
+		>
+	>
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"TREAT Registry report">
+				description = <"Document to communicate information to others, commonly in response to a request from another party.">
+			>
+			["at0.9000"] = <
+				text = <"Relevant medical history">
+				description = <"Relevant medical history">
+			>
+			["at0.9001"] = <
+				text = <"Current medication">
+				description = <"Current medication">
+			>
+			["at0.9002"] = <
+				text = <"Physical examination">
+				description = <"Physical examination">
+			>
+			["at0.9003"] = <
+				text = <"Atopic dermatitis history">
+				description = <"Atopic dermatitis history">
+			>
+			["at0.9004"] = <
+				text = <"Current Atopic dermatitis therapy">
+				description = <"Current Atopic dermatitis therapy">
+			>
+			["at0.9005"] = <
+				text = <"Allergic disorders">
+				description = <"Allergic disorders">
+			>
+			["at0.9006"] = <
+				text = <"Allergy testing">
+				description = <"Allergy testing">
+			>
+			["at0.9007"] = <
+				text = <"Lab values">
+				description = <"Lab values">
+			>
+			["at0.9008"] = <
+				text = <"Outcome measurements">
+				description = <"Outcome measurements">
+			>
+			["at0.9009"] = <
+				text = <"Adverse events">
+				description = <"Adverse events">
+			>
+			["at0.9010"] = <
+				text = <"Conclusion and management">
+				description = <"Conclusion and management">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0012] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0030] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Details about a single identified health condition, injury, disability or any other issue which impacts on the physical, mental and/or social well-being of an individual.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_treat_registry-adhoc.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9011, openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Relevant medical history">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9011"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Problem/Diagnosis">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-INSTRUCTION.t_treat_registry-medication_order.v1.0.0
+
+specialize
+	openEHR-EHR-INSTRUCTION.medication_order.v3.2.1
+
+definition
+	INSTRUCTION[at0000.1] matches {
+		/activities[at0001]/description[at0002]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0044] occurrences matches {0} 
+			ELEMENT[at0018] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Medication order">
+				description = <"An order for a medication, vaccine, nutritional product or other therapeutic item for an identified individual.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_treat_registry-adhoc_2.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype INSTRUCTION[at0.9012, openEHR-EHR-INSTRUCTION.t_treat_registry-medication_order.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Current medication">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9012"] = <
+				text = <"Medication order">
+				description = <"Medication order">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_treat_registry-blood_pressure.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0006]/data[at0003]/items matches {
+			ELEMENT[at1006] occurrences matches {0} 
+			ELEMENT[at1007] occurrences matches {0} 
+			ELEMENT[at0033] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0006]/state[at0007]/items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+			ELEMENT[at1052] occurrences matches {0} 
+			ELEMENT[at1043] occurrences matches {0} 
+			ELEMENT[at1005] occurrences matches {0} 
+		}
+		/data[at0001]/events matches {
+			INTERVAL_EVENT[at1042] occurrences matches {0} 
+		}
+		/protocol[at0011]/items matches {
+			ELEMENT[at0013] occurrences matches {0} 
+			ELEMENT[at1035] occurrences matches {0} 
+			ELEMENT[at1038] occurrences matches {0} 
+			ELEMENT[at1010] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Blood Pressure">
+				description = <"The local measurement of arterial blood pressure which is a surrogate for arterial pressure in the systemic circulation.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_treat_registry-height.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.height.v2.1.1
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/state[at0013]/items matches {
+			ELEMENT[at0014] occurrences matches {0} 
+			ELEMENT[at0019] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Height/Length">
+				description = <"Height, or body length, is measured from crown of head to sole of foot.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_treat_registry-body_weight.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.body_weight.v2.1.12
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0002]/events[at0003]/data[at0001]/items matches {
+			ELEMENT[at0024] occurrences matches {0} 
+		}
+		/data[at0002]/events[at0003]/state[at0008]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0025] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Body weight">
+				description = <"Measurement of the body weight of an individual.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_treat_registry-exam.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.exam.v1.1.5
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0011] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0009]/items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Skin examination">
+				description = <"Findings observed during the physical examination of a subject of care.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_treat_registry-fitzpatrick_skin.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.fitzpatrick_skin_type.v0.0.1-alpha
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events matches {
+			POINT_EVENT[at0002] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Fitzpatrick skin type">
+				description = <"Numerical schema for classifying skin colour type based on reaction to ultraviolet radiation exposure.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_treat_registry-exam_2.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.exam.v1.1.5
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0011] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0009]/items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Lymph nodes">
+				description = <"Findings observed during the physical examination of a subject of care.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_treat_registry-exam_3.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.exam.v1.1.5
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events[at0002]/data[at0003]/items matches {
+			ELEMENT[at0006] occurrences matches {0} 
+			ELEMENT[at0011] occurrences matches {0} 
+		}
+		/data[at0001]/events[at0002]/state[at0009]/items matches {
+			ELEMENT[at0008] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Other examination findings">
+				description = <"Findings observed during the physical examination of a subject of care.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_treat_registry-adhoc_3.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype OBSERVATION[at0.9013, openEHR-EHR-OBSERVATION.t_treat_registry-blood_pressure.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9014, openEHR-EHR-OBSERVATION.t_treat_registry-height.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9015, openEHR-EHR-OBSERVATION.t_treat_registry-body_weight.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9016, openEHR-EHR-OBSERVATION.t_treat_registry-exam.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9017, openEHR-EHR-OBSERVATION.t_treat_registry-fitzpatrick_skin.v1] 
+			use_archetype OBSERVATION[at0.9018, openEHR-EHR-OBSERVATION.t_treat_registry-exam_2.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9019, openEHR-EHR-OBSERVATION.t_treat_registry-exam_3.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Physical examination">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9013"] = <
+				text = <"Blood Pressure">
+				description = <"Blood Pressure">
+			>
+			["at0.9014"] = <
+				text = <"Height/Length">
+				description = <"Height/Length">
+			>
+			["at0.9015"] = <
+				text = <"Body weight">
+				description = <"Body weight">
+			>
+			["at0.9016"] = <
+				text = <"Skin examination">
+				description = <"Skin examination">
+			>
+			["at0.9017"] = <
+				text = <"Fitzpatrick skin type">
+				description = <"Fitzpatrick skin type">
+			>
+			["at0.9018"] = <
+				text = <"Lymph nodes">
+				description = <"Lymph nodes">
+			>
+			["at0.9019"] = <
+				text = <"Other examination findings">
+				description = <"Other examination findings">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis_2.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0012] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0030] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Primary diagnosis">
+				description = <"Details about a single identified health condition, injury, disability or any other issue which impacts on the physical, mental and/or social well-being of an individual.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_treat_registry-adhoc_12.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Previous treatments">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_treat_registry-adhoc_4.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9020, openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis_2.v1] occurrences matches {0..1} 
+			use_archetype SECTION[at0.9021, openEHR-EHR-SECTION.t_treat_registry-adhoc_12.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Atopic dermatitis history">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9020"] = <
+				text = <"Primary diagnosis">
+				description = <"Primary diagnosis">
+			>
+			["at0.9021"] = <
+				text = <"Previous treatments">
+				description = <"Previous treatments">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_treat_registry-adhoc_5.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Current Atopic dermatitis therapy">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis_3.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.problem_diagnosis.v1.7.4
+
+definition
+	EVALUATION[at0000.1] matches {
+		/data[at0001]/items[at0002]/value[at9002]/value matches {"Allergic rhinoconjuntivitis", "Asthma"}
+		/data[at0001]/items matches {
+			ELEMENT[at0009] occurrences matches {0} 
+			ELEMENT[at0012] occurrences matches {0} 
+			ELEMENT[at0003] occurrences matches {0} 
+			ELEMENT[at0005] occurrences matches {0} 
+			ELEMENT[at0030] occurrences matches {0} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Details about a single identified health condition, injury, disability or any other issue which impacts on the physical, mental and/or social well-being of an individual.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_treat_registry-adhoc_6.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9022, openEHR-EHR-EVALUATION.t_treat_registry-problem_diagnosis_3.v1] 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Allergic disorders">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9022"] = <
+				text = <"Problem/Diagnosis">
+				description = <"Problem/Diagnosis">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_treat_registry-adhoc_7.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Allergy testing">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_treat_registry-adhoc_8.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Lab values">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_treat_registry-poem_score.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.poem_score.v0.0.1-alpha
+
+definition
+	OBSERVATION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Poem score">
+				description = <"POEM (Patient-Oriented Eczema Measure).">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-OBSERVATION.t_treat_registry-easi_score.v1.0.0
+
+specialize
+	openEHR-EHR-OBSERVATION.easi_score.v0.0.1-alpha
+
+definition
+	OBSERVATION[at0000.1] matches {
+		/data[at0001]/events matches {
+			POINT_EVENT[at0002] matches {
+				data matches {
+					ITEM_TREE[at0003] matches {
+						items matches {
+							CLUSTER[at0004] occurrences matches {0..1} 
+							CLUSTER[at0004.1] 
+							CLUSTER[at0004.2] 
+							CLUSTER[at0004.3] 
+							CLUSTER[at0004.4] 
+						}
+					}
+				}
+			}
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"EASI score">
+				description = <"Atopic dermatitis EASI score.">
+			>
+			["at0004.1"] = <
+				text = <"Head and neck">
+				description = <"The part of the body being assessed.">
+			>
+			["at0004.2"] = <
+				text = <"Upper limbs">
+				description = <"The part of the body being assessed.">
+			>
+			["at0004.3"] = <
+				text = <"Trunk">
+				description = <"The part of the body being assessed.">
+			>
+			["at0004.4"] = <
+				text = <"Lower limbs">
+				description = <"The part of the body being assessed.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_treat_registry-adhoc_9.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype OBSERVATION[at0.9023, openEHR-EHR-OBSERVATION.t_treat_registry-poem_score.v1] occurrences matches {0..1} 
+			use_archetype OBSERVATION[at0.9024, openEHR-EHR-OBSERVATION.t_treat_registry-easi_score.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Outcome measurements">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9023"] = <
+				text = <"Poem score">
+				description = <"Poem score">
+			>
+			["at0.9024"] = <
+				text = <"EASI score">
+				description = <"EASI score">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_treat_registry-adhoc_10.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Adverse events">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-EVALUATION.t_treat_registry-clinical_synopsis.v1.0.0
+
+specialize
+	openEHR-EHR-EVALUATION.clinical_synopsis.v1.0.6
+
+definition
+	EVALUATION[at0000.1] 
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Conclusion">
+				description = <"Narrative summary or overview about a patient, specifically from the perspective of a healthcare provider, and with or without associated interpretations.">
+			>
+		>
+	>
+
+-------------------------------------------------------------
+template_overlay
+	openEHR-EHR-SECTION.t_treat_registry-adhoc_11.v1.0.0
+
+specialize
+	openEHR-EHR-SECTION.adhoc.v1.0.12
+
+definition
+	SECTION[at0000.1] matches {
+		items matches {
+			use_archetype EVALUATION[at0.9025, openEHR-EHR-EVALUATION.t_treat_registry-clinical_synopsis.v1] occurrences matches {0..1} 
+		}
+	}
+
+terminology
+	term_definitions = <
+		["en"] = <
+			["at0000.1"] = <
+				text = <"Conclusion and management">
+				description = <"A generic section header which should be renamed in a template to suit a specific clinical context.">
+			>
+			["at0.9025"] = <
+				text = <"Conclusion">
+				description = <"Conclusion">
+			>
+		>
+	>
+

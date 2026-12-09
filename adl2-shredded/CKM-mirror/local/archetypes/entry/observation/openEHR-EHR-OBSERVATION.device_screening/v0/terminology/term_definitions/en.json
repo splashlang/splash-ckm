@@ -1,0 +1,173 @@
+{
+    "id1": {
+        "text": "Medical device screening questionnaire",
+        "description": "Series of questions and associated answers used to screen for the presence of implanted medical devices or use of assistive aids.",
+        "comment": "The answers may be self-reported.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Device name",
+        "description": "Name of the implanted medical device or device type being screened.",
+        "adl14_code": "at0004"
+    },
+    "id6": {
+        "text": "Presence?",
+        "description": "Presence of the implanted device.",
+        "adl14_code": "at0005"
+    },
+    "id22": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0021"
+    },
+    "id23": {
+        "text": "Implanted device screening",
+        "description": "Screening details about the presence of a specific implanted medical device.",
+        "comment": "For example: cochlear implant; pacemaker; joint replacement; heart valve; coronary stent; bone fixation device eg screws or plates; deep brain stimulator; intraocular lens; or contraceptive device.",
+        "adl14_code": "at0022"
+    },
+    "at23": {
+        "text": "Yes",
+        "description": "The specific device is present or being used.",
+        "adl14_code": "at0023"
+    },
+    "at24": {
+        "text": "No",
+        "description": "The specific device is not present or being used.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Comment",
+        "description": "Additional narrative about the implanted device, not captured in other fields.",
+        "adl14_code": "at0025"
+    },
+    "at27": {
+        "text": "Unknown",
+        "description": "It is not known whether the device is present or absent.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Any implanted medical device?",
+        "description": "Presence of any implanted devices.",
+        "adl14_code": "at0028"
+    },
+    "at31": {
+        "text": "Yes",
+        "description": "",
+        "adl14_code": "at0031"
+    },
+    "at32": {
+        "text": "No",
+        "description": "",
+        "adl14_code": "at0032"
+    },
+    "at33": {
+        "text": "Unknown",
+        "description": "",
+        "adl14_code": "at0033"
+    },
+    "id35": {
+        "text": "Screening purpose",
+        "description": "The reason for overall screening.",
+        "comment": "For example: screening prior to a Magnetic Resonance Imaging examination.",
+        "adl14_code": "at0034"
+    },
+    "id40": {
+        "text": "Screening details",
+        "description": "Additional details or questions about the implanted device.",
+        "adl14_code": "at0039"
+    },
+    "id41": {
+        "text": "Description",
+        "description": "Narrative description about the implanted device.",
+        "adl14_code": "at0040"
+    },
+    "id42": {
+        "text": "Assistive aid screening",
+        "description": "Screening details about the use of a specific assistive medical device.",
+        "comment": "For example: wheelchair; walking stick; hearing aid; reading glasses; prosthetic limb; braille reader; speech generating device or medication organiser.",
+        "adl14_code": "at0041"
+    },
+    "id43": {
+        "text": "Aid name",
+        "description": "Name of the medical device or device type being screened.",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "Presence?",
+        "description": "Usage of the assistive aid.",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "Yes",
+        "description": "The specific device is present or being used.",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "No",
+        "description": "The specific device is not present or being used.",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "Unknown",
+        "description": "It is not known whether the device is present or absent.",
+        "adl14_code": "at0046"
+    },
+    "id48": {
+        "text": "Description",
+        "description": "Narrative description about the assistive aid.",
+        "adl14_code": "at0047"
+    },
+    "id49": {
+        "text": "Screening details",
+        "description": "Additional details or questions about the assistive aid.",
+        "adl14_code": "at0048"
+    },
+    "id50": {
+        "text": "Comment",
+        "description": "Additional narrative about the assistive aid, not captured in other fields.",
+        "adl14_code": "at0049"
+    },
+    "id51": {
+        "text": "Timing",
+        "description": "Indication of timing related to the implanted device.",
+        "comment": "The 'Timing' data element has deliberately been loosely modelled to support the myriad of ways that it can be used in questionnaires to capture when a medical device was implanted. The specific and intended semantics can be further clarified in a template. For example: the actual date and/or time; the dates when the implant was inserted or removed; the interval of time during which the implant was inserted; the implant duration; the age of the individual at the time the implant was inserted; or the duration of time since it was inserted or removed. A partial date is valid, using the DV_DATE_TIME data type, to record only a year.",
+        "adl14_code": "at0050"
+    },
+    "at51": {
+        "text": "Unsure",
+        "description": "",
+        "adl14_code": "at0051"
+    },
+    "at52": {
+        "text": "Unsure",
+        "description": "",
+        "adl14_code": "at0052"
+    },
+    "at53": {
+        "text": "Unsure",
+        "description": "",
+        "adl14_code": "at0053"
+    },
+    "ac9000": {
+        "text": "Any implanted medical device? (synthesised)",
+        "description": "Presence of any implanted devices. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Presence? (synthesised)",
+        "description": "Presence of the implanted device. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "ac9002": {
+        "text": "Presence? (synthesised)",
+        "description": "Usage of the assistive aid. (synthesised)",
+        "adl14_code": "ac9002"
+    }
+}

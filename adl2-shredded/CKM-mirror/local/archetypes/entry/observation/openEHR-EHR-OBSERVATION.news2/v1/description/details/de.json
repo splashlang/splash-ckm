@@ -1,0 +1,14 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "Zur Darstellung jedes Wertes für jede Komponentenvariable für den NEWS2 Score und deren Gesamtsumme.",
+    "use": "Zur Dokumentation des Wertes für jede Komponentenvariable für den NEWS2 Score und deren Gesamtsumme verwenden.\r\n\r\nIn der klinischen Praxis kann der NEWS2 verwendet werden, um eine klinische Verschlechterung bei einem Risikopatienten zu identifizieren oder um einen objektiven Hinweis auf den Grad der Verschlechterung bei einem akut kranken Patienten zu geben.\r\n\r\nWenn der Patient an hyperkapnischen Versagen der Atemwege leidet, sollte zur Berechnung des NEWS-Scores die 'SpO₂ Skala 2' verwendet werden. In allen anderen Situationen sollte für die Berechnung des NEWS2-Scores die 'SpO₂ Skala 1' verwendet werden.\r\n",
+    "misuse": "Nicht zur Dokumentation von konkreten Messungen für jede Variable verwenden. Verwenden Sie hierfür spezielle OBSERVATION-Archetypen:\r\n- OBSERVATION.blood_pressure;\r\n- OBSERVATION.pulse;\r\n- OBSERVATION.respiration;\r\n- OBSERVATION.body_temperature;\r\n- OBSERVATION.acvpu; and\r\n- OBSERVATION.pulse_oximetry.\r\n\r\nNicht zur Dokumentation für Kinder oder Jugendliche unter 16 Jahren verwenden. Verwenden Sie dazu einen Archetyp, der den Pädiatrischen Frühwarnscore (PEWS) darstellt.\r\n\r\nNicht zur Dokumentation während der Schwangerschaft und der postpartalen Phase verwenden. Verwenden Sie für diesen Zweck einen schwangerschaftsspezifischen Archetyp wie den maternalen Frühwarnscore oder den modifizierten geburtshilflichen Frühwarnscore.\r\n",
+    "keywords": [
+        "Warnung",
+        "Triage",
+        "NEWS",
+        "Sats",
+        "EWS",
+        "Verschlechterung"
+    ]
+}

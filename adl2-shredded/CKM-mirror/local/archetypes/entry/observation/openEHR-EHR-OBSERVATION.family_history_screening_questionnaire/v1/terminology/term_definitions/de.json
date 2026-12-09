@@ -1,0 +1,148 @@
+{
+    "id1": {
+        "text": "Fragebogen zur Familienanamnese",
+        "description": "Eine Reihe von Fragen und zugehörigen Antworten dient zum Screening auf gesundheitliche Probleme bei genetischen und nicht genetischen Familienmitgliedern.",
+        "comment": "Die Antworten können selbstberichtet sein.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Jedes Ereignis",
+        "description": "Standardmäßiger, nicht spezifizierter Zeitpunkt oder Intervallereignis, das explizit in einer Vorlage oder zur Laufzeit definiert werden kann.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Untersuchungsgrund",
+        "description": "Der Hintergrund oder die Begründung für die Untersuchung.",
+        "comment": "Dieses Datenelement soll den Sammlungskontext für die Frage-/Antwortgruppen bereitstellen, wenn sie zu einem späteren Zeitpunkt abgefragt werden. Es wird nicht erwartet, dass dieses Datenelement der Person zugänglich gemacht wird, sondern nur in den Daten gespeichert wird. Zum Beispiel: Voraufnahme-Screening oder der Name des eigentlichen Fragebogens.",
+        "adl14_code": "at0004"
+    },
+    "id10": {
+        "text": "Spezifisches Problem oder Diagnose",
+        "description": "*Details about an identified problem or diagnosis in a specific relationship or relationship degree. (en)",
+        "comment": "*‘Relationship’ is the focus of the question, and in order to answer the question both the relationship and the diagnosis need to be mandatory. For example: “Does your father have diabetes?” or “Have any of your first degree relations had colorectal cancer?” (en)",
+        "adl14_code": "at0009"
+    },
+    "id11": {
+        "text": "Präsenz",
+        "description": "Gibt es eine Vorgeschichte der spezifischen Probleme oder Diagnosen bei Familienmitgliedern?",
+        "comment": "In einem Template wird das Datenelement üblicherweise in die konkrete Frage umbenannt. Der vorgeschlagene Wertesatz kann für die lokale Verwendung angepasst werden, indem die Datentypen DV_TEXT oder DV_BOOLEAN verwendet werden, um dem jeweiligen Anwendungsfall gerecht zu werden. Bei Adoptionen ohne verfügbare Informationen empfiehlt sich die Angabe „Unbekannt“.\r\nBeispiel: Gibt es in Ihrer Familie Diabetes?",
+        "adl14_code": "at0010"
+    },
+    "at11": {
+        "text": "Ja",
+        "description": "",
+        "adl14_code": "at0011"
+    },
+    "at12": {
+        "text": "Nein",
+        "description": "",
+        "adl14_code": "at0012"
+    },
+    "at13": {
+        "text": "Unbekannt",
+        "description": "",
+        "adl14_code": "at0013"
+    },
+    "id19": {
+        "text": "Beziehung",
+        "description": "Die Beziehung des Familienmitglieds zur Person.",
+        "comment": "Zum Beispiel: Mutter, Stiefvater, Großmutter mütterlicherseits oder Onkel väterlicherseits. Die Kodierung der Beziehung mit einer Terminologie wird bevorzugt, wenn möglich, einschließlich der Angabe von mütterlicherseits und väterlicherseits, falls erforderlich.",
+        "adl14_code": "at0018"
+    },
+    "id29": {
+        "text": "Kommentar",
+        "description": "Zusätzliche Informationen über das spezifische Problem, die Diagnose oder das Familienmitglied, die in anderen Feldern nicht erfasst werden.",
+        "adl14_code": "at0028"
+    },
+    "id30": {
+        "text": "Erweiterung",
+        "description": "Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.",
+        "comment": "Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen.",
+        "adl14_code": "at0029"
+    },
+    "id36": {
+        "text": "Problem-/Diagnosenname",
+        "description": "Nennung des signifikanten Problems oder der Diagnose, die bei den Familienmitgliedern festgestellt wurde, mit Namen.",
+        "comment": "Die Kodierung des \"Problem-/Diagnosenamens\" mit einer Terminologie wird, wenn möglich, bevorzugt.",
+        "adl14_code": "at0035"
+    },
+    "id37": {
+        "text": "Zusätzliche Details",
+        "description": "Strukturierte Angaben oder Fragen zu dem spezifischen Problem oder der Diagnose.",
+        "adl14_code": "at0036"
+    },
+    "id39": {
+        "text": "Beschreibung",
+        "description": "Narrative Beschreibung der Vorgeschichte etwaiger Probleme oder Diagnosen in der Familie.",
+        "adl14_code": "at0038"
+    },
+    "id40": {
+        "text": "Zusätzliche Details",
+        "description": "Strukturierte Angaben oder Fragen zum Screening auf signifikante Probleme oder Diagnosen bei Familienmitgliedern.",
+        "adl14_code": "at0039"
+    },
+    "at41": {
+        "text": "Unsicher",
+        "description": "",
+        "adl14_code": "at0041"
+    },
+    "id43": {
+        "text": "*Any family member (en)",
+        "description": "Details zu einem bestimmten Problem oder einer Diagnose oder einer Gruppierung von Problemen oder Diagnosen in der Familie.",
+        "comment": "*'Problem/Diagnosis name' has been made mandatory as it is the sole focus of the question with no further details anticipated. For example: “Does anyone in the family have diabetes?”.  (en)",
+        "adl14_code": "at0042"
+    },
+    "id44": {
+        "text": "Problem-/Diagnosename",
+        "description": "*Identification of a specific problem or diagnosis, or a grouping of problems or diagnoses, in the family. (en)",
+        "comment": "*For example: 'Colorectal cancer' or 'Cancer'; 'Angina' or 'Cardiovascular disease'. Coding of the 'Problem/diagnosis name' with a terminology is preferred, where possible. (en)",
+        "adl14_code": "at0043"
+    },
+    "id45": {
+        "text": "Präsenz",
+        "description": "Gibt es eine Vorgeschichte der spezifischen Probleme oder Diagnosen bei Familienmitgliedern?",
+        "comment": "In einem Template wird das Datenelement üblicherweise in die konkrete Frage umbenannt. Der vorgeschlagene Wertesatz kann für die lokale Verwendung angepasst werden, indem die Datentypen DV_TEXT oder DV_BOOLEAN verwendet werden, um dem jeweiligen Anwendungsfall gerecht zu werden. Bei Adoptionen ohne verfügbare Informationen empfiehlt sich die Angabe „Unbekannt“.\r\nBeispiel: Gibt es in Ihrer Familie Diabetes?",
+        "adl14_code": "at0044"
+    },
+    "at45": {
+        "text": "Ja",
+        "description": "",
+        "adl14_code": "at0045"
+    },
+    "at46": {
+        "text": "Nein",
+        "description": "",
+        "adl14_code": "at0046"
+    },
+    "at47": {
+        "text": "Unbekannt",
+        "description": "",
+        "adl14_code": "at0047"
+    },
+    "at48": {
+        "text": "Unsicher",
+        "description": "",
+        "adl14_code": "at0048"
+    },
+    "id50": {
+        "text": "Zeitablauf",
+        "description": "Angabe des Zeitablaufs des Problems oder der Diagnose.",
+        "comment": "Das Datenelement „Zeitablauf“ wurde bewusst locker modelliert, um die vielfältigen Einsatzmöglichkeiten in Fragebögen zur Erfassung des Auftretens eines Problems oder einer Diagnose zu unterstützen. Die spezifische und beabsichtigte Semantik kann in einem Template weiter präzisiert werden. Beispiele: das tatsächliche Datum und/oder die Uhrzeit; der Start- und Endzeitpunkt des Auftretens des Problems oder der Diagnose; der Zeitraum, in dem das Problem oder die Diagnose auftrat; die Dauer des Problems oder der Diagnose; das Alter der Person zum Zeitpunkt des Auftretens des Problems oder der Diagnose; oder der Zeitraum seit dem Auftreten. Ein Teildatum ist mit dem Datentyp DV_DATE_TIME gültig, um nur ein Jahr aufzuzeichnen.",
+        "adl14_code": "at0049"
+    },
+    "id51": {
+        "text": "*Comment (en)",
+        "description": "*Additional narrative about the specific problem or diagnosis in the family, not captured in other fields. (en)",
+        "adl14_code": "at0050"
+    },
+    "ac9000": {
+        "text": "Präsenz (synthesised)",
+        "description": "Gibt es eine Vorgeschichte der spezifischen Probleme oder Diagnosen bei Familienmitgliedern? (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Präsenz (synthesised)",
+        "description": "Gibt es eine Vorgeschichte der spezifischen Probleme oder Diagnosen bei Familienmitgliedern? (synthesised)",
+        "adl14_code": "ac9001"
+    }
+}

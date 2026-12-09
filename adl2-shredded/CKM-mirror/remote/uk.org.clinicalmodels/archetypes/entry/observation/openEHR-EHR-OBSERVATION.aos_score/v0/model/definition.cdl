@@ -1,0 +1,203 @@
+	OBSERVATION[id1] matches {
+		data matches {
+			HISTORY[id2] matches {
+				events cardinality matches {1..*; unordered} matches {
+					POINT_EVENT[id3] occurrences matches {0..1} matches {
+						data matches {
+							ITEM_TREE[id4] matches {
+								items cardinality matches {0..*; unordered} matches {
+									CLUSTER[id9] occurrences matches {0..1} matches {
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[id10] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9001] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+											ELEMENT[id11] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9002] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+											ELEMENT[id12] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9003] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+											ELEMENT[id13] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9004] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+											ELEMENT[id14] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9005] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+											ELEMENT[id15] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9006] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+											ELEMENT[id16] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9007] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+											ELEMENT[id17] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9008] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+											ELEMENT[id18] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9009] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+											ELEMENT[id19] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9010] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+										}
+									}
+									CLUSTER[id20] occurrences matches {0..1} matches {
+										items cardinality matches {1..*; unordered} matches {
+											ELEMENT[id21] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9011] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+											ELEMENT[id22] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9012] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+											ELEMENT[id23] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9013] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+											ELEMENT[id24] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9014] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+											ELEMENT[id25] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9015] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+											ELEMENT[id26] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9016] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+											ELEMENT[id27] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9017] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+											ELEMENT[id28] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9018] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+											ELEMENT[id29] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9019] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+											ELEMENT[id30] occurrences matches {0..1} matches {
+												value matches {
+													DV_COUNT[id9020] matches {
+														magnitude matches {|0..100|}
+													}
+												}
+											}
+										}
+									}
+									ELEMENT[id31] occurrences matches {0..1} matches {
+										value matches {
+											DV_COUNT[id9021] matches {
+												magnitude matches {|0..100|}
+											}
+										}
+									}
+									ELEMENT[id32] occurrences matches {0..1} matches {
+										value matches {
+											DV_QUANTITY[id9022] matches {
+												property matches {[at9000]}
+												magnitude matches {|0.0..100.0|}
+												units matches {"1"}
+												precision matches {2}
+											}
+										}
+									}
+								}
+							}
+						}
+						state matches {
+							ITEM_TREE[id7] matches {
+								items cardinality matches {0..*; unordered} matches {
+									ELEMENT[id8] matches {
+										value matches {
+											DV_TEXT[id9023] 
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[id5] matches {
+				items cardinality matches {0..*; unordered} matches {
+					allow_archetype CLUSTER[id6] matches {
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
+			}
+		}
+	}
+

@@ -1,0 +1,629 @@
+{
+    "id1": {
+        "text": "Speech intelligibility test result",
+        "description": "Record of results from an audiological speech intelligibility test conducted for the purpose of assessing speech recognition, speech discrimination and speech intelligibility.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id11": {
+        "text": "Measurement",
+        "description": "The obtained performance result (speech intelligibility in percent) for a test list, sentence or word presented at the given stimulus level.",
+        "comment": "Can be used for any speech intelligibility result in fixed or adaptive measurements. ",
+        "adl14_code": "at0010"
+    },
+    "id12": {
+        "text": "Stimulus level",
+        "description": "The level of the varied stimulus.",
+        "comment": "Corresponds to speech or noise, depending on which level is varied during the measurement.",
+        "adl14_code": "at0011"
+    },
+    "id16": {
+        "text": "Speech intelligibility",
+        "description": "The obtained performance result in percent (speech intelligibility) at a given stimulus level.",
+        "adl14_code": "at0015"
+    },
+    "id18": {
+        "text": "Speech recognition threshold",
+        "description": "The speech recognition threshold (or speech reception threshold; SRT) describing a speech level or signal-to-noise ratio required to reach the given target speech intelligibility.",
+        "adl14_code": "at0017"
+    },
+    "id19": {
+        "text": "Speech level to achieve target",
+        "description": "The level of the speech stimulus required to achieve the target speech intelligibility in a measurement in quiet.",
+        "adl14_code": "at0018"
+    },
+    "id20": {
+        "text": "Signal-to-noise ratio to achieve target",
+        "description": "The level difference (signal-to-noise ratio; SNR) between the speech and noise stimulus required to achieve the target speech intelligibility in a measurement in noise.",
+        "adl14_code": "at0019"
+    },
+    "id23": {
+        "text": "Overall comment",
+        "description": "Additional narrative about the speech intelligibility measurement not captured in other fields.",
+        "adl14_code": "at0022"
+    },
+    "id41": {
+        "text": "Type of noise stimulus",
+        "description": "The type of noise stimulus used during speech in noise testing. Further details can be given in 'Noise type details'.",
+        "comment": "Not applicable for speech in quiet tests.",
+        "adl14_code": "at0040"
+    },
+    "at41": {
+        "text": "White noise",
+        "description": "Noise that has the same power at all frequencies (i.e., a flat power spectrum).",
+        "adl14_code": "at0041"
+    },
+    "at42": {
+        "text": "Speech spectrum noise",
+        "description": "Noise spectrum that approximates the average long term spectrum of adult male speech and has a slope below 100 Hz of +6 dB/octave, a flat spectrum between 100 Hz and 320 Hz, and above 320 Hz a slope of -6 dB/octave.",
+        "adl14_code": "at0042"
+    },
+    "at43": {
+        "text": "Multitalker babble",
+        "description": "A recording of the voices of many people who are talking simultaneously, resulting in an unintelligible babble.",
+        "adl14_code": "at0043"
+    },
+    "at44": {
+        "text": "Alternate speaker",
+        "description": "The masker is a single person speaking and this speaker is different to the speaker used for the test stimulus.",
+        "adl14_code": "at0044"
+    },
+    "id55": {
+        "text": "Voice type",
+        "description": "The voice type (sex) of the speech stimulus.",
+        "adl14_code": "at0054"
+    },
+    "at55": {
+        "text": "Female",
+        "description": "Stimuli presented by a female talker.",
+        "adl14_code": "at0055"
+    },
+    "at56": {
+        "text": "Male",
+        "description": "Stimuli presented by a male talker.",
+        "adl14_code": "at0056"
+    },
+    "id61": {
+        "text": "Response mode",
+        "description": "The mode used to enter or record the response.",
+        "adl14_code": "at0060"
+    },
+    "at61": {
+        "text": "Vocal",
+        "description": "The response is given verbally.",
+        "adl14_code": "at0061"
+    },
+    "at62": {
+        "text": "Picture pointing",
+        "description": "The response is given by pointing to a picture of the stimulus item.",
+        "adl14_code": "at0062"
+    },
+    "at63": {
+        "text": "Written response alternatives",
+        "description": "The response is given by pointing to written text corresponding to the stimulus item.",
+        "adl14_code": "at0063"
+    },
+    "id65": {
+        "text": "Response set",
+        "description": "The type of the response set.",
+        "adl14_code": "at0064"
+    },
+    "at65": {
+        "text": "Open set",
+        "description": "The response set is unlimited.",
+        "adl14_code": "at0065"
+    },
+    "at66": {
+        "text": "Closed set",
+        "description": "The response set is limited.",
+        "adl14_code": "at0066"
+    },
+    "id71": {
+        "text": "Type of speech stimulus",
+        "description": "The type of speech stimulus used.",
+        "adl14_code": "at0070"
+    },
+    "at71": {
+        "text": "Nonsense syllable",
+        "description": "A consonant-vowel (CV) or CCV or VC or VCC item that is not a real word but is phonotactically correct.",
+        "adl14_code": "at0071"
+    },
+    "at72": {
+        "text": "Nonsense CVC",
+        "description": "Nonsense word comprising a consonant, then a vowel, then a final consonant, for example, \"wub\" or \"yat\".",
+        "adl14_code": "at0072"
+    },
+    "at73": {
+        "text": "Nonsense word",
+        "description": "A speech stimulus that is not a real word but is phonotactically correct.",
+        "adl14_code": "at0073"
+    },
+    "at74": {
+        "text": "Monosyllabic word",
+        "description": "A word comprised of a single syllable. For example, 'green'.",
+        "adl14_code": "at0074"
+    },
+    "at75": {
+        "text": "Spondee word",
+        "description": "A word comprised of 2 syllables with equal stress on each syllable. For example, 'sunshine'.",
+        "adl14_code": "at0075"
+    },
+    "at76": {
+        "text": "Trochee word",
+        "description": "A word that is comprised of two syllables with stress on the first syllable. For example 'bucket'.",
+        "adl14_code": "at0076"
+    },
+    "at86": {
+        "text": "Concrete object pointing",
+        "description": "The response is given by pointing to a 3-dimensional object.",
+        "adl14_code": "at0086"
+    },
+    "id91": {
+        "text": "Starting step size",
+        "description": "The initial level stepsize for level changes after a response.",
+        "comment": "Applicable for adaptive tests.",
+        "adl14_code": "at0090"
+    },
+    "id92": {
+        "text": "Starting level of varied stimulus",
+        "description": "The initial presentation level of the stimulus varied during the measurement.",
+        "comment": "Speech level for measurements in quiet and varied stimulus level for measurements in noise. ",
+        "adl14_code": "at0091"
+    },
+    "id94": {
+        "text": "Presented sensory modalities",
+        "description": "The method used to present the speech test stimulus.",
+        "comment": "For example: a visual stimulus can be used to test lip reading skills.",
+        "adl14_code": "at0093"
+    },
+    "at94": {
+        "text": "Auditory test",
+        "description": "An auditory stimulus is presented to the test subject.",
+        "adl14_code": "at0094"
+    },
+    "at95": {
+        "text": "Audiovisual test",
+        "description": "A combination of auditory and visual stimuli are presented to the test subject.",
+        "adl14_code": "at0095"
+    },
+    "at96": {
+        "text": "Visual test",
+        "description": "A visual stimulus is presented to the test subject.",
+        "adl14_code": "at0096"
+    },
+    "at99": {
+        "text": "Number",
+        "description": "A number.",
+        "adl14_code": "at0099"
+    },
+    "at100": {
+        "text": "Digit triplet",
+        "description": "A sequence of three digits.",
+        "adl14_code": "at0100"
+    },
+    "id102": {
+        "text": "Announcement",
+        "description": "The type of announcement before presenting the speech stimulus.",
+        "adl14_code": "at0101"
+    },
+    "at102": {
+        "text": "Sentence",
+        "description": "An announcement sentence is presented prior to each stimulus.",
+        "adl14_code": "at0102"
+    },
+    "at103": {
+        "text": "Non-speech auditory cue",
+        "description": "A non-speech auditory announcement is presented prior to each stimulus (e.g., beep).",
+        "adl14_code": "at0103"
+    },
+    "at104": {
+        "text": "Visual cue",
+        "description": "A visual cue is presented prior to each stimulus (e.g., flashing light).",
+        "adl14_code": "at0104"
+    },
+    "at105": {
+        "text": "Without",
+        "description": "No announcement prior to each stimulus.",
+        "adl14_code": "at0105"
+    },
+    "id108": {
+        "text": "Adaptive test procedure details",
+        "description": "The parameters of the adaptive test procedure.",
+        "comment": "Applicable for adaptive measurements. ",
+        "adl14_code": "at0107"
+    },
+    "id110": {
+        "text": "Final step size",
+        "description": "The final level stepsize for level changes after a response.",
+        "comment": "Applicable for adaptive tests.",
+        "adl14_code": "at0109"
+    },
+    "id111": {
+        "text": "Presentation level of fixed stimulus",
+        "description": "The presentation level of the stimulus (speech or noise) fixed in level during the measurement.",
+        "comment": "Only applicable for speech in noise tests.",
+        "adl14_code": "at0110"
+    },
+    "id114": {
+        "text": "Scoring method",
+        "description": "The scoring method used.",
+        "adl14_code": "at0113"
+    },
+    "at114": {
+        "text": "Word scoring",
+        "description": "Counting correct words in responses.",
+        "adl14_code": "at0114"
+    },
+    "at115": {
+        "text": "Sentence scoring",
+        "description": "Counting correct sentences in responses.",
+        "adl14_code": "at0115"
+    },
+    "at116": {
+        "text": "Phoneme scoring",
+        "description": "Counting correct phonemes in responses.",
+        "adl14_code": "at0116"
+    },
+    "at117": {
+        "text": "Keyword scoring",
+        "description": "Counting correct keywords in responses.",
+        "adl14_code": "at0117"
+    },
+    "id133": {
+        "text": "Tested Side",
+        "description": "Identification of the tested ear(s).",
+        "adl14_code": "at0132"
+    },
+    "at133": {
+        "text": "Left ear",
+        "description": "Left ear was tested.",
+        "adl14_code": "at0133"
+    },
+    "at134": {
+        "text": "Right ear",
+        "description": "Right ear was tested.",
+        "adl14_code": "at0134"
+    },
+    "at135": {
+        "text": "Binaural",
+        "description": "Binaurally tested.",
+        "adl14_code": "at0135"
+    },
+    "at137": {
+        "text": "Matrix sentence",
+        "description": "Sentence composed of a fixed syntactical structure without meaningful context.",
+        "adl14_code": "at0137"
+    },
+    "at138": {
+        "text": "Meaningful sentence",
+        "description": "A grammatical unit of one or more words that expresses an independent statement, question, request, command, exclamation, everyday-sentences etc.",
+        "adl14_code": "at0138"
+    },
+    "id141": {
+        "text": "Noise stimulus details",
+        "description": "Details on signals used as noise in 'Type of noise stimulus', e.g., name of established noise, number of talkers included in a babble noise, or other specific characteristics.",
+        "comment": "Not applicable for speech in quiet tests.",
+        "adl14_code": "at0140"
+    },
+    "id146": {
+        "text": "Test name",
+        "description": "The name of the conducted speech test.",
+        "comment": "Use published name (including a reference) if possible.\r\n\r\n\r\n-> Q for review: should a list of coded text options be added? Is it needed or even plausible since many different speech are available? If yes, which tests should be listed? ",
+        "adl14_code": "at0145"
+    },
+    "id154": {
+        "text": "Language proficiency of the listener",
+        "description": "Language proficiency in broad categories.",
+        "adl14_code": "at0153"
+    },
+    "at154": {
+        "text": "Native",
+        "description": "Listener is native speaker in the presented test language.",
+        "adl14_code": "at0154"
+    },
+    "at155": {
+        "text": "Fluent",
+        "description": "Listener is fluent in the presented test language.",
+        "adl14_code": "at0155"
+    },
+    "at156": {
+        "text": "Basic",
+        "description": "Listener has only basic proficiency in the presented test language.",
+        "adl14_code": "at0156"
+    },
+    "at157": {
+        "text": "None",
+        "description": "Listener has no proficiency in the presented test language.",
+        "adl14_code": "at0157"
+    },
+    "id164": {
+        "text": "No test result",
+        "description": "Details to explicitly record that this examination was not performed.",
+        "adl14_code": "at0163"
+    },
+    "id165": {
+        "text": "Hearing device during test",
+        "description": "Information about hearing device use during the speech test.",
+        "adl14_code": "at0164"
+    },
+    "id166": {
+        "text": "Hearing device",
+        "description": "Details of the hearing device used.",
+        "comment": "For example: hearing aid or cochlear implant as type of device.",
+        "adl14_code": "at0165"
+    },
+    "id167": {
+        "text": "Side of hearing device",
+        "description": "Identification of the side where the hearing device is worn during the test.",
+        "adl14_code": "at0166"
+    },
+    "at167": {
+        "text": "Left",
+        "description": "The hearing device is worn at the left side.",
+        "adl14_code": "at0167"
+    },
+    "at168": {
+        "text": "Right",
+        "description": "The hearing device is worn at the right side.",
+        "adl14_code": "at0168"
+    },
+    "id170": {
+        "text": "Comment",
+        "description": "Additional information about the hearing device that is not captured in \"Hearing device\" or \"Side of hearing device\".",
+        "comment": "For example: information about hearing device settings.",
+        "adl14_code": "at0169"
+    },
+    "id171": {
+        "text": "Confounding factors",
+        "description": "Additional issues or factors that may impact the speech test, not captured in other fields.",
+        "comment": "For example: medication or noise exposure prior to test.",
+        "adl14_code": "at0170"
+    },
+    "at171": {
+        "text": "Computer",
+        "description": "The response is entered via a software interface.",
+        "adl14_code": "at0171"
+    },
+    "id173": {
+        "text": "Presentation method",
+        "description": "The method used to present the test stimuli.",
+        "adl14_code": "at0172"
+    },
+    "at173": {
+        "text": "Loudspeaker",
+        "description": "The stimulus is presented via a loudspeaker.",
+        "adl14_code": "at0173"
+    },
+    "at174": {
+        "text": "Insert earphone",
+        "description": "The stimulus is presented via insert earphones.",
+        "adl14_code": "at0174"
+    },
+    "at175": {
+        "text": "Headphone",
+        "description": "The stimulus is presented via external headphones - either circumaural or supraaural.",
+        "adl14_code": "at0175"
+    },
+    "at176": {
+        "text": "Direct streaming to sound processor",
+        "description": "The stimulus is directly streamed to the sound processor of a hearing device.",
+        "adl14_code": "at0176"
+    },
+    "at177": {
+        "text": "Live voice",
+        "description": "The stimulus is spoken.",
+        "adl14_code": "at0177"
+    },
+    "id179": {
+        "text": "Presentation method details",
+        "description": "Details of device used to present test stimulus as specified in 'Presentation method'.",
+        "comment": "For example: type of headphone or speaker.",
+        "adl14_code": "at0178"
+    },
+    "at179": {
+        "text": "Phoneme",
+        "description": "A phoneme.",
+        "adl14_code": "at0179"
+    },
+    "id182": {
+        "text": "Test environment",
+        "description": "The environment in which the speech test is administered.",
+        "adl14_code": "at0181"
+    },
+    "at182": {
+        "text": "Sound treated room",
+        "description": "Test environment that has been treated acoustically.",
+        "adl14_code": "at0182"
+    },
+    "at183": {
+        "text": "Non-sound treated room",
+        "description": "Test environment that has not been treated acoustically.",
+        "adl14_code": "at0183"
+    },
+    "at184": {
+        "text": "Free-field",
+        "description": "Room with free-field characteristics, also called 'anechoic room'.",
+        "adl14_code": "at0184"
+    },
+    "id186": {
+        "text": "Test environment details",
+        "description": "Additional details of 'Test environment'.",
+        "comment": "For example: specific audiometric booth or a free text description of the room's sound treatment.",
+        "adl14_code": "at0185"
+    },
+    "id187": {
+        "text": "Test language",
+        "description": "The language of the speech stimulus.",
+        "adl14_code": "at0186"
+    },
+    "at187": {
+        "text": "English",
+        "description": "Test stimuli are in English.",
+        "adl14_code": "at0187"
+    },
+    "at188": {
+        "text": "French",
+        "description": "Test stimuli are in French.",
+        "adl14_code": "at0188"
+    },
+    "at189": {
+        "text": "Spanish",
+        "description": "Test stimuli are in Spanish.",
+        "adl14_code": "at0189"
+    },
+    "at190": {
+        "text": "German",
+        "description": "Test stimuli are in German.",
+        "adl14_code": "at0190"
+    },
+    "at191": {
+        "text": "Italian",
+        "description": "Test stimuli are in Italian.",
+        "adl14_code": "at0191"
+    },
+    "at192": {
+        "text": "...",
+        "description": "",
+        "adl14_code": "at0192"
+    },
+    "id195": {
+        "text": "Target speech intelligibility",
+        "description": "The target percentage of the speech intelligibility measurement.",
+        "comment": "For example: 50%.",
+        "adl14_code": "at0194"
+    },
+    "id197": {
+        "text": "Fixed stimulus",
+        "description": "Indicate for which stimulus (speech or noise) the level is kept constant during the measurement.",
+        "comment": "Only applicable for speech in noise tests.",
+        "adl14_code": "at0196"
+    },
+    "at197": {
+        "text": "Speech",
+        "description": "The speech level is kept constant during the measurement.",
+        "adl14_code": "at0197"
+    },
+    "at198": {
+        "text": "Noise",
+        "description": "The noise level is kept constant during the measurement.",
+        "adl14_code": "at0198"
+    },
+    "id201": {
+        "text": "Training condition",
+        "description": "Indicates if the measurement was performed for training or test purposes.",
+        "comment": "Applicable if the speech intelligibility test requires training, for example: Matrix test. ",
+        "adl14_code": "at0200"
+    },
+    "id202": {
+        "text": "SRT calculation method",
+        "description": "Description of SRT calculation method.",
+        "comment": "For example: mean of a certain numbers of reversals in an adaptive measurement, or psychometric function fit for several 'Measurements' at fixed levels. \r\n\r\nInclude reference if applicable. ",
+        "adl14_code": "at0201"
+    },
+    "id203": {
+        "text": "Number of test list",
+        "description": "The number of the used test list.",
+        "comment": "If applicable for the specific test, for example: Matrix sentence test or German monosyllabic speech test. \r\n\r\nSpecify in cluster 'Speech recognition threshold' if one test list is used in an adaptive measurement. ",
+        "adl14_code": "at0202"
+    },
+    "id204": {
+        "text": "Number of test list",
+        "description": "The number of the used test list.",
+        "comment": "If applicable for the specific test, for example: Matrix sentence test or German monosyllabic speech test. \r\n\r\nSpecify in cluster 'Measurement' if the SRT is calculated from several test lists presented at fixed level or SNR. ",
+        "adl14_code": "at0203"
+    },
+    "at204": {
+        "text": "Synthetic female",
+        "description": "Stimuli presented by a synthetically generated female voice.",
+        "adl14_code": "at0204"
+    },
+    "at205": {
+        "text": "Synthetic male",
+        "description": "Stimuli presented by a synthetically generated male voice.",
+        "adl14_code": "at0205"
+    },
+    "ac9000": {
+        "text": "Tested Side (synthesised)",
+        "description": "Identification of the tested ear(s). (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "at9001": {
+        "text": "Loudness",
+        "description": "Loudness",
+        "adl14_code": "at9001"
+    },
+    "ac9002": {
+        "text": "Side of hearing device (synthesised)",
+        "description": "Identification of the side where the hearing device is worn during the test. (synthesised)",
+        "adl14_code": "ac9002"
+    },
+    "ac9003": {
+        "text": "Language proficiency of the listener (synthesised)",
+        "description": "Language proficiency in broad categories. (synthesised)",
+        "adl14_code": "ac9003"
+    },
+    "ac9004": {
+        "text": "Test language (synthesised)",
+        "description": "The language of the speech stimulus. (synthesised)",
+        "adl14_code": "ac9004"
+    },
+    "ac9005": {
+        "text": "Voice type (synthesised)",
+        "description": "The voice type (sex) of the speech stimulus. (synthesised)",
+        "adl14_code": "ac9005"
+    },
+    "ac9006": {
+        "text": "Announcement (synthesised)",
+        "description": "The type of announcement before presenting the speech stimulus. (synthesised)",
+        "adl14_code": "ac9006"
+    },
+    "ac9007": {
+        "text": "Fixed stimulus (synthesised)",
+        "description": "Indicate for which stimulus (speech or noise) the level is kept constant during the measurement. (synthesised)",
+        "adl14_code": "ac9007"
+    },
+    "ac9008": {
+        "text": "Type of speech stimulus (synthesised)",
+        "description": "The type of speech stimulus used. (synthesised)",
+        "adl14_code": "ac9008"
+    },
+    "ac9009": {
+        "text": "Type of noise stimulus (synthesised)",
+        "description": "The type of noise stimulus used during speech in noise testing. Further details can be given in 'Noise type details'. (synthesised)",
+        "adl14_code": "ac9009"
+    },
+    "ac9010": {
+        "text": "Test environment (synthesised)",
+        "description": "The environment in which the speech test is administered. (synthesised)",
+        "adl14_code": "ac9010"
+    },
+    "ac9011": {
+        "text": "Presentation method (synthesised)",
+        "description": "The method used to present the test stimuli. (synthesised)",
+        "adl14_code": "ac9011"
+    },
+    "ac9012": {
+        "text": "Presented sensory modalities (synthesised)",
+        "description": "The method used to present the speech test stimulus. (synthesised)",
+        "adl14_code": "ac9012"
+    },
+    "ac9013": {
+        "text": "Response set (synthesised)",
+        "description": "The type of the response set. (synthesised)",
+        "adl14_code": "ac9013"
+    },
+    "ac9014": {
+        "text": "Response mode (synthesised)",
+        "description": "The mode used to enter or record the response. (synthesised)",
+        "adl14_code": "ac9014"
+    },
+    "ac9015": {
+        "text": "Scoring method (synthesised)",
+        "description": "The scoring method used. (synthesised)",
+        "adl14_code": "ac9015"
+    }
+}

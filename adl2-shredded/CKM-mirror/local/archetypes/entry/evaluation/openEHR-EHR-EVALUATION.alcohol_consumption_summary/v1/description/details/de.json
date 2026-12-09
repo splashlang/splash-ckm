@@ -1,0 +1,16 @@
+{
+    "language": "[ISO_639-1::de]",
+    "purpose": "\r\nZur Darstellung zusammenfassender Informationen über den Alkoholkonsum einer Person.",
+    "use": "\r\nZur Darstellung zusammenfassender Informationen über das typische Muster des Alkoholkonsums einer Person.\r\n\r\nDieser Archetyp soll verwendet werden, um Informationen über das aktuelle und frühere Alkoholkonsumverhalten aufzuzeichnen.\r\n\r\nDer spezifische Anwendungsbereich dieses Archetyps liegt in der Dokumentation sämtlicher Arten von Alkohol, die von einer Person konsumiert oder anderweitig eingenommen werden, aufgrund der damit verbundenen Gesundheitsrisiken.\r\n\r\nDie Entwicklung der Zu- und Abnahme des Konsums jeglicher Art von Alkohol im Laufe der Zeit kann mit dem wiederholbaren Cluster \"Pro Episode\" festgehalten werden. \r\n\r\nDie Auslöser für das Beenden einer Episode und den Beginn einer neuen Episode sind weitgehend abhängig von lokalen Präferenzen bei der Datenerfassung, einschließlich ob die Person:: \r\n- für einen signifikanten Zeitraum (der wahrscheinlich lokal definiert wird) aufhört zu trinken; oder\r\n- die Menge oder das Muster ihres Alkoholkonsums signifikant verändert.\r\n\r\nDas Cluster 'Pro Typ' ermöglicht die Aufzeichnung spezifischer Details und Episoden jeder Art von konsumierten alkoholischen Getränken und kann einmal pro Typ wiederholt werden. Das Element 'Typ' kennzeichnet die Art des Alkohols, entweder als Freitext oder als codierter Text mit einem definierten Wertesatz.\r\n\r\nIn manchen Situationen konsumiert der Einzelne nur eine Art von alkoholischen Getränken, wie z.B. Bier. Wenn andere Arten von alkoholischen Getränken verwendet werden, werden die Details in einer anderen Instanz des Clusters \"Pro Typ\" aufgezeichnet.\r\n\r\nZu verwenden, um die Beschreibungen von Alkoholkonsumgewohnheiten innerhalb bestehender oder älterer klinischer Systeme in ein archetypisches Format zu integrieren, unter Verwendung des Datenelements \"Gesamtbeschreibung\".",
+    "misuse": "\r\nNicht zur Darstellung ereignis- oder periodenbezogener Informationen über den Alkoholkonsum, wie z.B. den tatsächlichen täglichen Konsum oder den durchschnittlichen Konsum über einen bestimmten Zeitraum geeignet - verwenden Sie hierzu den Archetyp OBSERVATION.alcohol_intake.\r\n\r\nNicht zur Darstellung einer Beurteilung der Alkoholabhängigkeit verwenden. Verwenden Sie zu diesem Zweck bestimmte Archetypen - zum Beispiel OBSERVATION.audit.\r\n\r\nNicht zur Darstellung der Verabreichung von Alkohol auf anderen Wegen, wie z.B. beim Einatmen, verwenden.",
+    "keywords": [
+        "trinken",
+        "betrunken",
+        "Dipsomanie",
+        "Trunksucht",
+        "alkoholisch",
+        "Alkoholismus",
+        "Alkoholsucht",
+        "Alkohol"
+    ]
+}

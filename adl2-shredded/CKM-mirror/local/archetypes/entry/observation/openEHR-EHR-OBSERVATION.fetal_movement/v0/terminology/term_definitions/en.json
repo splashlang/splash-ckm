@@ -1,0 +1,93 @@
+{
+    "id1": {
+        "text": "Fetal movement",
+        "description": "Spontaneous movements of the fetus in utero, as perceived by the mother.",
+        "comment": "Movements include kicks, jabs, rolls, twists, and turns.",
+        "adl14_code": "at0000"
+    },
+    "id3": {
+        "text": "Any event",
+        "description": "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.",
+        "adl14_code": "at0002"
+    },
+    "id5": {
+        "text": "Presence",
+        "description": "Presence of spontaneous fetal movements.",
+        "comment": "If recording as a point in time event, this reflects the mother's recent experience. If recording as an interval event, this reflects the mother's experience over the specified period of time, for example presence of movements noted during a two hour observation for a Kick Chart.",
+        "adl14_code": "at0004"
+    },
+    "id7": {
+        "text": "Movements",
+        "description": "Number of spontaneous fetal movements counted during the period of observation.",
+        "comment": "Usually only recorded as part of a Interval event - commonly over a specified period of time eg to record in a Kick Chart.",
+        "adl14_code": "at0006"
+    },
+    "at7": {
+        "text": "Present",
+        "description": "Spontaneous fetal movements have been perceived by the mother.",
+        "adl14_code": "at0007"
+    },
+    "at11": {
+        "text": "Absent",
+        "description": "Spontaneous fetal movements have not been perceived by the mother.",
+        "adl14_code": "at0011"
+    },
+    "id20": {
+        "text": "Pattern",
+        "description": "Pattern of spontaneous fetal movements.",
+        "comment": "If recording as a point in time event, this reflects the mother's recent experience. If recording as an interval event, this reflects the mother's experience over the specified period of time, for example presence of movements noted during a two hour observation for a Kick Chart.",
+        "adl14_code": "at0019"
+    },
+    "at21": {
+        "text": "Increased",
+        "description": "Spontaneous fetal movements are increased or stronger compared to normal.",
+        "adl14_code": "at0021"
+    },
+    "at22": {
+        "text": "Normal",
+        "description": "The fetus is moving and kicking normally.",
+        "adl14_code": "at0022"
+    },
+    "at24": {
+        "text": "Reduced",
+        "description": "Spontaneous fetal movements are reduced or weaker compared to normal.",
+        "adl14_code": "at0024"
+    },
+    "id26": {
+        "text": "Elapsed time",
+        "description": "Duration since last spontaneous fetal movement was noticed by mother.",
+        "comment": "Usually only recorded if mother reports that no spontaneous fetal movements have been noticed. Usually only recorded as part of a Point in Time event.",
+        "adl14_code": "at0025"
+    },
+    "id28": {
+        "text": "Monitored period",
+        "description": "Period of time during which the number of spontaneous fetal movements are counted or observed.",
+        "adl14_code": "at0027"
+    },
+    "id29": {
+        "text": "Description",
+        "description": "Narrative description of the fetal movements as noted by the mother.",
+        "adl14_code": "at0028"
+    },
+    "id31": {
+        "text": "Extension",
+        "description": "Additional information required to extend the model with local content or to align with other reference models or formalisms.",
+        "comment": "For example: local information requirements; or additional metadata to align with FHIR.",
+        "adl14_code": "at0030"
+    },
+    "ac9000": {
+        "text": "Presence (synthesised)",
+        "description": "Presence of spontaneous fetal movements. (synthesised)",
+        "adl14_code": "ac9000"
+    },
+    "ac9001": {
+        "text": "Pattern (synthesised)",
+        "description": "Pattern of spontaneous fetal movements. (synthesised)",
+        "adl14_code": "ac9001"
+    },
+    "at9002": {
+        "text": "total",
+        "description": "total",
+        "adl14_code": "at9002"
+    }
+}
