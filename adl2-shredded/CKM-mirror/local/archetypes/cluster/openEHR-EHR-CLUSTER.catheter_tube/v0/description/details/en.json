@@ -1,6 +1,0 @@
-{
-    "language": "[ISO_639-1::en]",
-    "purpose": "To record the physical and functional properties of flexible tubular medical devices inserted into body orifices or cavities, including catheters, tubes, drains and cannulas.",
-    "use": "Use to record general properties of a flexible tubular medical device, whether used intermittently or left in place, such as endotracheal tubes, tracheostomy tubes, urinary catheters, arterial lines, central venous catheters, chest tubes, wound drains and feeding tubes.\r\n\r\nLumen-specific details, including internal diameter, are recorded in CLUSTER.catheter_lumen.\r\n\r\nThis archetype is designed to be nested within the 'Properties' SLOT of the CLUSTER.device archetype.",
-    "misuse": "Not to be used to record the timing of insertion or removal of the device; use ACTION.procedure instead.\r\n\t\t\t\r\nNot to be used to document insertion techniques, procedural steps, insertion equipment (e.g. puncture needles, obturators), or other insertion-related details; use ACTION.procedure for these instead."
-}

@@ -1,5 +1,0 @@
-{
-    "language": "[ISO_639-1::en]",
-    "purpose": "To provide a framework and suggested design guidance for consistent modelling of content within a template for an Advance care plan.",
-    "use": "Use as a framework and suggested design guidance for consistent modelling of content within a template for an Advance care plan.\r\n\r\nThis archetype is intended to be used within the COMPOSITION.advance_care_plan or as one component of other relevant COMPOSITION archetypes.\r\n\r\nThis archetype can contain two types of statements, each represented by specific archetypes:\r\n- statements about the positive presence of advance care information, using one or more of EVALUATION.advance_care_directive, EVALUATION.advance_intervention_decisions or other relevant clinical archetypes; OR\r\n- a statement about no information being available about advance care information, using using the EVALUATION.absence archetype."
-}

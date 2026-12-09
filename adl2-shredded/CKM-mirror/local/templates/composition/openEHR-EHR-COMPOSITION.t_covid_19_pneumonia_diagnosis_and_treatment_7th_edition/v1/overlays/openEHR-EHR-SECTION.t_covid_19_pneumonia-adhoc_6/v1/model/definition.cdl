@@ -1,8 +1,0 @@
-	SECTION[id1.1] matches {
-		items matches {
-			use_archetype OBSERVATION[id0.9024, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-body_temperature.v1] 
-			use_archetype OBSERVATION[id0.9025, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-respiration.v1] 
-			use_archetype OBSERVATION[id0.9026, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-pulse_oximetry.v1] 
-		}
-	}
-

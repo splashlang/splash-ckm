@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::fi]",
-    "purpose": "Henkilön verenpaineen tallentamiseen.",
-    "use": "Käytetään systeemisen valtimoverenpaineen mittauksen tallentamiseen riippumatta menetelmästä tai mittauskohdasta.\r\n\r\nArkkityypin avulla kerätään verenpainemittauksia kaikissa kliinisissä skenaarioissa - esimerkiksi:\r\n- omaseuranta kotona verenpainemittarilla;\r\n- systolisen verenpaineen hätäarviointi palpoiden tai verenpainemittarilla;\r\n- terveydenhuollon ammattilaisen suorittamat mittaukset tai rasitustestin aikaiset mittaukset; ja\r\n- tehohoidon aikaiset jatkuvat mittaukset\r\n\r\nTietomallissa voidaan monipuolisesti määritellä mittaustilanne, kuten potilaan asento, liikunta, sekoittavat tekijät ja kallistuspöydän kulma, jotka tukevat mittauksen tulkintaa.\r\n\r\nNimettyjen tapahtumien määrä on rajoitettu 24 tunnin aikaiseen keskiarvoon, mutta templaateilla voidaan edelleen rajoittaa oletusarvoista \"mitä tahansa tapahtumaa\", joka vastaa erityisiä vaatimuksia verenpainemittauksille, kuten verenpaineen tallentaminen tiettyihin ajankohtiin tai tietyin väliajoin (+/- matemaattiset funktiot).",
-    "misuse": "Ei tule käyttää valtimoverenpaineen mittauksen tallentamiseen, joka ei ole systeemisen verenkierron verenpaineen korvike, esim. Oikean keuhkovaltimon paineen erityinen mittaus. Käytä tässä tilanteessa OBSERVATION.intravascular_pressure-arkkityyppiä.\r\n\r\nEi tule käyttää laskimonsisäisen paineen mittauksen kirjaamiseen. Sovella tässä tilanteessa OBSERVATION.intravascular_pressure -arkkityyppiä.",
-    "keywords": [
-        "havainnot, mittaus, verenpaine, vitaalit, keskivaltimopaine, pulssipaine, systolinen, diastolinen, RR, NIBP"
-    ]
-}

@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::en]",
-    "purpose": "To hold information about a plan for the management of future health and social care requirements, including chronic illness and end of life care.",
-    "use": "Use as a container to hold information about a plan for the management of future health and social care requirements, including chronic illness and end of life care, and the content should reflect the individual's unique health situation and circumstances.\r\n\r\nThis archetype has been specifically designed to carry one, or more, of:\r\n- the EVALUATION.advance_care_directive, representing the preferences of an individual about their future care, from the point of view of the individual or their guardian; and\r\n- the EVALUATION.advance_intervention_decisions archetypes, representing the decisions about the overall intent of care and possible treatments, activities and diagnostic or therapeutic procedures that may be life-saving, life-prolonging or cause undesirable side effects, from the point of view of a clinician; or \r\n- other archetypes that are clinically relevant and relevant to integrated care or end-of-life planning. \r\n\r\nThis archetype can be used as a single COMPOSITION for querying information about any anticipatory care preferences or decisions, with different archetypes clearly differentiating the source of the information as individual or clinician.",
-    "misuse": "Not to be used to carry archetypes that are related to orders or management of an acute or emergency situation.\r\n\r\nNot to be used to carry archetypes that are related to care plans related to management current health and social requirements - use COMPOSITION.care_plan for this purpose.",
-    "keywords": [
-        "advance care, directive, intervention, decision,"
-    ]
-}

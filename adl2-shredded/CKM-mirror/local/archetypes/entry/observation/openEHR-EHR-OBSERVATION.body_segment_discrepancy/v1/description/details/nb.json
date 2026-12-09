@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::nb]",
-    "purpose": "For å registrere ulikhet i lengde og omkrets mellom parvise kroppssegmenter.",
-    "use": "Brukes for å registrere ulikhet i lengde og omkrets mellom parvise kroppssegmenter. Lengdemåling av et kroppssegment er en måling av avstanden mellom to definerte punkter på kroppsoverflaten, og måling av omkrets av et kroppssegment er måling av distansen rundt en bestemt kroppsdel.\r\n\r\nFormålet med denne arketypen er å tilby en standardisert måte å registrere sideforskjell mellom parvise kroppssegmenter. Dataelementelementet \"Navn på kroppssegmentmåling\" identifiserer de parvise kroppssegmentene der sideforskjell måles.\r\n\r\nDenne sideforskjellen kan registreres og følges over tid, for eksempel for å følge lengdeutvikling etter hvert som et barn vokser, eller for å gi innblikk i formen og proporsjonene av et individs kropp i en klinisk, antropometrisk eller ergonomisk vurdering.\r\n\r\nDe vanligste parametrene som blir målt mellom to definerte punkter er lagt til DV_CODED_TEXT-datatype i elementet \"Navn på kroppssegmentmåling\". Når det oppstår behov for målinger av flere parvise kroppssegmenter, kan disse legges til listen i dataeelementet \"Navn på kroppssegmentmåling\" i arketypen.\r\n\r\nDataelementene \"Målemetode\", \"Startmålepunkt\", \"Strukturert startmålepunkt\", \"Sluttmålepunkt\" og \"Strukturert sluttpunkt\" er overflødige om disse allerede er registrert i arketypen OBSERVATION.body_segment_length ved måling av den faktiske lengden av kroppssegmentet.",
-    "misuse": "Skal ikke brukes til å registrere lengden av et kroppssegment. Bruk arketypen OBSERVATION.body_segment_length (Kroppsmåling - lengde) for dette formålet.",
-    "keywords": [
-        "antropometri, måling, lengde, høyde, vidde, spenn, asymmetri, omkrets"
-    ]
-}

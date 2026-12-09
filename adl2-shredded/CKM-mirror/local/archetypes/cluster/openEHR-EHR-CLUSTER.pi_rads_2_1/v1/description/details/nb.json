@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::nb]",
-    "purpose": "For å registrere PI-RADS v2.1 klassifiseringen.",
-    "use": "Brukes for å registrere PI-RADS v2.1 klassifiseringen.\r\n\r\nDenne arketypen er designet for å være nøstet inn i en relevant CLUSTER-arketype, der én instans av denne arketypen brukes til å registrere PI-RADS klassifiseringen for hvert unormalt område identifisert i prostata.\r\n\r\nPer dags dato finnes det ingen validert norsk oversettelse av verktøyet. Man har derfor i arketypen valgt å beholde orginalspråk for dataelementene. Om det på et tidspunkt etableres en validert norsk oversettelse, vil arketypen oppdateres med denne.",
-    "misuse": "Brukes ikke til å registrere noen versjon av PI-RADS-klassifiseringen annet enn versjon 2.1. For slike formål, bruk arketypene som er designet for hver spesifik versjon av PI-RADS.",
-    "keywords": [
-        "PI-RADS, prostatakreft, bilde-rapportering, mpMRI, standardisert, vurderingskategorier, lesjoner, klinisk signifikant, radiolog, urolog, MR prostata"
-    ]
-}

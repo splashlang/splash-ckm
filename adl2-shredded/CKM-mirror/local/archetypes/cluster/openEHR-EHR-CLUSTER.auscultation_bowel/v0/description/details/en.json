@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::en]",
-    "purpose": "To record a narrative description and clinical interpretation of the findings observed during the auscultation of bowel sounds in the abdomen or chest.",
-    "use": "Use to record a description and clinical interpretation of findings observed during auscultation of bowel sounds in the abdomen or, in rare and abnormal circumstances, in the chest.\r\n \r\nThis archetype has been specifically designed to be used in the 'Examination detail' SLOT within the CLUSTER.exam-abdomen, CLUSTER.exam-lung or OBSERVATION.exam archetypes, but can also be used within other ENTRY or CLUSTER archetypes, where clinically appropriate.\r\n\r\nThe CLUSTER.exclusion_exam archetype can be nested within the 'Examination not done' SLOT to optionally record explicit details about the examination not being performed.\r\n\r\nUse to incorporate the narrative descriptions of clinical findings within existing or legacy clinical systems into an archetyped format, using the 'Clinical Description' data element.",
-    "misuse": "Not to be used for recording the clinical history - use specific OBSERVATION and CLUSTER archetypes. For example OBSERVATION.story and CLUSTER.symptom_sign.",
-    "keywords": [
-        "bowel sounds, auscultation"
-    ]
-}

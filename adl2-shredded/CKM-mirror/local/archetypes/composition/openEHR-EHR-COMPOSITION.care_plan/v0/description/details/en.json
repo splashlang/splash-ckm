@@ -1,8 +1,0 @@
-{
-    "language": "[ISO_639-1::en]",
-    "purpose": "To record a persistent and managed list of any combination of archetypes that will support the accurate recording of a Care plan.",
-    "use": "Use to record a persistent and managed list of any combination of archetypes that will support the accurate recording of a Care plan that may evolve over time.\r\n\r\nThis archetype will be contain combinations of planned activities, activies that are in progress or have been carried out, goals/objectives, targets, and recommendations.\r\n\r\nThis care plan may include:\r\n- the order and activity status for the care plan as a whole, using INSTRUCTION.care_plan_request and ACTION.care_plan;\r\n- the order for each of the proposed activities, for example INSTRUCTION.service_request or INSTRUCTION.health_education_request;\r\n- the corresponding ACTION archetypes for each activity, which will indicate the status of each order - for example those that are planned, in progress, completed or cancelled; and\r\n- optionally, instances of EVALUATION.goal to record the overall goal of the care plan and/or clinical targets for each of activities.\r\n\r\nThe SECTION.care_plan archetype is an example of a framework for clinical content that could be used within this archetype.",
-    "keywords": [
-        "care plan, plan, care management plan, management plan"
-    ]
-}

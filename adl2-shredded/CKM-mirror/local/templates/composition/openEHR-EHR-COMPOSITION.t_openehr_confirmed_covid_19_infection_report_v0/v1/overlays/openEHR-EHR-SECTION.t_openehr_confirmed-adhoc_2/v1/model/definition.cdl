@@ -1,9 +1,0 @@
-	SECTION[id1.1] matches {
-		items matches {
-			use_archetype OBSERVATION[id0.9005, openEHR-EHR-OBSERVATION.story.v1] 
-			use_archetype OBSERVATION[id0.9006, openEHR-EHR-OBSERVATION.t_openehr_confirmed-symptom_sign.v1] 
-			use_archetype OBSERVATION[id0.9007, openEHR-EHR-OBSERVATION.t_openehr_confirmed-procedure_screening.v1] 
-			use_archetype OBSERVATION[id0.9008, openEHR-EHR-OBSERVATION.t_openehr_confirmed-management_screening.v1] 
-		}
-	}
-

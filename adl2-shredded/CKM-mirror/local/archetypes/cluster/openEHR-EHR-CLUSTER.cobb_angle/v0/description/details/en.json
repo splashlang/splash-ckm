@@ -1,8 +1,0 @@
-{
-    "language": "[ISO_639-1::en]",
-    "purpose": "To record a Cobb angle.",
-    "use": "Use to record a Cobb angle.\r\n\r\nThis archetype is designed to be nested within the 'Findings' SLOT in the CLUSTER.imaging_exam_spine, CLUSTER.imaging_exam-cervical_spine, CLUSTER.imaging_exam-thoracic_spine, CLUSTER.imaging_exam-lumbal_spine, the 'Structured imaging findings' SLOT in the OBSERVATION.imaging_exam_result or within other relevant CLUSTER.imaging_exam archetypes, but can also be used within other ENTRY or CLUSTER archetypes, where clinically appropriate. \r\n\r\nDetails about start and end points of the measurement, body postion, supporting devices or method used to measure the angle is to be recorded in OBSERVATION.imaging_exam or in other relevant ENTRY archetypes.",
-    "keywords": [
-        "scoliosis, lordosis, kyphosis"
-    ]
-}

@@ -1,8 +1,0 @@
-{
-    "language": "[ISO_639-1::nb]",
-    "purpose": "For å registrere detaljer om helserelaterte hendelser som har hendt som ledd i omsorg av et individ og/eller individets helsestatus, funn, meninger eller planer som er gyldig på tidspunktet det registreres.",
-    "use": "Brukes for å registrere detaljer om helserelaterte hendelser som har hendt som ledd i omsorg av et individ og/eller individets helsestatus, funn, meninger eller planer som er gyldig på tidspunktet det registreres. Fortløpende notater blir typisk brukt for å registrere pågående omsorgsnotater av ulike tjenesteytere som deltar i omsorgsammenheng i en innleggelsesperiode, i motsetning til engangstilfelle ansikt til ansikt møte i en klinikk som normalt registreres som en COMPOSITION.encounter. Et fortløpende notat kan ikke inneholde et ansikt til ansikt møte mellom kliniker og individet, men kan bli brukt for å registrere helseinformasjon indirekte fra pasienten eller som en oppsummering om en telefonisk oppfølgingssamtale eller som samarbeidsnotat mellom helsepersonell uten at individet er tilstede.\r\n\r\nEt typisk fortløpende sykepleienotat under en innleggelse kan inkludere EVALUATION.reason_for_encounter, EVALUATION.progress_note for å registrere en fritekstlig oppsummering fra vaktskiftet, en kombinasjon av OBSERVATIONS for å registrere vitaltegn, målinger og/eller ACTIONS for å registrere planer eller prosedyrer som ble utført.",
-    "keywords": [
-        "Fortløpende notat"
-    ]
-}

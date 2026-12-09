@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::en]",
-    "purpose": "To record information about a single unit of transfusion's blood product.",
-    "use": "Used to record information about a single unit of transfusion's blood product. Specific details about the whole transfusion in which is involved may be recorded in an appropiate element in the parent archetype in which this archetype is nested.\r\n\r\nThis archetype is designed to be nested within the ACTION.whole_transfusion_management and the EVALUATION.transfusion_summary, but it could also be nested within other archetypes where clinically appropiate.",
-    "misuse": "Not to be used to record information about a whole transfusion. \r\n\r\nNot to be used to record information about the blood product instead of a unit of this product.\r\n\r\nWhen used with the ACTION.unit_transfusion_management archetype, be aware that there is no redundant information.",
-    "keywords": [
-        "blood, transfusion, unit, plasma, platelets"
-    ]
-}

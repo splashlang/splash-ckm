@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::en]",
-    "purpose": "To record details about the procedure of a transfusion of a blood product unit.",
-    "use": "Use to record a unit blood transfusion procedure.\r\n\r\nAdditional structured and detailed information about the transfusion can be captured using purpose-specific archetypes inserted into the 'Additional details' slot, where required. \r\nMore specific information about a whole transfusion of several blood product transfused can be captured using the archetype ACTION.whole_transfusion_management.v0\r\n\r\nSpecific timings related to a transfusion can be managed in one of two ways:\r\n- Using the reference model - the time for performance of any pathway step will use the ACTION time attribute for each step.\r\n- Archetyped data elements:\r\n--> 'Scheduled date/time' data element is intended to record the precise time when the transfusion is planned. Note: the corresponding ACTION time attribute for the 'Transfusion scheduled' step will record the time that the transfusion was scheduled into a system, not the intended date/time on which the transfusion is intended to be carried out.",
-    "misuse": "Not to be used to record the action of a complete transfusion that may include several units. Use the ACTION.whole_transfusion_management.v0 archetype for this purpose.\r\n\r\nNot to be used to record the order for a transfusion. Use the INSTRUCTION.service_request.v1 archetype for this purpose.\r\n\r\nNot to be used to record other types of transfusions (Bone Marrow Transfusions (Transplants), Stem Cell Transfusions, Immunoglobulin Therapy, Platelet-Rich Plasma (PRP) Injections and Clotting Factor Concentrates).\r\n\r\nWhen used in conjunction with the CLUSTER.transfusion_unit archetype, ensure that there is no redundant information.",
-    "keywords": [
-        "transfusion, blood, plasma, blood products, platelets"
-    ]
-}

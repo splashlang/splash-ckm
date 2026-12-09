@@ -1,7 +1,0 @@
-	SECTION[id1.1] matches {
-		items matches {
-			use_archetype OBSERVATION[id0.9112, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1] occurrences matches {0..1} 
-			use_archetype OBSERVATION[id0.9113, openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1] occurrences matches {0..1} 
-		}
-	}
-

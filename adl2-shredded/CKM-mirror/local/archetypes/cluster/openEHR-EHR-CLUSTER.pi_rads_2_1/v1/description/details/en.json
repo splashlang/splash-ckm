@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::en]",
-    "purpose": "To record the PI-RADS v2.1 classification.",
-    "use": "Use to record the PI-RADS v2.1 classification.\r\n\r\nThis archetype is designed to be nested within a relevant CLUSTER archetype, using one instance of this archetype to record the PI-RADS classification for each abnormal area identified in the prostate.",
-    "misuse": "Not to be used to record any version of the PI-RADS classification other than version 2.1. For these purposes, use archetypes designed for each specific version of PI-RADS.",
-    "keywords": [
-        "PI-RADS, prostate cancer, imaging-reporting, mpMRI, standarized, assessment categories, lesions, clinically significant, radiologists, urologists, MR prostate"
-    ]
-}

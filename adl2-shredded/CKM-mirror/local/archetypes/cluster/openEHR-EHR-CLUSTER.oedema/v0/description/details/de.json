@@ -1,6 +1,0 @@
-{
-    "language": "[ISO_639-1::de]",
-    "purpose": "Zur Aufzeichnung einer narrativen Beschreibung und klinischen Interpretation der Befunde, die bei der körperlichen Untersuchung eines Ödems an einer spezifischen Körperstelle erhoben wurden.",
-    "use": "Diesen Archetypen verwenden, um die detaillierte Beschreibung und die klinische Interpretation der Befunde, die bei der körperlichen Untersuchung eines Ödems an einer spezifischen Körperstelle erhoben wurden, zu erfassen.\r\n\r\nDieser Archetyp wurde speziell für die Verwendung im SLOT 'Untersuchungsdetails' von ENTRY- und CLUSTER-Archetypen entwickelt, die den Kontext für die untersuchte Struktur oder das untersuchte System liefern.\r\n\r\nDer Archetyp CLUSTER.exclusion_exam kann innerhalb des SLOT „Untersuchung nicht durchgeführt” verschachtelt werden, um optional explizite Details über die nicht durchgeführte Untersuchung aufzuzeichnen.\r\n\r\nDiesen Archetypen verwenden, um die narrativen Beschreibungen klinischer Befunde aus bestehenden oder älteren klinischen Systemen in ein archetypisiertes Format unter Verwendung des Datenelements „Klinische Beschreibung” zu integrieren.",
-    "misuse": "Nicht zur Aufzeichnung der klinischen Anamnese verwenden - verwenden Sie spezifische OBSERVATION- und CLUSTER-Archetypen, wie zum Beispiel OBSERVATION.story und CLUSTER.symptom_sign."
-}

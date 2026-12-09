@@ -1,9 +1,0 @@
-	SECTION[id1] matches {
-		items cardinality matches {1..*; unordered} matches {
-			allow_archetype ENTRY[id6] matches {
-				include
-					archetype_id/value matches {/openEHR-EHR-EVALUATION\.tobacco_smoking_summary\.v1\..*|openEHR-EHR-EVALUATION\.alcohol_consumption_summary\.v1\..*|openEHR-EHR-EVALUATION\.physical_activity_summary\.v0\..*|openEHR-EHR-EVALUATION\.food_nutrition_summary\.v0\..*|openEHR-EHR-EVALUATION\.gambling_summary\.v0\..*|openEHR-EHR-EVALUATION\.sexual_health_summary\.v0\..*|openEHR-EHR-EVALUATION\.vaping_summary\.v0\..*|openEHR-EHR-EVALUATION\.smokeless_tobacco_summary\.v1\..*/}
-			}
-		}
-	}
-

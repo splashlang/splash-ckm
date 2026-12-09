@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::de]",
-    "purpose": "Um die Messung des Bewegungsumfangs für eine bestimmte einfache oder komplexe Bewegung um ein identifiziertes Gelenk oder einen Abschnitt der Wirbelsäule aufzuzeichnen.",
-    "use": "Wird verwendet, um die Messung des Bewegungsumfangs für eine bestimmte einfache oder komplexe Bewegung um ein identifiziertes Gelenk oder einen Abschnitt der Wirbelsäule aufzuzeichnen.\r\nDieses Archetyp wurde speziell dafür entwickelt, im „Untersuchungsbefunde“ (Examination findings)-SLOT innerhalb des CLUSTER.exam oder einer Spezialisierung von CLUSTER.exam für ein bestimmtes Gelenk verwendet zu werden. Es kann jedoch auch in anderen ENTRY- oder CLUSTER-Archetypen eingesetzt werden, sofern dies klinisch angemessen ist.\r\nDas untersuchte Gelenk wird im Element „System oder Struktur untersucht“ (System or structure examined) des CLUSTER.exam-Archetyps identifiziert, in dem dieses Archetyp eingebettet ist. Um mehrere Bewegungen aufzeichnen zu können, müssen mehrere Instanzen dieses Archetyps verwendet werden.\r\nHäufige Bewegungen um ein Gelenk wurden dem Datentyp DV_CODED_TEXT im Datenelement „Bewegung“ (Movement) hinzugefügt. Wenn im Laufe der Zeit weitere Gelenkbewegungen identifiziert werden, können diese in diese Liste aufgenommen werden.\r\n",
-    "misuse": "Nicht zur Aufzeichnung der Ergebnisse spezifischer, benannter Tests verwendet werden, die an einem Gelenk durchgeführt wurden. Beispielsweise beim Hüftgelenk der Thomas-Test oder Ortolani-Test. Für diese Zwecke sollte der exam-hip_joint-Archetyp verwendet werden.",
-    "keywords": [
-        "ROM, AAROM, PROM, AROM, Gelenk, Bewegung, Winkel, Bewegungsvorgang, Umfang"
-    ]
-}

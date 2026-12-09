@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::en]",
-    "purpose": "To report findings and annotations related to one variant found in the genome by a sequencing test.",
-    "use": "Use to report findings and annotations related to one variant found in the genome by a sequencing test. \r\n\r\nThis archetype has been designed to be nested in the 'Test result' SLOT within the OBSERVATION.laboratory_test_result archetype. It is intended to provide a consistent framework for nesting any specific genomic variant CLUSTER archetype within the 'Structured variant' SLOT.\r\n\r\nThe archetype may also contain some key information about the methodology, i.e., the reference genome assembly and the bioinformatics pipeline used, to ensure proper interpretability and consistency of the results. However, when more details about the test method are to be reported, this archetype should be used in conjunction with the archetype CLUSTER.sequencing_assay. In that case, it is recommended to report all information about the method used, using the sequencing assay, and be cautious not to duplicate the information.\r\n\r\nThis archetype allows the recording of genomic variants in both the HGVS syntax in an inline parsable element, and an atomic, structured form through the use of a nested CLUSTER archetype for specific variant types. If both of those representations are used simultaneously, they need to represent identical data.\r\n\r\nNote that in the case of a multiallelic variant, it is required to instantiate the archetype as many times as the number of alternative alleles whose data are to be reported for that position in the genome.",
-    "misuse": "Not to be used for recording information about the comparison of several samples. Use a specific archetype for this purpose.",
-    "keywords": [
-        "variation, VCF,  variant, genetic, genomic, variant calling, sequence, mutation, allele, genotype"
-    ]
-}

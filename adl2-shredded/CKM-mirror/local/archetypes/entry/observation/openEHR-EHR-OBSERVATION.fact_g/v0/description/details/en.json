@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::en]",
-    "purpose": "To record the results for each component parameter and their total sum for the FACT-G measure.",
-    "use": "Use to record the results for each component parameter and their total sum for the FACT-G measure.\r\n\r\nSeveral of the score item response scores are reversed on scoring, to convert a low response on a negatively phrased question to a high quality of life score, or opposite. Reversal is performed by subtracting the item response from 4.\r\n\r\nThe subscale scores are calculated by summing the item scores after reversing the relevant item responses, multiplying by the number of items in the subscale, and dividing by the number of items answered.\r\n\r\nWhile openEHR archetypes are all freely available under an open license, the specific content of this archetype is copyright protected. Any use of this archetype within implementations must be in compliance with the terms established by the copyright owners.\r\nCopyright statement: © Copyright 1987, 1997 David Cella, Ph.D\r\nTerms and conditions for use: https://www.facit.org/FACITOrg/AboutUs/Copyright",
-    "misuse": "Not to be used for recording any FACT measure for a specific tumour type such as FACT-C or FACT-Hep. Use an appropriate specialisation of this archetype for this purpose.",
-    "keywords": [
-        "FACT, cancer, QOL, quality of life, assessment"
-    ]
-}

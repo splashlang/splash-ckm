@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::nb]",
-    "purpose": "For å registrere funn og tolkninger ved patologiundersøkelser utført på vev, celler og kroppsvæsker.",
-    "use": "Brukes til å registrere alle patologifunn, mikroskopiske og makroskopiske undersøkelser av vev.\r\n\r\nArketypen er laget spesifikt for å brukes i SLOTet \"Undersøkelsesresultat\" i arketypen OBSERVATION.laboratory_test_result, men kan også brukes innen andre ENTRY-arketyper der det er passende.\r\n\r\nDetaljerte strukturerte funn kan registreres i spesifikke CLUSTER-arketyper som nøstes under denne.",
-    "misuse": "Brukes ikke til å registrere funn som ikke kommer fra patologiundersøkelser, f.eks. klinisk biokjemi eller mikrobiologi.\r\n\r\nBrukes ikke for å registrere en obduksjon, selv om funn ved undersøkelser av spesifikke prøver som tas under en obduksjon kan representeres ved hjelp av denne arketypen.",
-    "keywords": [
-        "histopatologi, anatomisk patologi, cytologi"
-    ]
-}

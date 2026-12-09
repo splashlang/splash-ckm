@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::fi]",
-    "purpose": "Vyötärön ympärysmittaustuloksen tallentamiseen.",
-    "use": "Käytä vyötärön ympärysmittaustuloksen tallentamiseen.\r\n\r\nVyötärön ympärysmitta tulee mitata voimassa olevien suositusten mukaisesti. Tapauksissa, joissa tämä on tärkeää tuloksien tulkinnan kannalta, tämä olisi dokumentoitava \"Menetelmä\"-elementissä.\r\n\r\nKäytä tallentamaan muutoksia toistuvista mittauksista. Tämä voidaan tällä hetkellä mallintaa templaatissa rajoittamalla \"mikä tahansa tapahtuma\" aikaväliksi, johon liittyy tarvittaessa matemaattinen funktio.\r\n\r\nTätä arkkityyppiä voidaan käyttää myös vyötärön ympärysmittauksen arvioinnin tallentamiseen kliinisessä skenaariossa, jossa ei ole mahdollista mitata tarkkaa vyötärön ympärysmittaa - esimerkiksi mitattaessa yhteistyökyvytöntä lasta. Tätä ei ole mallinnettu arkkityypissä, koska openEHR-referenssimalli sallii Arvio-attribuutin mille tahansa Quantity-tietotyypille. Sovelluksen käyttöliittymä voi tarjota asianmukaisen valintaruudun \"Vyötärönympärys\"-kentän vieressä, minkä avulla käyttäjä voi osoittaa, että tallennettu vyötärön ympärysmitta on likiarvio eikä todellinen.",
-    "misuse": "Ei tule käyttää tallentamaan nopeutta, jolla vyötärön ympärysmitta kasvaa tai laskee. Käytä tätä tarkoitusta varten OBSERVATION.growth_velocity-arkkityyppiä.\r\n\r\nEi tule käyttää toisen ruumiinosan ympärysmitan tallentamiseen. Käytä OBSERVATION.body_segment:iä näissä olosuhteissa, paitsi jos on olemassa tarkempia arkkityyppejä, kuten OBSERVATION.hip_circumference.",
-    "keywords": [
-        "antropometria, mittaus, arviointi, ympärysmitta, vyötärö, ympärysmitta, vatsa"
-    ]
-}

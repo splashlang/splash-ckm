@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::nb]",
-    "purpose": "For å registrere funn ved fysisk undersøkelse av et hofteledd.",
-    "use": "Brukes for å registrere funn ved fysisk undersøkelse av et hofteledd.\r\n\r\nDenne arketypen har vært designet spesifikt for å kunne brukes i SLOT'et \"Undersøkelsesdetaljer\" i arketypen OBSERVATION.exam (Funn ved fysisk undersøkelse) eller SLOT'et \"Prosedyredetaljer\" i arketypen ACTION.procedure (Prosedyre), men kan også bli brukt i andre ENTRY- eller CLUSTER-arketyper der det er klinisk passende.\r\n\r\nTolkning av funn kan bli registrert i dataelementet \"Fortolkning\", for eksempel \"Uten anmerkning\".\r\n\r\nArketypen CLUSTER.exclusion_exam (Eksklusjon av en undersøkelse) kan nøstes inn i SLOT'et \"Undersøkelse ikke utført\" for å registrere begrunnelse eller detaljer om hvorfor undersøkelsen ikke ble utført.\r\n\r\nDet tiltenkte omfanget for denne arketypen er til slutt å kunne registrere alle detaljerte funn ved fysisk undersøkelse av et hofteledd. Det er forventet at flere dataelementer kan bli lagt til når krav til slike er identifisert og bekreftet.\r\n\r\nBrukes for å legge til fritekstlige beskrivelser av undersøkelsesfunn fra eksisterende eller historiske journalsystemer til arketypeformat ved å benytte dataelementet \"Klinisk beskrivelse\".",
-    "misuse": "Skal ikke brukes til å ta opp anamnese - bruk da spesifikke OBSERVATION og CLUSTER arketyper. For eksempel OBSERVATION.story og CLUSTER.symptom_sign.\r\n\r\nSkal ikke brukes for å registrere funn ved bildeundersøkelse - bruk en arketype innen gruppen av CLUSTER.imaging_exam (Bildeundersøkelse) for dette formålet.",
-    "keywords": [
-        "articulatio coxae, artrose, hofteleddsdysplasi"
-    ]
-}

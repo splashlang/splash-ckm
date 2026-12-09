@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::ca]",
-    "purpose": "Per registrar informació sobre una única unitat de producte sanguini de la transfusió.",
-    "use": "S'utilitza per registrar informació sobre una sola unitat de producte sanguini de la transfusió. Els detalls específics sobre tota la transfusió en què està implicada es poden registrar en un element apropiat de l'arquetip pare en el qual està aquest arquetip.\r\n\r\nAquest arquetip està dissenyat per ser inclòs dins de la ACTION.whole_transfusion_management i la EVALUATION.transfusion_summary, però també es podria incloure dins d'altres arquetips quan sigui clínicament adequat.",
-    "misuse": "No s'ha d'utilitzar per registrar informació sobre una transfusió sencera. \r\n\r\nNo s'ha d'utilitzar per registrar informació sobre el producte sanguini en lloc d'una unitat d'aquest producte.\r\n\r\nEn cas d'utilitzar-se conjuntament amb el ACTION.unit_transfusion_management, vigilar que no hi hagi informació redundant.",
-    "keywords": [
-        "sang, transfusió, unitat, plasma, plaquetes"
-    ]
-}

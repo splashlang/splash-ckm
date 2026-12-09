@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::nb]",
-    "purpose": "For å registrere resultatene for hvert parameter og risikokategorien for GIST basert på de modifiserte NIH-kriteriene.",
-    "use": "Brukes for å registrere resultatene for hvert parameter og risikokategorien for GIST basert på de modifiserte NIH-kriteriene.\r\n\r\nArketypen er utviklet for å brukes i en ENTRY-arketype som vil gi den kliniske eller patologiske konteksten for registreringen. For eksempel: I SLOTet \"Spesifikke detaljer\" i arketypen Problem/diagnose (EVALUATION.problem_diagnosis), i en relevant patologirelatert CLUSTER-arketype som igjen nøstes i arketypen Laboratorieresultat (OBSERVATION.laboratory_test_result). Dette gir også mulighet for å registrere kroppssted.\r\n\r\nNår denne arketypen må inkluderes i en ikke-OBSERVATION-arketype, som for eksempel Problem/diagnose-arketypen (EVALUATION.problem_diagnosis), bør den først nøstes i Klinisk grunnlag-arketypen (CLUSTER.clinical_evidence) for å gi viktig kontekst, slik som vurderingsdato.",
-    "misuse": "Skal ikke brukes for primærregistrering av diameter og mitosetall av tumor - bruk en relevant patologirelatert ENTRY-arketype for dette.",
-    "keywords": [
-        "gastrointestinal stromal tumor, GIST, sarkom, kreft, neoplasme, onkologi, malignitet, risiko, risikovurdering, risikostratifisering, klassifikasjon, kategorisering"
-    ]
-}

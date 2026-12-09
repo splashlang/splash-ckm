@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::en]",
-    "purpose": "To record the findings and interpretation of anatomical pathology tests performed on tissues, cells and body fluids.",
-    "use": "Use to record any anatomical pathology test result, including microscopic and macroscopic examinations of tissues, cells or body fluids. In some locations the terms \"histopathology\" and \"cytology\" may be used in place of \"anatomical pathology\".\r\n\r\nThis archetype is designed specifically to be used in the \"Test result\" SLOT within the OBSERVATION.laboratory_test_result archetype, but may also be used within other ENTRY class archetypes where appropriate.",
-    "misuse": "Not to be used for reporting other types of laboratory test results, for example biochemistry or haematology.\r\n\r\nNot to be used to record an autopsy report, although tests on some specimens that are collected during an autopsy may be represented using this archetype.",
-    "keywords": [
-        "histopathology, cytology, pathology"
-    ]
-}

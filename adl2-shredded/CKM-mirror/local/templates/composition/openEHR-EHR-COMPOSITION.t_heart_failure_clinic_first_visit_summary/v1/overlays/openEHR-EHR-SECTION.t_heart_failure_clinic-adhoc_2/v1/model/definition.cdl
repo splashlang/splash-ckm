@@ -1,8 +1,0 @@
-	SECTION[id1.1] matches {
-		items matches {
-			use_archetype EVALUATION[id0.9012, openEHR-EHR-EVALUATION.t_heart_failure_clinic-reason_for_encounter.v1] 
-			use_archetype SECTION[id0.9013, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_13.v1] occurrences matches {0..1} 
-			use_archetype SECTION[id0.9014, openEHR-EHR-SECTION.t_heart_failure_clinic-adhoc_14.v1] occurrences matches {0..1} 
-		}
-	}
-

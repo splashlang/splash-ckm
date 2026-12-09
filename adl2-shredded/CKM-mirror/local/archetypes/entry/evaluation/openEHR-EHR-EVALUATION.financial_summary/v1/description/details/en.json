@@ -1,6 +1,0 @@
-{
-    "language": "[ISO_639-1::en]",
-    "purpose": "To record summary information about the financial situation of an individual, particularly the impact on social determinants of health.",
-    "use": "Use to record summary information about the financial situation of an individual, particularly the impact on social determinants of health.\r\n\r\nMultiple instances of the CLUSTER.financial_record used within the Financial record SLOT will allow aggregation of a history of both past and present finances.\r\n\r\nThe 'Last updated' data element will record the last time that the Financial summary as a whole, including individual financial records, was updated.\r\n\r\nUse to incorporate the narrative descriptions of financial history within existing or legacy clinical systems into an archetyped format, using the 'Description' data element.",
-    "misuse": "Not to be used to record information about the occupation(s) of the individual. Use the EVALUATION.occupation_summary or CLUSTER.occupation_record archetypes for this purpose."
-}

@@ -1,6 +1,0 @@
-{
-    "language": "[ISO_639-1::de]",
-    "purpose": "Erfassung zusammenfassender Informationen über die finanzielle Situation einer Person, insbesondere über die Auswirkungen auf die sozialen Determinanten der Gesundheit.",
-    "use": "Zur Erfassung zusammenfassender Informationen über die finanzielle Situation einer Person, insbesondere über die Auswirkungen auf die sozialen Determinanten der Gesundheit.\r\n\r\nMehrere Instanzen des CLUSTER.financial_record, die innerhalb des Finanzdatensatz-SLOTs verwendet werden, ermöglichen die Aggregation einer Historie der vergangenen und aktuellen Finanzen.\r\n\r\nDas Datenelement \"Letzte Aktualisierung\" erfasst das letzte Mal, dass die Finanzübersicht als Ganzes, einschließlich einzelner Finanzdatensätze, aktualisiert wurde.\r\n\r\nVerwenden Sie das Datenelement \"Beschreibung\", um die narrativen Beschreibungen der finanziellen Historie innerhalb bestehender oder älterer klinischer Systeme in ein archetypisches Format einzubinden.",
-    "misuse": "Nicht für die Aufzeichnung von Informationen über den/die Beruf(e) der Person zu verwenden. Verwenden Sie zu diesem Zweck die Archetypen EVALUATION.occupation_summary oder CLUSTER.occupation_record."
-}

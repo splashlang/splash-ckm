@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::en]",
-    "purpose": "A container for information provided by an individual, to support clear separation of patient generated from clinician-generated health data.",
-    "use": "Use as a generic container to record information provided by an individual, to support clear separation of patient-generated from clinician-generated health data.\r\n\r\nThe scope of content for this archetype can be very broad and be inclusive of many contexts. The anticipated scope of content includes, but not limited to:\r\n- self-generated responses to questionnaires, including PREMs or PROMs\r\n- pain or mood diary\r\n- tobacco smoking diary\r\n- self-generated health summary for sharing with others\r\n- self-monitoring of measurements and observations\r\n\r\nThe anticipated use of this archetype includes, but is not limited to:\r\n- submission of a self-reported questionnaire to a clinician in advance of a planned contact\r\n- submission of a contact request form\r\n- daily measurements within a Personal Health Record\r\n- patient-entered data in a shared clinical portal\r\n- patient generated records of information from personal or medical devices\r\n\r\nThe main Sections/Content component has been deliberately left unconstrained. This will allow it to be populated with any SECTION or ENTRY archetypes appropriate for the clinical purpose within a template.",
-    "misuse": "Not to be used to represent clinician-generated records.",
-    "keywords": [
-        "questionnaire, self-report, form, survey, PROM, PREM, PRO, diary, journal"
-    ]
-}

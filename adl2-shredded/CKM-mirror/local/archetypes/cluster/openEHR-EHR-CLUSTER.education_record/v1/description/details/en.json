@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::en]",
-    "purpose": "To record details about a single period of formal education or training undertaken by an individual, which will contribute to an overview of their educational background.",
-    "use": "Use to record details about a single period of formal education or training undertaken by an individual, which will contribute to an overview of their educational background.\r\n\r\nAn individual may undertake multiple training courses simultaniously, or overlapping. Each education or training should be recorded in a separate instance of this archetype. Multiple instances of this archetype captured over time will build a cumulative history of past and present education and training.\r\n\r\nCurrent education or training may be implied from a 'Date commenced' but no 'Milestone achieved'.\r\n\r\nThis archetype has been specifically designed to be used in the 'Education record' SLOT within the EVALUATION.education_summary archetype, but can also be used within any other ENTRY or CLUSTER archetypes, where clinically appropriate.",
-    "misuse": "Not to be used for detailed descriptions of health risks or exposure to hazardous substances during the education or training. Use the archetypes EVALUATION.health_risk or EVALUATION.exposure for this purpose.\r\n\r\nNot to be used to record information about the education or training of an individual at a specific point in time (for example, on June 16, 2014) or during a relative interval of time (for example 'in the past 30 days'. Use an appropriate OBSERVATION archetype for this purpose.",
-    "keywords": [
-        "university, school, certificate, apprenticeship, diploma, degree, course, study, training,"
-    ]
-}

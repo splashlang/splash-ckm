@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::en]",
-    "purpose": "To record a numeric rating scale to quantify a subjective evaluation of the severity of a symptom/sign/problem/issue.",
-    "use": "Use to record a numeric rating scale to quantify a subjective evaluation of the severity of a symptom/sign/problem/issue.\r\n\r\nThis archetype is intended to be used to represent a range of widely used different severity rating scales, such as visual analogue scale, or different ranges of numerical rating scales. \r\n\r\nThis cluster can be nested in the 'Severity rating' slot of the archetype CLUSTER.symptom_sign, or in other archetypes where clinically appropriate.\r\n\r\nSeverity can be rated by the individual by recording a score, for example from 0 (not present) to 10.0 (as severe as the individual can imagine).",
-    "misuse": "Not to be used in established rating scales such as Clinical Frailty Scale and Glasgow Coma Scale. Use an archetype specific for the rating scale for this purpose.\r\n\r\nNot to be used for verbal rating scales and graphic rating scales, because they are usually tailored to the specific rated concept.\r\n\r\nNot to be used for ratings where the scale is inverted, for example where 10 is the least severe and 0 is the most severe.",
-    "keywords": [
-        "numeric rating scale, visual analogue scale, rating scale, severity"
-    ]
-}

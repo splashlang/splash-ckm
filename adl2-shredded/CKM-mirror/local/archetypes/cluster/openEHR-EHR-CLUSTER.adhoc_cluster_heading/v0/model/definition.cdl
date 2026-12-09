@@ -1,9 +1,0 @@
-	CLUSTER[id1] matches {
-		items cardinality matches {1..*; unordered} matches {
-			allow_archetype ITEM[id3] matches {
-				include
-					archetype_id/value matches {/.*/}
-			}
-		}
-	}
-

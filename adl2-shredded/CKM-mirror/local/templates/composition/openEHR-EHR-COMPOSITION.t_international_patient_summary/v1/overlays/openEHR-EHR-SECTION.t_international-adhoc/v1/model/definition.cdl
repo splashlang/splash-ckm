@@ -1,8 +1,0 @@
-	SECTION[id1.1] matches {
-		items matches {
-			use_archetype ACTION[id0.9014, openEHR-EHR-ACTION.t_international-medication.v1] occurrences matches {0..1} 
-			use_archetype EVALUATION[id0.9015, openEHR-EHR-EVALUATION.t_international-exclusion_global.v1] occurrences matches {0..1} 
-			use_archetype EVALUATION[id0.9016, openEHR-EHR-EVALUATION.t_international-absence.v1] occurrences matches {0..1} 
-		}
-	}
-

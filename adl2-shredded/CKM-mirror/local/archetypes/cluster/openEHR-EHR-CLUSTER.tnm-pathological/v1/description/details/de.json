@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::de]",
-    "purpose": "Zur Darstellung der pathologischen Klassifikation und die Einteilung der Malignität in Stadien anhand des TNM-Systems.",
-    "use": "Zur Darstellung der pathologischen Klassifikation, als pTNM bezeichnet, und der Stadieneinteilung der Malignität.\r\n\r\nDieser Archetyp wurde entworfen, um in einem ENTRY- ggf. einem CLUSTER-Archetyp, der einen klinischen oder pathologischen Kontext für den TNM-Datensatz bereitstellt, verschachtelt zu werden - zum Beispiel: der SLOT \"Spezifische Angaben\" im Archetyp EVALUATION.problem_diagnosis; oder verschachtelt in einem geeigneten histopathologiebezogenen CLUSTER-Archetyp im Kontext OBSERVATION.laboratory_test_result.\r\n\r\nJeder Krebs hat einen Satz eindeutigen pTNM-Klassifikationswerte. Dieser Archetyp kann unter Verwendung einer Spezialisierung oder eines Templates für jede Tumorentität und jede Auflage der TNM-Klassifikation weiter eingeschränkt werden, um individuelle Anforderungen zu berücksichtigen.\r\n\r\nBei bestimmten Tumorarten wie Hodgkin-Lymphomen und anderen Non-Hodgkin-Lymphomen wird zur Bestimmung des Ausmaßes und der Prognose von Krankheiten ein anderes System verwendet. In diesem Fall wird nur die Stadieneinteilung definiert.",
-    "misuse": "Nicht zur Darstellung der klinischen TNM-Klassifikation verwenden - verwenden Sie für diesen Zweck den Archetyp CLUSTER.tnm.",
-    "keywords": [
-        "TNM, Krebs, Tumor, pTNM, Grading, Einstufung, Malignität, Klassifikation, Einteilung, Stadium, Neoplasie"
-    ]
-}

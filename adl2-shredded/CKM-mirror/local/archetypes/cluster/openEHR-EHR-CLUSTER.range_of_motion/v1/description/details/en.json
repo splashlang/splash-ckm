@@ -1,9 +1,0 @@
-{
-    "language": "[ISO_639-1::en]",
-    "purpose": "To record measurement of the extent of motion for a specified simple or complex movement around an indentified joint or section of the spine.",
-    "use": "Use to record the measurement of the extent of motion for a specified simple or complex movement around an indentified joint or section of the spine.\r\n\t\t\t\r\nThis archetype has been specifically designed to be used in the 'Examination findings' SLOT within the CLUSTER.exam or a specialisation of CLUSTER.exam for a specific joint, but can also be used within other ENTRY or CLUSTER archetypes where clinically appropriate.\r\n\r\nThe examined joint is identified in the 'System or structure examined' element of the CLUSTER.exam archetype in which this archetype is nested.  In order to be able to record multiple movements several instances of this archetype will need to be used.\r\n\r\nCommon motions around a joint have been added to the DV_CODED_TEXT data type in the 'Movement' data element. As further joint movements are identified, these can be added to this list over time.",
-    "misuse": "Not to be used to record the results of specific named tests performed on a joint. For example in the hip the Thomas test or Ortolani test. Use the exam-hip_joint archetype for these purposes.",
-    "keywords": [
-        "ROM, AAROM, PROM, AROM, joint, movement, angle, motion, range"
-    ]
-}

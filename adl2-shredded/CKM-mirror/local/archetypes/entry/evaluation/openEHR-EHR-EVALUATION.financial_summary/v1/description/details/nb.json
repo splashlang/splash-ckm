@@ -1,6 +1,0 @@
-{
-    "language": "[ISO_639-1::nb]",
-    "purpose": "For å registrere et sammendrag om den økonomiske situasjonen til et individ, spesielt faktorer som kan ha betydning for helsen, helsedeterminanter.",
-    "use": "Brukes for å registrere et sammendrag om den økonomiske situasjonen for et individ, spesielt faktorer som kan ha betydning for helsen, helsedeterminanter.\r\n\r\nVed å nøste flere instanser av arketypen CLUSTER.financial_record (Økonomi) inn i utbyggingssporet \"Økonomi\", kan man få med seg aggregert informasjon om både tidligere og nåværende finansiell situasjon.\r\n\r\nDataelementet \"Sist oppdatert\" brukes for å registrere når \"Økonomisammendrag\" sist ble oppdatert, inkludert opplysninger som er registrert i SLOTet \"Økonomi\".\r\n\r\nDataelementet \"Beskrivelse\" brukes til å overføre fritekstbeskrivelser fra eksisterende eller tidligere kliniske systemer til arketypeformat.",
-    "misuse": "Skal ikke brukes for å registrere informasjon om individets arbeidsforhold. Bruk arketypen \"Arbeidssammendrag\" (EVALUATION.occupation_summary) eller \"Arbeidsforhold/Rolle\" (CLUSTER.occupation_record) til dette."
-}

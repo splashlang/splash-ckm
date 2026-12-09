@@ -1,6 +1,0 @@
-{
-    "language": "[ISO_639-1::en]",
-    "purpose": "To record a narrative description and clinical interpretation of the findings observed during the physical examination of the cardiovascular system as a whole.",
-    "use": "Use to record a narrative description and clinical interpretation of the findings observed during the physical examination of the cardiovascular system as a whole.\r\n\r\nThis archetype has been specifically designed to be used in the 'Examination detail' SLOT within the OBSERVATION.exam archetype, but can also be used within other ENTRY or CLUSTER archetypes, where clinically appropriate.\r\n\r\nUse to provide a framework in which CLUSTER archetypes can be nested in the 'Examination findings' SLOT to record additional structured physical examination findings - for example, the heart or a lung.\r\n\r\nThe CLUSTER.exclusion_exam archetype can be nested within the 'Examination not done' SLOT to optionally record explicit details about the examination not being performed.\r\n\r\nUse to incorporate the narrative descriptions of clinical findings within existing or legacy clinical systems into an archetyped format, using the 'Clinical Description' data element.",
-    "misuse": "Not to be used for recording the clinical history - use specific OBSERVATION and CLUSTER archetypes. For example OBSERVATION.story and CLUSTER.symptom_sign."
-}

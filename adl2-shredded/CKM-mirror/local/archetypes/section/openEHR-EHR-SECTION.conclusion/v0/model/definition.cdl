@@ -1,9 +1,0 @@
-	SECTION[id1] matches {
-		items cardinality matches {0..*; unordered} matches {
-			allow_archetype EVALUATION[id2] matches {
-				include
-					archetype_id/value matches {/openEHR-EHR-EVALUATION\.differential_diagnoses(-[a-zA-Z0-9_]+)*\.v0\..*|openEHR-EHR-EVALUATION\.problem_diagnosis(-[a-zA-Z0-9_]+)*\.v1\..*|openEHR-EHR-EVALUATION\.clinical_synopsis(-[a-zA-Z0-9_]+)*\.v1\..*/}
-			}
-		}
-	}
-
