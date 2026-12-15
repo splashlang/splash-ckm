@@ -114,17 +114,17 @@ of any templates are also included (`.opt.json`).
 | `reports/`
 a| Reports on each library, as CSV and JSON files in `reports/<library>/`:
 
-* link:./library_elements_report.csv[archetype elements and their paths (csv)];
-* link:./snomed-archetype_id_map.csv[SNOMED CT bindings (csv)];
-* link:./Value_sets_report.json[value sets (json)];
-* link:./Specialisation_graph.csv[the specialisation graph (csv)];
-* link:./Template_missing_codes.json[missing codes in templates (json)];
-* link:./Arch_id_to_tpl_id_map.csv[archetypes used in templates (csv)].
+* link:./reports/library_elements_report.csv[archetype elements and their paths (csv)];
+* link:./reports/snomed-archetype_id_map.csv[SNOMED CT bindings (csv)];
+* link:./reports/Value_sets_report.json[value sets (json)];
+* link:./reports/Specialisation_graph.csv[the specialisation graph (csv)];
+* link:./reports/Template_missing_codes.json[missing codes in templates (json)];
+* link:./reports/Arch_id_to_tpl_id_map.csv[archetypes used in templates (csv)].
 
 It also holds the library statistics in these formats:
 
-* link:./library-statistics.md[library statistics (MD)]
-* link:./library-statistics.json[library statistics (json)]
+* link:./reports/library-statistics.md[library statistics (MD)]
+* link:./reports/library-statistics.json[library statistics (json)]
 
 | Review and quality assurance of the library contents.
 
@@ -135,9 +135,9 @@ It also holds the library statistics in these formats:
 | `logs/`
 | Various kinds of log, including:
 
-* link:./adl14_archetype_conversion.txt[ADL1.4 archetype conversion errors];
-* link:./oet_template_conversion.txt[ADL1.4 .oet template conversion errors];
-* link:./tjson_template_conversion.txt[ArchetypeDesigner .t.json template conversion errors];
+* link:./logs/adl14_archetype_conversion.txt[ADL1.4 archetype conversion errors];
+* link:./logs/oet_template_conversion.txt[ADL1.4 .oet template conversion errors];
+* link:./logs/tjson_template_conversion.txt[ArchetypeDesigner .t.json template conversion errors];
 
 |===
 
