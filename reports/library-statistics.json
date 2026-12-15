@@ -1,0 +1,901 @@
+{
+    "id": "Arch_lib_stats_report",
+    "library_name": "SPLASH-CKM",
+    "compilation_statistics": {
+        "Valid archetypes": 1048,
+        "Specialised archetypes": 456,
+        "Client archetypes": 545,
+        "Supplier archetypes": 900,
+        "Total archetypes": 1051
+    },
+    "terminology_bindings": {
+        "S": [
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-symptom_sign.v1.0.0"
+        ],
+        "SNOMED_-CT": [
+            "openEHR-EHR-OBSERVATION.t_openehr_suspected-symptom_sign.v1.0.0"
+        ],
+        "loinc": [
+            "openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.genetic_variant_presence.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.genomic_variant_result.v1.1.1",
+            "openEHR-EHR-CLUSTER.sequencing_assay.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test.v1.0.0",
+            "openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_10.v1.0.0",
+            "openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_11.v1.0.0",
+            "openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_12.v1.0.0",
+            "openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_13.v1.0.0",
+            "openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_14.v1.0.0",
+            "openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_15.v1.0.0",
+            "openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_2.v1.0.0",
+            "openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_4.v1.0.0",
+            "openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_5.v1.0.0",
+            "openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_6.v1.0.0",
+            "openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_7.v1.0.0",
+            "openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_8.v1.0.0",
+            "openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_9.v1.0.0",
+            "openEHR-EHR-EVALUATION.pharmacogenetic_gene_profile.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.apgar.v2.0.5",
+            "openEHR-EHR-OBSERVATION.body_mass_index.v2.1.0",
+            "openEHR-EHR-OBSERVATION.body_temperature.v2.1.11",
+            "openEHR-EHR-OBSERVATION.body_weight.v2.1.12",
+            "openEHR-EHR-OBSERVATION.braden_scale.v1.2.2",
+            "openEHR-EHR-OBSERVATION.braden_scale_q.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.capillary_refill.v1.0.1",
+            "openEHR-EHR-OBSERVATION.fetal_biometry.v1.0.3",
+            "openEHR-EHR-OBSERVATION.height.v2.1.1",
+            "openEHR-EHR-OBSERVATION.howru.v1.0.0",
+            "openEHR-EHR-OBSERVATION.intraocular_pressure.v1.0.0",
+            "openEHR-EHR-OBSERVATION.pulse_oximetry.v1.1.6",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_10.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_11.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_12.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_13.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_14.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_15.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_2.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_3.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_4.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_5.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_6.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_7.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_8.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-laboratory_test_9.v1.0.0"
+        ],
+        "openehr": [
+            "openEHR-EHR-ACTION.blood_transfusion_management.v0.0.1-alpha",
+            "openEHR-EHR-ACTION.care_pathway.v1.0.0",
+            "openEHR-EHR-ACTION.care_plan.v0.0.1-alpha",
+            "openEHR-EHR-ACTION.health_education.v1.1.3",
+            "openEHR-EHR-ACTION.imaging_exam.v0.0.1-alpha",
+            "openEHR-EHR-ACTION.informed_consent.v0.0.1-alpha",
+            "openEHR-EHR-ACTION.medication.v1.6.0",
+            "openEHR-EHR-ACTION.procedure.v1.5.3",
+            "openEHR-EHR-ACTION.review.v0.0.1-alpha",
+            "openEHR-EHR-ACTION.screening.v0.0.1-alpha",
+            "openEHR-EHR-ACTION.service.v1.0.4",
+            "openEHR-EHR-ACTION.unit_transfusion_management.v0.0.1-alpha",
+            "openEHR-EHR-ACTION.whole_transfusion_management.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.address.v1.1.3",
+            "openEHR-EHR-CLUSTER.anatomical_location_circle.v1.1.3",
+            "openEHR-EHR-CLUSTER.anatomical_location_precise.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.anatomical_location_relative.v2.2.0",
+            "openEHR-EHR-CLUSTER.catheter_cuff.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.catheter_lumen.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.catheter_tube.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.cobb_angle.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.conditional_medication_rules.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.dietary_nutrients.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.dietary_phytochemicals.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.dosage.v2.0.3",
+            "openEHR-EHR-CLUSTER.environmental_conditions.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-pupil.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-tooth.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-tympanic_membrane.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam_lesion.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam_oocyte.v1.0.1",
+            "openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.fetus_abdominal.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.fetus_vaginal.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.genomic_copy_number_variant.v1.1.0",
+            "openEHR-EHR-CLUSTER.genomic_variant_result.v1.1.1",
+            "openEHR-EHR-CLUSTER.gist_modified_nih.v1.0.0",
+            "openEHR-EHR-CLUSTER.hip_arthroplasty_component.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.imaging_exam-bladder.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.imaging_exam-cervix.v1.0.0",
+            "openEHR-EHR-CLUSTER.imaging_exam-foetus.v1.0.2",
+            "openEHR-EHR-CLUSTER.imaging_exam-gestational_sac.v1.0.1",
+            "openEHR-EHR-CLUSTER.imaging_exam-hip_joint.v1.0.0",
+            "openEHR-EHR-CLUSTER.imaging_exam-ovary.v1.0.1",
+            "openEHR-EHR-CLUSTER.imaging_exam-pelvis.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.imaging_exam-placenta.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.imaging_exam-rectouterine_pouch.v1.0.0",
+            "openEHR-EHR-CLUSTER.imaging_exam-sacrum.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.imaging_exam-spine.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.imaging_exam-testicle.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.imaging_exam-uterus.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.imaging_myometrial_lesion.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.inspired_oxygen.v1.0.2",
+            "openEHR-EHR-CLUSTER.level_of_exertion.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.lymph_node_metastases.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.macronutrients.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.macroscopy_colorectal_carcinoma.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.micronutrients.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.microscopy_colorectal_carcinoma.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.microscopy_melanoma.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.microscopy_renal_biopsy_non_neoplastic.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.pharmacogenetic_test_result.v1.0.1",
+            "openEHR-EHR-CLUSTER.physical_dimensions.v1.0.3",
+            "openEHR-EHR-CLUSTER.radiotherapy.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.refraction_details.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.severity_rating_scale.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.timing_daily.v1.0.2",
+            "openEHR-EHR-CLUSTER.tumour_resection_margins.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.waveform.v0.0.1-alpha",
+            "openEHR-EHR-COMPOSITION.advance_care.v0.0.1-alpha",
+            "openEHR-EHR-COMPOSITION.adverse_reaction_list.v1.1.5",
+            "openEHR-EHR-COMPOSITION.care_plan.v0.0.1-alpha",
+            "openEHR-EHR-COMPOSITION.encounter.v1.0.12",
+            "openEHR-EHR-COMPOSITION.event_summary.v0.0.1-alpha",
+            "openEHR-EHR-COMPOSITION.family_history.v0.0.1-alpha",
+            "openEHR-EHR-COMPOSITION.health_certificate.v1.0.0",
+            "openEHR-EHR-COMPOSITION.health_summary.v1.0.3",
+            "openEHR-EHR-COMPOSITION.lifestyle_factors.v0.0.1-alpha",
+            "openEHR-EHR-COMPOSITION.medication_list.v1.0.4",
+            "openEHR-EHR-COMPOSITION.notification.v0.0.1-alpha",
+            "openEHR-EHR-COMPOSITION.obstetric_history.v0.0.1-alpha",
+            "openEHR-EHR-COMPOSITION.pregnancy_summary.v0.0.1-alpha",
+            "openEHR-EHR-COMPOSITION.prescription.v0.0.1-alpha",
+            "openEHR-EHR-COMPOSITION.problem_list.v2.0.2",
+            "openEHR-EHR-COMPOSITION.progress_note.v0.0.1-alpha",
+            "openEHR-EHR-COMPOSITION.report.v1.3.1",
+            "openEHR-EHR-COMPOSITION.request.v1.1.4",
+            "openEHR-EHR-COMPOSITION.review.v0.0.1-alpha",
+            "openEHR-EHR-COMPOSITION.self_reported_data.v1.1.6",
+            "openEHR-EHR-COMPOSITION.social_summary.v0.0.1-alpha",
+            "openEHR-EHR-COMPOSITION.therapeutic_precautions.v0.0.1-alpha",
+            "openEHR-EHR-COMPOSITION.transfer_summary.v1.0.2",
+            "openEHR-EHR-COMPOSITION.vaccination_list.v0.0.1-alpha",
+            "openEHR-EHR-EVALUATION.alcohol_consumption_summary.v1.1.0",
+            "openEHR-EHR-EVALUATION.goal.v1.1.2",
+            "openEHR-EHR-EVALUATION.health_risk.v1.2.2",
+            "openEHR-EHR-EVALUATION.obstetric_summary.v1.0.1",
+            "openEHR-EHR-EVALUATION.physical_activity_summary.v0.0.1-alpha",
+            "openEHR-EHR-EVALUATION.pregnancy_summary.v0.0.1-alpha",
+            "openEHR-EHR-EVALUATION.smokeless_tobacco_summary.v1.1.1",
+            "openEHR-EHR-EVALUATION.tobacco_smoking_summary.v2.0.2",
+            "openEHR-EHR-INSTRUCTION.supplemental_oxygen_order.v0.0.1-alpha",
+            "openEHR-EHR-INSTRUCTION.transfusion_order.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.abc_stroke_risk_score.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.acoustic_reflex_result.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.alcohol_intake.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.aos_score.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.audiogram_result.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.audiology_speech_test_result.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.audiology_speech_test_result_local.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.auditory_brainstem_response_result.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.behavioural_observation_audiometry_result.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17",
+            "openEHR-EHR-OBSERVATION.body_composition.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.body_mass_index.v2.1.0",
+            "openEHR-EHR-OBSERVATION.body_segment_area.v1.0.2",
+            "openEHR-EHR-OBSERVATION.body_segment_circumference.v1.0.1",
+            "openEHR-EHR-OBSERVATION.body_segment_discrepancy.v1.0.0",
+            "openEHR-EHR-OBSERVATION.body_segment_length.v1.1.1",
+            "openEHR-EHR-OBSERVATION.body_surface_area.v1.1.4",
+            "openEHR-EHR-OBSERVATION.body_weight.v2.1.12",
+            "openEHR-EHR-OBSERVATION.briganti_risk_score.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.capillary_refill.v1.0.1",
+            "openEHR-EHR-OBSERVATION.categorical_loudness_scaling.v1.0.0",
+            "openEHR-EHR-OBSERVATION.chaq.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.charlson_comorbidity_index.v2.0.0",
+            "openEHR-EHR-OBSERVATION.chest_circumference.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.child_growth_indicator.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.conference.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.das28-CRP.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.das28.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.demo.v1.0.0",
+            "openEHR-EHR-OBSERVATION.ecg_result.v1.0.4",
+            "openEHR-EHR-OBSERVATION.ejection_fraction.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.estimated_glomerular_filtration_rate.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.faecal_output.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.fetal_biometry.v1.0.3",
+            "openEHR-EHR-OBSERVATION.fetal_growth.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.fetal_heart.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.fetal_movement.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.fluid_balance.v1.1.1",
+            "openEHR-EHR-OBSERVATION.fluid_input.v1.0.2",
+            "openEHR-EHR-OBSERVATION.fluid_output.v1.0.2",
+            "openEHR-EHR-OBSERVATION.food_item.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.g8_screening_tool.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1.2.0",
+            "openEHR-EHR-OBSERVATION.glasgow_coma_scale_paediatric.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.growth_velocity.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.hand_grip_strength.v1.0.0",
+            "openEHR-EHR-OBSERVATION.haq.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.harris_hip.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.head_circumference.v1.0.4",
+            "openEHR-EHR-OBSERVATION.hearing_screening_result.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.height.v2.1.1",
+            "openEHR-EHR-OBSERVATION.hip_circumference.v1.0.1",
+            "openEHR-EHR-OBSERVATION.infant_feeding.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.intraocular_pressure.v1.0.0",
+            "openEHR-EHR-OBSERVATION.intravascular_pressure.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.jugular_venous_pressure.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.mantoux_test_result.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.map_hand.v1.0.0",
+            "openEHR-EHR-OBSERVATION.menstrual_diary.v1.0.1",
+            "openEHR-EHR-OBSERVATION.mini_bestest.v1.0.0",
+            "openEHR-EHR-OBSERVATION.msfc_score.v2.1.0",
+            "openEHR-EHR-OBSERVATION.murray_score.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.nutrition_intake.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.pasi_score.v1.0.0",
+            "openEHR-EHR-OBSERVATION.pf_ratio.v1.0.0",
+            "openEHR-EHR-OBSERVATION.physical_activity.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.pulse.v2.0.9",
+            "openEHR-EHR-OBSERVATION.pulse_deficit.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.pulse_oximetry.v1.1.6",
+            "openEHR-EHR-OBSERVATION.respiration.v2.0.12",
+            "openEHR-EHR-OBSERVATION.sara_scale.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.spirometry_result.v2.0.1",
+            "openEHR-EHR-OBSERVATION.telecommunication.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.testicular_volume.v1.0.0",
+            "openEHR-EHR-OBSERVATION.tympanogram_226hz.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.tympanogram_hf.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.uterine_contractions.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.visual_acuity.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.visual_field_measurement.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.waist_circumference.v1.0.5"
+        ],
+        "snomed": [
+            "openEHR-EHR-ADMIN_ENTRY.three_delays_model.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.anatomical_location.v1.5.1",
+            "openEHR-EHR-CLUSTER.anatomical_location_relative.v2.2.0",
+            "openEHR-EHR-CLUSTER.boston_bowel_preparation_scale.v1.0.0",
+            "openEHR-EHR-CLUSTER.dwelling.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-anterior_chamber_eye.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-anus.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-aqueous_humour.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-breast.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-breasts.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-cardiovascular_system.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-chest.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-conjunctiva.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-cornea.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-cranial_nerves.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-ear.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-ears.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-external_auditory_canal.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-eye.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-eyelid.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-eyes.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-face.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-finger.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-fingernail.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-foot.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-fundus_eye.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-hand.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-heart.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-hip_joint.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-iris.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-lens.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-lower_limb.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-lung.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-middle_ear.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-mouth.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-neck.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-nervous_system.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-optic_disc.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-penis.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-peripheral_nervous_system.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-placenta.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-posterior_chamber_eye.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-prostate.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-pupil.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-respiratory_system.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-sclera.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-scrotum.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-skin.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-testicle.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-throat.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-thyroid.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-toe.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-toenail.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-tongue.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-tooth.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-tympanic_membrane.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-upper_limb.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.exam-vulva.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.gleason_score.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.imaging_exam-bladder.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.imaging_exam-cervix.v1.0.0",
+            "openEHR-EHR-CLUSTER.imaging_exam-fallopian_tube.v1.0.1",
+            "openEHR-EHR-CLUSTER.imaging_exam-foetus.v1.0.2",
+            "openEHR-EHR-CLUSTER.imaging_exam-hip_joint.v1.0.0",
+            "openEHR-EHR-CLUSTER.imaging_exam-liver.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.imaging_exam-ovary.v1.0.1",
+            "openEHR-EHR-CLUSTER.imaging_exam-pelvis.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.imaging_exam-placenta.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.imaging_exam-rectouterine_pouch.v1.0.0",
+            "openEHR-EHR-CLUSTER.imaging_exam-sacrum.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.imaging_exam-scrotum.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.imaging_exam-spine.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.imaging_exam-testicle.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.imaging_exam-umbilical_cord.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.imaging_exam-uterus.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.level_of_exertion.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.microscopy_prostate_carcinoma.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.oedema.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.problem_qualifier.v2.1.1",
+            "openEHR-EHR-CLUSTER.refraction_details.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.skin_sensation.v0.0.1-alpha",
+            "openEHR-EHR-CLUSTER.symptom_sign.v2.1.5",
+            "openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test.v1.0.0",
+            "openEHR-EHR-CLUSTER.t_covid_19_pneumonia-laboratory_test_3.v1.0.0",
+            "openEHR-EHR-EVALUATION.advance_care_directive.v2.0.4",
+            "openEHR-EHR-EVALUATION.advance_intervention_decisions.v1.0.0",
+            "openEHR-EHR-EVALUATION.health_risk.v1.2.2",
+            "openEHR-EHR-EVALUATION.pharmacogenetic_gene_profile.v0.0.1-alpha",
+            "openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk.v1.0.0",
+            "openEHR-EHR-EVALUATION.t_covid_19_pneumonia-health_risk_3.v1.0.0",
+            "openEHR-EHR-EVALUATION.t_covid_19_pneumonia-problem_diagnosis.v1.0.0",
+            "openEHR-EHR-EVALUATION.t_openehr_suspected-health_risk.v1.0.0",
+            "openEHR-EHR-EVALUATION.t_openehr_suspected-problem_diagnosis.v1.0.0",
+            "openEHR-EHR-INSTRUCTION.t_covid_19_pneumonia-medication_order.v1.0.0",
+            "openEHR-EHR-INSTRUCTION.t_openehr_suspected-service_request.v1.0.0",
+            "openEHR-EHR-OBSERVATION.adverse_reaction_screening.v1.0.0",
+            "openEHR-EHR-OBSERVATION.apgar.v2.0.5",
+            "openEHR-EHR-OBSERVATION.asa_status.v1.1.1",
+            "openEHR-EHR-OBSERVATION.blood_pressure.v2.0.17",
+            "openEHR-EHR-OBSERVATION.body_mass_index.v2.1.0",
+            "openEHR-EHR-OBSERVATION.body_temperature.v2.1.11",
+            "openEHR-EHR-OBSERVATION.braden_scale.v1.2.2",
+            "openEHR-EHR-OBSERVATION.braden_scale_q.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.capillary_refill.v1.0.1",
+            "openEHR-EHR-OBSERVATION.ccs_angina_status.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.cgas.v1.0.2",
+            "openEHR-EHR-OBSERVATION.child_pugh_score.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.clinical_frailty_scale.v1.0.3",
+            "openEHR-EHR-OBSERVATION.device_screening.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.digit_span.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.exposure_screening.v1.0.3",
+            "openEHR-EHR-OBSERVATION.family_history_screening_questionnaire.v1.0.0",
+            "openEHR-EHR-OBSERVATION.fetal_biometry.v1.0.3",
+            "openEHR-EHR-OBSERVATION.hand_grip_strength.v1.0.0",
+            "openEHR-EHR-OBSERVATION.hirsutism_scales.v1.0.0",
+            "openEHR-EHR-OBSERVATION.intraocular_pressure.v1.0.0",
+            "openEHR-EHR-OBSERVATION.investigation_screening.v1.3.0",
+            "openEHR-EHR-OBSERVATION.karnofsky_performance_status_scale.v1.0.2",
+            "openEHR-EHR-OBSERVATION.management_screening.v2.0.4",
+            "openEHR-EHR-OBSERVATION.medication_screening.v1.0.3",
+            "openEHR-EHR-OBSERVATION.must.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.physical_activity_screening.v1.0.1",
+            "openEHR-EHR-OBSERVATION.pregnancy_assertion.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.problem_screening.v1.0.8",
+            "openEHR-EHR-OBSERVATION.procedure_screening.v1.0.7",
+            "openEHR-EHR-OBSERVATION.pulse_oximetry.v1.1.6",
+            "openEHR-EHR-OBSERVATION.refraction.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.respiration.v2.0.12",
+            "openEHR-EHR-OBSERVATION.revised_cardiac_risk_index.v1.0.0",
+            "openEHR-EHR-OBSERVATION.social_context_screening.v1.1.2",
+            "openEHR-EHR-OBSERVATION.spirometry_result.v2.0.1",
+            "openEHR-EHR-OBSERVATION.substance_use_screening.v1.0.3",
+            "openEHR-EHR-OBSERVATION.symptom_sign_screening.v1.0.7",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-imaging_exam_result_2.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-management_screening.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_covid_19_pneumonia-symptom_sign.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_openehr_suspected-symptom_sign.v1.0.0",
+            "openEHR-EHR-OBSERVATION.t_symptom_sign_screening.v1.0.0",
+            "openEHR-EHR-OBSERVATION.testicular_volume.v1.0.0",
+            "openEHR-EHR-OBSERVATION.travel_screening.v1.0.0",
+            "openEHR-EHR-OBSERVATION.visual_acuity.v0.0.1-alpha",
+            "openEHR-EHR-OBSERVATION.visual_field_measurement.v0.0.1-alpha"
+        ]
+    },
+    "models_reports": {
+        "org.openehr:domain-healthcare": {
+            "library_name": "SPLASH-CKM",
+            "component_name": "org.openehr:domain-healthcare",
+            "model_statistics": {
+                "Archetypable nodes": {
+                    "name": "Archetypable nodes",
+                    "total": 12275,
+                    "minimum": 1,
+                    "maximum": 140,
+                    "average": 11
+                },
+                "Data value nodes": {
+                    "name": "Data value nodes",
+                    "total": 12166,
+                    "minimum": 1,
+                    "maximum": 315,
+                    "average": 11
+                },
+                "Id-codes (semantic)": {
+                    "name": "Id-codes (semantic)",
+                    "total": 9513,
+                    "minimum": 1,
+                    "maximum": 136,
+                    "average": 9
+                },
+                "Ac-codes (value-sets)": {
+                    "name": "Ac-codes (value-sets)",
+                    "total": 1080,
+                    "minimum": 1,
+                    "maximum": 34,
+                    "average": 1
+                },
+                "At-codes (coded values)": {
+                    "name": "At-codes (coded values)",
+                    "total": 9232,
+                    "minimum": 1,
+                    "maximum": 250,
+                    "average": 8
+                },
+                "Id-code bindings": {
+                    "name": "Id-code bindings",
+                    "total": 215,
+                    "minimum": 1,
+                    "maximum": 1,
+                    "average": 1
+                },
+                "Ac-code bindings": {
+                    "name": "Ac-code bindings",
+                    "total": 0,
+                    "minimum": 0,
+                    "maximum": 0,
+                    "average": 0
+                },
+                "At-code bindings": {
+                    "name": "At-code bindings",
+                    "total": 985,
+                    "minimum": 1,
+                    "maximum": 1,
+                    "average": 1
+                },
+                "Total nodes": {
+                    "name": "Total nodes",
+                    "total": 35396,
+                    "minimum": 1,
+                    "maximum": 640,
+                    "average": 33
+                }
+            },
+            "rm_class_groups": {
+                "LOCATABLE": {
+                    "ACTION": {
+                        "rm_class_count": 37,
+                        "is_archetype_root_class": true,
+                        "rm_attributes": {
+                            "description": 13,
+                            "ism_transition": 16,
+                            "protocol": 13
+                        }
+                    },
+                    "ACTIVITY": {
+                        "rm_class_count": 10,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "action_archetype_id": 2,
+                            "description": 10
+                        }
+                    },
+                    "ADDRESS": {
+                        "rm_class_count": 8,
+                        "is_archetype_root_class": true,
+                        "rm_attributes": {
+                            "details": 2,
+                            "name": 2
+                        }
+                    },
+                    "ADMIN_ENTRY": {
+                        "rm_class_count": 10,
+                        "is_archetype_root_class": true,
+                        "rm_attributes": {
+                            "data": 8
+                        }
+                    },
+                    "CAPABILITY": {
+                        "rm_class_count": 1,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {}
+                    },
+                    "CLUSTER": {
+                        "rm_class_count": 2094,
+                        "is_archetype_root_class": true,
+                        "rm_attributes": {
+                            "items": 795,
+                            "name": 12
+                        }
+                    },
+                    "COMPOSITION": {
+                        "rm_class_count": 44,
+                        "is_archetype_root_class": true,
+                        "rm_attributes": {
+                            "category": 24,
+                            "content": 20,
+                            "context": 23
+                        }
+                    },
+                    "CONTACT": {
+                        "rm_class_count": 4,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "addresses": 4
+                        }
+                    },
+                    "ELEMENT": {
+                        "rm_class_count": 7840,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "name": 10,
+                            "null_flavour": 8,
+                            "value": 5981
+                        }
+                    },
+                    "ENTRY": {
+                        "rm_class_count": 9,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {}
+                    },
+                    "EVALUATION": {
+                        "rm_class_count": 185,
+                        "is_archetype_root_class": true,
+                        "rm_attributes": {
+                            "data": 67,
+                            "protocol": 64
+                        }
+                    },
+                    "EVENT": {
+                        "rm_class_count": 207,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "data": 183,
+                            "state": 50
+                        }
+                    },
+                    "HISTORY": {
+                        "rm_class_count": 294,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "events": 294
+                        }
+                    },
+                    "INSTRUCTION": {
+                        "rm_class_count": 26,
+                        "is_archetype_root_class": true,
+                        "rm_attributes": {
+                            "activities": 10,
+                            "protocol": 9
+                        }
+                    },
+                    "INTERVAL_EVENT": {
+                        "rm_class_count": 34,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "data": 26,
+                            "math_function": 16,
+                            "state": 11,
+                            "width": 9
+                        }
+                    },
+                    "ITEM": {
+                        "rm_class_count": 3,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {}
+                    },
+                    "ITEM_LIST": {
+                        "rm_class_count": 3,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "items": 3
+                        }
+                    },
+                    "ITEM_TREE": {
+                        "rm_class_count": 1189,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "items": 1085
+                        }
+                    },
+                    "OBSERVATION": {
+                        "rm_class_count": 439,
+                        "is_archetype_root_class": true,
+                        "rm_attributes": {
+                            "data": 265,
+                            "protocol": 248,
+                            "subject": 1
+                        }
+                    },
+                    "ORGANISATION": {
+                        "rm_class_count": 1,
+                        "is_archetype_root_class": true,
+                        "rm_attributes": {
+                            "contacts": 1,
+                            "details": 1,
+                            "identities": 1,
+                            "relationships": 1
+                        }
+                    },
+                    "PARTY_IDENTITY": {
+                        "rm_class_count": 8,
+                        "is_archetype_root_class": true,
+                        "rm_attributes": {
+                            "details": 2,
+                            "name": 2
+                        }
+                    },
+                    "PARTY_RELATIONSHIP": {
+                        "rm_class_count": 10,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "details": 10
+                        }
+                    },
+                    "PERSON": {
+                        "rm_class_count": 2,
+                        "is_archetype_root_class": true,
+                        "rm_attributes": {
+                            "contacts": 1,
+                            "details": 1,
+                            "identities": 1,
+                            "relationships": 2
+                        }
+                    },
+                    "POINT_EVENT": {
+                        "rm_class_count": 135,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "data": 129,
+                            "offset": 6,
+                            "state": 49
+                        }
+                    },
+                    "ROLE": {
+                        "rm_class_count": 4,
+                        "is_archetype_root_class": true,
+                        "rm_attributes": {
+                            "capabilities": 1,
+                            "contacts": 1,
+                            "details": 2,
+                            "identities": 4,
+                            "relationships": 3
+                        }
+                    },
+                    "SECTION": {
+                        "rm_class_count": 165,
+                        "is_archetype_root_class": true,
+                        "rm_attributes": {
+                            "items": 71
+                        }
+                    }
+                },
+                "DATA_VALUE": {
+                    "DV_BOOLEAN": {
+                        "rm_class_count": 200,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "value": 145
+                        }
+                    },
+                    "DV_CODED_TEXT": {
+                        "rm_class_count": 6613,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "defining_code": 1530
+                        }
+                    },
+                    "DV_COUNT": {
+                        "rm_class_count": 439,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "magnitude": 320
+                        }
+                    },
+                    "DV_DATE": {
+                        "rm_class_count": 58,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {}
+                    },
+                    "DV_DATE_TIME": {
+                        "rm_class_count": 288,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "value": 1
+                        }
+                    },
+                    "DV_DURATION": {
+                        "rm_class_count": 154,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "value": 114
+                        }
+                    },
+                    "DV_EHR_URI": {
+                        "rm_class_count": 8,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {}
+                    },
+                    "DV_IDENTIFIER": {
+                        "rm_class_count": 71,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "issuer": 1
+                        }
+                    },
+                    "DV_INTERVAL<DV_COUNT>": {
+                        "rm_class_count": 9,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "lower": 5,
+                            "upper": 5
+                        }
+                    },
+                    "DV_INTERVAL<DV_DATE>": {
+                        "rm_class_count": 6,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "lower": 3,
+                            "upper": 3
+                        }
+                    },
+                    "DV_INTERVAL<DV_DATE_TIME>": {
+                        "rm_class_count": 25,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "lower": 1,
+                            "upper": 1
+                        }
+                    },
+                    "DV_INTERVAL<DV_DURATION>": {
+                        "rm_class_count": 28,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "lower": 9,
+                            "upper": 9
+                        }
+                    },
+                    "DV_INTERVAL<DV_QUANTITY>": {
+                        "rm_class_count": 28,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "lower": 24,
+                            "upper": 25
+                        }
+                    },
+                    "DV_INTERVAL<DV_TIME>": {
+                        "rm_class_count": 1,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "lower": 1,
+                            "upper": 1
+                        }
+                    },
+                    "DV_MULTIMEDIA": {
+                        "rm_class_count": 12,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "media_type": 5
+                        }
+                    },
+                    "DV_ORDINAL": {
+                        "rm_class_count": 1187,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "symbol": 1187,
+                            "value": 1187
+                        }
+                    },
+                    "DV_PARSABLE": {
+                        "rm_class_count": 6,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "formalism": 1
+                        }
+                    },
+                    "DV_PROPORTION": {
+                        "rm_class_count": 77,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "denominator": 6,
+                            "is_integral": 24,
+                            "numerator": 58,
+                            "precision": 8,
+                            "type": 66
+                        }
+                    },
+                    "DV_QUANTITY": {
+                        "rm_class_count": 751,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "magnitude": 472,
+                            "precision": 275,
+                            "property": 632,
+                            "units": 687
+                        }
+                    },
+                    "DV_SCALE": {
+                        "rm_class_count": 14,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "symbol": 14,
+                            "value": 14
+                        }
+                    },
+                    "DV_TEXT": {
+                        "rm_class_count": 2177,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "value": 7
+                        }
+                    },
+                    "DV_TIME": {
+                        "rm_class_count": 4,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {}
+                    },
+                    "DV_URI": {
+                        "rm_class_count": 79,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "value": 51
+                        }
+                    }
+                },
+                "Primitive": {
+                    "Boolean": {
+                        "rm_class_count": 169,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {}
+                    },
+                    "CODE_PHRASE": {
+                        "rm_class_count": 2167,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {}
+                    },
+                    "Integer": {
+                        "rm_class_count": 5779,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {}
+                    },
+                    "Real": {
+                        "rm_class_count": 1150,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {}
+                    },
+                    "String": {
+                        "rm_class_count": 1445,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {}
+                    }
+                },
+                "Any": {
+                    "EVENT_CONTEXT": {
+                        "rm_class_count": 23,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "other_context": 23
+                        }
+                    },
+                    "ISM_TRANSITION": {
+                        "rm_class_count": 221,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "careflow_step": 160,
+                            "current_state": 160
+                        }
+                    },
+                    "PARTY_RELATED": {
+                        "rm_class_count": 1,
+                        "is_archetype_root_class": false,
+                        "rm_attributes": {
+                            "relationship": 1
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,74 @@
+code,arch_id,id_code,path,use_ref,description
+http://loinc.org/LA10315-2,openEHR-EHR-EVALUATION.pharmacogenetic_gene_profile.v0.0.1-alpha,id31,/protocol[id16]/items[id31],,Pharmacogenetic gene profile/protocol/Original result
+http://loinc.org/48334-7,openEHR-EHR-OBSERVATION.apgar.v2.0.5,id4,/data[id3]/events[id4],,Apgar score/data/1 minute
+http://loinc.org/48333-9,openEHR-EHR-OBSERVATION.apgar.v2.0.5,id29,/data[id3]/events[id29],,Apgar score/data/5 minute
+http://loinc.org/48332-1,openEHR-EHR-OBSERVATION.apgar.v2.0.5,id32,/data[id3]/events[id32],,Apgar score/data/10 minute
+http://loinc.org/39156-5,openEHR-EHR-OBSERVATION.body_mass_index.v2.1.0,id5,/data[id2]/events[id3]/data[id4]/items[id5],,Body Mass Index (BMI)/data/Any event/data/Body mass index
+http://loinc.org/8310-5,openEHR-EHR-OBSERVATION.body_temperature.v2.1.11,id5,/data[id3]/events[id4]/data[id2]/items[id5],,Body temperature/data/Any event/Tree/Temperature
+http://loinc.org/29463-7,openEHR-EHR-OBSERVATION.body_weight.v2.1.12,id5,/data[id3]/events[id4]/data[id2]/items[id5],,Body weight/data/Any event/data/Weight
+http://loinc.org/29463-7,openEHR-EHR-OBSERVATION.body_weight.v2.1.12,id5,/data[id3]/events[id27]/data[id2]/items[id5],,Body weight/data/Birth/data/Weight
+http://loinc.org/38222-6,openEHR-EHR-OBSERVATION.braden_scale.v1.2.2,id5,/data[id2]/events[id3]/data[id4]/items[id5],,Braden scale/data/Any event/data/Sensory perception
+http://loinc.org/38229-1,openEHR-EHR-OBSERVATION.braden_scale.v1.2.2,id10,/data[id2]/events[id3]/data[id4]/items[id10],,Braden scale/data/Any event/data/Moisture
+http://loinc.org/38223-4,openEHR-EHR-OBSERVATION.braden_scale.v1.2.2,id11,/data[id2]/events[id3]/data[id4]/items[id11],,Braden scale/data/Any event/data/Activity
+http://loinc.org/38224-2,openEHR-EHR-OBSERVATION.braden_scale.v1.2.2,id20,/data[id2]/events[id3]/data[id4]/items[id20],,Braden scale/data/Any event/data/Mobility
+http://loinc.org/38225-9,openEHR-EHR-OBSERVATION.braden_scale.v1.2.2,id21,/data[id2]/events[id3]/data[id4]/items[id21],,Braden scale/data/Any event/data/Nutrition
+http://loinc.org/38226-7,openEHR-EHR-OBSERVATION.braden_scale.v1.2.2,id22,/data[id2]/events[id3]/data[id4]/items[id22],,Braden scale/data/Any event/data/Friction and shear
+http://loinc.org/38227-5,openEHR-EHR-OBSERVATION.braden_scale.v1.2.2,id23,/data[id2]/events[id3]/data[id4]/items[id23],,Braden scale/data/Any event/data/Total score
+http://loinc.org/38228-3,openEHR-EHR-OBSERVATION.braden_scale.v1.2.2,id1,/,,Braden scale
+http://loinc.org/38222-6,openEHR-EHR-OBSERVATION.braden_scale_q.v0.0.1-alpha,id5,/data[id2]/events[id3]/data[id4]/items[id5],,Modified Braden Q scale/data/Any event/data/Sensory perception
+http://loinc.org/38229-1,openEHR-EHR-OBSERVATION.braden_scale_q.v0.0.1-alpha,id10,/data[id2]/events[id3]/data[id4]/items[id10],,Modified Braden Q scale/data/Any event/data/Moisture
+http://loinc.org/38223-4,openEHR-EHR-OBSERVATION.braden_scale_q.v0.0.1-alpha,id11,/data[id2]/events[id3]/data[id4]/items[id11],,Modified Braden Q scale/data/Any event/data/Activity
+http://loinc.org/38224-2,openEHR-EHR-OBSERVATION.braden_scale_q.v0.0.1-alpha,id20,/data[id2]/events[id3]/data[id4]/items[id20],,Modified Braden Q scale/data/Any event/data/Mobility
+http://loinc.org/38225-9,openEHR-EHR-OBSERVATION.braden_scale_q.v0.0.1-alpha,id21,/data[id2]/events[id3]/data[id4]/items[id21],,Modified Braden Q scale/data/Any event/data/Nutrition
+http://loinc.org/38226-7,openEHR-EHR-OBSERVATION.braden_scale_q.v0.0.1-alpha,id22,/data[id2]/events[id3]/data[id4]/items[id22],,Modified Braden Q scale/data/Any event/data/Friction and shear
+http://loinc.org/38227-5,openEHR-EHR-OBSERVATION.braden_scale_q.v0.0.1-alpha,id23,/data[id2]/events[id3]/data[id4]/items[id23],,Modified Braden Q scale/data/Any event/data/Total score
+http://loinc.org/44971-0,openEHR-EHR-OBSERVATION.capillary_refill.v1.0.1,id10,/data[id2]/events[id3]/data[id4]/items[id10],,Capillary refill time (CRT)/data/Any event/data/Refill time
+http://loinc.org/11957-8,openEHR-EHR-OBSERVATION.fetal_biometry.v1.0.3,id5,/data[id2]/events[id3]/data[id4]/items[id5],,Fetal biometry/data/Any event/data/Crown-rump length (CRL)
+http://loinc.org/11820-8,openEHR-EHR-OBSERVATION.fetal_biometry.v1.0.3,id7,/data[id2]/events[id3]/data[id4]/items[id7],,Fetal biometry/data/Any event/data/Biparietal diameter (BPD)
+http://loinc.org/11966-9,openEHR-EHR-OBSERVATION.fetal_biometry.v1.0.3,id15,/data[id2]/events[id3]/data[id4]/items[id15],,Fetal biometry/data/Any event/data/Humeral length (HL)
+http://loinc.org/8302-2,openEHR-EHR-OBSERVATION.height.v2.1.1,id5,/data[id2]/events[id3]/data[id4]/items[id5],,Height/Length/data/Any event/data/Height/Length
+http://loinc.org/8302-2,openEHR-EHR-OBSERVATION.height.v2.1.1,id5,/data[id2]/events[id22]/data[id4]/items[id5],,Height/Length/data/Birth/data/Height/Length
+http://loinc.org/55745-4,openEHR-EHR-OBSERVATION.howru.v1.0.0,id45,/data[id2]/events[id3]/data[id4]/items[id45],,howRU score/data/Recording event/data/Pain or discomfort
+http://loinc.org/55746-2,openEHR-EHR-OBSERVATION.howru.v1.0.0,id9,/data[id2]/events[id3]/data[id4]/items[id9],,howRU score/data/Recording event/data/Feeling low or worried
+http://loinc.org/55747-0,openEHR-EHR-OBSERVATION.howru.v1.0.0,id40,/data[id2]/events[id3]/data[id4]/items[id40],,howRU score/data/Recording event/data/Limited in what I can do
+http://loinc.org/55745-8,openEHR-EHR-OBSERVATION.howru.v1.0.0,id7,/data[id2]/events[id3]/data[id4]/items[id7],,howRU score/data/Recording event/data/Dependent on others
+http://loinc.org/55749-6,openEHR-EHR-OBSERVATION.howru.v1.0.0,id5,/data[id2]/events[id3]/data[id4]/items[id5],,howRU score/data/Recording event/data/Summary score
+http://loinc.org/55744-7,openEHR-EHR-OBSERVATION.howru.v1.0.0,id1,/,,howRU score
+http://loinc.org/56844-4,openEHR-EHR-OBSERVATION.intraocular_pressure.v1.0.0,id43,/data[id2]/events[id3]/data[id4]/items[id43],,Intraocular pressure test/data/Any event/data/Pressure
+http://loinc.org/106176-1,openEHR-EHR-OBSERVATION.intraocular_pressure.v1.0.0,id75,/data[id2]/events[id3]/state[id8]/items[id75],,Intraocular pressure test/data/Any event/state/Confounding factors
+http://loinc.org/59408-5,openEHR-EHR-OBSERVATION.pulse_oximetry.v1.1.6,id7,/data[id2]/events[id3]/data[id4]/items[id7],,Pulse oximetry/data/Any event/data/SpO₂
+http://loinc.org/57800-5,openEHR-EHR-OBSERVATION.pulse_oximetry.v1.1.6,id45,/data[id2]/events[id3]/data[id4]/items[id45],,Pulse oximetry/data/Any event/data/SpOC
+http://loinc.org/86904-0,openEHR-EHR-OBSERVATION.pulse_oximetry.v1.1.6,id46,/data[id2]/events[id3]/data[id4]/items[id46],,Pulse oximetry/data/Any event/data/SpCO
+http://loinc.org/2614-6,openEHR-EHR-OBSERVATION.pulse_oximetry.v1.1.6,id47,/data[id2]/events[id3]/data[id4]/items[id47],,Pulse oximetry/data/Any event/data/SpMet
+http://loinc.org/20081-6,openEHR-EHR-OBSERVATION.pulse_oximetry.v1.1.6,id10,/protocol[id8]/items[id10],,Pulse oximetry/protocol/Sensor site
+http://loinc.org/39126-8,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id37,/items[id37],,Examination of a wound/Length
+http://loinc.org/39125-0,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id38,/items[id38],,Examination of a wound/Width
+http://loinc.org/39127-6,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id39,/items[id39],,Examination of a wound/Depth
+http://loinc.org/89260-4,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id40,/items[id40],,Examination of a wound/Area
+http://loinc.org/72304-9,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id49,/items[id49],,Examination of a wound/Edge description
+http://loinc.org/39133-4,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id50,/items[id50],,Examination of a wound/Edge color
+http://loinc.org/72301-5,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id58,/items[id58],,Examination of a wound/Periwound description
+http://loinc.org/39132-6,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id56,/items[id55]/items[id56],,Examination of a wound/Wound bed colour/Colour
+http://loinc.org/89255-4,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id57,/items[id55]/items[id57],,Examination of a wound/Wound bed colour/Proportion
+http://loinc.org/72371-8,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id53,/items[id52]/items[id53],,Examination of a wound/Wound bed tissue/Tissue type
+http://loinc.org/72370-0,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id54,/items[id52]/items[id54],,Examination of a wound/Wound bed tissue/Proportion
+http://loinc.org/89250-5,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id16,/items[id15]/items[id16],,Examination of a wound/Internal object or structure/Object/structure
+http://loinc.org/72298-3,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id18,/items[id18],,Examination of a wound/Tunnelling present?
+http://loinc.org/72296-7,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id47,/items[id46]/items[id47],,Examination of a wound/Tunnelling details/Tunnel length
+http://loinc.org/72297-5,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id48,/items[id46]/items[id48],,Examination of a wound/Tunnelling details/Direction of tunnel
+http://loinc.org/72295-9,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id14,/items[id14],,Examination of a wound/Undermining present?
+http://loinc.org/72293-4,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id43,/items[id42]/items[id43],,Examination of a wound/Undermining details/Amount of undermining
+http://loinc.org/72294-2,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id45,/items[id42]/items[id45],,Examination of a wound/Undermining details/Direction of undermining
+http://loinc.org/89259-6,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id33,/items[id33],,Examination of a wound/Exudate present?
+http://loinc.org/39135-9,openEHR-EHR-CLUSTER.exam_wound.v0.0.1-alpha,id1,/,,Examination of a wound
+http://loinc.org/69548-6,openEHR-EHR-CLUSTER.genetic_variant_presence.v0.0.1-alpha,id3,/items[id3],,Genetic variant presence/Finding
+http://loinc.org/51958-7,openEHR-EHR-CLUSTER.genomic_variant_result.v1.1.1,id10,/items[id9]/items[id10],,Genomic variant result/Transcript/Transcript reference sequence
+http://loinc.org/47999-8,openEHR-EHR-CLUSTER.genomic_variant_result.v1.1.1,id11,/items[id9]/items[id11],,Genomic variant result/Transcript/DNA region name
+http://loinc.org/48004-6,openEHR-EHR-CLUSTER.genomic_variant_result.v1.1.1,id12,/items[id9]/items[id12],,Genomic variant result/Transcript/DNA change
+http://loinc.org/48005-3,openEHR-EHR-CLUSTER.genomic_variant_result.v1.1.1,id13,/items[id9]/items[id13],,Genomic variant result/Transcript/Amino acid change
+http://loinc.org/48006-1,openEHR-EHR-CLUSTER.genomic_variant_result.v1.1.1,id14,/items[id9]/items[id14],,Genomic variant result/Transcript/Amino acid change type
+http://loinc.org/53037-8,openEHR-EHR-CLUSTER.genomic_variant_result.v1.1.1,id59,/items[id9]/items[id59],,Genomic variant result/Transcript/ACMG classification
+http://loinc.org/81258-6,openEHR-EHR-CLUSTER.genomic_variant_result.v1.1.1,id48,/items[id48],,Genomic variant result/Allele frequency
+http://loinc.org/81258-6,openEHR-EHR-CLUSTER.genomic_variant_result.v1.1.1,id32,/items[id30]/items[id32],,Genomic variant result/Population allele frequency details/Population allele frequency
+http://loinc.org/53034-5,openEHR-EHR-CLUSTER.genomic_variant_result.v1.1.1,id41,/items[id41],,Genomic variant result/Allelic state
+http://loinc.org/48018-6,openEHR-EHR-CLUSTER.sequencing_assay.v0.0.1-alpha,id8,/items[id7]/items[id8],,Sequencing assay/Tested Gene/Gene symbol
