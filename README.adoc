@@ -12,6 +12,8 @@ A few interesting files:
 
 == Aims
 
+The aim of this repository layout is to enable ADL2 tools to function in a standard way, with or without ADL1.4 legacy files. Provides a template for other repos.
+
 If there are existing ADL1.4. artefacts, they are installed under `adl14/` with no modifications, including `.oet` and ArchetypeDesigner's `.t.json` template files (the latter are a proprietary format). A convenient way to do this is using git submodules.
 
 To create a CKM-mirror submodule in the structure below (i.e. if you want to recreate this structure for your own purposes), use the following commands (from the top directory of the repo).
