@@ -68,6 +68,16 @@ The repo structure is as follows:
     │       └── termsets/
     │
     ├── adl2/
+    │   │
+    │   ├── ckm-mirror/
+    │   │   ├── local/
+    │   │   └── remote/
+    │   │
+    │   └── <your adl14 project>/
+    │       │
+    │       ├── archetypes/
+    │       ├── templates/
+    │       └── termsets/
     │
     ├── adl2-shredded/     # add to .gitignore
     │
@@ -193,7 +203,6 @@ flowchart LR
     logs["<b>logs/</b><br/><i>log files</i>"]
 
     adl14 -- convert --> adl2
-    adl14 -- logging --> logs
     adl2 -- shred --> shredded
     shredded -- export --> gendiff
     shredded -- export --> jsondiff
