@@ -24,7 +24,7 @@ This repo follows a 'master model repository (MMR)' structure as follows:
     │
     ├── adl14/
     │   │
-    │   ├── ** ckm-mirror/
+    │   ├── ckm-mirror/     # git submodule
     │   │   ├── local/
     │   │   └── remote/
     │   │ 
@@ -42,9 +42,9 @@ This repo follows a 'master model repository (MMR)' structure as follows:
     │
     ├── adl2/
     │
-    ├── # adl2-shredded/ 
+    ├── adl2-shredded/     # add to .gitignore
     │
-    ├── # gen/
+    ├── gen/               # maybe add to .gitignore
     │   │
     │   ├── adl2/
     │   │   ├── diff/
@@ -61,8 +61,6 @@ This repo follows a 'master model repository (MMR)' structure as follows:
     │
     └── logs/
 
-** = git submodule
-# = potentially add to .gitignore
 ```
 
 Some tools (such as the SPLASH Workbench) will create `adl2-shredded` and `gen` directories, which are voluminous. You usually want to add `adl2-shredded/` to the repo `.gitignore` file (as it is link:.gitignore[here]), since the shredded form of the archetypes usually is not needed over sessions, assuming changes are saved to the `adl2/` files. 
