@@ -1,10 +1,18 @@
-# splash-ckm
+= splash-ckm
 
-A SPLASH style 'master' repository containing a copy of CKM-mirror. This provides a template for other repos.
+== Quick Summary
+
+A SPLASH style 'master' repository containing a copy of CKM-mirror, designed to enable ADL2 tools to function in a standard way, with or without ADL1.4 legacy files. Provides a template for other repos.
+
+A few interesting files:
+
+* link:./reports/library-statistics.md[library statistics (MD)];
+* link:./logs/adl14_archetype_conversion.txt[ADL1.4 archetype conversion errors];
+* link:./logs/oet_template_conversion.txt[ADL1.4 .oet template conversion errors].
 
 == Aims
 
-Existing ADL1.4. artefacts can just be installed under `adl14/` with no modifications, including `.oet` and ArchetypeDesigner's `.t.json` template files (the latter are a proprietary format). A convenient way to do this is using git submodules.
+If there are existing ADL1.4. artefacts, they are installed under `adl14/` with no modifications, including `.oet` and ArchetypeDesigner's `.t.json` template files (the latter are a proprietary format). A convenient way to do this is using git submodules.
 
 To create a CKM-mirror submodule in the structure below (i.e. if you want to recreate this structure for your own purposes), use the following commands (from the top directory of the repo).
 
@@ -17,10 +25,27 @@ This will create a copy of CKM-mirror that tracks the real CKM-mirror repo. Now 
 
 == Structure
 
-This repo follows a 'master model repository (MMR)' structure as follows:
+This repo follows a 'master model repository (MMR)' structure. At the top of the repo must be a `_repo.json` file, with contents similar to the following:
+
+[source,json]
+----
+{
+    "name": "CKM-repo-template",
+    "description": "openEHR CKM-mirror in SPLASH master format",
+    "issuer": "SPLASH",
+    "issuer_uri": "http://splashform.org",
+    "id_coding": "adl14"
+}
+----
+
+NOTE: in the above 'splash' is just the publisher of this 'template repo'; use your own organisation names and URI for your own version.
+
+The repo structure is as follows:
 
 ```
 <root>/
+    │
+    ├── _repo.json
     │
     ├── adl14/
     │   │
@@ -73,11 +98,14 @@ The contents of each directory is summarised below.
 |===
 | Directory | Contents | Use
 
+
+| `adl14/`
+| Legacy ADL1.4 archetype and template sources: one ADL1.4 file (`.adl`) per archetype, obtained from an archetype repository such as CKM. The archetypes are under `local/archetypes/`, by RM class. Several versions of an archetype may be present. If there are `.oet` or `.t.json` templates, they go in this area as well.
+| Legacy.
+
 | `adl2/`
-| The source: one ADL2 file (`.adls`) per archetype, obtained from an archetype repository 
-such as CKM. The archetypes are under `local/archetypes/`, by RM class. Several versions of 
-an archetype may be present.
-| The input to the pipeline; legacy in future.
+| The source: one ADL2 file (`.adls`) per archetype, created new, or by conversion from ADL1.4. The archetypes are under `local/archetypes/`, by RM class. Several versions of an archetype may be present.
+| The input to the pipeline.
 
 | `adl2-shredded/`
 | Each archetype from `adl2/` in shredded form: a directory
