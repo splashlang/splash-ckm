@@ -1,0 +1,177 @@
+# splash-ckm
+
+A SPLASH style 'master' repository containing a copy of CKM-mirror. This provides a template for other repos.
+
+== Aims
+
+Existing ADL1.4. artefacts can just be installed under `adl14/` with no modifications, including `.oet` and ArchetypeDesigner's `.t.json` template files (the latter are a proprietary format). A convenient way to do this is using git submodules.
+
+To create a CKM-mirror submodule in the structure below (i.e. if you want to recreate this structure for your own purposes), use the following commands (from the top directory of the repo).
+
+[bash]
+----
+$ git submodule add -b main https://github.com/openEHR/CKM-mirror.git adl14
+----
+
+This will create a copy of CKM-mirror that tracks the real CKM-mirror repo. Now when someone clones this repo, they will get CKM-mirror built-in, in the correct directory location.
+
+== Structure
+
+This repo follows a 'master model repository (MMR)' structure as follows:
+
+```
+<root>/
+    │
+    ├── adl14/
+    │   │
+    │   ├── ** ckm-mirror/
+    │   │   ├── local/
+    │   │   └── remote/
+    │   │ 
+    │   └── <your adl14 project>/
+    │       │
+    │       ├── archetypes/
+    │       │      └── {follows openEHR RM structure}
+    │       │
+    │       ├── templates/
+    │       │      ├── obstetrics/
+    │       │      ├── paedietrics/
+    │       │      └── {other project}/
+    │       │
+    │       └── termsets/
+    │
+    ├── adl2/
+    │
+    ├── # adl2-shredded/ 
+    │
+    ├── # gen/
+    │   │
+    │   ├── adl2/
+    │   │   ├── diff/
+    │   │   ├── opt/
+    │   │   └── opt+rm/
+    │   │
+    │   ├── json/
+    │   │   ├── diff/
+    │   │   └── opt+rm/
+    │   │
+    │   └── wt
+    │
+    ├── reports/
+    │
+    └── logs/
+
+** = git submodule
+# = potentially add to .gitignore
+```
+
+Some tools (such as the SPLASH Workbench) will create `adl2-shredded` and `gen` directories, which are voluminous. You usually want to add `adl2-shredded/` to the repo `.gitignore` file (as it is link:.gitignore[here]), since the shredded form of the archetypes usually is not needed over sessions, assuming changes are saved to the `adl2/` files. 
+
+The `gen` directories are used to contain generated outputs of the ADL2 files, and are also voluminous. For production projects, they are used for downstream consumers, and are probably best generated out to another repository or file server. Each generated directory mirrors the structure of `adl2/`. The tools delete and regenerate a directory each time they produce it, so it never contains files of archetypes that have since been removed or renamed.
+
+The contents of each directory is summarised below.
+
+[cols="1,3,2", options="header"]
+|===
+| Directory | Contents | Use
+
+| `adl2/`
+| The source: one ADL2 file (`.adls`) per archetype, obtained from an archetype repository 
+such as CKM. The archetypes are under `local/archetypes/`, by RM class. Several versions of 
+an archetype may be present.
+| The input to the pipeline; legacy in future.
+
+| `adl2-shredded/`
+| Each archetype from `adl2/` in shredded form: a directory
+`<archetype id root>/v<major version>/`. It contains the meta-data, description, definition
+(`model/definition.cdl`) and terminology as separate files. Where `adl2/` has several versions
+with the same major version, only the newest is shredded. This directory also contains the
+library definition files (`_repo_lib.json`).
+| The form the tools read archetypes from. It is easier to diff and edit than single files.
+
+| `gen/adl2/diff/`
+| Each valid archetype in differential (source) form, serialised to ADL2 (`.adls`) by the tools.
+| Round-trip checks: comparing these files with `adl2/` shows what is lost or changed when
+archetypes are read and written.
+
+| `gen/json/diff/`
+| Each valid archetype in differential form, as JSON (`.src.json`), without RM multiplicities.
+| A persistent cache for tools, which can load these files without recompiling the archetypes.
+
+| `gen/json/flat/`
+| Each valid archetype in flat form, as JSON (`.flat.json`), without RM multiplicities. The flat
+form includes the content of the archetype's specialisation parents. The operational templates
+of any templates are also included (`.opt.json`).
+| Operational systems, which need the complete definition of each archetype.
+
+| `gen/adl2/opt/`
+| The operational template of each valid template, in ADL2 (`.opt2`).
+| Operational systems. Empty in this repository: the CKM templates are in the `.oet` format
+(under `adl2/local/templates/`), which the tools do not read.
+
+| `gen/json/opt/`
+| The operational template of each valid template, as JSON (`.opt2.json`).
+| Operational systems. Empty in this repository, as for `adl2-opt/`.
+
+| `reports/`
+a| Reports on each library, as CSV and JSON files in `reports/<library>/`:
+
+* link:./library_elements_report.csv[archetype elements and their paths (csv)];
+* link:./snomed-archetype_id_map.csv[SNOMED CT bindings (csv)];
+* link:./Value_sets_report.json[value sets (json)];
+* link:./Specialisation_graph.csv[the specialisation graph (csv)];
+* link:./Template_missing_codes.json[missing codes in templates (json)];
+* link:./Arch_id_to_tpl_id_map.csv[archetypes used in templates (csv)].
+
+It also holds the library statistics in these formats:
+
+* link:./library-statistics.md[library statistics (MD)]
+* link:./library-statistics.json[library statistics (json)]
+
+| Review and quality assurance of the library contents.
+
+| `kg/`
+| Knowledge graph representation of each archetype library. See below.
+| Used for KG tools.
+
+| `logs/`
+| Various kinds of log, including:
+
+* link:./adl14_archetype_conversion.txt[ADL1.4 archetype conversion errors];
+* link:./oet_template_conversion.txt[ADL1.4 .oet template conversion errors];
+* link:./tjson_template_conversion.txt[ArchetypeDesigner .t.json template conversion errors];
+
+|===
+
+
+== Pipeline
+
+The above structure enables the following processing pipeline.
+
+[source,mermaid]
+----
+flowchart LR
+    adl14["<b>adl14/</b><br/><i>ADL1.4 single files<br/>from CKM, etc, ...</i>"]
+    adl2["<b>adl2/</b><br/><i>ADL2 single filesM</i>"]
+    shredded["<b>adl2-shredded/</b><br/><i>multi-file form,<br/>Compiler source</i>"]
+
+    gendiff["<b>gen/adl2/diff/</b><br/><i>differential ADL2 (.adls):<br/>round-trip testing</i>"]
+    jsondiff["<b>gen/json/diff/</b><br/><i>differential JSON:<br/>tool cache</i>"]
+    jsonflat["<b>gen/json/flat/</b><br/><i>flat JSON:<br/>operational use</i>"]
+    adl2opt["<b>gen/adl2/opt+rm/</b><br/><i>OPTs in ADL2:<br/>tool use</i>"]
+    jsonopt["<b>gen/json/opt+rm/</b><br/><i>OPTs in JSON:<br/>operational use</i>"]
+
+    reports["<b>reports/</b><br/><i>library reports and statistics:<br/>review and QA</i>"]
+    logs["<b>logs/</b><br/><i>log files</i>"]
+
+    adl14 -- convert --> adl2
+    adl14 -- logging --> logs
+    adl2 -- shred --> shredded
+    shredded -- export --> gendiff
+    shredded -- export --> jsondiff
+    shredded -- export --> jsonflat
+    shredded -- export --> adl2opt
+    shredded -- export --> jsonopt
+    shredded -- report --> reports
+----
+
